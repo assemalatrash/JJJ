@@ -1737,16 +1737,18 @@ window.AssemEngine = (function () {
     s = s.replace(/(^|[^A-Za-z0-9_ωθαμΔτ])([A-Za-zωθαμΔτ])_([A-Za-z0-9]+)/g, "$1$2<sub>$3</sub>");
     // Superscripts like m^2, s^2
     s = s.replace(/([A-Za-z0-9\)])\^([A-Za-z0-9\-]+)/g, "$1<sup>$2</sup>");
-    // Wrap inline Arabic runs (outside HTML tags and SVGs) in <bdi dir="rtl" class="ar-rtl"> so harakat & ___ blanks render in proper RTL
+    // Wrap inline Arabic runs & convert fractions (a/b and [a/b]) outside HTML tags and SVGs
     const parts = s.split(/(<svg[\s\S]*?<\/svg>|<bdi[\s\S]*?<\/bdi>|<[^>]+>)/gi);
     s = parts.map(part => {
       if (!part || part.startsWith("<")) return part;
-      return part.replace(/(?:___+\s*)?[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF](?:[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\u064B-\u0652\u0670\u0640\s،؛؟ـ]|___+)*(?:\s*___+)?/g, m => {
+      let out = part.replace(/(^|[^\/\dA-Za-z_])(\d{1,2})\/(\d{1,2})(?![\/\dA-Za-z_])/g, '$1<span class="math-frac"><span>$2</span><span>$3</span></span>');
+      out = out.replace(/(?:___+\s*)?[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF](?:[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\u064B-\u0652\u0670\u0640\s،؛؟ـ]|___+)*(?:\s*___+)?/g, m => {
         const leadSpace = m.match(/^\s*/)[0];
         const trailSpace = m.match(/\s*$/)[0];
         const core = m.trim();
         return `${leadSpace}<bdi dir="rtl" class="ar-rtl" lang="ar">${core}</bdi>${trailSpace}`;
       });
+      return out;
     }).join("");
     return s;
   }
@@ -2706,14 +2708,26 @@ window.AssemEngine = (function () {
     const cols = aStr.length;
     const qLen = Math.max(1, String(Math.floor(a / b)).length);
     const pvNames = ["B", "O", "Y", "Bn", "OB", "YB"];
-    const pvRow = `<div class="vmath-row">` + Array.from({ length: cols }, (_, i) => {
+    const pvRow = `<div class="vmath-row"><span class="vmath-op-col"></span>` + Array.from({ length: cols }, (_, i) => {
       const pos = cols - 1 - i;
       return `<span class="vmath-pv-cell">${pvNames[pos] || ""}</span>`;
     }).join("") + `</div>`;
-    const divdRow = `<div class="vmath-row">` + aStr.split("").map(d => `<span class="vmath-cell">${d}</span>`).join("") + `</div>`;
-    const scratchRows = Array.from({ length: 2 }, () =>
-      `<div class="vmath-row">` + Array.from({ length: cols }, () => `<input type="text" maxlength="1" inputmode="numeric" class="vmath-digit-inp partial" placeholder="·" />`).join("") + `</div>`
-    ).join("");
+    const divdRow = `<div class="vmath-row"><span class="vmath-op-col"></span>` + aStr.split("").map(d => `<span class="vmath-cell">${d}</span>`).join("") + `</div>`;
+
+    // Her bölüm basamağı için: [− Çarpım Satırı] -> [Çıkarma Çizgisi] -> [Kalan / İndirilen Basamak Satırı]
+    let stepsHtml = "";
+    for (let s = 0; s < qLen; s++) {
+      const isLast = s === qLen - 1;
+      stepsHtml +=
+        `<div class="vmath-row"><span class="vmath-op-col" style="font-size:0.95rem;color:#dc2626;">−</span>` +
+        Array.from({ length: cols }, () => `<input type="text" maxlength="1" inputmode="numeric" class="vmath-digit-inp partial" placeholder="·" />`).join("") +
+        `</div>` +
+        `<div class="vmath-line" style="margin-left:34px;"></div>` +
+        `<div class="vmath-row"><span class="vmath-op-col" style="font-size:0.7rem;color:var(--text-muted);">${isLast ? "Kal" : "↓"}</span>` +
+        Array.from({ length: cols }, () => `<input type="text" maxlength="1" inputmode="numeric" class="vmath-digit-inp partial" placeholder="${isLast ? "0" : "·"}" />`).join("") +
+        `</div>`;
+    }
+
     const qBoxes = `<div class="vmath-row">` + Array.from({ length: qLen }, (_, i) =>
       `<input type="text" maxlength="1" inputmode="numeric" class="vmath-digit-inp" data-vdiv-q="${i}" placeholder="?" />`
     ).join("") + `</div>`;
@@ -2729,21 +2743,17 @@ window.AssemEngine = (function () {
             <div class="vdiv-left">
               ${pvRow}
               ${divdRow}
-              <div class="vmath-line"></div>
-              ${scratchRows}
-              <div style="display:flex;align-items:center;gap:6px;margin-top:4px;">
-                <span style="font-size:0.75rem;font-weight:800;color:var(--text-muted);">Kalan:</span>
-                <input type="text" maxlength="3" inputmode="numeric" class="vmath-carry-inp" style="width:46px;" placeholder="0" />
-              </div>
+              ${stepsHtml}
             </div>
             <div class="vdiv-right">
+              <div style="height:15px;"></div>
               <div class="vdiv-divisor">${b}</div>
               <div style="font-size:0.72rem;font-weight:800;color:var(--text-muted);text-align:left;">Bölüm:</div>
               ${qBoxes}
             </div>
           </div>
         </div>
-        <div style="margin-top:8px;font-size:0.8rem;color:var(--text-muted);font-weight:600;">💡 Soldan (en büyük basamaktan) başla! Kaç kere var? Çarp → Çıkar → Sonraki basamağı aşağı indir.</div>
+        <div style="margin-top:8px;font-size:0.8rem;color:var(--text-muted);font-weight:600;">💡 Soldan (en büyük basamaktan) başla! Kaç kere var? Çarp → Altına yaz ve çıkar → Yanındaki basamağı aşağı (↓) indir.</div>
       </div>
     `;
 
