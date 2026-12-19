@@ -18,11 +18,11 @@
   --success: #10b981;
   --danger: #ef4444;
   --purple: #7c3aed;
-  --radius: 18px;
-  --radius-sm: 12px;
-  --shadow: 0 10px 30px -10px rgba(15, 23, 42, 0.12);
-  --shadow-lg: 0 20px 45px -12px rgba(15, 23, 42, 0.18);
-  --font: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", Arial, sans-serif;
+  --radius: 20px;
+  --radius-sm: 13px;
+  --shadow: 0 12px 32px -10px rgba(15, 23, 42, 0.11), 0 2px 6px rgba(15, 23, 42, 0.04);
+  --shadow-lg: 0 24px 52px -12px rgba(15, 23, 42, 0.18);
+  --font: "Plus Jakarta Sans", "Nunito", "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", Arial, sans-serif;
 }
 
 body.theme-space {
@@ -1602,6 +1602,331 @@ body.theme-space .vmath-wrap {
   gap: 8px;
   flex-wrap: wrap;
   margin-top: 8px;
+}
+
+/* ==========================================================================
+   JJJ v5.0 — İlkokuldan Liseye Uyarlanabilir UX, 3D Kartlar, Çizim & Odak Modu
+   ========================================================================== */
+
+/* HUD Level Badge */
+.hud-lv-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 7px;
+  margin-left: 3px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 900;
+  background: linear-gradient(135deg, #7c3aed, #2563eb);
+  color: #fff;
+  letter-spacing: 0.02em;
+}
+
+/* Bento Dashboard Strip on Home Page */
+.dashboard-bento {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 14px;
+  margin-bottom: 18px;
+}
+.bento-tile {
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px 18px;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 8px;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+.bento-tile:hover {
+  transform: translateY(-2px);
+  border-color: #93c5fd;
+}
+.level-meter-track {
+  width: 100%;
+  height: 9px;
+  border-radius: 999px;
+  background: var(--border);
+  overflow: hidden;
+}
+.level-meter-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #2563eb, #7c3aed, #ec4899);
+  transition: width 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.unit-search-input {
+  padding: 9px 14px;
+  border-radius: 999px;
+  border: 1.5px solid var(--border);
+  background: var(--surface-2);
+  color: var(--text);
+  font-size: 0.9rem;
+  min-width: 220px;
+  outline: none;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease;
+}
+.unit-search-input:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.16);
+}
+
+/* Smart Learning Toolkit Dock */
+.learning-toolkit-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  padding: 10px 14px;
+  margin-bottom: 14px;
+  border-radius: 16px;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  box-shadow: var(--shadow);
+}
+.lt-label {
+  font-weight: 800;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-right: 4px;
+}
+.lt-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 13px;
+  border-radius: 999px;
+  border: 1.5px solid var(--border);
+  background: var(--surface-2);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 0.84rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: all 0.18s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.lt-btn:hover {
+  transform: translateY(-2px);
+  border-color: var(--primary);
+  background: rgba(37, 99, 235, 0.08);
+  color: var(--primary);
+}
+body.theme-dark .lt-btn:hover,
+body.theme-space .lt-btn:hover {
+  color: #93c5fd;
+  border-color: #60a5fa;
+}
+
+/* 3D Flip Flashcards */
+.fc-stage {
+  perspective: 1100px;
+  width: 100%;
+  height: 230px;
+  cursor: pointer;
+  user-select: none;
+}
+.fc-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 0.52s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.fc-inner.is-flipped {
+  transform: rotateY(180deg);
+}
+.fc-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  border-radius: 18px;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  border: 2px solid #93c5fd;
+  box-shadow: var(--shadow);
+}
+.fc-front {
+  background: linear-gradient(135deg, var(--surface), var(--surface-2));
+}
+.fc-back {
+  transform: rotateY(180deg);
+  background: linear-gradient(135deg, rgba(124, 58, 237, 0.09), rgba(37, 99, 235, 0.09)), var(--surface);
+  border-color: #a78bfa;
+}
+.fc-main-text {
+  font-size: 1.25rem;
+  font-weight: 900;
+  color: var(--text);
+  line-height: 1.35;
+}
+.fc-back-text {
+  font-size: 1.06rem;
+  font-weight: 700;
+  color: var(--text);
+  line-height: 1.45;
+}
+.fc-sub-hint {
+  margin-top: 12px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+
+/* Slide-over Interactive Drawing & Math Scratchpad */
+.scratchpad-drawer {
+  position: fixed;
+  right: 16px;
+  bottom: 72px;
+  z-index: 995;
+  width: min(450px, calc(100vw - 32px));
+  background: var(--surface);
+  border: 2px solid var(--primary);
+  border-radius: 18px;
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+  animation: slideSpringIn 280ms ease-out both;
+}
+.scratchpad-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  padding: 10px 12px;
+  background: var(--surface-2);
+  border-bottom: 1px solid var(--border);
+  font-size: 0.86rem;
+}
+.sp-color {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  cursor: pointer;
+  padding: 0;
+}
+.sp-color.active {
+  border-color: var(--text);
+  transform: scale(1.18);
+}
+.scratchpad-canvas-wrap {
+  background: #ffffff;
+  touch-action: none;
+}
+.scratchpad-canvas-wrap.is-grid {
+  background-color: #ffffff;
+  background-image:
+    linear-gradient(to right, rgba(148, 163, 184, 0.25) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.25) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+.scratchpad-canvas-wrap canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  cursor: crosshair;
+}
+
+/* Mystery Treasure Chest (Variable-Ratio Reinforcement) */
+@keyframes chestBounce {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  25% { transform: translateY(-6px) rotate(-3deg); }
+  75% { transform: translateY(-4px) rotate(3deg); }
+}
+.mystery-chest-fab {
+  position: fixed;
+  right: 18px;
+  bottom: 84px;
+  z-index: 998;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 18px;
+  border-radius: 18px;
+  border: 2.5px solid #fbbf24;
+  background: linear-gradient(135deg, #fef3c7, #fde68a);
+  color: #78350f;
+  cursor: pointer;
+  text-align: left;
+  font-family: inherit;
+  box-shadow: 0 14px 34px rgba(245, 158, 11, 0.42);
+  animation: chestBounce 1.8s ease-in-out infinite;
+}
+.mystery-chest-fab .mc-icon {
+  font-size: 2rem;
+}
+
+/* Zen Focus Mode & Study Sprint Pill */
+.focus-sprint-pill {
+  position: fixed;
+  top: 72px;
+  right: 18px;
+  z-index: 994;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: #0f172a;
+  color: #f8fafc;
+  border: 1.5px solid #38bdf8;
+  font-size: 0.86rem;
+  box-shadow: var(--shadow);
+}
+.focus-sprint-pill button {
+  background: transparent;
+  border: none;
+  color: #94a3b8;
+  cursor: pointer;
+  font-weight: 900;
+}
+body.zen-focus .quick-challenge-bar,
+body.zen-focus .site-footer,
+body.zen-focus .jjj-feedback-fab {
+  display: none !important;
+}
+
+/* ==========================================================================
+   Akademik Pro Modu (Ortaokul & Lise İçin Şık, Minimalist Bento Arayüzü)
+   ========================================================================== */
+body.ui-pro {
+  --radius: 12px;
+  --radius-sm: 9px;
+  --bg-grad: linear-gradient(180deg, #f8fafc 0%, #f1f5f9 100%);
+}
+body.ui-pro.theme-dark {
+  --bg-grad: linear-gradient(180deg, #090d16 0%, #0f172a 100%);
+}
+body.ui-pro .card-hero {
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 60%, #1e3a8a 100%);
+  border: 1px solid rgba(148, 163, 184, 0.25);
+}
+body.ui-pro .btn-primary,
+body.ui-pro .btn-success,
+body.ui-pro .btn-accent,
+body.ui-pro .btn-purple,
+body.ui-pro .btn-danger {
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.14);
+}
+body.ui-pro .btn-primary:hover:not(:disabled),
+body.ui-pro .btn-success:hover:not(:disabled),
+body.ui-pro .btn-accent:hover:not(:disabled),
+body.ui-pro .btn-purple:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 14px rgba(15, 23, 42, 0.18);
+}
+body.ui-pro .mascot-cheer-toast {
+  border-radius: 12px;
+  border-width: 1px;
+  border-color: var(--primary);
 }
 
 

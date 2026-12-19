@@ -11,13 +11,27 @@
 window.AssemEngine = (function () {
   const STORAGE_KEY = "jjj_platform_profile_v1";
 
-  // 1. Studio-Grade Polyphonic Web Audio Synthesizer (Master Compressor + Warm Stereo Echo + FM Bell/Marimba Voices)
+  // 1. Acoustic Musical Web Audio Engine (3 Pleasant Profiles: Piano/Harp, Zen Kalimba, Switch Chime + Mute)
   let audioCtx = null;
   let masterBus = null;
   let echoBus = null;
-  let noiseBuf = null;
-  let sfxEnabled = true;
+  const SFX_PACK_KEY = "jjj_sfx_pack";
+  const SFX_PACKS = [
+    { id: "piano", label: "🎹 Akustik", title: "Yumuşak Piyano ve Arp Sesi" },
+    { id: "zen",   label: "💧 Zen",     title: "Sakin Su Damlası ve Kalimba Sesi" },
+    { id: "arcade",label: "🎮 Kristal", title: "Temiz Kristal Oyun Sesi" },
+    { id: "mute",  label: "🔇 Sessiz",  title: "Ses Efektleri Kapalı" }
+  ];
+  let sfxPack = (function () {
+    try {
+      const saved = localStorage.getItem(SFX_PACK_KEY);
+      if (SFX_PACKS.some(p => p.id === saved)) return saved;
+    } catch (e) {}
+    return "piano";
+  })();
+  let sfxEnabled = sfxPack !== "mute";
   let comboCount = 0;
+  let sessionSolvedSteps = 0;
 
   // Dynamically load MIT-licensed canvas-confetti (100% open-source MIT license) with offline fallback
   if (typeof window !== "undefined" && !window.confetti) {
@@ -31,53 +45,47 @@ window.AssemEngine = (function () {
   }
 
   function ensureAudio() {
-    if (!sfxEnabled) return null;
+    if (!sfxEnabled || sfxPack === "mute") return null;
     try {
       if (!audioCtx) {
         const AC = window.AudioContext || window.webkitAudioContext;
         if (!AC) return null;
         audioCtx = new AC();
 
-        // Master Dynamics Compressor for studio polish & zero clipping
+        // Transparent soft limiter/compressor — warm, never harsh
         const comp = audioCtx.createDynamicsCompressor();
-        comp.threshold.setValueAtTime(-16, audioCtx.currentTime);
-        comp.knee.setValueAtTime(20, audioCtx.currentTime);
-        comp.ratio.setValueAtTime(6, audioCtx.currentTime);
-        comp.attack.setValueAtTime(0.003, audioCtx.currentTime);
-        comp.release.setValueAtTime(0.18, audioCtx.currentTime);
+        comp.threshold.setValueAtTime(-18, audioCtx.currentTime);
+        comp.knee.setValueAtTime(24, audioCtx.currentTime);
+        comp.ratio.setValueAtTime(4, audioCtx.currentTime);
+        comp.attack.setValueAtTime(0.005, audioCtx.currentTime);
+        comp.release.setValueAtTime(0.22, audioCtx.currentTime);
         comp.connect(audioCtx.destination);
         masterBus = comp;
 
-        // Warm Stereo Delay/Echo Send for lush bell & harp tails
-        const delay = audioCtx.createDelay(0.5);
-        delay.delayTime.setValueAtTime(0.14, audioCtx.currentTime);
+        // Subtle warm room ambience (low-passed at 1800 Hz so zero metallic ringing)
+        const delay = audioCtx.createDelay(0.4);
+        delay.delayTime.setValueAtTime(0.11, audioCtx.currentTime);
         const fb = audioCtx.createGain();
-        fb.gain.setValueAtTime(0.24, audioCtx.currentTime);
+        fb.gain.setValueAtTime(0.16, audioCtx.currentTime);
         const lp = audioCtx.createBiquadFilter();
         lp.type = "lowpass";
-        lp.frequency.setValueAtTime(2600, audioCtx.currentTime);
+        lp.frequency.setValueAtTime(1800, audioCtx.currentTime);
         const wet = audioCtx.createGain();
-        wet.gain.setValueAtTime(0.22, audioCtx.currentTime);
+        wet.gain.setValueAtTime(0.14, audioCtx.currentTime);
         delay.connect(lp);
         lp.connect(fb);
         fb.connect(delay);
         lp.connect(wet);
         wet.connect(masterBus);
         echoBus = delay;
-
-        // Cached soft white-noise buffer for tactile percussion & sparkle shimmer
-        const len = Math.floor(audioCtx.sampleRate * 0.35);
-        noiseBuf = audioCtx.createBuffer(1, len, audioCtx.sampleRate);
-        const data = noiseBuf.getChannelData(0);
-        for (let i = 0; i < len; i++) data[i] = (Math.random() * 2 - 1) * Math.exp(-i / (len * 0.35));
       }
       if (audioCtx && audioCtx.state === "suspended") audioCtx.resume();
       return audioCtx;
     } catch (e) { return null; }
   }
 
-  // Rich harmonic note player with ADSR envelope, optional pitch sweep, stereo pan & echo send
-  function playVoice({ freq, endFreq = null, dur = 0.18, type = "sine", overtone = 0.25, vol = 0.16, delay = 0, pan = 0, sendEcho = false, lpFreq = 6000 }) {
+  // Pure acoustic plucked/struck tone (felt piano / kalimba / celesta physics: fast-decaying harmonic, warm sine body)
+  function playAcousticNote({ freq, endFreq = null, dur = 0.28, vol = 0.11, delay = 0, pan = 0, harmonicRatio = 2, harmonicAmt = 0.16, lpFreq = 3200, sendEcho = false }) {
     const ctx = ensureAudio();
     if (!ctx || !masterBus) return;
     const now = ctx.currentTime + delay;
@@ -85,11 +93,11 @@ window.AssemEngine = (function () {
     const filter = ctx.createBiquadFilter();
     filter.type = "lowpass";
     filter.frequency.setValueAtTime(lpFreq, now);
+    filter.frequency.exponentialRampToValueAtTime(Math.max(400, lpFreq * 0.45), now + dur);
 
     const env = ctx.createGain();
     env.gain.setValueAtTime(0.0001, now);
-    env.gain.linearRampToValueAtTime(vol, now + 0.008);
-    env.gain.exponentialRampToValueAtTime(Math.max(0.0001, vol * 0.35), now + dur * 0.45);
+    env.gain.linearRampToValueAtTime(vol, now + 0.007); // Soft felt hammer attack (zero click!)
     env.gain.exponentialRampToValueAtTime(0.0001, now + dur);
 
     let outNode = filter;
@@ -104,111 +112,104 @@ window.AssemEngine = (function () {
     env.connect(filter);
 
     const osc1 = ctx.createOscillator();
-    osc1.type = type;
+    osc1.type = "sine";
     osc1.frequency.setValueAtTime(freq, now);
     if (endFreq) osc1.frequency.exponentialRampToValueAtTime(endFreq, now + dur * 0.85);
     osc1.connect(env);
     osc1.start(now);
     osc1.stop(now + dur + 0.03);
 
-    // Subtle harmonic overtone (2x octave bell shimmer)
-    if (overtone > 0) {
-      const overGain = ctx.createGain();
-      overGain.gain.setValueAtTime(overtone, now);
+    // Gentle acoustic overtone that decays 2.8x faster than the fundamental (natural string warmth)
+    if (harmonicAmt > 0) {
+      const hEnv = ctx.createGain();
+      hEnv.gain.setValueAtTime(0.0001, now);
+      hEnv.gain.linearRampToValueAtTime(vol * harmonicAmt, now + 0.005);
+      hEnv.gain.exponentialRampToValueAtTime(0.0001, now + Math.max(0.04, dur * 0.36));
       const osc2 = ctx.createOscillator();
       osc2.type = "sine";
-      osc2.frequency.setValueAtTime(freq * 2, now);
-      if (endFreq) osc2.frequency.exponentialRampToValueAtTime(endFreq * 2, now + dur * 0.85);
-      osc2.connect(overGain);
-      overGain.connect(env);
+      osc2.frequency.setValueAtTime(freq * harmonicRatio, now);
+      osc2.connect(hEnv);
+      hEnv.connect(filter);
       osc2.start(now);
-      osc2.stop(now + dur + 0.03);
+      osc2.stop(now + dur * 0.4 + 0.02);
     }
   }
 
-  function playSparkleShimmer(delay = 0, vol = 0.06) {
-    const ctx = ensureAudio();
-    if (!ctx || !noiseBuf || !masterBus) return;
-    const now = ctx.currentTime + delay;
-    const src = ctx.createBufferSource();
-    src.buffer = noiseBuf;
-    const hp = ctx.createBiquadFilter();
-    hp.type = "bandpass";
-    hp.frequency.setValueAtTime(5200, now);
-    hp.Q.setValueAtTime(2.5, now);
-    const g = ctx.createGain();
-    g.gain.setValueAtTime(vol, now);
-    g.gain.exponentialRampToValueAtTime(0.0001, now + 0.22);
-    src.connect(hp);
-    hp.connect(g);
-    g.connect(masterBus);
-    if (echoBus) g.connect(echoBus);
-    src.start(now);
+  function setSfxPack(packId) {
+    if (!SFX_PACKS.some(p => p.id === packId)) packId = "piano";
+    sfxPack = packId;
+    sfxEnabled = sfxPack !== "mute";
+    try { localStorage.setItem(SFX_PACK_KEY, sfxPack); } catch (e) {}
+    if (sfxEnabled) sfx.correct();
+    return sfxPack;
+  }
+
+  function cycleSfxPack() {
+    const idx = SFX_PACKS.findIndex(p => p.id === sfxPack);
+    const next = SFX_PACKS[(idx + 1) % SFX_PACKS.length];
+    return setSfxPack(next.id);
   }
 
   const sfx = {
-    // Tactile Duolingo/iOS wooden bubble-pop
+    // Ultra-subtle, warm wooden/velvet micro-tap (never shrill!)
     click: () => {
-      playVoice({ freq: 880, endFreq: 340, dur: 0.048, type: "sine", overtone: 0.15, vol: 0.13, lpFreq: 3200 });
+      if (sfxPack === "zen") {
+        playAcousticNote({ freq: 420, endFreq: 560, dur: 0.035, vol: 0.045, harmonicAmt: 0.08, lpFreq: 1800 });
+      } else {
+        playAcousticNote({ freq: 260, endFreq: 165, dur: 0.026, vol: 0.045, harmonicAmt: 0.06, lpFreq: 1400 });
+      }
     },
-    // Lush stereo Major-9th crystal bell arpeggio (escalates pitch slightly on combo streaks!)
+    // Musical, uplifting, zero-fatigue reward chime tailored to selected pack
     correct: () => {
       comboCount = Math.min(6, comboCount + 1);
       const semi = Math.pow(2, ((comboCount - 1) * 0.5) / 12);
-      const notes = [523.25, 659.25, 783.99, 987.77, 1174.66]; // C5 E5 G5 B5 D6
-      notes.forEach((f, i) => {
-        playVoice({
-          freq: f * semi,
-          dur: i === notes.length - 1 ? 0.38 : 0.2,
-          type: "triangle",
-          overtone: 0.32,
-          vol: i === notes.length - 1 ? 0.18 : 0.14,
-          delay: i * 0.055,
-          pan: (i - 2) * 0.22,
-          sendEcho: true,
-          lpFreq: 5400
+      if (sfxPack === "zen") {
+        // Soothing lo-fi water-kalimba fifth (D5 -> A5)
+        playAcousticNote({ freq: 587.33 * semi, dur: 0.26, vol: 0.10, delay: 0, pan: -0.1, harmonicRatio: 3, harmonicAmt: 0.1, lpFreq: 2100, sendEcho: true });
+        playAcousticNote({ freq: 880.00 * semi, dur: 0.42, vol: 0.12, delay: 0.085, pan: 0.1, harmonicRatio: 2, harmonicAmt: 0.12, lpFreq: 2400, sendEcho: true });
+      } else if (sfxPack === "arcade") {
+        // Crisp crystal 3-note grace triad (E5 -> G5 -> C6)
+        [659.25, 783.99, 1046.50].forEach((f, i) => {
+          playAcousticNote({ freq: f * semi, dur: i === 2 ? 0.38 : 0.18, vol: i === 2 ? 0.12 : 0.09, delay: i * 0.055, pan: (i - 1) * 0.15, harmonicAmt: 0.2, lpFreq: 3800, sendEcho: true });
         });
-      });
-      playSparkleShimmer(0.18, 0.05);
+      } else {
+        // Default "piano": Warm felt-piano & harp major-fourth/octave bloom (F5 -> C6)
+        playAcousticNote({ freq: 523.25 * semi, dur: 0.26, vol: 0.11, delay: 0, pan: -0.12, harmonicAmt: 0.18, lpFreq: 2800, sendEcho: true });
+        playAcousticNote({ freq: 783.99 * semi, dur: 0.44, vol: 0.13, delay: 0.085, pan: 0.12, harmonicAmt: 0.20, lpFreq: 3200, sendEcho: true });
+      }
     },
-    // Encouraging soft wooden marimba double-thump (never harsh)
+    // Soft, encouraging muted wooden kalimba double-pluck (zero harsh buzz)
     wrong: () => {
       comboCount = 0;
-      playVoice({ freq: 220, endFreq: 175, dur: 0.13, type: "triangle", overtone: 0.08, vol: 0.15, delay: 0, lpFreq: 900 });
-      playVoice({ freq: 164.81, endFreq: 130.81, dur: 0.2, type: "sine", overtone: 0.05, vol: 0.16, delay: 0.11, lpFreq: 750 });
+      playAcousticNote({ freq: 293.66, dur: 0.15, vol: 0.085, delay: 0, harmonicAmt: 0.05, lpFreq: 750 });
+      playAcousticNote({ freq: 246.94, dur: 0.24, vol: 0.09, delay: 0.11, harmonicAmt: 0.04, lpFreq: 650 });
     },
-    // Dual-detuned arcade gold coin chime
+    // Pure celesta gold bell (warm & musical)
     coin: () => {
-      playVoice({ freq: 987.77, dur: 0.09, type: "sine", overtone: 0.4, vol: 0.14, delay: 0, pan: -0.15, sendEcho: true });
-      playVoice({ freq: 1318.51, dur: 0.32, type: "sine", overtone: 0.45, vol: 0.16, delay: 0.065, pan: 0.15, sendEcho: true });
-      playVoice({ freq: 1322.0, dur: 0.3, type: "triangle", overtone: 0, vol: 0.07, delay: 0.07, pan: -0.1 });
+      playAcousticNote({ freq: 987.77, dur: 0.16, vol: 0.09, delay: 0, pan: -0.1, harmonicAmt: 0.18, lpFreq: 3600, sendEcho: true });
+      playAcousticNote({ freq: 1318.51, dur: 0.36, vol: 0.11, delay: 0.07, pan: 0.1, harmonicAmt: 0.2, lpFreq: 4000, sendEcho: true });
     },
-    // Full polyphonic victory brass + glockenspiel + sub-bass fanfare
+    // Warm acoustic harp & piano victory glissando (C4 bass + C5-E5-G5-D6-E6 add9 chord)
     fanfare: () => {
-      const chords = [
-        { t: 0.00, dur: 0.16, notes: [261.63, 523.25, 659.25, 783.99] },
-        { t: 0.15, dur: 0.16, notes: [349.23, 587.33, 698.46, 880.00] },
-        { t: 0.30, dur: 0.18, notes: [392.00, 587.33, 783.99, 987.77] },
-        { t: 0.48, dur: 0.65, notes: [261.63, 523.25, 659.25, 783.99, 1046.50, 1318.51] }
-      ];
-      chords.forEach(ch => {
-        ch.notes.forEach((f, idx) => {
-          playVoice({
-            freq: f,
-            dur: ch.dur,
-            type: idx === 0 ? "sawtooth" : "triangle",
-            overtone: idx >= 3 ? 0.35 : 0.15,
-            vol: idx === 0 ? 0.09 : 0.11,
-            delay: ch.t,
-            pan: ((idx % 3) - 1) * 0.3,
-            sendEcho: true,
-            lpFreq: idx === 0 ? 1400 : 5800
-          });
+      playAcousticNote({ freq: 261.63, dur: 0.85, vol: 0.10, delay: 0, harmonicAmt: 0.15, lpFreq: 1400 });
+      const harp = [523.25, 659.25, 783.99, 1174.66, 1318.51];
+      harp.forEach((f, i) => {
+        playAcousticNote({
+          freq: f,
+          dur: 0.55 + i * 0.06,
+          vol: i === harp.length - 1 ? 0.13 : 0.10,
+          delay: 0.04 + i * 0.065,
+          pan: (i - 2) * 0.16,
+          harmonicAmt: 0.18,
+          lpFreq: 3500,
+          sendEcho: true
         });
       });
-      playSparkleShimmer(0.48, 0.08);
     },
-    toggle: () => { sfxEnabled = !sfxEnabled; return sfxEnabled; },
+    toggle: () => { cycleSfxPack(); return sfxEnabled; },
+    setPack: setSfxPack,
+    getPack: () => sfxPack,
+    getPackMeta: () => SFX_PACKS.find(p => p.id === sfxPack) || SFX_PACKS[0],
     isEnabled: () => sfxEnabled
   };
 
@@ -1804,6 +1805,83 @@ window.AssemEngine = (function () {
   }
 
   const THEME_STORAGE_KEY = "jjj_color_theme";
+  const UI_STYLE_KEY = "jjj_ui_style";
+
+  function getUiStyle() {
+    try { return localStorage.getItem(UI_STYLE_KEY) === "pro" ? "pro" : "adventure"; } catch (e) { return "adventure"; }
+  }
+
+  function toggleUiStyle() {
+    const next = getUiStyle() === "pro" ? "adventure" : "pro";
+    try { localStorage.setItem(UI_STYLE_KEY, next); } catch (e) {}
+    applyTheme();
+    return next;
+  }
+
+  function getLevelInfo(xpVal) {
+    const xp = Math.max(0, Number(xpVal) || 0);
+    const step = 250;
+    const level = Math.floor(xp / step) + 1;
+    const inLevelXp = xp % step;
+    const pct = Math.round((inLevelXp / step) * 100);
+    const ranks = [
+      "Yeni Gezgin", "Meraklı Araştırmacı", "Bilgi Avcısı", "Zihin Ustası",
+      "Akademi Yıldızı", "Bilim Elçisi", "Strateji Dehası", "Efsanevi Bilge"
+    ];
+    const rank = ranks[Math.min(ranks.length - 1, Math.floor((level - 1) / 3))];
+    return { level, inLevelXp, step, pct, rank };
+  }
+
+  function getDailyGoalState() {
+    const today = new Date().toISOString().slice(0, 10);
+    const key = "jjj_daily_goal_" + today;
+    let count = 0, bonusClaimed = false;
+    try {
+      const raw = JSON.parse(localStorage.getItem(key) || "{}");
+      count = Number(raw.count || 0);
+      bonusClaimed = !!raw.bonusClaimed;
+    } catch (e) {}
+    return { today, key, count, target: 5, bonusClaimed, pct: Math.min(100, Math.round((count / 5) * 100)) };
+  }
+
+  function recordDailyGoalStep() {
+    const st = getDailyGoalState();
+    st.count += 1;
+    let justCompleted = false;
+    if (st.count >= st.target && !st.bonusClaimed) {
+      st.bonusClaimed = true;
+      justCompleted = true;
+    }
+    try { localStorage.setItem(st.key, JSON.stringify({ count: st.count, bonusClaimed: st.bonusClaimed })); } catch (e) {}
+    return { ...st, justCompleted };
+  }
+
+  function maybeSpawnMysteryChest() {
+    if (typeof document === "undefined" || document.getElementById("jjjMysteryChest")) return;
+    sessionSolvedSteps += 1;
+    if (sessionSolvedSteps % 5 !== 0) return;
+    const chest = document.createElement("button");
+    chest.type = "button";
+    chest.id = "jjjMysteryChest";
+    chest.className = "mystery-chest-fab";
+    chest.innerHTML = `<span class="mc-icon">🎁</span><span><strong>Sürpriz Sandık!</strong><br><small>Tıkla &amp; Ödülü Aç</small></span>`;
+    chest.onclick = () => {
+      chest.remove();
+      const bonusCoins = 20 + Math.floor(Math.random() * 26); // 20..45 coins
+      const bonusXp = 35;
+      sfx.fanfare();
+      fireConfetti(55);
+      const p = loadProfile();
+      p.xp = (p.xp || 0) + bonusXp;
+      p.coins = (p.coins || 0) + bonusCoins;
+      saveProfile(p);
+      spawnFloatingReward(bonusXp, bonusCoins);
+      renderTopbarHUD();
+      showMascotCheer(`🎁 Hazine Sandığı Açıldı! +${bonusXp} XP ve +${bonusCoins} Altın 🪙 kazandın!`);
+    };
+    document.body.appendChild(chest);
+    setTimeout(() => { if (chest.parentNode) chest.remove(); }, 18000);
+  }
 
   function getDarkMode() {
     try { return localStorage.getItem(THEME_STORAGE_KEY) === "dark"; } catch (e) { return false; }
@@ -1830,8 +1908,10 @@ window.AssemEngine = (function () {
   function applyTheme(p) {
     const prof = p || loadProfile();
     const isDark = getDarkMode();
+    const isPro = getUiStyle() === "pro";
     document.documentElement.setAttribute("data-theme", isDark ? "dark" : "light");
     document.body.classList.toggle("theme-dark", isDark);
+    document.body.classList.toggle("ui-pro", isPro);
     if (!isDark && prof.equipped && prof.equipped.theme === "space") {
       document.body.classList.add("theme-space");
     } else {
@@ -1842,11 +1922,27 @@ window.AssemEngine = (function () {
 
   function addRewards(xpGain, coinGain) {
     const p = loadProfile();
+    const oldLv = getLevelInfo(p.xp || 0).level;
     p.xp = (p.xp || 0) + (xpGain || 0);
     p.coins = (p.coins || 0) + (coinGain || 0);
+    const newInfo = getLevelInfo(p.xp);
+    let extraMsg = "";
+    if (newInfo.level > oldLv) {
+      p.coins += 25;
+      extraMsg = `🎖️ Seviye Atladın! Seviye ${newInfo.level} (${newInfo.rank}) • +25 🪙 Bonus!`;
+      setTimeout(() => { sfx.fanfare(); fireFireworks(3); }, 240);
+    }
+    const dg = (xpGain > 0) ? recordDailyGoalStep() : null;
+    if (dg && dg.justCompleted) {
+      p.coins += 40;
+      extraMsg = `🎯 Günlük Hedef (5/5) Tamamlandı! +40 🪙 Ekstra Ödül!`;
+      setTimeout(() => { sfx.fanfare(); fireConfetti(60); }, 260);
+    }
     saveProfile(p);
     if (coinGain > 0) setTimeout(() => sfx.coin(), 140);
     spawnFloatingReward(xpGain, coinGain);
+    if (extraMsg) setTimeout(() => showMascotCheer(extraMsg), 350);
+    if (xpGain > 0) maybeSpawnMysteryChest();
     renderTopbarHUD();
     const hudEl = document.getElementById("hudMount");
     if (hudEl) {
@@ -1886,17 +1982,24 @@ window.AssemEngine = (function () {
     const frameStyle = getEquippedFrameStyle(p);
     const title = getEquippedTitle(p);
     const comp = getEquippedCompanion(p);
+    const lv = getLevelInfo(p.xp || 0);
+    const packMeta = sfx.getPackMeta();
+    const isPro = getUiStyle() === "pro";
     el.innerHTML = `
-      <span class="hud-pill" title="Öğrenci Profili">
+      <span class="hud-pill" title="${escapeHtml(lv.rank)} — Sonraki seviyeye %${100 - lv.pct}">
         <span class="avatar-mini" style="background:${av.bg};${frameStyle}">${av.emoji}</span>
-        <span>${p.name ? escapeHtml(p.name) : "Misafir Öğrenci"}${title ? ` <small style="color:var(--accent)">(${escapeHtml(title)})</small>` : ""} ${comp}</span>
+        <span>${p.name ? escapeHtml(p.name) : "Kâşif"}${title ? ` <small style="color:var(--accent)">(${escapeHtml(title)})</small>` : ""} ${comp}</span>
+        <span class="hud-lv-badge">Sv.${lv.level}</span>
       </span>
-      <span class="hud-pill" title="Günlük Çalışma Serisi" style="border-color:#f97316;color:#ea580c;">🔥 ${p.streakDays || 1} Gün</span>
-      <span class="hud-pill xp" title="Deneyim Puanı">⚡ ${p.xp || 0} XP</span>
+      <span class="hud-pill" title="Günlük Çalışma Serisi" style="border-color:#f97316;color:#ea580c;">🔥 ${p.streakDays || 1}G</span>
+      <span class="hud-pill xp" title="Seviye ${lv.level} (${lv.inLevelXp}/${lv.step} XP)">⚡ ${p.xp || 0} XP</span>
       <span class="hud-pill coins" title="Ödül Altını">🪙 ${p.coins || 0}</span>
+      <button class="theme-toggle-btn" id="btnToggleUiStyle" type="button" title="Görünüm Stili: Macera (İlkokul/Ortaokul) veya Akademik Pro (Ortaokul/Lise)">${isPro ? "🎓 Pro" : "🚀 Macera"}</button>
       <button class="theme-toggle-btn" id="btnToggleTheme" data-jjj-theme-toggle="1" type="button">${getDarkMode() ? "☀️ Açık" : "🌙 Koyu"}</button>
-      <button class="btn btn-outline btn-sm" id="btnToggleSfx" title="Ses Efektleri">${sfxEnabled ? "🔊 Ses Açık" : "🔇 Sessiz"}</button>
+      <button class="btn btn-outline btn-sm" id="btnToggleSfx" title="${escapeHtml(packMeta.title)} — Değiştirmek için tıkla">${packMeta.label}</button>
     `;
+    const uBtn = document.getElementById("btnToggleUiStyle");
+    if (uBtn) uBtn.onclick = () => { toggleUiStyle(); sfx.click(); renderTopbarHUD(containerId); };
     const tBtn = document.getElementById("btnToggleTheme");
     if (tBtn) tBtn.onclick = () => { toggleDarkMode(); sfx.click(); };
     const btn = document.getElementById("btnToggleSfx");
@@ -2968,6 +3071,391 @@ window.AssemEngine = (function () {
     }
   }
 
+  // 16. Akıllı Öğrenme Araç Kutusu (3D Bilgi Kartları, 60sn Hız Turu, Çizim Tahtası & Pomodoro Odak)
+  function extractUnitFlashcards(unitData) {
+    const cards = [];
+    const seen = new Set();
+    const lang = (unitData && unitData.meta && unitData.meta.lang === "en") ? "en-US"
+      : ((unitData && unitData.meta && unitData.meta.lang === "ar") ? "ar-SA" : "tr-TR");
+    const addCard = (front, back, icon = "💡", spkLang = lang) => {
+      const f = String(front || "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+      const b = String(back || "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+      if (!f || !b || f.length > 140 || seen.has(f.toLowerCase())) return;
+      seen.add(f.toLowerCase());
+      cards.push({ front: f, back: b, icon, lang: spkLang });
+    };
+
+    (unitData && unitData.slides || []).forEach(sl => {
+      (sl.ideaCards || []).forEach(ic => addCard(ic.title, ic.text, ic.icon || "💡", (ic.tts && ic.tts.lang) || lang));
+      const act = sl.activity || {};
+      if (act.type === "matchPairs" && Array.isArray(act.pairs)) {
+        act.pairs.forEach(pr => addCard(pr.left, pr.right, "🔗", lang));
+      } else if ((act.type === "crossword" || act.type === "conceptPuzzle")) {
+        (act.entries || act.items || []).forEach(e => addCard(e.word || e.term, e.clue || e.definition, e.icon || "🧩", "tr-TR"));
+      } else if (sl.title && (sl.curiosityHook || act.explanation)) {
+        addCard(sl.title, act.explanation || sl.curiosityHook, "📘", "tr-TR");
+      }
+    });
+    return cards.slice(0, 18);
+  }
+
+  function extractBlitzQuestions(unitData) {
+    const qs = [];
+    (unitData && unitData.slides || []).forEach(sl => {
+      const act = sl.activity || {};
+      if ((act.type === "mcq" || act.type === "predict") && Array.isArray(act.options) && typeof act.answerIndex === "number") {
+        qs.push({ prompt: act.prompt, options: act.options.slice(0, 4), answerIndex: act.answerIndex });
+      } else if (act.type === "tf" && typeof act.answer === "boolean") {
+        qs.push({ prompt: act.prompt, options: ["Doğru", "Yanlış"], answerIndex: act.answer ? 0 : 1 });
+      } else if (act.type === "fillBlank" && Array.isArray(act.wordBank) && act.wordBank.length >= 2 && typeof act.answer === "string") {
+        const idx = act.wordBank.findIndex(w => w.toLocaleLowerCase("tr-TR") === act.answer.toLocaleLowerCase("tr-TR"));
+        if (idx >= 0) qs.push({ prompt: act.prompt, options: act.wordBank.slice(0, 4), answerIndex: idx });
+      }
+    });
+    return shuffleArray(qs).slice(0, 15);
+  }
+
+  function openFlashcardsModal(unitData) {
+    const deck = extractUnitFlashcards(unitData);
+    if (!deck.length) {
+      showMascotCheer("Bu bölümde henüz bilgi kartı verisi bulunamadı.");
+      return;
+    }
+    const existing = document.getElementById("jjjFlashModal");
+    if (existing) existing.remove();
+    let queue = deck.map((c, idx) => ({ ...c, id: idx }));
+    let mastered = 0;
+    let flipped = false;
+    let rewarded = false;
+
+    const backdrop = document.createElement("div");
+    backdrop.id = "jjjFlashModal";
+    backdrop.className = "modal-backdrop open";
+    backdrop.style.zIndex = "9998";
+    document.body.appendChild(backdrop);
+
+    function render() {
+      if (!queue.length) {
+        if (!rewarded) {
+          rewarded = true;
+          addRewards(35, 20);
+          sfx.fanfare();
+          fireConfetti(55);
+        }
+        backdrop.innerHTML = `
+          <div class="modal-box" style="max-width:500px;text-align:center;">
+            <div style="font-size:3.2rem;margin-bottom:8px;">🏆</div>
+            <h3 style="margin:0 0 8px;">Tüm Bilgi Kartlarını Öğrendin!</h3>
+            <p style="color:var(--text-muted);margin:0 0 14px;"><strong>${deck.length}</strong> kartın tamamını hafızana kazıdın ve <strong>+35 XP • +20 🪙</strong> kazandın!</p>
+            <div style="display:flex;gap:10px;justify-content:center;">
+              <button type="button" class="btn btn-primary" id="fcRestart">🔄 Tekrar Çalış</button>
+              <button type="button" class="btn btn-outline" id="fcClose">Kapat</button>
+            </div>
+          </div>
+        `;
+        backdrop.querySelector("#fcRestart").onclick = () => { queue = deck.map((c, i) => ({ ...c, id: i })); mastered = 0; flipped = false; sfx.click(); render(); };
+        backdrop.querySelector("#fcClose").onclick = () => backdrop.remove();
+        return;
+      }
+      const cur = queue[0];
+      backdrop.innerHTML = `
+        <div class="modal-box" style="max-width:540px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+            <h3 style="margin:0;">🃏 3D Akıllı Bilgi Kartları</h3>
+            <div style="display:flex;align-items:center;gap:8px;">
+              <span class="tag green">✅ ${mastered} / ${deck.length}</span>
+              <button type="button" class="btn btn-outline btn-sm" id="fcClose">✕</button>
+            </div>
+          </div>
+          <div class="fc-stage" id="fcCardWrap" tabindex="0" title="Çevirmek için karta tıkla">
+            <div class="fc-inner ${flipped ? "is-flipped" : ""}">
+              <div class="fc-face fc-front">
+                <div style="font-size:2.2rem;margin-bottom:6px;">${cur.icon}</div>
+                <div class="fc-main-text">${formatMathHtml(escapeHtml(cur.front))}</div>
+                <div class="fc-sub-hint">👆 Cevabı görmek için karta tıkla</div>
+              </div>
+              <div class="fc-face fc-back">
+                <span class="tag purple" style="margin-bottom:8px;">Açıklama / Karşılık</span>
+                <div class="fc-back-text">${formatMathHtml(escapeHtml(cur.back))}</div>
+              </div>
+            </div>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:14px;flex-wrap:wrap;">
+            <button type="button" class="btn btn-outline btn-sm" id="fcSpeak">🔊 Sesli Dinle</button>
+            <div style="display:flex;gap:8px;">
+              <button type="button" class="btn btn-accent btn-sm" id="fcAgain">🔄 Tekrar Sor</button>
+              <button type="button" class="btn btn-success btn-sm" id="fcGotIt">✅ Öğrendim!</button>
+            </div>
+          </div>
+        </div>
+      `;
+      backdrop.querySelector("#fcClose").onclick = () => { tts.stop(); backdrop.remove(); };
+      backdrop.querySelector("#fcCardWrap").onclick = () => {
+        flipped = !flipped;
+        sfx.click();
+        const inner = backdrop.querySelector(".fc-inner");
+        if (inner) inner.classList.toggle("is-flipped", flipped);
+      };
+      backdrop.querySelector("#fcSpeak").onclick = (e) => {
+        e.stopPropagation();
+        tts.speak(flipped ? cur.back : cur.front, flipped ? "tr-TR" : cur.lang, 0.94);
+      };
+      backdrop.querySelector("#fcAgain").onclick = () => {
+        const item = queue.shift();
+        queue.push(item);
+        flipped = false;
+        sfx.click();
+        render();
+      };
+      backdrop.querySelector("#fcGotIt").onclick = () => {
+        queue.shift();
+        mastered += 1;
+        flipped = false;
+        sfx.correct();
+        render();
+      };
+    }
+    render();
+    backdrop.onclick = (e) => { if (e.target === backdrop) { tts.stop(); backdrop.remove(); } };
+  }
+
+  function openBlitzModal(unitData) {
+    const pool = extractBlitzQuestions(unitData);
+    if (pool.length < 3) {
+      showMascotCheer("Hız Turu için bu ünitede yeterli çoktan seçmeli soru bulunamadı.");
+      return;
+    }
+    const existing = document.getElementById("jjjBlitzModal");
+    if (existing) existing.remove();
+    let timeLeft = 60;
+    let qIdx = 0;
+    let score = 0;
+    let streak = 0;
+    let correctCnt = 0;
+    let timer = null;
+
+    const backdrop = document.createElement("div");
+    backdrop.id = "jjjBlitzModal";
+    backdrop.className = "modal-backdrop open";
+    backdrop.style.zIndex = "9998";
+    document.body.appendChild(backdrop);
+
+    function endBlitz() {
+      clearInterval(timer);
+      const xpWon = Math.min(80, correctCnt * 8);
+      const coinsWon = Math.min(50, correctCnt * 5);
+      if (xpWon > 0) addRewards(xpWon, coinsWon);
+      sfx.fanfare();
+      fireConfetti(60);
+      backdrop.innerHTML = `
+        <div class="modal-box" style="max-width:500px;text-align:center;">
+          <div style="font-size:3.2rem;margin-bottom:6px;">⚡</div>
+          <h3 style="margin:0 0 6px;">60 Saniye Hız Turu Bitti!</h3>
+          <p style="margin:0 0 14px;color:var(--text-muted);">Skor: <strong>${score} Puan</strong> • Doğru: <strong>${correctCnt}</strong> • Ödül: <strong>+${xpWon} XP &amp; +${coinsWon} 🪙</strong></p>
+          <div style="display:flex;gap:10px;justify-content:center;">
+            <button type="button" class="btn btn-primary" id="bzReplay">⚡ Tekrar Oyna</button>
+            <button type="button" class="btn btn-outline" id="bzClose">Kapat</button>
+          </div>
+        </div>
+      `;
+      backdrop.querySelector("#bzReplay").onclick = () => { backdrop.remove(); openBlitzModal(unitData); };
+      backdrop.querySelector("#bzClose").onclick = () => backdrop.remove();
+    }
+
+    function renderQ() {
+      const q = pool[qIdx % pool.length];
+      const mult = streak >= 5 ? 3 : (streak >= 3 ? 2 : 1);
+      backdrop.innerHTML = `
+        <div class="modal-box" style="max-width:560px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;">
+            <span class="tag amber" id="bzTimer">⏱️ ${timeLeft} sn</span>
+            <span class="tag purple">🔥 Seri: ${streak} (x${mult})</span>
+            <span class="tag green">🏆 ${score} P</span>
+            <button type="button" class="btn btn-outline btn-sm" id="bzQuit">✕</button>
+          </div>
+          <div class="progress-wrap" style="height:8px;margin:4px 0 14px;"><div class="progress-bar" id="bzBar" style="width:${Math.round((timeLeft / 60) * 100)}%"></div></div>
+          <p style="font-weight:800;font-size:1.05rem;margin:0 0 12px;">${formatMathHtml(q.prompt || "")}</p>
+          <div style="display:grid;gap:8px;" id="bzOpts">
+            ${q.options.map((opt, i) => `<button type="button" class="option-btn" data-bzi="${i}"><span class="tag">${String.fromCharCode(65 + i)}</span> <span>${formatMathHtml(opt)}</span></button>`).join("")}
+          </div>
+        </div>
+      `;
+      backdrop.querySelector("#bzQuit").onclick = () => { clearInterval(timer); backdrop.remove(); };
+      backdrop.querySelectorAll("[data-bzi]").forEach(btn => {
+        btn.onclick = () => {
+          const pick = Number(btn.dataset.bzi);
+          if (pick === q.answerIndex) {
+            streak += 1;
+            correctCnt += 1;
+            const m = streak >= 5 ? 3 : (streak >= 3 ? 2 : 1);
+            score += 10 * m;
+            btn.classList.add("correct");
+            sfx.correct();
+          } else {
+            streak = 0;
+            btn.classList.add("wrong");
+            sfx.wrong();
+          }
+          qIdx += 1;
+          setTimeout(() => {
+            if (qIdx >= pool.length * 2 || timeLeft <= 0) endBlitz();
+            else renderQ();
+          }, 240);
+        };
+      });
+    }
+
+    renderQ();
+    timer = setInterval(() => {
+      timeLeft -= 1;
+      const tEl = backdrop.querySelector("#bzTimer");
+      const bEl = backdrop.querySelector("#bzBar");
+      if (tEl) tEl.textContent = `⏱️ ${timeLeft} sn`;
+      if (bEl) bEl.style.width = `${Math.max(0, Math.round((timeLeft / 60) * 100))}%`;
+      if (timeLeft <= 0) endBlitz();
+    }, 1000);
+  }
+
+  function toggleScratchpadDrawer() {
+    const existing = document.getElementById("jjjScratchDrawer");
+    if (existing) { existing.remove(); return; }
+    const drawer = document.createElement("div");
+    drawer.id = "jjjScratchDrawer";
+    drawer.className = "scratchpad-drawer no-print";
+    drawer.innerHTML = `
+      <div class="scratchpad-head">
+        <strong>✏️ Çizim &amp; Çözüm Defteri</strong>
+        <div style="display:flex;gap:5px;align-items:center;flex-wrap:wrap;">
+          <button type="button" class="sp-color active" data-spc="#2563eb" style="background:#2563eb;" title="Mavi Kalem"></button>
+          <button type="button" class="sp-color" data-spc="#ef4444" style="background:#ef4444;" title="Kırmızı Kalem"></button>
+          <button type="button" class="sp-color" data-spc="#10b981" style="background:#10b981;" title="Yeşil Kalem"></button>
+          <button type="button" class="sp-color" data-spc="#f59e0b" style="background:#f59e0b;" title="Turuncu Kalem"></button>
+          <button type="button" class="btn btn-outline btn-sm" id="spGridBtn" style="padding:3px 8px;font-size:0.75rem;">📏 Kareli</button>
+          <button type="button" class="btn btn-outline btn-sm" id="spEraser" style="padding:3px 8px;font-size:0.75rem;">🧽 Silgi</button>
+          <button type="button" class="btn btn-outline btn-sm" id="spClear" style="padding:3px 8px;font-size:0.75rem;">🗑️</button>
+          <button type="button" class="btn btn-outline btn-sm" id="spClose" style="padding:3px 8px;font-size:0.75rem;">✕</button>
+        </div>
+      </div>
+      <div class="scratchpad-canvas-wrap is-grid" id="spWrap">
+        <canvas id="spCanvas" width="440" height="300"></canvas>
+      </div>
+    `;
+    document.body.appendChild(drawer);
+
+    const canvas = drawer.querySelector("#spCanvas");
+    const ctx = canvas.getContext("2d");
+    let color = "#2563eb";
+    let erasing = false;
+    let drawing = false;
+
+    const getPos = (e) => {
+      const r = canvas.getBoundingClientRect();
+      const scaleX = canvas.width / r.width;
+      const scaleY = canvas.height / r.height;
+      return { x: (e.clientX - r.left) * scaleX, y: (e.clientY - r.top) * scaleY };
+    };
+
+    canvas.addEventListener("pointerdown", (e) => {
+      drawing = true;
+      canvas.setPointerCapture(e.pointerId);
+      const p = getPos(e);
+      ctx.beginPath();
+      ctx.moveTo(p.x, p.y);
+    });
+    canvas.addEventListener("pointermove", (e) => {
+      if (!drawing) return;
+      const p = getPos(e);
+      ctx.globalCompositeOperation = erasing ? "destination-out" : "source-over";
+      ctx.strokeStyle = color;
+      ctx.lineWidth = erasing ? 18 : 3.2;
+      ctx.lineCap = "round";
+      ctx.lineJoin = "round";
+      ctx.lineTo(p.x, p.y);
+      ctx.stroke();
+    });
+    const stopDraw = () => { drawing = false; };
+    canvas.addEventListener("pointerup", stopDraw);
+    canvas.addEventListener("pointercancel", stopDraw);
+
+    drawer.querySelectorAll("[data-spc]").forEach(b => {
+      b.onclick = () => {
+        erasing = false;
+        color = b.dataset.spc;
+        drawer.querySelectorAll("[data-spc]").forEach(x => x.classList.toggle("active", x === b));
+        drawer.querySelector("#spEraser").classList.remove("btn-primary");
+        sfx.click();
+      };
+    });
+    drawer.querySelector("#spEraser").onclick = (e) => {
+      erasing = !erasing;
+      e.currentTarget.classList.toggle("btn-primary", erasing);
+      sfx.click();
+    };
+    drawer.querySelector("#spGridBtn").onclick = () => {
+      drawer.querySelector("#spWrap").classList.toggle("is-grid");
+      sfx.click();
+    };
+    drawer.querySelector("#spClear").onclick = () => {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      sfx.click();
+    };
+    drawer.querySelector("#spClose").onclick = () => drawer.remove();
+  }
+
+  let focusTimerId = null;
+  function toggleFocusSprint() {
+    const existing = document.getElementById("jjjFocusPill");
+    if (existing) {
+      clearInterval(focusTimerId);
+      focusTimerId = null;
+      document.body.classList.remove("zen-focus");
+      existing.remove();
+      sfx.click();
+      return;
+    }
+    let sec = 15 * 60;
+    document.body.classList.add("zen-focus");
+    const pill = document.createElement("div");
+    pill.id = "jjjFocusPill";
+    pill.className = "focus-sprint-pill no-print";
+    const fmt = (s) => `${String(Math.floor(s / 60)).padStart(2, "0")}:${String(s % 60).padStart(2, "0")}`;
+    pill.innerHTML = `<span>🎯 Odak: <strong id="fpClock">${fmt(sec)}</strong></span><button type="button" id="fpExit" title="Odak modunu kapat">✕</button>`;
+    document.body.appendChild(pill);
+    pill.querySelector("#fpExit").onclick = () => toggleFocusSprint();
+    focusTimerId = setInterval(() => {
+      sec -= 1;
+      const cl = document.getElementById("fpClock");
+      if (cl) cl.textContent = fmt(Math.max(0, sec));
+      if (sec <= 0) {
+        clearInterval(focusTimerId);
+        focusTimerId = null;
+        document.body.classList.remove("zen-focus");
+        pill.remove();
+        addRewards(40, 25);
+        sfx.fanfare();
+        fireConfetti(60);
+        showMascotCheer("🎯 15 Dakikalık Odak Turu Tamamlandı! +40 XP ve +25 🪙 kazandın!");
+      }
+    }, 1000);
+  }
+
+  function mountLearningToolkit(mountEl, unitData) {
+    if (!mountEl || !unitData) return;
+    mountEl.innerHTML = `
+      <div class="learning-toolkit-bar no-print">
+        <span class="lt-label">🧰 Akıllı Araçlar:</span>
+        <button type="button" class="lt-btn" id="ltFlashBtn" title="Ünite kavramlarını 3 boyutlu çevrilen kartlarla tekrar et">🃏 3D Bilgi Kartları</button>
+        <button type="button" class="lt-btn" id="ltBlitzBtn" title="60 saniyelik hızlı mini yarışmayla ekstra puan kazan">⚡ 60sn Hız Turu</button>
+        <button type="button" class="lt-btn" id="ltDrawBtn" title="Kareli çizim ve çözüm defterini aç">✏️ Çizim &amp; Çözüm Tahtası</button>
+        <button type="button" class="lt-btn" id="ltFocusBtn" title="Dikkat dağıtıcıları gizle ve 15 dk odak sayacını başlat">⏱️ Odak Modu</button>
+      </div>
+    `;
+    mountEl.querySelector("#ltFlashBtn").onclick = () => { sfx.click(); openFlashcardsModal(unitData); };
+    mountEl.querySelector("#ltBlitzBtn").onclick = () => { sfx.click(); openBlitzModal(unitData); };
+    mountEl.querySelector("#ltDrawBtn").onclick = () => { sfx.click(); toggleScratchpadDrawer(); };
+    mountEl.querySelector("#ltFocusBtn").onclick = () => { sfx.click(); toggleFocusSprint(); };
+  }
+
   function injectFooter() {
     const el = document.getElementById("siteFooter");
     if (el && window.PLATFORM_CONFIG) {
@@ -3060,6 +3548,11 @@ window.AssemEngine = (function () {
     trackPageActivity,
     renderVerticalMathPad,
     renderInteractiveFractionPad,
+    mountLearningToolkit,
+    getLevelInfo,
+    getDailyGoalState,
+    getUiStyle,
+    toggleUiStyle,
     sanitizePublicNickname,
     updateDailyStreak,
     getWeeklyQuestState,

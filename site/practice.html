@@ -5,7 +5,7 @@
   <meta name="referrer" content="no-referrer" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>2. Bölüm: Alıştırmalar ve Etkinlikler — JJJ</title>
-  <link rel="stylesheet" href="css/theme.css?v=20261219k" />
+  <link rel="stylesheet" href="css/theme.css?v=20261219m" />
 </head>
 <body>
   <header class="topbar">
@@ -25,6 +25,7 @@
     <div id="slideMeta" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;"></div>
     <div class="progress-wrap"><div class="progress-bar" id="progBar" style="width:0%"></div></div>
     <div id="quickChallengeBarMount"></div>
+    <div id="learningToolkitMount"></div>
     <div id="resumeMount"></div>
     <div id="slideDotsMount" class="slide-dots" style="margin-bottom:14px;"></div>
     <div id="slideMount"></div>
@@ -36,9 +37,9 @@
 
   <footer class="site-footer" id="siteFooter"></footer>
 
-  <script src="js/config.js?v=20261219k"></script>
-  <script src="js/engine-core.js?v=20261219k"></script>
-  <script src="js/live-sims.js?v=20261219k"></script>
+  <script src="js/config.js?v=20261219m"></script>
+  <script src="js/engine-core.js?v=20261219m"></script>
+  <script src="js/live-sims.js?v=20261219m"></script>
   <script>
     (async function () {
       const sectionStartedAt = Date.now();
@@ -58,6 +59,7 @@
       if (qcBar) {
         qcBar.innerHTML = `<div class="quick-challenge-bar"><span>⚔️ <strong>Arkadaşınla veya sınıfınla bu bölümde yarışmak ister misin?</strong> <small style="color:var(--text-muted);">(+25% bonus altın 🪙)</small></span><a class="btn btn-purple btn-sm" href="${AssemEngine.getQuickChallengeUrl(unitKey, "PRACTICE")}">🚀 Bu Bölümde Meydan Oku</a></div>`;
       }
+      AssemEngine.mountLearningToolkit(document.getElementById("learningToolkitMount"), data);
       document.getElementById("pageTitle").textContent = `2. Bölüm: ${data.meta.title}`;
       let idx = 0;
       let streak = 0;
@@ -505,6 +507,21 @@
         }
       }
       renderSlide({ skipSaveResume: hasResumeBanner });
+      document.addEventListener("keydown", (ev) => {
+        if (ev.target && /INPUT|TEXTAREA|SELECT/.test(ev.target.tagName)) return;
+        if (document.querySelector(".modal-backdrop.open")) return;
+        if (ev.key === "ArrowRight") {
+          const nb = document.getElementById("btnNext");
+          if (nb && nb.style.display !== "none" && idx < data.slides.length - 1) nb.click();
+        } else if (ev.key === "ArrowLeft") {
+          const pb = document.getElementById("btnPrev");
+          if (pb && pb.style.display !== "none" && idx > 0) pb.click();
+        } else if (/^[1-4]$/.test(ev.key)) {
+          const opts = document.querySelectorAll("#activityMount .option-btn");
+          const pick = Number(ev.key) - 1;
+          if (opts[pick]) opts[pick].click();
+        }
+      });
     })();
   </script>
 </body>

@@ -5,7 +5,7 @@
   <meta name="referrer" content="no-referrer" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>JJJ — Etkileşimli Öğrenme ve Macera Platformu</title>
-  <link rel="stylesheet" href="css/theme.css?v=20261219k" />
+  <link rel="stylesheet" href="css/theme.css?v=20261219m" />
 </head>
 <body>
   <header class="topbar">
@@ -39,6 +39,9 @@
         <div id="heroAvatarPreview" style="text-align:center;background:rgba(255,255,255,0.12);padding:16px 22px;border-radius:18px;min-width:190px;"></div>
       </div>
     </section>
+
+    <!-- Personal Bento Progress, Daily Goal & Quick Resume Strip -->
+    <div class="dashboard-bento" id="dashboardBentoMount"></div>
 
     <!-- Step 1: Student Profile & Avatar Selection -->
     <section class="card">
@@ -86,7 +89,11 @@
     <section class="card">
       <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:12px;">
         <h2 style="margin:0;">3. Adım: Üniteni Seç ve 3 Aşamalı Maceraya Başla</h2>
-        <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;"><span class="week-badge" id="schoolWeekTag">📅 Eğitim Haftası</span><span class="tag purple" id="selectedFilterTag">4. Sınıf • Tüm Aktif Üniteler</span></div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+          <input type="search" id="unitSearchInput" class="unit-search-input" placeholder="🔎 Ünite veya konu ara..." aria-label="Ünite ara" />
+          <span class="week-badge" id="schoolWeekTag">📅 Eğitim Haftası</span>
+          <span class="tag purple" id="selectedFilterTag">4. Sınıf • Tüm Aktif Üniteler</span>
+        </div>
       </div>
       <div id="subjectSubmenu" style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px;"></div>
       <div id="unitsContainer"></div>
@@ -114,8 +121,8 @@
 
   <footer class="site-footer" id="siteFooter"></footer>
 
-  <script src="js/config.js?v=20261219k"></script>
-  <script src="js/engine-core.js?v=20261219k"></script>
+  <script src="js/config.js?v=20261219m"></script>
+  <script src="js/engine-core.js?v=20261219m"></script>
   <script>
     (async function () {
       const cfg = window.PLATFORM_CONFIG;
@@ -335,12 +342,18 @@
       function renderUnits() {
         const container = document.getElementById("unitsContainer");
         const tag = document.getElementById("selectedFilterTag");
+        const searchQ = ((document.getElementById("unitSearchInput") && document.getElementById("unitSearchInput").value) || "").trim().toLocaleLowerCase("tr-TR");
         tag.textContent = `${selectedGrade}. Sınıf • ${selectedSubject === "ALL" ? "Tüm Dersler" : selectedSubject}`;
 
-        const units = (manifest.units || []).filter(u =>
-          String(u.grade) === String(selectedGrade) &&
-          (selectedSubject === "ALL" || u.subjectId === selectedSubject)
-        );
+        const units = (manifest.units || []).filter(u => {
+          if (String(u.grade) !== String(selectedGrade)) return false;
+          if (selectedSubject !== "ALL" && u.subjectId !== selectedSubject) return false;
+          if (searchQ) {
+            const hay = `${u.title || ""} ${u.subtitle || ""} ${u.subjectName || ""} ${u.unitKey || ""}`.toLocaleLowerCase("tr-TR");
+            if (!hay.includes(searchQ)) return false;
+          }
+          return true;
+        });
 
         if (!units.length) {
           container.innerHTML = `
@@ -636,7 +649,71 @@
       document.getElementById("btnCloseShop").onclick = () => modal.classList.remove("open");
       modal.onclick = e => { if (e.target === modal) modal.classList.remove("open"); };
 
+      function renderDashboardBento() {
+        const mount = document.getElementById("dashboardBentoMount");
+        if (!mount) return;
+        const p = AssemEngine.loadProfile();
+        const lv = AssemEngine.getLevelInfo(p.xp || 0);
+        const dg = AssemEngine.getDailyGoalState();
+
+        let resumeTitle = "Haftanın Önerilen Ünitesi";
+        let resumeHref = "lesson.html?unit=G4-MAT-U1";
+        let resumeBtn = "🚀 Hemen Başla";
+        const allUnits = manifest.units || [];
+        const curWeekU = allUnits.find(u => AssemEngine.isCurrentWeekUnit(u));
+        if (curWeekU) {
+          resumeTitle = `${curWeekU.subjectName}: ${curWeekU.title}`;
+          resumeHref = `lesson.html?unit=${encodeURIComponent(curWeekU.unitKey)}`;
+        }
+        for (const u of allUnits) {
+          const rL = AssemEngine.loadResumeState(u.unitKey, "LESSON");
+          const rP = AssemEngine.loadResumeState(u.unitKey, "PRACTICE");
+          if (rP && rP.slideIdx > 0) {
+            resumeTitle = `${u.subjectName}: ${u.title} (Alıştırma ${rP.slideIdx + 1})`;
+            resumeHref = `practice.html?unit=${encodeURIComponent(u.unitKey)}`;
+            resumeBtn = "▶️ Kaldığın Yerden Devam Et";
+            break;
+          }
+          if (rL && rL.slideIdx > 0) {
+            resumeTitle = `${u.subjectName}: ${u.title} (Slayt ${rL.slideIdx + 1})`;
+            resumeHref = `lesson.html?unit=${encodeURIComponent(u.unitKey)}`;
+            resumeBtn = "▶️ Kaldığın Yerden Devam Et";
+            break;
+          }
+        }
+
+        mount.innerHTML = `
+          <div class="bento-tile">
+            <div style="display:flex;justify-content:space-between;align-items:center;">
+              <span style="font-weight:900;font-size:0.95rem;">🎖️ Seviye ${lv.level} • ${AssemEngine.escapeHtml(lv.rank)}</span>
+              <span class="tag purple">${lv.inLevelXp} / ${lv.step} XP</span>
+            </div>
+            <div class="level-meter-track"><div class="level-meter-fill" style="width:${lv.pct}%"></div></div>
+            <small style="color:var(--text-muted);font-weight:600;">Sonraki seviyeye <strong>${lv.step - lv.inLevelXp} XP</strong> kaldı (+25 🪙 ödül)</small>
+          </div>
+          <div class="bento-tile">
+            <div style="display:flex;justify-content:space-between;align-items:center;">
+              <span style="font-weight:900;font-size:0.95rem;">🎯 Günlük Öğrenme Hedefi</span>
+              <span class="tag ${dg.count >= dg.target ? "green" : "amber"}">${Math.min(dg.count, dg.target)} / ${dg.target} Görev</span>
+            </div>
+            <div class="level-meter-track"><div class="level-meter-fill" style="width:${dg.pct}%;background:linear-gradient(90deg,#10b981,#06b6d4);"></div></div>
+            <small style="color:var(--text-muted);font-weight:600;">${dg.count >= dg.target ? "✅ Bugünkü hedefin tamamlandı! Harikasın!" : "Günde 5 etkinlik çöz, +40 🪙 ekstra kazan!"}</small>
+          </div>
+          <div class="bento-tile">
+            <div style="font-weight:900;font-size:0.95rem;">⚡ Hızlı Öğrenme Başlatıcı</div>
+            <div style="font-size:0.84rem;color:var(--text-muted);font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;" title="${AssemEngine.escapeHtml(resumeTitle)}">${AssemEngine.escapeHtml(resumeTitle)}</div>
+            <a class="btn btn-primary btn-sm" href="${resumeHref}" style="text-decoration:none;">${resumeBtn}</a>
+          </div>
+        `;
+      }
+
+      const searchInp = document.getElementById("unitSearchInput");
+      if (searchInp) {
+        searchInp.addEventListener("input", () => renderUnits());
+      }
+
       AssemEngine.renderTopbarHUD();
+      renderDashboardBento();
       renderHeroAvatar();
       renderAvatars();
       renderGrades();
