@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>3. Bölüm: Değerlendirme Sınavı — JJJ</title>
-  <link rel="stylesheet" href="css/theme.css?v=20261219d" />
+  <link rel="stylesheet" href="css/theme.css?v=20261219e" />
 </head>
 <body>
   <header class="topbar">
@@ -36,8 +36,8 @@
 
   <footer class="site-footer" id="siteFooter"></footer>
 
-  <script src="js/config.js?v=20261219d"></script>
-  <script src="js/engine-core.js?v=20261219d"></script>
+  <script src="js/config.js?v=20261219e"></script>
+  <script src="js/engine-core.js?v=20261219e"></script>
   <script>
     (async function () {
       const quizStartedAt = Date.now();
@@ -498,15 +498,16 @@
               <a href="${certUrl}" download="Sertifika-${unitKey}-${vCode}.png" class="btn btn-success">📥 Sertifikayı İndir (WhatsApp PNG)</a>
               <a href="${AssemEngine.getQuickChallengeUrl(unitKey, "QUIZ")}" class="btn btn-purple">⚔️ Bu Sınavı Arkadaşla Yarış</a>
               <a href="honor-board.html?unit=${encodeURIComponent(unitKey)}&section=QUIZ&grade=${encodeURIComponent(data.meta.grade)}" class="btn btn-primary">🏆 Onur Panosunu Gör</a>
-              <button type="button" class="btn btn-accent" id="btnShareQuiz">📤 Sonuç Kartını Paylaş (Veli Onaylı)</button>
+              <button type="button" class="btn btn-accent" id="btnShareQuiz">📤 Veliye Gönder &amp; Paylaş (+40 🪙 Bonus)</button>
               <a href="parent-portal.html" class="btn btn-primary">👨‍👩‍👧 Veli Portalında Görüntüle</a>
               <a href="index.html" class="btn btn-outline">🏠 Ana Sayfaya Dön</a>
             </div>
+            <div style="margin-top:12px;font-size:0.88rem;font-weight:700;color:var(--accent);">🎁 İpucu: Sınav sonucunu velinle paylaştığında +50 XP ve +40 Altın 🪙 ek bakiye kazanırsın!</div>
           </section>
         `;
 
         const sq = document.getElementById("btnShareQuiz");
-        if (sq) sq.onclick = () => AssemEngine.openShareModal({ unitTitle: data.meta.title, scoreText: `${scorePct} / 100`, badgeText: "SINAV TAMAMLANDI!" });
+        if (sq) sq.onclick = () => AssemEngine.openShareModal({ bonusKey: `${unitKey}_QUIZ`, unitTitle: data.meta.title, scoreText: `${scorePct} / 100`, badgeText: "SINAV TAMAMLANDI!" });
         document.getElementById("resultMount").scrollIntoView({ behavior: "smooth" });
       }
 

@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Meydan Okuma Arenası — JJJ</title>
-  <link rel="stylesheet" href="css/theme.css?v=20261219d" />
+  <link rel="stylesheet" href="css/theme.css?v=20261219e" />
 </head>
 <body>
   <header class="topbar">
@@ -103,9 +103,9 @@
 
   <footer class="site-footer" id="siteFooter"></footer>
 
-  <script src="js/config.js?v=20261219d"></script>
-  <script src="js/engine-core.js?v=20261219d"></script>
-  <script src="js/challenge-engine.js?v=20261219d"></script>
+  <script src="js/config.js?v=20261219e"></script>
+  <script src="js/engine-core.js?v=20261219e"></script>
+  <script src="js/challenge-engine.js?v=20261219e"></script>
   <script>
     (async function () {
       AssemEngine.renderTopbarHUD();
@@ -247,11 +247,12 @@
               </p>
               ${coopBanner}
               <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:14px;">
-                <button type="button" class="btn btn-accent" id="btnShareChallenge">📤 Sonucu ve Oda Davetini Paylaş (Veli Onaylı)</button>
+                <button type="button" class="btn btn-accent" id="btnShareChallenge">📤 Veliye Gönder &amp; Paylaş (+40 🪙 Bonus)</button>
                 <button type="button" class="btn btn-primary" id="btnCopyInvite">🔗 Davet Linkini Kopyala</button>
                 <a href="honor-board.html?unit=${encodeURIComponent(roomCfg.unitKey)}&section=${encodeURIComponent(roomCfg.section)}" class="btn btn-purple">🏆 Onur Panosu</a>
                 <a href="challenge.html" class="btn btn-outline">🔄 Yeni Oda Kur</a>
               </div>
+              <div style="margin-top:10px;font-size:0.86rem;font-weight:700;color:var(--accent);">🎁 İpucu: Sonucunu velinle paylaştığında +50 XP ve +40 Altın 🪙 ek bakiye kazanırsın!</div>
               <div class="feedback-banner" id="copyFb" style="margin-top:10px;"></div>
             </div>
           `;
@@ -265,6 +266,7 @@
 
           document.getElementById("btnShareChallenge").onclick = () => {
             AssemEngine.openShareModal({
+              bonusKey: `${roomCfg.unitKey}_${roomCfg.roomCode}`,
               nickname: nick,
               unitTitle: `${extracted.meta.title} (${roomCfg.roomCode})`,
               scoreText: `${score} PUAN`,

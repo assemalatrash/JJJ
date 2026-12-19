@@ -128,20 +128,37 @@ window.PLATFORM_CONFIG = {
     { id: "av_star", name: "Süper Şampiyon", emoji: "🌟", bg: "linear-gradient(135deg,#ec4899,#be185d)", desc: "Her görevde zirveyi hedefler." }
   ],
 
-  // Ödül Mağazası (Sanal Altın / Yıldız ile Alınan Fahri Ödüller — %100 Özgün)
+  // Ödül Mağazası (22 Özgün Hediye & Ödül — Nano Banana WebP + Özel Koleksiyon Çizimleri)
   SHOP_ITEMS: [
-    { id: "frame_gold", type: "frame", name: "Altın Zafer Çerçevesi", icon: "👑", price: 80, desc: "Avatarının etrafında parlayan altın halka.", style: "3px solid #f59e0b; box-shadow: 0 0 18px rgba(245,158,11,0.7);" },
-    { id: "frame_neon", type: "frame", name: "Kozmik Neon Çerçeve", icon: "🌌", price: 120, desc: "Uzay laboratuvarı ışıltılı çerçeve.", style: "3px solid #38bdf8; box-shadow: 0 0 20px rgba(56,189,248,0.8);" },
-    { id: "frame_emerald", type: "frame", name: "Zümrüt Kâşif Çerçevesi", icon: "💎", price: 150, desc: "Nadir zümrüt parıltılı çerçeve.", style: "3px solid #10b981; box-shadow: 0 0 20px rgba(16,185,129,0.8);" },
-    { id: "title_curious", type: "title", name: "Meraklı Kâşif Unvanı", icon: "🔎", price: 60, desc: "İsminin yanında 'Meraklı Kâşif' unvanı görünür.", titleText: "Meraklı Kâşif" },
-    { id: "title_genius", type: "title", name: "Sayılar ve Bilim Ustası", icon: "🏆", price: 140, desc: "İsminin yanında 'Bilim Ustası' unvanı görünür.", titleText: "Bilim Ustası" },
-    { id: "title_legend", type: "title", name: "Akademi Şampiyonu", icon: "⚡", price: 220, desc: "En yüksek onur unvanı!", titleText: "Akademi Şampiyonu" },
-    { id: "pet_comet", type: "companion", name: "Mini Kuyruklu Yıldız", icon: "☄️", price: 100, desc: "Derslerde sana eşlik eden şanslı yıldız.", badgeIcon: "☄️" },
-    { id: "pet_dragon", type: "companion", name: "Bilgi Ejderhası", icon: "🐉", price: 180, desc: "Zor sorularda cesaret veren dost.", badgeIcon: "🐉" },
-    { id: "theme_space", type: "theme", name: "Galaksi Gece Teması", icon: "🪐", price: 90, desc: "Özel karanlık uzay temasının kilidini açar.", themeKey: "space" }
-,
-    { id: "crown_diamond", name: "Elmas Taç (Efsanevi)", type: "title", price: 900, icon: "👑", titleText: "👑 Elmas Taç", value: "👑 Elmas Taç", tier: "legendary", desc: "Yalnızca azimli kahramanların ulaşabildiği en nadir unvan! Onur Panosu Efsanevi Kulübünde görünür." },
-    { id: "frame_dragon", name: "Efsanevi Ejderha Çerçevesi", type: "frame", price: 1200, icon: "🐉", style: "box-shadow: 0 0 0 4px #f59e0b, 0 0 22px #a855f7;", value: "box-shadow: 0 0 0 4px #f59e0b, 0 0 22px #a855f7;", tier: "legendary", desc: "Mağazanın en prestijli efsanevi çerçevesi! Çalışkanlığınla kazan ve Onur Panosunda parla." }
+    // Çerçeveler (Frames)
+    { id: "frame_gold", type: "frame", name: "Altın Zafer Çerçevesi", icon: "👑", image: "assets/img/gift_golden_crown.webp", price: 80, desc: "Avatarının etrafında parlayan kraliyet altın halkası.", style: "3px solid #f59e0b; box-shadow: 0 0 18px rgba(245,158,11,0.7);" },
+    { id: "frame_neon", type: "frame", name: "Kozmik Neon Çerçeve", icon: "🌌", image: "assets/img/g4_fen_space_scene.webp", price: 120, desc: "Uzay laboratuvarı ışıltılı neon çerçeve.", style: "3px solid #38bdf8; box-shadow: 0 0 20px rgba(56,189,248,0.8);" },
+    { id: "frame_emerald", type: "frame", name: "Zümrüt Kâşif Çerçevesi", icon: "💎", svgIcon: "emerald", price: 150, desc: "Nadir zümrüt parıltılı hazine çerçevesi.", style: "3px solid #10b981; box-shadow: 0 0 20px rgba(16,185,129,0.8);" },
+    { id: "frame_ruby", type: "frame", name: "Yakut Şampiyon Çerçevesi", icon: "❤️‍🔥", svgIcon: "ruby", price: 200, desc: "Cesur yarışmacılar için ateş kırmızısı çerçeve.", style: "3px solid #ef4444; box-shadow: 0 0 20px rgba(239,68,68,0.78);" },
+    { id: "frame_rainbow", type: "frame", name: "Gökkuşağı Sanat Çerçevesi", icon: "🌈", image: "assets/img/g4_tur_story_scene.webp", price: 240, desc: "Hayal gücü yüksek okurlara özel renkli çerçeve.", style: "3px solid #ec4899; box-shadow: 0 0 20px rgba(236,72,153,0.78);" },
+    { id: "frame_dragon", type: "frame", name: "Efsanevi Ejderha Çerçevesi", icon: "🐉", svgIcon: "dragon_crest", price: 1200, style: "box-shadow: 0 0 0 4px #f59e0b, 0 0 22px #a855f7;", value: "box-shadow: 0 0 0 4px #f59e0b, 0 0 22px #a855f7;", tier: "legendary", desc: "Mağazanın en prestijli efsanevi çerçevesi! Çalışkanlığınla kazan ve Onur Panosunda parla." },
+
+    // Yol Arkadaşları (Companions)
+    { id: "pet_fox", type: "companion", name: "Kâşif Tilki Dost", icon: "🦊", image: "assets/img/gift_fox_companion.webp", price: 95, desc: "Büyüteciyle ipuçlarını yakalayan sevimli tilki dostun!", badgeIcon: "🦊" },
+    { id: "pet_comet", type: "companion", name: "Mini Kuyruklu Yıldız", icon: "☄️", svgIcon: "comet", price: 100, desc: "Derslerde sana eşlik eden şanslı uzay yıldızı.", badgeIcon: "☄️" },
+    { id: "pet_owl", type: "companion", name: "Bilge Baykuş Dost", icon: "🦉", svgIcon: "owl", price: 130, desc: "Kitap yığınlarının üstünden sana rehberlik eder.", badgeIcon: "🦉" },
+    { id: "pet_robot", type: "companion", name: "Akıllı Yardımcı Robot", icon: "🤖", svgIcon: "robot", price: 160, desc: "Matematik ve fen görevlerinde seninle yarışır.", badgeIcon: "🤖" },
+    { id: "pet_dragon", type: "companion", name: "Bilgi Ejderhası", icon: "🐉", svgIcon: "dragon", price: 180, desc: "Zor sorularda cesaret veren kanatlı dost.", badgeIcon: "🐉" },
+    { id: "pet_dove", type: "companion", name: "Barış ve Nezaket Güvercini", icon: "🕊️", image: "assets/img/g4_din_kindness_nature_scene.webp", price: 110, desc: "Güzel ahlak ve paylaşma yolculuğunda yanındadır.", badgeIcon: "🕊️" },
+    { id: "pet_unicorn", type: "companion", name: "Gökkuşağı Pegasus", icon: "🦄", svgIcon: "pegasus", price: 280, desc: "İlham ve neşe saçan nadir efsanevi yol arkadaşı.", badgeIcon: "🦄" },
+
+    // Unvanlar (Titles)
+    { id: "title_curious", type: "title", name: "Meraklı Kâşif Unvanı", icon: "🔎", image: "assets/img/g4_sos_explorer_scene.webp", price: 60, desc: "İsminin yanında 'Meraklı Kâşif' unvanı görünür.", titleText: "Meraklı Kâşif" },
+    { id: "title_scientist", type: "title", name: "Genç Bilim İnsanı Unvanı", icon: "🔬", image: "assets/img/g4_fen_lab_scene.webp", price: 110, desc: "Laboratuvar deneylerinin yıldızı olduğunu gösterir.", titleText: "Genç Bilim İnsanı" },
+    { id: "title_genius", type: "title", name: "Sayılar ve Bilim Ustası", icon: "🏆", image: "assets/img/g4_mat_market_geometry_scene.webp", price: 140, desc: "İsminin yanında 'Bilim Ustası' unvanı görünür.", titleText: "Bilim Ustası" },
+    { id: "title_polyglot", type: "title", name: "Dünya Gezgini & Dil Ustası", icon: "🌍", image: "assets/img/g4_ing_u3_abilities.webp", price: 170, desc: "İngilizce ve Arapça ustaları için özel unvan.", titleText: "Dil Ustası" },
+    { id: "title_legend", type: "title", name: "Akademi Şampiyonu", icon: "⚡", svgIcon: "trophy", price: 220, desc: "En yüksek başarı onur unvanı!", titleText: "Akademi Şampiyonu" },
+    { id: "crown_diamond", type: "title", name: "Elmas Taç (Efsanevi)", icon: "👑", image: "assets/img/gift_golden_crown.webp", price: 900, titleText: "👑 Elmas Taç", value: "👑 Elmas Taç", tier: "legendary", desc: "Yalnızca azimli kahramanların ulaşabildiği en nadir unvan! Onur Panosu Efsanevi Kulübünde görünür." },
+
+    // Temalar & Özel Hediyeler (Themes)
+    { id: "theme_space", type: "theme", name: "Galaksi Gece Teması", icon: "🪐", image: "assets/img/g4_fen_space_scene.webp", price: 90, desc: "Özel karanlık uzay laboratuvarı temasının kilidini açar.", themeKey: "space" },
+    { id: "theme_nature", type: "title", name: "Doğa Kâşifi Madalyonu", icon: "🌿", image: "assets/img/g4_tur_nature_adventure_scene.webp", price: 75, desc: "Doğayı ve çevreyi koruyan kâşiflerin fahri unvanı.", titleText: "Doğa Koruyucusu" },
+    { id: "title_compass", type: "title", name: "Altın Pusula Rehberi", icon: "🧭", svgIcon: "compass", price: 150, desc: "Her yönde doğru yolu bulan rehber unvanı.", titleText: "Altın Pusula" }
   ],
 
   // Haftalık Görevler (Öğrencileri düzenli çalışmaya ve sosyal öğrenmeye teşvik eder)

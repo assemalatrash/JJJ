@@ -450,6 +450,21 @@ window.AssemEngine = (function () {
       }
     }
 
+    function detectSpeechLang(text, hintLang) {
+      const raw = String(text || "");
+      const hint = String(hintLang || "").trim();
+      const baseHint = hint.toLowerCase().split("-")[0];
+      // Arabic script detection takes priority for Arabic letters
+      if (/[\u0600-\u06FF]/.test(raw)) {
+        const arCount = (raw.match(/[\u0600-\u06FF]/g) || []).length;
+        const latCount = (raw.match(/[A-Za-zÇĞİÖŞÜçğıöşü]/g) || []).length;
+        if (baseHint === "ar" || arCount >= latCount) return "ar-SA";
+      }
+      if (baseHint === "tr" || /[ğüşöçıİĞÜŞÖÇ]/.test(raw)) return "tr-TR";
+      if (baseHint === "ar") return "ar-SA";
+      return hint || "en-US";
+    }
+
     function cleanTextForSpeech(raw, lang = "en-US") {
       let s = String(raw || "");
       // Strip HTML tags
@@ -460,10 +475,21 @@ window.AssemEngine = (function () {
       s = s.replace(/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}\u{FE0F}]/gu, " ");
       // Replace blanks ___ with a natural pause
       s = s.replace(/___+/g, " ... ");
-      // Math middle dot -> spoken word
+      // Math & punctuation smoothing per language
       const base = String(lang || "tr-TR").toLowerCase().split("-")[0];
-      if (base === "tr") s = s.replace(/\s·\s/g, " çarpı ");
-      else if (base === "en") s = s.replace(/\s·\s/g, " times ");
+      if (base === "tr") {
+        s = s.replace(/[•→↔]/g, ", ")
+             .replace(/\s·\s/g, " çarpı ")
+             .replace(/\s÷\s/g, " bölü ")
+             .replace(/\s=\s/g, " eşittir ")
+             .replace(/°/g, " derece ")
+             .replace(/%/g, " yüzde ");
+      } else if (base === "en") {
+        s = s.replace(/[•→↔]/g, ", ")
+             .replace(/\s·\s/g, " times ")
+             .replace(/\s÷\s/g, " divided by ")
+             .replace(/\s=\s/g, " equals ");
+      }
       s = s.replace(/\s+/g, " ").trim();
       return s;
     }
@@ -478,21 +504,22 @@ window.AssemEngine = (function () {
       let score = vlang === target ? 30 : 15;
 
       // Strongly prefer Neural / Online Natural / Google / Apple Enhanced voices
-      if (/natural|neural|online/i.test(name)) score += 60;
-      if (/google/i.test(name)) score += 45;
-      if (/enhanced|premium|siri/i.test(name)) score += 35;
+      if (/natural|neural|online/i.test(name)) score += 80;
+      if (/google/i.test(name)) score += 60;
+      if (/enhanced|premium|siri/i.test(name)) score += 45;
 
       // Language-specific top-tier voices
-      if (base === "tr" && /emel|ahmet|yelda|tolga|filiz|türkçe|turkish/i.test(name)) score += 25;
-      if (base === "ar" && /zariyah|hamed|salma|shakir|maged|laila|tarik|naayf|arabic|العربية/i.test(name)) score += 25;
-      if (base === "en" && /aria|jenny|guy|samantha|daniel|karen|moira|zira|us english|uk english/i.test(name)) score += 25;
+      if (base === "tr" && /emel|ahmet|yelda|filiz|türkçe|turkish/i.test(name)) score += 30;
+      if (base === "ar" && /zariyah|hamed|salma|shakir|maged|laila|tarik|naayf|arabic|العربية/i.test(name)) score += 30;
+      if (base === "en" && /aria|jenny|guy|samantha|daniel|karen|moira|zira|us english|uk english/i.test(name)) score += 30;
 
-      if (v.localService === false) score += 10; // Usually higher-quality cloud neural voices
+      if (v.localService === false) score += 15; // Usually higher-quality cloud neural voices
+      if (/espeak/i.test(name)) score -= 25;
       return score;
     }
 
     function pickVoice(lang) {
-      if (!cachedVoices.length) refreshVoices();
+      refreshVoices();
       if (!cachedVoices.length) return null;
       let best = null;
       let bestScore = -1;
@@ -504,6 +531,27 @@ window.AssemEngine = (function () {
         }
       }
       return best;
+    }
+
+    function ensureVoicesReady(cb) {
+      refreshVoices();
+      if (cachedVoices.length > 0 || !window.speechSynthesis) {
+        cb();
+        return;
+      }
+      let done = false;
+      const finish = () => {
+        if (done) return;
+        done = true;
+        refreshVoices();
+        cb();
+      };
+      const prev = window.speechSynthesis.onvoiceschanged;
+      window.speechSynthesis.onvoiceschanged = () => {
+        if (typeof prev === "function") prev();
+        finish();
+      };
+      setTimeout(finish, 420);
     }
 
     function chunkText(text, maxLen = 170) {
@@ -550,44 +598,87 @@ window.AssemEngine = (function () {
       }
     }
 
-    function playCloudChunks(chunks, lang, rate) {
+    function showTtsNotice(lang) {
+      const base = String(lang || "tr").split("-")[0].toLowerCase();
+      const langLabel = base === "ar" ? "Arapça" : (base === "tr" ? "Türkçe" : "İngilizce");
+      const existing = document.getElementById("jjjTtsNotice");
+      if (existing) existing.remove();
+      const div = document.createElement("div");
+      div.id = "jjjTtsNotice";
+      div.style.cssText = "position:fixed;bottom:16px;left:50%;transform:translateX(-50%);z-index:9999;background:#0f172a;color:#fff;padding:10px 16px;border-radius:12px;font-size:0.86rem;font-weight:700;box-shadow:0 10px 26px rgba(0,0,0,0.3);max-width:92vw;text-align:center;";
+      div.textContent = `🔊 ${langLabel} ses paketi bu cihazda bulunamadı; çevrimiçi ses için internet bağlantınızı kontrol edin.`;
+      document.body.appendChild(div);
+      setTimeout(() => { if (div.parentNode) div.remove(); }, 4200);
+    }
+
+    function playCloudChunks(chunks, lang, rate, endpointIdx = 0) {
       if (queueCancelled || !chunks.length) return;
       const tl = String(lang || "en-US").split("-")[0].toLowerCase();
-      const piece = chunks.shift();
-      const url = `https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=${encodeURIComponent(tl)}&q=${encodeURIComponent(piece)}`;
+      const piece = chunks[0];
+      const urls = [
+        `https://translate.googleapis.com/translate_tts?ie=UTF-8&client=gtx&tl=${encodeURIComponent(tl)}&q=${encodeURIComponent(piece)}`,
+        `https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=${encodeURIComponent(tl)}&q=${encodeURIComponent(piece)}`
+      ];
+      if (endpointIdx >= urls.length) {
+        // NEVER let an English default voice read Turkish or Arabic!
+        if (tl === "en") {
+          speakSpeechChunks(chunks, lang, rate, true);
+        } else {
+          showTtsNotice(lang);
+        }
+        return;
+      }
       try {
-        activeAudio = new Audio(url);
-        activeAudio.playbackRate = Math.max(0.6, Math.min(1.25, Number(rate) || 0.94));
-        activeAudio.onended = () => playCloudChunks(chunks, lang, rate);
-        activeAudio.onerror = () => {
-          // Last-resort fallback to browser speechSynthesis without voice pinning
-          speakSpeechChunks([piece, ...chunks], lang, rate, true);
+        const audio = new Audio();
+        audio.referrerPolicy = "no-referrer";
+        audio.src = urls[endpointIdx];
+        activeAudio = audio;
+        audio.playbackRate = Math.max(0.6, Math.min(1.25, Number(rate) || 0.94));
+        audio.onended = () => {
+          chunks.shift();
+          playCloudChunks(chunks, lang, rate, 0);
         };
-        activeAudio.play().catch(() => {
-          speakSpeechChunks([piece, ...chunks], lang, rate, true);
+        audio.onerror = () => {
+          playCloudChunks(chunks, lang, rate, endpointIdx + 1);
+        };
+        audio.play().catch(() => {
+          playCloudChunks(chunks, lang, rate, endpointIdx + 1);
         });
       } catch (e) {
-        speakSpeechChunks([piece, ...chunks], lang, rate, true);
+        playCloudChunks(chunks, lang, rate, endpointIdx + 1);
       }
     }
 
-    function speakSpeechChunks(chunks, lang, rate, forceNoVoiceCheck = false) {
+    function speakSpeechChunks(chunks, lang, rate, forceEnglishFallback = false) {
       if (queueCancelled || !chunks.length) return;
+      const resolvedLang = detectSpeechLang(chunks[0], lang);
+      const base = resolvedLang.split("-")[0].toLowerCase();
       try {
-        if (!window.speechSynthesis) return;
-        const v = pickVoice(lang);
-        if (!v && !forceNoVoiceCheck) {
-          // Device has no voice for this language (common for Arabic/Turkish) -> use Cloud TTS audio fallback!
-          playCloudChunks(chunks.slice(), lang, rate);
+        if (!window.speechSynthesis) {
+          playCloudChunks(chunks.slice(), resolvedLang, rate, 0);
+          return;
+        }
+        const v = pickVoice(resolvedLang);
+        // If no matching voice for this language (e.g. Arabic/Turkish on English OS), use Cloud TTS!
+        // Also if local Turkish voice is only legacy robotic offline voice and online, prefer Cloud/Natural if needed.
+        if (!v && !forceEnglishFallback) {
+          playCloudChunks(chunks.slice(), resolvedLang, rate, 0);
+          return;
+        }
+        if (!v && base !== "en") {
+          showTtsNotice(resolvedLang);
           return;
         }
         const piece = chunks.shift();
         const utt = new SpeechSynthesisUtterance(piece);
-        utt.lang = lang || "en-US";
+        utt.lang = (v && v.lang) ? v.lang : resolvedLang;
         utt.rate = Math.max(0.55, Math.min(1.25, Number(rate) || 0.94));
         utt.pitch = 1.02;
         if (v) utt.voice = v;
-        utt.onend = () => speakSpeechChunks(chunks, lang, rate, forceNoVoiceCheck);
+        utt.onend = () => speakSpeechChunks(chunks, resolvedLang, rate, forceEnglishFallback);
+        utt.onerror = () => {
+          if (!forceEnglishFallback) playCloudChunks([piece, ...chunks], resolvedLang, rate, 0);
+        };
         window.speechSynthesis.speak(utt);
       } catch (e) {}
     }
@@ -595,18 +686,21 @@ window.AssemEngine = (function () {
     function speak(text, lang = "en-US", rate = 0.94, audioSrc = "") {
       stop();
       queueCancelled = false;
-      const cleaned = cleanTextForSpeech(text, lang);
+      const resolvedLang = detectSpeechLang(text, lang);
+      const cleaned = cleanTextForSpeech(text, resolvedLang);
       if (audioSrc) {
         try {
           activeAudio = new Audio(audioSrc);
           activeAudio.playbackRate = Number(rate) || 0.94;
           activeAudio.play().catch(() => {
-            if (cleaned) speakSpeechChunks(chunkText(cleaned), lang, rate);
+            if (cleaned) ensureVoicesReady(() => speakSpeechChunks(chunkText(cleaned), resolvedLang, rate));
           });
           return;
         } catch (e) {}
       }
-      if (cleaned) speakSpeechChunks(chunkText(cleaned), lang, rate);
+      if (cleaned) {
+        ensureVoicesReady(() => speakSpeechChunks(chunkText(cleaned), resolvedLang, rate));
+      }
     }
 
     function normalizeCfg(ttsCfg) {
@@ -2151,6 +2245,20 @@ window.AssemEngine = (function () {
     return canvas.toDataURL("image/png");
   }
 
+  function claimParentShareBonus(bonusKey) {
+    const safeKey = "jjj_share_bonus_" + String(bonusKey || "general").replace(/[^A-Za-z0-9_-]/g, "_");
+    try {
+      if (localStorage.getItem(safeKey) === "1") {
+        return { awarded: false, xp: 0, coins: 0 };
+      }
+      localStorage.setItem(safeKey, "1");
+    } catch (e) {}
+    addRewards(50, 40);
+    sfx.fanfare();
+    fireConfetti(45);
+    return { awarded: true, xp: 50, coins: 40 };
+  }
+
   function openShareModal(opts = {}) {
     parentalGate(() => {
       const dataUrl = generateShareCardDataUrl(opts);
@@ -2158,6 +2266,11 @@ window.AssemEngine = (function () {
       const p = loadProfile();
       const nick = opts.nickname || p.name || "Süper Kâşif";
       const shareText = opts.shareText || `🚀 JJJ Platformunda "${opts.unitTitle || "Ünite"}" görevini ${opts.scoreText || "%100"} başarıyla tamamladım! (${nick}) Sen de dene: ${shareUrl}`;
+      const bonusKey = opts.bonusKey || opts.unitTitle || "general";
+      let alreadyClaimed = false;
+      try {
+        alreadyClaimed = localStorage.getItem("jjj_share_bonus_" + String(bonusKey).replace(/[^A-Za-z0-9_-]/g, "_")) === "1";
+      } catch (e) {}
 
       const backdrop = document.createElement("div");
       backdrop.className = "modal-backdrop open";
@@ -2165,23 +2278,45 @@ window.AssemEngine = (function () {
       backdrop.innerHTML = `
         <div class="modal-box" style="max-width:500px;text-align:center;">
           <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
-            <h3 style="margin:0;">📤 Sonuç Kartını Paylaş</h3>
+            <h3 style="margin:0;">📤 Veliye Gönder &amp; Başarı Kartı</h3>
             <button type="button" class="btn btn-outline btn-sm" id="shClose">✕</button>
           </div>
-          <p style="margin:0 0 10px;font-size:0.86rem;color:var(--text-muted);">🛡️ KVKK Güvenliği: Kartta yalnızca <strong>takma ad</strong> ve <strong>avatar</strong> yer alır.</p>
-          <img src="${dataUrl}" alt="Sonuç Kartı" style="width:100%;max-width:320px;border-radius:16px;border:2px solid var(--border);margin-bottom:14px;" />
+          <div id="shBonusBanner" style="margin:0 0 10px;padding:9px 12px;border-radius:12px;font-size:0.86rem;font-weight:800;background:${alreadyClaimed ? "rgba(16,185,129,0.12)" : "linear-gradient(135deg,rgba(245,158,11,0.16),rgba(37,99,235,0.12))"};border:1.5px solid ${alreadyClaimed ? "#10b981" : "#f59e0b"};color:var(--text);">
+            ${alreadyClaimed ? "✅ Bu görev için Veli Paylaşım Bonusun (+50 XP, +40 🪙) hesabına eklendi!" : "🎁 Sonucunu velinle paylaştığında +50 XP ve +40 Altın 🪙 ek ödül kazanırsın!"}
+          </div>
+          <p style="margin:0 0 10px;font-size:0.84rem;color:var(--text-muted);">🛡️ KVKK Güvenliği: Kartta yalnızca <strong>takma ad</strong> ve <strong>avatar</strong> yer alır.</p>
+          <img src="${dataUrl}" alt="Sonuç Kartı" style="width:100%;max-width:300px;border-radius:16px;border:2px solid var(--border);margin-bottom:14px;" />
           <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center;">
-            <a class="btn btn-success btn-sm" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(shareText)}">💬 WhatsApp</a>
-            <button type="button" class="btn btn-purple btn-sm" id="btnNativeShare">📸 Instagram / Paylaş</button>
-            <a class="btn btn-primary btn-sm" download="JJJ-Basari-Karti.png" href="${dataUrl}">⬇️ Kartı İndir (PNG)</a>
+            <a class="btn btn-success btn-sm" id="btnWaShare" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(shareText)}">💬 WhatsApp ile Veliye Gönder (+40 🪙)</a>
+            <button type="button" class="btn btn-purple btn-sm" id="btnNativeShare">📸 Paylaş (+40 🪙)</button>
+            <a class="btn btn-primary btn-sm" id="btnDlShare" download="JJJ-Basari-Karti.png" href="${dataUrl}">⬇️ Kartı İndir (PNG)</a>
           </div>
           <div class="feedback-banner" id="shNote" style="margin-top:10px;"></div>
         </div>
       `;
       document.body.appendChild(backdrop);
+
+      const triggerBonus = () => {
+        const res = claimParentShareBonus(bonusKey);
+        const note = backdrop.querySelector("#shNote");
+        const ban = backdrop.querySelector("#shBonusBanner");
+        if (res.awarded) {
+          if (ban) {
+            ban.style.background = "rgba(16,185,129,0.14)";
+            ban.style.borderColor = "#10b981";
+            ban.textContent = "🎉 Tebrikler! Velinle paylaştığın için +50 XP ve +40 Altın 🪙 kazandın!";
+          }
+          note.className = "feedback-banner show ok";
+          note.textContent = "🎁 Harika! +50 XP ve +40 Altın 🪙 bakiye ödülün hesabına eklendi!";
+        }
+      };
+
       backdrop.querySelector("#shClose").onclick = () => backdrop.remove();
       backdrop.onclick = (e) => { if (e.target === backdrop) backdrop.remove(); };
+      backdrop.querySelector("#btnWaShare").onclick = () => triggerBonus();
+      backdrop.querySelector("#btnDlShare").onclick = () => triggerBonus();
       backdrop.querySelector("#btnNativeShare").onclick = async () => {
+        triggerBonus();
         const note = backdrop.querySelector("#shNote");
         try {
           const blob = await (await fetch(dataUrl)).blob();
@@ -2196,11 +2331,11 @@ window.AssemEngine = (function () {
           }
         } catch (e) {}
         note.className = "feedback-banner show ok";
-        note.textContent = "Instagram Hikayeler için 'Kartı İndir (PNG)' butonuna tıklayıp görseli doğrudan paylaşabilirsiniz!";
+        note.textContent = "Instagram Hikayeler veya WhatsApp için 'Kartı İndir (PNG)' butonunu kullanabilirsin! (+50 XP & +40 🪙 eklendi)";
       };
     }, {
-      title: "👨‍👩‍👧 Veli Onayı ile Paylaş",
-      desc: "Sonuç kartını WhatsApp veya Instagram üzerinden paylaşmak için yetişkin doğrulamasını tamamlayın:"
+      title: "👨‍👩‍👧 Veli Onayı ile Paylaş (+40 🪙 Bonus)",
+      desc: "Sonuç kartını velinle veya öğretmeninle paylaşarak +50 XP ve +40 Altın 🪙 kazanmak için doğrulamayı tamamla:"
     });
   }
 
@@ -2463,6 +2598,7 @@ window.AssemEngine = (function () {
     isCurrentWeekUnit,
     parentalGate,
     generateShareCardDataUrl,
+    claimParentShareBonus,
     openShareModal,
     sanitizePublicNickname,
     updateDailyStreak,

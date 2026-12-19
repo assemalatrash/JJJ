@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>JJJ — Etkileşimli Öğrenme ve Macera Platformu</title>
-  <link rel="stylesheet" href="css/theme.css?v=20261219d" />
+  <link rel="stylesheet" href="css/theme.css?v=20261219e" />
 </head>
 <body>
   <header class="topbar">
@@ -99,15 +99,22 @@
         <h2 style="margin:0;">🛍️ Fahri Ödül Mağazası</h2>
         <button class="btn btn-outline btn-sm" id="btnCloseShop">✕ Kapat</button>
       </div>
-      <p style="margin:0 0 14px;color:var(--text-muted);">Derslerde ve sınavlarda kazandığın <strong>Ödül Altınları (🪙)</strong> ile özel çerçeveler, unvanlar, dijital yol arkadaşları ve uzay temasını aç!</p>
+      <p style="margin:0 0 12px;color:var(--text-muted);">Derslerde ve sınavlarda kazandığın <strong>Ödül Altınları (🪙)</strong> ile 22 özel hediye, çerçeve, unvan ve dijital yol arkadaşını aç! (İpucu: Sonucunu velinle paylaştığında +40 🪙 ekstra kazanırsın!)</p>
+      <div id="shopFilterTabs" style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px;">
+        <button type="button" class="btn btn-primary btn-sm" data-shop-cat="all">🎁 Tümü (22)</button>
+        <button type="button" class="btn btn-outline btn-sm" data-shop-cat="frame">🖼️ Çerçeveler</button>
+        <button type="button" class="btn btn-outline btn-sm" data-shop-cat="companion">🐾 Yol Arkadaşları</button>
+        <button type="button" class="btn btn-outline btn-sm" data-shop-cat="title">🏆 Unvanlar</button>
+        <button type="button" class="btn btn-outline btn-sm" data-shop-cat="theme">🪐 Temalar</button>
+      </div>
       <div class="grid-3" id="shopGrid"></div>
     </div>
   </div>
 
   <footer class="site-footer" id="siteFooter"></footer>
 
-  <script src="js/config.js?v=20261219d"></script>
-  <script src="js/engine-core.js?v=20261219d"></script>
+  <script src="js/config.js?v=20261219e"></script>
+  <script src="js/engine-core.js?v=20261219e"></script>
   <script>
     (async function () {
       const cfg = window.PLATFORM_CONFIG;
@@ -405,11 +412,55 @@
         }).join("");
       }
 
-      // Shop Logic
+      // Shop Logic (22 Collectible Gifts with Nano Banana WebP & Custom Vector Artwork)
+      let activeShopCat = "all";
+      function getGiftArtHtml(item) {
+        if (item.image) {
+          return `<div style="width:100%;height:112px;border-radius:12px;overflow:hidden;border:1.5px solid var(--border);background:var(--surface-2);"><img src="${item.image}" alt="${AssemEngine.escapeHtml(item.name)}" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy" /></div>`;
+        }
+        const palettes = {
+          emerald: ["#064e3b", "#10b981", "#6ee7b7", "💎"],
+          ruby: ["#7f1d1d", "#ef4444", "#fca5a5", "❤️‍🔥"],
+          dragon_crest: ["#581c87", "#a855f7", "#fde047", "🐉"],
+          comet: ["#1e3a8a", "#38bdf8", "#fde047", "☄️"],
+          owl: ["#4c1d95", "#8b5cf6", "#fcd34d", "🦉"],
+          robot: ["#0f172a", "#06b6d4", "#a5f3fc", "🤖"],
+          dragon: ["#065f46", "#10b981", "#fde047", "🐉"],
+          pegasus: ["#831843", "#ec4899", "#f9a8d4", "🦄"],
+          trophy: ["#78350f", "#f59e0b", "#fef08a", "🏆"],
+          compass: ["#1e293b", "#0284c7", "#fde047", "🧭"]
+        };
+        const [c1, c2, c3, em] = palettes[item.svgIcon] || ["#1e3a8a", "#3b82f6", "#bfdbfe", item.icon || "🎁"];
+        return `
+          <div style="width:100%;height:112px;border-radius:12px;overflow:hidden;border:1.5px solid var(--border);">
+            <svg viewBox="0 0 240 120" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+              <defs><linearGradient id="g_${item.id}" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="${c1}"/><stop offset="100%" stop-color="${c2}"/></linearGradient></defs>
+              <rect width="240" height="120" fill="url(#g_${item.id})"/>
+              <circle cx="40" cy="24" r="18" fill="${c3}" opacity="0.22"/><circle cx="205" cy="94" r="26" fill="${c3}" opacity="0.18"/>
+              <circle cx="120" cy="60" r="38" fill="#ffffff" opacity="0.18" stroke="${c3}" stroke-width="2.5"/>
+              <text x="120" y="74" text-anchor="middle" font-size="44">${em}</text>
+              <text x="36" y="92" font-size="14">✨</text><text x="192" y="34" font-size="14">⭐</text>
+            </svg>
+          </div>
+        `;
+      }
+
+      document.querySelectorAll("[data-shop-cat]").forEach(btn => {
+        btn.onclick = () => {
+          activeShopCat = btn.dataset.shopCat || "all";
+          document.querySelectorAll("[data-shop-cat]").forEach(b => {
+            b.className = b === btn ? "btn btn-primary btn-sm" : "btn btn-outline btn-sm";
+          });
+          renderShop();
+          AssemEngine.sfx.click();
+        };
+      });
+
       function renderShop() {
         profile = AssemEngine.loadProfile();
         const grid = document.getElementById("shopGrid");
-        grid.innerHTML = cfg.SHOP_ITEMS.map(item => {
+        const visibleItems = cfg.SHOP_ITEMS.filter(it => activeShopCat === "all" || it.type === activeShopCat);
+        grid.innerHTML = visibleItems.map(item => {
           const owned = (profile.ownedItems || []).includes(item.id);
           const equipped =
             (item.type === "frame" && profile.equipped.frame === item.id) ||
@@ -426,11 +477,11 @@
             btnHtml = `<button class="btn btn-accent btn-sm" style="width:100%;" data-buy="${item.id}" ${canBuy ? "" : "disabled"}>🪙 ${item.price} Altına Al</button>`;
           }
           return `
-            <div class="card" style="margin:0;padding:14px;display:flex;flex-direction:column;justify-content:space-between;gap:10px;">
+            <div class="card" style="margin:0;padding:12px;display:flex;flex-direction:column;justify-content:space-between;gap:10px;">
               <div>
-                <div style="font-size:2rem;margin-bottom:6px;">${item.icon}</div>
-                <div style="font-weight:800;">${item.name} ${item.tier === "legendary" ? `<span class="legendary-badge">👑 EFSANEVİ</span>` : ""}</div>
-                <div style="font-size:0.83rem;color:var(--text-muted);margin-top:4px;">${item.desc}</div>
+                ${getGiftArtHtml(item)}
+                <div style="font-weight:800;margin-top:8px;">${item.icon} ${item.name} ${item.tier === "legendary" ? `<span class="legendary-badge">👑 EFSANEVİ</span>` : ""}</div>
+                <div style="font-size:0.82rem;color:var(--text-muted);margin-top:4px;">${item.desc}</div>
               </div>
               ${btnHtml}
             </div>

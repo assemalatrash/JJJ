@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>2. Bölüm: Alıştırmalar ve Etkinlikler — JJJ</title>
-  <link rel="stylesheet" href="css/theme.css?v=20261219d" />
+  <link rel="stylesheet" href="css/theme.css?v=20261219e" />
 </head>
 <body>
   <header class="topbar">
@@ -35,9 +35,9 @@
 
   <footer class="site-footer" id="siteFooter"></footer>
 
-  <script src="js/config.js?v=20261219d"></script>
-  <script src="js/engine-core.js?v=20261219d"></script>
-  <script src="js/live-sims.js?v=20261219d"></script>
+  <script src="js/config.js?v=20261219e"></script>
+  <script src="js/engine-core.js?v=20261219e"></script>
+  <script src="js/live-sims.js?v=20261219e"></script>
   <script>
     (async function () {
       const sectionStartedAt = Date.now();
@@ -451,15 +451,16 @@
                 <a href="quiz.html?unit=${encodeURIComponent(unitKey)}" class="btn btn-purple">📝 3. Bölüme Geç: Değerlendirme Sınavı</a>
                 <a href="${AssemEngine.getQuickChallengeUrl(unitKey, "PRACTICE")}" class="btn btn-purple">⚔️ Bu Bölümü Arkadaşla Yarış</a>
                 <a href="honor-board.html?unit=${encodeURIComponent(unitKey)}&section=PRACTICE&grade=${encodeURIComponent(data.meta.grade)}" class="btn btn-primary">🏆 Onur Panosunu Gör</a>
-                <button type="button" class="btn btn-accent" id="btnShareResult">📤 Sonucu Paylaş (Veli Onaylı)</button>
+                <button type="button" class="btn btn-accent" id="btnShareResult">📤 Veliye Gönder &amp; Paylaş (+40 🪙 Bonus)</button>
                 <a href="index.html" class="btn btn-outline">🏠 Ana Sayfaya Dön</a>
               </div>
+              <div style="margin-top:12px;font-size:0.88rem;font-weight:700;color:var(--accent);">🎁 İpucu: Başarı kartını velinle paylaştığında +50 XP ve +40 Altın 🪙 ek bakiye kazanırsın!</div>
             </div>
           `;
           document.getElementById("btnPrev").style.display = "none";
           document.getElementById("btnNext").style.display = "none";
           const shBtn = document.getElementById("btnShareResult");
-          if (shBtn) shBtn.onclick = () => AssemEngine.openShareModal({ unitTitle: data.meta.title, scoreText: `%${pct}`, badgeText: "ALIŞTIRMALAR BİTTİ!" });
+          if (shBtn) shBtn.onclick = () => AssemEngine.openShareModal({ bonusKey: `${unitKey}_PRACTICE`, unitTitle: data.meta.title, scoreText: `%${pct}`, badgeText: "ALIŞTIRMALAR BİTTİ!" });
         }
       };
 
