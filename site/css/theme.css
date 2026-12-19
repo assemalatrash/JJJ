@@ -1433,5 +1433,114 @@ bdi.ar-rtl,
   .jjj-feedback-fab { padding: 11px 13px; }
 }
 
+/* ==========================================================================
+   Alt Alta (Dikey) İşlem Çalışma Tahtası — Elde / Onluk Bozma Kutuları
+   ========================================================================== */
+.vmath-wrap {
+  margin: 12px 0;
+  padding: 14px 16px;
+  border-radius: 16px;
+  background: var(--surface-2);
+  border: 2px dashed #93c5fd;
+  overflow-x: auto;
+}
+body.theme-dark .vmath-wrap,
+body.theme-space .vmath-wrap {
+  border-color: #38bdf8;
+}
+.vmath-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+  font-size: 0.86rem;
+  font-weight: 800;
+  color: var(--primary);
+}
+.vmath-board {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 10px 14px;
+  border-radius: 14px;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+.vmath-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.vmath-op-col {
+  width: 28px;
+  text-align: center;
+  font-weight: 900;
+  font-size: 1.25rem;
+  color: var(--accent);
+}
+.vmath-cell {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  font-size: 1.25rem;
+  font-weight: 900;
+  color: var(--text);
+  border-radius: 8px;
+}
+.vmath-pv-cell {
+  width: 38px;
+  text-align: center;
+  font-size: 0.7rem;
+  font-weight: 800;
+  color: var(--text-muted);
+  font-family: inherit;
+}
+.vmath-carry-inp {
+  width: 38px;
+  height: 28px;
+  text-align: center;
+  font-size: 0.86rem;
+  font-weight: 800;
+  border-radius: 8px;
+  border: 1.5px dashed #f59e0b;
+  background: rgba(245, 158, 11, 0.1);
+  color: var(--text);
+  outline: none;
+}
+.vmath-carry-inp:focus {
+  border-style: solid;
+  box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.22);
+}
+.vmath-digit-inp {
+  width: 38px;
+  height: 40px;
+  text-align: center;
+  font-size: 1.2rem;
+  font-weight: 900;
+  border-radius: 10px;
+  border: 2px solid #93c5fd;
+  background: var(--surface-2);
+  color: var(--text);
+  outline: none;
+}
+.vmath-digit-inp:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+}
+.vmath-digit-inp.partial {
+  height: 34px;
+  font-size: 1.05rem;
+  border-color: #cbd5e1;
+}
+.vmath-line {
+  height: 3px;
+  background: var(--text);
+  border-radius: 2px;
+  margin: 2px 0;
+}
+
 
 

@@ -5,7 +5,7 @@
   <meta name="referrer" content="no-referrer" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>3. Bölüm: Değerlendirme Sınavı — JJJ</title>
-  <link rel="stylesheet" href="css/theme.css?v=20261219h" />
+  <link rel="stylesheet" href="css/theme.css?v=20261219i" />
 </head>
 <body>
   <header class="topbar">
@@ -37,8 +37,8 @@
 
   <footer class="site-footer" id="siteFooter"></footer>
 
-  <script src="js/config.js?v=20261219h"></script>
-  <script src="js/engine-core.js?v=20261219h"></script>
+  <script src="js/config.js?v=20261219i"></script>
+  <script src="js/engine-core.js?v=20261219i"></script>
   <script>
     (async function () {
       const quizStartedAt = Date.now();
@@ -130,6 +130,17 @@
       }).join("");
       AssemEngine.tts.bindAudioBars(bodyEl);
       bindInteractiveQuizWidgets(bodyEl);
+      if (data.meta && data.meta.subjectId === "MAT") {
+        allQuestions.forEach(q => {
+          if (q.type === "numeric") {
+            AssemEngine.renderVerticalMathPad(
+              bodyEl.querySelector(`[data-qvmath="${q._qid}"]`),
+              q.prompt || "",
+              bodyEl.querySelector(`#inp_${q._qid}`)
+            );
+          }
+        });
+      }
 
       function renderQuestionCard(q, qid, num) {
         let inputHtml = "";
@@ -150,6 +161,7 @@
           }).join("");
         } else if (q.type === "numeric") {
           inputHtml = `
+            <div data-qvmath="${qid}"></div>
             <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;">
               <input type="text" class="num-input" id="inp_${qid}" placeholder="Sayısal cevabını yaz..." />
               ${q.unit ? `<span class="tag">${AssemEngine.escapeHtml(q.unit)}</span>` : ""}

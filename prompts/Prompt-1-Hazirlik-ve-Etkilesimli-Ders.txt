@@ -14,7 +14,7 @@ ZORUNLU İKİ AŞAMALI YAPI (HİÇBİR AŞAMA KISALTILAMAZ):
    - Ünite sonu özet bilgi kartı için `cheatSheetHtml` alanını eksiksiz doldur.
 
 DİL VE PEDAGOJİ KURALLARI:
-- Genel derslerde (Matematik, Fen Bilimleri vb.) dil tamamen akıcı, öğrenci dostu Türkçe olmalıdır; çarpma işareti olarak `·` (orta nokta) kullan.
+- Genel derslerde (Matematik, Fen Bilimleri vb.) dil tamamen akıcı, öğrenci dostu Türkçe olmalıdır; çarpma işareti olarak `·` (orta nokta) kullan. 4. sınıf ve alt sınıflarda tüm çıkarma işlemlerinde DAİMA büyük sayıdan küçük sayı çıkarılır (negatif sonuç üretilmez); toplama, çıkarma ve çarpma sorularında öğrencinin alt alta elde/bozma kutularıyla çözebilmesi için `numeric` türünde açık ifade (`A + B`, `A − B`, `A · B`) verilir.
 - İngilizce (veya Arapça) derslerinde hedef içerik, diyaloglar ve seslendirmeler hedef dilde; yönergeler, ipuçları ve açıklamalar öğrenci dostu Türkçe (veya iki dilli kısa yönerge) olmalıdır.
 - 4. Sınıf İngilizce (A1.3) için bütünsel (holistic) yaklaşım zorunludur:
   * AÇIK DİLBİLGİSİ KURALI VEYA TERİMİ (örn. Present Simple, auxiliary verb vb.) KESİNLİKLE KULLANILMAZ; yapılar yalnızca bağlam içi kalıplarla (Language Chunks) öğretilir.

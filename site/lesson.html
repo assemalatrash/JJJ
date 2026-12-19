@@ -5,7 +5,7 @@
   <meta name="referrer" content="no-referrer" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>1. Bölüm: Hazırlık ve Ders — JJJ</title>
-  <link rel="stylesheet" href="css/theme.css?v=20261219h" />
+  <link rel="stylesheet" href="css/theme.css?v=20261219i" />
 </head>
 <body>
   <header class="topbar">
@@ -47,9 +47,9 @@
 
   <footer class="site-footer" id="siteFooter"></footer>
 
-  <script src="js/config.js?v=20261219h"></script>
-  <script src="js/engine-core.js?v=20261219h"></script>
-  <script src="js/live-sims.js?v=20261219h"></script>
+  <script src="js/config.js?v=20261219i"></script>
+  <script src="js/engine-core.js?v=20261219i"></script>
+  <script src="js/live-sims.js?v=20261219i"></script>
   <script>
     (async function () {
       const sectionStartedAt = Date.now();
@@ -238,6 +238,7 @@
                 <span class="tag green">+25 XP • +15 🪙</span>
               </div>
               <p style="margin:0 0 10px;font-weight:700;">${AssemEngine.formatMathHtml(act.prompt)}</p>
+              <div id="vmathMount"></div>
               <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
                 <input type="text" class="num-input" id="numAns" placeholder="Cevabını yaz..." />
                 ${act.unit ? `<span class="tag">${act.unit}</span>` : ""}
@@ -246,6 +247,9 @@
               <div class="feedback-banner" id="fbBox"></div>
             </div>
           `;
+          if (data.meta && data.meta.subjectId === "MAT") {
+            AssemEngine.renderVerticalMathPad(el.querySelector("#vmathMount"), act.prompt, el.querySelector("#numAns"));
+          }
           const fb = el.querySelector("#fbBox");
           el.querySelector("#btnCheckNum").onclick = () => {
             const rawVal = el.querySelector("#numAns").value;

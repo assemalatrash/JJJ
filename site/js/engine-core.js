@@ -2676,6 +2676,125 @@ window.AssemEngine = (function () {
     };
   }
 
+  // 15. Alt Alta (Dikey) İşlem Çalışma Tahtası (Toplama, Çıkarma, Çarpma + Elde/Bozma Kutuları)
+  function parseVerticalArithmetic(promptText) {
+    const s = String(promptText || "").replace(/<[^>]+>/g, " ");
+    // Kesir ifadelerini (örn. 3/8) atla, tam sayı işlemlerini yakala
+    const m = s.match(/(\d+(?:\s\d{3})*)\s*([+−\-×·])\s*(\d+(?:\s\d{3})*)/);
+    if (!m) return null;
+    const rawOp = m[2];
+    let a = parseInt(m[1].replace(/\s+/g, ""), 10);
+    let b = parseInt(m[3].replace(/\s+/g, ""), 10);
+    if (isNaN(a) || isNaN(b)) return null;
+    const op = rawOp === "+" ? "+" : ((rawOp === "−" || rawOp === "-") ? "−" : "×");
+    // 4. sınıf ve alt sınıflar için çıkarma işleminde büyük sayı daima üstte
+    if (op === "−" && a < b) {
+      const tmp = a; a = b; b = tmp;
+    }
+    return { a, b, op };
+  }
+
+  function renderVerticalMathPad(mountEl, promptText, targetInputEl) {
+    if (!mountEl) return;
+    const parsed = parseVerticalArithmetic(promptText);
+    if (!parsed) return;
+    const { a, b, op } = parsed;
+    const aStr = String(a);
+    const bStr = String(b);
+    const ansLen = op === "+" ? String(a + b).length : (op === "−" ? aStr.length : String(a * b).length);
+    const cols = Math.max(aStr.length, bStr.length, ansLen);
+
+    const pvNames = ["B", "O", "Y", "Bn", "OB", "YB", "Mn"];
+    const pvFull  = ["Birler", "Onlar", "Yüzler", "Binler", "On Binler", "Yüz Binler", "Milyonlar"];
+    const padDigits = (str) => Array.from({ length: cols }, (_, i) => {
+      const idx = i - (cols - str.length);
+      return idx >= 0 ? str[idx] : "";
+    });
+    const aArr = padDigits(aStr);
+    const bArr = padDigits(bStr);
+
+    const carryTitle = op === "−" ? "Onluk Bozma / Yeni Değer" : "Elde (Taşıma)";
+    const carryHint = op === "+" ? "💡 Sağdan (Birler) başla; 10 ve üzeri toplamda eldeyi üst kutuya yaz!"
+      : (op === "−" ? "💡 Üstteki rakam küçükse komşudan 1 onluk al ve üst kutuya not et!"
+      : (b >= 10 ? "💡 Önce birler basamağıyla çarpıp 1. satıra, sonra onlar basamağıyla çarpıp 2. satıra (bir basamak sola kaydırarak) yaz ve topla!"
+      : "💡 Sağdan başla; eldeleri üstteki sarı kutulara yaz!"));
+
+    const pvRowHtml = `<div class="vmath-row"><span class="vmath-op-col"></span>` +
+      Array.from({ length: cols }, (_, i) => {
+        const pos = cols - 1 - i;
+        return `<span class="vmath-pv-cell" title="${pvFull[pos] || ""}">${pvNames[pos] || ""}</span>`;
+      }).join("") + `</div>`;
+
+    const carryRowHtml = `<div class="vmath-row"><span class="vmath-op-col" title="${carryTitle}" style="font-size:0.75rem;color:#d97706;">${op === "−" ? "Boz" : "Elde"}</span>` +
+      Array.from({ length: cols }, () => `<input type="text" maxlength="2" inputmode="numeric" class="vmath-carry-inp" aria-label="${carryTitle}" placeholder="·" />`).join("") + `</div>`;
+
+    const numRowHtml = (arr, sym = "") => `<div class="vmath-row"><span class="vmath-op-col">${sym}</span>` +
+      arr.map(d => `<span class="vmath-cell">${d || ""}</span>`).join("") + `</div>`;
+
+    let partialHtml = "";
+    if (op === "×" && b >= 10) {
+      partialHtml =
+        `<div class="vmath-row"><span class="vmath-op-col" style="font-size:0.72rem;color:var(--text-muted);">1.</span>` +
+        Array.from({ length: cols }, () => `<input type="text" maxlength="1" inputmode="numeric" class="vmath-digit-inp partial" placeholder="·" />`).join("") + `</div>` +
+        `<div class="vmath-row"><span class="vmath-op-col" style="font-size:0.72rem;color:var(--text-muted);">+</span>` +
+        Array.from({ length: cols }, (_, i) => i === cols - 1
+          ? `<span class="vmath-cell" style="font-size:0.95rem;color:var(--text-muted);">0</span>`
+          : `<input type="text" maxlength="1" inputmode="numeric" class="vmath-digit-inp partial" placeholder="·" />`).join("") + `</div>` +
+        `<div class="vmath-line"></div>`;
+    }
+
+    const resRowHtml = `<div class="vmath-row" data-vmath-res="1"><span class="vmath-op-col">=</span>` +
+      Array.from({ length: cols }, (_, i) => `<input type="text" maxlength="1" inputmode="numeric" class="vmath-digit-inp" data-res-idx="${i}" aria-label="Sonuç basamağı" placeholder="?" />`).join("") + `</div>`;
+
+    mountEl.innerHTML = `
+      <div class="vmath-wrap">
+        <div class="vmath-head">
+          <span>📐 Alt Alta İşlem Tahtası (${op === "+" ? "Toplama" : (op === "−" ? "Çıkarma" : "Çarpma")})</span>
+          <button type="button" class="btn btn-outline btn-sm" data-vmath-clear="1" style="padding:3px 9px;font-size:0.76rem;">🗑️ Temizle</button>
+        </div>
+        <div style="text-align:center;">
+          <div class="vmath-board">
+            ${pvRowHtml}
+            ${carryRowHtml}
+            ${numRowHtml(aArr)}
+            ${numRowHtml(bArr, op)}
+            <div class="vmath-line"></div>
+            ${partialHtml}
+            ${resRowHtml}
+          </div>
+        </div>
+        <div style="margin-top:8px;font-size:0.8rem;color:var(--text-muted);font-weight:600;">${carryHint}</div>
+      </div>
+    `;
+
+    const resInputs = Array.from(mountEl.querySelectorAll("[data-res-idx]"));
+    const syncToTarget = () => {
+      if (!targetInputEl) return;
+      const val = resInputs.map(inp => inp.value.trim()).join("");
+      if (val) targetInputEl.value = val;
+    };
+
+    resInputs.forEach((inp, idx) => {
+      inp.addEventListener("input", () => {
+        inp.value = inp.value.replace(/[^0-9]/g, "").slice(0, 1);
+        syncToTarget();
+        // Sağdan sola yazarken bir önceki (onlar/yüzler) kutuya otomatik geçmeyi kolaylaştır
+        if (inp.value && idx > 0 && !resInputs[idx - 1].value && idx === resInputs.length - 1) {
+          resInputs[idx - 1].focus();
+        }
+      });
+    });
+
+    const clearBtn = mountEl.querySelector("[data-vmath-clear]");
+    if (clearBtn) {
+      clearBtn.onclick = () => {
+        mountEl.querySelectorAll("input").forEach(i => { i.value = ""; });
+        if (targetInputEl) targetInputEl.value = "";
+        sfx.click();
+      };
+    }
+  }
+
   function injectFooter() {
     const el = document.getElementById("siteFooter");
     if (el && window.PLATFORM_CONFIG) {
@@ -2766,6 +2885,7 @@ window.AssemEngine = (function () {
     openShareModal,
     openFeedbackModal,
     trackPageActivity,
+    renderVerticalMathPad,
     sanitizePublicNickname,
     updateDailyStreak,
     getWeeklyQuestState,
