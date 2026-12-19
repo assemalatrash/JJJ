@@ -1542,5 +1542,67 @@ body.theme-space .vmath-wrap {
   margin: 2px 0;
 }
 
+/* Bölme Şeması ve Etkileşimli Kesir / Sadeleştirme Tahtası */
+.vdiv-grid {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 0;
+  padding: 12px 16px;
+  border-radius: 14px;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+.vdiv-left {
+  padding-right: 14px;
+  border-right: 3px solid var(--text);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.vdiv-right {
+  padding-left: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.vdiv-divisor {
+  padding-bottom: 6px;
+  border-bottom: 3px solid var(--text);
+  font-size: 1.25rem;
+  font-weight: 900;
+  text-align: center;
+  color: var(--accent);
+}
+.vfrac-bar {
+  display: flex;
+  width: 100%;
+  max-width: 440px;
+  height: 44px;
+  margin: 8px auto;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 2px solid #0284c7;
+  background: var(--surface);
+}
+.vfrac-seg {
+  flex: 1;
+  border: none;
+  border-right: 1.5px solid #0284c7;
+  background: transparent;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+.vfrac-seg:last-child { border-right: none; }
+.vfrac-seg.filled { background: #38bdf8; }
+.vfrac-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+
 
 

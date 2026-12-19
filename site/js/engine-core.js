@@ -2676,29 +2676,192 @@ window.AssemEngine = (function () {
     };
   }
 
-  // 15. Alt Alta (Dikey) İşlem Çalışma Tahtası (Toplama, Çıkarma, Çarpma + Elde/Bozma Kutuları)
+  // 15. Alt Alta (Dikey) İşlem Çalışma Tahtası (Toplama, Çıkarma, Çarpma, Bölme + Etkileşimli Kesir/Sadeleştirme)
   function parseVerticalArithmetic(promptText) {
     const s = String(promptText || "").replace(/<[^>]+>/g, " ");
-    // Kesir ifadelerini (örn. 3/8) atla, tam sayı işlemlerini yakala
-    const m = s.match(/(\d+(?:\s\d{3})*)\s*([+−\-×·])\s*(\d+(?:\s\d{3})*)/);
+    // Kesir ifadelerini (a/b) ayırt et: ÷ işareti kesin bölmedir
+    const divM = s.match(/(\d+(?:\s\d{3})*)\s*÷\s*(\d+(?:\s\d{3})*)/);
+    if (divM) {
+      const a = parseInt(divM[1].replace(/\s+/g, ""), 10);
+      const b = parseInt(divM[2].replace(/\s+/g, ""), 10);
+      if (!isNaN(a) && !isNaN(b) && b > 0) return { a, b, op: "÷" };
+    }
+    // Kesir varsa (örn. 3/8) tam sayı +−× yakalamaya geçmeden önce kesir olmayan işlemi ara
+    const cleanedNoFrac = s.replace(/\b\d{1,2}\s*\/\s*\d{1,2}\b/g, " ");
+    const m = cleanedNoFrac.match(/(\d+(?:\s\d{3})*)\s*([+−\-×·])\s*(\d+(?:\s\d{3})*)/);
     if (!m) return null;
     const rawOp = m[2];
     let a = parseInt(m[1].replace(/\s+/g, ""), 10);
     let b = parseInt(m[3].replace(/\s+/g, ""), 10);
     if (isNaN(a) || isNaN(b)) return null;
     const op = rawOp === "+" ? "+" : ((rawOp === "−" || rawOp === "-") ? "−" : "×");
-    // 4. sınıf ve alt sınıflar için çıkarma işleminde büyük sayı daima üstte
     if (op === "−" && a < b) {
       const tmp = a; a = b; b = tmp;
     }
     return { a, b, op };
   }
 
+  function renderInteractiveDivisionPad(mountEl, a, b, targetInputEl) {
+    const aStr = String(a);
+    const cols = aStr.length;
+    const qLen = Math.max(1, String(Math.floor(a / b)).length);
+    const pvNames = ["B", "O", "Y", "Bn", "OB", "YB"];
+    const pvRow = `<div class="vmath-row">` + Array.from({ length: cols }, (_, i) => {
+      const pos = cols - 1 - i;
+      return `<span class="vmath-pv-cell">${pvNames[pos] || ""}</span>`;
+    }).join("") + `</div>`;
+    const divdRow = `<div class="vmath-row">` + aStr.split("").map(d => `<span class="vmath-cell">${d}</span>`).join("") + `</div>`;
+    const scratchRows = Array.from({ length: 2 }, () =>
+      `<div class="vmath-row">` + Array.from({ length: cols }, () => `<input type="text" maxlength="1" inputmode="numeric" class="vmath-digit-inp partial" placeholder="·" />`).join("") + `</div>`
+    ).join("");
+    const qBoxes = `<div class="vmath-row">` + Array.from({ length: qLen }, (_, i) =>
+      `<input type="text" maxlength="1" inputmode="numeric" class="vmath-digit-inp" data-vdiv-q="${i}" placeholder="?" />`
+    ).join("") + `</div>`;
+
+    mountEl.innerHTML = `
+      <div class="vmath-wrap">
+        <div class="vmath-head">
+          <span>➗ Uzun Bölme Çalışma Tahtası (${a} ÷ ${b})</span>
+          <button type="button" class="btn btn-outline btn-sm" data-vmath-clear="1" style="padding:3px 9px;font-size:0.76rem;">🗑️ Temizle</button>
+        </div>
+        <div style="text-align:center;">
+          <div class="vdiv-grid">
+            <div class="vdiv-left">
+              ${pvRow}
+              ${divdRow}
+              <div class="vmath-line"></div>
+              ${scratchRows}
+              <div style="display:flex;align-items:center;gap:6px;margin-top:4px;">
+                <span style="font-size:0.75rem;font-weight:800;color:var(--text-muted);">Kalan:</span>
+                <input type="text" maxlength="3" inputmode="numeric" class="vmath-carry-inp" style="width:46px;" placeholder="0" />
+              </div>
+            </div>
+            <div class="vdiv-right">
+              <div class="vdiv-divisor">${b}</div>
+              <div style="font-size:0.72rem;font-weight:800;color:var(--text-muted);text-align:left;">Bölüm:</div>
+              ${qBoxes}
+            </div>
+          </div>
+        </div>
+        <div style="margin-top:8px;font-size:0.8rem;color:var(--text-muted);font-weight:600;">💡 Soldan (en büyük basamaktan) başla! Kaç kere var? Çarp → Çıkar → Sonraki basamağı aşağı indir.</div>
+      </div>
+    `;
+
+    const qInputs = Array.from(mountEl.querySelectorAll("[data-vdiv-q]"));
+    qInputs.forEach((inp, idx) => {
+      inp.addEventListener("input", () => {
+        inp.value = inp.value.replace(/[^0-9]/g, "").slice(0, 1);
+        if (targetInputEl) {
+          const val = qInputs.map(x => x.value.trim()).join("");
+          if (val) targetInputEl.value = val;
+        }
+        if (inp.value && idx + 1 < qInputs.length) qInputs[idx + 1].focus();
+      });
+    });
+    const clearBtn = mountEl.querySelector("[data-vmath-clear]");
+    if (clearBtn) {
+      clearBtn.onclick = () => {
+        mountEl.querySelectorAll("input").forEach(i => { i.value = ""; });
+        if (targetInputEl) targetInputEl.value = "";
+        sfx.click();
+      };
+    }
+  }
+
+  function renderInteractiveFractionPad(mountEl, promptText, targetInputEl) {
+    if (!mountEl) return;
+    const fm = String(promptText || "").match(/\b(\d{1,2})\s*\/\s*(\d{1,2})\b/);
+    if (!fm) return;
+    let num = parseInt(fm[1], 10);
+    let den = parseInt(fm[2], 10);
+    if (den < 2 || den > 16 || num < 0) return;
+    if (num > den) num = den;
+
+    const gcd = (x, y) => (!y ? x : gcd(y, x % y));
+    let shaded = Array.from({ length: den }, (_, i) => i < num);
+
+    const drawFrac = () => {
+      const curNum = shaded.filter(Boolean).length;
+      const g = gcd(curNum, den);
+      const canSimplify = g > 1 && curNum > 0;
+      mountEl.innerHTML = `
+        <div class="vmath-wrap" style="border-color:#38bdf8;">
+          <div class="vmath-head">
+            <span>🍕 Etkileşimli Kesir ve Sadeleştirme Tahtası</span>
+            <span class="tag">${curNum} / ${den}</span>
+          </div>
+          <div class="vfrac-bar">
+            ${shaded.map((on, idx) => `<button type="button" class="vfrac-seg ${on ? "filled" : ""}" data-fseg="${idx}" title="Parçaya tıkla"></button>`).join("")}
+          </div>
+          <div class="vfrac-controls">
+            <button type="button" class="btn btn-outline btn-sm" data-fop="sim" ${canSimplify ? "" : "disabled"}>✂️ Sadeleştir (÷${g})</button>
+            <button type="button" class="btn btn-outline btn-sm" data-fop="mul2" ${den * 2 <= 16 ? "" : "disabled"}>🔍 Genişlet (×2)</button>
+            ${targetInputEl ? `<button type="button" class="btn btn-primary btn-sm" data-fop="apply">📥 ${curNum}/${den} Cevaba Yaz</button>` : ""}
+          </div>
+          <div style="margin-top:6px;font-size:0.78rem;color:var(--text-muted);font-weight:600;text-align:center;">
+            💡 Kutulara tıklayarak kesri kendin boya; pay ve payda aynı sayıya bölünüyorsa <strong>Sadeleştir</strong> ile en sade hâlini gör!
+          </div>
+        </div>
+      `;
+      mountEl.querySelectorAll("[data-fseg]").forEach(btn => {
+        btn.onclick = () => {
+          const idx = Number(btn.dataset.fseg);
+          shaded[idx] = !shaded[idx];
+          sfx.click();
+          drawFrac();
+        };
+      });
+      const simBtn = mountEl.querySelector('[data-fop="sim"]');
+      if (simBtn) {
+        simBtn.onclick = () => {
+          const c = shaded.filter(Boolean).length;
+          const d = gcd(c, den);
+          if (d > 1) {
+            den = Math.round(den / d);
+            const newNum = Math.round(c / d);
+            shaded = Array.from({ length: den }, (_, i) => i < newNum);
+            sfx.correct();
+            drawFrac();
+          }
+        };
+      }
+      const mulBtn = mountEl.querySelector('[data-fop="mul2"]');
+      if (mulBtn) {
+        mulBtn.onclick = () => {
+          const c = shaded.filter(Boolean).length;
+          if (den * 2 <= 16) {
+            den = den * 2;
+            const newNum = c * 2;
+            shaded = Array.from({ length: den }, (_, i) => i < newNum);
+            sfx.click();
+            drawFrac();
+          }
+        };
+      }
+      const appBtn = mountEl.querySelector('[data-fop="apply"]');
+      if (appBtn && targetInputEl) {
+        appBtn.onclick = () => {
+          const c = shaded.filter(Boolean).length;
+          targetInputEl.value = `${c}/${den}`;
+          sfx.click();
+        };
+      }
+    };
+    drawFrac();
+  }
+
   function renderVerticalMathPad(mountEl, promptText, targetInputEl) {
     if (!mountEl) return;
     const parsed = parseVerticalArithmetic(promptText);
-    if (!parsed) return;
+    if (!parsed) {
+      renderInteractiveFractionPad(mountEl, promptText, targetInputEl);
+      return;
+    }
     const { a, b, op } = parsed;
+    if (op === "÷") {
+      renderInteractiveDivisionPad(mountEl, a, b, targetInputEl);
+      return;
+    }
     const aStr = String(a);
     const bStr = String(b);
     const ansLen = op === "+" ? String(a + b).length : (op === "−" ? aStr.length : String(a * b).length);
@@ -2886,6 +3049,7 @@ window.AssemEngine = (function () {
     openFeedbackModal,
     trackPageActivity,
     renderVerticalMathPad,
+    renderInteractiveFractionPad,
     sanitizePublicNickname,
     updateDailyStreak,
     getWeeklyQuestState,
