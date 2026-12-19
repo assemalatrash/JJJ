@@ -149,16 +149,16 @@ window.PLATFORM_CONFIG = {
 
     // Unvanlar (Titles)
     { id: "title_curious", type: "title", name: "Meraklı Kâşif Unvanı", icon: "🔎", image: "assets/img/gift_magnifier.webp", price: 60, desc: "İsminin yanında 'Meraklı Kâşif' unvanı görünür.", titleText: "Meraklı Kâşif" },
-    { id: "title_scientist", type: "title", name: "Genç Bilim İnsanı Unvanı", icon: "🔬", svgIcon: "microscope", price: 110, desc: "Laboratuvar deneylerinin yıldızı olduğunu gösterir.", titleText: "Genç Bilim İnsanı" },
-    { id: "title_genius", type: "title", name: "Sayılar ve Bilim Ustası", icon: "🧮", svgIcon: "abacus", price: 140, desc: "İsminin yanında 'Bilim Ustası' unvanı görünür.", titleText: "Bilim Ustası" },
-    { id: "title_polyglot", type: "title", name: "Dünya Gezgini & Dil Ustası", icon: "🌍", svgIcon: "globe", price: 170, desc: "İngilizce ve Arapça ustaları için özel unvan.", titleText: "Dil Ustası" },
-    { id: "title_legend", type: "title", name: "Akademi Şampiyonu", icon: "🏆", svgIcon: "trophy", price: 220, desc: "En yüksek başarı onur unvanı!", titleText: "Akademi Şampiyonu" },
-    { id: "crown_diamond", type: "title", name: "Elmas Taç (Efsanevi)", icon: "💎", svgIcon: "diamond_crown", price: 900, titleText: "👑 Elmas Taç", value: "👑 Elmas Taç", tier: "legendary", desc: "Yalnızca azimli kahramanların ulaşabildiği en nadir unvan! Onur Panosu Efsanevi Kulübünde görünür." },
+    { id: "title_scientist", type: "title", name: "Genç Bilim İnsanı Unvanı", icon: "🔬", image: "assets/img/gift_microscope.webp", price: 110, desc: "Laboratuvar deneylerinin yıldızı olduğunu gösterir.", titleText: "Genç Bilim İnsanı" },
+    { id: "title_genius", type: "title", name: "Sayılar ve Bilim Ustası", icon: "🧮", image: "assets/img/gift_abacus.webp", price: 140, desc: "İsminin yanında 'Bilim Ustası' unvanı görünür.", titleText: "Bilim Ustası" },
+    { id: "title_polyglot", type: "title", name: "Dünya Gezgini & Dil Ustası", icon: "🌍", image: "assets/img/gift_globe.webp", price: 170, desc: "İngilizce ve Arapça ustaları için özel unvan.", titleText: "Dil Ustası" },
+    { id: "title_legend", type: "title", name: "Akademi Şampiyonu", icon: "🏆", image: "assets/img/gift_trophy.webp", price: 220, desc: "En yüksek başarı onur unvanı!", titleText: "Akademi Şampiyonu" },
+    { id: "crown_diamond", type: "title", name: "Elmas Taç (Efsanevi)", icon: "💎", image: "assets/img/gift_diamond_crown.webp", price: 900, titleText: "👑 Elmas Taç", value: "👑 Elmas Taç", tier: "legendary", desc: "Yalnızca azimli kahramanların ulaşabildiği en nadir unvan! Onur Panosu Efsanevi Kulübünde görünür." },
 
     // Temalar & Özel Hediyeler (Themes & Medallions)
-    { id: "theme_space", type: "theme", name: "Galaksi Gece Teması", icon: "🪐", svgIcon: "planet", price: 90, desc: "Özel karanlık uzay laboratuvarı temasının kilidini açar.", themeKey: "space" },
-    { id: "theme_nature", type: "title", name: "Doğa Kâşifi Madalyonu", icon: "🌿", svgIcon: "leaf_medal", price: 75, desc: "Doğayı ve çevreyi koruyan kâşiflerin fahri unvanı.", titleText: "Doğa Koruyucusu" },
-    { id: "title_compass", type: "title", name: "Altın Pusula Rehberi", icon: "🧭", svgIcon: "compass", price: 150, desc: "Her yönde doğru yolu bulan rehber unvanı.", titleText: "Altın Pusula" }
+    { id: "theme_space", type: "theme", name: "Galaksi Gece Teması", icon: "🪐", image: "assets/img/gift_galaxy_planet.webp", price: 90, desc: "Özel karanlık uzay laboratuvarı temasının kilidini açar.", themeKey: "space" },
+    { id: "theme_nature", type: "title", name: "Doğa Kâşifi Madalyonu", icon: "🌿", image: "assets/img/gift_leaf_medal.webp", price: 75, desc: "Doğayı ve çevreyi koruyan kâşiflerin fahri unvanı.", titleText: "Doğa Koruyucusu" },
+    { id: "title_compass", type: "title", name: "Altın Pusula Rehberi", icon: "🧭", image: "assets/img/gift_golden_compass.webp", price: 150, desc: "Her yönde doğru yolu bulan rehber unvanı.", titleText: "Altın Pusula" }
   ],
 
   // Haftalık Görevler (Öğrencileri düzenli çalışmaya ve sosyal öğrenmeye teşvik eder)
