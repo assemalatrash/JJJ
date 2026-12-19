@@ -51,6 +51,8 @@ a { color: var(--primary); text-decoration: none; }
 a:hover { text-decoration: underline; }
 
 .container {
+  position: relative;
+  z-index: 1;
   max-width: 1120px;
   margin: 0 auto;
   padding: 20px 18px 48px;
@@ -1927,6 +1929,128 @@ body.ui-pro .mascot-cheer-toast {
   border-radius: 12px;
   border-width: 1px;
   border-color: var(--primary);
+}
+
+/* ==========================================================================
+   JJJ v5.2 — Akıllı İpucu Panelleri, Sakin Hareketli Arka Plan & Mikro-Parıltılar
+   ========================================================================== */
+.jjj-ambient-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+.site-footer {
+  position: relative;
+  z-index: 1;
+}
+
+.smart-hint-toolbar {
+  margin-top: 12px;
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.smart-hint-btn {
+  border-color: #f59e0b !important;
+  color: #b45309 !important;
+  background: rgba(245, 158, 11, 0.08) !important;
+}
+body.theme-dark .smart-hint-btn,
+body.theme-space .smart-hint-btn {
+  color: #fde68a !important;
+  border-color: #fbbf24 !important;
+  background: rgba(245, 158, 11, 0.16) !important;
+}
+.smart-sol-btn {
+  border-color: #38bdf8 !important;
+  color: #0369a1 !important;
+  background: rgba(56, 189, 248, 0.08) !important;
+}
+body.theme-dark .smart-sol-btn,
+body.theme-space .smart-sol-btn {
+  color: #bae6fd !important;
+  border-color: #38bdf8 !important;
+  background: rgba(56, 189, 248, 0.15) !important;
+}
+
+.smart-hint-panel,
+.smart-sol-panel {
+  display: none;
+  width: 100%;
+  margin-top: 10px;
+  padding: 12px 15px;
+  border-radius: 13px;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  animation: slideSpringIn 240ms ease-out both;
+}
+.smart-hint-panel.show,
+.smart-sol-panel.show {
+  display: block;
+}
+.smart-hint-panel {
+  background: #fffbeb;
+  color: #78350f;
+  border: 1.5px solid #fcd34d;
+}
+body.theme-dark .smart-hint-panel,
+body.theme-space .smart-hint-panel {
+  background: rgba(245, 158, 11, 0.16);
+  color: #fef3c7;
+  border-color: #f59e0b;
+}
+.smart-hint-panel.quiz-subtle {
+  background: rgba(99, 102, 241, 0.09);
+  color: var(--text);
+  border: 1.5px dashed #818cf8;
+}
+body.theme-dark .smart-hint-panel.quiz-subtle,
+body.theme-space .smart-hint-panel.quiz-subtle {
+  background: rgba(99, 102, 241, 0.18);
+  color: #e0e7ff;
+  border-color: #818cf8;
+}
+.smart-sol-panel {
+  background: #f0f9ff;
+  color: #0c4a6e;
+  border: 1.5px solid #7dd3fc;
+}
+body.theme-dark .smart-sol-panel,
+body.theme-space .smart-sol-panel {
+  background: rgba(14, 165, 233, 0.16);
+  color: #e0f2fe;
+  border-color: #38bdf8;
+}
+
+/* Micro-Sparkle Particle Burst & Smooth Tactile Option Motion */
+@keyframes jjjSparklePop {
+  0%   { opacity: 1; transform: translate(-50%, -50%) scale(0.5); }
+  70%  { opacity: 0.9; transform: translate(calc(-50% + var(--dx)), calc(-50% + var(--dy))) scale(1.1); }
+  100% { opacity: 0; transform: translate(calc(-50% + var(--dx)), calc(-50% + var(--dy))) scale(0.2); }
+}
+.jjj-micro-sparkle {
+  position: fixed;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9996;
+  box-shadow: 0 0 8px currentColor;
+  animation: jjjSparklePop 460ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+.option-btn:hover:not(:disabled) {
+  transform: translateX(4px) translateY(-1px);
+  box-shadow: 0 6px 16px -6px rgba(37, 99, 235, 0.25);
+}
+@keyframes emeraldGlowPulse {
+  0%   { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.55); }
+  100% { box-shadow: 0 0 0 12px rgba(16, 185, 129, 0); }
+}
+.option-btn.correct {
+  animation: emeraldGlowPulse 0.65s ease-out;
 }
 
 

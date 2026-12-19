@@ -5,7 +5,7 @@
   <meta name="referrer" content="no-referrer" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>1. Bölüm: Hazırlık ve Ders — JJJ</title>
-  <link rel="stylesheet" href="css/theme.css?v=20261219n" />
+  <link rel="stylesheet" href="css/theme.css?v=20261219p" />
 </head>
 <body>
   <header class="topbar">
@@ -48,9 +48,9 @@
 
   <footer class="site-footer" id="siteFooter"></footer>
 
-  <script src="js/config.js?v=20261219n"></script>
-  <script src="js/engine-core.js?v=20261219n"></script>
-  <script src="js/live-sims.js?v=20261219n"></script>
+  <script src="js/config.js?v=20261219p"></script>
+  <script src="js/engine-core.js?v=20261219p"></script>
+  <script src="js/live-sims.js?v=20261219p"></script>
   <script>
     (async function () {
       const sectionStartedAt = Date.now();
@@ -71,6 +71,7 @@
         qcBar.innerHTML = `<div class="quick-challenge-bar"><span>⚔️ <strong>Arkadaşınla veya sınıfınla bu bölümde yarışmak ister misin?</strong> <small style="color:var(--text-muted);">(+25% bonus altın 🪙)</small></span><a class="btn btn-purple btn-sm" href="${AssemEngine.getQuickChallengeUrl(unitKey, "LESSON")}">🚀 Bu Bölümde Meydan Oku</a></div>`;
       }
       AssemEngine.mountLearningToolkit(document.getElementById("learningToolkitMount"), data);
+      AssemEngine.mountAmbientBackground(data.meta && data.meta.subjectId);
       document.getElementById("pageTitle").textContent = `1. Bölüm: ${data.meta.title}`;
       document.getElementById("cheatBody").innerHTML = AssemEngine.formatMathHtml(data.cheatSheetHtml || "<p>Özet bilgisi eklenmemiş.</p>");
 
@@ -175,11 +176,14 @@
 
       function mountActivity(el, act, slideIdx) {
         if (!act) return;
+        const slideObj = data.slides[slideIdx];
+        const subjId = (data.meta && data.meta.subjectId) || "";
         if (AssemEngine.mountExtraActivity(el, act, {
           rewardLabel: "+25 XP • +15 🪙",
           okPrefix: "✅ Tebrikler!",
           onCorrect: () => { AssemEngine.celebrateStep(); markDone(slideIdx); },
-          onWrong: () => { AssemEngine.sfx.wrong(); }
+          onWrong: () => { AssemEngine.sfx.wrong(); },
+          afterRender: (box, a) => AssemEngine.renderSmartHintControls(box, a, slideObj, { mode: "full", subjectId: subjId })
         })) return;
         if (act.type === "mcq" || act.type === "predict" || act.type === "tf") {
           const opts = act.type === "tf" ? ["Doğru", "Yanlış"] : act.options;
@@ -375,10 +379,14 @@
               markDone(slideIdx);
             } else {
               fb.className = "feedback-banner show err";
-              fb.innerHTML = `💡 Adımlardan birinde hata var. Formülü, sayıları ve birimi tekrar kontrol et!`;
+              fb.innerHTML = `💡 Adımlardan birinde hata var. İpucunu açıp formülü, sayıları ve birimi kontrol et!`;
               AssemEngine.sfx.wrong();
             }
           };
+        }
+        const actBox = el.querySelector(".activity-box");
+        if (actBox) {
+          AssemEngine.renderSmartHintControls(actBox, act, slideObj, { mode: "full", subjectId: subjId });
         }
       }
 
@@ -395,11 +403,11 @@
         }).join(" ");
       }
 
-      document.getElementById("btnPrev").onclick = () => { AssemEngine.tts.stop(); if (idx > 0) { idx--; AssemEngine.sfx.click(); renderSlide(); window.scrollTo(0, 0); } };
+      document.getElementById("btnPrev").onclick = () => { AssemEngine.tts.stop(); if (idx > 0) { idx--; AssemEngine.sfx.flip(); renderSlide(); window.scrollTo(0, 0); } };
       document.getElementById("btnNext").onclick = async () => {
         AssemEngine.tts.stop();
         if (idx < data.slides.length - 1) {
-          idx++; AssemEngine.sfx.click(); renderSlide(); window.scrollTo(0, 0);
+          idx++; AssemEngine.sfx.flip(); renderSlide(); window.scrollTo(0, 0);
         } else {
           const doneCount = Object.keys(completed).length;
           const actSlidesCount = data.slides.filter(sl => sl && sl.activity).length || data.slides.length;

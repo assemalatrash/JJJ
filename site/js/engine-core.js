@@ -150,7 +150,30 @@ window.AssemEngine = (function () {
     return setSfxPack(next.id);
   }
 
+  let lastHoverSfxAt = 0;
+  let ambientGlowBoost = 0;
+
   const sfx = {
+    // Whisper-soft airy hover tick (throttled so it is silky, never noisy)
+    hover: () => {
+      const nowMs = Date.now();
+      if (nowMs - lastHoverSfxAt < 135) return;
+      lastHoverSfxAt = nowMs;
+      playAcousticNote({ freq: 520, endFreq: 640, dur: 0.022, vol: 0.016, harmonicAmt: 0.04, lpFreq: 1600 });
+    },
+    // Soft page/card glide for slide navigation & 3D flashcard flips
+    flip: () => {
+      playAcousticNote({ freq: 330, endFreq: 523.25, dur: 0.085, vol: 0.048, pan: 0.08, harmonicAmt: 0.1, lpFreq: 2000 });
+    },
+    // Magical music-box twinkle when opening a Smart Hint (💡 İpucu)
+    hint: () => {
+      playAcousticNote({ freq: 1046.50, dur: 0.16, vol: 0.065, delay: 0, pan: -0.1, harmonicAmt: 0.16, lpFreq: 3400, sendEcho: true });
+      playAcousticNote({ freq: 1318.51, dur: 0.28, vol: 0.075, delay: 0.07, pan: 0.1, harmonicAmt: 0.18, lpFreq: 3600, sendEcho: true });
+    },
+    // Warm marimba drop when pairing or placing a chip in a bucket
+    pop: () => {
+      playAcousticNote({ freq: 440, endFreq: 659.25, dur: 0.07, vol: 0.065, harmonicAmt: 0.12, lpFreq: 2400 });
+    },
     // Ultra-subtle, warm wooden/velvet micro-tap (never shrill!)
     click: () => {
       if (sfxPack === "zen") {
@@ -162,6 +185,7 @@ window.AssemEngine = (function () {
     // Musical, uplifting, zero-fatigue reward chime tailored to selected pack
     correct: () => {
       comboCount = Math.min(6, comboCount + 1);
+      ambientGlowBoost = 1.0;
       const semi = Math.pow(2, ((comboCount - 1) * 0.5) / 12);
       if (sfxPack === "zen") {
         // Soothing lo-fi water-kalimba fifth (D5 -> A5)
@@ -2784,7 +2808,36 @@ window.AssemEngine = (function () {
   // 15. Alt Alta (Dikey) İşlem Çalışma Tahtası (Toplama, Çıkarma, Çarpma, Bölme + Etkileşimli Kesir/Sadeleştirme)
   function parseVerticalArithmetic(promptText) {
     const s = String(promptText || "").replace(/<[^>]+>/g, " ");
-    // Kesir ifadelerini (a/b) ayırt et: ÷ işareti kesin bölmedir
+    // 1) Verilmeyen terimli eşitlikler (örn: 5 400 − □ = 2 750, □ + 350 = 900, □ − 400 = 1 200)
+    const missSub = s.match(/(\d+(?:\s\d{3})*)\s*[−\-]\s*[□?△▲■●_]+\s*=\s*(\d+(?:\s\d{3})*)/);
+    if (missSub) {
+      const a = parseInt(missSub[1].replace(/\s+/g, ""), 10);
+      const b = parseInt(missSub[2].replace(/\s+/g, ""), 10);
+      if (!isNaN(a) && !isNaN(b)) return { a: Math.max(a, b), b: Math.min(a, b), op: "−" };
+    }
+    const missMin = s.match(/[□?△▲■●_]+\s*[−\-]\s*(\d+(?:\s\d{3})*)\s*=\s*(\d+(?:\s\d{3})*)/);
+    if (missMin) {
+      const a = parseInt(missMin[2].replace(/\s+/g, ""), 10);
+      const b = parseInt(missMin[1].replace(/\s+/g, ""), 10);
+      if (!isNaN(a) && !isNaN(b)) return { a, b, op: "+" };
+    }
+    const missAdd1 = s.match(/(\d+(?:\s\d{3})*)\s*\+\s*[□?△▲■●_]+\s*=\s*(\d+(?:\s\d{3})*)/);
+    const missAdd2 = s.match(/[□?△▲■●_]+\s*\+\s*(\d+(?:\s\d{3})*)\s*=\s*(\d+(?:\s\d{3})*)/);
+    const mAdd = missAdd1 || missAdd2;
+    if (mAdd) {
+      const a = parseInt(mAdd[2].replace(/\s+/g, ""), 10);
+      const b = parseInt(mAdd[1].replace(/\s+/g, ""), 10);
+      if (!isNaN(a) && !isNaN(b)) return { a: Math.max(a, b), b: Math.min(a, b), op: "−" };
+    }
+    const missMul1 = s.match(/(\d+(?:\s\d{3})*)\s*[×·]\s*[□?△▲■●_]+\s*=\s*(\d+(?:\s\d{3})*)/);
+    const missMul2 = s.match(/[□?△▲■●_]+\s*[×·]\s*(\d+(?:\s\d{3})*)\s*=\s*(\d+(?:\s\d{3})*)/);
+    const mMul = missMul1 || missMul2;
+    if (mMul) {
+      const a = parseInt(mMul[2].replace(/\s+/g, ""), 10);
+      const b = parseInt(mMul[1].replace(/\s+/g, ""), 10);
+      if (!isNaN(a) && !isNaN(b) && b > 0) return { a, b, op: "÷" };
+    }
+    // 2) Kesir ifadelerini (a/b) ayırt et: ÷ işareti kesin bölmedir
     const divM = s.match(/(\d+(?:\s\d{3})*)\s*÷\s*(\d+(?:\s\d{3})*)/);
     if (divM) {
       const a = parseInt(divM[1].replace(/\s+/g, ""), 10);
@@ -3456,6 +3509,256 @@ window.AssemEngine = (function () {
     mountEl.querySelector("#ltFocusBtn").onclick = () => { sfx.click(); toggleFocusSprint(); };
   }
 
+  // 17. Akıllı İpucu Motoru (Ders/Alıştırmada Açık Pedagojik İpucu, Sınavda Yönlendirici Stratejik İpucu)
+  //     + Sakin Konu-Duyarlı Hareketli Arka Plan & Mikro-Parıltı Efektleri
+  function getSmartHint(act, slideObj, mode = "full", subjectId = "") {
+    const a = act || {};
+    const s = slideObj || {};
+    const rawPrompt = String(a.prompt || "").replace(/<[^>]+>/g, " ").trim();
+    const pl = rawPrompt.toLocaleLowerCase("tr-TR");
+    const subj = String(subjectId || "").toUpperCase();
+
+    // A) QUIZ MODU: Cevabı %100 ele vermeyen, düşündürücü stratejik ipucu!
+    if (mode === "quiz") {
+      if (/\bdeğildir\b|\bolamaz\b|\byanlıştır\b|\bsöylenemez\b|\byoktur\b/.test(pl)) {
+        return "Soru kökündeki olumsuz ifadeye (DEĞİLDİR / OLAMAZ / YANLIŞTIR) çok dikkat et! Doğru olan 3 seçeneği eleyerek ilerle.";
+      }
+      if (subj === "MAT" || a.type === "numeric" || a.type === "problem3line") {
+        if (/[□?△]/.test(rawPrompt) && /[−\-]/.test(rawPrompt)) return "Çıkarma işleminde eksilen, çıkan ve fark arasındaki ters işlem ilişkisini düşün.";
+        if (/[□?△]/.test(rawPrompt) && /\+/.test(rawPrompt)) return "Toplamada verilmeyen toplananı bulmak için toplam ile bilinen toplanan arasındaki farkı düşün.";
+        if (/yuvarla/.test(pl)) return "En yakın onluk için birler basamağına (5 kuralı), en yakın yüzlük için son iki basamağa (50 kuralı) odaklan.";
+        if (/\b\d{1,2}\/\d{1,2}\b|kesir|payda/.test(pl)) return "Kesirde paydanın bütünün eş parça sayısını, payın ise seçilen parça sayısını gösterdiğini hatırla.";
+        if (/çevre|alan|kenar/.test(pl)) return "Şeklin tüm kenarlarının toplamı mı (çevre) yoksa kapladığı yüzey mi (alan) soruluyor, birimleri kontrol et.";
+        if (/saat|dakika|gün|yıl/.test(pl)) return "Zaman birimleri arasındaki dönüşüm oranını (60 dakika / 24 saat) dikkate alarak adım adım ilerle.";
+        if (/÷|böl/.test(pl)) return "Bölme işleminde en büyük basamaktan başla ve kalanın bölenden küçük olması gerektiğini unutma.";
+        return "Verilen sayıları, basamak sıralarını ve hangi işlemin istendiğini yukarıdaki çalışma alanında adım adım kontrol et.";
+      }
+      if (subj === "FEN") {
+        if (/mıknatıs|kutup/.test(pl)) return "Aynı ve zıt mıknatıs kutuplarının birbirine nasıl etki ettiğini ve hangi maddeleri çektiğini hatırla.";
+        if (/devre|ampul|pil|anahtar/.test(pl)) return "Elektrik akımının kesintisiz dolaşabilmesi için tüm devre elemanlarının tam ve anahtarın kapalı olması gerekir.";
+        if (/dünya|dönme|dolanma|mevsim|gece/.test(pl)) return "Dünya'nın kendi ekseni etrafındaki 24 saatlik hareketi ile Güneş etrafındaki 1 yıllık hareketini ayırt et.";
+        return "Sorudaki deney veya gözlem durumunun neden-sonuç ilişkisini düşünerek bilimsel kuralı hatırla.";
+      }
+      if (subj === "ING" || subj === "ARP") {
+        if (a.type === "wordOrder") return "Cümleye kiminle veya hangi eylem/soru kelimesiyle başlandığına ve sondaki noktalama işaretine dikkat et.";
+        return "Diyalogdaki anahtar soru kelimesine ve nezaket/zaman ipuçlarına odaklanarak bağlama en uygun ifadeyi seç.";
+      }
+      if (subj === "TRF") return "Trafikte her zaman hızdan önce can güvenliğini ve levhanın geometrik şeklini (üçgen: uyarı, daire: yasaklama, kare: bilgi) düşün.";
+      if (subj === "TUR") return "Cümlenin bütününe göre kelimenin gerçek mi mecaz mı kullanıldığına ve noktalama işaretinin görevine odaklan.";
+      return "Soru kökündeki anahtar kelimelerin altını zihninde çiz ve seçenekleri konu kurallarıyla karşılaştır.";
+    }
+
+    // B) DERS & ALIŞTIRMA MODU (full): Açık, öğretici ve yol gösterici akıllı ipucu!
+    const explicit = String(a.hint || s.hint || "").trim();
+    if (explicit) return explicit;
+
+    // Verilmeyen terim ve matematiksel akıllı ipuçları
+    if (/\d+\s*[−\-]\s*[□?△_]+\s*=/.test(rawPrompt)) {
+      return "Çıkarma işleminde verilmeyen <strong>çıkanı (□)</strong> bulmak için <strong>Eksilen − Fark = Çıkan</strong> kuralını uygula! Yukarıdaki alt alta çıkarma tahtasını kullanabilirsin.";
+    }
+    if (/[□?△_]+\s*[−\-]\s*\d+\s*=/.test(rawPrompt)) {
+      return "Çıkarma işleminde en baştaki <strong>eksileni (□)</strong> bulmak için <strong>Fark + Çıkan = Eksilen</strong> toplama işlemini yap!";
+    }
+    if (/[□?△_]+.*\+.*=|.*\+\s*[□?△_]+\s*=/.test(rawPrompt)) {
+      return "Toplama işleminde verilmeyen <strong>toplananı (□)</strong> bulmak için <strong>Toplam − Verilen Toplanan</strong> çıkarma işlemini yap!";
+    }
+    if (/yuvarla/.test(pl)) {
+      return "Yuvarlama Kuralı: En yakın <strong>onluk</strong> için birler basamağı 5 ve üzeriyse üst onluğa; en yakın <strong>yüzlük</strong> için son iki basamak 50 ve üzeriyse üst yüzlüğe yuvarlanır.";
+    }
+    if (/\b\d{1,2}\/\d{1,2}\b/.test(rawPrompt)) {
+      return "Paydalar eşitse payları topla veya çıkar, paydayı aynen yaz! Bir tamı (1), paydaya göre <em>n/n</em> şeklinde kesre çevirebilirsin.";
+    }
+    if (a.type === "matchPairs") return "Önce en emin olduğun iki kartı eşleştir; kalan kartlar arasında anlam ve anahtar kelime bağlantısı kur!";
+    if (a.type === "sortBuckets") return "Her kartın özelliğini düşün: Önce kartı seç (parlasın), ardından ait olduğu grup kutusuna tıkla!";
+    if (a.type === "wordOrder") return "Büyük harfle başlayan kelime genellikle cümlenin başıdır, noktalama işareti olan kelime ise sonda yer alır!";
+    if (a.type === "fillBlank" && Array.isArray(a.wordBank) && a.wordBank.length) {
+      return "Boşluğun hemen önündeki ve arkasındaki ipucu kelimelere bak; kelime kutusundaki seçenekleri cümleye tek tek yerleştirerek anlamı kontrol et.";
+    }
+    if (s.curiosityHook) {
+      return `Slayttaki ana fikri hatırla: ${String(s.curiosityHook).replace(/<[^>]+>/g, " ").trim()}`;
+    }
+    return "Slayttaki görsel şemayı ve kalın yazılmış anahtar kavramları inceleyerek doğru seçeneğe adım adım ulaşabilirsin!";
+  }
+
+  function renderSmartHintControls(container, act, slideObj, opts = {}) {
+    if (!container || !act) return;
+    if (container.querySelector("[data-smart-hint-wrap]")) return;
+    const mode = opts.mode || "full"; // "full" | "quiz"
+    const subjectId = opts.subjectId || "";
+    const hintText = getSmartHint(act, slideObj, mode, subjectId);
+    const solSteps = (mode !== "quiz") ? (act.solutionSteps || (slideObj && slideObj.solutionSteps) || "") : "";
+
+    const wrap = document.createElement("div");
+    wrap.setAttribute("data-smart-hint-wrap", "1");
+    wrap.className = "smart-hint-toolbar";
+
+    if (hintText) {
+      const btnHint = document.createElement("button");
+      btnHint.type = "button";
+      btnHint.className = "btn btn-outline btn-sm smart-hint-btn";
+      btnHint.innerHTML = mode === "quiz" ? "🧭 Düşünme İpucu" : "💡 İpucu Göster";
+
+      const hintBox = document.createElement("div");
+      hintBox.className = "smart-hint-panel" + (mode === "quiz" ? " quiz-subtle" : "");
+      hintBox.innerHTML = mode === "quiz"
+        ? `🧭 <strong>Stratejik Düşünme İpucu:</strong> ${formatMathHtml(hintText)}`
+        : `💡 <strong>Akıllı İpucu:</strong> ${formatMathHtml(hintText)}`;
+
+      btnHint.onclick = (ev) => {
+        const open = hintBox.classList.toggle("show");
+        if (open) {
+          sfx.hint();
+          spawnSparkleBurst(ev.currentTarget);
+        } else {
+          sfx.click();
+        }
+      };
+      wrap.appendChild(btnHint);
+      container.appendChild(wrap);
+      container.appendChild(hintBox);
+    }
+
+    if (solSteps) {
+      const btnSol = document.createElement("button");
+      btnSol.type = "button";
+      btnSol.className = "btn btn-outline btn-sm smart-sol-btn";
+      btnSol.innerHTML = "📖 Adım Adım Çözüm";
+
+      const solBox = document.createElement("div");
+      solBox.className = "smart-sol-panel";
+      solBox.innerHTML = `📖 <strong>Adım Adım Çözüm:</strong><div style="margin-top:4px;">${formatMathHtml(solSteps)}</div>`;
+      btnSol.onclick = () => {
+        const open = solBox.classList.toggle("show");
+        if (open) sfx.flip(); else sfx.click();
+      };
+      wrap.appendChild(btnSol);
+      if (!wrap.parentElement) container.appendChild(wrap);
+      container.appendChild(solBox);
+    }
+  }
+
+  // Micro-Sparkle Burst around clicked interactive elements (weightless, 450ms, zero distraction)
+  function spawnSparkleBurst(elOrEvent) {
+    if (typeof document === "undefined" || document.body.classList.contains("zen-focus")) return;
+    let cx = window.innerWidth / 2, cy = window.innerHeight / 2;
+    if (elOrEvent && typeof elOrEvent.clientX === "number" && elOrEvent.clientX > 0) {
+      cx = elOrEvent.clientX; cy = elOrEvent.clientY;
+    } else if (elOrEvent && elOrEvent.getBoundingClientRect) {
+      const r = elOrEvent.getBoundingClientRect();
+      cx = r.left + r.width / 2; cy = r.top + r.height / 2;
+    }
+    const colors = ["#fbbf24", "#38bdf8", "#a855f7", "#10b981", "#f472b6"];
+    for (let i = 0; i < 9; i++) {
+      const sp = document.createElement("span");
+      sp.className = "jjj-micro-sparkle";
+      const ang = (Math.PI * 2 * i) / 9 + (Math.random() - 0.5) * 0.35;
+      const dist = 24 + Math.random() * 28;
+      sp.style.left = `${cx}px`;
+      sp.style.top = `${cy}px`;
+      sp.style.setProperty("--dx", `${(Math.cos(ang) * dist).toFixed(1)}px`);
+      sp.style.setProperty("--dy", `${(Math.sin(ang) * dist).toFixed(1)}px`);
+      sp.style.background = colors[i % colors.length];
+      document.body.appendChild(sp);
+      setTimeout(() => sp.remove(), 480);
+    }
+  }
+
+  // Non-Distracting Subject-Aware Animated Floating Background (concentrated in outer side margins!)
+  let ambientSubject = "";
+  let ambientAnimStarted = false;
+  function mountAmbientBackground(subjectId = "") {
+    if (subjectId) ambientSubject = String(subjectId).toUpperCase();
+    if (typeof window === "undefined" || typeof document === "undefined") return;
+    if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    if (ambientAnimStarted) return;
+    ambientAnimStarted = true;
+
+    const cvs = document.createElement("canvas");
+    cvs.id = "jjjAmbientCanvas";
+    cvs.className = "jjj-ambient-canvas no-print";
+    document.body.prepend(cvs);
+    const ctx = cvs.getContext("2d");
+
+    let w = window.innerWidth, h = window.innerHeight;
+    const resize = () => {
+      w = window.innerWidth; h = window.innerHeight;
+      cvs.width = w; cvs.height = h;
+    };
+    resize();
+    window.addEventListener("resize", resize);
+
+    let mx = 0, my = 0;
+    window.addEventListener("pointermove", (e) => {
+      mx = (e.clientX / Math.max(1, w) - 0.5) * 14;
+      my = (e.clientY / Math.max(1, h) - 0.5) * 14;
+    }, { passive: true });
+
+    const GLYPHS = {
+      MAT: ["✦", "△", "□", "○", "+", "◇"],
+      FEN: ["✦", "⚛", "○", "✧", "🍃", "★"],
+      TUR: ["✦", "✧", "★", "♪", "○", "✿"],
+      ING: ["✦", "★", "✧", "♪", "○", "◈"],
+      ARP: ["✦", "✧", "★", "◇", "○", "◈"],
+      SOS: ["✦", "✧", "★", "◇", "○", "◈"],
+      TRF: ["✦", "△", "○", "□", "✧", "★"],
+      DIN: ["✦", "✧", "★", "◇", "○", "✿"],
+      DEFAULT: ["✦", "★", "✧", "○", "◇", "△"]
+    };
+    const COLORS = ["#38bdf8", "#818cf8", "#f59e0b", "#34d399", "#f472b6", "#a78bfa"];
+
+    // Place items gently in the LEFT (2%..15%) and RIGHT (85%..98%) margins so center reading area stays 100% calm!
+    const items = Array.from({ length: 18 }, (_, i) => {
+      const leftSide = i % 2 === 0;
+      const rx = leftSide ? (0.02 + Math.random() * 0.13) : (0.85 + Math.random() * 0.13);
+      return {
+        rx,
+        y: Math.random() * h,
+        size: 13 + Math.random() * 14,
+        vy: -0.18 - Math.random() * 0.28,
+        phase: Math.random() * Math.PI * 2,
+        rot: Math.random() * Math.PI * 2,
+        vrot: (Math.random() - 0.5) * 0.008,
+        gIdx: i % 6,
+        color: COLORS[i % COLORS.length],
+        depth: 0.4 + Math.random() * 0.7
+      };
+    });
+
+    function drawFrame() {
+      requestAnimationFrame(drawFrame);
+      if (document.hidden || document.body.classList.contains("zen-focus")) {
+        ctx.clearRect(0, 0, w, h);
+        return;
+      }
+      ctx.clearRect(0, 0, w, h);
+      if (ambientGlowBoost > 0.01) ambientGlowBoost *= 0.94; else ambientGlowBoost = 0;
+      const isDark = document.body.classList.contains("theme-dark") || document.body.classList.contains("theme-space");
+      const baseAlpha = (isDark ? 0.20 : 0.16) + ambientGlowBoost * 0.22;
+      const glyphSet = GLYPHS[ambientSubject] || GLYPHS.DEFAULT;
+
+      items.forEach((it) => {
+        it.y += it.vy - ambientGlowBoost * 0.6;
+        it.phase += 0.015;
+        it.rot += it.vrot;
+        if (it.y < -30) it.y = h + 30;
+        const x = it.rx * w + Math.sin(it.phase) * 10 + mx * it.depth;
+        const y = it.y + my * it.depth;
+
+        ctx.save();
+        ctx.translate(x, y);
+        ctx.rotate(it.rot);
+        ctx.globalAlpha = baseAlpha;
+        ctx.fillStyle = it.color;
+        ctx.font = `700 ${Math.round(it.size * (1 + ambientGlowBoost * 0.25))}px sans-serif`;
+        ctx.textAlign = "center";
+        ctx.textBaseline = "middle";
+        ctx.fillText(glyphSet[it.gIdx], 0, 0);
+        ctx.restore();
+      });
+    }
+    requestAnimationFrame(drawFrame);
+  }
+
   function injectFooter() {
     const el = document.getElementById("siteFooter");
     if (el && window.PLATFORM_CONFIG) {
@@ -3498,7 +3801,20 @@ window.AssemEngine = (function () {
     updateDailyStreak();
     applyTheme();
     injectFooter();
+    mountAmbientBackground();
     trackPageActivity("VISIT");
+
+    // Tactile micro-hover chime & click sparkle on interactive cards/options
+    document.body.addEventListener("pointerenter", (e) => {
+      const t = e.target;
+      if (t && t.matches && t.matches(".option-btn, .match-card, .chip, .word-chip, .lt-btn, .bento-tile")) {
+        sfx.hover();
+      }
+    }, true);
+    document.body.addEventListener("click", (e) => {
+      const t = e.target && e.target.closest && e.target.closest(".option-btn.correct, .btn-primary, .btn-success, .btn-accent, .btn-purple");
+      if (t) spawnSparkleBurst(e);
+    });
   });
 
   return {
@@ -3549,6 +3865,10 @@ window.AssemEngine = (function () {
     renderVerticalMathPad,
     renderInteractiveFractionPad,
     mountLearningToolkit,
+    getSmartHint,
+    renderSmartHintControls,
+    spawnSparkleBurst,
+    mountAmbientBackground,
     getLevelInfo,
     getDailyGoalState,
     getUiStyle,

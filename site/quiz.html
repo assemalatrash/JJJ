@@ -5,7 +5,7 @@
   <meta name="referrer" content="no-referrer" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>3. Bölüm: Değerlendirme Sınavı — JJJ</title>
-  <link rel="stylesheet" href="css/theme.css?v=20261219n" />
+  <link rel="stylesheet" href="css/theme.css?v=20261219p" />
 </head>
 <body>
   <header class="topbar">
@@ -37,8 +37,8 @@
 
   <footer class="site-footer" id="siteFooter"></footer>
 
-  <script src="js/config.js?v=20261219n"></script>
-  <script src="js/engine-core.js?v=20261219n"></script>
+  <script src="js/config.js?v=20261219p"></script>
+  <script src="js/engine-core.js?v=20261219p"></script>
   <script>
     (async function () {
       const quizStartedAt = Date.now();
@@ -130,17 +130,22 @@
       }).join("");
       AssemEngine.tts.bindAudioBars(bodyEl);
       bindInteractiveQuizWidgets(bodyEl);
-      if (data.meta && data.meta.subjectId === "MAT") {
-        allQuestions.forEach(q => {
-          if (q.type === "numeric") {
-            AssemEngine.renderVerticalMathPad(
-              bodyEl.querySelector(`[data-qvmath="${q._qid}"]`),
-              q.prompt || "",
-              bodyEl.querySelector(`#inp_${q._qid}`)
-            );
-          }
-        });
-      }
+      AssemEngine.mountAmbientBackground(data.meta && data.meta.subjectId);
+      allQuestions.forEach(q => {
+        if (data.meta && data.meta.subjectId === "MAT" && q.type === "numeric") {
+          AssemEngine.renderVerticalMathPad(
+            bodyEl.querySelector(`[data-qvmath="${q._qid}"]`),
+            q.prompt || "",
+            bodyEl.querySelector(`#inp_${q._qid}`)
+          );
+        }
+        AssemEngine.renderSmartHintControls(
+          bodyEl.querySelector(`[data-qhint="${q._qid}"]`),
+          q,
+          null,
+          { mode: "quiz", subjectId: (data.meta && data.meta.subjectId) || "" }
+        );
+      });
 
       function renderQuestionCard(q, qid, num) {
         let inputHtml = "";
@@ -251,6 +256,7 @@
             ${q.tableHtml ? `<div style="overflow-x:auto;margin-bottom:10px;">${q.tableHtml}</div>` : ""}
             <p style="margin:0 0 12px;font-weight:700;">${promptHtml}</p>
             ${inputHtml}
+            <div data-qhint="${qid}"></div>
             <div class="feedback-banner" id="fb_${qid}"></div>
           </div>
         `;
