@@ -240,11 +240,65 @@ window.JJJChallenge = (function () {
     };
   }
 
+  function mergePeerScoresIntoBoard(roomCode, peersList) {
+    if (!roomCode || !Array.isArray(peersList) || !peersList.length) return [];
+    const localKey = `jjj_board_${roomCode}`;
+    let board = [];
+    try { board = JSON.parse(localStorage.getItem(localKey) || "[]"); } catch (e) {}
+    peersList.forEach(p => {
+      if (!p || !p.nickname) return;
+      const exists = board.some(b =>
+        String(b.nickname) === String(p.nickname) &&
+        Number(b.score) === Number(p.score) &&
+        Number(b.elapsedSec) === Number(p.elapsedSec)
+      );
+      if (!exists) {
+        board.push({
+          nickname: String(p.nickname).slice(0, 26),
+          avatar: String(p.avatar || "🚀").slice(0, 8),
+          score: Number(p.score || 0),
+          correct: Number(p.correct || 0),
+          total: Number(p.total || 0),
+          elapsedSec: Number(p.elapsedSec || 1),
+          ts: Number(p.ts || Date.now())
+        });
+      }
+    });
+    board.sort((a, b) => (b.score - a.score) || (a.elapsedSec - b.elapsedSec));
+    try { localStorage.setItem(localKey, JSON.stringify(board.slice(0, 50))); } catch (e) {}
+    return board;
+  }
+
+  function encodePeersToken(board) {
+    try {
+      const compact = (board || []).slice(0, 12).map(r => ({
+        nickname: r.nickname, avatar: r.avatar, score: r.score,
+        correct: r.correct, total: r.total, elapsedSec: r.elapsedSec
+      }));
+      return btoa(unescape(encodeURIComponent(JSON.stringify(compact))));
+    } catch (e) { return ""; }
+  }
+
+  function decodePeersToken(tok) {
+    try {
+      if (!tok) return [];
+      const arr = JSON.parse(decodeURIComponent(escape(atob(String(tok)))));
+      return Array.isArray(arr) ? arr : [];
+    } catch (e) { return []; }
+  }
+
   async function submitChallengeScore(roomCode, entry) {
     const localKey = `jjj_board_${roomCode}`;
     let board = [];
     try { board = JSON.parse(localStorage.getItem(localKey) || "[]"); } catch (e) {}
-    board.push({ ...entry, ts: Date.now() });
+    // Aynı oyuncunun aynı odadaki eski kaydını güncelle veya ekle
+    const idx = board.findIndex(b => String(b.nickname) === String(entry.nickname));
+    const rec = { ...entry, ts: Date.now() };
+    if (idx >= 0 && Number(board[idx].score || 0) <= Number(entry.score || 0)) {
+      board[idx] = rec;
+    } else if (idx < 0) {
+      board.push(rec);
+    }
     board.sort((a, b) => (b.score - a.score) || (a.elapsedSec - b.elapsedSec));
     try { localStorage.setItem(localKey, JSON.stringify(board.slice(0, 50))); } catch (e) {}
 
@@ -287,23 +341,30 @@ window.JJJChallenge = (function () {
   }
 
   async function fetchChallengeBoard(roomCode) {
+    let localBoard = [];
+    try { localBoard = JSON.parse(localStorage.getItem(`jjj_board_${roomCode}`) || "[]"); } catch (e) {}
+
     if (fbReady && fbDb) {
       try {
         const snap = await fbDb.ref(`jjj_rooms/${roomCode}/scores`).once("value");
         const val = snap.val() || {};
         const arr = Object.values(val);
-        arr.sort((a, b) => (b.score - a.score) || (a.elapsedSec - b.elapsedSec));
-        if (arr.length) return arr;
+        if (arr.length) {
+          return mergePeerScoresIntoBoard(roomCode, arr);
+        }
       } catch (e) {}
     }
     if (cfg.API_URL) {
       try {
         const r = await fetch(`${cfg.API_URL}?action=getChallengeBoard&roomCode=${encodeURIComponent(roomCode)}`);
         const d = await r.json();
-        if (d.ok && Array.isArray(d.scores)) return d.scores;
+        if (d.ok && Array.isArray(d.scores) && d.scores.length) {
+          return mergePeerScoresIntoBoard(roomCode, d.scores);
+        }
       } catch (e) {}
     }
-    try { return JSON.parse(localStorage.getItem(`jjj_board_${roomCode}`) || "[]"); } catch (e) { return []; }
+    localBoard.sort((a, b) => (b.score - a.score) || (a.elapsedSec - b.elapsedSec));
+    return localBoard;
   }
 
   async function createLiveFirebaseRoom(roomCfg) {
@@ -346,6 +407,9 @@ window.JJJChallenge = (function () {
     extractQuestions,
     submitChallengeScore,
     fetchChallengeBoard,
+    mergePeerScoresIntoBoard,
+    encodePeersToken,
+    decodePeersToken,
     createLiveFirebaseRoom,
     sendEmojiReaction,
     subscribeReactions

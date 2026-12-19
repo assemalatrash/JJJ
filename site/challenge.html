@@ -5,7 +5,7 @@
   <meta name="referrer" content="no-referrer" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Meydan Okuma Arenası — JJJ</title>
-  <link rel="stylesheet" href="css/theme.css?v=20261219p" />
+  <link rel="stylesheet" href="css/theme.css?v=20261219q" />
 </head>
 <body>
   <header class="topbar">
@@ -104,9 +104,9 @@
 
   <footer class="site-footer" id="siteFooter"></footer>
 
-  <script src="js/config.js?v=20261219p"></script>
-  <script src="js/engine-core.js?v=20261219p"></script>
-  <script src="js/challenge-engine.js?v=20261219p"></script>
+  <script src="js/config.js?v=20261219q"></script>
+  <script src="js/engine-core.js?v=20261219q"></script>
+  <script src="js/challenge-engine.js?v=20261219q"></script>
   <script>
     (async function () {
       AssemEngine.renderTopbarHUD();
@@ -191,6 +191,15 @@
         const shareToken = JJJChallenge.encodeRoomConfig(roomCfg);
         const roomLink = `${window.location.origin}${window.location.pathname}?room=${encodeURIComponent(shareToken)}`;
 
+        // URL üzerinden gelen rakip skorlarını (?peers=...) yerel oda tablosuna birleştir
+        const urlPeersTok = new URLSearchParams(window.location.search).get("peers");
+        if (urlPeersTok) {
+          const decodedPeers = JJJChallenge.decodePeersToken(urlPeersTok);
+          if (decodedPeers.length) {
+            JJJChallenge.mergePeerScoresIntoBoard(roomCfg.roomCode, decodedPeers);
+          }
+        }
+
         let qIdx = 0;
         let score = 0;
         let correctCount = 0;
@@ -233,11 +242,20 @@
             elapsedSec
           });
 
-          const teamTotal = board.reduce((acc, r) => acc + Number(r.score || 0), 0);
+          const buildResultShareLink = (curBoard) => {
+            const peersTok = JJJChallenge.encodePeersToken(curBoard);
+            return peersTok ? `${roomLink}&peers=${encodeURIComponent(peersTok)}` : roomLink;
+          };
+          let latestBoard = await JJJChallenge.fetchChallengeBoard(roomCfg.roomCode);
+          let activeShareLink = buildResultShareLink(latestBoard);
+
+          const teamTotal = latestBoard.reduce((acc, r) => acc + Number(r.score || 0), 0);
           const safeGoalPts = Number(roomCfg.goalPts) || 500;
           const coopBanner = roomCfg.mode === "coop_boss"
             ? `<div class="formula-box" style="margin:12px 0;border-color:var(--success);background:rgba(16,185,129,0.12);">🤝 <strong>Takım Toplamı:</strong> ${teamTotal} / ${safeGoalPts} Puan ${teamTotal >= safeGoalPts ? "🏆 TAKIM GÖREVİ BAŞARILDI!" : "— Arkadaşlarını davet et, hedefi birlikte geçin!"}</div>`
             : "";
+
+          const hasCloudSync = Boolean((window.PLATFORM_CONFIG && window.PLATFORM_CONFIG.API_URL) || JJJChallenge.hasFirebaseConfig());
 
           arena.innerHTML = `
             <div style="text-align:center;padding:18px 8px;">
@@ -249,7 +267,7 @@
               ${coopBanner}
               <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:14px;">
                 <button type="button" class="btn btn-accent" id="btnShareChallenge">📤 Veliye Gönder &amp; Paylaş (+40 🪙 Bonus)</button>
-                <button type="button" class="btn btn-primary" id="btnCopyInvite">🔗 Davet Linkini Kopyala</button>
+                <button type="button" class="btn btn-primary" id="btnCopyInvite">🔗 Skorlu Meydan Okuma Linkini Kopyala</button>
                 <a href="honor-board.html?unit=${encodeURIComponent(roomCfg.unitKey)}&section=${encodeURIComponent(roomCfg.section)}" class="btn btn-purple">🏆 Onur Panosu</a>
                 <a href="challenge.html" class="btn btn-outline">🔄 Yeni Oda Kur</a>
               </div>
@@ -259,10 +277,10 @@
           `;
 
           document.getElementById("btnCopyInvite").onclick = async () => {
-            try { await navigator.clipboard.writeText(roomLink); } catch (e) {}
+            try { await navigator.clipboard.writeText(activeShareLink); } catch (e) {}
             const fb = document.getElementById("copyFb");
             fb.className = "feedback-banner show ok";
-            fb.textContent = `Oda davet linki kopyalandı! Oda Kodu: ${roomCfg.roomCode}`;
+            fb.textContent = `Skorlu meydan okuma linki kopyalandı! Arkadaşın bu linkle yarıştığında ikinizin skoru ortak tabloda birleşir (Oda: ${roomCfg.roomCode}).`;
           };
 
           document.getElementById("btnShareChallenge").onclick = () => {
@@ -272,23 +290,64 @@
               unitTitle: `${extracted.meta.title} (${roomCfg.roomCode})`,
               scoreText: `${score} PUAN`,
               badgeText: "MEYDAN OKUMA!",
-              shareUrl: roomLink,
-              shareText: `⚔️ JJJ Meydan Okuma Arenasında "${extracted.meta.title}" görevinde ${score} puan yaptım! (${nick}) Beni geçebilir misin? Katıl: ${roomLink}`
+              shareUrl: activeShareLink,
+              shareText: `⚔️ JJJ Meydan Okuma Arenasında "${extracted.meta.title}" görevinde ${score} puan yaptım! (${nick}) Beni geçebilir misin? Katıl: ${activeShareLink}`
             });
           };
 
-          // Render Leaderboard
-          const liveBoard = await JJJChallenge.fetchChallengeBoard(roomCfg.roomCode);
-          boardEl.style.display = "";
-          boardEl.innerHTML = `
-            <h3 style="margin:0 0 10px;">🏅 Oda Liderlik Tablosu (${AssemEngine.escapeHtml(roomCfg.roomCode)})</h3>
-            <table class="data-table">
-              <thead><tr><th>#</th><th>Kahraman</th><th>Puan</th><th>Doğru</th><th>Süre</th></tr></thead>
-              <tbody>
-                ${liveBoard.map((r, i) => `<tr><td><strong>${i === 0 ? "🥇" : i === 1 ? "🥈" : i === 2 ? "🥉" : (i + 1)}</strong></td><td>${AssemEngine.escapeHtml(r.avatar || "🚀")} ${AssemEngine.escapeHtml(r.nickname)}</td><td><strong>${r.score}</strong></td><td>${r.correct}/${r.total}</td><td>${r.elapsedSec} sn</td></tr>`).join("")}
-              </tbody>
-            </table>
-          `;
+          function renderSharedBoard(rows) {
+            latestBoard = rows || [];
+            activeShareLink = buildResultShareLink(latestBoard);
+            boardEl.style.display = "";
+            const syncPill = hasCloudSync
+              ? `<span class="tag green">🟢 Canlı Bulut Senkronizasyonu Aktif (Otomatik Güncellenir)</span>`
+              : `<span class="tag amber">🔗 P2P Link Senkronizasyonu — Skorlu linki paylaşarak ortak tabloyu birleştir!</span>`;
+            boardEl.innerHTML = `
+              <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+                <div>
+                  <h3 style="margin:0;">🏅 Ortak Oda Liderlik Tablosu (${AssemEngine.escapeHtml(roomCfg.roomCode)})</h3>
+                  <div style="margin-top:4px;">${syncPill}</div>
+                </div>
+                <div style="display:flex;gap:8px;align-items:center;">
+                  <span class="tag purple">👥 ${latestBoard.length} Yarışmacı</span>
+                  <button type="button" class="btn btn-outline btn-sm" id="btnRefreshBoard">🔄 Yenile</button>
+                </div>
+              </div>
+              <table class="data-table">
+                <thead><tr><th>#</th><th>Kahraman</th><th>Puan</th><th>Doğru</th><th>Süre</th></tr></thead>
+                <tbody>
+                  ${latestBoard.map((r, i) => `<tr style="${String(r.nickname) === String(nick) ? "background:rgba(37,99,235,0.08);" : ""}"><td><strong>${i === 0 ? "🥇" : i === 1 ? "🥈" : i === 2 ? "🥉" : (i + 1)}</strong></td><td>${AssemEngine.escapeHtml(r.avatar || "🚀")} ${AssemEngine.escapeHtml(r.nickname)} ${String(r.nickname) === String(nick) ? '<span class="tag" style="font-size:0.7rem;">Sen</span>' : ""}</td><td><strong>${r.score}</strong></td><td>${r.correct}/${r.total}</td><td>${r.elapsedSec} sn</td></tr>`).join("")}
+                </tbody>
+              </table>
+            `;
+            const rfBtn = document.getElementById("btnRefreshBoard");
+            if (rfBtn) {
+              rfBtn.onclick = async () => {
+                rfBtn.textContent = "⏳...";
+                const fresh = await JJJChallenge.fetchChallengeBoard(roomCfg.roomCode);
+                AssemEngine.sfx.click();
+                renderSharedBoard(fresh);
+              };
+            }
+          }
+
+          renderSharedBoard(latestBoard);
+          // Bulut bağlıysa 3 dakika boyunca her 5 saniyede otomatik yenile ki arkadaşın bitirdiğinde tablo canlı güncellensin!
+          if (hasCloudSync) {
+            let polls = 0;
+            const pollInt = setInterval(async () => {
+              polls += 1;
+              if (polls > 36 || !document.body.contains(boardEl)) {
+                clearInterval(pollInt);
+                return;
+              }
+              const fresh = await JJJChallenge.fetchChallengeBoard(roomCfg.roomCode);
+              if (fresh.length !== latestBoard.length) {
+                AssemEngine.sfx.coin();
+                renderSharedBoard(fresh);
+              }
+            }, 5000);
+          }
         }
 
         function renderQuestion() {

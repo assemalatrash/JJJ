@@ -133,6 +133,8 @@ function initSheets_() {
     ovSh.appendRow(["Bugün Aktif Öğrenci Sayısı", '=COUNTIF(Active_Subscribers!E2:E, TEXT(TODAY(),"yyyy-mm-dd"))', nowStr]);
     ovSh.appendRow(["Toplam Tamamlanan Bölüm / Sınav", '=COUNTA(Results!A2:A)', nowStr]);
     ovSh.appendRow(["Toplam Alınan Geri Bildirim", '=COUNTA(Feedback_Log!A2:A)', nowStr]);
+    ovSh.appendRow(["Son 24 Saat Yarışmacı Sayısı", '=COUNTA(Challenge_Scores!A2:A)', nowStr]);
+    ovSh.appendRow(["Aktif Yarışma Odası Sayısı", '=COUNTA(Challenge_Rooms!A2:A)', nowStr]);
   }
   return ss;
 }
@@ -340,15 +342,22 @@ function doGet(e) {
       const subSh = ss.getSheetByName(SHEET_SUBSCRIBERS);
       const fbSh = ss.getSheetByName(SHEET_FEEDBACK);
       const resSh = ss.getSheetByName(SHEET_RESULTS);
+      const chSh = ss.getSheetByName(SHEET_CHALLENGE);
+      const rmSh = ss.getSheetByName(SHEET_ROOMS);
       const today = new Date().toISOString().slice(0, 10);
+      const cutoff24 = Date.now() - 86400000;
       const subRows = subSh ? subSh.getDataRange().getValues().slice(1) : [];
       const activeToday = subRows.filter(r => String(r[4] || "").slice(0, 10) === today).length;
+      const chRows = chSh ? chSh.getDataRange().getValues().slice(1).filter(r => Number(r[0] || 0) >= cutoff24) : [];
+      const rmRows = rmSh ? rmSh.getDataRange().getValues().slice(1).filter(r => Number(r[0] || 0) >= cutoff24) : [];
       return jsonOut_({
         ok: true,
         totalSubscribers: subRows.length,
         activeToday: activeToday,
         totalResults: resSh ? Math.max(0, resSh.getLastRow() - 1) : 0,
-        totalFeedback: fbSh ? Math.max(0, fbSh.getLastRow() - 1) : 0
+        totalFeedback: fbSh ? Math.max(0, fbSh.getLastRow() - 1) : 0,
+        totalContestants24h: chRows.length,
+        activeChallengeRooms: rmRows.length
       });
     }
 
