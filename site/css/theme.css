@@ -1404,5 +1404,34 @@ bdi.ar-rtl,
   box-shadow: 0 4px 10px rgba(0,0,0,0.18);
 }
 
+/* Floating Universal Feedback Button */
+.jjj-feedback-fab {
+  position: fixed;
+  left: 16px;
+  bottom: 16px;
+  z-index: 990;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 10px 15px;
+  border-radius: 999px;
+  border: 2px solid rgba(255,255,255,0.45);
+  background: linear-gradient(135deg, #2563eb, #7c3aed);
+  color: #ffffff;
+  font-weight: 800;
+  font-size: 0.88rem;
+  cursor: pointer;
+  box-shadow: 0 10px 24px rgba(37, 99, 235, 0.35);
+  transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.2s ease;
+}
+.jjj-feedback-fab:hover {
+  transform: translateY(-3px) scale(1.04);
+  box-shadow: 0 14px 28px rgba(124, 58, 237, 0.42);
+}
+@media (max-width: 560px) {
+  .jjj-feedback-fab span { display: none; }
+  .jjj-feedback-fab { padding: 11px 13px; }
+}
+
 
 

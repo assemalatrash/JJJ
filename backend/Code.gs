@@ -6,6 +6,8 @@
  * ============================================================================
  */
 
+const TARGET_SPREADSHEET_ID = "1rmC-_PHerhX1lZJjVIhnN2nNVY4tZpRTo6xHjMiEViY";
+
 const SHEET_STUDENTS = "Students";
 const SHEET_RESULTS = "Results";
 const SHEET_PROGRESS = "Section_Progress";
@@ -15,6 +17,15 @@ const SHEET_CHALLENGE = "Challenge_Scores";
 const SHEET_HONOR = "Honor_Board";
 const SHEET_ROOMS = "Challenge_Rooms";
 const SHEET_LAB_GAMES = "Lab_Game_Activity";
+const SHEET_SUBSCRIBERS = "Active_Subscribers";
+const SHEET_ACTIVITY = "Daily_Activity_Log";
+const SHEET_OVERVIEW = "Platform_Overview";
+
+function getWorkbook_() {
+  const active = SpreadsheetApp.getActiveSpreadsheet();
+  if (active) return active;
+  return SpreadsheetApp.openById(TARGET_SPREADSHEET_ID);
+}
 
 /**
  * ScriptProperties üzerinde benzersiz HMAC gizli anahtarını yönetir.
@@ -74,7 +85,7 @@ function getOrCreateSheet_(ss, name, headers) {
 }
 
 function initSheets_() {
-  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  const ss = getWorkbook_();
   getOrCreateSheet_(ss, SHEET_STUDENTS, [
     "StudentID", "StudentName", "Grade", "AvatarID", "XP", "Coins", "LastActiveISO", "ParentPIN"
   ]);
@@ -93,7 +104,7 @@ function initSheets_() {
     "TimestampISO", "StudentID", "StudentName", "ItemID", "ItemName", "Price"
   ]);
   getOrCreateSheet_(ss, SHEET_FEEDBACK, [
-    "TimestampISO", "ParentOrStudentName", "StudentID", "Topic", "Message"
+    "TimestampISO", "Role", "Nickname", "StudentID", "Topic", "PageContext", "Message"
   ]);
   getOrCreateSheet_(ss, SHEET_CHALLENGE, [
     "TimestampMS", "RoomCode", "Nickname", "Avatar", "Mode", "UnitKey", "Section", "Score", "Correct", "Total", "ElapsedSec"
@@ -107,7 +118,72 @@ function initSheets_() {
   getOrCreateSheet_(ss, SHEET_LAB_GAMES, [
     "TimestampISO", "StudentID", "UnitKey", "SectionType", "LabsCompleted", "GamesCompleted"
   ]);
+  getOrCreateSheet_(ss, SHEET_SUBSCRIBERS, [
+    "StudentID", "Nickname", "Grade", "FirstSeenDate", "LastActiveDate", "TotalSessions", "TotalSectionsDone", "Status"
+  ]);
+  getOrCreateSheet_(ss, SHEET_ACTIVITY, [
+    "Date", "StudentID", "Grade", "PageType", "UnitKey", "Event"
+  ]);
+  const ovSh = getOrCreateSheet_(ss, SHEET_OVERVIEW, [
+    "Metrik (KVKK Anonim İstatistik)", "Değer", "Son Güncelleme"
+  ]);
+  if (ovSh.getLastRow() <= 1) {
+    const nowStr = new Date().toISOString();
+    ovSh.appendRow(["Toplam Benzersiz Abone (Öğrenci)", '=COUNTA(Active_Subscribers!A2:A)', nowStr]);
+    ovSh.appendRow(["Bugün Aktif Öğrenci Sayısı", '=COUNTIF(Active_Subscribers!E2:E, TEXT(TODAY(),"yyyy-mm-dd"))', nowStr]);
+    ovSh.appendRow(["Toplam Tamamlanan Bölüm / Sınav", '=COUNTA(Results!A2:A)', nowStr]);
+    ovSh.appendRow(["Toplam Alınan Geri Bildirim", '=COUNTA(Feedback_Log!A2:A)', nowStr]);
+  }
   return ss;
+}
+
+/**
+ * KVKK Uyumlu Abone ve Aktivite Kaydı:
+ * Kişisel veri (e-posta, IP, telefon, gerçek ad) tutmaz; yalnızca anonim StudentID ve rumuz ile
+ * benzersiz abone sayısını ve günlük aktifliği günceller.
+ */
+function upsertSubscriber_(ss, studentId, nickname, grade, completedDelta) {
+  const safeId = /^STD-[A-Z0-9]{4,12}$/.test(studentId) ? studentId : "STD-ANON";
+  const today = new Date().toISOString().slice(0, 10);
+  const sh = ss.getSheetByName(SHEET_SUBSCRIBERS);
+  if (!sh) return;
+  const rows = sh.getDataRange().getValues();
+  let rowIdx = -1;
+  for (let i = 1; i < rows.length; i++) {
+    if (String(rows[i][0]).trim().toUpperCase() === safeId) {
+      rowIdx = i + 1;
+      break;
+    }
+  }
+  if (rowIdx > 0) {
+    const prev = rows[rowIdx - 1];
+    const sessions = Number(prev[5] || 0) + (completedDelta === 0 ? 1 : 0);
+    const doneTotal = Number(prev[6] || 0) + (completedDelta || 0);
+    sh.getRange(rowIdx, 2, 1, 7).setValues([[
+      sanitizeCell_(nickname || prev[1] || "Kâşif"),
+      sanitizeCell_(grade || prev[2] || "4"),
+      prev[3] || today,
+      today,
+      Math.max(1, sessions),
+      doneTotal,
+      "Aktif"
+    ]]);
+  } else {
+    sh.appendRow([
+      safeId,
+      sanitizeCell_(nickname || "Kâşif"),
+      sanitizeCell_(grade || "4"),
+      today,
+      today,
+      1,
+      completedDelta || 0,
+      "Aktif"
+    ]);
+  }
+  const ovSh = ss.getSheetByName(SHEET_OVERVIEW);
+  if (ovSh && ovSh.getLastRow() >= 2) {
+    ovSh.getRange(2, 3, Math.min(4, ovSh.getLastRow() - 1), 1).setValue(new Date().toISOString());
+  }
 }
 
 /**
@@ -116,7 +192,7 @@ function initSheets_() {
  * Ayrıca Apps Script Zaman Tetikleyicisi (Time-driven trigger) olarak günlük çalıştırılabilir.
  */
 function purgeExpiredChallengeData_(ss) {
-  const workbook = ss || SpreadsheetApp.getActiveSpreadsheet();
+  const workbook = ss || getWorkbook_();
   const cutoff = Date.now() - 86400000;
   [SHEET_CHALLENGE, SHEET_ROOMS].forEach(sheetName => {
     const sh = workbook.getSheetByName(sheetName);
@@ -260,6 +336,22 @@ function doGet(e) {
       return jsonOut_({ ok: true, progress: matchedProg, recentResults: matchedRes });
     }
 
+    if (action === "getStats") {
+      const subSh = ss.getSheetByName(SHEET_SUBSCRIBERS);
+      const fbSh = ss.getSheetByName(SHEET_FEEDBACK);
+      const resSh = ss.getSheetByName(SHEET_RESULTS);
+      const today = new Date().toISOString().slice(0, 10);
+      const subRows = subSh ? subSh.getDataRange().getValues().slice(1) : [];
+      const activeToday = subRows.filter(r => String(r[4] || "").slice(0, 10) === today).length;
+      return jsonOut_({
+        ok: true,
+        totalSubscribers: subRows.length,
+        activeToday: activeToday,
+        totalResults: resSh ? Math.max(0, resSh.getLastRow() - 1) : 0,
+        totalFeedback: fbSh ? Math.max(0, fbSh.getLastRow() - 1) : 0
+      });
+    }
+
     if (action === "verifyCertificate") {
       const code = String(params.code || "").trim().toUpperCase();
       if (!/^AA-[0-9A-F]{8,10}$/.test(code)) {
@@ -332,9 +424,10 @@ function doPost(e) {
         stSh.appendRow([studentId, studentName, grade, avatarId, xp, coins, now, pin ? "'" + pin : ""]);
       }
 
-      // 2. Append Result Log
+      // 2. Append Result Log + Update KVKK Subscriber Counter
       const resSh = ss.getSheetByName(SHEET_RESULTS);
       resSh.appendRow([now, studentId, studentName, grade, unitKey, sectionType, scorePct, attempts, xp, coins, vCode, detailsJson]);
+      upsertSubscriber_(ss, studentId, studentName, grade, 1);
 
       // 2b. Optional Lab & Educational Game Engagement Log
       const detObj = (body.details && typeof body.details === "object") ? body.details : {};
@@ -466,15 +559,33 @@ function doPost(e) {
       return jsonOut_({ ok: true, savedAt: now });
     }
 
+    if (action === "trackActivity") {
+      const rawId = String(body.studentId || "STD-ANON").trim().toUpperCase();
+      const studentId = /^STD-[A-Z0-9]{4,12}$/.test(rawId) ? rawId : "STD-ANON";
+      const nickname = String(body.nickname || "Misafir").trim().slice(0, 32);
+      const grade = String(body.grade || "4").slice(0, 4);
+      const pageType = sanitizeCell_(String(body.pageType || "HOME").toUpperCase().slice(0, 20));
+      const unitKey = sanitizeCell_(String(body.unitKey || "-").toUpperCase().slice(0, 24));
+      const evt = sanitizeCell_(String(body.event || "VISIT").toUpperCase().slice(0, 24));
+      const today = now.slice(0, 10);
+
+      upsertSubscriber_(ss, studentId, nickname, grade, 0);
+      const actSh = ss.getSheetByName(SHEET_ACTIVITY);
+      if (actSh) {
+        actSh.appendRow([today, studentId, sanitizeCell_(grade), pageType, unitKey, evt]);
+      }
+      return jsonOut_({ ok: true, savedAt: now });
+    }
+
     if (action === "submitFeedback") {
       const sh = ss.getSheetByName(SHEET_FEEDBACK);
-      sh.appendRow([
-        now,
-        sanitizeCell_(String(body.name || "").slice(0, 60)),
-        sanitizeCell_(String(body.studentId || "").slice(0, 20)),
-        sanitizeCell_(String(body.topic || "Genel").slice(0, 40)),
-        sanitizeCell_(String(body.message || "").slice(0, 2000))
-      ]);
+      const role = sanitizeCell_(String(body.role || "Kullanıcı").slice(0, 24));
+      const nick = sanitizeCell_(String(body.name || "Misafir").slice(0, 50));
+      const sid = sanitizeCell_(String(body.studentId || "").slice(0, 20));
+      const topic = sanitizeCell_(String(body.topic || "Genel").slice(0, 40));
+      const pageCtx = sanitizeCell_(String(body.pageContext || "-").slice(0, 60));
+      const msg = sanitizeCell_(String(body.message || "").slice(0, 2000));
+      sh.appendRow([now, role, nick, sid, topic, pageCtx, msg]);
       return jsonOut_({ ok: true, savedAt: now });
     }
 

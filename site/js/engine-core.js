@@ -2524,6 +2524,158 @@ window.AssemEngine = (function () {
     });
   }
 
+  // 14. Evrensel Geri Bildirim (Öğrenci / Veli / Öğretmen) ve KVKK Uyumlu Aktivite Takibi
+  function getPageContextInfo() {
+    const file = (window.location.pathname.split("/").pop() || "index.html").toLowerCase();
+    const params = new URLSearchParams(window.location.search || "");
+    const unitKey = (params.get("unit") || "").toUpperCase();
+    let pageType = "HOME";
+    if (file.includes("lesson")) pageType = "LESSON";
+    else if (file.includes("practice")) pageType = "PRACTICE";
+    else if (file.includes("quiz")) pageType = "QUIZ";
+    else if (file.includes("challenge")) pageType = "CHALLENGE";
+    else if (file.includes("parent")) pageType = "PARENT_PORTAL";
+    else if (file.includes("honor")) pageType = "HONOR_BOARD";
+    return { file, pageType, unitKey: unitKey || "-" };
+  }
+
+  function trackPageActivity(eventName = "VISIT") {
+    const p = loadProfile();
+    const ctx = getPageContextInfo();
+    const today = new Date().toISOString().slice(0, 10);
+    const dedupKey = `jjj_act_${today}_${ctx.pageType}_${ctx.unitKey}_${eventName}`;
+    try {
+      if (sessionStorage.getItem(dedupKey) === "1") return;
+      sessionStorage.setItem(dedupKey, "1");
+    } catch (e) {}
+
+    syncToBackend("trackActivity", {
+      studentId: p.studentId,
+      nickname: sanitizePublicNickname(p.name || "Misafir"),
+      grade: p.grade || "4",
+      pageType: ctx.pageType,
+      unitKey: ctx.unitKey,
+      event: eventName
+    });
+  }
+
+  function openFeedbackModal() {
+    const p = loadProfile();
+    const ctx = getPageContextInfo();
+    const existing = document.getElementById("jjjFeedbackBackdrop");
+    if (existing) existing.remove();
+
+    const backdrop = document.createElement("div");
+    backdrop.id = "jjjFeedbackBackdrop";
+    backdrop.className = "modal-backdrop open";
+    backdrop.style.zIndex = "9999";
+    backdrop.innerHTML = `
+      <div class="modal-box" style="max-width:520px;text-align:left;">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+          <h3 style="margin:0;">💬 Platform Geri Bildirim &amp; Geliştirme</h3>
+          <button type="button" class="btn btn-outline btn-sm" id="fbModalClose">✕</button>
+        </div>
+        <p style="margin:0 0 12px;font-size:0.86rem;color:var(--text-muted);">
+          Görüş, öneri veya hata bildirimlerin JJJ Platformunu daha da güzelleştirir!
+        </p>
+
+        <div style="font-weight:800;font-size:0.86rem;margin-bottom:6px;">Kimsiniz?</div>
+        <div class="fb-role-group" id="fbRoleGroup" style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;">
+          <button type="button" class="btn btn-primary btn-sm" data-fb-role="Öğrenci">🎒 Öğrenci</button>
+          <button type="button" class="btn btn-outline btn-sm" data-fb-role="Veli">👨‍👩‍👧 Veli</button>
+          <button type="button" class="btn btn-outline btn-sm" data-fb-role="Öğretmen">👩‍🏫 Öğretmen</button>
+        </div>
+
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px;">
+          <div>
+            <label style="font-size:0.8rem;font-weight:700;display:block;margin-bottom:4px;">Konu</label>
+            <select id="fbTopicSel" class="select-input" style="width:100%;">
+              <option value="Öneri / Geliştirme">✨ Öneri / Geliştirme</option>
+              <option value="Hata Bildirimi">🐞 Hata Bildirimi</option>
+              <option value="İçerik / Soru">📚 İçerik / Soru</option>
+              <option value="Ses / Görsel">🔊 Ses / Görsel</option>
+              <option value="Genel Görüş">💡 Genel Görüş</option>
+            </select>
+          </div>
+          <div>
+            <label style="font-size:0.8rem;font-weight:700;display:block;margin-bottom:4px;">Rumuz (İsteğe Bağlı)</label>
+            <input type="text" id="fbNickInp" class="text-input" style="width:100%;" maxlength="32" value="${escapeHtml(p.name || "")}" placeholder="Örn: Cesur Kâşif" />
+          </div>
+        </div>
+
+        <label style="font-size:0.8rem;font-weight:700;display:block;margin-bottom:4px;">Mesajınız</label>
+        <textarea id="fbMsgInp" class="text-input" rows="4" style="width:100%;resize:vertical;" placeholder="Fikrinizi, beğendiğiniz yönleri veya düzeltilmesini istediğiniz noktayı yazın..."></textarea>
+
+        <div style="margin:8px 0 12px;font-size:0.78rem;color:var(--text-muted);">
+          🛡️ <strong>KVKK Güvencesi:</strong> Lütfen gerçek ad-soyad, telefon veya e-posta gibi kişisel veriler paylaşmayın.
+        </div>
+
+        <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;">
+          <a class="btn btn-outline btn-sm" id="fbMailFallback" href="mailto:assem.atrash.aa@gmail.com?subject=${encodeURIComponent("JJJ Geri Bildirim")}">✉️ E-posta</a>
+          <button type="button" class="btn btn-success" id="fbSendBtn">🚀 Gönder</button>
+        </div>
+        <div class="feedback-banner" id="fbStatusBanner" style="margin-top:10px;"></div>
+      </div>
+    `;
+    document.body.appendChild(backdrop);
+
+    let selectedRole = "Öğrenci";
+    backdrop.querySelectorAll("[data-fb-role]").forEach(btn => {
+      btn.onclick = () => {
+        selectedRole = btn.dataset.fbRole || "Öğrenci";
+        backdrop.querySelectorAll("[data-fb-role]").forEach(b => {
+          b.className = b === btn ? "btn btn-primary btn-sm" : "btn btn-outline btn-sm";
+        });
+        sfx.click();
+      };
+    });
+
+    backdrop.querySelector("#fbModalClose").onclick = () => backdrop.remove();
+    backdrop.onclick = (e) => { if (e.target === backdrop) backdrop.remove(); };
+
+    backdrop.querySelector("#fbSendBtn").onclick = async () => {
+      const msg = (backdrop.querySelector("#fbMsgInp").value || "").trim();
+      const status = backdrop.querySelector("#fbStatusBanner");
+      if (msg.length < 4) {
+        status.className = "feedback-banner show err";
+        status.textContent = "Lütfen en az birkaç kelimelik bir geri bildirim yazın.";
+        sfx.wrong();
+        return;
+      }
+      const topic = backdrop.querySelector("#fbTopicSel").value;
+      const nick = sanitizePublicNickname(backdrop.querySelector("#fbNickInp").value || p.name || "Misafir");
+      const pageContext = `${ctx.pageType}${ctx.unitKey !== "-" ? " • " + ctx.unitKey : ""}`;
+      const btn = backdrop.querySelector("#fbSendBtn");
+      btn.disabled = true;
+      btn.textContent = "Gönderiliyor...";
+
+      const res = await syncToBackend("submitFeedback", {
+        role: selectedRole,
+        name: nick,
+        studentId: p.studentId,
+        topic,
+        pageContext,
+        message: msg
+      });
+
+      try {
+        const q = JSON.parse(localStorage.getItem("jjj_feedback_queue") || "[]");
+        q.push({ ts: new Date().toISOString(), role: selectedRole, name: nick, studentId: p.studentId, topic, pageContext, message: msg });
+        localStorage.setItem("jjj_feedback_queue", JSON.stringify(q.slice(-20)));
+      } catch (e) {}
+
+      sfx.correct();
+      fireConfetti(28);
+      showMascotCheer("💬 Geri bildirimin için çok teşekkürler! Birlikte gelişiyoruz.");
+      status.className = "feedback-banner show ok";
+      status.textContent = res.mode === "local_only"
+        ? "✅ Geri bildiriminiz kaydedildi! (Google Sheet API URL bağlandığında tabloya otomatik işlenir.)"
+        : "✅ Geri bildiriminiz doğrudan geliştirici Google Sheet tablosuna iletildi. Teşekkür ederiz!";
+      btn.textContent = "✓ İletildi";
+      setTimeout(() => { if (backdrop.parentNode) backdrop.remove(); }, 2100);
+    };
+  }
+
   function injectFooter() {
     const el = document.getElementById("siteFooter");
     if (el && window.PLATFORM_CONFIG) {
@@ -2534,8 +2686,11 @@ window.AssemEngine = (function () {
           <a href="gizlilik.html">Gizlilik ve Çerez Politikası</a>
           <a href="kullanim-kosullari.html">Kullanım Koşulları</a>
           <a href="hakkimizda.html">Hakkımızda & İletişim</a>
+          <a href="#" id="footerFeedbackLink">💬 Geri Bildirim Gönder</a>
         </div>
       `;
+      const fLink = document.getElementById("footerFeedbackLink");
+      if (fLink) fLink.onclick = (e) => { e.preventDefault(); openFeedbackModal(); };
     }
     const hud = document.querySelector(".topbar .hud-group");
     if (hud && !hud.querySelector("[data-jjj-theme-toggle]")) {
@@ -2547,12 +2702,23 @@ window.AssemEngine = (function () {
       btn.onclick = () => { toggleDarkMode(); sfx.click(); };
       hud.prepend(btn);
     }
+    if (!document.getElementById("jjjFloatingFeedbackBtn")) {
+      const fab = document.createElement("button");
+      fab.id = "jjjFloatingFeedbackBtn";
+      fab.type = "button";
+      fab.className = "jjj-feedback-fab no-print";
+      fab.title = "Öğrenci, Veli ve Öğretmen Geri Bildirimi";
+      fab.innerHTML = "💬 <span>Geri Bildirim</span>";
+      fab.onclick = () => { sfx.click(); openFeedbackModal(); };
+      document.body.appendChild(fab);
+    }
   }
 
   document.addEventListener("DOMContentLoaded", () => {
     updateDailyStreak();
     applyTheme();
     injectFooter();
+    trackPageActivity("VISIT");
   });
 
   return {
@@ -2598,6 +2764,8 @@ window.AssemEngine = (function () {
     generateShareCardDataUrl,
     claimParentShareBonus,
     openShareModal,
+    openFeedbackModal,
+    trackPageActivity,
     sanitizePublicNickname,
     updateDailyStreak,
     getWeeklyQuestState,
