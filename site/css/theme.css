@@ -742,27 +742,32 @@ html[data-theme="dark"] .match-card:hover:not(:disabled) {
 
 html[data-theme="dark"] .option-btn.selected,
 html[data-theme="dark"] .match-card.selected,
-html[data-theme="dark"] .chip.active {
-  border-color: #60a5fa;
-  background: linear-gradient(135deg, #2563eb, #1d4ed8);
-  color: #ffffff;
-  box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.35);
+html[data-theme="dark"] .chip.active,
+body.theme-dark .match-card.selected,
+body.theme-space .match-card.selected {
+  border-color: #93c5fd !important;
+  background: linear-gradient(135deg, #2563eb, #1d4ed8) !important;
+  color: #ffffff !important;
+  box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.45) !important;
 }
 
 html[data-theme="dark"] .option-btn.correct,
 html[data-theme="dark"] .match-card.matched,
-html[data-theme="dark"] .chip.placed-ok {
-  border-color: #10b981;
-  background: rgba(16, 185, 129, 0.24);
-  color: #a7f3d0;
+html[data-theme="dark"] .chip.placed-ok,
+body.theme-dark .match-card.matched,
+body.theme-space .match-card.matched {
+  border-color: #10b981 !important;
+  background: rgba(16, 185, 129, 0.28) !important;
+  color: #a7f3d0 !important;
 }
 
 html[data-theme="dark"] .option-btn.wrong,
 html[data-theme="dark"] .match-card.wrong-flash,
-html[data-theme="dark"] .chip.placed-err {
-  border-color: #ef4444;
-  background: rgba(239, 68, 68, 0.24);
-  color: #fecaca;
+html[data-theme="dark"] .chip.placed-err,
+body.theme-dark .match-card.wrong-flash {
+  border-color: #ef4444 !important;
+  background: rgba(239, 68, 68, 0.28) !important;
+  color: #fecaca !important;
 }
 
 html[data-theme="dark"] .activity-box {
