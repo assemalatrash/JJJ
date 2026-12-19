@@ -1,0 +1,764 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Matematik",
+    "subjectId": "MAT",
+    "unit": 1,
+    "lang": "tr",
+    "coverImage": "assets/img/g4_mat_u1_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-MAT-U1-PRACTICE",
+    "title": "1. Ünite: Doğal Sayılar, Toplama ve Çıkarma — Kapsamlı Alıştırmalar ve Etkinlikler",
+    "subtitle": "4, 5 ve 6 Basamaklı Sayılar • Bölükler • Yuvarlama • Sıralama • Toplama ve Çıkarma"
+  },
+  "slides": [
+    {
+      "title": "Görsel Kavram Isınması: Bölük Dedektifi",
+      "funIntro": "Dedektif büyütecini al! Tablodaki 6 basamaklı sayının şifresini çözelim.",
+      "svgHtml": "<svg viewBox=\"0 0 610 155\" width=\"100%\" style=\"max-width:610px;background:#f8fafc;border-radius:12px;border:1px solid #e2e8f0;\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"305\" y=\"22\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#0f172a\">Şifreli Sayı Tablosu</text><rect x=\"20\" y=\"30\" width=\"280\" height=\"24\" rx=\"6\" fill=\"#2563eb\"/><text x=\"160\" y=\"46\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#ffffff\">BİNLER BÖLÜĞÜ</text><rect x=\"305\" y=\"30\" width=\"280\" height=\"24\" rx=\"6\" fill=\"#d97706\"/><text x=\"445\" y=\"46\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#ffffff\">BİRLER BÖLÜĞÜ</text><rect x=\"20\" y=\"58\" width=\"90\" height=\"32\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><text x=\"65\" y=\"79\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">Yüz Binler</text><rect x=\"20\" y=\"94\" width=\"90\" height=\"44\" rx=\"6\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"65\" y=\"123\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"800\" fill=\"#0f172a\">3</text><rect x=\"115\" y=\"58\" width=\"90\" height=\"32\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><text x=\"160\" y=\"79\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">On Binler</text><rect x=\"115\" y=\"94\" width=\"90\" height=\"44\" rx=\"6\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"160\" y=\"123\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"800\" fill=\"#0f172a\">0</text><rect x=\"210\" y=\"58\" width=\"90\" height=\"32\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><text x=\"255\" y=\"79\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">Binler</text><rect x=\"210\" y=\"94\" width=\"90\" height=\"44\" rx=\"6\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"255\" y=\"123\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"800\" fill=\"#0f172a\">7</text><rect x=\"305\" y=\"58\" width=\"90\" height=\"32\" rx=\"6\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.5\"/><text x=\"350\" y=\"79\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">Yüzler</text><rect x=\"305\" y=\"94\" width=\"90\" height=\"44\" rx=\"6\" fill=\"#ffffff\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"350\" y=\"123\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"800\" fill=\"#0f172a\">4</text><rect x=\"400\" y=\"58\" width=\"90\" height=\"32\" rx=\"6\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.5\"/><text x=\"445\" y=\"79\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">Onlar</text><rect x=\"400\" y=\"94\" width=\"90\" height=\"44\" rx=\"6\" fill=\"#ffffff\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"445\" y=\"123\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"800\" fill=\"#0f172a\">9</text><rect x=\"495\" y=\"58\" width=\"90\" height=\"32\" rx=\"6\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.5\"/><text x=\"540\" y=\"79\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">Birler</text><rect x=\"495\" y=\"94\" width=\"90\" height=\"44\" rx=\"6\" fill=\"#ffffff\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"540\" y=\"123\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"800\" fill=\"#0f172a\">2</text></svg>",
+      "hint": "Binler bölüğündeki rakamları soldan sağa oku ve sonuna 'bin' ekle.",
+      "solutionSteps": "<ol><li>Binler bölüğü: <strong>307</strong> → üç yüz yedi bin</li><li>Birler bölüğü: <strong>492</strong> → dört yüz doksan iki</li></ol>",
+      "explanation": "307 492 sayısı 'üç yüz yedi bin dört yüz doksan iki' diye okunur.",
+      "activity": {
+        "type": "mcq",
+        "title": "Tablodaki Sayının Okunuşu",
+        "prompt": "Yukarıdaki tabloda gösterilen sayının doğru okunuşu hangisidir?",
+        "options": [
+          "Otuz yedi bin dört yüz doksan iki",
+          "Üç yüz yedi bin dört yüz doksan iki",
+          "Üç yüz yetmiş bin dört yüz doksan iki",
+          "Üç yüz yedi bin dört yüz yirmi dokuz"
+        ],
+        "answerIndex": 1,
+        "explanation": "Binler bölüğü 307, birler bölüğü 492'dir."
+      }
+    },
+    {
+      "title": "Rehberli Tablo Egzersizi: Basamak Değerleri",
+      "funIntro": "Aynı rakam farklı koltukta oturunca değeri tamamen değişir!",
+      "hint": "Binler basamağındaki rakam 1 000 ile, onlar basamağındaki rakam 10 ile çarpılır.",
+      "solutionSteps": "<ol><li>78 435 sayısında binler basamağı <strong>8</strong> → 8 · 1 000 = 8 000.</li><li>Onlar basamağı <strong>3</strong> → 3 · 10 = 30.</li><li>Toplam: 8 000 + 30 = 8 030.</li></ol>",
+      "explanation": "Binler (8 000) ve onlar (30) basamak değerleri toplamı 8 030'dur.",
+      "activity": {
+        "type": "numeric",
+        "title": "Basamak Değerleri Toplamı",
+        "prompt": "78 435 sayısındaki 8 ve 3 rakamlarının basamak değerleri toplamı kaçtır?",
+        "answer": 8030,
+        "unit": "",
+        "explanation": "8 000 + 30 = 8 030."
+      }
+    },
+    {
+      "title": "Rakam Kartları Mücadelesi",
+      "funIntro": "Elinde 5 sihirli rakam kartı var: 4, 0, 9, 2, 7. Hepsini birer kez kullan!",
+      "hint": "En büyük sayıyı yazmak için en büyük rakamı en sola (on binler basamağına) koy.",
+      "solutionSteps": "<ol><li>Rakamları büyükten küçüğe sırala: 9, 7, 4, 2, 0.</li><li>Sayı: <strong>97 420</strong>.</li></ol>",
+      "explanation": "Rakamları büyükten küçüğe dizerek 97 420 elde edilir.",
+      "activity": {
+        "type": "numeric",
+        "title": "En Büyük 5 Basamaklı Sayı",
+        "prompt": "4, 0, 9, 2, 7 rakamlarını birer kez kullanarak yazabileceğin EN BÜYÜK 5 basamaklı doğal sayı kaçtır?",
+        "answer": 97420,
+        "unit": "",
+        "explanation": "97 420 oluşturulabilecek en büyük 5 basamaklı sayıdır."
+      }
+    },
+    {
+      "title": "Sayı Yolculuğu Masa Oyunu",
+      "funIntro": "Zar attın ve +100 ile +1 000 taşlarından geçerek bitiş karesine yürüyorsun!",
+      "svgHtml": "<svg viewBox=\"0 0 600 120\" width=\"100%\" style=\"max-width:600px;background:#f8fafc;border-radius:12px;border:1px solid #e2e8f0;\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"300\" y=\"26\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#0f172a\">Masa Oyunu Rotası</text><line x1=\"40\" y1=\"68\" x2=\"560\" y2=\"68\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"565,68 553,62 553,74\" fill=\"#334155\"/><polygon points=\"35,68 47,62 47,74\" fill=\"#334155\"/><line x1=\"60.0\" y1=\"58\" x2=\"60.0\" y2=\"78\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"60.0\" cy=\"68\" r=\"5\" fill=\"#2563eb\"/><text x=\"60.0\" y=\"100\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#0f172a\">4 850</text><line x1=\"180.0\" y1=\"58\" x2=\"180.0\" y2=\"78\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"180.0\" cy=\"68\" r=\"5\" fill=\"#2563eb\"/><text x=\"180.0\" y=\"100\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#0f172a\">5 850</text><line x1=\"300.0\" y1=\"58\" x2=\"300.0\" y2=\"78\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"300.0\" cy=\"68\" r=\"5\" fill=\"#2563eb\"/><text x=\"300.0\" y=\"100\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#0f172a\">6 850</text><line x1=\"420.0\" y1=\"58\" x2=\"420.0\" y2=\"78\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"420.0\" cy=\"68\" r=\"5\" fill=\"#2563eb\"/><text x=\"420.0\" y=\"100\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#0f172a\">6 950</text><line x1=\"540.0\" y1=\"58\" x2=\"540.0\" y2=\"78\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"540.0\" cy=\"68\" r=\"7\" fill=\"#ef4444\"/><text x=\"540.0\" y=\"100\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#b91c1c\">7 050</text></svg>",
+      "hint": "Önce iki kez biner ekle, sonra iki kez yüzer ekle.",
+      "solutionSteps": "<ol><li>4 850 + 1 000 = 5 850</li><li>5 850 + 1 000 = 6 850</li><li>6 850 + 100 = 6 950</li><li>6 950 + 100 = <strong>7 050</strong></li></ol>",
+      "explanation": "İki biner (+2 000) ve iki yüzer (+200) adım toplamda +2 200 ekler.",
+      "activity": {
+        "type": "numeric",
+        "title": "Bitiş Karesini Bul",
+        "prompt": "4 850'den başlayıp 2 kez biner, ardından 2 kez yüzer ileri sayarsan hangi sayıya varırsın?",
+        "answer": 7050,
+        "unit": "",
+        "explanation": "4 850 + 2 200 = 7 050."
+      }
+    },
+    {
+      "title": "Şifreli Örüntü Bulmacası",
+      "funIntro": "Kasa şifresini açmak için gizli örüntünün bozuk halkasını değil, sıradaki halkasını bul!",
+      "hint": "Ardışık sayılar arasındaki azalma miktarına bak: 120 − 108 = ?",
+      "solutionSteps": "<ol><li>120 − 108 = 12 (her adımda 12 azalıyor).</li><li>108 − 12 = 96; 96 − 12 = 84.</li><li>84 − 12 = <strong>72</strong>.</li></ol>",
+      "explanation": "Kuralı −12 olan azalan örüntünün 5. terimi 72'dir.",
+      "activity": {
+        "type": "numeric",
+        "title": "Azalan Örüntü Şifresi",
+        "prompt": "120, 108, 96, 84, ? örüntüsünde '?' yerine kaç yazılmalıdır?",
+        "answer": 72,
+        "unit": "",
+        "explanation": "84 − 12 = 72."
+      }
+    },
+    {
+      "title": "Sınıflandırma: En Yakın Onluğa Yuvarlama",
+      "funIntro": "Sayıları doğru yuvarlama kovalarına hızlıca yerleştirelim!",
+      "hint": "Birler basamağı 1–4 ise aşağı (350), 5–9 ise yukarı (360) yuvarlanır.",
+      "solutionSteps": "<ol><li>352 ve 354 → 350'ye yuvarlanır.</li><li>355 ve 358 → 360'a yuvarlanır.</li></ol>",
+      "explanation": "Birler basamağı 5 ve üzeri olanlar üst onluğa çıkar.",
+      "activity": {
+        "type": "sortBuckets",
+        "title": "Onluk Yuvarlama Kutuları",
+        "prompt": "Verilen sayıları en yakın onluğuna göre sınıflandır.",
+        "buckets": [
+          {
+            "id": "b350",
+            "label": "350'ye Yuvarlananlar"
+          },
+          {
+            "id": "b360",
+            "label": "360'a Yuvarlananlar"
+          }
+        ],
+        "items": [
+          {
+            "id": "n1",
+            "label": "352",
+            "bucketId": "b350",
+            "bucket": "b350"
+          },
+          {
+            "id": "n2",
+            "label": "355",
+            "bucketId": "b360",
+            "bucket": "b360"
+          },
+          {
+            "id": "n3",
+            "label": "354",
+            "bucketId": "b350",
+            "bucket": "b350"
+          },
+          {
+            "id": "n4",
+            "label": "358",
+            "bucketId": "b360",
+            "bucket": "b360"
+          }
+        ],
+        "explanation": "352 ve 354 → 350; 355 ve 358 → 360."
+      }
+    },
+    {
+      "title": "El İşi Etkinliği: Karton Abaküs Atölyesi",
+      "funIntro": "Karton ve boncuklarla kendi 6 çubuklu abaküsünü tasarladığını hayal et!",
+      "image": "assets/img/g4_mat_u1_cover.webp",
+      "hint": "Her çubuktaki boncuk sayısı o basamaktaki rakamı verir. Boş çubuk 0 demektir.",
+      "solutionSteps": "<ol><li>On binler: 5 boncuk, Binler: 0 boncuk, Yüzler: 6 boncuk, Onlar: 2 boncuk, Birler: 4 boncuk.</li><li>Oluşan sayı: <strong>50 624</strong>.</li></ol>",
+      "explanation": "Boş çubuklar 0 olarak yazılır, böylece 50 624 elde edilir.",
+      "activity": {
+        "type": "numeric",
+        "title": "Abaküs Sayısını Yaz",
+        "prompt": "On binler çubuğunda 5, binler çubuğunda 0, yüzler çubuğunda 6, onlar çubuğunda 2, birler çubuğunda 4 boncuk olan sayı kaçtır?",
+        "answer": 50624,
+        "unit": "",
+        "explanation": "50 624 doğru cevaptır."
+      }
+    },
+    {
+      "title": "Zihinden Çıkarma Ritmi",
+      "funIntro": "Şimdi kağıt kalem bırak! Sadece yüzler ve onlar basamağına odaklanarak ritim tut.",
+      "hint": "872'den 50 çıkarırken sadece 7 onluktan 5 onluk eksilt.",
+      "solutionSteps": "<ol><li>Yüzler (8) ve birler (2) değişmez.</li><li>Onlar: 7 − 5 = 2.</li><li>Sonuç: <strong>822</strong>.</li></ol>",
+      "explanation": "872 − 50 = 822.",
+      "activity": {
+        "type": "numeric",
+        "title": "Zihinden Hızlı Atış",
+        "prompt": "872 − 50 işleminin zihinden sonucu kaçtır?",
+        "answer": 822,
+        "unit": "",
+        "explanation": "70 − 50 = 20 olduğu için 872 − 50 = 822 olur."
+      }
+    },
+    {
+      "title": "3 Adımlı Alıştırma: Park Ziyaretçileri",
+      "funIntro": "Hafta sonu botanik parkını gezen ziyaretçilerin farkını adım adım hesaplayalım!",
+      "hint": "'Kaç kişi fazladır?' sorusu çıkarma işlemi gerektirir.",
+      "solutionSteps": "<ol><li>Kural: Fark = Cumartesi − Pazar</li><li>İşlem: 4 620 − 2 875</li><li>Sonuç: <strong>1 745</strong> ziyaretçi.</li></ol>",
+      "explanation": "4 620 − 2 875 = 1 745 ziyaretçi fazladır.",
+      "activity": {
+        "type": "problem3line",
+        "title": "Botanik Park Ziyaretçi Farkı",
+        "prompt": "Cumartesi günü parka 4 620, Pazar günü 2 875 ziyaretçi geldi. Cumartesi günü Pazar gününden kaç kişi fazla gelmiştir?",
+        "line1": [
+          {
+            "t": "text",
+            "v": "Fark = Cumartesi"
+          },
+          {
+            "t": "slot",
+            "id": "u1p_s1",
+            "options": [
+              "+",
+              "−",
+              "·"
+            ],
+            "answer": "−"
+          },
+          {
+            "t": "text",
+            "v": "Pazar"
+          }
+        ],
+        "line2": [
+          {
+            "t": "text",
+            "v": "Fark ="
+          },
+          {
+            "t": "input",
+            "id": "u1p_i1",
+            "answer": 4620
+          },
+          {
+            "t": "text",
+            "v": "−"
+          },
+          {
+            "t": "input",
+            "id": "u1p_i2",
+            "answer": 2875
+          }
+        ],
+        "line3": {
+          "label": "Fark =",
+          "answer": 1745,
+          "tolerance": 0.01,
+          "unit": "(kişi)",
+          "unitOptions": [
+            "(kişi)",
+            "(TL)",
+            "(metre)",
+            "(saat)"
+          ]
+        },
+        "explanation": "4 620 − 2 875 = 1 745 kişi."
+      }
+    },
+    {
+      "title": "Ünite Sonu Tekrarı: Yanlış İfadeyi Bul!",
+      "funIntro": "Dört ifadeden üçü tamamen doğru, ama biri gizlice hatalı! Hatalı olanı yakala.",
+      "hint": "Her seçeneği tek tek basamak değeri ve yuvarlama kurallarıyla kontrol et.",
+      "solutionSteps": "<ol><li>A: 5 000 + 400 + 2 = 5 402 (Doğru)</li><li>B: 3 450 sayısı en yakın yüzlüğe 3 500 yuvarlanır (Doğru)</li><li>C: 49 999 > 50 001 (YANLIŞ! 49 999 küçüktür)</li><li>D: 740 − 300 = 440 (Doğru)</li></ol>",
+      "explanation": "49 999 sayısı 50 001'den küçüktür; doğru sembol '<' olmalıdır.",
+      "activity": {
+        "type": "mcq",
+        "title": "Yanlış İfadeyi Bul",
+        "prompt": "Aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+        "options": [
+          "5 402 sayısının çözümlenmesi 5 000 + 400 + 2'dir.",
+          "3 450 sayısı en yakın yüzlüğe yuvarlandığında 3 500 olur.",
+          "49 999 > 50 001 karşılaştırması doğrudur.",
+          "740 − 300 işleminin zihinden sonucu 440'tır."
+        ],
+        "answerIndex": 2,
+        "explanation": "49 999, 50 001'den küçüktür. Bu yüzden C seçeneği yanlıştır."
+      }
+    },
+    {
+      "title": "Performans Görevi ve Öz Değerlendirme",
+      "funIntro": "Harika iş çıkardın! Kendi 6 basamaklı şehir nüfus kartını tasarla ve kendini 1–5 yıldızla değerlendir.",
+      "hint": "6 basamaklı bir sayıyı bölüklerine ayır, en yakın yüzlüğe yuvarla ve çözümlemesini defterine yaz.",
+      "solutionSteps": "<ol><li>Örnek kart: 245 680 → Binler bölüğü: 245, Birler bölüğü: 680.</li><li>En yakın yüzlüğü: 245 700.</li><li>Öz değerlendirme: Tüm konuları güvenle yapabiliyorsan 5 yıldız!</li></ol>",
+      "explanation": "Tüm basamak, yuvarlama, sıralama ve işlem becerilerini başarıyla pekiştirdin.",
+      "activity": {
+        "type": "tf",
+        "title": "Ünite Kavram Kartı Kontrolü",
+        "prompt": "6 basamaklı bir doğal sayının en büyük basamağı 'Yüz Binler' basamağıdır.",
+        "answer": true,
+        "explanation": "Doğru! Birler, onlar, yüzler, binler, on binler ve yüz binler olmak üzere 6 basamak vardır."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 1: 4 Basamaklı Okuma",
+      "funIntro": "Bölükleri ayır ve sayıyı kolayca oku!",
+      "hint": "Önce binler bölüğünü oku ve sonuna 'bin' ekle.",
+      "solutionSteps": "<ol><li>Binler bölüğü: 8 → sekiz bin</li><li>Birler bölüğü: 309 → üç yüz dokuz</li></ol>",
+      "explanation": "8 309 sayısı 'sekiz bin üç yüz dokuz' okunur.",
+      "activity": {
+        "type": "mcq",
+        "title": "Okunuşu Bul",
+        "prompt": "8 309 doğal sayısının doğru okunuşu hangisidir?",
+        "options": [
+          "Sekiz bin üç yüz doksan",
+          "Sekiz bin üç yüz dokuz",
+          "Seksen bin üç yüz dokuz",
+          "Sekiz yüz üç bin dokuz"
+        ],
+        "answerIndex": 1,
+        "explanation": "8 309 = Sekiz bin üç yüz dokuz."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 2: 5 Basamaklı Yazma",
+      "funIntro": "Okunuştan rakamla yazılışa geçelim.",
+      "hint": "On binler ve binler bölüğü 'kırk beş' olduğuna dikkat et.",
+      "solutionSteps": "<ol><li>Binler bölüğü: 45</li><li>Birler bölüğü: 012</li><li>Sayı: <strong>45 012</strong></li></ol>",
+      "explanation": "Yüzler basamağında değer olmadığı için 0 yazılır: 45 012.",
+      "activity": {
+        "type": "numeric",
+        "title": "Sayıyı Yaz",
+        "prompt": "'Kırk beş bin on iki' şeklinde okunan sayıyı rakamla yaz.",
+        "answer": 45012,
+        "unit": "",
+        "explanation": "45 012 doğrudur."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 3: 6 Basamaklı Bölük Toplamı",
+      "funIntro": "İki bölüğün sayı değerlerini topla.",
+      "hint": "Soldaki 3 rakam binler bölüğü, sağdaki 3 rakam birler bölüğüdür.",
+      "solutionSteps": "<ol><li>Binler bölüğü: 214</li><li>Birler bölüğü: 305</li><li>214 + 305 = <strong>519</strong></li></ol>",
+      "explanation": "Bölüklerdeki sayıların toplamı 519'dur.",
+      "activity": {
+        "type": "numeric",
+        "title": "Bölükler Toplamı",
+        "prompt": "214 305 sayısındaki binler bölüğü ile birler bölüğü sayılarının toplamı kaçtır?",
+        "answer": 519,
+        "unit": "",
+        "explanation": "214 + 305 = 519."
+      },
+      "svgHtml": "<svg viewBox=\"0 0 610 155\" width=\"100%\" style=\"max-width:610px;background:#f8fafc;border-radius:12px;border:1px solid #e2e8f0;\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"305\" y=\"22\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#0f172a\">Bölük Toplamı İncelemesi</text><rect x=\"20\" y=\"30\" width=\"280\" height=\"24\" rx=\"6\" fill=\"#2563eb\"/><text x=\"160\" y=\"46\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#ffffff\">BİNLER BÖLÜĞÜ</text><rect x=\"305\" y=\"30\" width=\"280\" height=\"24\" rx=\"6\" fill=\"#d97706\"/><text x=\"445\" y=\"46\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#ffffff\">BİRLER BÖLÜĞÜ</text><rect x=\"20\" y=\"58\" width=\"90\" height=\"32\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><text x=\"65\" y=\"79\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">Yüz Binler</text><rect x=\"20\" y=\"94\" width=\"90\" height=\"44\" rx=\"6\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"65\" y=\"123\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"800\" fill=\"#0f172a\">2</text><rect x=\"115\" y=\"58\" width=\"90\" height=\"32\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><text x=\"160\" y=\"79\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">On Binler</text><rect x=\"115\" y=\"94\" width=\"90\" height=\"44\" rx=\"6\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"160\" y=\"123\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"800\" fill=\"#0f172a\">1</text><rect x=\"210\" y=\"58\" width=\"90\" height=\"32\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><text x=\"255\" y=\"79\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">Binler</text><rect x=\"210\" y=\"94\" width=\"90\" height=\"44\" rx=\"6\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"255\" y=\"123\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"800\" fill=\"#0f172a\">4</text><rect x=\"305\" y=\"58\" width=\"90\" height=\"32\" rx=\"6\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.5\"/><text x=\"350\" y=\"79\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">Yüzler</text><rect x=\"305\" y=\"94\" width=\"90\" height=\"44\" rx=\"6\" fill=\"#ffffff\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"350\" y=\"123\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"800\" fill=\"#0f172a\">3</text><rect x=\"400\" y=\"58\" width=\"90\" height=\"32\" rx=\"6\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.5\"/><text x=\"445\" y=\"79\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">Onlar</text><rect x=\"400\" y=\"94\" width=\"90\" height=\"44\" rx=\"6\" fill=\"#ffffff\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"445\" y=\"123\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"800\" fill=\"#0f172a\">0</text><rect x=\"495\" y=\"58\" width=\"90\" height=\"32\" rx=\"6\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.5\"/><text x=\"540\" y=\"79\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">Birler</text><rect x=\"495\" y=\"94\" width=\"90\" height=\"44\" rx=\"6\" fill=\"#ffffff\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"540\" y=\"123\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"800\" fill=\"#0f172a\">5</text></svg>"
+    },
+    {
+      "title": "Paralel Alıştırma 4: İleriye Yüzer Ritmik Sayma",
+      "funIntro": "Sayı doğrusunda 4 adım yüzer zıpla!",
+      "hint": "Her adımda yüzler basamağını 1 artır.",
+      "solutionSteps": "<ol><li>7 800 → 7 900 → 8 000 → 8 100 → <strong>8 200</strong></li></ol>",
+      "explanation": "Dördüncü adımda 8 200 sayısına ulaşılır.",
+      "activity": {
+        "type": "numeric",
+        "title": "Yüzer İleri",
+        "prompt": "7 800'den başlayarak ileriye doğru 4 kez yüzer sayarsak hangi sayıya ulaşırız?",
+        "answer": 8200,
+        "unit": "",
+        "explanation": "7 800 + 400 = 8 200."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 5: Geriye Yüzer Ritmik Sayma",
+      "funIntro": "Binlik geçişine dikkat ederek geri git!",
+      "hint": "5 000'den 100 çıkınca 4 900 olur.",
+      "solutionSteps": "<ol><li>5 200 → 5 100 → 5 000 → 4 900 → <strong>4 800</strong></li></ol>",
+      "explanation": "Geriye 4 yüzer adım 4 800'e götürür.",
+      "activity": {
+        "type": "numeric",
+        "title": "Yüzer Geri",
+        "prompt": "5 200'den başlayarak geriye doğru 4 kez yüzer sayarsak hangi sayıya ulaşırız?",
+        "answer": 4800,
+        "unit": "",
+        "explanation": "5 200 − 400 = 4 800."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 6: Geriye Biner Ritmik Sayma",
+      "funIntro": "Biner adımlarla geriye sayalım.",
+      "hint": "Sadece binler basamağını 1 eksilt.",
+      "solutionSteps": "<ol><li>9 420 → 8 420 → 7 420 → <strong>6 420</strong></li></ol>",
+      "explanation": "Üç kez biner geri gidildiğinde 6 420 bulunur.",
+      "activity": {
+        "type": "numeric",
+        "title": "Biner Geri",
+        "prompt": "9 420'den başlayarak geriye doğru 3 kez biner sayarsak kaç olur?",
+        "answer": 6420,
+        "unit": "",
+        "explanation": "9 420 − 3 000 = 6 420."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 7: Basamak Değeri Bulma",
+      "funIntro": "6 rakamının oturduğu koltuğa bak.",
+      "hint": "Soldan 2. basamak on binler basamağıdır.",
+      "solutionSteps": "<ol><li>564 128 sayısında 6 rakamı <strong>on binler</strong> basamağındadır.</li><li>6 · 10 000 = <strong>60 000</strong></li></ol>",
+      "explanation": "6 rakamının basamak değeri 60 000'dir.",
+      "activity": {
+        "type": "numeric",
+        "title": "Basamak Değeri",
+        "prompt": "564 128 sayısındaki 6 rakamının basamak değeri kaçtır?",
+        "answer": 60000,
+        "unit": "",
+        "explanation": "6 · 10 000 = 60 000."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 8: Sayı Değeri ile Basamak Değeri Farkı",
+      "funIntro": "İki kavramı karıştırma!",
+      "hint": "Sayı değeri rakamın kendisidir (4), basamak değeri ise 4 000'dir.",
+      "solutionSteps": "<ol><li>Basamak değeri: 4 000</li><li>Sayı değeri: 4</li><li>Fark: 4 000 − 4 = <strong>3 996</strong></li></ol>",
+      "explanation": "Fark 3 996 olarak bulunur.",
+      "activity": {
+        "type": "numeric",
+        "title": "Değer Farkı",
+        "prompt": "74 215 sayısındaki 4 rakamının basamak değeri ile sayı değeri arasındaki fark kaçtır?",
+        "answer": 3996,
+        "unit": "",
+        "explanation": "4 000 − 4 = 3 996."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 9: Çözümleme",
+      "funIntro": "Eksik basamağı bulalım.",
+      "hint": "Toplamdan verilenleri çıkar.",
+      "solutionSteps": "<ol><li>80 000 + 3 000 + 500 + 9 = 83 509</li><li>Eksik olan onluk: <strong>70</strong></li></ol>",
+      "explanation": "83 579 sayısında onlar basamağının değeri 70'tir.",
+      "activity": {
+        "type": "numeric",
+        "title": "Eksik Basamak Değeri",
+        "prompt": "83 579 = 80 000 + 3 000 + 500 + □ + 9 çözümlemesinde □ kaçtır?",
+        "answer": 70,
+        "unit": "",
+        "explanation": "7 onluk = 70."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 10: En Yakın Onluğa Yuvarlama (Büyük)",
+      "funIntro": "4 basamaklı sayıyı yuvarla!",
+      "hint": "Sadece birler basamağına (7) bak.",
+      "solutionSteps": "<ol><li>Birler basamağı 7 ≥ 5 olduğu için yukarı yuvarlanır: <strong>6 390</strong>.</li></ol>",
+      "explanation": "6 387 → 6 390.",
+      "activity": {
+        "type": "numeric",
+        "title": "Onluğa Yuvarla",
+        "prompt": "6 387 sayısını en yakın onluğa yuvarla.",
+        "answer": 6390,
+        "unit": "",
+        "explanation": "6 387 → 6 390."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 11: En Yakın Onluğa Yuvarlama (Küçük)",
+      "funIntro": "Bu kez aşağı mı yukarı mı?",
+      "hint": "Birler basamağı 3, 5'ten küçüktür.",
+      "solutionSteps": "<ol><li>Birler basamağı 3 < 5 olduğu için <strong>2 740</strong> olur.</li></ol>",
+      "explanation": "2 743 → 2 740.",
+      "activity": {
+        "type": "numeric",
+        "title": "Onluğa Yuvarla",
+        "prompt": "2 743 sayısını en yakın onluğa yuvarla.",
+        "answer": 2740,
+        "unit": "",
+        "explanation": "2 743 → 2 740."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 12: En Yakın Yüzlüğe Yuvarlanan En Küçük Sayı",
+      "funIntro": "Dikkat gerektiren klasik soru!",
+      "hint": "450'den 1 çıkarınca 449 olur; 449 kaça yuvarlanır?",
+      "solutionSteps": "<ol><li>500'e yuvarlanan en küçük sayı <strong>450</strong>'dir.</li><li>2 500 için en küçük sayı <strong>2 450</strong>'dir.</li></ol>",
+      "explanation": "2 450 sayısının son iki basamağı 50 olduğu için 2 500'e yuvarlanır.",
+      "activity": {
+        "type": "numeric",
+        "title": "En Küçük Sayı",
+        "prompt": "En yakın yüzlüğü 2 500 olan EN KÜÇÜK doğal sayı kaçtır?",
+        "answer": 2450,
+        "unit": "",
+        "explanation": "2 450 → 2 500."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 13: En Yakın Yüzlüğe Yuvarlanan En Büyük Sayı",
+      "funIntro": "Bir sonraki yüzlüğe geçmeden dur!",
+      "hint": "2 550 sayısı 2 600'e yuvarlanır; ondan 1 küçük sayı nedir?",
+      "solutionSteps": "<ol><li>2 549 sayısının son iki basamağı 49 < 50 olduğundan 2 500'e yuvarlanır.</li></ol>",
+      "explanation": "En büyük sayı 2 549'dur.",
+      "activity": {
+        "type": "numeric",
+        "title": "En Büyük Sayı",
+        "prompt": "En yakın yüzlüğü 2 500 olan EN BÜYÜK doğal sayı kaçtır?",
+        "answer": 2549,
+        "unit": "",
+        "explanation": "2 549 → 2 500."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 14: Karşılaştırma Sembolü",
+      "funIntro": "Büyük sayıyı işaretleyelim.",
+      "hint": "İkisi de 6 basamaklı; en soldan karşılaştır.",
+      "solutionSteps": "<ol><li>345 620 ve 345 260 → Yüzler basamağında 6 > 2.</li><li>Doğru ifade: <strong>345 620 &gt; 345 260</strong>.</li></ol>",
+      "explanation": "Yüzler basamağındaki fark büyüklüğü belirler.",
+      "activity": {
+        "type": "tf",
+        "title": "Doğru mu, Yanlış mı?",
+        "prompt": "345 620 < 345 260 ifadesi doğrudur.",
+        "answer": false,
+        "explanation": "6 > 2 olduğu için 345 620 daha büyüktür."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 15: En Küçük 6 Basamaklı Tek Sayı",
+      "funIntro": "Dikkat: hem 6 basamaklı hem TEK!",
+      "hint": "En küçük 6 basamaklı sayı 100 000'dir ama çifttir.",
+      "solutionSteps": "<ol><li>100 000 çift olduğu için 1 ekle: <strong>100 001</strong>.</li></ol>",
+      "explanation": "En küçük 6 basamaklı tek sayı 100 001'dir.",
+      "activity": {
+        "type": "numeric",
+        "title": "En Küçük Tek",
+        "prompt": "En küçük 6 basamaklı tek doğal sayı kaçtır?",
+        "answer": 100001,
+        "unit": "",
+        "explanation": "100 001."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 16: Rakamları Farklı En Büyük 4 Basamaklı",
+      "funIntro": "Aynı rakamı iki kez kullanma!",
+      "hint": "9, 8, 7, 6 rakamlarını büyükten küçüğe diz.",
+      "solutionSteps": "<ol><li>Sayı: <strong>9 876</strong>.</li></ol>",
+      "explanation": "Rakamları farklı en büyük 4 basamaklı sayı 9 876'dır.",
+      "activity": {
+        "type": "numeric",
+        "title": "Rakamları Farklı",
+        "prompt": "Rakamları birbirinden farklı en büyük 4 basamaklı doğal sayı kaçtır?",
+        "answer": 9876,
+        "unit": "",
+        "explanation": "9 876."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 17: İki Adımlı Sayı Örüntüsü",
+      "funIntro": "Önce kuralı bul, sonra 6. terime git!",
+      "hint": "14'ten 23'e kaç artmış?",
+      "solutionSteps": "<ol><li>Kural: +9 (14, 23, 32, 41, 50, <strong>59</strong>)</li></ol>",
+      "explanation": "6. terim 59'dur.",
+      "activity": {
+        "type": "numeric",
+        "title": "6. Terim",
+        "prompt": "14, 23, 32, 41, ... örüntüsünün 6. terimi kaçtır?",
+        "answer": 59,
+        "unit": "",
+        "explanation": "50 + 9 = 59."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 18: Azalan Örüntüde Eksik Sayı",
+      "funIntro": "Aradaki iki adımın farkına bak.",
+      "hint": "210 → 195 → 180 → 165 → ?",
+      "solutionSteps": "<ol><li>Her adımda 15 azalıyor.</li><li>165 − 15 = <strong>150</strong>.</li></ol>",
+      "explanation": "Sıradaki sayı 150'dir.",
+      "activity": {
+        "type": "numeric",
+        "title": "Eksik Terim",
+        "prompt": "210, 195, 180, 165, ? örüntüsünde '?' kaçtır?",
+        "answer": 150,
+        "unit": "",
+        "explanation": "165 − 15 = 150."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 19: Eldesiz Toplama",
+      "funIntro": "Aynı basamakları alt alta topla.",
+      "hint": "Birler: 2+5, Onlar: 4+3, Yüzler: 1+6, Binler: 3+2.",
+      "solutionSteps": "<ol><li>3 142 + 2 635 = <strong>5 777</strong>.</li></ol>",
+      "explanation": "Sonuç 5 777'dir.",
+      "activity": {
+        "type": "numeric",
+        "title": "4 Basamaklı Toplama",
+        "prompt": "3 142 + 2 635 işleminin sonucu kaçtır?",
+        "answer": 5777,
+        "unit": "",
+        "explanation": "3 142 + 2 635 = 5 777."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 20: Eldeli Toplama",
+      "funIntro": "Eldeleri bir sonraki basamağa aktarmayı unutma!",
+      "hint": "Birler: 9+7=16 (elde 1).",
+      "solutionSteps": "<ol><li>4 789 + 3 547 = <strong>8 336</strong>.</li></ol>",
+      "explanation": "Sonuç 8 336'dır.",
+      "activity": {
+        "type": "numeric",
+        "title": "Eldeli Toplama",
+        "prompt": "4 789 + 3 547 işleminin sonucu kaçtır?",
+        "answer": 8336,
+        "unit": "",
+        "explanation": "4 789 + 3 547 = 8 336."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 21: Üç Terimli Toplama",
+      "funIntro": "Önce ilk iki sayıyı topla, sonra üçüncüyü ekle.",
+      "hint": "1 250 + 750 tam 2 000 eder!",
+      "solutionSteps": "<ol><li>1 250 + 750 = 2 000</li><li>2 000 + 1 480 = <strong>3 480</strong></li></ol>",
+      "explanation": "Kolay eşleştirmeyle sonuç 3 480 olur.",
+      "activity": {
+        "type": "numeric",
+        "title": "3 Sayıyı Topla",
+        "prompt": "1 250 + 1 480 + 750 işleminin sonucu kaçtır?",
+        "answer": 3480,
+        "unit": "",
+        "explanation": "2 000 + 1 480 = 3 480."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 22: Sıfırlı Çıkarma (Onluk Bozma)",
+      "funIntro": "Komşuda 0 varsa bir sola git!",
+      "hint": "5 000 − 1 738 = 3 262.",
+      "solutionSteps": "<ol><li>Kontrol: 3 262 + 1 738 = 5 000.</li></ol>",
+      "explanation": "Sonuç 3 262'dir.",
+      "activity": {
+        "type": "numeric",
+        "title": "Sıfırlı Çıkarma",
+        "prompt": "5 000 − 1 738 işleminin sonucu kaçtır?",
+        "answer": 3262,
+        "unit": "",
+        "explanation": "5 000 − 1 738 = 3 262."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 23: Çıkarma Sağlaması",
+      "funIntro": "Fark + Çıkan = Eksilen!",
+      "hint": "Çıkan ile farkı toplayıp eksileni bul.",
+      "solutionSteps": "<ol><li>2 480 + 1 350 = <strong>3 830</strong>.</li></ol>",
+      "explanation": "Eksilen sayı 3 830'dur.",
+      "activity": {
+        "type": "numeric",
+        "title": "Eksileni Bul",
+        "prompt": "Çıkanı 2 480, farkı 1 350 olan çıkarma işleminde eksilen kaçtır?",
+        "answer": 3830,
+        "unit": "",
+        "explanation": "2 480 + 1 350 = 3 830."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 24: Zihinden 10'un Katı Çıkarma",
+      "funIntro": "Sadece onlar basamağını eksilt!",
+      "hint": "684 sayısından 60 çıkar.",
+      "solutionSteps": "<ol><li>8 onluk − 6 onluk = 2 onluk → <strong>624</strong>.</li></ol>",
+      "explanation": "684 − 60 = 624.",
+      "activity": {
+        "type": "numeric",
+        "title": "Zihinden Çıkar",
+        "prompt": "684 − 60 işleminin zihinden sonucu kaçtır?",
+        "answer": 624,
+        "unit": "",
+        "explanation": "684 − 60 = 624."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 25: Zihinden 100'ün Katı Çıkarma",
+      "funIntro": "Sadece yüzler basamağını eksilt!",
+      "hint": "917 sayısından 400 çıkar.",
+      "solutionSteps": "<ol><li>9 yüzlük − 4 yüzlük = 5 yüzlük → <strong>517</strong>.</li></ol>",
+      "explanation": "917 − 400 = 517.",
+      "activity": {
+        "type": "numeric",
+        "title": "Zihinden Yüzlük Çıkar",
+        "prompt": "917 − 400 işleminin zihinden sonucu kaçtır?",
+        "answer": 517,
+        "unit": "",
+        "explanation": "917 − 400 = 517."
+      }
+    },
+    {
+      "id": "auto_stem_G4-MAT-U1_lab_mission",
+      "badge": "🧪 Uygulamalı Sanal Laboratuvar Görevi",
+      "title": "Sanal Matematik Görevi: 35.420 Sayısını Oluştur!",
+      "funIntro": "Laboratuvar önlüğünü giy! Bu kez deney düzeneğinde hedefi kendin tuttur ve kavram şifresini tanımdan çöz!",
+      "liveSim": {
+        "scene": "place_value",
+        "title": "Sanal Matematik Görevi: 35.420 Sayısını Oluştur!",
+        "mission": {
+          "targetVal": 35420,
+          "prompt": "Basamak butonlarına tıklayarak tabloda tam 35.420 sayısını oluştur!"
+        }
+      },
+      "externalLabs": [
+        {
+          "provider": "PhET Interactive Simulations",
+          "title": "Sayılarla Oyun (Türkçe)",
+          "url": "https://phet.colorado.edu/tr/simulations/number-play",
+          "embedUrl": "https://phet.colorado.edu/sims/html/number-play/latest/number-play_all.html?locale=tr",
+          "embeddable": true,
+          "prompt": "Sayıları parçalayarak ve basamak değerleriyle keşfet!"
+        },
+        {
+          "provider": "Mathigon Polypad",
+          "title": "Mathigon Sayı Blokları Laboratuvarı",
+          "url": "https://mathigon.org/polypad",
+          "embeddable": false,
+          "prompt": "Onluk ve yüzlük taban bloklarıyla kendi sayılarını kur!"
+        }
+      ],
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "definition",
+        "title": "Tanımdan Şifre Çöz (Kavram Yapbozu)",
+        "prompt": "Bu bölümde kelime ipucu yok! Bilimsel tanımları oku, harfleri dizerek ünitenin gizli şifresini çöz:",
+        "items": [
+          {
+            "word": "BÖLÜK",
+            "icon": "🔢",
+            "clue": "Sayıların sağdan sola üçerli gruplanmasıyla oluşan birler ve binler grubu.",
+            "keyIndex": 0
+          },
+          {
+            "word": "BASAMAK",
+            "icon": "📊",
+            "clue": "Bir doğal sayıda her rakamın bulunduğu yer (birler, onlar, yüzler...).",
+            "keyIndex": 0
+          },
+          {
+            "word": "YUVARLAMA",
+            "icon": "🎯",
+            "clue": "Bir sayıyı en yakın onluğa veya yüzlüğe yaklaşık olarak ifade etme işlemi.",
+            "keyIndex": 0
+          },
+          {
+            "word": "TOPLAM",
+            "icon": "➕",
+            "clue": "Toplama işleminde toplananların birleşmesiyle elde edilen sonuç.",
+            "keyIndex": 0
+          }
+        ],
+        "hint": "Her tanımın kaç harfli olduğuna bak ve emin olamadığında '💡 1 Harf' butonundan destek al!",
+        "solutionSteps": "<ol><li><strong>BÖLÜK</strong>: Sayıların sağdan sola üçerli gruplanmasıyla oluşan birler ve binler grubu.</li><li><strong>BASAMAK</strong>: Bir doğal sayıda her rakamın bulunduğu yer (birler, onlar, yüzler...).</li><li><strong>YUVARLAMA</strong>: Bir sayıyı en yakın onluğa veya yüzlüğe yaklaşık olarak ifade etme işlemi.</li><li><strong>TOPLAM</strong>: Toplama işleminde toplananların birleşmesiyle elde edilen sonuç.</li></ol>",
+        "explanation": "Muhteşem! Tanımlardan tüm bilimsel kavramları bularak gizli şifreyi kırdın!"
+      }
+    },
+    {
+      "id": "auto_stem_G4-MAT-U1_cw_def",
+      "badge": "🧠 2. Aşama: Kavram Avcısı Bulmacası",
+      "title": "Tanımdan Kavramı Bul: Çapraz Bulmaca",
+      "funIntro": "1. Bölümde keşfettiğin terimleri şimdi kelimeler gizliyken sadece bilimsel tanımlarından bulabilir misin?",
+      "activity": {
+        "type": "crossword",
+        "mode": "definition",
+        "title": "Kavram Avcısı Çapraz Bulmacası (Tanım Modu)",
+        "prompt": "Soldaki/aşağıdaki bilimsel tanımları oku ve doğru kavramı çapraz bulmacaya yaz (Kelime kutusu kapalıdır!):",
+        "entries": [
+          {
+            "num": 1,
+            "word": "BÖLÜK",
+            "icon": "🔢",
+            "clue": "Sayıların sağdan sola üçerli gruplanmasıyla oluşan birler ve binler grubu."
+          },
+          {
+            "num": 2,
+            "word": "BASAMAK",
+            "icon": "📊",
+            "clue": "Bir doğal sayıda her rakamın bulunduğu yer (birler, onlar, yüzler...)."
+          },
+          {
+            "num": 3,
+            "word": "YUVARLAMA",
+            "icon": "🎯",
+            "clue": "Bir sayıyı en yakın onluğa veya yüzlüğe yaklaşık olarak ifade etme işlemi."
+          },
+          {
+            "num": 4,
+            "word": "TOPLAM",
+            "icon": "➕",
+            "clue": "Toplama işleminde toplananların birleşmesiyle elde edilen sonuç."
+          }
+        ],
+        "hint": "Kesişen harfler sana en büyük ipucunu verir! Zorlandığın kelimede '💡 1 Harf İpucu Aç' butonunu kullanabilirsin.",
+        "solutionSteps": "<ul><li><strong>1. BÖLÜK</strong> — Sayıların sağdan sola üçerli gruplanmasıyla oluşan birler ve binler grubu.</li><li><strong>2. BASAMAK</strong> — Bir doğal sayıda her rakamın bulunduğu yer (birler, onlar, yüzler...).</li><li><strong>3. YUVARLAMA</strong> — Bir sayıyı en yakın onluğa veya yüzlüğe yaklaşık olarak ifade etme işlemi.</li><li><strong>4. TOPLAM</strong> — Toplama işleminde toplananların birleşmesiyle elde edilen sonuç.</li></ul>",
+        "explanation": "Bravo! Artık bu ünitenin tüm bilimsel terimlerini tanımlarından anında tanıyorsun!"
+      }
+    }
+  ]
+}

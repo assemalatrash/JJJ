@@ -1,0 +1,230 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Matematik",
+    "subjectId": "MAT",
+    "unit": 6,
+    "lang": "tr",
+    "coverImage": "assets/img/g4_mat_u6_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-MAT-U6-QUIZ",
+    "title": "6. Ünite: Çevre, Alan, Tartma ve Sıvı Ölçme — Değerlendirme Sınavı",
+    "subtitle": "Kare ve Dikdörtgende Çevre & Alan • t–kg–g–mg Tartma • L–mL Sıvı Ölçme (100 Puan)",
+    "maxAttempts": 4
+  },
+  "sections": [
+    {
+      "title": "Bölüm 1: Kavram ve İşlem Becerileri",
+      "questions": [
+        {
+          "id": "u6q1",
+          "type": "numeric",
+          "points": 7,
+          "prompt": "Bir kenar uzunluğu 15 cm olan karenin çevresi kaç cm'dir?",
+          "answer": 60,
+          "unit": "cm",
+          "explanation": "4 · 15 = 60 cm."
+        },
+        {
+          "id": "u6q2",
+          "type": "numeric",
+          "points": 7,
+          "prompt": "Uzun kenarı 22 m, kısa kenarı 13 m olan dikdörtgenin çevresi kaç metredir?",
+          "answer": 70,
+          "unit": "m",
+          "explanation": "2 · (22 + 13) = 2 · 35 = 70 m."
+        },
+        {
+          "id": "u6q3",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Çevresi 48 cm olan bir dikdörtgenin uzun kenarı 15 cm ise kısa kenarı kaç cm'dir?",
+          "options": [
+            "8 cm",
+            "9 cm",
+            "10 cm",
+            "12 cm"
+          ],
+          "answerIndex": 1,
+          "explanation": "Yarı çevre: 48 ÷ 2 = 24 cm. Kısa kenar: 24 − 15 = 9 cm."
+        },
+        {
+          "id": "u6q4",
+          "type": "numeric",
+          "points": 8,
+          "svgHtml": "<svg viewBox=\"0 0 520 216\" width=\"100%\" style=\"max-width:520px;background:#f8fafc;border-radius:12px;border:1px solid #e2e8f0;\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"260\" y=\"24\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#0f172a\">Soru 4: Dikdörtgen Alanı</text><rect x=\"116.0\" y=\"42.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"148.0\" y=\"42.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"180.0\" y=\"42.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"212.0\" y=\"42.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"244.0\" y=\"42.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"276.0\" y=\"42.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"308.0\" y=\"42.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"340.0\" y=\"42.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"372.0\" y=\"42.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"116.0\" y=\"74.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"148.0\" y=\"74.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"180.0\" y=\"74.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"212.0\" y=\"74.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"244.0\" y=\"74.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"276.0\" y=\"74.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"308.0\" y=\"74.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"340.0\" y=\"74.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"372.0\" y=\"74.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"116.0\" y=\"106.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"148.0\" y=\"106.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"180.0\" y=\"106.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"212.0\" y=\"106.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"244.0\" y=\"106.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"276.0\" y=\"106.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"308.0\" y=\"106.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"340.0\" y=\"106.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"372.0\" y=\"106.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"116.0\" y=\"138.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"148.0\" y=\"138.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"180.0\" y=\"138.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"212.0\" y=\"138.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"244.0\" y=\"138.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"276.0\" y=\"138.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"308.0\" y=\"138.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"340.0\" y=\"138.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"372.0\" y=\"138.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"116.0\" y=\"42.0\" width=\"288.0\" height=\"128.0\" fill=\"none\" stroke=\"#1e3a8a\" stroke-width=\"3\"/><text x=\"260\" y=\"196.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e3a8a\">Uzun kenar: 9 br • Kısa kenar: 4 br</text></svg>",
+          "prompt": "Yukarıdaki 9 birim uzunluğunda ve 4 birim genişliğindeki dikdörtgenin alanı kaç birim karedir?",
+          "answer": 36,
+          "unit": "birim kare",
+          "explanation": "9 · 4 = 36 birim kare."
+        },
+        {
+          "id": "u6q5",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Bir kenarı 7 birim olan karenin alanı kaç birim karedir?",
+          "options": [
+            "28",
+            "42",
+            "49",
+            "56"
+          ],
+          "answerIndex": 2,
+          "explanation": "7 · 7 = 49 birim kare."
+        },
+        {
+          "id": "u6q6",
+          "type": "numeric",
+          "points": 7,
+          "prompt": "6 kg 350 g toplam kaç gramdır?",
+          "answer": 6350,
+          "unit": "g",
+          "explanation": "6 · 1 000 + 350 = 6 350 g."
+        },
+        {
+          "id": "u6q7",
+          "type": "numeric",
+          "points": 7,
+          "prompt": "3 t 450 kg toplam kaç kilogramdır?",
+          "answer": 3450,
+          "unit": "kg",
+          "explanation": "3 · 1 000 + 450 = 3 450 kg."
+        }
+      ]
+    },
+    {
+      "title": "Bölüm 2: Uygulama ve Problem Çözme",
+      "questions": [
+        {
+          "id": "u6q8",
+          "type": "tf",
+          "points": 6,
+          "prompt": "4 tane çeyrek kilogram (250 g), 1 kilograma eşittir.",
+          "answer": true,
+          "explanation": "4 · 250 = 1 000 g = 1 kg."
+        },
+        {
+          "id": "u6q9",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "5 gram kaç miligramdır (mg)?",
+          "options": [
+            "50 mg",
+            "500 mg",
+            "5 000 mg",
+            "50 000 mg"
+          ],
+          "answerIndex": 2,
+          "explanation": "1 g = 1 000 mg → 5 g = 5 000 mg."
+        },
+        {
+          "id": "u6q10",
+          "type": "numeric",
+          "points": 7,
+          "svgHtml": "<svg viewBox=\"0 0 460 185\" width=\"100%\" style=\"max-width:460px;background:#f8fafc;border-radius:12px;border:1px solid #e2e8f0;\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"230\" y=\"24\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#0f172a\">Soru 10: Sıvı Ölçme (750 mL)</text><rect x=\"170\" y=\"73\" width=\"110\" height=\"82\" fill=\"#38bdf8\" opacity=\"0.7\"/><path d=\"M 165 42 L 170 155 L 280 155 L 285 42\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><line x1=\"210\" y1=\"128\" x2=\"230\" y2=\"128\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"236\" y=\"132\" font-size=\"11\" font-weight=\"700\" fill=\"#334155\">250 mL</text><line x1=\"210\" y1=\"100\" x2=\"230\" y2=\"100\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"236\" y=\"104\" font-size=\"11\" font-weight=\"700\" fill=\"#334155\">500 mL</text><line x1=\"210\" y1=\"73\" x2=\"230\" y2=\"73\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"236\" y=\"77\" font-size=\"11\" font-weight=\"700\" fill=\"#334155\">750 mL</text><line x1=\"210\" y1=\"45\" x2=\"230\" y2=\"45\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"236\" y=\"49\" font-size=\"11\" font-weight=\"700\" fill=\"#334155\">1000 mL</text></svg>",
+          "prompt": "4 L 250 mL su toplam kaç mililitredir?",
+          "answer": 4250,
+          "unit": "mL",
+          "explanation": "4 · 1 000 + 250 = 4 250 mL."
+        },
+        {
+          "id": "u6q11",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "3 L meyve suyunun 1 400 mL'si içildi. Geriye kaç mL meyve suyu kaldı?",
+          "options": [
+            "1 600 mL",
+            "1 500 mL",
+            "1 400 mL",
+            "2 600 mL"
+          ],
+          "answerIndex": 0,
+          "explanation": "3 000 − 1 400 = 1 600 mL."
+        },
+        {
+          "id": "u6q12",
+          "type": "tf",
+          "points": 6,
+          "prompt": "Aynı çevre uzunluğuna sahip iki farklı dikdörtgenin alanları farklı olabilir.",
+          "answer": true,
+          "explanation": "Doğru! Örneğin 5·3=15 ve 4·4=16'nın çevreleri 16'dır ama alanları farklıdır."
+        },
+        {
+          "id": "u6q13",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Bir ilaç şurubu kaşığının alabileceği sıvı miktarı yaklaşık hangisi olabilir?",
+          "options": [
+            "5 L",
+            "500 mL",
+            "100 L",
+            "5 mL"
+          ],
+          "answerIndex": 3,
+          "explanation": "Bir şurup ölçek kaşığı yaklaşık 5 mL'dir."
+        },
+        {
+          "id": "u6q14",
+          "type": "problem3line",
+          "points": 10,
+          "image": "assets/img/g4_mat_u6_cover.webp",
+          "imageCaption": "Dikdörtgen bahçe çevresi",
+          "prompt": "Uzun kenarı 20 m, kısa kenarı 15 m olan dikdörtgen bahçenin etrafına 3 sıra tel çekilecektir. Toplam kaç metre tel gerekir?",
+          "line1": [
+            {
+              "t": "text",
+              "v": "Toplam Tel = Çevre"
+            },
+            {
+              "t": "slot",
+              "id": "u6q_s1",
+              "options": [
+                "+",
+                "−",
+                "·"
+              ],
+              "answer": "·"
+            },
+            {
+              "t": "text",
+              "v": "Sıra Sayısı"
+            }
+          ],
+          "line2": [
+            {
+              "t": "text",
+              "v": "Toplam Tel ="
+            },
+            {
+              "t": "input",
+              "id": "u6q_i1",
+              "answer": 70
+            },
+            {
+              "t": "text",
+              "v": "·"
+            },
+            {
+              "t": "input",
+              "id": "u6q_i2",
+              "answer": 3
+            }
+          ],
+          "line3": {
+            "label": "Toplam Tel =",
+            "answer": 210,
+            "tolerance": 0.01,
+            "unit": "(m)",
+            "unitOptions": [
+              "(m)",
+              "(cm)",
+              "(kg)",
+              "(L)"
+            ]
+          },
+          "explanation": "Çevre = 2 · (20 + 15) = 70 m. 3 sıra tel: 70 · 3 = 210 m."
+        }
+      ]
+    }
+  ]
+}

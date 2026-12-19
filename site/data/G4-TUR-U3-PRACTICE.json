@@ -1,0 +1,754 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Türkçe",
+    "subjectId": "TUR",
+    "unit": 3,
+    "lang": "tr",
+    "coverImage": "assets/img/g4_tur_u3_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-TUR-U3-PRACTICE",
+    "title": "3. Tema: Erdemler — Kapsamlı Alıştırmalar",
+    "subtitle": "Deyimler ve Atasözleri • Hikâye Unsurları • Uygun Başlık • Yay Ayraç, Eğik ve Kısa Çizgi • Büyük Harflerin Yazımı"
+  },
+  "slides": [
+    {
+      "title": "Alıştırma 1: Deyim Anlamı — 'Ağzı Kulaklarına Varmak'",
+      "funIntro": "Çok sevinen birinin yüzü nasıl görünür?",
+      "hint": "Kocaman gülümsemeyi düşün!",
+      "solutionSteps": "<ol><li>'Ağzı kulaklarına varmak' çok sevinmek demektir.</li></ol>",
+      "explanation": "Deyimler duyguları canlı bir resim gibi anlatır.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "'Karnesini görünce ağzı kulaklarına vardı.' cümlesindeki deyim ne anlama gelir?",
+        "options": [
+          "Çok sevinmek",
+          "Çok üzülmek",
+          "Çok yorulmak",
+          "Çok acıkmak"
+        ],
+        "answerIndex": 0
+      },
+      "image": "assets/img/g4_tur_u3_cover.webp"
+    },
+    {
+      "title": "Alıştırma 2: Deyim Anlamı — 'Burnunda Tütmek'",
+      "funIntro": "Uzaktaki dedeni çok özlediğinde hangi deyimi kullanırsın?",
+      "hint": "Çok özlemek anlamına gelen deyim hangisi?",
+      "solutionSteps": "<ol><li>'Burnunda tütmek' çok özlemek anlamındadır.</li></ol>",
+      "explanation": "Deyimler genellikle mecaz anlam taşır.",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Boşluğu Tamamla",
+        "prompt": "Köyümdeki bahçemiz ____ tütüyor.",
+        "wordBank": [
+          "burnumda",
+          "elimde",
+          "ayağımda",
+          "cebimde"
+        ],
+        "answer": "burnumda"
+      }
+    },
+    {
+      "title": "Alıştırma 3: Atasözü Öğüdü — 'Damlaya Damlaya Göl Olur'",
+      "funIntro": "Her gün kumbarana 5 TL atarsan yıl sonunda ne olur?",
+      "hint": "Küçük birikimler zamanla büyür.",
+      "solutionSteps": "<ol><li>Bu atasözü tasarrufun ve sabırlı birikimin önemini öğretir.</li></ol>",
+      "explanation": "Atasözleri kısa ama derin öğütler içerir.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "'Damlaya damlaya göl olur.' atasözü bize hangi erdemi öğütler?",
+        "options": [
+          "Acelecilik",
+          "Tasarruf ve birikim",
+          "Savurganlık",
+          "Gecikmek"
+        ],
+        "answerIndex": 1
+      }
+    },
+    {
+      "title": "Alıştırma 4: Atasözü Tamamlama",
+      "funIntro": "Eksik kelimeyi bul!",
+      "hint": "Komşulara yardımlaşma hakkında meşhur atasözümüz...",
+      "solutionSteps": "<ol><li>'Komşu komşunun külüne muhtaçtır.'</li></ol>",
+      "explanation": "Atasözleri kalıplaşmıştır, kelimeleri değiştirilmez.",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Boşluğu Tamamla",
+        "prompt": "Komşu komşunun ____ muhtaçtır.",
+        "wordBank": [
+          "külüne",
+          "evine",
+          "yoluna",
+          "suyuna"
+        ],
+        "answer": "külüne"
+      }
+    },
+    {
+      "title": "Alıştırma 5: Deyim mi, Atasözü mü?",
+      "funIntro": "Farkı yakala: Öğüt mü veriyor, durum mu anlatıyor?",
+      "hint": "Tam cümle olup öğüt verenler atasözüdür.",
+      "solutionSteps": "<ol><li>'Sakla samanı gelir zamanı' ve 'İşleyen demir ışıldar' atasözüdür.</li><li>'Gözüne girmek' ve 'kulak misafiri olmak' deyimdir.</li></ol>",
+      "explanation": "Atasözleri genel kural/öğüt bildirir; deyimler durum anlatır.",
+      "activity": {
+        "type": "sortBuckets",
+        "title": "Grupla",
+        "prompt": "Sözleri doğru kutuya yerleştir.",
+        "buckets": [
+          {
+            "id": "a",
+            "label": "Atasözü"
+          },
+          {
+            "id": "d",
+            "label": "Deyim"
+          }
+        ],
+        "items": [
+          {
+            "id": "i1",
+            "label": "İşleyen demir ışıldar.",
+            "bucketId": "a",
+            "bucket": "a"
+          },
+          {
+            "id": "i2",
+            "label": "Gözüne girmek",
+            "bucketId": "d",
+            "bucket": "d"
+          },
+          {
+            "id": "i3",
+            "label": "Sakla samanı, gelir zamanı.",
+            "bucketId": "a",
+            "bucket": "a"
+          },
+          {
+            "id": "i4",
+            "label": "Kulak misafiri olmak",
+            "bucketId": "d",
+            "bucket": "d"
+          }
+        ]
+      }
+    },
+    {
+      "title": "Alıştırma 6: Kalıplaşmış Yapı Kuralı",
+      "funIntro": "Deyimin kelimesini değiştirebilir miyiz?",
+      "hint": "'Gözden düşmek' yerine 'kirpikten düşmek' diyebilir miyiz?",
+      "solutionSteps": "<ol><li>Hayır! Deyim ve atasözleri kalıplaşmıştır, tek bir kelimesi bile değiştirilemez.</li></ol>",
+      "explanation": "Kalıplaşmış sözler olduğu gibi kullanılır.",
+      "activity": {
+        "type": "tf",
+        "title": "Doğru mu, Yanlış mı?",
+        "prompt": "Atasözlerindeki bir kelimeyi eş anlamlısıyla değiştirmek dil bilgisi açısından doğrudur.",
+        "answer": false
+      }
+    },
+    {
+      "title": "Alıştırma 7: Deyimleri Eşleştir",
+      "funIntro": "Dört güzel deyimi anlamıyla birleştir!",
+      "hint": "Her deyimin günlük kullanımını düşün.",
+      "solutionSteps": "<ol><li>İçi içine sığmamak → çok heyecanlanmak, etekleri zil çalmak → çok sevinmek, el ele vermek → iş birliği yapmak, gönlünü almak → küskünlüğü gidermek.</li></ol>",
+      "explanation": "Deyimleri bilmek okuduğumuzu derinlemesine anlamamızı sağlar.",
+      "activity": {
+        "type": "matchPairs",
+        "title": "Eşleştir",
+        "prompt": "Deyimleri anlamlarıyla eşleştir.",
+        "pairs": [
+          {
+            "id": "p1",
+            "left": "El ele vermek",
+            "right": "İş birliği yapmak"
+          },
+          {
+            "id": "p2",
+            "left": "Gönlünü almak",
+            "right": "Kırılan birini mutlu etmek"
+          },
+          {
+            "id": "p3",
+            "left": "Etekleri zil çalmak",
+            "right": "Çok sevinmek"
+          },
+          {
+            "id": "p4",
+            "left": "İçi içine sığmamak",
+            "right": "Çok heyecanlanmak"
+          }
+        ]
+      }
+    },
+    {
+      "title": "Alıştırma 8: Atasözü – Konu Eşleştirme",
+      "funIntro": "Hangi atasözü hangi değerle ilgili?",
+      "hint": "Çalışkanlık, doğruluk, dayanışma ve tutumluluk.",
+      "solutionSteps": "<ol><li>Emek olmadan yemek olmaz → Çalışkanlık; Bir elin nesi var → Dayanışma; Doğru söyleyeni → Dürüstlük; Ayağını yorganına göre uzat → Tutumluluk.</li></ol>",
+      "explanation": "Atasözlerimiz toplumsal değerlerimizi yansıtır.",
+      "activity": {
+        "type": "matchPairs",
+        "title": "Eşleştir",
+        "prompt": "Atasözlerini ilgili değerle eşleştir.",
+        "pairs": [
+          {
+            "id": "p1",
+            "left": "Emek olmadan yemek olmaz.",
+            "right": "Çalışkanlık"
+          },
+          {
+            "id": "p2",
+            "left": "Bir elin nesi var, iki elin sesi var.",
+            "right": "Dayanışma"
+          },
+          {
+            "id": "p3",
+            "left": "Ayağını yorganına göre uzat.",
+            "right": "Tutumluluk"
+          },
+          {
+            "id": "p4",
+            "left": "Yalancının mumu yatsıya kadar yanar.",
+            "right": "Dürüstlük"
+          }
+        ]
+      }
+    },
+    {
+      "title": "Alıştırma 9: Dinleme ve Hikâye Unsurları — Yaşlı Çınar",
+      "funIntro": "Hikâyeyi dinle ve yer unsurunu bul!",
+      "hint": "Olay nerede geçiyor?",
+      "solutionSteps": "<ol><li>Olay, köy meydanındaki yaşlı çınar ağacının altında geçmektedir.</li></ol>",
+      "explanation": "Mekân (yer), olayın yaşandığı ortamdır.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Dinlediğin hikâyenin YER (mekân) unsuru neresidir?",
+        "options": [
+          "Okul spor salonu",
+          "Büyük bir alışveriş merkezi",
+          "Köy meydanındaki çınar ağacının altı",
+          "Tren istasyonu"
+        ],
+        "answerIndex": 2
+      },
+      "svgHtml": "<svg viewBox=\"0 0 680 185\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:680px;height:auto;border-radius:14px;background:#f8fafc;border:1px solid #e2e8f0;\"><text x=\"340\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#0f172a\">Yaşlı Çınar — Hikâye Haritası</text><rect x=\"20\" y=\"42\" width=\"310\" height=\"60\" rx=\"10\" fill=\"#fff1f2\" stroke=\"#f43f5e\" stroke-width=\"1.8\"/><text x=\"34\" y=\"64\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#be123c\">Olay</text><text x=\"34\" y=\"86\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Yavru serçenin kurtarılması</text><rect x=\"350\" y=\"42\" width=\"310\" height=\"60\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#3b82f6\" stroke-width=\"1.8\"/><text x=\"364\" y=\"64\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1d4ed8\">Yer (Mekân)</text><text x=\"364\" y=\"86\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Köy meydanındaki çınar altı</text><rect x=\"20\" y=\"112\" width=\"310\" height=\"60\" rx=\"10\" fill=\"#ecfdf5\" stroke=\"#10b981\" stroke-width=\"1.8\"/><text x=\"34\" y=\"134\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#047857\">Zaman</text><text x=\"34\" y=\"156\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Pazar sabahı</text><rect x=\"350\" y=\"112\" width=\"310\" height=\"60\" rx=\"10\" fill=\"#fefce8\" stroke=\"#eab308\" stroke-width=\"1.8\"/><text x=\"364\" y=\"134\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#a16207\">Varlık Kadrosu (Kişiler)</text><text x=\"364\" y=\"156\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Leyla, Ozan, yavru serçe, veteriner</text></svg>",
+      "tts": {
+        "text": "Pazar sabahı köy meydanındaki yaşlı çınar ağacının altında çocuklar toplanmıştı. Küçük Leyla, yere düşen yavru serçeyi fark etti. Arkadaşı Ozan ile birlikte dikkatlice bir kutu hazırlayıp veterinere haber verdiler. Serçe iyileşip uçtuğunda tüm çocuklar alkışladı.",
+        "lang": "tr-TR",
+        "label": "Hikâyeyi Dinle"
+      }
+    },
+    {
+      "title": "Alıştırma 10: Aynı Hikâyenin Zaman Unsuru",
+      "funIntro": "Olay ne zaman gerçekleşti?",
+      "hint": "Metnin ilk iki kelimesine dikkat et!",
+      "solutionSteps": "<ol><li>Olay 'Pazar sabahı' gerçekleşmiştir.</li></ol>",
+      "explanation": "Zaman unsuru olayın geçtiği anı veya mevsimi bildirir.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "'Yaşlı Çınar' hikâyesinin ZAMAN unsuru hangisidir?",
+        "options": [
+          "Cuma akşamı",
+          "Çarşamba öğleni",
+          "Kış gecesi",
+          "Pazar sabahı"
+        ],
+        "answerIndex": 3
+      }
+    },
+    {
+      "title": "Alıştırma 11: Varlık Kadrosu",
+      "funIntro": "Hikâyede hangi kişiler/canlılar vardı?",
+      "hint": "Olayı yaşayan karakterleri seç.",
+      "solutionSteps": "<ol><li>Leyla, Ozan, yavru serçe ve veteriner varlık kadrosudur.</li></ol>",
+      "explanation": "Hikâyede yer alan insan, hayvan veya varlıklara varlık kadrosu denir.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Aşağıdakilerden hangisi 'Yaşlı Çınar' hikâyesinin varlık kadrosunda YER ALMAZ?",
+        "options": [
+          "Kaptan pilot",
+          "Ozan",
+          "Yavru serçe",
+          "Leyla"
+        ],
+        "answerIndex": 0
+      }
+    },
+    {
+      "title": "Alıştırma 12: Hikâyeye Uygun Başlık Öner",
+      "funIntro": "Yavru serçeyi kurtaran çocukların hikâyesine hangi başlık en çok yakışır?",
+      "hint": "Başlık kısa, ilgi çekici ve konuyla uyumlu olmalıdır.",
+      "solutionSteps": "<ol><li>'Küçük Serçenin Kurtuluşu' metnin ana olayını doğrudan yansıtır.</li></ol>",
+      "explanation": "İyi bir başlık okurda merak uyandırır ve metni özetler.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Dinlediğin hikâyeye en uygun başlık hangisidir?",
+        "options": [
+          "Uzay Gemisi Yolculuğu",
+          "Küçük Serçenin Kurtuluşu",
+          "Buzdolabının İcadı",
+          "Kışlık Çorba Tarifi"
+        ],
+        "answerIndex": 1
+      }
+    },
+    {
+      "title": "Alıştırma 13: Başlık Yazım Kuralı",
+      "funIntro": "Başlıktaki bağlaç nasıl yazılır?",
+      "hint": "'ile, ve, de' bağlaçları (tüm harfler büyük değilse) küçük yazılır.",
+      "solutionSteps": "<ol><li>'Karınca ile Ağustos Böceği' doğru yazımdır.</li></ol>",
+      "explanation": "Başlıklarda kelimelerin ilk harfi büyük, aradaki bağlaçlar küçük yazılır.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Aşağıdaki kitap/hikâye başlıklarından hangisi DOĞRU yazılmıştır?",
+        "options": [
+          "Karınca İle Ağustos Böceği",
+          "karınca ile ağustos böceği",
+          "Karınca ile Ağustos Böceği",
+          "Karınca ile ağustos böceği"
+        ],
+        "answerIndex": 2
+      }
+    },
+    {
+      "title": "Alıştırma 14: Hikâye Unsurlarını Eşleştir",
+      "funIntro": "Dört temel unsuru sorusuyla eşleştir!",
+      "hint": "Ne oldu? Nerede? Ne zaman? Kim?",
+      "solutionSteps": "<ol><li>Ne oldu → Olay, Nerede → Yer, Ne zaman → Zaman, Kim → Varlık kadrosu.</li></ol>",
+      "explanation": "4 soruyla her hikâyenin haritasını çıkarabilirsin.",
+      "activity": {
+        "type": "matchPairs",
+        "title": "Eşleştir",
+        "prompt": "Soruları hikâye unsurlarıyla eşleştir.",
+        "pairs": [
+          {
+            "id": "p1",
+            "left": "Ne oldu?",
+            "right": "Olay"
+          },
+          {
+            "id": "p2",
+            "left": "Nerede geçti?",
+            "right": "Yer (Mekân)"
+          },
+          {
+            "id": "p3",
+            "left": "Ne zaman oldu?",
+            "right": "Zaman"
+          },
+          {
+            "id": "p4",
+            "left": "Kimler yaşadı?",
+            "right": "Varlık Kadrosu"
+          }
+        ]
+      }
+    },
+    {
+      "title": "Alıştırma 15: Hikâye Haritası — Olayı Bul",
+      "funIntro": "Kısa paragrafta ana olayı yakala!",
+      "hint": "Kahramanın yaptığı temel davranış nedir?",
+      "solutionSteps": "<ol><li>'Mert, sırasını yaşlı amcaya verdi.' ana olaydır.</li></ol>",
+      "explanation": "Olay, hikâyenin merkezinde gerçekleşen durumdur.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "'Otobüste oturan Mert, ayakta duran yaşlı amcayı görünce hemen kalkıp yerini ona verdi.' cümlesinde temel OLAY nedir?",
+        "options": [
+          "Otobüsün rengi",
+          "Biletin fiyatı",
+          "Havanın güneşli olması",
+          "Mert'in yaşlı amcaya yer vermesi"
+        ],
+        "answerIndex": 3
+      }
+    },
+    {
+      "title": "Alıştırma 16: Yay Ayraç ( ) ile Açıklama",
+      "funIntro": "Eş anlamlı veya ek bilgiyi nasıl gösteririz?",
+      "hint": "Yay ayraç içine alınan söz ek açıklama verir.",
+      "solutionSteps": "<ol><li>'Mektupta güzel bir tümce (cümle) vardı.' doğru kullanımdır.</li></ol>",
+      "explanation": "Yay ayraç, cümledeki bir kelimenin açıklamasını veya eş anlamlısını göstermek için kullanılır.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Aşağıdakilerin hangisinde yay ayraç ( ) doğru kullanılmıştır?",
+        "options": [
+          "Bu öyküde (hikâyede) çok güzel bir ders var.",
+          "Bugün (okula) gittik.",
+          "Elma (armut) yedim.",
+          "Saat (iki) oldu."
+        ],
+        "answerIndex": 0
+      },
+      "svgHtml": "<svg viewBox=\"0 0 680 160\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:680px;height:auto;border-radius:14px;background:#ffffff;border:1.5px solid #f9a8d4;\"><text x=\"340.0\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#9d174d\">3. Tema Noktalama İşaretleri</text><rect x=\"18\" y=\"44\" width=\"44\" height=\"28\" rx=\"7\" fill=\"#ec4899\"/><text x=\"40\" y=\"63\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"800\" fill=\"#ffffff\">( )</text><text x=\"74\" y=\"63\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">Yay Ayraç:</text><text x=\"215\" y=\"63\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Ek açıklama, eş anlamlı, tiyatro hareketi</text><rect x=\"18\" y=\"78\" width=\"44\" height=\"28\" rx=\"7\" fill=\"#ec4899\"/><text x=\"40\" y=\"97\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"800\" fill=\"#ffffff\">/</text><text x=\"74\" y=\"97\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">Eğik Çizgi:</text><text x=\"215\" y=\"97\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Tarih (12/05/2026), adres (No: 8/3), yan yana dizeler</text><rect x=\"18\" y=\"112\" width=\"44\" height=\"28\" rx=\"7\" fill=\"#ec4899\"/><text x=\"40\" y=\"131\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"800\" fill=\"#ffffff\">-</text><text x=\"74\" y=\"131\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">Kısa Çizgi:</text><text x=\"215\" y=\"131\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Satır sonu bölme, heceleme, iki yer arası</text></svg>"
+    },
+    {
+      "title": "Alıştırma 17: Tiyatroda Yay Ayraç",
+      "funIntro": "Oyuncunun sahnedeki hareketi hangi işaret içine yazılır?",
+      "hint": "'(Kapıyı yavaşça çalar.)' örneğini hatırla.",
+      "solutionSteps": "<ol><li>Tiyatro metinlerinde hareket ve duygu açıklamaları yay ayraç içine yazılır.</li></ol>",
+      "explanation": "Yay ayraç sahne yönergelerini konuşmadan ayırır.",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Boşluğu Tamamla",
+        "prompt": "Tiyatro metninde '(Gülümseyerek elini uzatır.)' ifadesi ____ içine yazılmıştır.",
+        "wordBank": [
+          "yay ayraç",
+          "soru işareti",
+          "eğik çizgi",
+          "kısa çizgi"
+        ],
+        "answer": "yay ayraç"
+      }
+    },
+    {
+      "title": "Alıştırma 18: Eğik Çizgi (/) — Adres ve Tarih",
+      "funIntro": "Apartman ve daire numarası arasına ne konur?",
+      "hint": "No: 14/6 örneğini düşün.",
+      "solutionSteps": "<ol><li>Adreslerde apartman ile daire, ilçe ile il arasında eğik çizgi (/) kullanılır.</li></ol>",
+      "explanation": "Eğik çizgi tarih, adres ve yan yana dizelerde kullanılır.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Aşağıdaki adres yazımlarından hangisi DOĞRUDUR?",
+        "options": [
+          "Gül Sok. No: 14!6",
+          "Gül Sok. No: 14/6 Kadıköy/İstanbul",
+          "Gül Sok. No: 14?6",
+          "Gül Sok. No: 14...6"
+        ],
+        "answerIndex": 1
+      }
+    },
+    {
+      "title": "Alıştırma 19: Eğik Çizgi — Yan Yana Dizeler",
+      "funIntro": "Şiiri tek satırda yazarken dizeleri nasıl ayırırız?",
+      "hint": "Örnek: 'Korkma, sönmez bu şafaklarda yüzen al sancak / Sönmeden yurdumun üstünde tüten en son ocak.'",
+      "solutionSteps": "<ol><li>Yan yana yazılan dizelerin arasına eğik çizgi (/) konur.</li></ol>",
+      "explanation": "Eğik çizgi, düz yazı içinde dize sınırını gösterir.",
+      "activity": {
+        "type": "tf",
+        "title": "Doğru mu, Yanlış mı?",
+        "prompt": "Şiir dizeleri yan yana yazıldığında aralarına eğik çizgi (/) konur.",
+        "answer": true
+      }
+    },
+    {
+      "title": "Alıştırma 20: Kısa Çizgi (-) — Satır Sonu Bölme",
+      "funIntro": "Satır sonuna sığmayan kelimeyi nasıl böleriz?",
+      "hint": "Tek harf satır sonunda veya başında yalnız bırakılmaz!",
+      "solutionSteps": "<ol><li>'a-raba' yanlıştır çünkü satır sonunda tek harf bırakılamaz; 'ara-ba' doğrudur.</li></ol>",
+      "explanation": "Kısa çizgi ile kelime bölünürken satır sonunda veya başında tek harf bırakılmaz.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Satır sonuna sığmayan 'araba' kelimesi hangisinde DOĞRU bölünmüştür?",
+        "options": [
+          "a-raba",
+          "arab-a",
+          "ara-ba",
+          "ar-aba"
+        ],
+        "answerIndex": 2
+      }
+    },
+    {
+      "title": "Alıştırma 21: Kısa Çizgi — 'Arasında' Anlamı",
+      "funIntro": "İki şehir veya iki tarih arasında hangi işaret kullanılır?",
+      "hint": "'Ankara-Konya hızlı treni' örneğine bak.",
+      "solutionSteps": "<ol><li>İki yer veya yıl arasında kısa çizgi (-) kullanılır.</li></ol>",
+      "explanation": "Kısa çizgi 'ile, arasında, -den -e' anlamı katar.",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Boşluğu Tamamla",
+        "prompt": "'İstanbul ___ İzmir otoyolu' ifadesinde iki şehir adı arasına hangi noktalama işareti konur?",
+        "wordBank": [
+          "-",
+          "!",
+          "?",
+          "..."
+        ],
+        "answer": "-"
+      }
+    },
+    {
+      "title": "Alıştırma 22: Noktalama Kutulama (3. Tema)",
+      "funIntro": "Örnekleri doğru işaretle eşleştir!",
+      "hint": "Her işaretin özel kullanımına dikkat et.",
+      "solutionSteps": "<ol><li>(1920-1990) ve (gülümseyerek) → Yay ayraç; 15/06/2026 ve No: 4/2 → Eğik çizgi; er-dem-li → Kısa çizgi.</li></ol>",
+      "explanation": "Üç işareti birbirine karıştırmadan kullanmayı öğrendin.",
+      "activity": {
+        "type": "sortBuckets",
+        "title": "Grupla",
+        "prompt": "Örnekleri ilgili işarete ayır.",
+        "buckets": [
+          {
+            "id": "y",
+            "label": "Yay Ayraç ( )"
+          },
+          {
+            "id": "e",
+            "label": "Eğik Çizgi (/)"
+          },
+          {
+            "id": "k",
+            "label": "Kısa Çizgi (-)"
+          }
+        ],
+        "items": [
+          {
+            "id": "i1",
+            "label": "öykü (hikâye)",
+            "bucketId": "y",
+            "bucket": "y"
+          },
+          {
+            "id": "i2",
+            "label": "15/06/2026",
+            "bucketId": "e",
+            "bucket": "e"
+          },
+          {
+            "id": "i3",
+            "label": "er-dem-li",
+            "bucketId": "k",
+            "bucket": "k"
+          },
+          {
+            "id": "i4",
+            "label": "No: 9/4",
+            "bucketId": "e",
+            "bucket": "e"
+          }
+        ]
+      }
+    },
+    {
+      "title": "Alıştırma 23: Hece Sayısı",
+      "funIntro": "'Yardımlaşma' kelimesi kısa çizgiyle ayrıldığında kaç hece olur?",
+      "hint": "yar-dım-laş-ma",
+      "solutionSteps": "<ol><li>Ünlü harfleri say: a, ı, a, a → 4 ünlü = 4 hece.</li></ol>",
+      "explanation": "Türkçede bir kelimedeki ünlü harf sayısı hece sayısına eşittir.",
+      "activity": {
+        "type": "numeric",
+        "title": "Sayısal Yanıt",
+        "prompt": "'Yardımlaşma' kelimesi kaç heceden oluşur?",
+        "answer": 4,
+        "unit": "hece"
+      }
+    },
+    {
+      "title": "Alıştırma 24: Büyük Harfler — Evcil Hayvan Adları",
+      "funIntro": "Köpeğimize verdiğimiz 'Karabaş' adı nasıl yazılır?",
+      "hint": "Hayvanlara verilen özel adlar büyük harfle başlar.",
+      "solutionSteps": "<ol><li>'Köpeğim Karabaş çok akıllıdır.' doğrudur.</li></ol>",
+      "explanation": "Hayvanlara takılan özel isimler daima büyük harfle başlar.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Aşağıdaki cümlelerden hangisinde büyük harf kullanımı DOĞRUDUR?",
+        "options": [
+          "Kedim boncuk sütü çok sever.",
+          "Kedim Boncuk Sütü çok sever.",
+          "kedim Boncuk sütü çok sever.",
+          "Kedim Boncuk sütü çok sever."
+        ],
+        "answerIndex": 3
+      }
+    },
+    {
+      "title": "Alıştırma 25: Gezegen ve Yıldız Adları",
+      "funIntro": "Ne zaman büyük, ne zaman küçük?",
+      "hint": "Uzay/gök bilimi terimi ise BÜYÜK; günlük anlamdaysa KÜÇÜK.",
+      "solutionSteps": "<ol><li>'Dünya, Güneş'in etrafında döner.' cümlesinde ikisi de gök cismi olduğu için büyüktür.</li></ol>",
+      "explanation": "Dünya, Güneş ve Ay sadece gök bilimi terimi olarak büyük yazılır.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Hangi cümlede büyük harf yazımı DOĞRUDUR?",
+        "options": [
+          "Jüpiter, Güneş sisteminin en büyük gezegenidir.",
+          "Bugün Güneş çok sıcak yakıyor.",
+          "Odamın Dünyası bana yeter.",
+          "Ay, dünya'nın etrafında döner."
+        ],
+        "answerIndex": 0
+      }
+    },
+    {
+      "title": "Alıştırma 26: İki Noktadan Sonra Büyük mü, Küçük mü?",
+      "funIntro": "Cümle gelirse büyük, sadece örnekler gelirse küçük!",
+      "hint": "'Kırtasiyeden şunları aldım: kalem, silgi, defter.' → örnek sıralaması olduğu için küçük!",
+      "solutionSteps": "<ol><li>Tam cümle yoksa küçük harfle başlanır.</li></ol>",
+      "explanation": "İki noktadan sonra tam cümle geliyorsa büyük, örnekler sıralanıyorsa küçük harf kullanılır.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Aşağıdakilerin hangisinde iki noktadan sonraki yazım DOĞRUDUR?",
+        "options": [
+          "Sepette üç meyve var: Elma, Armut, Kiraz.",
+          "Sepette üç meyve var: elma, armut, kiraz.",
+          "Öğretmen dedi ki: yarın gezi var.",
+          "Atatürk şöyle dedi: hayatta en hakiki mürşit ilimdir."
+        ],
+        "answerIndex": 1
+      }
+    },
+    {
+      "title": "Alıştırma 27: Millî ve Dinî Bayram Adları",
+      "funIntro": "Bayram adlarının ilk harfleri nasıl yazılır?",
+      "hint": "Tüm bayram adları büyük harfle başlar!",
+      "solutionSteps": "<ol><li>'Ramazan Bayramı' ve 'Cumhuriyet Bayramı' büyük harfle yazılır.</li></ol>",
+      "explanation": "Resmî, millî ve dinî bayram adları büyük harfle başlar.",
+      "activity": {
+        "type": "tf",
+        "title": "Doğru mu, Yanlış mı?",
+        "prompt": "'Yarın Cumhuriyet Bayramı'nı coşkuyla kutlayacağız.' cümlesinde büyük harf kullanımı doğrudur.",
+        "answer": true
+      }
+    },
+    {
+      "title": "Alıştırma 28: Büyük Harf Kutulama",
+      "funIntro": "Doğru mu yazılmış, yanlış mı?",
+      "hint": "Özel adları ve gezegen adlarını tek tek incele.",
+      "solutionSteps": "<ol><li>'Bursa'ya gideceğiz.' ve 'Mars kızıl gezegendir.' doğrudur; 'türkçe' ve 'ankara' yanlıştır.</li></ol>",
+      "explanation": "Özel adlar her yerde büyük harfle başlar.",
+      "activity": {
+        "type": "sortBuckets",
+        "title": "Grupla",
+        "prompt": "Yazımları doğru veya yanlış olarak ayır.",
+        "buckets": [
+          {
+            "id": "d",
+            "label": "Doğru Yazım"
+          },
+          {
+            "id": "y",
+            "label": "Yanlış Yazım"
+          }
+        ],
+        "items": [
+          {
+            "id": "i1",
+            "label": "Bursa'ya gideceğiz.",
+            "bucketId": "d",
+            "bucket": "d"
+          },
+          {
+            "id": "i2",
+            "label": "Mars kızıl gezegendir.",
+            "bucketId": "d",
+            "bucket": "d"
+          },
+          {
+            "id": "i3",
+            "label": "Yarın ankara'dan misafir geliyor.",
+            "bucketId": "y",
+            "bucket": "y"
+          },
+          {
+            "id": "i4",
+            "label": "Kardeşim türkçe kitabını okudu.",
+            "bucketId": "y",
+            "bucket": "y"
+          }
+        ]
+      }
+    },
+    {
+      "title": "Alıştırma 29: Günlük Sembolleri Okuma",
+      "funIntro": "Tabelalardaki işaretler ne diyor?",
+      "hint": "Engelli erişimi, okul geçidi, hastane işaretlerini düşün.",
+      "solutionSteps": "<ol><li>'H' harfi hastaneyi, el ele yürüyen iki çocuk ise okul geçidini gösterir.</li></ol>",
+      "explanation": "Sembollere dikkat etmek toplumsal duyarlılığın parçasıdır.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Yol kenarında el ele yürüyen iki çocuk figürlü üçgen tabela neyi bildirir?",
+        "options": [
+          "Havalimanı",
+          "Otopark",
+          "Okul geçidi (yavaşla!)",
+          "Bisiklet tamircisi"
+        ],
+        "answerIndex": 2
+      }
+    },
+    {
+      "title": "Alıştırma 30: Yanlış İfadeyi Bul!",
+      "funIntro": "Dört kuraldan biri hatalı — yakala!",
+      "hint": "Gezegen adları her zaman mı büyük yazılır?",
+      "solutionSteps": "<ol><li>'Güneş kelimesi her cümlede büyük harfle yazılır.' yanlıştır; günlük anlamda küçük yazılır.</li></ol>",
+      "explanation": "Güneş, Dünya ve Ay yalnızca terim anlamda büyük yazılır.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Aşağıdaki bilgilerden hangisi YANLIŞTIR?",
+        "options": [
+          "Deyimler kalıplaşmış sözlerdir.",
+          "Atasözleri öğüt verir.",
+          "Satır sonunda kısa çizgiyle tek harf bırakılmaz.",
+          "'Güneş' kelimesi her cümlede mutlaka büyük harfle yazılır."
+        ],
+        "answerIndex": 3
+      }
+    },
+    {
+      "title": "Alıştırma 31: Sembol – Anlam Eşleştirme",
+      "funIntro": "Kamusal alandaki işaretleri eşleştir!",
+      "hint": "Her işaretin amacını bul.",
+      "solutionSteps": "<ol><li>H → Hastane, Tekerlekli sandalye → Engelli önceliği, Çöp kutusu → Temizlik, Kütüphane sessizlik → Sessiz ol.</li></ol>",
+      "explanation": "İşaretleri tanımak hem güvenli hem saygılı yaşamamızı sağlar.",
+      "activity": {
+        "type": "matchPairs",
+        "title": "Eşleştir",
+        "prompt": "Sembolleri anlamlarıyla eşleştir.",
+        "pairs": [
+          {
+            "id": "p1",
+            "left": "Mavi 'H' tabelası",
+            "right": "Hastane"
+          },
+          {
+            "id": "p2",
+            "left": "Tekerlekli sandalye simgesi",
+            "right": "Engelli erişimi ve önceliği"
+          },
+          {
+            "id": "p3",
+            "left": "Yaya geçidi çizgileri",
+            "right": "Güvenli geçiş alanı"
+          },
+          {
+            "id": "p4",
+            "left": "Yeşil koşan figür",
+            "right": "Acil çıkış yönü"
+          }
+        ]
+      }
+    },
+    {
+      "title": "Alıştırma 32: 3. Tema Öz Değerlendirme",
+      "funIntro": "Harika! 3. Temayı ustalıkla tamamladın!",
+      "hint": "Deyim, atasözü, hikâye unsurları, noktalama ve büyük harfler artık cepte.",
+      "solutionSteps": "<ol><li>Hikâyenin 4 unsuru vardır ve hepsi birbirini tamamlar.</li></ol>",
+      "explanation": "3. Tema: Erdemler alıştırmalarını başarıyla bitirdin!",
+      "activity": {
+        "type": "tf",
+        "title": "Doğru mu, Yanlış mı?",
+        "prompt": "İyi bir başlık kısa, ilgi çekici ve metnin konusuyla uyumlu olmalıdır.",
+        "answer": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,722 @@
+{
+  "meta": {
+    "id": "G4-ING-U5-PRACTICE",
+    "title": "Unit 5: My Day — Kapsamlı Alıştırmalar ve Etkinlikler",
+    "subtitle": "10 Kategoride Saat Yapımı, Kelime Avı, Şarkı, Zar Oyunu ve Pekiştirme",
+    "grade": 4,
+    "subject": "İngilizce",
+    "subjectId": "ING",
+    "unit": 5,
+    "lang": "en",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır."
+  },
+  "slides": [
+    {
+      "id": "u5-p-01",
+      "badge": "1 • Görsel Kelime Isınması",
+      "title": "Match Daily Routines!",
+      "funIntro": "⏰ Çalar saat çaldı! Günlük rutin kartlarını doğru anlamlarıyla eşleştirelim.",
+      "image": "assets/img/g4_ing_u5_morning_routine.webp",
+      "activity": {
+        "type": "matchPairs",
+        "title": "Rutinleri Eşleştir",
+        "prompt": "İngilizce günlük rutini Türkçesiyle eşleştir:",
+        "pairs": [
+          {
+            "id": "p1",
+            "left": "brush my teeth",
+            "right": "dişlerimi fırçalamak",
+            "tts": "brush my teeth"
+          },
+          {
+            "id": "p2",
+            "left": "get dressed",
+            "right": "giyinmek",
+            "tts": "get dressed"
+          },
+          {
+            "id": "p3",
+            "left": "have lunch",
+            "right": "öğle yemeği yemek",
+            "tts": "have lunch"
+          },
+          {
+            "id": "p4",
+            "left": "go to bed",
+            "right": "yatmak",
+            "tts": "go to bed"
+          }
+        ],
+        "hint": "Ses düğmelerine tıklayarak telaffuzu dinle!",
+        "solutionSteps": "<ul><li><b>brush my teeth</b> = dişlerimi fırçalamak</li><li><b>get dressed</b> = giyinmek</li><li><b>have lunch</b> = öğle yemeği yemek</li><li><b>go to bed</b> = yatmak</li></ul>",
+        "explanation": "Süper! Tüm rutinler sıraya girdi!"
+      }
+    },
+    {
+      "id": "u5-p-02",
+      "badge": "2 • Dinleme Etkinliği (Listen & Fill)",
+      "title": "Listen to the Daily Chart",
+      "funIntro": "🎧 Kerem'in günlük tablosunda öğle yemeği saati silinmiş! Dinle ve bul.",
+      "tableHtml": "<table class='jjj-table'><thead><tr><th>Routine</th><th>Time</th></tr></thead><tbody><tr><td>Wake up</td><td>07:00</td></tr><tr><td>Have lunch</td><td><b>?</b></td></tr><tr><td>Have dinner</td><td>19:00</td></tr></tbody></table>",
+      "activity": {
+        "type": "listeningMcq",
+        "title": "Dinle ve Saati Bul",
+        "tts": {
+          "text": "I wake up at seven o'clock. I have lunch at twelve o'clock at school!",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "prompt": "Kerem öğle yemeğini saat kaçta yiyor?",
+        "options": [
+          "12:00 (twelve o'clock)",
+          "11:00 (eleven o'clock)",
+          "10:00 (ten o'clock)",
+          "01:00 (one o'clock)"
+        ],
+        "answerIndex": 0,
+        "showTranscriptOnSuccess": true,
+        "hint": "<b>twelve o'clock</b> = saat 12:00.",
+        "solutionSteps": "<ol><li>Kayıtta <i>'have lunch at twelve o'clock'</i> geçiyor.</li></ol>",
+        "explanation": "Harika! Tablo tamamlandı: <b>12:00</b>!"
+      }
+    },
+    {
+      "id": "u5-p-03",
+      "badge": "3 • İkili Diyalog (Ask & Answer)",
+      "title": "What Time Is It?",
+      "funIntro": "🗣️ Okul bahçesinde arkadaşın saati sordu! Diyalogu doğru tamamla.",
+      "svgHtml": "<svg viewBox=\"0 0 600 200\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:600px;border-radius:14px;background:#fefce8;border:2px solid #fde047;\">\n  <text x=\"300\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#854d0e\">Telling the Time (Saatleri Söyleme)</text>\n  <g font-family=\"sans-serif\" text-anchor=\"middle\">\n    <circle cx=\"110\" cy=\"105\" r=\"52\" fill=\"#fff\" stroke=\"#ca8a04\" stroke-width=\"3\"/>\n    <text x=\"110\" y=\"67\" font-size=\"11\" font-weight=\"bold\" fill=\"#713f12\">12</text>\n    <text x=\"150\" y=\"109\" font-size=\"11\" font-weight=\"bold\" fill=\"#713f12\">3</text>\n    <text x=\"110\" y=\"150\" font-size=\"11\" font-weight=\"bold\" fill=\"#713f12\">6</text>\n    <text x=\"70\" y=\"109\" font-size=\"11\" font-weight=\"bold\" fill=\"#713f12\">9</text>\n    <line x1=\"110\" y1=\"105\" x2=\"110\" y2=\"72\" stroke=\"#0284c7\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n    <line x1=\"110\" y1=\"105\" x2=\"90\" y2=\"128\" stroke=\"#dc2626\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n    <circle cx=\"110\" cy=\"105\" r=\"4\" fill=\"#1e293b\"/>\n    <text x=\"110\" y=\"180\" font-size=\"13\" font-weight=\"bold\" fill=\"#854d0e\">07:00 — seven o'clock</text>\n\n    <circle cx=\"300\" cy=\"105\" r=\"52\" fill=\"#fff\" stroke=\"#ca8a04\" stroke-width=\"3\"/>\n    <text x=\"300\" y=\"67\" font-size=\"11\" font-weight=\"bold\" fill=\"#713f12\">12</text>\n    <text x=\"340\" y=\"109\" font-size=\"11\" font-weight=\"bold\" fill=\"#713f12\">3</text>\n    <text x=\"300\" y=\"150\" font-size=\"11\" font-weight=\"bold\" fill=\"#713f12\">6</text>\n    <text x=\"260\" y=\"109\" font-size=\"11\" font-weight=\"bold\" fill=\"#713f12\">9</text>\n    <line x1=\"300\" y1=\"105\" x2=\"300\" y2=\"138\" stroke=\"#0284c7\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n    <line x1=\"300\" y1=\"105\" x2=\"274\" y2=\"118\" stroke=\"#dc2626\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n    <circle cx=\"300\" cy=\"105\" r=\"4\" fill=\"#1e293b\"/>\n    <text x=\"300\" y=\"180\" font-size=\"13\" font-weight=\"bold\" fill=\"#854d0e\">08:30 — half past eight</text>\n\n    <circle cx=\"490\" cy=\"105\" r=\"52\" fill=\"#fff\" stroke=\"#ca8a04\" stroke-width=\"3\"/>\n    <text x=\"490\" y=\"67\" font-size=\"11\" font-weight=\"bold\" fill=\"#713f12\">12</text>\n    <text x=\"530\" y=\"109\" font-size=\"11\" font-weight=\"bold\" fill=\"#713f12\">3</text>\n    <text x=\"490\" y=\"150\" font-size=\"11\" font-weight=\"bold\" fill=\"#713f12\">6</text>\n    <text x=\"450\" y=\"109\" font-size=\"11\" font-weight=\"bold\" fill=\"#713f12\">9</text>\n    <line x1=\"490\" y1=\"105\" x2=\"522\" y2=\"105\" stroke=\"#0284c7\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n    <line x1=\"490\" y1=\"105\" x2=\"465\" y2=\"102\" stroke=\"#dc2626\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n    <circle cx=\"490\" cy=\"105\" r=\"4\" fill=\"#1e293b\"/>\n    <text x=\"490\" y=\"180\" font-size=\"13\" font-weight=\"bold\" fill=\"#854d0e\">09:15 — quarter past nine</text>\n  </g>\n</svg>",
+      "activity": {
+        "type": "mcq",
+        "title": "Diyalogu Tamamla",
+        "prompt": "Efe: ______\nMina: It is quarter past nine (09:15).",
+        "options": [
+          "What time is it?",
+          "Where are you from?",
+          "Whose book is this?",
+          "May I come in?"
+        ],
+        "answerIndex": 0,
+        "speakOptions": true,
+        "hint": "Cevapta saat söylendiğine göre soru 'Saat kaç?' olmalı.",
+        "solutionSteps": "<ol><li>Saat sorma kalıbı: <b>What time is it?</b></li></ol>",
+        "explanation": "Süper! <b>What time is it?</b>"
+      }
+    },
+    {
+      "id": "u5-p-04",
+      "badge": "4 • Masa Oyunu (Day-by-Day Board Game)",
+      "title": "🎲 Roll the Dice: Weekly Jump!",
+      "funIntro": "🎲 Zar 2 geldi! Haftanın günleri karesindeki soruyu çöz ve ilerle!",
+      "activity": {
+        "type": "numeric",
+        "title": "Hafta Sayım Görevi",
+        "prompt": "Bir haftada (Monday → Sunday) toplam kaç gün vardır? Rakamla yaz:",
+        "answer": 7,
+        "tolerance": 0,
+        "hint": "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday!",
+        "solutionSteps": "<ol><li>5 hafta içi + 2 hafta sonu = <b>7</b> gün!</li></ol>",
+        "explanation": "🎉 Zarı kazandın! Haftada <b>7 (seven)</b> gün var!"
+      }
+    },
+    {
+      "id": "u5-p-05",
+      "badge": "5 • Bulmaca (Wordsearch — Kelime Avı)",
+      "title": "🔍 Find the Hidden Day!",
+      "funIntro": "🔍 Harf ızgarasının sarı satırında haftanın bir günü saklanmış! Yakala bakalım!",
+      "tableHtml": "<table class='jjj-table' style='text-align:center;font-family:monospace;font-weight:bold;'><tbody><tr><td>C</td><td>L</td><td>O</td><td>C</td><td>K</td><td>A</td><td>M</td><td>P</td></tr><tr style='background:#fef08a;'><td>X</td><td>F</td><td>R</td><td>I</td><td>D</td><td>A</td><td>Y</td><td>Z</td></tr><tr><td>N</td><td>I</td><td>G</td><td>H</td><td>T</td><td>D</td><td>A</td><td>Y</td></tr></tbody></table>",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Gizli Günü Yaz",
+        "prompt": "Sarı satırda gizli olan gün: ___",
+        "wordBank": [
+          "FRIDAY",
+          "MONDAY",
+          "SUNDAY",
+          "TUESDAY"
+        ],
+        "answer": "FRIDAY",
+        "tts": {
+          "text": "Friday",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "Sarı satırda F harfinden Y harfine kadar oku!",
+        "solutionSteps": "<ol><li>X - <b>F-R-I-D-A-Y</b> - Z → <b>FRIDAY</b> (Cuma).</li></ol>",
+        "explanation": "🔍 Harika kelime avcısı! <b>FRIDAY</b> bulundu!"
+      }
+    },
+    {
+      "id": "u5-p-06",
+      "badge": "6 • Sanat ve El İşi (Craft Time)",
+      "title": "⏰ Make a Paper Plate Clock!",
+      "funIntro": "✂️ Kağıt tabaktan kendi hareketli saatimizi yapıyoruz! Adımları sıraya diz.",
+      "svgHtml": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:600px;border-radius:14px;background:#fff7ed;border:2px solid #fdba74;\">\n  <text x=\"300\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#9a3412\">Make a Paper Plate Clock!</text>\n  <g font-family=\"sans-serif\" text-anchor=\"middle\" font-size=\"12\" fill=\"#7c2d12\">\n    <rect x=\"25\" y=\"50\" width=\"120\" height=\"100\" rx=\"12\" fill=\"#fff\" stroke=\"#f97316\" stroke-width=\"2\"/>\n    <text x=\"85\" y=\"82\" font-size=\"24\">🍽️</text><text x=\"85\" y=\"112\" font-weight=\"bold\">Step 1</text><text x=\"85\" y=\"132\">Take a plate</text>\n    <text x=\"163\" y=\"104\" font-size=\"20\" fill=\"#f97316\">➔</text>\n    <rect x=\"180\" y=\"50\" width=\"120\" height=\"100\" rx=\"12\" fill=\"#fff\" stroke=\"#f97316\" stroke-width=\"2\"/>\n    <text x=\"240\" y=\"82\" font-size=\"24\">🔢</text><text x=\"240\" y=\"112\" font-weight=\"bold\">Step 2</text><text x=\"240\" y=\"132\">Write 1 to 12</text>\n    <text x=\"318\" y=\"104\" font-size=\"20\" fill=\"#f97316\">➔</text>\n    <rect x=\"335\" y=\"50\" width=\"120\" height=\"100\" rx=\"12\" fill=\"#fff\" stroke=\"#f97316\" stroke-width=\"2\"/>\n    <text x=\"395\" y=\"82\" font-size=\"24\">📌</text><text x=\"395\" y=\"112\" font-weight=\"bold\">Step 3</text><text x=\"395\" y=\"132\">Pin the hands</text>\n    <text x=\"473\" y=\"104\" font-size=\"20\" fill=\"#f97316\">➔</text>\n    <rect x=\"490\" y=\"50\" width=\"90\" height=\"100\" rx=\"12\" fill=\"#ffedd5\" stroke=\"#ea580c\" stroke-width=\"2\"/>\n    <text x=\"535\" y=\"82\" font-size=\"24\">⏰</text><text x=\"535\" y=\"112\" font-weight=\"bold\">Step 4</text><text x=\"535\" y=\"132\">Tell the time!</text>\n  </g>\n</svg>",
+      "activity": {
+        "type": "wordOrder",
+        "title": "Saat Yapım Adımlarını Sırala",
+        "prompt": "Kağıt tabak saat yapım adımlarını doğru sıraya diz:",
+        "words": [
+          "Take a plate",
+          "Write one to twelve",
+          "Pin the hands",
+          "Tell the time"
+        ],
+        "hint": "Yukarıdaki şemada Step 1 → Step 4 sırasını izle!",
+        "solutionSteps": "<ol><li><b>Take a plate</b></li><li><b>Write one to twelve</b></li><li><b>Pin the hands</b></li><li><b>Tell the time</b></li></ol>",
+        "explanation": "⏰ Harika bir saat yaptın!",
+        "answer": "Take a plate Write one to twelve Pin the hands Tell the time"
+      }
+    },
+    {
+      "id": "u5-p-07",
+      "badge": "7 • Şarkı ve Ritim (Song Time)",
+      "title": "🎵 Chant: Tick-Tock My Day!",
+      "funIntro": "🎶 Saat ritmine uyarak şarkımızı dinle ve boşluğu tamamla!",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Şarkıyı Tamamla",
+        "prompt": "🎵 Tick-tock, seven o'clock! / Wake up early, jump and walk! / Brush my teeth and wash my face, / Go to ___ at a happy pace!",
+        "wordBank": [
+          "school",
+          "night",
+          "kite",
+          "south"
+        ],
+        "answer": "school",
+        "tts": {
+          "text": "Tick-tock, seven o'clock! Wake up early, jump and walk! Brush my teeth and wash my face, go to school at a happy pace!",
+          "lang": "en-US",
+          "label": "Şarkıyı Dinle"
+        },
+        "hint": "Sabah hazırlandıktan sonra nereye gideriz? <b>Go to school!</b>",
+        "solutionSteps": "<ol><li>Sabah rutininden sonra <b>go to school</b> (okula gitmek) gelir.</li></ol>",
+        "explanation": "🎶 Harika söyledin! <b>Go to school!</b>"
+      }
+    },
+    {
+      "id": "u5-p-08",
+      "badge": "8 • Pekiştirme Testi (Practice Time)",
+      "title": "Find the WRONG Response!",
+      "funIntro": "🕵️ 'What time do you have breakfast?' sorusuna uymayan yanlış cevabı bul!",
+      "activity": {
+        "type": "mcq",
+        "title": "Yanlış Cevabı Yakala",
+        "prompt": "A: What time do you have breakfast?\nHangisi YANLIŞ bir cevaptır?",
+        "options": [
+          "I am from Türkiye.",
+          "At half past seven.",
+          "At seven o'clock.",
+          "At quarter past seven."
+        ],
+        "answerIndex": 0,
+        "speakOptions": true,
+        "hint": "Saat sorusuna ülke adıyla cevap verilmez!",
+        "solutionSteps": "<ol><li>Diğer 3 seçenek saat bildirir.</li><li><b>I am from Türkiye</b> saatle ilgisizdir.</li></ol>",
+        "explanation": "🕵️ Keskin göz! Yanlış cevabı hemen yakaladın!"
+      }
+    },
+    {
+      "id": "u5-p-09",
+      "badge": "8 • Pekiştirme Testi (Doğru / Yanlış)",
+      "title": "Weekend Check!",
+      "funIntro": "📅 Hafta sonu günlerini doğru hatırlıyor musun?",
+      "activity": {
+        "type": "tf",
+        "title": "Doğru mu, Yanlış mı?",
+        "prompt": "Saturday and Sunday are weekend days (hafta sonu günleridir).",
+        "answer": true,
+        "hint": "<b>Saturday</b> = Cumartesi, <b>Sunday</b> = Pazar.",
+        "solutionSteps": "<ol><li>Cumartesi ve Pazar hafta sonudur (<b>weekend</b>).</li></ol>",
+        "explanation": "Doğru! <b>Saturday and Sunday</b> hafta sonudur."
+      }
+    },
+    {
+      "id": "u5-p-10",
+      "badge": "9 • Performans Görevi ve Öz Değerlendirme",
+      "title": "⭐ My Daily Timetable & Self-Check",
+      "funIntro": "🗓️ Kendi günlük planını (My Day Chart) hazırla ve kendini 1–5 yıldızla değerlendir!",
+      "bodyHtml": "<p><strong>Mikro Görev:</strong> Defterine 4 saat çiz ve yanlarına ne yaptığını yaz: <i>07:00 wake up, 08:30 go to school, 16:00 do homework, 21:00 go to bed.</i></p><p><strong>Öz Değerlendirme:</strong> Bu ünitenin sonunda günlük rutinlerimi, haftanın günlerini ve saatleri İngilizce söyleyebiliyorum!</p>",
+      "activity": {
+        "type": "mcq",
+        "title": "Öz Değerlendirme",
+        "prompt": "Unit 5 kazanımlarında kendine kaç yıldız veriyorsun?",
+        "options": [
+          "⭐⭐⭐⭐⭐ (5/5) Saatleri ve rutinleri süper biliyorum!",
+          "⭐⭐⭐⭐ (4/5) Çoğunu biliyorum!",
+          "⭐⭐⭐ (3/5) Günleri biraz daha tekrar edeceğim.",
+          "⭐⭐ (2/5) Saat kalıplarını tekrar dinleyeceğim."
+        ],
+        "answerIndex": 0,
+        "hint": "Kendini dürüstçe değerlendir!",
+        "solutionSteps": "<p>Sonraki Flashcard slaytında sesli tekrar yaparak sınava hazırlanabilirsin!</p>",
+        "explanation": "🌟 Harika!"
+      }
+    },
+    {
+      "id": "u5-p-11",
+      "badge": "10 • Kelime Kartları (Flashcards)",
+      "title": "🔊 Final Flashcard Review",
+      "funIntro": "🃏 Sınav öncesi altın zaman kalıplarını sesli kartlarla eşleştirelim!",
+      "activity": {
+        "type": "matchPairs",
+        "title": "Altın Kalıpları Eşleştir",
+        "prompt": "İfadeleri dinle ve Türkçeleriyle eşleştir:",
+        "pairs": [
+          {
+            "id": "f1",
+            "left": "What time is it?",
+            "right": "Saat kaç?",
+            "tts": "What time is it?"
+          },
+          {
+            "id": "f2",
+            "left": "half past eight",
+            "right": "sekiz buçuk (08:30)",
+            "tts": "half past eight"
+          },
+          {
+            "id": "f3",
+            "left": "in the morning",
+            "right": "sabahleyin",
+            "tts": "in the morning"
+          },
+          {
+            "id": "f4",
+            "left": "at night",
+            "right": "geceleyin",
+            "tts": "at night"
+          }
+        ],
+        "hint": "Sesleri dinleyip yüksek sesle tekrar et!",
+        "solutionSteps": "<p>Tüm saat ve günlük rutin kalıpları pekiştirildi!</p>",
+        "explanation": "🏆 Unit 5 alıştırmaları bitti! Şimdi 100 puanlık sınava hazırsın!"
+      }
+    },
+    {
+      "id": "u5-p-ex01",
+      "badge": "Ek Alıştırma • Günlük Rutin",
+      "title": "Morning Routine",
+      "funIntro": "🌅 Sabah uyandığımızda ilk yaptığımız şeyleri sıralayalım!",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Boşluğu Doldur",
+        "prompt": "I ___ up at seven o'clock every morning.",
+        "wordBank": [
+          "wake",
+          "go",
+          "have",
+          "watch"
+        ],
+        "answer": "wake",
+        "tts": {
+          "text": "I wake up at seven o'clock every morning.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "Uyanmak = wake up.",
+        "solutionSteps": "<ol><li><b>wake up</b> = uyanmak.</li></ol>",
+        "explanation": "Doğru! <b>wake</b>."
+      }
+    },
+    {
+      "id": "u5-p-ex02",
+      "badge": "Ek Alıştırma • Saatler",
+      "title": "What Time Is It?",
+      "funIntro": "⏰ Tam saatleri İngilizce söyleyelim!",
+      "activity": {
+        "type": "mcq",
+        "title": "Saati Oku",
+        "prompt": "It is 08:00. What time is it?",
+        "options": [
+          "It is eight o'clock.",
+          "It is seven o'clock.",
+          "It is nine o'clock.",
+          "It is six o'clock."
+        ],
+        "answerIndex": 0,
+        "tts": {
+          "text": "It is eight o'clock.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "Tam saatlerde 'o'clock' kullanılır.",
+        "solutionSteps": "<ol><li>08:00 = <b>eight o'clock</b>.</li></ol>",
+        "explanation": "Harika!"
+      }
+    },
+    {
+      "id": "u5-p-ex03",
+      "badge": "Ek Alıştırma • Eşleştirme",
+      "title": "Daily Routines Match",
+      "funIntro": "🧩 Günlük eylemleri Türkçeleriyle eşleştir!",
+      "activity": {
+        "type": "matchPairs",
+        "title": "Rutinleri Eşleştir",
+        "prompt": "Günlük rutinleri anlamlarıyla eşleştir:",
+        "pairs": [
+          {
+            "id": "m1",
+            "left": "have breakfast",
+            "right": "kahvaltı yapmak",
+            "tts": "have breakfast"
+          },
+          {
+            "id": "m2",
+            "left": "brush teeth",
+            "right": "diş fırçalamak",
+            "tts": "brush teeth"
+          },
+          {
+            "id": "m3",
+            "left": "do homework",
+            "right": "ödev yapmak",
+            "tts": "do homework"
+          },
+          {
+            "id": "m4",
+            "left": "go to bed",
+            "right": "yatmak",
+            "tts": "go to bed"
+          }
+        ],
+        "hint": "Her ifadeyi sesli dinleyebilirsin.",
+        "solutionSteps": "<ul><li>have breakfast = kahvaltı yapmak</li><li>brush teeth = diş fırçalamak</li><li>do homework = ödev yapmak</li><li>go to bed = yatmak</li></ul>",
+        "explanation": "Süper!"
+      }
+    },
+    {
+      "id": "u5-p-ex04",
+      "badge": "Ek Alıştırma • Haftanın Günleri",
+      "title": "Days of the Week",
+      "funIntro": "📅 Çarşamba gününden sonra hangi gün gelir?",
+      "activity": {
+        "type": "mcq",
+        "title": "Sıradaki Gün",
+        "prompt": "Monday, Tuesday, Wednesday, ___.",
+        "options": [
+          "Friday",
+          "Thursday",
+          "Sunday",
+          "Saturday"
+        ],
+        "answerIndex": 1,
+        "tts": {
+          "text": "Monday, Tuesday, Wednesday, Thursday.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "Çarşamba → Perşembe (Thursday).",
+        "solutionSteps": "<ol><li><b>Thursday</b> = Perşembe.</li></ol>",
+        "explanation": "Doğru! <b>Thursday</b>."
+      }
+    },
+    {
+      "id": "u5-p-ex05",
+      "badge": "Ek Alıştırma • Günün Bölümleri",
+      "title": "In the Morning / At Night",
+      "funIntro": "🌙 'night' kelimesinden önce hangi edat gelir?",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Edatı Seç",
+        "prompt": "I go to bed ___ night.",
+        "wordBank": [
+          "at",
+          "in",
+          "on",
+          "under"
+        ],
+        "answer": "at",
+        "tts": {
+          "text": "I go to bed at night.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "in the morning / afternoon / evening, ama AT night!",
+        "solutionSteps": "<ol><li><b>at night</b> = geceleyin.</li></ol>",
+        "explanation": "Harika! <b>at</b>."
+      }
+    },
+    {
+      "id": "u5-p-ex06",
+      "badge": "Ek Alıştırma • Sınıflandırma",
+      "title": "Weekdays vs. Weekend",
+      "funIntro": "🗓️ Hafta içi günleri ve hafta sonunu ayır!",
+      "activity": {
+        "type": "sortBuckets",
+        "title": "Günleri Sınıflandır",
+        "prompt": "Haftanın günlerini doğru kutuya yerleştir:",
+        "buckets": [
+          {
+            "id": "wd",
+            "label": "Weekdays (Hafta İçi)"
+          },
+          {
+            "id": "we",
+            "label": "Weekend (Hafta Sonu)"
+          }
+        ],
+        "items": [
+          {
+            "id": "s1",
+            "label": "Monday",
+            "bucketId": "wd",
+            "bucket": "wd"
+          },
+          {
+            "id": "s2",
+            "label": "Saturday",
+            "bucketId": "we",
+            "bucket": "we"
+          },
+          {
+            "id": "s3",
+            "label": "Wednesday",
+            "bucketId": "wd",
+            "bucket": "wd"
+          },
+          {
+            "id": "s4",
+            "label": "Sunday",
+            "bucketId": "we",
+            "bucket": "we"
+          }
+        ],
+        "hint": "Cumartesi ve Pazar hafta sonudur.",
+        "solutionSteps": "<ol><li>Weekdays: Monday, Wednesday</li><li>Weekend: Saturday, Sunday</li></ol>",
+        "explanation": "Mükemmel!"
+      }
+    },
+    {
+      "id": "u5-p-ex07",
+      "badge": "Ek Alıştırma • Gün Edatı",
+      "title": "On Mondays",
+      "funIntro": "📆 Haftanın günlerinden önce hangi edat kullanılır?",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Edatı Seç",
+        "prompt": "I play basketball ___ Saturdays.",
+        "wordBank": [
+          "on",
+          "in",
+          "at",
+          "to"
+        ],
+        "answer": "on",
+        "tts": {
+          "text": "I play basketball on Saturdays.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "Günlerden önce daima 'on' gelir.",
+        "solutionSteps": "<ol><li><b>on Saturdays</b> = Cumartesileri.</li></ol>",
+        "explanation": "Doğru! <b>on</b>."
+      }
+    },
+    {
+      "id": "u5-p-ex08",
+      "badge": "Ek Alıştırma • Saat Hesabı",
+      "title": "School Starts at...",
+      "funIntro": "🏫 Ders saatini İngilizce dinleyip sayı olarak yaz!",
+      "activity": {
+        "type": "numeric",
+        "title": "Saati Yaz",
+        "prompt": "I arrive at school at 'nine' o'clock. Write the hour as a number:",
+        "answer": 9,
+        "unit": "",
+        "tts": {
+          "text": "Nine o'clock.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "nine = 9.",
+        "solutionSteps": "<ol><li><b>nine</b> = 9.</li></ol>",
+        "explanation": "Doğru! 9."
+      }
+    },
+    {
+      "id": "u5-p-ex09",
+      "badge": "Ek Alıştırma • Doğru / Yanlış",
+      "title": "Parts of the Day",
+      "funIntro": "☀️ Öğle yemeği ne zaman yenir?",
+      "activity": {
+        "type": "tf",
+        "title": "Zaman Kontrolü",
+        "prompt": "We usually have lunch in the afternoon.",
+        "answer": true,
+        "tts": {
+          "text": "We usually have lunch in the afternoon.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "lunch = öğle yemeği, afternoon = öğleden sonra.",
+        "solutionSteps": "<ol><li>Öğle yemeği öğlen/öğleden sonra yenir → Doğru!</li></ol>",
+        "explanation": "Evet!"
+      }
+    },
+    {
+      "id": "u5-p-ex10",
+      "badge": "Ek Alıştırma • Okuma",
+      "title": "Read About Ela's Day",
+      "funIntro": "📖 Ela'nın gününü oku ve soruyu yanıtla!",
+      "activity": {
+        "type": "mcq",
+        "title": "Okuma Sorusu",
+        "prompt": "Ela wakes up at 7. She goes to school at 8. She does her homework at 4 in the afternoon. When does Ela do her homework?",
+        "options": [
+          "At 7 in the morning",
+          "At 8 in the morning",
+          "At 4 in the afternoon",
+          "At 9 at night"
+        ],
+        "answerIndex": 2,
+        "tts": {
+          "text": "She does her homework at 4 in the afternoon.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "Metnin son cümlesine bak.",
+        "solutionSteps": "<ol><li><b>At 4 in the afternoon</b>.</li></ol>",
+        "explanation": "Süper!"
+      }
+    },
+    {
+      "id": "u5-p-ex11",
+      "badge": "Ek Alıştırma • Eşleştirme",
+      "title": "Parts of the Day Match",
+      "funIntro": "🌞 Günün bölümlerini eşleştir!",
+      "activity": {
+        "type": "matchPairs",
+        "title": "Bölümleri Eşleştir",
+        "prompt": "Günün zamanlarını Türkçeleriyle eşleştir:",
+        "pairs": [
+          {
+            "id": "m1",
+            "left": "in the morning",
+            "right": "sabahleyin",
+            "tts": "in the morning"
+          },
+          {
+            "id": "m2",
+            "left": "in the afternoon",
+            "right": "öğleden sonra",
+            "tts": "in the afternoon"
+          },
+          {
+            "id": "m3",
+            "left": "in the evening",
+            "right": "akşamleyin",
+            "tts": "in the evening"
+          },
+          {
+            "id": "m4",
+            "left": "at night",
+            "right": "geceleyin",
+            "tts": "at night"
+          }
+        ],
+        "hint": "Her ifadeyi dinleyebilirsin.",
+        "solutionSteps": "<ul><li>in the morning = sabahleyin</li><li>in the afternoon = öğleden sonra</li><li>in the evening = akşamleyin</li><li>at night = geceleyin</li></ul>",
+        "explanation": "Harika!"
+      }
+    },
+    {
+      "id": "u5-p-ex12",
+      "badge": "Ek Alıştırma • Soru Kalıbı",
+      "title": "What Time Do You...?",
+      "funIntro": "❓ Birinin ne zaman uyandığını nasıl sorarsın?",
+      "activity": {
+        "type": "mcq",
+        "title": "Doğru Soru",
+        "prompt": "___ do you get up? — At 7 o'clock.",
+        "options": [
+          "What time",
+          "Where",
+          "Whose",
+          "Who"
+        ],
+        "answerIndex": 0,
+        "tts": {
+          "text": "What time do you get up?",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "Saat sorarken 'What time...?' kullanılır.",
+        "solutionSteps": "<ol><li><b>What time</b> = Saat kaçta.</li></ol>",
+        "explanation": "Doğru! <b>What time</b>."
+      }
+    },
+    {
+      "id": "u5-p-ex13",
+      "badge": "Ek Alıştırma • Doğru / Yanlış",
+      "title": "Wash Hands & Face",
+      "funIntro": "🧼 Sabah rutinimizi kontrol edelim!",
+      "activity": {
+        "type": "tf",
+        "title": "Anlam Kontrolü",
+        "prompt": "'I wash my face' means 'Yüzümü yıkarım.'",
+        "answer": true,
+        "tts": {
+          "text": "I wash my face.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "wash = yıkamak, face = yüz.",
+        "solutionSteps": "<ol><li>Doğru!</li></ol>",
+        "explanation": "Evet!"
+      }
+    },
+    {
+      "id": "u5-p-ex14",
+      "badge": "Ek Alıştırma • Boşluk Doldurma",
+      "title": "Meet Friends",
+      "funIntro": "👫 Okuldan sonra arkadaşlarımla buluşurum!",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Fiili Seç",
+        "prompt": "I ___ my friends in the park after school.",
+        "wordBank": [
+          "meet",
+          "wash",
+          "brush",
+          "wake"
+        ],
+        "answer": "meet",
+        "tts": {
+          "text": "I meet my friends in the park after school.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "Buluşmak = meet.",
+        "solutionSteps": "<ol><li><b>meet friends</b> = arkadaşlarla buluşmak.</li></ol>",
+        "explanation": "Harika! <b>meet</b>."
+      }
+    },
+    {
+      "id": "u5-p-ex15",
+      "badge": "Ek Alıştırma • Farklı Olanı Bul",
+      "title": "Odd One Out",
+      "funIntro": "🕵️ Üçü gün adı, biri değil!",
+      "activity": {
+        "type": "mcq",
+        "title": "Farklı Olanı Bul",
+        "prompt": "Which word is NOT a day of the week?",
+        "options": [
+          "Tuesday",
+          "Friday",
+          "Sunday",
+          "Morning"
+        ],
+        "answerIndex": 3,
+        "tts": {
+          "text": "Tuesday, Friday, Sunday, Morning.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "Morning günün bir bölümüdür, haftanın günü değildir.",
+        "solutionSteps": "<ol><li><b>Morning</b> farklıdır.</li></ol>",
+        "explanation": "Doğru! <b>Morning</b>."
+      }
+    }
+  ]
+}

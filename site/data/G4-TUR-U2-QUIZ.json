@@ -1,0 +1,250 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Türkçe",
+    "subjectId": "TUR",
+    "unit": 2,
+    "lang": "tr",
+    "coverImage": "assets/img/g4_tur_u2_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-TUR-U2-QUIZ",
+    "title": "2. Tema: Millî Mücadele ve Atatürk — Değerlendirme Sınavı",
+    "subtitle": "Eş Sesli Kelimeler • Gerçek, Mecaz ve Terim Anlam • Gerçek/Hayalî Ögeler • Soru, Tırnak ve Kesme İşareti • Güvenilir Kaynaklar",
+    "maxAttempts": 4
+  },
+  "sections": [
+    {
+      "title": "1. Bölüm: Anlam Bilgisi ve Metin Çözümleme",
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "'Kaz' kelimesi aşağıdaki cümlelerin hangisinde diğerlerinden FARKLI anlamda kullanılmıştır?",
+          "options": [
+            "Bahçede fidan dikmek için çukur kaz.",
+            "Kumu kürekle biraz daha kaz.",
+            "Dedem bahçenin kenarını kazdı.",
+            "Gölde beyaz bir kaz yüzüyordu."
+          ],
+          "answerIndex": 3,
+          "explanation": "B seçeneğinde 'kaz' bir kuş türüdür; diğerlerinde kazmak eylemidir."
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "'Arkadaşımın ince davranışları beni çok mutlu etti.' cümlesinde 'ince' kelimesi hangi anlamda kullanılmıştır?",
+          "options": [
+            "Mecaz anlam",
+            "Gerçek anlam",
+            "Terim anlam",
+            "Eş sesli anlam"
+          ],
+          "answerIndex": 0,
+          "explanation": "'İnce' burada kibar ve düşünceli anlamında mecaz kullanılmıştır."
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Aşağıdaki cümlelerin hangisinde TERİM ANLAMLI bir kelime vardır?",
+          "options": [
+            "Sabah erken uyandım.",
+            "Geometri dersinde üçgenin açılarını ölçtük.",
+            "Bahçedeki çiçekleri suladık.",
+            "Akşam sıcak çorba içtik."
+          ],
+          "answerIndex": 1,
+          "explanation": "'Üçgen' ve 'açı' matematik/geometri alanına ait terim anlamlı sözcüklerdir."
+        },
+        {
+          "id": "q4",
+          "type": "tf",
+          "points": 7,
+          "prompt": "'Uçan kalem deftere kendi kendine masal yazdı.' cümlesi hayalî bir ögedir.",
+          "answer": true,
+          "explanation": "Kalemin uçup kendi kendine yazması gerçek hayatta mümkün değildir, hayalîdir."
+        },
+        {
+          "id": "q5",
+          "type": "fillBlank",
+          "points": 7,
+          "prompt": "Bir kitabın sonunda yazarın yararlandığı eserlerin listelendiği bölüme ____ denir.",
+          "wordBank": [
+            "Kaynakça",
+            "İçindekiler",
+            "Ön Söz",
+            "Kapak"
+          ],
+          "answer": "Kaynakça",
+          "explanation": "Yararlanılan kaynaklar kitabın sonundaki Kaynakça bölümünde gösterilir."
+        },
+        {
+          "id": "q6",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Toplumu eğitmek ve bilinçlendirmek amacıyla hazırlanan kısa kamu bilgilendirme videolarına ne ad verilir?",
+          "options": [
+            "Masal",
+            "Fıkra",
+            "Kamu spotu",
+            "Bilmece"
+          ],
+          "answerIndex": 2,
+          "explanation": "Toplumsal fayda amaçlı bilgilendirici kısa yayınlara kamu spotu denir."
+        },
+        {
+          "id": "q7",
+          "type": "sortBuckets",
+          "points": 8,
+          "prompt": "Cümleleri koyu kelimenin anlam türüne göre sınıflandır.",
+          "buckets": [
+            {
+              "id": "g",
+              "label": "Gerçek Anlam"
+            },
+            {
+              "id": "m",
+              "label": "Mecaz Anlam"
+            }
+          ],
+          "items": [
+            {
+              "id": "i1",
+              "label": "Taş çok AĞIR olduğu için kaldıramadık.",
+              "bucketId": "g",
+              "bucket": "g"
+            },
+            {
+              "id": "i2",
+              "label": "Söylediği AĞIR sözler herkesi üzdü.",
+              "bucketId": "m",
+              "bucket": "m"
+            },
+            {
+              "id": "i3",
+              "label": "Fırından taze ve SICAK ekmek aldık.",
+              "bucketId": "g",
+              "bucket": "g"
+            },
+            {
+              "id": "i4",
+              "label": "Köylüler bizi çok SICAK karşıladı.",
+              "bucketId": "m",
+              "bucket": "m"
+            }
+          ],
+          "explanation": "İlk ve fiziksel anlamlar gerçek; soyut/benzetmeli anlamlar mecazdır."
+        }
+      ]
+    },
+    {
+      "title": "2. Bölüm: Noktalama ve Güvenilir Bilgi",
+      "questions": [
+        {
+          "id": "q8",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Aşağıdaki cümlelerin hangisinde kesme işareti DOĞRU kullanılmıştır?",
+          "options": [
+            "Türk'çe dersini çok seviyorum.",
+            "İzmir'li arkadaşlarım geldi.",
+            "Atatürk'ler unutulmaz.",
+            "29 Ekim'de tören düzenlenecek."
+          ],
+          "answerIndex": 3,
+          "explanation": "Belirli tarihlere gelen çekim ekleri kesme işaretiyle ayrılır; yapım ekleri (-çe, -li) ve -ler ayrılmaz."
+        },
+        {
+          "id": "q9",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Öğretmenimiz ( ) Kitaplar en iyi dosttur. ( ) dedi. Parantezlere hangi işaret gelmelidir?",
+          "options": [
+            "\" \" Tırnak işareti",
+            "( ) Yay ayraç",
+            "— Konuşma çizgisi",
+            "... Üç nokta"
+          ],
+          "answerIndex": 0,
+          "explanation": "Başkasının sözü cümle içinde olduğu gibi aktarılırken tırnak işareti (\" \") kullanılır."
+        },
+        {
+          "id": "q10",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Aşağıdaki genel ağ uzantılarından hangisi resmî devlet kurumlarına aittir?",
+          "options": [
+            ".fun",
+            ".gov.tr",
+            ".shop",
+            ".game"
+          ],
+          "answerIndex": 1,
+          "explanation": ".gov.tr resmî devlet kurumlarının güvenilir uzantısıdır."
+        },
+        {
+          "id": "q11",
+          "type": "tf",
+          "points": 7,
+          "prompt": "Soru eki olan 'mı, mi, mu, mü' kendisinden önceki kelimeden her zaman ayrı yazılır.",
+          "answer": true,
+          "explanation": "Soru eki daima ayrı yazılır (ör. 'Geldi mi?')."
+        },
+        {
+          "id": "q12",
+          "type": "fillBlank",
+          "points": 7,
+          "prompt": "Yazılışı aynı, anlamı farklı kelimelere ____ kelimeler denir.",
+          "wordBank": [
+            "eş sesli",
+            "zıt anlamlı",
+            "eş anlamlı",
+            "mecaz"
+          ],
+          "answer": "eş sesli",
+          "explanation": "Eş sesli (sesteş) kelimelerin yazılışı aynı, anlamı farklıdır."
+        },
+        {
+          "id": "q13",
+          "type": "matchPairs",
+          "points": 8,
+          "prompt": "Noktalama işaretlerini doğru kullanım alanlarıyla eşleştir.",
+          "pairs": [
+            {
+              "id": "p1",
+              "left": "Soru işareti (?)",
+              "right": "Soru bildiren cümle sonu"
+            },
+            {
+              "id": "p2",
+              "left": "Tırnak işareti (\" \")",
+              "right": "Aktarılan sözlerin başı ve sonu"
+            },
+            {
+              "id": "p3",
+              "left": "Kesme işareti (')",
+              "right": "Özel ada gelen çekim eki"
+            },
+            {
+              "id": "p4",
+              "left": "Nokta (.)",
+              "right": "Tamamlanmış cümle sonu"
+            }
+          ],
+          "explanation": "Her noktalama işareti cümlenin doğru okunmasına yardım eder."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "points": 7,
+          "prompt": "Cumhuriyetimiz hangi yıl ilan edilmiştir?",
+          "answer": 1923,
+          "unit": "yılı",
+          "explanation": "Türkiye Cumhuriyeti 29 Ekim 1923 tarihinde ilan edilmiştir."
+        }
+      ]
+    }
+  ]
+}

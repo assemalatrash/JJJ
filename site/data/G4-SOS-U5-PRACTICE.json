@@ -1,0 +1,674 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Sosyal Bilgiler",
+    "subjectId": "SOS",
+    "unit": 5,
+    "lang": "tr",
+    "coverImage": "assets/img/g4_sos_u5_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-SOS-U5-PRACTICE",
+    "title": "5. Ünite: Hayatımızdaki Ekonomi ve Bilinçli Tüketim — Uygulama ve Alıştırmalar",
+    "subtitle": "32 Paralel Etkinlik: İhtiyaç–İstek • Üretim–Dağıtım–Tüketim • Meslekler • TSE/Fiş • Bütçe • İsrafı Önleme"
+  },
+  "slides": [
+    {
+      "title": "Temel İhtiyaçlarımız",
+      "funIntro": "Yaşamak için olmazsa olmazlarımız!",
+      "hint": "Beslenme, barınma, giyinme, güvenlik!",
+      "solutionSteps": "<ol><li>Temel ihtiyaçlar karşılanmadan sağlıklı yaşam sürdüremeyiz.</li></ol>",
+      "explanation": "Önceliğimiz her zaman temel ihtiyaçlardır.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Aşağıdakilerden hangilerinin tamamı TEMEL İHTİYAÇTIR?",
+        "options": [
+          "Dondurma, bisiklet, lunapark, çikolata",
+          "Beslenme, barınma, giyinme, güvenlik",
+          "Saat, bileklik, süs eşyası, oyun",
+          "Sinema, konser, oyuncak, tatil"
+        ],
+        "answerIndex": 1,
+        "explanation": "Beslenme, barınma, giyinme ve güvenlik temel ihtiyaçlardır."
+      },
+      "image": "assets/img/g4_sos_u5_cover.webp"
+    },
+    {
+      "title": "İsteklerimizi Ayırt Edelim",
+      "funIntro": "Olmasa da yaşayabileceğimiz şeyler!",
+      "hint": "Bizi mutlu eder ama hayati değildir.",
+      "solutionSteps": "<ol><li>İstekler temel ihtiyaçlar karşılandıktan ve bütçe elverdikten sonra alınır.</li></ol>",
+      "explanation": "İhtiyaç–istek ayrımı bütçeyi korur.",
+      "activity": {
+        "type": "sortBuckets",
+        "prompt": "Harcamaları İhtiyaç veya İstek olarak sınıflandır.",
+        "buckets": [
+          {
+            "id": "ih",
+            "label": "İhtiyaç"
+          },
+          {
+            "id": "is",
+            "label": "İstek"
+          }
+        ],
+        "items": [
+          {
+            "id": "1",
+            "label": "Kışlık bot ve temiz içme suyu",
+            "bucketId": "ih",
+            "bucket": "ih"
+          },
+          {
+            "id": "2",
+            "label": "Uzaktan kumandalı ikinci araba",
+            "bucketId": "is",
+            "bucket": "is"
+          },
+          {
+            "id": "3",
+            "label": "Okul defteri ve sağlıklı kahvaltı",
+            "bucketId": "ih",
+            "bucket": "ih"
+          },
+          {
+            "id": "4",
+            "label": "Renkli çıkartma koleksiyonu",
+            "bucketId": "is",
+            "bucket": "is"
+          }
+        ],
+        "explanation": "İhtiyaç ve istekleri mükemmel ayırdın!"
+      }
+    },
+    {
+      "title": "Önceliklendirme Kararı",
+      "funIntro": "Aynı anda iki şey alman mümkün değilse!",
+      "hint": "Önce hangisi gerekli?",
+      "solutionSteps": "<ol><li>Kırılan gözlüğün yenilenmesi, yeni bir oyun konsolundan önceliklidir.</li></ol>",
+      "explanation": "Bilinçli seçim yapmak olgunluk göstergesidir.",
+      "activity": {
+        "type": "tf",
+        "prompt": "Bütçemiz sınırlı olduğunda önce temel ihtiyaçlarımızı, ardından bütçemiz uygunsa isteklerimizi karşılamalıyız.",
+        "answer": true,
+        "explanation": "Doğru!"
+      }
+    },
+    {
+      "title": "Üretim Aşaması Nedir?",
+      "funIntro": "Bir ürün nasıl ortaya çıkar?",
+      "hint": "Tarlada, bahçede veya fabrikada!",
+      "solutionSteps": "<ol><li>İnsanların ihtiyaç duyduğu mal ve hizmetlerin oluşturulmasına üretim denir.</li></ol>",
+      "explanation": "Çiftçiler ve işçiler üretimin temelidir.",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "İnsanların ihtiyaç duyduğu mal ve hizmetlerin doğadan elde edilmesi veya fabrikalarda hazırlanmasına ___ denir.",
+        "wordBank": [
+          "üretim",
+          "tüketim",
+          "israf",
+          "tasarruf"
+        ],
+        "answer": "üretim",
+        "explanation": "Mal ve hizmetlerin ortaya çıkarılması üretimdir."
+      }
+    },
+    {
+      "title": "Pamuğun Yolculuğu",
+      "funIntro": "Tarladan dolabımıza kadar 3 aşama!",
+      "hint": "Üretim → Dağıtım → Tüketim!",
+      "solutionSteps": "<ol><li>Tarlada pamuk üretilir, fabrikada kumaş/tişört olur, kamyonla dağıtılır, mağazadan alınıp tüketilir.</li></ol>",
+      "explanation": "Her aşamada onlarca insanın emeği vardır.",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Üretim–Dağıtım–Tüketim aşamalarını örnekleriyle eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "Tarlada pamuk toplanması",
+            "right": "Üretim (Ham madde)"
+          },
+          {
+            "id": "2",
+            "left": "Fabrikada tişört dikilmesi",
+            "right": "Üretim (Sanayi)"
+          },
+          {
+            "id": "3",
+            "left": "Tişörtlerin kamyonlarla mağazalara taşınması",
+            "right": "Dağıtım"
+          },
+          {
+            "id": "4",
+            "left": "Ailenin tişörtü satın alıp giymesi",
+            "right": "Tüketim"
+          }
+        ],
+        "explanation": "Ekonomik zinciri hatasız kurdun!"
+      },
+      "svgHtml": "<svg viewBox=\"0 0 640 215\" width=\"100%\" style=\"max-width:640px;display:block;margin:12px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"8\" y=\"8\" width=\"624\" height=\"199\" rx=\"14\" fill=\"#fffbeb\" stroke=\"#f59e0b\" stroke-width=\"2\"/><text x=\"320\" y=\"34\" text-anchor=\"middle\" fill=\"#92400e\" font-size=\"14\" font-weight=\"bold\" font-family=\"sans-serif\">BİR ÜRÜNÜN YOLCULUĞU: ÜRETİM → DAĞITIM → TÜKETİM</text><rect x=\"28\" y=\"56\" width=\"165\" height=\"105\" rx=\"12\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"2\"/><text x=\"110\" y=\"84\" text-anchor=\"middle\" font-size=\"24\">🌾🏭</text><text x=\"110\" y=\"110\" text-anchor=\"middle\" fill=\"#166534\" font-size=\"13\" font-weight=\"bold\" font-family=\"sans-serif\">1. ÜRETİM</text><text x=\"110\" y=\"130\" text-anchor=\"middle\" fill=\"#14532d\" font-size=\"10.5\" font-family=\"sans-serif\">Tarla, çiftlik veya</text><text x=\"110\" y=\"146\" text-anchor=\"middle\" fill=\"#14532d\" font-size=\"10.5\" font-family=\"sans-serif\">fabrikada hazırlama</text><polygon points=\"204,100 228,108 204,116\" fill=\"#f59e0b\"/><rect x=\"238\" y=\"56\" width=\"165\" height=\"105\" rx=\"12\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"320\" y=\"84\" text-anchor=\"middle\" font-size=\"24\">🚚🚢</text><text x=\"320\" y=\"110\" text-anchor=\"middle\" fill=\"#1e40af\" font-size=\"13\" font-weight=\"bold\" font-family=\"sans-serif\">2. DAĞITIM</text><text x=\"320\" y=\"130\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"10.5\" font-family=\"sans-serif\">Ürünlerin mağaza ve</text><text x=\"320\" y=\"146\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"10.5\" font-family=\"sans-serif\">pazarlara taşınması</text><polygon points=\"414,100 438,108 414,116\" fill=\"#f59e0b\"/><rect x=\"448\" y=\"56\" width=\"165\" height=\"105\" rx=\"12\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"530\" y=\"84\" text-anchor=\"middle\" font-size=\"24\">🛒🏠</text><text x=\"530\" y=\"110\" text-anchor=\"middle\" fill=\"#92400e\" font-size=\"13\" font-weight=\"bold\" font-family=\"sans-serif\">3. TÜKETİM</text><text x=\"530\" y=\"130\" text-anchor=\"middle\" fill=\"#78350f\" font-size=\"10.5\" font-family=\"sans-serif\">Bilinçli şekilde satın</text><text x=\"530\" y=\"146\" text-anchor=\"middle\" fill=\"#78350f\" font-size=\"10.5\" font-family=\"sans-serif\">alma ve kullanma</text><text x=\"320\" y=\"188\" text-anchor=\"middle\" fill=\"#b45309\" font-size=\"11.5\" font-weight=\"bold\" font-family=\"sans-serif\">Bilinçli Tüketici: Liste yapar • SKT/TSE/CE bakar • Fiş alır • İsraf etmez!</text></svg>"
+    },
+    {
+      "title": "Ekonomik Faaliyet Türleri",
+      "funIntro": "İnsanlar geçimini hangi alanlarda sağlar?",
+      "hint": "Tarım, hayvancılık, madencilik, ormancılık, sanayi, turizm!",
+      "solutionSteps": "<ol><li>Her bölgenin iklim ve yer şekillerine göre farklı ekonomik faaliyetler gelişir.</li></ol>",
+      "explanation": "Turizm bacasız sanayi olarak da anılır.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Tarihî ve doğal güzellikleri görmek için gelen ziyaretçilere konaklama ve rehberlik hizmeti sunan ekonomik faaliyet hangisidir?",
+        "options": [
+          "Hayvancılık",
+          "Madencilik",
+          "Turizm",
+          "Ormancılık"
+        ],
+        "answerIndex": 2,
+        "explanation": "Ziyaretçilere yönelik hizmetler turizm faaliyetidir."
+      }
+    },
+    {
+      "title": "Eski ve Geleneksel Meslekler",
+      "funIntro": "Kültürümüzü yaşatan ustalar!",
+      "hint": "Bakırcılık, çömlekçilik, ahşap oymacılığı!",
+      "solutionSteps": "<ol><li>Bu meslekler geçmişte çok yaygındı, bugün el sanatı mirası olarak yaşatılıyor.</li></ol>",
+      "explanation": "Geleneksel ustalarımıza değer vermeliyiz.",
+      "activity": {
+        "type": "tf",
+        "prompt": "Bakırcılık, çömlekçilik ve ahşap oymacılığı geçmişten günümüze ulaşan geleneksel mesleklerdendir.",
+        "answer": true,
+        "explanation": "Doğru!"
+      }
+    },
+    {
+      "title": "Geleceğin ve Günümüzün Yeni Meslekleri",
+      "funIntro": "Teknolojiyle doğan meslekler!",
+      "hint": "E-ticaret, veri güvenliği, giyilebilir teknoloji!",
+      "solutionSteps": "<ol><li>İnternet ve akıllı cihazlar yeni uzmanlık alanları doğurmuştur.</li></ol>",
+      "explanation": "Meslekler toplumun ihtiyaçlarına göre değişir.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Aşağıdakilerden hangisi dijital çağla birlikte ortaya çıkan YENİ mesleklerden biridir?",
+        "options": [
+          "Kömürlü ütü tamirciliği",
+          "Bakırcılık",
+          "Çömlekçilik",
+          "Veri güvenliği ve giyilebilir teknoloji uzmanlığı"
+        ],
+        "answerIndex": 3,
+        "explanation": "Veri güvenliği ve giyilebilir teknoloji yeni nesil mesleklerdir."
+      }
+    },
+    {
+      "title": "Alışveriş Listesi Hazırlamak",
+      "funIntro": "Markete gitmeden önce ilk adım!",
+      "hint": "Plansız alışveriş bütçeyi sarsar!",
+      "solutionSteps": "<ol><li>Liste hazırlamak sadece ihtiyacımız olan ürünleri almamızı sağlar.</li></ol>",
+      "explanation": "Reklamların etkisinde kalmadan alışveriş yapmalıyız.",
+      "activity": {
+        "type": "tf",
+        "prompt": "Alışverişe çıkmadan ihtiyaç listesi hazırlamak gereksiz harcamaları ve israfı önler.",
+        "answer": true,
+        "explanation": "Doğru!"
+      }
+    },
+    {
+      "title": "ÜT ve SKT Kontrolü",
+      "funIntro": "Gıda ambalajındaki iki hayati tarih!",
+      "hint": "Üretim Tarihi ve Son Kullanma Tarihi!",
+      "solutionSteps": "<ol><li>ÜT ürünün üretildiği, SKT ise güvenle tüketilebileceği son günü gösterir.</li></ol>",
+      "explanation": "SKT'si geçmiş ürünler asla alınmaz ve tüketilmez.",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "Bir gıda ürününün sağlığa zarar vermeden tüketilebileceği en son günü gösteren kısaltma ___'dir.",
+        "wordBank": [
+          "SKT",
+          "TSE",
+          "TBMM",
+          "AFAD"
+        ],
+        "answer": "SKT",
+        "explanation": "SKT (Son Kullanma Tarihi) mutlaka kontrol edilmelidir."
+      }
+    },
+    {
+      "title": "Kalite ve Güvenlik Damgaları: TSE, ISO, CE",
+      "funIntro": "Ambalajdaki logolar ne söyler?",
+      "hint": "Standartlara uygun ve güvenli ürün!",
+      "solutionSteps": "<ol><li>TSE Türk standartlarına, ISO uluslararası kaliteye, CE Avrupa güvenlik standartlarına uygunluğu gösterir.</li></ol>",
+      "explanation": "Standart damgalı ürünler daha güvenilirdir.",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Bilinçli tüketici işaretlerini anlamlarıyla eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "TSE",
+            "right": "Türk Standardları Enstitüsü kalite damgası"
+          },
+          {
+            "id": "2",
+            "left": "CE",
+            "right": "Ürünün sağlık ve güvenlik şartlarına uygunluğu"
+          },
+          {
+            "id": "3",
+            "left": "Yerli Üretim logosu",
+            "right": "Ürünün Türkiye'de üretildiğini gösterir"
+          },
+          {
+            "id": "4",
+            "left": "ÜT / SKT",
+            "right": "Üretim ve Son Kullanma Tarihi bilgisi"
+          }
+        ],
+        "explanation": "Tüketici işaretlerini kusursuz tanıyorsun!"
+      }
+    },
+    {
+      "title": "Yerli Üretimi Desteklemek",
+      "funIntro": "Neden yerli malı önemlidir?",
+      "hint": "Ülkemizin çiftçisine ve fabrikasına destek!",
+      "solutionSteps": "<ol><li>Yerli üretim tercih edildiğinde ülkemizde yeni iş alanları açılır ve ekonomi güçlenir.</li></ol>",
+      "explanation": "Her Aralık ayında Tutum, Yatırım ve Türk Malları Haftası kutlanır.",
+      "activity": {
+        "type": "tf",
+        "prompt": "Aynı kalitedeki iki üründen 'Yerli Üretim' logolu olanı tercih etmek ülkemizin ekonomisine katkı sağlar.",
+        "answer": true,
+        "explanation": "Doğru!"
+      }
+    },
+    {
+      "title": "Satış Fişi ve Fatura Almak",
+      "funIntro": "Alışveriş bitince kasada ne istemeliyiz?",
+      "hint": "Hem haklarımızı korur hem vergimizi güvenceye alır!",
+      "solutionSteps": "<ol><li>Fiş ve fatura, hem devletin vergi toplamasını hem tüketicinin iade/değişim hakkını korur.</li></ol>",
+      "explanation": "Fiş almak vatandaşlık görevidir.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Alışveriş sonrasında satış fişi veya fatura almanın en önemli iki faydası nedir?",
+        "options": [
+          "Tüketici haklarımızı kanıtlamak ve vergilerin devlete ulaşmasını sağlamak",
+          "Çantamızı ağırlaştırmak ve kâğıt harcamak",
+          "Sadece ürünün rengini hatırlamak",
+          "Hiçbir faydası yoktur"
+        ],
+        "answerIndex": 0,
+        "explanation": "Fiş ve fatura hem tüketiciyi hem ülke ekonomisini korur."
+      }
+    },
+    {
+      "title": "Kusurlu (Ayıplı) Ürünle Karşılaşınca",
+      "funIntro": "Aldığın ayakkabının tabanı ertesi gün açılırsa!",
+      "hint": "Sessiz kalma, hakkını ara!",
+      "solutionSteps": "<ol><li>Fatura/fiş ile mağazaya gidip değişim, onarım veya ücret iadesi istenebilir.</li></ol>",
+      "explanation": "Çözüm bulunamazsa Tüketici Hakem Heyetine başvurulur.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Yeni aldığı sırt çantasının fermuarı ilk kullanımda bozulan Yiğit ne yapmalıdır?",
+        "options": [
+          "Fişini yırtıp unutmalıdır",
+          "Satış fişiyle mağazaya başvurarak değişim, onarım veya iade talep etmelidir",
+          "Mağazayla kavga etmelidir",
+          "Çantayı hemen çöpe atıp yenisini almalıdır"
+        ],
+        "answerIndex": 1,
+        "explanation": "Fişle başvurup yasal tüketici hakkını kullanmak en doğru yoldur."
+      }
+    },
+    {
+      "title": "Aile Bütçesi Nedir?",
+      "funIntro": "Gelir ve gider dengesi!",
+      "hint": "Evde para planlaması nasıl yapılır?",
+      "solutionSteps": "<ol><li>Gelir: aileye giren para; Gider: yapılan harcamalar.</li></ol>",
+      "explanation": "Sağlıklı bütçede giderler gelirleri geçmez.",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "Bir ailenin veya bireyin belirli bir dönemdeki gelir ve giderlerini planlamasına ___ denir.",
+        "wordBank": [
+          "bütçe",
+          "dağıtım",
+          "üretim",
+          "kronoloji"
+        ],
+        "answer": "bütçe",
+        "explanation": "Gelir ve gider planı bütçedir."
+      }
+    },
+    {
+      "title": "Bireysel Harçlık Hesabı — 1",
+      "funIntro": "Harçlığını akıllıca yönet!",
+      "hint": "Toplam gideri bul, gelirden çıkar!",
+      "solutionSteps": "<ol><li>Gelir = 200 TL; Gider = 80 + 45 = 125 TL; Tasarruf = 200 - 125 = 75 TL.</li></ol>",
+      "explanation": "Artan parayı kumbarada biriktirmek güzel alışkanlıktır.",
+      "activity": {
+        "type": "numeric",
+        "prompt": "Aylık 200 TL harçlık alan Asya, 80 TL'sini kırtasiyeye ve 45 TL'sini hikâye kitabına harcarsa kaç TL tasarruf etmiş olur?",
+        "answer": 75,
+        "unit": "TL",
+        "explanation": "200 - (80 + 45) = 75 TL tasarruf kalır."
+      }
+    },
+    {
+      "title": "Bireysel Harçlık Hesabı — 2",
+      "funIntro": "Hedefin için biriktir!",
+      "hint": "Haftada 25 TL biriktirirsen 4 haftada ne kadar olur?",
+      "solutionSteps": "<ol><li>25 × 4 = 100 TL birikir.</li></ol>",
+      "explanation": "Düzenli küçük birikimler hedefimize ulaştırır.",
+      "activity": {
+        "type": "numeric",
+        "prompt": "Haftalık harçlığından her hafta 25 TL biriktiren Emir, 4 hafta sonunda kumbarasında kaç TL biriktirmiş olur?",
+        "answer": 100,
+        "unit": "TL",
+        "explanation": "4 × 25 = 100 TL birikir."
+      }
+    },
+    {
+      "title": "Tasarruf Atasözü: Ayağını Yorganına Göre Uzat",
+      "funIntro": "Atalarımızdan ekonomi dersi!",
+      "hint": "Yorgan = gelir, ayak = harcama!",
+      "solutionSteps": "<ol><li>Gelirimizden fazla harcama yapmamamız gerektiğini öğütler.</li></ol>",
+      "explanation": "Borçlanmamak için bütçe sınırında kalmalıyız.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "'Ayağını yorganına göre uzat.' atasözü aşağıdaki davranışlardan hangisini öğütler?",
+        "options": [
+          "Hiç tasarruf yapmamayı",
+          "Her reklamda gördüğümüz ürünü almayı",
+          "Harcamalarımızı gelirimizin sınırları içinde tutmayı",
+          "Gelirimizden çok daha fazla harcamayı"
+        ],
+        "answerIndex": 2,
+        "explanation": "Gelire göre harcama yapmak bütçe dengesinin esasıdır."
+      }
+    },
+    {
+      "title": "Tasarruf Atasözü: Ak Akçe Kara Gün İçindir",
+      "funIntro": "Zor günler için hazırlıklı ol!",
+      "hint": "Beklenmedik masraflar çıkabilir!",
+      "solutionSteps": "<ol><li>İyi günlerde biriktirilen para, zor ve acil durumlarda imdadımıza yetişir.</li></ol>",
+      "explanation": "Kenara para ayırmak güven verir.",
+      "activity": {
+        "type": "tf",
+        "prompt": "'Ak akçe kara gün içindir.' atasözü beklenmedik ve zor zamanlar için önceden tasarruf yapmamız gerektiğini anlatır.",
+        "answer": true,
+        "explanation": "Doğru!"
+      }
+    },
+    {
+      "title": "Tasarruf Atasözleri Eşleştirme",
+      "funIntro": "Dört güzel atasözümüz!",
+      "hint": "Hepsini anlamıyla buluştur!",
+      "solutionSteps": "<ol><li>Her atasözü tutumlu olmanın farklı bir yönünü vurgular.</li></ol>",
+      "explanation": "Atasözlerimiz kültürümüzün bilge rehberleridir.",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Atasözlerini doğru anlamlarıyla eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "Damlaya damlaya göl olur",
+            "right": "Küçük birikimler zamanla büyük birikime dönüşür"
+          },
+          {
+            "id": "2",
+            "left": "Sakla samanı gelir zamanı",
+            "right": "Önemsiz görünen eşya bir gün işe yarayabilir"
+          },
+          {
+            "id": "3",
+            "left": "Ayağını yorganına göre uzat",
+            "right": "Gelirin kadar harcama yap"
+          },
+          {
+            "id": "4",
+            "left": "Ak akçe kara gün içindir",
+            "right": "Zor günler için birikim yap"
+          }
+        ],
+        "explanation": "Tüm atasözlerini kusursuz eşleştirdin!"
+      }
+    },
+    {
+      "title": "Doğal Kaynakların Sınırlılığı",
+      "funIntro": "Su ve enerji sonsuz mu?",
+      "hint": "Dünyadaki tatlı su oranı çok azdır!",
+      "solutionSteps": "<ol><li>Doğal kaynaklar bilinçsiz tüketilirse tükenme tehlikesi yaşar.</li></ol>",
+      "explanation": "Gelecek nesiller için kaynakları korumalıyız.",
+      "activity": {
+        "type": "tf",
+        "prompt": "Dünyadaki temiz içme suyu, ormanlar ve enerji kaynakları sınırsız değildir; bu yüzden tasarruflu kullanılmalıdır.",
+        "answer": true,
+        "explanation": "Doğru!"
+      }
+    },
+    {
+      "title": "Su Tasarrufu Nasıl Yapılır?",
+      "funIntro": "Her damla çok değerli!",
+      "hint": "Diş fırçalarken musluğu kapat!",
+      "solutionSteps": "<ol><li>Damlayan muslukları tamir ettirmek ve kısa duş almak litrelerce su kurtarır.</li></ol>",
+      "explanation": "Su hayattır, boşa akıtılmamalıdır.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Evde su tasarrufu sağlamak için aşağıdakilerden hangisini yapmak DOĞRUDUR?",
+        "options": [
+          "Bulaşıkları makine yerine akan musluk altında tek tek yıkamak",
+          "Damlayan musluğu haftalarca tamir ettirmemek",
+          "Bahçeyi öğle sıcağında hortumla saatlerce sulamak",
+          "Dişlerimizi fırçalarken ve elimizi sabunlarken musluğu kapatmak"
+        ],
+        "answerIndex": 3,
+        "explanation": "Musluğu gereksiz açık bırakmamak günde onlarca litre su kazandırır."
+      }
+    },
+    {
+      "title": "Elektrik Tasarrufu",
+      "funIntro": "Boş odada lamba yanmasın!",
+      "hint": "A sınıfı verimli cihazlar ve LED ampuller!",
+      "solutionSteps": "<ol><li>Gereksiz ışıkları kapatmak, buzdolabı kapağını açık tutmamak enerji tasarrufu sağlar.</li></ol>",
+      "explanation": "Enerji tasarrufu hem faturayı hem çevre kirliliğini azaltır.",
+      "activity": {
+        "type": "tf",
+        "prompt": "Evde gün ışığından yararlanmak ve kullanılmayan odaların ışıklarını söndürmek elektrik tasarrufu sağlar.",
+        "answer": true,
+        "explanation": "Doğru!"
+      }
+    },
+    {
+      "title": "Tüketim Grafiği Yorumlama",
+      "funIntro": "Su faturası neden düştü?",
+      "hint": "Aylık verileri karşılaştır!",
+      "solutionSteps": "<ol><li>Nisan: 18 ton, Mayıs: 15 ton, Haziran: 11 ton → Düzenli azalış!</li></ol>",
+      "explanation": "Grafikler tasarruf başarımızı görmemizi sağlar.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Bir ailenin aylık su tüketimi Nisan'da 18 ton, Mayıs'ta 15 ton, Haziran'da ise 11 ton olarak ölçülmüştür. Nisan ile Haziran arasında kaç ton tasarruf sağlanmıştır?",
+        "options": [
+          "7 ton",
+          "3 ton",
+          "4 ton",
+          "11 ton"
+        ],
+        "answerIndex": 0,
+        "explanation": "18 - 11 = 7 ton su tasarrufu yapılmıştır."
+      }
+    },
+    {
+      "title": "Ekmek ve Gıda İsrafını Önleme",
+      "funIntro": "Ekmek nimettir, çöpe atılmaz!",
+      "hint": "Yiyebileceğin kadar al!",
+      "solutionSteps": "<ol><li>İhtiyaç kadar ekmek almak ve bayat ekmekleri değerlendirmek israfı önler.</li></ol>",
+      "explanation": "Ülkemizde her gün milyonlarca ekmek kurtarılabilir.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Okul yemekhanesinde ve evde gıda israfını önlemek için hangi davranış doğrudur?",
+        "options": [
+          "İhtiyaçtan fazla ekmek alıp bayatlayınca atmak",
+          "Tabağımıza bitirebileceğimiz kadar yemek almak",
+          "Sevmediğimiz yemeği gizlice çöpe dökmek",
+          "Tabağı tepeleme doldurup yarısını bırakmak"
+        ],
+        "answerIndex": 1,
+        "explanation": "Yiyebileceğimiz kadar almak gıda israfını önlemenin ilk adımıdır."
+      }
+    },
+    {
+      "title": "Zaman İsrafı",
+      "funIntro": "Geri gelmeyen tek kaynak: Zaman!",
+      "hint": "Planlı çalışmak neden önemli?",
+      "solutionSteps": "<ol><li>Zamanı verimsiz ve amaçsız harcamak zaman israfıdır.</li></ol>",
+      "explanation": "Günlük plan yapmak hem derslere hem oyuna vakit kazandırır.",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "Ödevlerimizi erteleyip saatlerce amaçsızca ekran başında vakit geçirmek ___ israfına örnektir.",
+        "wordBank": [
+          "zaman",
+          "su",
+          "ekmek",
+          "kâğıt"
+        ],
+        "answer": "zaman",
+        "explanation": "Zaman en kıymetli kaynaklarımızdandır."
+      }
+    },
+    {
+      "title": "Kâğıt ve Eşya İsrafı",
+      "funIntro": "Defterinin iki yüzünü de kullan!",
+      "hint": "Her kâğıt bir ağaçtan gelir!",
+      "solutionSteps": "<ol><li>Kâğıtları arkalı önlü kullanmak ve eşyalarımızı özenli korumak israfı önler.</li></ol>",
+      "explanation": "Atık kâğıtlar geri dönüşüm kutusuna atılmalıdır.",
+      "activity": {
+        "type": "tf",
+        "prompt": "Defter ve kâğıtların her iki yüzünü de kullanmak ormanlarımızın korunmasına katkı sağlar.",
+        "answer": true,
+        "explanation": "Doğru!"
+      }
+    },
+    {
+      "title": "Geri Dönüşüm Kutuları",
+      "funIntro": "Çöp değil, yeniden ham madde!",
+      "hint": "Kâğıt, plastik, cam, metal, pil!",
+      "solutionSteps": "<ol><li>Atıkları türüne göre ayırmak geri dönüşümü mümkün kılar.</li></ol>",
+      "explanation": "Geri dönüşüm ekonomiye ve doğaya kazanç sağlar.",
+      "activity": {
+        "type": "sortBuckets",
+        "prompt": "Atıkları Geri Dönüştürülebilir veya Organik (Yemek Artığı) olarak ayır.",
+        "buckets": [
+          {
+            "id": "g",
+            "label": "Geri Dönüşüm (Kâğıt/Cam/Metal/Plastik)"
+          },
+          {
+            "id": "o",
+            "label": "Organik Atık"
+          }
+        ],
+        "items": [
+          {
+            "id": "1",
+            "label": "Cam şişe ve metal içecek kutusu",
+            "bucketId": "g",
+            "bucket": "g"
+          },
+          {
+            "id": "2",
+            "label": "Meyve ve sebze kabukları",
+            "bucketId": "o",
+            "bucket": "o"
+          },
+          {
+            "id": "3",
+            "label": "Eski gazete ve karton kutu",
+            "bucketId": "g",
+            "bucket": "g"
+          },
+          {
+            "id": "4",
+            "label": "Çay posası",
+            "bucketId": "o",
+            "bucket": "o"
+          }
+        ],
+        "explanation": "Atıkları kaynağında doğru ayırdın!"
+      }
+    },
+    {
+      "title": "Fiyat–Kalite Karşılaştırması",
+      "funIntro": "En pahalı ürün her zaman en iyisi midir?",
+      "hint": "Akıllı tüketici karşılaştırır!",
+      "solutionSteps": "<ol><li>Aynı kalitedeki ürünlerin fiyatlarını karşılaştırıp uygun olanı seçmek bilinçli tüketimdir.</li></ol>",
+      "explanation": "Etiket okumak doğru karar verdirir.",
+      "activity": {
+        "type": "tf",
+        "prompt": "Alışveriş yaparken ürünlerin yalnızca reklamına değil, fiyatına, kalitesine ve içeriğine bakmak gerekir.",
+        "answer": true,
+        "explanation": "Doğru!"
+      }
+    },
+    {
+      "title": "Kıyafet ve Oyuncak Paylaşımı",
+      "funIntro": "Küçülen kıyafetler çöpe mi gider?",
+      "hint": "Temiz eşyaları ihtiyaç sahipleriyle paylaş!",
+      "solutionSteps": "<ol><li>Küçülen ama sağlam kıyafetleri ve kitapları paylaşmak hem israfı önler hem dayanışmayı artırır.</li></ol>",
+      "explanation": "Paylaşmak mutluluğu çoğaltır.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Artık küçük gelen ama temiz ve sağlam olan kışlık montumuzu değerlendirmenin en güzel yolu nedir?",
+        "options": [
+          "Yırtıp atmak",
+          "Hemen çöpe atmak",
+          "İhtiyaç sahibi bir çocuğa veya yardım kurumuna ulaştırmak",
+          "Dolabın dibinde yıllarca unutmak"
+        ],
+        "answerIndex": 2,
+        "explanation": "Paylaşmak hem israfı önler hem toplumsal dayanışmayı büyütür."
+      }
+    },
+    {
+      "title": "Tüketici Hakem Heyeti",
+      "funIntro": "Mağaza kusurlu ürünü kabul etmezse!",
+      "hint": "Yasal başvuru yolumuz var!",
+      "solutionSteps": "<ol><li>Satıcı sorunu çözmezse fatura ile Tüketici Hakem Heyetine başvurulabilir.</li></ol>",
+      "explanation": "Haklarını bilen tüketici mağdur olmaz.",
+      "activity": {
+        "type": "tf",
+        "prompt": "Kusurlu bir ürünle ilgili sorun mağazada çözülmezse tüketiciler yasal olarak Tüketici Hakem Heyetine başvurabilir.",
+        "answer": true,
+        "explanation": "Doğru!"
+      }
+    },
+    {
+      "title": "5. Ünite Büyük Tekrar",
+      "funIntro": "Ekonomi, bütçe ve bilinçli tüketim!",
+      "hint": "Dört anahtar eşleştirme!",
+      "solutionSteps": "<ol><li>İhtiyaç, TSE, bütçe ve geri dönüşüm!</li></ol>",
+      "explanation": "5. Ünitenin tüm 32 etkinliğini harika tamamladın!",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "5. Ünite anahtar kavramlarını eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "Temel ihtiyaç",
+            "right": "Beslenme, barınma, giyinme ve güvenlik"
+          },
+          {
+            "id": "2",
+            "left": "Üretim–Dağıtım–Tüketim",
+            "right": "Ürünün tarladan/fabrikadan eve uzanan yolculuğu"
+          },
+          {
+            "id": "3",
+            "left": "Bilinçli tüketici",
+            "right": "Liste yapan, ÜT/SKT ve TSE kontrol eden, fiş alan kişi"
+          },
+          {
+            "id": "4",
+            "left": "Tasarruf",
+            "right": "Geliri planlı kullanıp birikim ve kaynak koruması yapmak"
+          }
+        ],
+        "explanation": "Tebrikler! 5. Üniteyi başarıyla tamamladın!"
+      }
+    }
+  ]
+}

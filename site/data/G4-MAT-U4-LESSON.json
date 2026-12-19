@@ -1,0 +1,482 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Matematik",
+    "subjectId": "MAT",
+    "unit": 4,
+    "lang": "tr",
+    "coverImage": "assets/img/g4_mat_u4_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-MAT-U4-LESSON",
+    "title": "4. Ünite: Kesirler, Zaman Ölçme, Veri ve Olasılık — Hazırlık ve Etkileşimli Ders",
+    "subtitle": "Kesir Çeşitleri • Kesir İşlemleri • Zaman Ölçme • Sütun Grafiği • Olasılık"
+  },
+  "cheatSheetHtml": "\n    <div style=\"display:grid;gap:10px;\">\n      <div style=\"padding:10px;border-radius:10px;background:#eff6ff;border-left:4px solid #2563eb;\">\n        <strong>1. Kesir Çeşitleri:</strong> <strong>Basit kesir</strong> (pay &lt; payda, ör. 3/5), <strong>Bileşik kesir</strong> (pay ≥ payda, ör. 7/4), <strong>Tam sayılı kesir</strong> (1 tam + basit kesir, ör. 2 tam 1/3).\n      </div>\n      <div style=\"padding:10px;border-radius:10px;background:#fef3c7;border-left:4px solid #d97706;\">\n        <strong>2. Birim Kesir ve Çokluğun Kesri:</strong> Birim kesirlerde payda büyüdükçe parça <strong>küçülür</strong> (1/3 &gt; 1/5). Çokluğun kesrini bulurken <strong>paydaya böl, pay ile çarp</strong>!\n      </div>\n      <div style=\"padding:10px;border-radius:10px;background:#ecfdf5;border-left:4px solid #10b981;\">\n        <strong>3. Zaman Dönüşümleri:</strong> 1 saat = 60 dk • 1 dk = 60 sn • 1 gün = 24 saat • 1 hafta = 7 gün • 1 yıl = 12 ay = 52 hafta = 365 gün (Artık yıl 366 gün, Şubat 29).\n      </div>\n      <div style=\"padding:10px;border-radius:10px;background:#fdf2f8;border-left:4px solid #db2777;\">\n        <strong>4. Sütun Grafiği ve Olasılık:</strong> Veriler çetele/sıklık tablosundan sütun grafiğine aktarılır. Olaylar <strong>imkânsız</strong>, <strong>olabilir</strong> veya <strong>kesin</strong> olarak sınıflandırılır.\n      </div>\n    </div>\n    ",
+  "slides": [
+    {
+      "stage": "A",
+      "title": "Pizza Dilimleri ve Kesirler",
+      "curiosityHook": "8 eş dilime ayrılmış bir pizzadan 3 dilim yersen, pizzanın ne kadarını yemiş olursun?",
+      "image": "assets/img/g4_mat_u4_cover.webp",
+      "imageCaption": "Eşit bölünmüş pizza ve turta kesirleri görmemizi sağlar.",
+      "bodyHtml": "<p>Bir bütünü <strong>eş parçalara</strong> ayırdığımızda her bir parça bir <strong>kesir</strong> ifade eder. 8 dilimden 3'ü <strong>3/8</strong> olarak yazılır!</p>",
+      "activity": {
+        "type": "mcq",
+        "title": "Pizza Kesri",
+        "prompt": "8 eş dilime ayrılmış pizzadan 3 dilim yenirse geriye pizzanın kaçta kaçı kalır?",
+        "options": [
+          "3/8",
+          "4/8",
+          "5/8",
+          "6/8"
+        ],
+        "answerIndex": 2,
+        "explanation": "8/8 − 3/8 = 5/8 dilim kalır."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Zaman Nasıl Akıyor?",
+      "curiosityHook": "Okul zilinin çalmasına 2 saat 15 dakika varsa, bu toplam kaç dakika eder?",
+      "bodyHtml": "<p>1 saat tam <strong>60 dakika</strong>, 1 dakika ise <strong>60 saniye</strong>dir. Zamanı ölçmek günümüzü planlamamızı sağlar!</p>",
+      "activity": {
+        "type": "numeric",
+        "title": "Saat → Dakika",
+        "prompt": "2 saat 15 dakika toplam kaç dakikadır?",
+        "answer": 135,
+        "unit": "dakika",
+        "explanation": "2 · 60 = 120; 120 + 15 = 135 dakika."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Okul Bahçesinde Spor Anketi",
+      "curiosityHook": "Sınıfımızda en çok hangi spor seviliyor? Verileri tek bakışta görmek için ne çizeriz?",
+      "image": "assets/img/g4_mat_u4_scene.webp",
+      "imageCaption": "Spor topları ve öğrenci tercihleri sütun grafiğiyle gösterilebilir.",
+      "bodyHtml": "<p>Anket sonuçlarını <strong>sıklık tablosu</strong> ve <strong>sütun grafiği</strong> ile gösterdiğimizde en çok ve en az tercih edilenleri bir bakışta görürüz!</p>",
+      "activity": {
+        "type": "tf",
+        "title": "Grafik Yorumu",
+        "prompt": "Sütun grafiğinde en uzun sütun her zaman en büyük değeri gösterir.",
+        "answer": true,
+        "explanation": "Doğru! Sütun yüksekliği verinin sayısal değerini temsil eder."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Kesin mi, İmkânsız mı, Olabilir mi?",
+      "curiosityHook": "İçinde sadece kırmızı toplar bulunan bir torbadan mavi top çekebilir misin?",
+      "bodyHtml": "<p>Günlük hayatta bazı olaylar <strong>kesin</strong> gerçekleşir, bazıları <strong>olabilir</strong>, bazıları ise <strong>imkânsız</strong>dır!</p>",
+      "activity": {
+        "type": "mcq",
+        "title": "Olasılık Sezgisi",
+        "prompt": "İçinde sadece kırmızı toplar bulunan bir torbadan mavi top çekme olayı nasıldır?",
+        "options": [
+          "Kesin",
+          "Olabilir",
+          "İmkânsız",
+          "Eşit olasılıklı"
+        ],
+        "answerIndex": 2,
+        "explanation": "Torbada hiç mavi top olmadığı için mavi top çekmek imkânsızdır."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Hangi Dilim Daha Büyük?",
+      "curiosityHook": "Aynı büyüklükteki bir pastanın 1/2'si mi yoksa 1/6'sı mı daha büyüktür?",
+      "svgHtml": "<svg viewBox=\"0 0 560 118\" width=\"100%\" style=\"max-width:560px;background:#f8fafc;border-radius:12px;border:1px solid #e2e8f0;\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"280\" y=\"26\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#0f172a\">Yarım Pasta: 1/2</text><rect x=\"40.0\" y=\"44\" width=\"240.0\" height=\"46\" fill=\"#f59e0b\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"280.0\" y=\"44\" width=\"240.0\" height=\"46\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"280\" y=\"109\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#475569\">Bütün 2 eş parçaya bölündü, 1 parçası boyandı.</text></svg>",
+      "bodyHtml": "<p>Bir bütünü ne kadar <strong>az</strong> parçaya bölersen, her bir parça o kadar <strong>büyük</strong> olur! Bu yüzden 1/2 &gt; 1/6'dır.</p>",
+      "activity": {
+        "type": "tf",
+        "title": "Birim Kesir Karşılaştırması",
+        "prompt": "1/4 kesri 1/8 kesrinden daha büyüktür.",
+        "answer": true,
+        "explanation": "Paydası küçük olan birim kesir daha büyük parçayı gösterir: 1/4 > 1/8."
+      }
+    },
+    {
+      "id": "auto_stem_G4-MAT-U4_cw_disc",
+      "stage": "A",
+      "badge": "🧩 1. Aşama: Keşif Bulmacası",
+      "title": "Yeni Kavramları Keşfet: Çapraz Bulmaca",
+      "curiosityHook": "Bu ünitede karşılaşacağın temel bilimsel kavramları eğlenceli bulmacayla önceden tanı!",
+      "bodyHtml": "<p>Aşağıdaki <strong>Yeni Kavramlar Kutusundan</strong> terimleri incele ve bulmacadaki yerlerine yerleştir. Bu aşamada amacımız yeni kelimeleri tanımak; 2. Bölümde aynı kavramları sadece <em>tanımlarından</em> kendin bulacaksın!</p>",
+      "activity": {
+        "type": "crossword",
+        "mode": "discovery",
+        "title": "Keşif Çapraz Bulmacası (Kelime Kutusu Açık)",
+        "prompt": "Önce bir ipucu satırına tıkla, sonra yukarıdaki kavram kutusundan uygun kelimeyi seç veya harfleri yaz!",
+        "entries": [
+          {
+            "num": 1,
+            "word": "PAYDA",
+            "icon": "🍕",
+            "clue": "Bir bütünün kaç eş parçaya bölündüğünü gösteren, kesir çizgisinin altındaki sayı."
+          },
+          {
+            "num": 2,
+            "word": "BİRİM",
+            "icon": "1️⃣",
+            "clue": "Payı her zaman 1 olan ve bütünün tek bir eş parçasını gösteren kesir türü."
+          },
+          {
+            "num": 3,
+            "word": "GRAFİK",
+            "icon": "📊",
+            "clue": "Verileri sütunlar hâlinde karşılaştırarak tek bakışta görmeyi sağlayan çizim."
+          },
+          {
+            "num": 4,
+            "word": "KESİN",
+            "icon": "🎯",
+            "clue": "Her durumda mutlaka gerçekleşecek olaylar için kullanılan olasılık kavramı."
+          }
+        ],
+        "explanation": "Harika! Ünitenin 4 temel kavramını başarıyla keşfettin ve zihnine yerleştirdin!"
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Basit, Bileşik ve Tam Sayılı Kesirler",
+      "svgHtml": "<svg viewBox=\"0 0 560 118\" width=\"100%\" style=\"max-width:560px;background:#f8fafc;border-radius:12px;border:1px solid #e2e8f0;\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"280\" y=\"26\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#0f172a\">Basit Kesir: 3/5</text><rect x=\"40.0\" y=\"44\" width=\"96.0\" height=\"46\" fill=\"#3b82f6\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"136.0\" y=\"44\" width=\"96.0\" height=\"46\" fill=\"#3b82f6\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"232.0\" y=\"44\" width=\"96.0\" height=\"46\" fill=\"#3b82f6\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"328.0\" y=\"44\" width=\"96.0\" height=\"46\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"424.0\" y=\"44\" width=\"96.0\" height=\"46\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"280\" y=\"109\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#475569\">Bütün 5 eş parçaya bölündü, 3 parçası boyandı.</text></svg>",
+      "bodyHtml": "<p><strong>Basit kesir:</strong> Pay &lt; Payda (bütünden küçük, ör. 3/5).<br><strong>Bileşik kesir:</strong> Pay ≥ Payda (bütüne eşit veya büyük, ör. 7/4, 5/5).<br><strong>Tam sayılı kesir:</strong> Bir doğal sayı ve bir basit kesirden oluşur (ör. 2 tam 1/4).</p>",
+      "activity": {
+        "type": "sortBuckets",
+        "title": "Kesir Çeşitlerini Sınıflandır",
+        "prompt": "Her kesri doğru türüne göre kutusuna yerleştir.",
+        "buckets": [
+          {
+            "id": "basit",
+            "label": "Basit Kesir"
+          },
+          {
+            "id": "bilesik",
+            "label": "Bileşik Kesir"
+          }
+        ],
+        "items": [
+          {
+            "id": "f1",
+            "label": "3/7",
+            "bucketId": "basit",
+            "bucket": "basit"
+          },
+          {
+            "id": "f2",
+            "label": "9/5",
+            "bucketId": "bilesik",
+            "bucket": "bilesik"
+          },
+          {
+            "id": "f3",
+            "label": "4/4",
+            "bucketId": "bilesik",
+            "bucket": "bilesik"
+          },
+          {
+            "id": "f4",
+            "label": "5/8",
+            "bucketId": "basit",
+            "bucket": "basit"
+          }
+        ],
+        "explanation": "Payı paydasından küçük olanlar (3/7, 5/8) basit; payı paydasına eşit veya büyük olanlar (9/5, 4/4) bileşik kesirdir."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Kesirleri Sayı Doğrusunda Gösterme ve Denk Kesirler",
+      "externalLab": {
+        "provider": "PhET Interactive Simulations",
+        "title": "Kesirler: Eşitlik Laboratuvarı",
+        "url": "https://phet.colorado.edu/tr/simulations/fractions-equality",
+        "embedUrl": "https://phet.colorado.edu/sims/html/fractions-equality/latest/fractions-equality_all.html?locale=tr",
+        "embeddable": true,
+        "prompt": "Farklı kesirlerin nasıl aynı büyüklüğü (denk kesir) gösterdiğini keşfet!"
+      },
+      "svgHtml": "<svg viewBox=\"0 0 600 120\" width=\"100%\" style=\"max-width:600px;background:#f8fafc;border-radius:12px;border:1px solid #e2e8f0;\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"300\" y=\"26\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#0f172a\">Sayı Doğrusunda 2/4 = 1/2</text><line x1=\"40\" y1=\"68\" x2=\"560\" y2=\"68\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"565,68 553,62 553,74\" fill=\"#334155\"/><polygon points=\"35,68 47,62 47,74\" fill=\"#334155\"/><line x1=\"60.0\" y1=\"58\" x2=\"60.0\" y2=\"78\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"60.0\" cy=\"68\" r=\"5\" fill=\"#2563eb\"/><text x=\"60.0\" y=\"100\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#0f172a\">0</text><line x1=\"180.0\" y1=\"58\" x2=\"180.0\" y2=\"78\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"180.0\" cy=\"68\" r=\"5\" fill=\"#2563eb\"/><text x=\"180.0\" y=\"100\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#0f172a\">1/4</text><line x1=\"300.0\" y1=\"58\" x2=\"300.0\" y2=\"78\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"300.0\" cy=\"68\" r=\"7\" fill=\"#ef4444\"/><text x=\"300.0\" y=\"100\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#b91c1c\">2/4</text><line x1=\"420.0\" y1=\"58\" x2=\"420.0\" y2=\"78\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"420.0\" cy=\"68\" r=\"5\" fill=\"#2563eb\"/><text x=\"420.0\" y=\"100\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#0f172a\">3/4</text><line x1=\"540.0\" y1=\"58\" x2=\"540.0\" y2=\"78\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"540.0\" cy=\"68\" r=\"5\" fill=\"#2563eb\"/><text x=\"540.0\" y=\"100\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#0f172a\">1</text></svg>",
+      "bodyHtml": "<p>Sayı doğrusunda 0 ile 1 arasını payda kadar eş parçaya bölüp pay kadar ilerleriz. <strong>2/4</strong> ile <strong>1/2</strong> aynı noktayı gösterir, yani <strong>denk kesirlerdir</strong>!</p>",
+      "activity": {
+        "type": "mcq",
+        "title": "Denk Kesir Bul",
+        "prompt": "Aşağıdaki kesirlerden hangisi 1/2 kesrine DENKTİR?",
+        "options": [
+          "2/6",
+          "3/6",
+          "4/6",
+          "5/6"
+        ],
+        "answerIndex": 1,
+        "explanation": "3/6 kesrinde 3, 6'nın tam yarısıdır; 3/6 = 1/2."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Bir Çokluğun Basit Kesir Kadarını Bulma",
+      "formulaBoxHtml": "<strong>Altın Kural:</strong> Bir çokluğun kesir kadarını bulmak için önce <strong>paydaya böl</strong>, sonra <strong>pay ile çarp</strong>!<br>Örnek: 36'nın 3/4'ü → 36 ÷ 4 = 9; 9 · 3 = <strong>27</strong>",
+      "bodyHtml": "<p>Payda bize bütünün kaç eş gruba ayrılacağını, pay ise bu gruplardan kaç tanesini alacağımızı söyler.</p>",
+      "activity": {
+        "type": "numeric",
+        "title": "Çokluğun Kesri",
+        "prompt": "45 sayfalık bir kitabın 2/5'ini okuyan Mert kaç sayfa okumuştur?",
+        "answer": 18,
+        "unit": "sayfa",
+        "explanation": "45 ÷ 5 = 9; 9 · 2 = 18 sayfa."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Paydaları Eşit Kesirleri Karşılaştırma, Toplama ve Çıkarma",
+      "formulaBoxHtml": "<strong>Toplama / Çıkarma:</strong> Paydalar eşitse paylar toplanır (veya çıkarılır), <strong>payda aynen yazılır</strong>!<br>5/9 + 2/9 = <strong>7/9</strong> &nbsp;|&nbsp; 8/11 − 3/11 = <strong>5/11</strong>",
+      "bodyHtml": "<p>Paydaları eşit kesirlerde <strong>payı büyük olan</strong> kesir daha büyüktür: <code>7/9 &gt; 5/9 &gt; 2/9</code>.</p>",
+      "activity": {
+        "type": "mcq",
+        "title": "Kesirlerde Toplama ve Çıkarma",
+        "prompt": "(7/12 + 4/12) − 3/12 işleminin sonucu kaçtır?",
+        "options": [
+          "6/12",
+          "7/12",
+          "8/12",
+          "9/12"
+        ],
+        "answerIndex": 2,
+        "explanation": "7 + 4 = 11; 11 − 3 = 8 → 8/12."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Saat, Dakika ve Saniye Dönüşümleri",
+      "bodyHtml": "<p>1 saat = <strong>60 dakika</strong> • 1 dakika = <strong>60 saniye</strong>. Saatleri dakikaya çevirirken 60 ile çarpar, dakikayı saate çevirirken 60'a böleriz.</p>",
+      "activity": {
+        "type": "numeric",
+        "title": "Dakika → Saniye",
+        "prompt": "4 dakika 25 saniye toplam kaç saniyedir?",
+        "answer": 265,
+        "unit": "saniye",
+        "explanation": "4 · 60 = 240; 240 + 25 = 265 saniye."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Yıl, Ay, Hafta, Gün ve Artık Yıl",
+      "bodyHtml": "<p>1 yıl = 12 ay = 52 hafta = 365 gün (problemlerde genellikle 1 ay = 30 gün alınır). 4 yılda bir gelen <strong>artık yıllarda</strong> Şubat 29 gün, yıl ise <strong>366 gün</strong> sürer!</p>",
+      "activity": {
+        "type": "numeric",
+        "title": "Hafta ve Gün",
+        "prompt": "6 hafta 4 gün toplam kaç gündür?",
+        "answer": 46,
+        "unit": "gün",
+        "explanation": "6 · 7 = 42; 42 + 4 = 46 gün."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Zaman Ölçme Problemleri",
+      "bodyHtml": "<p>Bir etkinliğin bitiş saatini bulmak için başlangıç saatine süreyi ekleriz. Dakika toplamı 60'ı geçerse 1 saat olarak saat kısmına aktarılır!</p>",
+      "activity": {
+        "type": "mcq",
+        "title": "Film Bitiş Saati",
+        "prompt": "Saat 14.35'te başlayan bir belgesel 1 saat 45 dakika sürüyor. Belgesel saat kaçta biter?",
+        "options": [
+          "15.80",
+          "16.10",
+          "16.20",
+          "16.30"
+        ],
+        "answerIndex": 2,
+        "explanation": "14.35 + 1 saat = 15.35. 35 + 45 = 80 dk = 1 saat 20 dk → 16.20."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Sütun Grafiği İnceleme ve Yorumlama",
+      "svgHtml": "<svg viewBox=\"0 0 560 215\" width=\"100%\" style=\"max-width:560px;background:#ffffff;border-radius:12px;border:1px solid #cbd5e1;\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"280\" y=\"24\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#0f172a\">4-A Sınıfı Sevilen Sporlar</text><line x1=\"65\" y1=\"45\" x2=\"65\" y2=\"175\" stroke=\"#334155\" stroke-width=\"2\"/><line x1=\"65\" y1=\"175\" x2=\"525\" y2=\"175\" stroke=\"#334155\" stroke-width=\"2\"/><line x1=\"65\" y1=\"175\" x2=\"520\" y2=\"175\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"56\" y=\"179\" text-anchor=\"end\" font-size=\"11\" fill=\"#475569\">0</text><line x1=\"65\" y1=\"145\" x2=\"520\" y2=\"145\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"56\" y=\"149\" text-anchor=\"end\" font-size=\"11\" fill=\"#475569\">4</text><line x1=\"65\" y1=\"115\" x2=\"520\" y2=\"115\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"56\" y=\"119\" text-anchor=\"end\" font-size=\"11\" fill=\"#475569\">8</text><line x1=\"65\" y1=\"85\" x2=\"520\" y2=\"85\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"56\" y=\"89\" text-anchor=\"end\" font-size=\"11\" fill=\"#475569\">12</text><line x1=\"65\" y1=\"55\" x2=\"520\" y2=\"55\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"56\" y=\"59\" text-anchor=\"end\" font-size=\"11\" fill=\"#475569\">16</text><rect x=\"90\" y=\"70.0\" width=\"65\" height=\"105.0\" rx=\"5\" fill=\"#3b82f6\"/><text x=\"122.5\" y=\"64.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#0f172a\">14</text><text x=\"122.5\" y=\"196\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#334155\">Futbol</text><rect x=\"183\" y=\"100.0\" width=\"65\" height=\"75.0\" rx=\"5\" fill=\"#f59e0b\"/><text x=\"215.5\" y=\"94.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#0f172a\">10</text><text x=\"215.5\" y=\"196\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#334155\">Basketbol</text><rect x=\"276\" y=\"115.0\" width=\"65\" height=\"60.0\" rx=\"5\" fill=\"#10b981\"/><text x=\"308.5\" y=\"109.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#0f172a\">8</text><text x=\"308.5\" y=\"196\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#334155\">Voleybol</text><rect x=\"369\" y=\"85.0\" width=\"65\" height=\"90.0\" rx=\"5\" fill=\"#ec4899\"/><text x=\"401.5\" y=\"79.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#0f172a\">12</text><text x=\"401.5\" y=\"196\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#334155\">Yüzme</text></svg>",
+      "bodyHtml": "<p>Sütun grafiği, verileri dikey veya yatay çubuklarla karşılaştırmamızı sağlar. Grafikten toplam, fark ve en çok/en az değerlerini kolayca bulabiliriz.</p>",
+      "activity": {
+        "type": "numeric",
+        "title": "Grafikten Toplam Bul",
+        "prompt": "Her öğrencinin yalnız bir spor dalı seçtiği yukarıdaki sütun grafiğine göre 4-A sınıfında toplam kaç öğrenci vardır?",
+        "answer": 44,
+        "unit": "öğrenci",
+        "explanation": "14 + 10 + 8 + 12 = 44 öğrenci."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Olayların Olasılığı: İmkânsız, Olabilir, Kesin",
+      "bodyHtml": "<p>Bir olayın gerçekleşme durumunu üç temel kavramla açıklarız:<br>• <strong>Kesin:</strong> Her durumda mutlaka gerçekleşir.<br>• <strong>Olabilir:</strong> Gerçekleşebilir de gerçekleşmeyebilir de.<br>• <strong>İmkânsız:</strong> Hiçbir zaman gerçekleşemez.</p>",
+      "activity": {
+        "type": "sortBuckets",
+        "title": "Olasılık Kartlarını Sınıflandır",
+        "prompt": "Her olayı doğru olasılık kutusuna yerleştir.",
+        "buckets": [
+          {
+            "id": "kesin",
+            "label": "Kesin"
+          },
+          {
+            "id": "olabilir",
+            "label": "Olabilir"
+          },
+          {
+            "id": "imkansiz",
+            "label": "İmkânsız"
+          }
+        ],
+        "items": [
+          {
+            "id": "o1",
+            "label": "Zar atıldığında 7 gelmesi",
+            "bucketId": "imkansiz",
+            "bucket": "imkansiz"
+          },
+          {
+            "id": "o2",
+            "label": "Yarın yağmur yağması",
+            "bucketId": "olabilir",
+            "bucket": "olabilir"
+          },
+          {
+            "id": "o3",
+            "label": "Zar atıldığında 1–6 arası sayı gelmesi",
+            "bucketId": "kesin",
+            "bucket": "kesin"
+          },
+          {
+            "id": "o4",
+            "label": "Yazı-turada yazı gelmesi",
+            "bucketId": "olabilir",
+            "bucket": "olabilir"
+          }
+        ],
+        "explanation": "Standart zarda 1–6 arası gelmesi kesin, 7 gelmesi imkânsız; hava durumu ve yazı-tura olabilir."
+      }
+    },
+    {
+      "id": "auto_stem_G4-MAT-U4_lab_explore",
+      "stage": "B",
+      "badge": "🧪 Sanal Laboratuvar (Keşif)",
+      "title": "Denk Kesirler Şerit Laboratuvarı",
+      "curiosityHook": "Bilim ve matematik deneyerek öğrenilir! Aşağıdaki sanal laboratuvarda değişkenlerle oyna ve sonucu kendi gözlerinle gör.",
+      "liveSim": {
+        "scene": "fraction_lab",
+        "title": "Denk Kesirler Şerit Laboratuvarı"
+      },
+      "externalLabs": [
+        {
+          "provider": "PhET Interactive Simulations",
+          "title": "Kesirler: Eşitlik Laboratuvarı (Türkçe)",
+          "url": "https://phet.colorado.edu/tr/simulations/fractions-equality",
+          "embedUrl": "https://phet.colorado.edu/sims/html/fractions-equality/latest/fractions-equality_all.html?locale=tr",
+          "embeddable": true,
+          "prompt": "Farklı kesir modellerinin denkliğini görsel olarak test et!"
+        },
+        {
+          "provider": "Mathigon Polypad",
+          "title": "Mathigon Kesir Şeritleri ve Olasılık Çarkı",
+          "url": "https://mathigon.org/polypad",
+          "embeddable": false,
+          "prompt": "Kesir çubukları, saatler ve olasılık çarklarıyla deney yap!"
+        }
+      ],
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "discovery",
+        "title": "Kavram Keşif Yapbozu",
+        "prompt": "Laboratuvarda gözlemlediğin kavramların harf taşlarını birleştirerek ünitenin altın şifresini aç!",
+        "items": [
+          {
+            "word": "PAYDA",
+            "icon": "🍕",
+            "clue": "Bir bütünün kaç eş parçaya bölündüğünü gösteren, kesir çizgisinin altındaki sayı.",
+            "keyIndex": 0
+          },
+          {
+            "word": "BİRİM",
+            "icon": "1️⃣",
+            "clue": "Payı her zaman 1 olan ve bütünün tek bir eş parçasını gösteren kesir türü.",
+            "keyIndex": 0
+          },
+          {
+            "word": "GRAFİK",
+            "icon": "📊",
+            "clue": "Verileri sütunlar hâlinde karşılaştırarak tek bakışta görmeyi sağlayan çizim.",
+            "keyIndex": 0
+          },
+          {
+            "word": "KESİN",
+            "icon": "🎯",
+            "clue": "Her durumda mutlaka gerçekleşecek olaylar için kullanılan olasılık kavramı.",
+            "keyIndex": 0
+          }
+        ],
+        "explanation": "Süper! Hem sanal laboratuvarda deney yaptın hem de kavram yapbozunu tamamladın!"
+      }
+    },
+    {
+      "stage": "B",
+      "title": "3 Adımlı Kesir Problemi",
+      "bodyHtml": "<p>Bir çokluğun kesir kadarını bulma probleminde 3 adımı birlikte uygulayalım!</p>",
+      "activity": {
+        "type": "problem3line",
+        "title": "Bahçedeki Çiçekler",
+        "prompt": "60 çiçeklik bir bahçenin 3/5'ü papatyadır. Bahçede kaç papatya vardır?",
+        "line1": [
+          {
+            "t": "text",
+            "v": "Papatya = (60 ÷ 5)"
+          },
+          {
+            "t": "slot",
+            "id": "u4l_s1",
+            "options": [
+              "+",
+              "−",
+              "·"
+            ],
+            "answer": "·"
+          },
+          {
+            "t": "text",
+            "v": "Pay"
+          }
+        ],
+        "line2": [
+          {
+            "t": "text",
+            "v": "Papatya ="
+          },
+          {
+            "t": "input",
+            "id": "u4l_i1",
+            "answer": 12
+          },
+          {
+            "t": "text",
+            "v": "·"
+          },
+          {
+            "t": "input",
+            "id": "u4l_i2",
+            "answer": 3
+          }
+        ],
+        "line3": {
+          "label": "Papatya =",
+          "answer": 36,
+          "tolerance": 0.01,
+          "unit": "(çiçek)",
+          "unitOptions": [
+            "(çiçek)",
+            "(TL)",
+            "(dakika)",
+            "(kg)"
+          ]
+        },
+        "explanation": "60 ÷ 5 = 12 (1 birim kesir); 12 · 3 = 36 papatya."
+      }
+    }
+  ]
+}

@@ -1,0 +1,803 @@
+{
+  "meta": {
+    "id": "G4-ING-U1-PRACTICE",
+    "title": "Unit 1: Classroom Rules — Kapsamlı Alıştırmalar ve Etkinlikler",
+    "subtitle": "10 Kategoride Oyunlar, Bulmaca, Şarkı, El İşi, Dinleme ve Pekiştirme",
+    "grade": 4,
+    "subject": "İngilizce",
+    "subjectId": "ING",
+    "unit": 1,
+    "lang": "en",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır."
+  },
+  "slides": [
+    {
+      "id": "u1-p-01",
+      "badge": "1 • Kavram Ağı (Spidergram)",
+      "title": "Complete the School Bag Web!",
+      "funIntro": "🕷️ Örümcek ağında bir eşya kaybolmuş! Çantanın eksik parçasını bulabilir misin?",
+      "svgHtml": "<svg viewBox=\"0 0 600 260\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:600px;border-radius:14px;background:#fefce8;border:2px solid #fde047;\">\n  <line x1=\"300\" y1=\"130\" x2=\"115\" y2=\"55\" stroke=\"#eab308\" stroke-width=\"3\"/>\n  <line x1=\"300\" y1=\"130\" x2=\"485\" y2=\"55\" stroke=\"#eab308\" stroke-width=\"3\"/>\n  <line x1=\"300\" y1=\"130\" x2=\"115\" y2=\"205\" stroke=\"#eab308\" stroke-width=\"3\"/>\n  <line x1=\"300\" y1=\"130\" x2=\"485\" y2=\"205\" stroke=\"#eab308\" stroke-width=\"3\"/>\n  <rect x=\"210\" y=\"100\" width=\"180\" height=\"60\" rx=\"30\" fill=\"#ca8a04\"/><text x=\"300\" y=\"136\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#fff\">MY SCHOOL BAG</text>\n  <rect x=\"35\" y=\"30\" width=\"160\" height=\"44\" rx=\"14\" fill=\"#fff\" stroke=\"#ca8a04\" stroke-width=\"2\"/><text x=\"115\" y=\"57\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#713f12\">ruler</text>\n  <rect x=\"405\" y=\"30\" width=\"160\" height=\"44\" rx=\"14\" fill=\"#fff\" stroke=\"#ca8a04\" stroke-width=\"2\"/><text x=\"485\" y=\"57\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#713f12\">eraser</text>\n  <rect x=\"35\" y=\"182\" width=\"160\" height=\"44\" rx=\"14\" fill=\"#fff\" stroke=\"#ca8a04\" stroke-width=\"2\"/><text x=\"115\" y=\"209\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#713f12\">pencil case</text>\n  <rect x=\"405\" y=\"182\" width=\"160\" height=\"44\" rx=\"14\" fill=\"#fef08a\" stroke=\"#ca8a04\" stroke-width=\"2\" stroke-dasharray=\"6,4\"/><text x=\"485\" y=\"209\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#a16207\">? ? ?</text>\n</svg>",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Kavram Ağını Tamamla",
+        "prompt": "Ağdaki '?' yerine uygun bir okul eşyası seç: ruler, eraser, pencil case ve ___.",
+        "wordBank": [
+          "sharpener",
+          "window",
+          "door",
+          "quiet"
+        ],
+        "answer": "sharpener",
+        "tts": {
+          "text": "sharpener",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "Çantanın içine koyabileceğimiz küçük bir kırtasiye eşyası olmalı.",
+        "solutionSteps": "<ol><li><b>window</b> (pencere) ve <b>door</b> (kapı) çantaya sığmaz.</li><li><b>quiet</b> (sessiz) bir eşya değildir.</li><li><b>sharpener</b> (kalemtıraş) okul çantasına aittir!</li></ol>",
+        "explanation": "Süper! Kavram ağını <b>sharpener</b> ile tamamladın!"
+      }
+    },
+    {
+      "id": "u1-p-02",
+      "badge": "1 • Görsel Kelime Isınması",
+      "title": "Match the Classroom Tools",
+      "funIntro": "🎒 Çantadaki eşyalar birbirine karışmış! Hepsini doğru isimleriyle eşleştirelim.",
+      "image": "assets/img/g4_ing_u1_classroom_objects.webp",
+      "activity": {
+        "type": "matchPairs",
+        "title": "Eşyaları Eşleştir",
+        "prompt": "İngilizce sınıf eşyasını Türkçesiyle eşleştir:",
+        "pairs": [
+          {
+            "id": "m1",
+            "left": "ruler",
+            "right": "cetvel",
+            "tts": "ruler"
+          },
+          {
+            "id": "m2",
+            "left": "dictionary",
+            "right": "sözlük",
+            "tts": "dictionary"
+          },
+          {
+            "id": "m3",
+            "left": "scissors",
+            "right": "makas",
+            "tts": "scissors"
+          },
+          {
+            "id": "m4",
+            "left": "notebook",
+            "right": "defter",
+            "tts": "notebook"
+          }
+        ],
+        "hint": "Her kelimenin yanındaki ses düğmesine basıp telaffuzunu dinleyebilirsin.",
+        "solutionSteps": "<ul><li><b>ruler</b> = cetvel</li><li><b>dictionary</b> = sözlük</li><li><b>scissors</b> = makas</li><li><b>notebook</b> = defter</li></ul>",
+        "explanation": "Harika! Sınıf eşyalarının hepsi yerli yerine yerleşti."
+      }
+    },
+    {
+      "id": "u1-p-03",
+      "badge": "2 • Dinleme Etkinliği (Listen & Choose)",
+      "title": "Listen to the Classroom Teacher!",
+      "funIntro": "🎧 Kulaklarını dört aç! Öğretmenimiz sınıfta hangi kuralı hatırlatıyor?",
+      "image": "assets/img/g4_ing_u1_commands_scene.webp",
+      "activity": {
+        "type": "listeningMcq",
+        "title": "Dinle ve İşaretle",
+        "tts": {
+          "text": "Ali, the board is full. Clean the board, please!",
+          "lang": "en-US",
+          "label": "Dinle (Listen)"
+        },
+        "prompt": "Öğretmen Ali'den ne yapmasını istiyor?",
+        "options": [
+          "Clean the board",
+          "Close the door",
+          "Open the book",
+          "Turn off the lights"
+        ],
+        "answerIndex": 0,
+        "speakOptions": true,
+        "showTranscriptOnSuccess": true,
+        "hint": "Ses kaydında <b>board</b> (tahta) kelimesi geçiyor.",
+        "solutionSteps": "<ol><li>Kayıtta <i>'Clean the board, please!'</i> deniyor.</li><li><b>Clean the board</b> = Tahtayı sil demektir.</li></ol>",
+        "explanation": "Tebrikler! Kulakların süper çalışıyor!"
+      }
+    },
+    {
+      "id": "u1-p-04",
+      "badge": "2 • Dinleme ve Tablo (Listen & Fill)",
+      "title": "Count the Classroom Supplies!",
+      "funIntro": "📊 Sınıf başkanımız dolaptaki malzemeleri sayıyor. Dinle ve eksik sayıyı yaz!",
+      "tableHtml": "<table class='jjj-table'><thead><tr><th>Object</th><th>Count</th></tr></thead><tbody><tr><td>Notebooks</td><td>25</td></tr><tr><td>Rulers</td><td><b>?</b></td></tr><tr><td>Erasers</td><td>40</td></tr></tbody></table>",
+      "activity": {
+        "type": "listeningMcq",
+        "title": "Tablodaki Eksik Sayıyı Bul",
+        "tts": {
+          "text": "We have twenty-five notebooks, thirty-two rulers, and forty erasers in the cupboard.",
+          "lang": "en-US",
+          "label": "Sayımı Dinle"
+        },
+        "prompt": "Ses kaydına göre dolapta kaç tane cetvel (rulers) var?",
+        "options": [
+          "32",
+          "23",
+          "42",
+          "12"
+        ],
+        "answerIndex": 0,
+        "showTranscriptOnSuccess": true,
+        "hint": "<b>thirty</b> = 30, <b>two</b> = 2.",
+        "solutionSteps": "<ol><li>Kayıtta <i>'thirty-two rulers'</i> geçiyor.</li><li><b>thirty-two</b> = 30 + 2 = <b>32</b>.</li></ol>",
+        "explanation": "Mükemmel! Tablo artık eksiksiz: <b>32 rulers</b>!"
+      }
+    },
+    {
+      "id": "u1-p-05",
+      "badge": "3 • İkili Diyalog (Act Out)",
+      "title": "At the Classroom Door",
+      "funIntro": "🚪 Derste küçük bir gecikme oldu! Kapıyı kibarca çal ve en uygun cümleyi söyle.",
+      "image": "assets/img/g4_ing_u1_door_permission.webp",
+      "activity": {
+        "type": "mcq",
+        "title": "Diyalogu Canlandır",
+        "prompt": "Zeynep: (Tık tık) ______\nTeacher: Yes, you may. Come in, Zeynep!",
+        "options": [
+          "May I come in?",
+          "Give me the ruler!",
+          "Turn off the lights!",
+          "Forty-five!"
+        ],
+        "answerIndex": 0,
+        "speakOptions": true,
+        "hint": "Öğretmen <b>Yes, you may. Come in</b> diye cevap verdiğine göre soru <b>May I...</b> ile başlamalı.",
+        "solutionSteps": "<ol><li>Cevapta <b>Yes, you may</b> (Evet, girebilirsin) var.</li><li>İçeri girmek için izin sorusu: <b>May I come in?</b></li></ol>",
+        "explanation": "Harika rol yaptın! Çok kibar bir öğrenci oldun."
+      }
+    },
+    {
+      "id": "u1-p-06",
+      "badge": "3 • Konuşma Kalıbı (Ask & Answer)",
+      "title": "Build the Polite Request!",
+      "funIntro": "🗣️ Kelimeler masadan yere dökülmüş! Onları sıraya dizip arkadaşına kibar bir istek söyle.",
+      "image": "assets/img/g4_ing_u1_polite_sharing.webp",
+      "activity": {
+        "type": "wordOrder",
+        "title": "Cümleyi Sırala",
+        "prompt": "Kelimeleri doğru sıraya diz: 'Silgiyi bana ver, lütfen.'",
+        "words": [
+          "Give",
+          "me",
+          "the",
+          "eraser,",
+          "please."
+        ],
+        "tts": {
+          "text": "Give me the eraser, please.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "Cümle <b>Give me</b> ile başlar, <b>please.</b> ile biter.",
+        "solutionSteps": "<ol><li>Başlangıç kalıbı: <b>Give me</b></li><li>Eşya: <b>the eraser,</b></li><li>Kibar bitiş: <b>please.</b></li></ol>",
+        "explanation": "Süpersin! <b>Give me the eraser, please.</b>",
+        "answer": "Give me the eraser, please."
+      }
+    },
+    {
+      "id": "u1-p-07",
+      "badge": "4 • Masa Oyunu (Board Game — Zar At!)",
+      "title": "🎲 Roll the Dice: Step 4 → Step 8!",
+      "funIntro": "🎲 Zar 4 geldi! Piyonunu 8. kareye ilerletmek için hızlı sınıf görevini çözmelisin!",
+      "tableHtml": "<table class='jjj-table'><tbody><tr><td>🏁 START</td><td>1: Open</td><td>2: Close</td><td>3: Quiet</td><td style='background:#fef08a;'><b>🎲 4: CHALLENGE!</b></td></tr></tbody></table>",
+      "activity": {
+        "type": "numeric",
+        "title": "Zar Oyunu Hızlı Görevi",
+        "prompt": "Karedeki bilmece: 'twenty-two + eighteen = ?' Sonucu rakamla yaz ve ilerle!",
+        "answer": 40,
+        "tolerance": 0,
+        "hint": "<b>twenty-two</b> = 22, <b>eighteen</b> = 18. İkisini topla!",
+        "solutionSteps": "<ol><li><b>twenty-two</b> = 22</li><li><b>eighteen</b> = 18</li><li>22 + 18 = <b>40 (forty)</b>!</li></ol>",
+        "explanation": "🎉 Zarı kazandın! <b>40 (forty)</b> ile 8. kareye uçtun!"
+      }
+    },
+    {
+      "id": "u1-p-08",
+      "badge": "5 • Bulmaca (Crossword Clue)",
+      "title": "🧩 Classroom Crossword Puzzle",
+      "funIntro": "🧩 Çapraz bulmacanın son yatay satırında takıldık! İpucunu oku ve eksik kelimeyi tamamla.",
+      "tableHtml": "<table class='jjj-table' style='text-align:center;font-weight:bold;'><tbody><tr><td>1→</td><td>D</td><td>I</td><td>C</td><td>T</td><td>I</td><td>O</td><td>N</td><td>A</td><td>R</td><td>Y</td></tr><tr><td>2→</td><td>W</td><td>I</td><td>N</td><td>D</td><td>O</td><td>W</td><td></td><td></td><td></td><td></td></tr><tr><td>3→</td><td style='background:#dbeafe;'>?</td><td style='background:#dbeafe;'>?</td><td style='background:#dbeafe;'>?</td><td style='background:#dbeafe;'>?</td><td style='background:#dbeafe;'>?</td><td></td><td></td><td></td><td></td><td></td></tr></tbody></table>",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Bulmacadaki 3. Kelimeyi Bul",
+        "prompt": "3→ İpucu (5 harf): 'Düz çizgi çizmek için kullandığımız araç' → ___",
+        "wordBank": [
+          "ruler",
+          "board",
+          "chair",
+          "fifty"
+        ],
+        "answer": "ruler",
+        "tts": {
+          "text": "ruler",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "5 harfli ve Türkçesi 'cetvel' olan kelime.",
+        "solutionSteps": "<ol><li>İpucu: Düz çizgi çizmeye yarayan araç = cetvel.</li><li>İngilizcesi: <b>R-U-L-E-R</b> (5 harf).</li></ol>",
+        "explanation": "🧩 Bulmaca çözüldü! <b>R-U-L-E-R</b> tam yerine oturdu!"
+      }
+    },
+    {
+      "id": "u1-p-09",
+      "badge": "6 • Sanat ve El İşi (Craft Time)",
+      "title": "🎨 Make a Classroom Rules Poster!",
+      "funIntro": "✂️ Sınıfımız için renkli bir 'Classroom Rules' posteri hazırlıyoruz! Adımları doğru sıraya koyalım.",
+      "svgHtml": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:600px;border-radius:14px;background:#ecfdf5;border:2px solid #6ee7b7;\">\n  <text x=\"300\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#065f46\">Classroom Rules Mini-Poster Craft</text>\n  <g font-family=\"sans-serif\" text-anchor=\"middle\" font-size=\"12\" fill=\"#064e3b\">\n    <rect x=\"25\" y=\"50\" width=\"120\" height=\"100\" rx=\"12\" fill=\"#fff\" stroke=\"#10b981\" stroke-width=\"2\"/>\n    <text x=\"85\" y=\"82\" font-size=\"24\">📄</text><text x=\"85\" y=\"112\" font-weight=\"bold\">Step 1</text><text x=\"85\" y=\"132\">Take paper</text>\n    <text x=\"163\" y=\"104\" font-size=\"20\" fill=\"#10b981\">➔</text>\n    <rect x=\"180\" y=\"50\" width=\"120\" height=\"100\" rx=\"12\" fill=\"#fff\" stroke=\"#10b981\" stroke-width=\"2\"/>\n    <text x=\"240\" y=\"82\" font-size=\"24\">✏️</text><text x=\"240\" y=\"112\" font-weight=\"bold\">Step 2</text><text x=\"240\" y=\"132\">Draw icons</text>\n    <text x=\"318\" y=\"104\" font-size=\"20\" fill=\"#10b981\">➔</text>\n    <rect x=\"335\" y=\"50\" width=\"120\" height=\"100\" rx=\"12\" fill=\"#fff\" stroke=\"#10b981\" stroke-width=\"2\"/>\n    <text x=\"395\" y=\"82\" font-size=\"24\">🖍️</text><text x=\"395\" y=\"112\" font-weight=\"bold\">Step 3</text><text x=\"395\" y=\"132\">Color &amp; write</text>\n    <text x=\"473\" y=\"104\" font-size=\"20\" fill=\"#10b981\">➔</text>\n    <rect x=\"490\" y=\"50\" width=\"90\" height=\"100\" rx=\"12\" fill=\"#d1fae5\" stroke=\"#059669\" stroke-width=\"2\"/>\n    <text x=\"535\" y=\"82\" font-size=\"24\">📌</text><text x=\"535\" y=\"112\" font-weight=\"bold\">Step 4</text><text x=\"535\" y=\"132\">Hang up!</text>\n  </g>\n</svg>",
+      "activity": {
+        "type": "wordOrder",
+        "title": "El İşi Adımlarını Sırala",
+        "prompt": "Poster yapım adımlarını baştan sona doğru sıraya diz:",
+        "words": [
+          "Take paper",
+          "Draw icons",
+          "Color and write",
+          "Hang up the poster"
+        ],
+        "hint": "Yukarıdaki görsel şemada Step 1 → Step 4 sırasına bak!",
+        "solutionSteps": "<ol><li><b>Take paper</b> (Kağıdı al)</li><li><b>Draw icons</b> (Simgeleri çiz)</li><li><b>Color and write</b> (Boya ve yaz)</li><li><b>Hang up the poster</b> (Posteri as)</li></ol>",
+        "explanation": "🎨 Harika bir sınıf posteri oldu! Eline sağlık!",
+        "answer": "Take paper Draw icons Color and write Hang up the poster"
+      }
+    },
+    {
+      "id": "u1-p-10",
+      "badge": "7 • Şarkı ve Ritim (Song Time)",
+      "title": "🎵 Chant: Be Polite in Class!",
+      "funIntro": "🎵 Ritim tutmaya hazır mısın? Özgün sınıf şarkımızı dinle ve eksik kelimeyi yakala!",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Şarkıdaki Boşluğu Doldur",
+        "prompt": "🎵 Open the book, look at the board! / May I come in? Say the magic word! / Give me the ruler, ___! / Share with a smile, it's easy as cheese!",
+        "wordBank": [
+          "please",
+          "door",
+          "fifty",
+          "quiet"
+        ],
+        "answer": "please",
+        "tts": {
+          "text": "Open the book, look at the board! May I come in? Say the magic word! Give me the ruler, please! Share with a smile, it is easy as cheese!",
+          "lang": "en-US",
+          "label": "Şarkıyı Dinle"
+        },
+        "hint": "'cheese' kelimesiyle uyaklı olan kibar sihirli kelime hangisi?",
+        "solutionSteps": "<ol><li><b>please</b> ve <b>cheese</b> kafiyelidir.</li><li>Ayrıca <b>Give me the ruler, please!</b> doğru kibar kalıptır.</li></ol>",
+        "explanation": "🎶 Harika ritim! <b>please</b> ile şarkı tamamlandı!"
+      }
+    },
+    {
+      "id": "u1-p-11",
+      "badge": "8 • Pekiştirme Testi (Practice Time)",
+      "title": "Find the WRONG Response! (Yanlış Cevabı Bul)",
+      "funIntro": "🕵️ Dedektif şapkanı tak! Aşağıdaki cevaplardan biri bu soruya HİÇ uymuyor. Hangisi?",
+      "activity": {
+        "type": "mcq",
+        "title": "Yanlış Tepkiyi Yakala",
+        "prompt": "Kerem: May I open the window?\nAşağıdaki cevaplardan hangisi YANLIŞ (uygunsuz) bir cevaptır?",
+        "options": [
+          "Here you are.",
+          "Yes, you may.",
+          "Sure, of course.",
+          "Sorry, not right now."
+        ],
+        "answerIndex": 0,
+        "speakOptions": true,
+        "hint": "Birine pencereyi açma izni verirken 'Buyur, al' (Here you are) denmez!",
+        "solutionSteps": "<ol><li><b>Yes, you may</b>, <b>Sure, of course</b> ve <b>Sorry, not right now</b> izin sorusuna uygun cevaplardır.</li><li><b>Here you are</b> yalnızca bir eşya uzatırken kullanılır.</li></ol>",
+        "explanation": "🕵️ Keskin göz! <b>Here you are</b> eşya verirken kullanılır, pencere izninde değil!"
+      }
+    },
+    {
+      "id": "u1-p-12",
+      "badge": "8 • Pekiştirme Testi (Doğru / Yanlış)",
+      "title": "Smart Classroom Check",
+      "funIntro": "💡 Teneffüs zili çaldı! Sınıfımızı düzenli ve tasarruflu bırakıyor muyuz?",
+      "image": "assets/img/g4_ing_u1_energy_saving.webp",
+      "activity": {
+        "type": "tf",
+        "title": "Doğru mu, Yanlış mı?",
+        "prompt": "Sınıftan çıkarken enerji tasarrufu için 'Turn on the lights!' (Işıkları aç!) demek doğrudur.",
+        "answer": false,
+        "hint": "<b>Turn on</b> = açmak, <b>Turn off</b> = kapatmak.",
+        "solutionSteps": "<ol><li>Sınıftan çıkarken ışıkları kapatmalıyız.</li><li>Doğru ifade <b>Turn off the lights!</b> olmalıdır.</li></ol>",
+        "explanation": "Doğru tespit! Tasarruf için <b>Turn off the lights!</b> deriz."
+      }
+    },
+    {
+      "id": "u1-p-13",
+      "badge": "9 • Performans Görevi ve Öz Değerlendirme",
+      "title": "⭐ Assignment & Self-Check",
+      "funIntro": "🌟 Evde kendi 'My Picture Dictionary' (Resimli Sözlük) sayfanı hazırla ve kendini 1–5 yıldızla değerlendir!",
+      "bodyHtml": "<p><strong>Mikro Görev:</strong> Defterine 5 sınıf eşyası çiz (<i>ruler, eraser, dictionary, sharpener, notebook</i>) ve yanlarına İngilizcelerini yaz.</p><p><strong>Öz Değerlendirme:</strong> Bu ünitenin sonunda İngilizce sınıf komutlarını anlayabiliyor, kibarca izin isteyebiliyor ve 1–50 arası sayabiliyorum! Kendine 1 ile 5 arasında kaç yıldız veriyorsun?</p>",
+      "activity": {
+        "type": "mcq",
+        "title": "Öz Değerlendirme Yıldızın",
+        "prompt": "Unit 1 kazanımlarında kendini nasıl hissediyorsun?",
+        "options": [
+          "⭐⭐⭐⭐⭐ (5/5) Hepsini rahatça yapabiliyorum!",
+          "⭐⭐⭐⭐ (4/5) Çoğunu yapabiliyorum, az tekrar yeterli.",
+          "⭐⭐⭐ (3/5) Temelleri öğrendim, pratikle gelişeceğim.",
+          "⭐⭐ (2/5) Bir kez daha dersi gözden geçirmek istiyorum."
+        ],
+        "answerIndex": 0,
+        "hint": "Kendi seviyeni dürüstçe seç; en yüksek özgüven hedefimiz 5 yıldız!",
+        "solutionSteps": "<p>Her yıldız bir gelişim adımıdır! Eksik hissettiğin kelimeler için sonraki Flashcard slaytında sesli tekrar yapabilirsin.</p>",
+        "explanation": "🌟 Harika! Kendi öğrenmeni takip etmek gerçek bir başarı sırrıdır!"
+      }
+    },
+    {
+      "id": "u1-p-14",
+      "badge": "10 • Kelime Kartları (Flashcards)",
+      "title": "🔊 Final Flashcard Review",
+      "funIntro": "🃏 Sınava geçmeden önce ünitenin altın kalıplarını sesli kartlarla son kez tekrar edelim!",
+      "activity": {
+        "type": "matchPairs",
+        "title": "Altın Kalıpları Eşleştir",
+        "prompt": "Kalıpları dinle ve Türkçe karşılıklarıyla eşleştir:",
+        "pairs": [
+          {
+            "id": "f1",
+            "left": "May I come in?",
+            "right": "İçeri girebilir miyim?",
+            "tts": "May I come in?"
+          },
+          {
+            "id": "f2",
+            "left": "Sorry, not right now.",
+            "right": "Üzgünüm, şu an değil.",
+            "tts": "Sorry, not right now."
+          },
+          {
+            "id": "f3",
+            "left": "Say that again, please.",
+            "right": "Tekrar söyler misin, lütfen?",
+            "tts": "Say that again, please."
+          },
+          {
+            "id": "f4",
+            "left": "Turn off the lights.",
+            "right": "Işıkları kapat.",
+            "tts": "Turn off the lights."
+          }
+        ],
+        "hint": "Ses düğmelerine tıklayarak telaffuzları zihninde pekiştir.",
+        "solutionSteps": "<p>Tüm kalıpları sesli tekrar ederek hem dinleme hem konuşma becerini güçlendirdin!</p>",
+        "explanation": "🏆 Unit 1 alıştırmalarının tamamını bitirdin! Şimdi 100 puanlık sınava hazırsın!"
+      }
+    },
+    {
+      "id": "u1-p-ex01",
+      "badge": "Ek Alıştırma • Sınıf Komutları",
+      "title": "Listen & Follow the Rule!",
+      "funIntro": "🔔 Öğretmenimiz sınıfta yeni bir komut verdi. Doğru ifadeyi seç!",
+      "activity": {
+        "type": "mcq",
+        "title": "Komutu Seç",
+        "prompt": "The classroom is very noisy. What does the teacher say?",
+        "options": [
+          "Be quiet, please!",
+          "Open the window, please!",
+          "Give me the glue!",
+          "Clean the board!"
+        ],
+        "answerIndex": 0,
+        "tts": {
+          "text": "Be quiet, please!",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "Sınıf çok gürültülü olduğunda sessiz olmamız istenir.",
+        "solutionSteps": "<ol><li><b>Be quiet</b> = Sessiz ol!</li></ol>",
+        "explanation": "Harika! <b>Be quiet, please!</b> doğru komuttur."
+      }
+    },
+    {
+      "id": "u1-p-ex02",
+      "badge": "Ek Alıştırma • Kibar İzin",
+      "title": "May I Come In?",
+      "funIntro": "🚪 Kapıyı çaldın ve sınıfa girmek istiyorsun. En kibar cümleyi tamamla!",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Boşluğu Doldur",
+        "prompt": "___ I come in, teacher?",
+        "wordBank": [
+          "May",
+          "Is",
+          "Are",
+          "Has"
+        ],
+        "answer": "May",
+        "tts": {
+          "text": "May I come in, teacher?",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "Kibar izin isteme soruları 'May I ...?' ile başlar.",
+        "solutionSteps": "<ol><li>İzin isterken <b>May I ...?</b> kalıbı kullanılır.</li></ol>",
+        "explanation": "Doğru! <b>May I come in?</b>"
+      }
+    },
+    {
+      "id": "u1-p-ex03",
+      "badge": "Ek Alıştırma • Eşleştirme",
+      "title": "Match Classroom Actions",
+      "funIntro": "🧩 Sınıf içi eylemleri Türkçe karşılıklarıyla eşleştir!",
+      "activity": {
+        "type": "matchPairs",
+        "title": "Eylemleri Eşleştir",
+        "prompt": "İngilizce komutları anlamlarıyla eşleştir:",
+        "pairs": [
+          {
+            "id": "m1",
+            "left": "Stand up",
+            "right": "Ayağa kalk",
+            "tts": "Stand up"
+          },
+          {
+            "id": "m2",
+            "left": "Sit down",
+            "right": "Otur",
+            "tts": "Sit down"
+          },
+          {
+            "id": "m3",
+            "left": "Turn on the light",
+            "right": "Işığı aç",
+            "tts": "Turn on the light"
+          },
+          {
+            "id": "m4",
+            "left": "Clean the board",
+            "right": "Tahtayı sil",
+            "tts": "Clean the board"
+          }
+        ],
+        "hint": "Ses düğmesine basarak komutları dinleyebilirsin.",
+        "solutionSteps": "<ul><li><b>Stand up</b>: Ayağa kalk</li><li><b>Sit down</b>: Otur</li><li><b>Turn on the light</b>: Işığı aç</li><li><b>Clean the board</b>: Tahtayı sil</li></ul>",
+        "explanation": "Süper! Tüm sınıf komutlarını doğru eşleştirdin."
+      }
+    },
+    {
+      "id": "u1-p-ex04",
+      "badge": "Ek Alıştırma • Sayılar 1–50",
+      "title": "Count the Colored Pencils!",
+      "funIntro": "🔢 Kutudaki boya kalemlerini İngilizce sayılarla topla!",
+      "activity": {
+        "type": "numeric",
+        "title": "Sayıyı Yaz",
+        "prompt": "Listen and calculate: 'twenty-four plus thirteen' = ?",
+        "answer": 37,
+        "unit": "",
+        "tts": {
+          "text": "Twenty-four plus thirteen.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "twenty-four = 24, thirteen = 13.",
+        "solutionSteps": "<ol><li>24 + 13 = <b>37</b> (thirty-seven).</li></ol>",
+        "explanation": "Doğru! 24 + 13 = 37."
+      }
+    },
+    {
+      "id": "u1-p-ex05",
+      "badge": "Ek Alıştırma • Kibar Cevap",
+      "title": "Give a Polite Reply",
+      "funIntro": "🤝 Arkadaşın 'Give me the pencil, please.' dedi. Nasıl cevap verirsin?",
+      "activity": {
+        "type": "mcq",
+        "title": "Doğru Cevap",
+        "prompt": "A: Give me the eraser, please. / B: ___",
+        "options": [
+          "Here you are.",
+          "Thank you.",
+          "Sorry, not right now.",
+          "Come in."
+        ],
+        "answerIndex": 0,
+        "tts": {
+          "text": "Give me the eraser, please. Here you are.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "Bir eşyayı uzatırken 'Buyurun' anlamına gelen kalıp kullanılır.",
+        "solutionSteps": "<ol><li><b>Here you are.</b> = Buyurun / İşte burada.</li></ol>",
+        "explanation": "Harika! <b>Here you are.</b>"
+      }
+    },
+    {
+      "id": "u1-p-ex06",
+      "badge": "Ek Alıştırma • Doğru / Yanlış",
+      "title": "Check the Number Spelling",
+      "funIntro": "✅ Sayının İngilizce yazılışını dikkatle kontrol et!",
+      "activity": {
+        "type": "tf",
+        "title": "Doğru mu, Yanlış mı?",
+        "prompt": "'Forty-eight' means 48.",
+        "answer": true,
+        "tts": {
+          "text": "Forty-eight.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "forty = 40, eight = 8.",
+        "solutionSteps": "<ol><li>40 + 8 = 48 → Doğru!</li></ol>",
+        "explanation": "Evet! <b>Forty-eight</b> = 48."
+      }
+    },
+    {
+      "id": "u1-p-ex07",
+      "badge": "Ek Alıştırma • Sınıflandırma",
+      "title": "Objects vs. Commands",
+      "funIntro": "🗂️ Sınıf eşyalarını ve komutları doğru kutulara ayır!",
+      "activity": {
+        "type": "sortBuckets",
+        "title": "Sınıflandır",
+        "prompt": "Kelimeleri doğru kategoriye yerleştir:",
+        "buckets": [
+          {
+            "id": "obj",
+            "label": "Classroom Objects (Eşyalar)"
+          },
+          {
+            "id": "cmd",
+            "label": "Classroom Commands (Komutlar)"
+          }
+        ],
+        "items": [
+          {
+            "id": "s1",
+            "label": "glue",
+            "bucketId": "obj",
+            "bucket": "obj"
+          },
+          {
+            "id": "s2",
+            "label": "Open the door",
+            "bucketId": "cmd",
+            "bucket": "cmd"
+          },
+          {
+            "id": "s3",
+            "label": "crayon",
+            "bucketId": "obj",
+            "bucket": "obj"
+          },
+          {
+            "id": "s4",
+            "label": "Look at the board",
+            "bucketId": "cmd",
+            "bucket": "cmd"
+          }
+        ],
+        "hint": "Eşya isimleri ile fiille başlayan komutları ayır.",
+        "solutionSteps": "<ol><li><b>glue, crayon</b> eşyadır.</li><li><b>Open the door, Look at the board</b> komuttur.</li></ol>",
+        "explanation": "Mükemmel sınıflandırma!"
+      }
+    },
+    {
+      "id": "u1-p-ex08",
+      "badge": "Ek Alıştırma • Boşluk Doldurma",
+      "title": "Polite Refusal",
+      "funIntro": "🙏 Kalemini şu an kullanıyorsun, kibarca reddetmelisin.",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Diyaloğu Tamamla",
+        "prompt": "A: May I take your ruler? / B: ___, not right now.",
+        "wordBank": [
+          "Sorry",
+          "Sure",
+          "Here",
+          "Please"
+        ],
+        "answer": "Sorry",
+        "tts": {
+          "text": "Sorry, not right now.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "Kibarca 'Üzgünüm, şu an olmaz' diyoruz.",
+        "solutionSteps": "<ol><li><b>Sorry, not right now.</b> = Üzgünüm, şu an olmaz.</li></ol>",
+        "explanation": "Harika! <b>Sorry</b>."
+      }
+    },
+    {
+      "id": "u1-p-ex09",
+      "badge": "Ek Alıştırma • Sayılar",
+      "title": "Find the Missing Number",
+      "funIntro": "🎯 Onar onar sayarken kayıp sayıyı yakala!",
+      "activity": {
+        "type": "mcq",
+        "title": "Kayıp Sayı",
+        "prompt": "Ten, twenty, ___, forty, fifty.",
+        "options": [
+          "thirteen",
+          "thirty",
+          "three",
+          "thirty-five"
+        ],
+        "answerIndex": 1,
+        "tts": {
+          "text": "Ten, twenty, thirty, forty, fifty.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "20 ile 40 arasındaki onluk 30'dur.",
+        "solutionSteps": "<ol><li>30 = <b>thirty</b> (13 = thirteen ile karıştırma!).</li></ol>",
+        "explanation": "Doğru! <b>thirty</b>."
+      }
+    },
+    {
+      "id": "u1-p-ex10",
+      "badge": "Ek Alıştırma • Okuma",
+      "title": "Short Classroom Dialogue",
+      "funIntro": "📖 Kısa diyaloğu oku ve kimin teşekkür ettiğini anla.",
+      "activity": {
+        "type": "mcq",
+        "title": "Diyalog Sorusu",
+        "prompt": "Selin: Can I borrow your scissors? / Can: Sure, here you are. / Selin: ___",
+        "options": [
+          "You're welcome.",
+          "Thank you!",
+          "Leave your books.",
+          "Be quiet."
+        ],
+        "answerIndex": 1,
+        "tts": {
+          "text": "Can I borrow your scissors? Sure, here you are. Thank you!",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "Bir şey aldıktan sonra teşekkür ederiz.",
+        "solutionSteps": "<ol><li><b>Thank you!</b> = Teşekkür ederim!</li></ol>",
+        "explanation": "Süper! <b>Thank you!</b>"
+      }
+    },
+    {
+      "id": "u1-p-ex11",
+      "badge": "Ek Alıştırma • Eşleştirme",
+      "title": "Numbers 11–50 Match",
+      "funIntro": "🔢 İngilizce sayıları rakamlarıyla eşleştir!",
+      "activity": {
+        "type": "matchPairs",
+        "title": "Sayıları Eşleştir",
+        "prompt": "Sayıların yazılışlarını rakamlarla eşleştir:",
+        "pairs": [
+          {
+            "id": "m1",
+            "left": "nineteen",
+            "right": "19",
+            "tts": "nineteen"
+          },
+          {
+            "id": "m2",
+            "left": "thirty-two",
+            "right": "32",
+            "tts": "thirty-two"
+          },
+          {
+            "id": "m3",
+            "left": "forty-five",
+            "right": "45",
+            "tts": "forty-five"
+          },
+          {
+            "id": "m4",
+            "left": "fifty",
+            "right": "50",
+            "tts": "fifty"
+          }
+        ],
+        "hint": "Sonu '-teen' olanlar 13–19, '-ty' olanlar 20–90 arasıdır.",
+        "solutionSteps": "<ul><li>nineteen = 19</li><li>thirty-two = 32</li><li>forty-five = 45</li><li>fifty = 50</li></ul>",
+        "explanation": "Harika! Tüm sayılar doğru eşleşti."
+      }
+    },
+    {
+      "id": "u1-p-ex12",
+      "badge": "Ek Alıştırma • Komut Tamamlama",
+      "title": "Turn Off the Lights!",
+      "funIntro": "💡 Sınıftan çıkarken enerji tasarrufu yapalım!",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Boşluğu Doldur",
+        "prompt": "Please turn ___ the lights when you leave.",
+        "wordBank": [
+          "off",
+          "in",
+          "up",
+          "at"
+        ],
+        "answer": "off",
+        "tts": {
+          "text": "Please turn off the lights when you leave.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "Kapatmak = turn off.",
+        "solutionSteps": "<ol><li><b>turn off</b> = kapatmak.</li></ol>",
+        "explanation": "Doğru! <b>turn off</b>."
+      }
+    },
+    {
+      "id": "u1-p-ex13",
+      "badge": "Ek Alıştırma • Doğru / Yanlış",
+      "title": "Polite Permission Check",
+      "funIntro": "🔍 'Say that again, please.' ne anlama gelir?",
+      "activity": {
+        "type": "tf",
+        "title": "Anlam Kontrolü",
+        "prompt": "'Say that again, please.' means 'Lütfen bunu tekrar söyle.'",
+        "answer": true,
+        "tts": {
+          "text": "Say that again, please.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "again = tekrar.",
+        "solutionSteps": "<ol><li><b>Say that again, please</b> = Lütfen tekrar söyle.</li></ol>",
+        "explanation": "Doğru!"
+      }
+    },
+    {
+      "id": "u1-p-ex14",
+      "badge": "Ek Alıştırma • Sayı Hesabı",
+      "title": "Classroom Desks",
+      "funIntro": "🪑 Sınıftaki sıraları İngilizce dinleyerek hesapla!",
+      "activity": {
+        "type": "numeric",
+        "title": "Sayıyı Bul",
+        "prompt": "There are 'fifteen' desks on the left and 'sixteen' desks on the right. How many desks in total?",
+        "answer": 31,
+        "unit": "",
+        "tts": {
+          "text": "Fifteen plus sixteen.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "fifteen = 15, sixteen = 16.",
+        "solutionSteps": "<ol><li>15 + 16 = <b>31</b> (thirty-one).</li></ol>",
+        "explanation": "Doğru! 31 sıra."
+      }
+    },
+    {
+      "id": "u1-p-ex15",
+      "badge": "Ek Alıştırma • Hızlı Tekrar",
+      "title": "Which One Is Different?",
+      "funIntro": "🕵️ Dört kelimeden biri sınıf eşyası değil! Onu bul.",
+      "activity": {
+        "type": "mcq",
+        "title": "Farklı Olanı Bul",
+        "prompt": "Which word is NOT a classroom object?",
+        "options": [
+          "pencil",
+          "notebook",
+          "eraser",
+          "listen"
+        ],
+        "answerIndex": 3,
+        "tts": {
+          "text": "pencil, notebook, eraser, listen.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "Üçü eşya, biri eylemdir.",
+        "solutionSteps": "<ol><li><b>listen</b> (dinlemek) bir fiildir.</li></ol>",
+        "explanation": "Harika! <b>listen</b> farklıdır."
+      }
+    }
+  ]
+}

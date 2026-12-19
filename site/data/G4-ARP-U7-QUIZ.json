@@ -1,0 +1,206 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Arapça",
+    "subjectId": "ARP",
+    "unit": 7,
+    "lang": "ar",
+    "coverImage": "assets/img/g4_arp_u7_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-ARP-U7-QUIZ",
+    "title": "7. Ünite: وَسائِلُ النَّقْلِ (Ulaşım Araçları) — Değerlendirme Sınavı",
+    "subtitle": "Harfler: ل، م، ن • Ulaşım Araçları ve Meslekler • Trafik Güvenliği ve Nezaket",
+    "maxAttempts": 4
+  },
+  "sections": [
+    {
+      "title": "Bölüm 1: Harfler (ل، م، ن) ve Kelime Birleştirme",
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "points": 7,
+          "svgHtml": "<svg viewBox=\"0 0 640 192\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:12px;background:#f0f9ff;\">\n  <text x=\"320\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#0369a1\">حُروفُ الوَحْدَةِ السّابِعَة — 7. Ünite Harfleri (ل، م، ن)</text>\n  <g font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#fff\">\n    <rect x=\"20\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#0284c7\"/><text x=\"75\" y=\"54\">آخر الكلمة (Sonda)</text>\n    <rect x=\"140\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#0d9488\"/><text x=\"195\" y=\"54\">وسط الكلمة (Ortada)</text>\n    <rect x=\"260\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#2563eb\"/><text x=\"315\" y=\"54\">أول الكلمة (Başta)</text>\n    <rect x=\"380\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#7c3aed\"/><text x=\"435\" y=\"54\">منفصل (Tek)</text>\n    <rect x=\"500\" y=\"36\" width=\"120\" height=\"28\" rx=\"6\" fill=\"#0f172a\"/><text x=\"560\" y=\"54\">اسم الحرف</text>\n  </g>\n  <rect x=\"20\" y=\"70\" width=\"600\" height=\"34\" rx=\"6\" fill=\"#ffffff\" stroke=\"#bae6fd\"/>\n  <g font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">\n    <text x=\"75\" y=\"93\">ـل</text>\n    <text x=\"195\" y=\"93\">ـلـ</text>\n    <text x=\"315\" y=\"93\">لـ</text>\n    <text x=\"435\" y=\"93\">ل</text>\n    <text x=\"560\" y=\"92\" font-size=\"14\" fill=\"#0369a1\">لام (Lam)</text>\n  </g>\n  <rect x=\"20\" y=\"110\" width=\"600\" height=\"34\" rx=\"6\" fill=\"#e0f2fe\" stroke=\"#bae6fd\"/>\n  <g font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">\n    <text x=\"75\" y=\"133\">ـم</text>\n    <text x=\"195\" y=\"133\">ـمـ</text>\n    <text x=\"315\" y=\"133\">مـ</text>\n    <text x=\"435\" y=\"133\">م</text>\n    <text x=\"560\" y=\"132\" font-size=\"14\" fill=\"#0369a1\">ميم (Mim)</text>\n  </g>\n  <rect x=\"20\" y=\"150\" width=\"600\" height=\"34\" rx=\"6\" fill=\"#ffffff\" stroke=\"#bae6fd\"/>\n  <g font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">\n    <text x=\"75\" y=\"173\">ـن</text>\n    <text x=\"195\" y=\"173\">ـنـ</text>\n    <text x=\"315\" y=\"173\">نـ</text>\n    <text x=\"435\" y=\"173\">ن</text>\n    <text x=\"560\" y=\"172\" font-size=\"14\" fill=\"#0369a1\">نون (Nun)</text>\n  </g>\n</svg>",
+          "prompt": "ل، م، ن harflerinden hangisinin üstünde 1 nokta bulunur?",
+          "options": [
+            "م (Mim)",
+            "Hepsi noktasızdır",
+            "ن (Nun)",
+            "ل (Lam)"
+          ],
+          "answerIndex": 2,
+          "explanation": "ن (Nun) harfinin üstünde tek nokta vardır."
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "ن + ز + ل harfleri birleştirildiğinde hangi kelime oluşur?",
+          "options": [
+            "ن ز ل",
+            "لَزَنَ",
+            "مَزَلَ",
+            "نَزَلَ"
+          ],
+          "answerIndex": 3,
+          "explanation": "نـ + ـز + ل = نَزَلَ (ز sonrasına birleşmediği için ل ayrı yazılır)."
+        },
+        {
+          "id": "q3",
+          "type": "tf",
+          "points": 7,
+          "prompt": "'ثَعْلَب' (tilki) kelimesinin ortasında ل (Lam) harfi vardır.",
+          "answer": true,
+          "explanation": "Doğru! ثَعْلَب kelimesinde ortada ـلـ harfi bulunur."
+        },
+        {
+          "id": "q4",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "'لَحْم' (et) kelimesinde bu üniteden hangi iki harf bulunur?",
+          "options": [
+            "ل ve م",
+            "ل ve ن",
+            "م ve ن",
+            "Sadece ن"
+          ],
+          "answerIndex": 0,
+          "explanation": "لَحْم başında ل, sonunda م taşır."
+        },
+        {
+          "id": "q5",
+          "type": "fillBlank",
+          "points": 7,
+          "prompt": "'خَتَـ___' (bitirdi) kelimesinin sonundaki eksik harfi seçip tamamla:",
+          "wordBank": [
+            "مَ",
+            "لَ",
+            "نَ",
+            "قَ"
+          ],
+          "answer": "مَ",
+          "explanation": "خَتَمَ kelimesi م harfiyle biter."
+        },
+        {
+          "id": "q6",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "'نَخْل' (hurma ağacı) kelimesinin ilk harfi nedir?",
+          "options": [
+            "بَ",
+            "نَ",
+            "مَ",
+            "لَ"
+          ],
+          "answerIndex": 1,
+          "explanation": "نَخْل fethalı Nun (نَ) ile başlar."
+        },
+        {
+          "id": "q7",
+          "type": "mcq",
+          "points": 8,
+          "prompt": "ل + ح + م harflerinin doğru birleşmiş hâli hangisidir?",
+          "options": [
+            "حلم",
+            "ل ح م",
+            "لَحْم",
+            "محل"
+          ],
+          "answerIndex": 2,
+          "explanation": "لـ + ـحـ + ـم = لَحْم."
+        }
+      ]
+    },
+    {
+      "title": "Bölüm 2: Ulaşım Araçları, Meslekler ve Görgü",
+      "questions": [
+        {
+          "id": "q8",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "'حافِلَة' kelimesinin Türkçe anlamı nedir?",
+          "options": [
+            "Uçak",
+            "Gemi",
+            "Bisiklet",
+            "Otobüs"
+          ],
+          "answerIndex": 3,
+          "explanation": "حافِلَة = otobüs."
+        },
+        {
+          "id": "q9",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "'عَمّي قُبْطانٌ وَهُوَ يَقودُ الباخِرَة' cümlesinin anlamı nedir?",
+          "options": [
+            "Amcam kaptandır ve gemiyi kullanır.",
+            "Babam pilottur ve uçağı kullanır.",
+            "Dayım otobüs şoförüdür.",
+            "Kardeşim bisiklet sürer."
+          ],
+          "answerIndex": 0,
+          "explanation": "عَمّي = amcam, قُبْطان = kaptan, الباخِرَة = gemi."
+        },
+        {
+          "id": "q10",
+          "type": "tf",
+          "points": 7,
+          "prompt": "'هذا طائِرَة' cümlesi dil bilgisi açısından doğrudur.",
+          "answer": false,
+          "explanation": "Yanlış! طائِرَة dişil (ة) olduğu için 'هذِهِ طائِرَة' olmalıdır."
+        },
+        {
+          "id": "q11",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Arabaya bindiğimizde güvenliğimiz için bağladığımız 'حِزامُ الأَمان' nedir?",
+          "options": [
+            "Trafik ışığı",
+            "Emniyet kemeri",
+            "Bisiklet zili",
+            "Uçak kanadı"
+          ],
+          "answerIndex": 1,
+          "explanation": "حِزامُ الأَمان = emniyet kemeri."
+        },
+        {
+          "id": "q12",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "'أَبي طَيّار' cümlesinde babanın mesleği nedir?",
+          "options": [
+            "Kaptan",
+            "Doktor",
+            "Pilot",
+            "Öğretmen"
+          ],
+          "answerIndex": 2,
+          "explanation": "طَيّار = pilot."
+        },
+        {
+          "id": "q13",
+          "type": "tf",
+          "points": 7,
+          "prompt": "'أَحْتَرِمُ الكِبارَ وَأَعْطِفُ عَلى الصِّغار' ifadesi büyüklere saygı ve küçüklere şefkat anlamı taşır.",
+          "answer": true,
+          "explanation": "Doğru!"
+        },
+        {
+          "id": "q14",
+          "type": "mcq",
+          "points": 8,
+          "prompt": "Aşağıdaki ulaşım araçlarından hangisi deniz ulaşım aracıdır?",
+          "options": [
+            "سَيّارَة",
+            "دَرّاجَة",
+            "قِطار",
+            "باخِرَة"
+          ],
+          "answerIndex": 3,
+          "explanation": "باخِرَة (gemi/vapur) deniz aracıdır."
+        }
+      ]
+    }
+  ]
+}

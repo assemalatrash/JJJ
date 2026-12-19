@@ -1,0 +1,722 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Türkçe",
+    "subjectId": "TUR",
+    "unit": 4,
+    "lang": "tr",
+    "coverImage": "assets/img/g4_tur_u4_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-TUR-U4-PRACTICE",
+    "title": "4. Tema: Millî Kültürümüz — Kapsamlı Alıştırmalar",
+    "subtitle": "Kısaltmaların Yazımı • Türkçe Karşılıklar • Sayıların Yazımı • Mektup ve Zarf • 'de' ve 'ki' Yazımı • Pekiştirmeler"
+  },
+  "slides": [
+    {
+      "title": "Alıştırma 1: Noktalı mı, Noktasız mı?",
+      "funIntro": "Büyük harfli kısaltmalarda sadece 2 istisna noktalıdır!",
+      "hint": "T.C. ve T. dışında büyük harfli kısaltmalara nokta konmaz.",
+      "solutionSteps": "<ol><li>'TBMM' noktasız yazılır; 'T.C.' noktalıdır.</li></ol>",
+      "explanation": "Büyük harfli kısaltmalarda sadece T.C. ve T. noktalı yazılır.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Aşağıdaki kısaltmalardan hangisinin yazımı DOĞRUDUR?",
+        "options": [
+          "T.C.",
+          "T.H.Y.",
+          "T.B.M.M.",
+          "T.D.K."
+        ],
+        "answerIndex": 0
+      },
+      "image": "assets/img/g4_tur_u4_cover.webp"
+    },
+    {
+      "title": "Alıştırma 2: Büyük Harfli Kısaltmaya Ek",
+      "funIntro": "Dikkat! Türkçede 'ka' sesi yok, 'ke' sesi var!",
+      "hint": "TDK → Te-De-Ke diye okunur.",
+      "solutionSteps": "<ol><li>Son harf 'ke' olduğu için 'TDK'nin' ve 'TDK'ye' doğrudur.</li></ol>",
+      "explanation": "Büyük harfli kısaltmalara ek, son harfin okunuşuna göre getirilir.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Aşağıdakilerin hangisinde kısaltmaya gelen ek DOĞRU yazılmıştır?",
+        "options": [
+          "TDK'nın",
+          "TDK'nin",
+          "TDK'ya",
+          "TDK'dan"
+        ],
+        "answerIndex": 1
+      },
+      "svgHtml": "<svg viewBox=\"0 0 680 155\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:680px;height:auto;border-radius:14px;background:#fdf2f8;border:1px solid #f1f5f9;\"><text x=\"340.0\" y=\"29\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1e293b\">Kısaltma Okunuşları</text><rect x=\"20\" y=\"48\" width=\"149\" height=\"86\" rx=\"12\" fill=\"#ffffff\" stroke=\"#ec4899\" stroke-width=\"2\"/><text x=\"94.5\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#ec4899\">TDK</text><text x=\"94.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Te-De-Ke → TDK'ye</text><rect x=\"183\" y=\"48\" width=\"149\" height=\"86\" rx=\"12\" fill=\"#ffffff\" stroke=\"#ec4899\" stroke-width=\"2\"/><text x=\"257.5\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#ec4899\">THY</text><text x=\"257.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Te-He-Ye → THY'den</text><rect x=\"346\" y=\"48\" width=\"149\" height=\"86\" rx=\"12\" fill=\"#ffffff\" stroke=\"#ec4899\" stroke-width=\"2\"/><text x=\"420.5\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#ec4899\">kg</text><text x=\"420.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">kilogram → kg'dan</text><rect x=\"509\" y=\"48\" width=\"149\" height=\"86\" rx=\"12\" fill=\"#ffffff\" stroke=\"#ec4899\" stroke-width=\"2\"/><text x=\"583.5\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#ec4899\">cm</text><text x=\"583.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">santimetre → cm'yi</text></svg>"
+    },
+    {
+      "title": "Alıştırma 3: Kelime Gibi Okunan Kısaltmalar",
+      "funIntro": "ASELSAN, UNESCO, BOTAŞ nasıl ek alır?",
+      "hint": "Kelime gibi okunan kısaltmalarda kelimenin okunuşuna göre ek gelir.",
+      "solutionSteps": "<ol><li>'UNESCO'ya' ve 'ASELSAN'da' kelimenin okunuşuna göre yazılır.</li></ol>",
+      "explanation": "Hece/kelime gibi okunan kısaltmalarda okunuşa uygun ek getirilir.",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Boşluğu Tamamla",
+        "prompt": "Ülkemizdeki tarihî eserler ____ tarafından koruma altına alındı.",
+        "wordBank": [
+          "UNESCO",
+          "U.N.E.S.C.O.",
+          "unesco",
+          "Unesco."
+        ],
+        "answer": "UNESCO"
+      }
+    },
+    {
+      "title": "Alıştırma 4: Küçük Harfli Ölçü Kısaltmaları",
+      "funIntro": "'kg, cm, m, km' kısaltmalarına nokta konur mu?",
+      "hint": "Uluslararası ölçü birimlerine nokta KONMAZ ve ek açılıma göre gelir.",
+      "solutionSteps": "<ol><li>'kg' → kilogram → 'kg'dan' doğrudur (nokta yok!).</li></ol>",
+      "explanation": "Ölçü kısaltmaları noktasız yazılır, ek kelimenin açılımına göre gelir.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Aşağıdaki ölçü kısaltması yazımlarından hangisi DOĞRUDUR?",
+        "options": [
+          "5 kg.'dan",
+          "5 kg'den",
+          "5 kg'dan",
+          "5 k.g.'dan"
+        ],
+        "answerIndex": 2
+      }
+    },
+    {
+      "title": "Alıştırma 5: Küçük Harfli Noktalı Kısaltmalar",
+      "funIntro": "'Mah., Sok., Cad., Dr., Prof.' nasıl ek alır?",
+      "hint": "Sonunda nokta bulunan kısaltmalara ayrıca kesme işareti KONMAZ!",
+      "solutionSteps": "<ol><li>'Dr.a' veya 'vb.leri' şeklinde nokta varken kesme işareti kullanılmaz.</li></ol>",
+      "explanation": "Noktalı kısaltmalarda noktadan sonra tekrar kesme işareti konmaz.",
+      "activity": {
+        "type": "tf",
+        "title": "Doğru mu, Yanlış mı?",
+        "prompt": "'Mahalle' kelimesinin kısaltması 'Mah.' şeklinde noktalı yazılır.",
+        "answer": true
+      }
+    },
+    {
+      "title": "Alıştırma 6: Kısaltma Eşleştirme",
+      "funIntro": "Kısaltmaları açılımlarıyla eşleştir!",
+      "hint": "Günlük hayatta sık gördüğümüz kısaltmalar.",
+      "solutionSteps": "<ol><li>Cad. → Cadde, Sok. → Sokak, Dr. → Doktor, vb. → ve benzeri.</li></ol>",
+      "explanation": "Kısaltmaları bilmek adres ve metin okurken hız kazandırır.",
+      "activity": {
+        "type": "matchPairs",
+        "title": "Eşleştir",
+        "prompt": "Kısaltmaları açılımlarıyla eşleştir.",
+        "pairs": [
+          {
+            "id": "p1",
+            "left": "Cad.",
+            "right": "Cadde"
+          },
+          {
+            "id": "p2",
+            "left": "Sok.",
+            "right": "Sokak"
+          },
+          {
+            "id": "p3",
+            "left": "Dr.",
+            "right": "Doktor"
+          },
+          {
+            "id": "p4",
+            "left": "vb.",
+            "right": "ve benzeri"
+          }
+        ]
+      }
+    },
+    {
+      "title": "Alıştırma 7: Türkçesini Kullanalım (1)",
+      "funIntro": "'Full' yerine ne demeliyiz?",
+      "hint": "Otobüs tıklım tıklım ____.",
+      "solutionSteps": "<ol><li>'Full' yerine 'dolu' veya 'tam' kullanırız.</li></ol>",
+      "explanation": "Türkçe karşılıkları kullanmak dil bilincimizi gösterir.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "'Otobüs bugün çok full.' cümlesindeki yabancı kelimenin Türkçe karşılığı nedir?",
+        "options": [
+          "Boş",
+          "Yeni",
+          "Hızlı",
+          "Dolu"
+        ],
+        "answerIndex": 3
+      }
+    },
+    {
+      "title": "Alıştırma 8: Türkçesini Kullanalım (2)",
+      "funIntro": "'Link' ve 'E-mail' yerine...",
+      "hint": "İnternette çok kullandığımız iki kelime!",
+      "solutionSteps": "<ol><li>link → bağlantı, e-mail → e-posta.</li></ol>",
+      "explanation": "Teknoloji terimlerinin de güzel Türkçe karşılıkları vardır.",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Boşluğu Tamamla",
+        "prompt": "Öğretmenimiz ödev ____ sınıf grubundan paylaştı.",
+        "wordBank": [
+          "bağlantısını",
+          "linkini",
+          "centerını",
+          "exitini"
+        ],
+        "answer": "bağlantısını"
+      }
+    },
+    {
+      "title": "Alıştırma 9: Türkçesini Kullanalım (3)",
+      "funIntro": "Alışveriş ve günlük yaşam sözcüklerini eşleştir!",
+      "hint": "Dört yaygın yabancı sözcüğün Türkçesini seç.",
+      "solutionSteps": "<ol><li>center → merkez, exit → çıkış, star → yıldız, kafe/cafe → kahveevi/kafeterya yerine: start → başlangıç.</li></ol>",
+      "explanation": "Dilimizi yabancı kelimelerden korumak hepimizin görevidir.",
+      "activity": {
+        "type": "matchPairs",
+        "title": "Eşleştir",
+        "prompt": "Yabancı kelimeleri Türkçe karşılıklarıyla eşleştir.",
+        "pairs": [
+          {
+            "id": "p1",
+            "left": "start",
+            "right": "başlangıç"
+          },
+          {
+            "id": "p2",
+            "left": "center",
+            "right": "merkez"
+          },
+          {
+            "id": "p3",
+            "left": "exit",
+            "right": "çıkış"
+          },
+          {
+            "id": "p4",
+            "left": "printer",
+            "right": "yazıcı"
+          }
+        ]
+      }
+    },
+    {
+      "title": "Alıştırma 10: 'Selfie' ve 'Feedback' Karşılıkları",
+      "funIntro": "TDK'nin önerdiği güzel Türkçe kelimeleri tanı!",
+      "hint": "Kendi fotoğrafını çekmek = özçekim.",
+      "solutionSteps": "<ol><li>'Selfie' kelimesinin Türkçe karşılığı 'özçekim'dir.</li></ol>",
+      "explanation": "Özçekim, dilimize çok yakışan bir Türkçe karşılıktır.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "'Selfie' sözcüğünün Türkçe karşılığı aşağıdakilerden hangisidir?",
+        "options": [
+          "Özçekim",
+          "Görüntü",
+          "Kamera",
+          "Ekran"
+        ],
+        "answerIndex": 0
+      }
+    },
+    {
+      "title": "Alıştırma 11: Yabancı mı, Türkçe mi?",
+      "funIntro": "Kelimeleri doğru kutuya ayır!",
+      "hint": "Türkçe karşılıkları 'Türkçe' kutusuna al.",
+      "solutionSteps": "<ol><li>bağlantı ve çevrim içi Türkçe; online ve link yabancıdır.</li></ol>",
+      "explanation": "Günlük konuşmada Türkçe karşılıkları tercih etmeliyiz.",
+      "activity": {
+        "type": "sortBuckets",
+        "title": "Grupla",
+        "prompt": "Kelimeleri ayır.",
+        "buckets": [
+          {
+            "id": "tr",
+            "label": "Türkçe Karşılık"
+          },
+          {
+            "id": "yab",
+            "label": "Yabancı Sözcük"
+          }
+        ],
+        "items": [
+          {
+            "id": "i1",
+            "label": "çevrim içi",
+            "bucketId": "tr",
+            "bucket": "tr"
+          },
+          {
+            "id": "i2",
+            "label": "bağlantı",
+            "bucketId": "tr",
+            "bucket": "tr"
+          },
+          {
+            "id": "i3",
+            "label": "online",
+            "bucketId": "yab",
+            "bucket": "yab"
+          },
+          {
+            "id": "i4",
+            "label": "link",
+            "bucketId": "yab",
+            "bucket": "yab"
+          }
+        ]
+      }
+    },
+    {
+      "title": "Alıştırma 12: Yazıyla Yazılan Sayılar",
+      "funIntro": "İki basamaklı sayılar yazıyla bitişik mi, ayrı mı yazılır?",
+      "hint": "Her basamak ayrı kelime olarak yazılır!",
+      "solutionSteps": "<ol><li>'Kırk beş' doğru, 'kırkbeş' yanlıştır.</li></ol>",
+      "explanation": "Metinlerde yazıyla yazılan sayılar daima ayrı yazılır.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Aşağıdaki sayı yazımlarından hangisi DOĞRUDUR?",
+        "options": [
+          "otuzsekiz",
+          "kırk beş",
+          "yüzelli",
+          "ikibin"
+        ],
+        "answerIndex": 1
+      }
+    },
+    {
+      "title": "Alıştırma 13: Sıra Sayılarının Yazımı",
+      "funIntro": "'4.' veya '4'üncü' — hangisi yanlış?",
+      "hint": "4 (dört) ünsüzle bittiği için '-üncü' gelir ('-ncü' değil!).",
+      "solutionSteps": "<ol><li>'4'üncü' doğrudur; '4'ncü' yanlıştır. Ayrıca hem nokta hem ek ('4.'üncü') birlikte kullanılmaz!</li></ol>",
+      "explanation": "Sıra sayılarında ya sadece nokta (4.) ya da doğru ek (4'üncü) kullanılır.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Aşağıdaki sıra sayısı yazımlarından hangisi DOĞRUDUR?",
+        "options": [
+          "4.'üncü",
+          "4'ncü",
+          "4'üncü",
+          "4. üncü"
+        ],
+        "answerIndex": 2
+      }
+    },
+    {
+      "title": "Alıştırma 14: Saatlerin Yazımı",
+      "funIntro": "Saat ve dakika arasına ne konur?",
+      "hint": "Dijital saatte iki nokta görsek de Türkçede TEK NOKTA (.) konur!",
+      "solutionSteps": "<ol><li>'09.30'da' doğru yazımdır.</li></ol>",
+      "explanation": "Türkçede saatler tek nokta ile yazılır ve ek okunuşa göre gelir.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Hangi cümlede saatin yazımı DOĞRUDUR?",
+        "options": [
+          "Dersimiz 08:45'te başladı.",
+          "Dersimiz 08:45'da başladı.",
+          "Dersimiz 08.45'da başladı.",
+          "Dersimiz 08.45'te başladı."
+        ],
+        "answerIndex": 3
+      }
+    },
+    {
+      "title": "Alıştırma 15: Romen Rakamları",
+      "funIntro": "Romen rakamlarını okuyalım!",
+      "hint": "I=1, V=5, X=10. Küçük sayı büyükten önceyse çıkar, sonraysa topla!",
+      "solutionSteps": "<ol><li>XIV = 10 + (5 - 1) = 14.</li></ol>",
+      "explanation": "Romen rakamları yüzyıl, kitap cildi ve hükümdar adlarında kullanılır.",
+      "activity": {
+        "type": "numeric",
+        "title": "Sayısal Yanıt",
+        "prompt": "Romen rakamıyla 'XIV' hangi doğal sayıyı gösterir?",
+        "answer": 14,
+        "unit": ""
+      }
+    },
+    {
+      "title": "Alıştırma 16: Romen Rakamı Eşleştirme",
+      "funIntro": "Dört Romen rakamını değeriyle eşleştir!",
+      "hint": "IV=4, VI=6, IX=9, XI=11.",
+      "solutionSteps": "<ol><li>Her Romen rakamını toplama/çıkarma kuralıyla kontrol et.</li></ol>",
+      "explanation": "Romen rakamlarını okumak tarih ve kültür metinlerinde işimize yarar.",
+      "activity": {
+        "type": "matchPairs",
+        "title": "Eşleştir",
+        "prompt": "Romen rakamlarını değerleriyle eşleştir.",
+        "pairs": [
+          {
+            "id": "p1",
+            "left": "IV",
+            "right": "4"
+          },
+          {
+            "id": "p2",
+            "left": "VI",
+            "right": "6"
+          },
+          {
+            "id": "p3",
+            "left": "IX",
+            "right": "9"
+          },
+          {
+            "id": "p4",
+            "left": "XII",
+            "right": "12"
+          }
+        ]
+      }
+    },
+    {
+      "title": "Alıştırma 17: Dinleme — Anadolu'dan Mektup",
+      "funIntro": "Kültürümüzü anlatan mektubu dinle ve soruyu yanıtla!",
+      "hint": "Mektup kime ve hangi şehirdeki anıdan söz ederek yazılmış?",
+      "solutionSteps": "<ol><li>Ceren, Kapadokya'da gördüğü çömlek atölyesini arkadaşı Duru'ya anlatıyor.</li></ol>",
+      "explanation": "Mektuplar sevdiklerimizle anılarımızı paylaşmanın en sıcak yoludur.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Dinlediğin mektupta Ceren arkadaşı Duru'ya en çok neyi anlatmaktadır?",
+        "options": [
+          "Kapadokya'da gezdiği çömlek atölyesini",
+          "Yeni bilgisayar oyununu",
+          "Okul kantinini",
+          "Kışlık ayakkabısını"
+        ],
+        "answerIndex": 0
+      },
+      "tts": {
+        "text": "12 Mayıs 2026. Sevgili Arkadaşım Duru, sana Kapadokya'dan kucak dolusu sevgiler gönderiyorum! Dün ailemle birlikte eski bir çömlek atölyesini gezdik. Ustanın kırmızı kilden dakikalar içinde bir testi yapmasını hayranlıkla izledim. Dönünce sana çektiğim fotoğrafları göstereceğim. Görüşmek üzere, arkadaşın Ceren.",
+        "lang": "tr-TR",
+        "label": "Mektubu Dinle"
+      }
+    },
+    {
+      "title": "Alıştırma 18: Mektubun Bölümleri",
+      "funIntro": "Mektupta tarih nereye yazılır?",
+      "hint": "Sağ üst köşeye tarih, sol üst satıra hitap yazılır.",
+      "solutionSteps": "<ol><li>Tarih mektubun sağ üst köşesinde yer alır.</li></ol>",
+      "explanation": "Mektup yazımında sayfa düzeni nezaket ve okunaklılık sağlar.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Mektup kâğıdında TARİH genellikle hangi köşeye yazılır?",
+        "options": [
+          "Sol alt köşeye",
+          "Sağ üst köşeye",
+          "Tam ortaya",
+          "Zarfın arkasına"
+        ],
+        "answerIndex": 1
+      },
+      "svgHtml": "<svg viewBox=\"0 0 680 200\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:680px;height:auto;border-radius:14px;background:#fffbeb;border:1px solid #fde68a;\"><rect x=\"60\" y=\"20\" width=\"560\" height=\"160\" rx=\"10\" fill=\"#ffffff\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"84\" y=\"48\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#b45309\">Gönderen (Sol Üst)</text><text x=\"84\" y=\"66\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">Zeynep Kaya — Çınar Sok. No: 8</text><text x=\"84\" y=\"82\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">Odunpazarı / ESKİŞEHİR</text><rect x=\"528\" y=\"34\" width=\"72\" height=\"52\" rx=\"6\" fill=\"#fef3c7\" stroke=\"#f59e0b\" stroke-dasharray=\"4 3\"/><text x=\"564\" y=\"64\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#b45309\">PUL</text><text x=\"350\" y=\"122\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0369a1\">Alıcı (Sağ Alt)</text><text x=\"350\" y=\"140\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">Mert Demir — Lale Cad. No: 14</text><text x=\"350\" y=\"156\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">Konak / İZMİR</text></svg>"
+    },
+    {
+      "title": "Alıştırma 19: Zarfın Üzerindeki Bilgiler",
+      "funIntro": "Gönderen ve alıcı yerlerini karıştırma!",
+      "hint": "Gönderen sol üst, pul sağ üst, alıcı sağ alt.",
+      "solutionSteps": "<ol><li>Alıcının adı ve adresi zarfın sağ alt köşesine yazılır.</li></ol>",
+      "explanation": "Doğru zarf düzeni mektubun adrese hızla ulaşmasını sağlar.",
+      "activity": {
+        "type": "tf",
+        "title": "Doğru mu, Yanlış mı?",
+        "prompt": "Mektup zarfında gönderenin adresi sol üst köşeye, alıcının adresi sağ alt köşeye yazılır.",
+        "answer": true
+      }
+    },
+    {
+      "title": "Alıştırma 20: Mektupta Hitap Noktalaması",
+      "funIntro": "'Sevgili Anneciğim' hitabından sonra hangi işaret konur?",
+      "hint": "Hitap sözlerinden sonra virgül (,) kullanılır.",
+      "solutionSteps": "<ol><li>'Sevgili Anneciğim,' şeklinde virgül konur ve alt satırdan büyük harfle başlanır.</li></ol>",
+      "explanation": "Mektuplarda hitap sözlerinden sonra virgül konur.",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Boşluğu Tamamla",
+        "prompt": "Sevgili Dedeciğim____ nasılsınız?",
+        "wordBank": [
+          ",",
+          ".",
+          "?",
+          "..."
+        ],
+        "answer": ","
+      }
+    },
+    {
+      "title": "Alıştırma 21: 'de / da' Testi (1)",
+      "funIntro": "'de'yi cümleden çıkar ve tekrar oku!",
+      "hint": "'Kardeşim (de) bizimle geliyor.' → Anlam bozulmuyor! O hâlde ayrı.",
+      "solutionSteps": "<ol><li>Çıkarınca anlam bozulmadığı için bağlaçtır ve ayrı yazılır.</li></ol>",
+      "explanation": "Bağlaç olan de/da her zaman ayrı yazılır.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Aşağıdaki cümlelerden hangisinde 'de/da' DOĞRU yazılmıştır?",
+        "options": [
+          "Kardeşimde bizimle geliyor.",
+          "Ev de yemek pişiyor.",
+          "Kardeşim de bizimle geliyor.",
+          "Çanta da kitabım var."
+        ],
+        "answerIndex": 2
+      }
+    },
+    {
+      "title": "Alıştırma 22: 'de / da' Testi (2) — 'te/ta' Tuzağı",
+      "funIntro": "Bağlaç olan 'de/da' asla 'te/ta' olur mu?",
+      "hint": "HAYIR! 'Gelip te' yanlış, 'gelip de' doğrudur!",
+      "solutionSteps": "<ol><li>'Kitap ta okudum.' yanlıştır; doğrusu 'Kitap da okudum.'dur.</li></ol>",
+      "explanation": "Sadece bitişik ek olan '-de/-da' sertleşerek '-te/-ta' olabilir; bağlaç asla olmaz.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Aşağıdaki cümlelerden hangisinde yazım YANLIŞI vardır?",
+        "options": [
+          "Sokakta kar yağıyor.",
+          "Mutfakta güzel bir koku var.",
+          "Ağaçta iki kuş oturuyor.",
+          "Sınıf ta çok temizmiş."
+        ],
+        "answerIndex": 3
+      }
+    },
+    {
+      "title": "Alıştırma 23: 'ki' Testi (-ler Kuralı)",
+      "funIntro": "Kelimenin sonuna '-ler' getirip dene!",
+      "hint": "'Masadaki → masadakiler' (anlamlı → bitişik!). 'Gördüm ki → gördümki-ler' (anlamsız → ayrı!).",
+      "solutionSteps": "<ol><li>'Sınıftaki öğrenciler' → sınıftakiler anlamlıdır, bitişik yazılır.</li></ol>",
+      "explanation": "'-ler' testi ek olan '-ki' ile bağlaç olan 'ki'yi saniyeler içinde ayırır.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Aşağıdaki cümlelerden hangisinde 'ki' DOĞRU yazılmıştır?",
+        "options": [
+          "Bahçedeki elmalar olgunlaşmış.",
+          "Duydumki birinci olmuşsun.",
+          "Sınıfta ki panoyu süsledik.",
+          "Belli ki, çok yorulmuşsun."
+        ],
+        "answerIndex": 0
+      }
+    },
+    {
+      "title": "Alıştırma 24: 'ki' Bağlacını Tamamla",
+      "funIntro": "Fiilden sonra gelen 'ki' her zaman ayrı yazılır!",
+      "hint": "'Çalış ki' / 'Oku ki' örneklerini hatırla.",
+      "solutionSteps": "<ol><li>'Erken çık ____ otobüse yetişelim.' → 'ki' bağlaçtır, ayrı yazılır.</li></ol>",
+      "explanation": "Fiillerden sonra gelen 'ki' daima bağlaçtır ve ayrı yazılır.",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Boşluğu Tamamla",
+        "prompt": "Erken çık ____ okul servisine yetişelim.",
+        "wordBank": [
+          "ki",
+          "-ki",
+          "de",
+          "mi"
+        ],
+        "answer": "ki"
+      }
+    },
+    {
+      "title": "Alıştırma 25: 'de' ve 'ki' Kutulama",
+      "funIntro": "Doğru yazılanları ve yanlış yazılanları ayır!",
+      "hint": "Her cümleye çıkarma ve '-ler' testini uygula.",
+      "solutionSteps": "<ol><li>'Sen de gel.' ve 'Evdeki hesap' doğru; 'Bende geldim.' ve 'Anladımki' yanlıştır.</li></ol>",
+      "explanation": "Testleri uyguladığında 'de' ve 'ki' hatalarından tamamen kurtulursun.",
+      "activity": {
+        "type": "sortBuckets",
+        "title": "Grupla",
+        "prompt": "Cümleleri yazım doğruluğuna göre ayır.",
+        "buckets": [
+          {
+            "id": "d",
+            "label": "Doğru Yazım"
+          },
+          {
+            "id": "y",
+            "label": "Yanlış Yazım"
+          }
+        ],
+        "items": [
+          {
+            "id": "i1",
+            "label": "Sen de bizimle oyna.",
+            "bucketId": "d",
+            "bucket": "d"
+          },
+          {
+            "id": "i2",
+            "label": "Evdeki çiçekleri suladım.",
+            "bucketId": "d",
+            "bucket": "d"
+          },
+          {
+            "id": "i3",
+            "label": "Bende bu kitabı okudum.",
+            "bucketId": "y",
+            "bucket": "y"
+          },
+          {
+            "id": "i4",
+            "label": "Anladımki düzenli çalışmalıyım.",
+            "bucketId": "y",
+            "bucket": "y"
+          }
+        ]
+      }
+    },
+    {
+      "title": "Alıştırma 26: 'ki' Doğru/Yanlış",
+      "funIntro": "Hızlı kontrol!",
+      "hint": "'Seninki' → 'seninkiler' anlamlı mı? Evet!",
+      "solutionSteps": "<ol><li>'Seninki' kelimesindeki '-ki' ilgi zamiridir ve bitişik yazılır.</li></ol>",
+      "explanation": "İlgi zamiri olan '-ki' daima bitişik yazılır.",
+      "activity": {
+        "type": "tf",
+        "title": "Doğru mu, Yanlış mı?",
+        "prompt": "'Benim kalemim mavi, seninki kırmızı.' cümlesinde 'seninki' doğru yazılmıştır.",
+        "answer": true
+      }
+    },
+    {
+      "title": "Alıştırma 27: Pekiştirmeli Sözcükler (p, r, s, m)",
+      "funIntro": "Renkleri ve özellikleri güçlendirelim!",
+      "hint": "Pekiştirmeli kelimeler her zaman BİTİŞİK yazılır.",
+      "solutionSteps": "<ol><li>'Yemyeşil' (yem + yeşil) bitişik yazılır.</li></ol>",
+      "explanation": "p, r, s, m harfleriyle yapılan pekiştirmeler daima bitişik yazılır.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Aşağıdaki pekiştirmeli sözcüklerden hangisi DOĞRU yazılmıştır?",
+        "options": [
+          "yem yeşil",
+          "bembeyaz",
+          "mas mavi",
+          "kıp kırmızı"
+        ],
+        "answerIndex": 1
+      }
+    },
+    {
+      "title": "Alıştırma 28: Pekiştirme Tamamla",
+      "funIntro": "'Sarı' kelimesinin pekiştirilmiş hâli nedir?",
+      "hint": "p, r, s, m'den hangisi uyar? sap + sarı!",
+      "solutionSteps": "<ol><li>'Sapsarı' şeklinde 'p' harfiyle pekiştirilir ve bitişik yazılır.</li></ol>",
+      "explanation": "Sarı → sapsarı, mavi → masmavi, temiz → tertemiz.",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Boşluğu Tamamla",
+        "prompt": "Sonbaharda yapraklar ____ oldu.",
+        "wordBank": [
+          "sapsarı",
+          "sap sarı",
+          "sarsarı",
+          "samsarı"
+        ],
+        "answer": "sapsarı"
+      }
+    },
+    {
+      "title": "Alıştırma 29: Pekiştirme Eşleştirme",
+      "funIntro": "Dört kelimenin pekiştirilmiş hâlini eşleştir!",
+      "hint": "p, r, s, m seslerini yakala.",
+      "solutionSteps": "<ol><li>beyaz → bembeyaz, siyah → simsiyah, uzun → upuzun, sağlam → sapasağlam.</li></ol>",
+      "explanation": "Pekiştirmeli sözcükler anlatıma canlılık katar.",
+      "activity": {
+        "type": "matchPairs",
+        "title": "Eşleştir",
+        "prompt": "Kelimeleri pekiştirilmiş hâlleriyle eşleştir.",
+        "pairs": [
+          {
+            "id": "p1",
+            "left": "beyaz",
+            "right": "bembeyaz"
+          },
+          {
+            "id": "p2",
+            "left": "siyah",
+            "right": "simsiyah"
+          },
+          {
+            "id": "p3",
+            "left": "uzun",
+            "right": "upuzun"
+          },
+          {
+            "id": "p4",
+            "left": "temiz",
+            "right": "tertemiz"
+          }
+        ]
+      }
+    },
+    {
+      "title": "Alıştırma 30: Yanlış İfadeyi Bul!",
+      "funIntro": "4. Tema kurallarından biri yanlış yazılmış — bul!",
+      "hint": "Pekiştirmeli kelimeler ayrı mı, bitişik mi yazılır?",
+      "solutionSteps": "<ol><li>'Pekiştirmeli sözcükler her zaman ayrı yazılır.' ifadesi yanlıştır; daima bitişik yazılır.</li></ol>",
+      "explanation": "Pekiştirmeler (tertemiz, masmavi) asla ayrı yazılmaz.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Aşağıdaki bilgilerden hangisi YANLIŞTIR?",
+        "options": [
+          "Yazıyla yazılan sayılar ayrı yazılır.",
+          "Saat ve dakika arasına tek nokta konur.",
+          "Pekiştirmeli sözcükler her zaman ayrı yazılır.",
+          "Bağlaç olan 'de/da' ayrı yazılır."
+        ],
+        "answerIndex": 2
+      }
+    },
+    {
+      "title": "Alıştırma 31: Kültürel Zenginliğimiz",
+      "funIntro": "Sözlü kültürümüzden hangisi hem güldürür hem düşündürür?",
+      "hint": "Akşehir'in ünlü bilge mizah ustası...",
+      "solutionSteps": "<ol><li>Nasrettin Hoca fıkraları hem güldürür hem güzel bir ders verir.</li></ol>",
+      "explanation": "Fıkralar, türküler ve ninniler millî kültürümüzün canlı parçalarıdır.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Hem güldüren hem de ince bir ders veren kısa halk anlatılarına ne denir?",
+        "options": [
+          "Broşür",
+          "Kullanım kılavuzu",
+          "Harita",
+          "Fıkra"
+        ],
+        "answerIndex": 3
+      }
+    },
+    {
+      "title": "Alıştırma 32: 4. Tema Öz Değerlendirme",
+      "funIntro": "Süper! 4. Temadaki tüm yazım ve kültür kurallarında uzmanlaştın.",
+      "hint": "Kısaltmalar, sayılar, de/ki ve pekiştirmeleri hatırla.",
+      "solutionSteps": "<ol><li>'T.C.' ve 'T.' noktalı yazılan iki büyük harfli kısaltmadır.</li></ol>",
+      "explanation": "4. Tema: Millî Kültürümüz alıştırmalarını başarıyla bitirdin!",
+      "activity": {
+        "type": "numeric",
+        "title": "Sayısal Yanıt",
+        "prompt": "Büyük harfli kısaltmalarda nokta konulan istisna sayısı (T.C. ve T.) kaçtır?",
+        "answer": 2,
+        "unit": "istisna"
+      }
+    }
+  ]
+}

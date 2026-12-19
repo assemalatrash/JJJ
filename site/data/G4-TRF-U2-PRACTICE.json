@@ -1,0 +1,652 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Trafik Güvenliği",
+    "subjectId": "TRF",
+    "unit": 2,
+    "lang": "tr",
+    "coverImage": "assets/img/g4_trf_u2_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-TRF-U2-PRACTICE",
+    "title": "2. Ünite: Ulaşım Araçları ve Güvenli Yolculuk — Uygulama ve Alıştırmalar",
+    "subtitle": "32 Paralel Etkinlik: Ulaşım Türleri • Geçiş Üstünlüğü • Kurumlar-Meslekler • Toplu Taşıma • Akıllı Teknoloji"
+  },
+  "slides": [
+    {
+      "title": "Ulaşım ve Trafik Farkı",
+      "funIntro": "İki kavramı birbirine karıştırma!",
+      "hint": "Ulaşım taşınmadır, trafik ise hareketlerin bütünüdür.",
+      "solutionSteps": "<ol><li>İnsanların, canlıların veya eşyaların bir yerden başka bir yere taşınmasına ulaşım denir.</li></ol>",
+      "explanation": "Ulaşım kara, deniz, hava ve demir yoluyla yapılır.",
+      "activity": {
+        "type": "tf",
+        "prompt": "İnsanların, canlıların ve eşyaların bir yerden başka bir yere taşınmasına 'trafik' değil, 'ulaşım' denir.",
+        "answer": true,
+        "explanation": "Doğru!"
+      },
+      "image": "assets/img/g4_trf_u2_cover.webp"
+    },
+    {
+      "title": "Ulaşım Türleri Sınıflandırması",
+      "funIntro": "Kullanım amacına ve yere göre!",
+      "hint": "Yük/yolcu ve 4 ulaşım ortamı!",
+      "solutionSteps": "<ol><li>Yere göre: kara yolu, deniz yolu, hava yolu, demir yolu.</li><li>Amaca göre: yük taşıtı, yolcu taşıtı.</li></ol>",
+      "explanation": "Ülkemizde dört ulaşım türü de kullanılmaktadır.",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "Ulaşım araçları kullanıldıkları yere göre kara yolu, deniz yolu, demir yolu ve ___ taşıtı olarak dört gruba ayrılır.",
+        "wordBank": [
+          "hava yolu",
+          "yaya yolu",
+          "bisiklet yolu",
+          "banket"
+        ],
+        "answer": "hava yolu",
+        "explanation": "Dört temel ulaşım türü: kara, deniz, demir ve hava yoludur."
+      }
+    },
+    {
+      "title": "Ulaşım Aracı Seçim Ölçütleri",
+      "funIntro": "Hangi araca nasıl karar veririz?",
+      "hint": "Hız, güvenlik, ücret, konfor, iklim, altyapı!",
+      "solutionSteps": "<ol><li>Kısa sürede ulaşmak → uçak/hızlı tren; ekonomik ulaşım → demir yolu; kısa mesafe → otobüs; gezi/manzara → tren/gemi.</li></ol>",
+      "explanation": "İhtiyacımıza göre en uygun aracı seçeriz.",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Yolculuk amaçlarını en uygun ulaşım aracıyla eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "Çok uzak bir şehre en hızlı ulaşım",
+            "right": "Uçak (Hava yolu)"
+          },
+          {
+            "id": "2",
+            "left": "Deniz aşırı bir adaya geçiş",
+            "right": "Vapur / Feribot (Deniz yolu)"
+          },
+          {
+            "id": "3",
+            "left": "Ekonomik ve konforlu uzun yolculuk",
+            "right": "Tren (Demir yolu)"
+          },
+          {
+            "id": "4",
+            "left": "Yakın iki ilçe arası kısa mesafe",
+            "right": "Otobüs / Minibüs (Kara yolu)"
+          }
+        ],
+        "explanation": "Her ihtiyaca uygun ulaşım aracını doğru seçtin!"
+      }
+    },
+    {
+      "title": "Doğa Koşulları ve Ulaşım",
+      "funIntro": "İklim ve yeryüzü şekilleri nasıl etkiler?",
+      "hint": "Bir adaya otomobille doğrudan gidilir mi?",
+      "solutionSteps": "<ol><li>Deniz kıyısındaki şehirlerde liman/vapur, düz alanlarda demir yolu ve havaalanı altyapısı bulunur.</li></ol>",
+      "explanation": "Doğa koşulları ulaşım seçeneklerini belirler.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Üç tarafı denizlerle çevrili bir liman şehrinde (örneğin Samsun veya İzmir) hangi ulaşım türlerinin tamamı birlikte kullanılabilir?",
+        "options": [
+          "Yalnızca kara yolu",
+          "Yalnızca deniz yolu",
+          "Yalnızca hava yolu",
+          "Kara, deniz, hava ve demir yolu"
+        ],
+        "answerIndex": 3,
+        "explanation": "Altyapısı gelişmiş liman şehirlerinde dört ulaşım türü de kullanılabilir."
+      }
+    },
+    {
+      "title": "Geçiş Üstünlüğü Nedir?",
+      "funIntro": "Acil durum araçlarının özel hakkı!",
+      "hint": "Can ve mal güvenliğini tehlikeye atmadan!",
+      "solutionSteps": "<ol><li>Görev hâlindeki acil müdahale araçlarının trafik kısıtlamalarına bağlı olmama hakkına geçiş üstünlüğü denir.</li></ol>",
+      "explanation": "Bu hak yalnızca acil görev anında kullanılır.",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "Ambulans, itfaiye ve polis gibi araçların acil görev sırasında trafik yasaklarına bağlı olmama hakkına ___ denir.",
+        "wordBank": [
+          "geçiş üstünlüğü",
+          "toplu taşıma",
+          "kaza tutanağı",
+          "zaman tarifesi"
+        ],
+        "answer": "geçiş üstünlüğü",
+        "explanation": "Bu özel hak geçiş üstünlüğü olarak adlandırılır."
+      }
+    },
+    {
+      "title": "Hangi Araçların Geçiş Üstünlüğü Vardır?",
+      "funIntro": "Doğru araçları ayıkla!",
+      "hint": "Özel otomobil veya motosikletin var mı?",
+      "solutionSteps": "<ol><li>Ambulans, itfaiye, polis, jandarma, AFAD, trafik zabıtası, doğal gaz acil müdahale aracı geçiş üstünlüğüne sahiptir.</li></ol>",
+      "explanation": "Özel araçların geçiş üstünlüğü yoktur.",
+      "activity": {
+        "type": "sortBuckets",
+        "prompt": "Araçları Geçiş Üstünlüğü Var ve Yok kutularına ayır.",
+        "buckets": [
+          {
+            "id": "v",
+            "label": "Geçiş Üstünlüğü Var"
+          },
+          {
+            "id": "y",
+            "label": "Geçiş Üstünlüğü Yok"
+          }
+        ],
+        "items": [
+          {
+            "id": "1",
+            "label": "Görevdeki 112 Ambulansı",
+            "bucketId": "v",
+            "bucket": "v"
+          },
+          {
+            "id": "2",
+            "label": "Özel Motosiklet",
+            "bucketId": "y",
+            "bucket": "y"
+          },
+          {
+            "id": "3",
+            "label": "Yangına Giden İtfaiye",
+            "bucketId": "v",
+            "bucket": "v"
+          },
+          {
+            "id": "4",
+            "label": "Şehirler Arası Yolcu Otobüsü",
+            "bucketId": "y",
+            "bucket": "y"
+          }
+        ],
+        "explanation": "Yalnızca görev hâlindeki acil müdahale araçlarının geçiş üstünlüğü vardır."
+      }
+    },
+    {
+      "title": "150 Metre Uyarı Mesafesi",
+      "funIntro": "Tepe lambası ve siren!",
+      "hint": "Ne kadar uzaktan fark edilmeli?",
+      "solutionSteps": "<ol><li>Işıklı ve sesli (siren) uyarı işaretleri normal şartlarda en az 150 metreden görülebilir ve duyulabilir olmalıdır.</li></ol>",
+      "explanation": "Bu sayede öndeki sürücüler zamanında yol açabilir.",
+      "activity": {
+        "type": "numeric",
+        "prompt": "Geçiş üstünlüğüne sahip araçların ışıklı ve sesli uyarı cihazları en az kaç metreden algılanabilmelidir?",
+        "answer": 150,
+        "unit": "metre",
+        "explanation": "En az 150 metre mesafeden fark edilmelidir."
+      }
+    },
+    {
+      "title": "Ters Yazının Sırrı",
+      "funIntro": "Ambulansın önündeki yazı neden ters?",
+      "hint": "Dikiz aynasını düşün!",
+      "solutionSteps": "<ol><li>Öndeki sürücü dikiz aynasına baktığında ters yazılmış 'AMBULANS' veya 'İTFAİYE' yazısını düz okur.</li></ol>",
+      "explanation": "Zekice bir güvenlik tasarımıdır!",
+      "activity": {
+        "type": "tf",
+        "prompt": "Ambulans ve itfaiye araçlarının ön kısmındaki yazıların ters yazılması, öndeki sürücülerin dikiz aynasından yazıyı düz okuyabilmesi içindir.",
+        "answer": true,
+        "explanation": "Doğru!"
+      }
+    },
+    {
+      "title": "Geçiş Üstünlüğünü Engellemek Suçtur!",
+      "funIntro": "Saniyeler hayat kurtarır!",
+      "hint": "Yol vermemek neye yol açar?",
+      "solutionSteps": "<ol><li>Acil aracın önünü kapatmak olaya müdahaleyi geciktirir ve Türk Ceza Kanunu'na göre suçtur.</li></ol>",
+      "explanation": "Siren duyduğumuzda hemen yol açmalıyız.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Siren çalarak gelen bir itfaiye aracına bilerek yol vermeyip geçişini zorlaştırmak hakkında hangisi DOĞRUDUR?",
+        "options": [
+          "Müdahaleyi geciktirir, can kaybına yol açabilir ve Türk Ceza Kanunu'na göre suçtur.",
+          "Sadece küçük bir nezaketsizliktir.",
+          "Yalnızca şehir dışında yasaktır.",
+          "Yaya isek yol vermemize gerek yoktur."
+        ],
+        "answerIndex": 0,
+        "explanation": "Hem sürücüler hem yayalar geçiş üstünlüğü olan araçlara yol vermek zorundadır."
+      }
+    },
+    {
+      "title": "Karayolları Genel Müdürlüğü (KGM)",
+      "funIntro": "Yolları kim yapar ve işaretler?",
+      "hint": "Yapım, bakım, işaretleme ve hız sınırları!",
+      "solutionSteps": "<ol><li>KGM kara yollarının yapım, bakım, işaretleme standartları ve teknik önlemlerinden sorumludur.</li></ol>",
+      "explanation": "Güvenli yollar KGM'nin çalışmalarıyla oluşur.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Kara yollarının yapım ve bakımını yapmak, işaretleme standartlarını belirlemek ve teknik tedbirler almak hangi kurumun görevidir?",
+        "options": [
+          "Millî Eğitim Bakanlığı",
+          "Karayolları Genel Müdürlüğü",
+          "Denizcilik Genel Müdürlüğü",
+          "Sağlık Bakanlığı"
+        ],
+        "answerIndex": 1,
+        "explanation": "Bu görevler Karayolları Genel Müdürlüğüne aittir."
+      }
+    },
+    {
+      "title": "Emniyet ve Jandarma Görevleri",
+      "funIntro": "Trafiği kim denetler?",
+      "hint": "Polis bölgesi ve polis bölgesi dışı!",
+      "solutionSteps": "<ol><li>Emniyet Genel Müdürlüğü şehir içi yollarda, Jandarma Genel Komutanlığı ise kendi sorumluluk alanındaki yollarda trafiği denetler ve kaza tutanağı tutar.</li></ol>",
+      "explanation": "İki kurum birlikte tüm yolların güvenliğini denetler.",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "Trafik polisinin görev ve sorumluluk alanı dışındaki yollarda trafiği denetlemek ve kaza tespit tutanağı tutmak ___ görevidir.",
+        "wordBank": [
+          "Jandarma Genel Komutanlığının",
+          "Sağlık Bakanlığının",
+          "TCDD'nin",
+          "SHGM'nin"
+        ],
+        "answer": "Jandarma Genel Komutanlığının",
+        "explanation": "Polis sorumluluk alanı dışındaki yollarda Jandarma görev yapar."
+      }
+    },
+    {
+      "title": "Sağlık Bakanlığı ve Millî Eğitim Bakanlığı",
+      "funIntro": "İlk yardım ve sürücü eğitimi!",
+      "hint": "İki bakanlığın trafikteki rollerini ayır!",
+      "solutionSteps": "<ol><li>Sağlık Bakanlığı: ambulans, kara yolu ilk yardım istasyonları, ilk yardım çantası içeriği.</li><li>Millî Eğitim Bakanlığı: sürücü kursları, ehliyet sınavları, okullardaki trafik dersleri.</li></ol>",
+      "explanation": "Eğitim ve sağlık trafik güvenliğinin iki temel direğidir.",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Trafik görevlerini sorumlu bakanlık veya kurumla eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "İlk yardım çantası içeriğini belirlemek",
+            "right": "Sağlık Bakanlığı"
+          },
+          {
+            "id": "2",
+            "left": "Sürücü adaylarının sınavlarını yapmak",
+            "right": "Millî Eğitim Bakanlığı"
+          },
+          {
+            "id": "3",
+            "left": "Demir yolu ulaşımını yönetmek",
+            "right": "TCDD Genel Müdürlüğü"
+          },
+          {
+            "id": "4",
+            "left": "Hava yolu güvenliğini düzenlemek",
+            "right": "Sivil Havacılık Genel Müdürlüğü"
+          }
+        ],
+        "explanation": "Tüm kurumları görevleriyle kusursuz eşleştirdin!"
+      }
+    },
+    {
+      "title": "Trafik Meslekleri Eşleştirmesi",
+      "funIntro": "Hangi aracı kim kullanır?",
+      "hint": "Şoför, makinist, vatman, kaptan, pilot!",
+      "solutionSteps": "<ol><li>Tren → Makinist; Tramvay/Metro → Vatman; Gemi → Kaptan; Uçak → Pilot; Ticari otobüs → Şoför.</li></ol>",
+      "explanation": "Her meslek özel eğitim ve yüksek sorumluluk gerektirir.",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Meslekleri kullandıkları taşıtla eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "Vatman",
+            "right": "Kent içi tramvay ve metro"
+          },
+          {
+            "id": "2",
+            "left": "Makinist",
+            "right": "Yolcu ve yük treni"
+          },
+          {
+            "id": "3",
+            "left": "Kaptan",
+            "right": "Vapur ve yolcu gemisi"
+          },
+          {
+            "id": "4",
+            "left": "Pilot",
+            "right": "Yolcu uçağı ve helikopter"
+          }
+        ],
+        "explanation": "Meslek-araç eşleştirmesini eksiksiz tamamladın!"
+      },
+      "svgHtml": "<svg viewBox=\"0 0 680 260\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:680px;height:auto;border-radius:14px;background:#eff6ff;\">\n  <rect x=\"0\" y=\"0\" width=\"680\" height=\"260\" rx=\"14\" fill=\"#eff6ff\"/>\n  <text x=\"340\" y=\"34\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"18\" font-weight=\"800\" fill=\"#1e3a8a\">Ulaşım Türleri ve Trafikle İlgili Meslekler</text>\n  <g font-family=\"system-ui,sans-serif\" text-anchor=\"middle\">\n    <rect x=\"20\" y=\"54\" width=\"150\" height=\"182\" rx=\"12\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n    <text x=\"95\" y=\"84\" font-size=\"14\" font-weight=\"800\" fill=\"#1d4ed8\">Kara Yolu</text>\n    <text x=\"95\" y=\"112\" font-size=\"12\" fill=\"#334155\">Otobüs, otomobil,</text>\n    <text x=\"95\" y=\"130\" font-size=\"12\" fill=\"#334155\">kamyon, dolmuş</text>\n    <rect x=\"36\" y=\"152\" width=\"118\" height=\"28\" rx=\"6\" fill=\"#dbeafe\"/>\n    <text x=\"95\" y=\"170\" font-size=\"12\" font-weight=\"700\" fill=\"#1e40af\">Şoför / Polis</text>\n    <text x=\"95\" y=\"206\" font-size=\"10.5\" fill=\"#64748b\">KGM • EGM • Jandarma</text>\n\n    <rect x=\"184\" y=\"54\" width=\"150\" height=\"182\" rx=\"12\" fill=\"#ffffff\" stroke=\"#10b981\" stroke-width=\"2\"/>\n    <text x=\"259\" y=\"84\" font-size=\"14\" font-weight=\"800\" fill=\"#047857\">Demir Yolu</text>\n    <text x=\"259\" y=\"112\" font-size=\"12\" fill=\"#334155\">Hızlı tren, metro,</text>\n    <text x=\"259\" y=\"130\" font-size=\"12\" fill=\"#334155\">tramvay, yük treni</text>\n    <rect x=\"200\" y=\"152\" width=\"118\" height=\"28\" rx=\"6\" fill=\"#d1fae5\"/>\n    <text x=\"259\" y=\"170\" font-size=\"12\" font-weight=\"700\" fill=\"#065f46\">Makinist / Vatman</text>\n    <text x=\"259\" y=\"206\" font-size=\"10.5\" fill=\"#64748b\">TCDD Genel Müd.</text>\n\n    <rect x=\"348\" y=\"54\" width=\"150\" height=\"182\" rx=\"12\" fill=\"#ffffff\" stroke=\"#0891b2\" stroke-width=\"2\"/>\n    <text x=\"423\" y=\"84\" font-size=\"14\" font-weight=\"800\" fill=\"#0e7490\">Deniz Yolu</text>\n    <text x=\"423\" y=\"112\" font-size=\"12\" fill=\"#334155\">Vapur, feribot,</text>\n    <text x=\"423\" y=\"130\" font-size=\"12\" fill=\"#334155\">gemi, deniz otobüsü</text>\n    <rect x=\"364\" y=\"152\" width=\"118\" height=\"28\" rx=\"6\" fill=\"#cffafe\"/>\n    <text x=\"423\" y=\"170\" font-size=\"12\" font-weight=\"700\" fill=\"#155e75\">Kaptan</text>\n    <text x=\"423\" y=\"206\" font-size=\"10.5\" fill=\"#64748b\">Denizcilik Gen. Müd.</text>\n\n    <rect x=\"512\" y=\"54\" width=\"150\" height=\"182\" rx=\"12\" fill=\"#ffffff\" stroke=\"#8b5cf6\" stroke-width=\"2\"/>\n    <text x=\"587\" y=\"84\" font-size=\"14\" font-weight=\"800\" fill=\"#6d28d9\">Hava Yolu</text>\n    <text x=\"587\" y=\"112\" font-size=\"12\" fill=\"#334155\">Yolcu uçağı,</text>\n    <text x=\"587\" y=\"130\" font-size=\"12\" fill=\"#334155\">helikopter, kargo</text>\n    <rect x=\"528\" y=\"152\" width=\"118\" height=\"28\" rx=\"6\" fill=\"#ede9fe\"/>\n    <text x=\"587\" y=\"170\" font-size=\"12\" font-weight=\"700\" fill=\"#5b21b6\">Pilot</text>\n    <text x=\"587\" y=\"206\" font-size=\"10.5\" fill=\"#64748b\">Sivil Havacılık GM</text>\n  </g>\n</svg>"
+    },
+    {
+      "title": "Şoför ve Trafik Polisi",
+      "funIntro": "Kara yolundaki iki önemli meslek!",
+      "hint": "Şoför ticari araç sürer; polis düzenler ve denetler.",
+      "solutionSteps": "<ol><li>Şoför: ticari olarak tescil edilmiş motorlu taşıtı süren kişi.</li><li>Trafik polisi: trafiği düzenler, denetler ve kaza işlemlerini yürütür.</li></ol>",
+      "explanation": "Trafik polisleri güvenliğimiz için görev başındadır.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Kara yolunda ticari olarak tescil edilmiş motorlu bir taşıtı (otobüs, taksi, kamyon vb.) süren meslek mensubuna ne ad verilir?",
+        "options": [
+          "Makinist",
+          "Vatman",
+          "Şoför",
+          "Kaptan"
+        ],
+        "answerIndex": 2,
+        "explanation": "Ticari motorlu kara yolu taşıtını süren kişiye şoför denir."
+      }
+    },
+    {
+      "title": "Toplu Taşıma Özellikleri",
+      "funIntro": "Sabit güzergâh, zaman tarifesi ve ücret!",
+      "hint": "Toplu taşımadan kimler yararlanabilir?",
+      "solutionSteps": "<ol><li>Toplu taşıma araçları isteyen herkesin yararlanabileceği, sabit güzergâh ve tarifeli ekonomik ulaşım araçlarıdır.</li></ol>",
+      "explanation": "Otobüs, dolmuş, metro, tramvay, vapur, tren ve uçak toplu taşıma araçlarıdır.",
+      "activity": {
+        "type": "tf",
+        "prompt": "Toplu taşıma araçlarının belirli bir güzergâhı, zaman tarifesi ve ücreti vardır; isteyen herkes yararlanabilir.",
+        "answer": true,
+        "explanation": "Doğru!"
+      }
+    },
+    {
+      "title": "Tramvay vs Otomobil Hesabı",
+      "funIntro": "Matematikle çevre bilinci!",
+      "hint": "1 tramvay = 200 yolcu; 1 otomobil = 5 yolcu!",
+      "solutionSteps": "<ol><li>200 ÷ 5 = 40 otomobil.</li><li>Tek tramvay 40 otomobilin yerini tutarak trafiği ve hava kirliliğini azaltır.</li></ol>",
+      "explanation": "Toplu taşıma şehirleri nefes aldırır.",
+      "activity": {
+        "type": "numeric",
+        "prompt": "200 yolcuyu taşıyan 1 tramvay yerine her biri 5 kişi alan otomobiller kullanılsaydı trafiğe kaç otomobil çıkması gerekirdi?",
+        "answer": 40,
+        "unit": "otomobil",
+        "explanation": "200 ÷ 5 = 40 otomobil gerekir."
+      }
+    },
+    {
+      "title": "Toplu Taşıma ve Çevre",
+      "funIntro": "Hava kirliliğini nasıl azaltırız?",
+      "hint": "Daha az egzoz gazı!",
+      "solutionSteps": "<ol><li>Trafikteki bireysel araç sayısı azaldıkça atmosfere salınan zararlı gaz miktarı da azalır.</li></ol>",
+      "explanation": "Toplu taşıma doğa dostudur.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Şehirdeki trafik yoğunluğunu ve hava kirliliğini azaltmak isteyen vatandaşlar hangi ulaşım biçimini tercih etmelidir?",
+        "options": [
+          "Herkesin tek başına ayrı otomobille yola çıkmasını",
+          "Ağır yük kamyonlarını",
+          "Trafik kurallarına uymadan hızlı gitmeyi",
+          "Metro, tramvay, tren ve otobüs gibi toplu taşıma araçlarını"
+        ],
+        "answerIndex": 3,
+        "explanation": "Toplu taşıma hem trafik yoğunluğunu hem hava kirliliğini azaltır."
+      }
+    },
+    {
+      "title": "Yolcu Kimdir?",
+      "funIntro": "Sürücü mü, yolcu mu?",
+      "hint": "Aracı kullanmadan seyahat eden kişi!",
+      "solutionSteps": "<ol><li>Taşıtlarda seyahat eden ancak aracın kullanımında etkili olmayan kişilere yolcu denir.</li></ol>",
+      "explanation": "Yolcuların da uyması gereken güvenlik kuralları vardır.",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "Taşıtlarda seyahat eden ancak aracın yönetiminde ve kullanımında görev almayan kişilere ___ denir.",
+        "wordBank": [
+          "yolcu",
+          "şoför",
+          "pilot",
+          "vatman"
+        ],
+        "answer": "yolcu",
+        "explanation": "Araçta seyahat eden kişilere yolcu denir."
+      }
+    },
+    {
+      "title": "Durakta Bekleme ve Sıraya Girme",
+      "funIntro": "İtişmeden, düzenli biniş!",
+      "hint": "Durak dışında inmek için ısrar edilir mi?",
+      "solutionSteps": "<ol><li>Durakta sıraya girilir, durak dışında inip binmek için sürücüye ısrar edilmez.</li></ol>",
+      "explanation": "Durak dışı duruşlar arkadan çarpma kazalarına yol açar.",
+      "activity": {
+        "type": "tf",
+        "prompt": "Evimize daha yakın olduğu için otobüs şoförüne durak dışında durması için ısrar etmek doğru bir davranıştır.",
+        "answer": false,
+        "explanation": "Yanlış! Durak dışında inip binmek hem yasak hem tehlikelidir."
+      }
+    },
+    {
+      "title": "Öncelikli Yolcular",
+      "funIntro": "Kime yer vermeliyiz?",
+      "hint": "Yaşlı, engelli, hamile, hasta, küçük çocuklu!",
+      "solutionSteps": "<ol><li>Toplu taşımada yaşlılara, engellilere, hamilelere, hastalara ve küçük çocuklu yolculara öncelik ve yer vermek nezaket görevidir.</li></ol>",
+      "explanation": "Bu davranış toplumsal duyarlılığımızı gösterir.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Otobüste otururken içeri kucağında bebeği olan bir anne ve yaşlı bir amca bindiğinde ne yapmalıyız?",
+        "options": [
+          "Nazikçe ayağa kalkıp yerimizi onlara vermeliyiz.",
+          "Görmezden gelip camdan dışarı bakmalıyız.",
+          "Çantamızı yan koltuğa koymalıyız.",
+          "Sürücüye şikâyet etmeliyiz."
+        ],
+        "answerIndex": 0,
+        "explanation": "Öncelikli yolculara yer vermek temel nezaket ve saygı kuralıdır."
+      }
+    },
+    {
+      "title": "Hareket Hâlindeki Araç",
+      "funIntro": "Tam durmadan inme veya binme!",
+      "hint": "Düşme ve ezilme tehlikesi!",
+      "solutionSteps": "<ol><li>Araç tamamen durmadan binilmez ve inilmez.</li><li>Vapur iskeleden ayrılmamışken ve kapak tam oturunca inilip binilir.</li></ol>",
+      "explanation": "Acele etmek yerine tam durmayı bekle!",
+      "activity": {
+        "type": "tf",
+        "prompt": "Otobüs, tramvay veya vapura binerken aracın tamamen durmasını ve güvenli şekilde yanaşmasını beklemeliyiz.",
+        "answer": true,
+        "explanation": "Doğru!"
+      }
+    },
+    {
+      "title": "Kaldırım Tarafından İnmek",
+      "funIntro": "Hangi kapı daha güvenli?",
+      "hint": "Taşıt yoluna bakan kapı mı, kaldırım tarafı mı?",
+      "solutionSteps": "<ol><li>Araçların kaldırım tarafındaki kapısından inmek, arkadan hızla gelen bisiklet veya otomobillerin çarpmasını önler.</li></ol>",
+      "explanation": "Daima kaldırım tarafından inilir.",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "Otomobil veya taksiden inerken can güvenliğimiz için her zaman ___ tarafındaki kapıyı kullanmalıyız.",
+        "wordBank": [
+          "kaldırım",
+          "taşıt yolu",
+          "orta refüj",
+          "kavşak"
+        ],
+        "answer": "kaldırım",
+        "explanation": "Kaldırım tarafı bizi akan trafikten korur."
+      }
+    },
+    {
+      "title": "Sürücünün Dikkatini Dağıtma!",
+      "funIntro": "Sürücüyle sohbet edilir mi?",
+      "hint": "Yol boyunca gözü yolda olmalı!",
+      "solutionSteps": "<ol><li>Araç kullanan kişiye gereksiz sorular sormak, yüksek sesle konuşmak veya telefonla bağırmak sürücünün dikkatini dağıtır.</li></ol>",
+      "explanation": "Sessiz ve sakin yolculuk herkesi güvende tutar.",
+      "activity": {
+        "type": "tf",
+        "prompt": "Toplu taşıma araçlarında sürücü sıkılmasın diye onunla sürekli sohbet etmek güzel bir davranıştır.",
+        "answer": false,
+        "explanation": "Yanlış! Sürücünün dikkatini dağıtmak büyük kaza riski oluşturur."
+      }
+    },
+    {
+      "title": "Ortak Malımızı Koruyalım",
+      "funIntro": "Koltuklara yazı yazılır mı?",
+      "hint": "Toplu taşıma araçları hepimizin!",
+      "solutionSteps": "<ol><li>Araç içinde yiyecek-içecek tüketmemeli, çöp atmamalı, koltuklara zarar vermemeliyiz; zarar vermek ülke ekonomisine zarardır.</li></ol>",
+      "explanation": "Temiz araç, medeni toplum göstergesidir.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Toplu taşıma araçlarının koltuklarını çizen veya çöplerini yere atan bir kişi aşağıdakilerden hangisine zarar vermiş olur?",
+        "options": [
+          "Hiç kimseye",
+          "Ortak kamu malına ve ülke ekonomisine",
+          "Sadece hava durumuna",
+          "Yalnızca kendi ayakkabısına"
+        ],
+        "answerIndex": 1,
+        "explanation": "Toplu taşıma araçları hepimizin ortak malıdır ve vergilerle alınır."
+      }
+    },
+    {
+      "title": "Motosiklet Yolcusu Kuralları",
+      "funIntro": "İki teker üzerinde güvenlik!",
+      "hint": "Kask, eldiven, dizlik, dirseklik!",
+      "solutionSteps": "<ol><li>Motosiklete binerken koruyucu donanım (kask, eldiven, dizlik, dirseklik) mutlaka takılır ve tehlikeli hareket yapılmaz.</li></ol>",
+      "explanation": "Koruyucu ekipman motosiklette hayat kurtarır.",
+      "activity": {
+        "type": "tf",
+        "prompt": "Motosiklete binerken kask, eldiven, dizlik ve dirseklik takmak güvenliğimiz için zorunlu önlemlerdendir.",
+        "answer": true,
+        "explanation": "Doğru!"
+      }
+    },
+    {
+      "title": "Otonom Araçlar ve ADAS (TYMM)",
+      "funIntro": "Akıllı arabalar nasıl korur?",
+      "hint": "Gelişmiş sürücü destek sistemleri!",
+      "solutionSteps": "<ol><li>Otonom araçlar sensörlerle çevreyi algılar; ADAS şerit takibi ve acil frenleme ile sürücüye destek olur.</li></ol>",
+      "explanation": "Akıllı sistemler insan kaynaklı kazaları azaltmayı hedefler.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Sensörler, kameralar ve yazılımlar yardımıyla sürücü müdahalesi olmadan güvenli sürüş yapabilen araçlara ne ad verilir?",
+        "options": [
+          "Motorsuz kızaklar",
+          "Buharlı araçlar",
+          "Otonom (sürücüsüz) araçlar",
+          "At arabaları"
+        ],
+        "answerIndex": 2,
+        "explanation": "Kendi kendini yönlendirebilen akıllı araçlara otonom araç denir."
+      },
+      "svgHtml": "<svg viewBox=\"0 0 680 250\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:680px;height:auto;border-radius:14px;background:#f5f3ff;\">\n  <rect x=\"0\" y=\"0\" width=\"680\" height=\"250\" rx=\"14\" fill=\"#f5f3ff\"/>\n  <text x=\"340\" y=\"34\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"18\" font-weight=\"800\" fill=\"#4c1d95\">Teknoloji, Akıllı Trafik ve Erişilebilir Ulaşım</text>\n  <g font-family=\"system-ui,sans-serif\">\n    <rect x=\"26\" y=\"56\" width=\"302\" height=\"168\" rx=\"12\" fill=\"#ffffff\" stroke=\"#7c3aed\" stroke-width=\"2\"/>\n    <text x=\"177\" y=\"84\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#5b21b6\">Akıllı Ulaşım Sistemleri</text>\n    <text x=\"44\" y=\"112\" font-size=\"12\" fill=\"#334155\">• Otonom (sürücüsüz) araçlar ve hızlı trenler</text>\n    <text x=\"44\" y=\"136\" font-size=\"12\" fill=\"#334155\">• ADAS (Gelişmiş Sürücü Destek Sistemleri)</text>\n    <text x=\"44\" y=\"160\" font-size=\"12\" fill=\"#334155\">• V2V (Araçtan Araca) ve V2I (Araçtan Altyapıya)</text>\n    <text x=\"44\" y=\"184\" font-size=\"12\" fill=\"#334155\">• Elektrikli araçlar → enerji tasarrufu ve temiz hava</text>\n\n    <rect x=\"352\" y=\"56\" width=\"302\" height=\"168\" rx=\"12\" fill=\"#ffffff\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n    <text x=\"503\" y=\"84\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#115e59\">Engelli Bireyler İçin Teknolojiler</text>\n    <text x=\"370\" y=\"112\" font-size=\"12\" fill=\"#334155\">• Engelli rampaları ve asansörlü toplu taşıma</text>\n    <text x=\"370\" y=\"136\" font-size=\"12\" fill=\"#334155\">• Trafik ışıklarında sesli yönlendirme sistemleri</text>\n    <text x=\"370\" y=\"160\" font-size=\"12\" fill=\"#334155\">• Görme engelliler için Braille haritalar</text>\n    <text x=\"370\" y=\"184\" font-size=\"12\" fill=\"#334155\">• Engelleri algılayan akıllı bastonlar</text>\n  </g>\n</svg>"
+    },
+    {
+      "title": "V2V ve V2I İletişimi (TYMM)",
+      "funIntro": "Araçlar birbiriyle konuşur mu?",
+      "hint": "Araçtan araca ve araçtan altyapıya!",
+      "solutionSteps": "<ol><li>V2V: Araçların birbirine konum ve ani fren bilgisi göndermesi.</li><li>V2I: Araçların trafik ışıkları ve akıllı yollarla iletişim kurması.</li></ol>",
+      "explanation": "Akıllı iletişim trafiği hem güvenli hem akıcı kılar.",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Akıllı trafik teknolojilerini açıklamalarıyla eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "ADAS",
+            "right": "Şerit takibi ve acil fren gibi sürücü destek sistemleri"
+          },
+          {
+            "id": "2",
+            "left": "V2V",
+            "right": "Araçtan araca güvenlik iletişimi"
+          },
+          {
+            "id": "3",
+            "left": "V2I",
+            "right": "Araçtan akıllı yol altyapısına iletişim"
+          },
+          {
+            "id": "4",
+            "left": "Elektrikli araçlar",
+            "right": "Enerji tasarrufu sağlayan, egzozsuz çevreci araçlar"
+          }
+        ],
+        "explanation": "Geleceğin ulaşım teknolojilerini harika eşleştirdin!"
+      }
+    },
+    {
+      "title": "Engelli Erişim Teknolojileri (TYMM)",
+      "funIntro": "Herkes için engelsiz trafik!",
+      "hint": "Görme ve yürüme engelliler için neler var?",
+      "solutionSteps": "<ol><li>Engelli rampaları, asansörlü otobüsler, Braille haritalar, sesli trafik ışıkları ve akıllı bastonlar.</li></ol>",
+      "explanation": "Teknoloji herkesin eşit ve bağımsız hareket etmesini sağlar.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Tekerlekli sandalye kullanan bir yolcunun belediye otobüsüne güvenle binebilmesi için hangi donanım gereklidir?",
+        "options": [
+          "Yüksek merdivenli dar kapı",
+          "Sadece hızlı korna",
+          "Büyük bagaj rafı",
+          "Engelli rampası veya asansörlü biniş sistemi"
+        ],
+        "answerIndex": 3,
+        "explanation": "Alçak tabanlı, rampalı ve asansörlü araçlar erişilebilirliği sağlar."
+      }
+    },
+    {
+      "title": "Braille Harita ve Akıllı Baston",
+      "funIntro": "Görme engelliler için akıllı destek!",
+      "hint": "Sesli uyarı ve kabartmalı haritalar!",
+      "solutionSteps": "<ol><li>Braille haritalar dokunarak yön bulmayı, sesli trafik ışıkları yeşil ışığı duymayı, akıllı bastonlar engelleri algılamayı sağlar.</li></ol>",
+      "explanation": "Görme engelli yayalara her zaman saygı ve duyarlılık göstermeliyiz.",
+      "activity": {
+        "type": "tf",
+        "prompt": "Braille haritalar, sesli yönlendirme sistemleri ve akıllı bastonlar görme engelli bireylerin trafikte güvenle hareket etmesine yardımcı olur.",
+        "answer": true,
+        "explanation": "Doğru!"
+      }
+    },
+    {
+      "title": "Teknolojinin Çevre ve Enerjiye Katkısı",
+      "funIntro": "Elektrikli araçlar ve hızlı trenler!",
+      "hint": "Daha az yakıt, daha temiz hava!",
+      "solutionSteps": "<ol><li>Elektrikli araçlar ve hızlı trenler fosil yakıt tüketimini azaltarak enerji tasarrufu ve temiz çevre sağlar.</li></ol>",
+      "explanation": "Sürdürülebilir ulaşım geleceğimizi korur.",
+      "activity": {
+        "type": "tf",
+        "prompt": "Elektrikli araçlar ve elektrikli toplu taşıma sistemleri hava kirliliğini azaltıp enerji tasarrufuna katkı sağlar.",
+        "answer": true,
+        "explanation": "Doğru!"
+      }
+    },
+    {
+      "title": "Yanlış İfadeyi Bul! (Ünite 2)",
+      "funIntro": "4 bilgiden 1'i hatalı!",
+      "hint": "Meslekler ve kurumları dikkatle kontrol et.",
+      "solutionSteps": "<ol><li>Trenleri vatman değil, makinist kullanır! (Vatman tramvay/metro kullanır.)</li></ol>",
+      "explanation": "Makinist (tren) ve vatman (tramvay/metro) farkını unutma!",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Ulaşım meslekleri ve kurumlarıyla ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+        "options": [
+          "Şehirler arası yük ve yolcu trenlerini kullanan kişiye vatman denir.",
+          "Geminin seyrini ve yönetimini gerçekleştiren kişiye kaptan denir.",
+          "İlk yardım çantasının içeriğini Sağlık Bakanlığı belirler.",
+          "Geçiş üstünlüğü yalnızca acil görev hâlindeyken kullanılır."
+        ],
+        "answerIndex": 0,
+        "explanation": "Treni makinist, kent içi tramvay ve metroları vatman kullanır."
+      }
+    },
+    {
+      "title": "Ünite 2 Büyük Tekrar",
+      "funIntro": "Güvenli ve çağdaş yolculuk!",
+      "hint": "Toplu taşıma + kurumlar + teknoloji!",
+      "solutionSteps": "<ol><li>Doğru ulaşım seçimi, geçiş üstünlüğüne saygı, yolcu kuralları ve akıllı erişilebilir teknolojiler güvenli yolculuğun temelidir.</li></ol>",
+      "explanation": "Harika! 2. ünitenin tüm kazanımlarını ustalıkla tamamladın.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Aşağıdakilerden hangisi 2. ünitede öğrendiğimiz tüm güvenli yolculuk ilkelerine UYGUNDUR?",
+        "options": [
+          "Araç tamamen durmadan kapıdan atlar.",
+          "Durakta sıraya girer, inenlere öncelik verir, ambulansa yol açar ve engelli rampasını kapatmaz.",
+          "Geçiş üstünlüğü olan itfaiyeye yol vermez.",
+          "Durak dışında inmek için ısrar eder ve sürücüyle sohbet eder."
+        ],
+        "answerIndex": 1,
+        "explanation": "Tüm bu davranışlar bilinçli ve duyarlı bir yolcuyu gösterir."
+      }
+    }
+  ]
+}

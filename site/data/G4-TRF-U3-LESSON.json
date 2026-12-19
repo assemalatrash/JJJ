@@ -1,0 +1,304 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Trafik Güvenliği",
+    "subjectId": "TRF",
+    "unit": 3,
+    "lang": "tr",
+    "coverImage": "assets/img/g4_trf_u3_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-TRF-U3-LESSON",
+    "title": "3. Ünite: Trafikte Haklar, Sorumluluklar ve İletişim",
+    "subtitle": "Kazaların Nedenleri ve Önlemler • Tehlikeli Hareketler • Risk-Tehlike-Tehdit • Saygı, Sabır ve İletişim"
+  },
+  "cheatSheetHtml": "<div class=\"cheat-sheet\">\n      <h3>🤝 3. Ünite Hızlı Özet — Haklar, Sorumluluklar ve İletişim</h3>\n      <ul>\n        <li><strong>Kazaların 4 Nedeni:</strong> 1) İnsan kaynaklı (en büyük pay: hız, alkol, uykusuzluk, telefon, kemersizlik), 2) Taşıt kaynaklı (fren, lastik), 3) Hava koşulları (kar, yağmur, sis, buzlanma), 4) Yol kaynaklı (aydınlatma, eksik levha, bozuk zemin). Araçta <strong>yangın tüpü</strong> bulundurulmalı!</li>\n        <li><strong>Önlemler:</strong> Hem ön hem arka koltukta <strong>emniyet kemeri</strong>; <strong>10 yaşından küçük çocuklar</strong> ön koltuğa oturmaz; küçük çocuklar yaş/ağırlığa uygun <strong>çocuk güvenlik koltuğu</strong>nda gider.</li>\n        <li><strong>Tehlikeli Hareketler:</strong> Yük aracında yolcu, yolcu aracında yük taşınmaz; açık kasa ve yük üstünde yolculuk yapılmaz; araçlara tutunup asılınmaz; ayakta yolculukta tutamaklardan tutulur.</li>\n        <li><strong>Risk, Tehlike, Tehdit:</strong> Zarar verebilecek durum <em>tehlike</em>, gerçekleşme olasılığı <em>risk</em>, can/mal güvenliğine yönelen açık zarar potansiyeli <em>tehdit</em>tir.</li>\n        <li><strong>Haklar, İletişim ve Ekonomi:</strong> Sözlü, yazılı ve beden diliyle nazik iletişim; kurala uymayanı kırmadan uyarmak; engelli ve evcil hayvanlı yolcu haklarına saygı. Kurallara uymak canı, ruh sağlığını ve ülke ekonomisini korur.</li>\n      </ul>\n    </div>",
+  "slides": [
+    {
+      "stage": "A",
+      "title": "Kazaların En Büyük Sebebi Nedir?",
+      "curiosityHook": "Sence trafik kazalarının çoğu bozuk yollardan mı, yoksa insanların dikkatsizliğinden ve kural ihlallerinden mi kaynaklanır?",
+      "image": "assets/img/g4_trf_u3_cover.webp",
+      "imageCaption": "Saygılı, sabırlı ve kurallara uyan bireyler trafik kazalarını önler.",
+      "bodyHtml": "<p>Araştırmalar trafik kazalarının çok büyük bölümünün <strong>insan kaynaklı</strong> (hız, dikkatsizlik, telefonla uğraşma, emniyet kemeri takmama) olduğunu göstermektedir. Bu da kazaları önlemenin bizim elimizde olduğunu kanıtlar.</p>",
+      "activity": {
+        "type": "tf",
+        "prompt": "Trafik kazalarının büyük çoğunluğu insan kaynaklı hatalardan meydana geldiği için kurallara uyarak kazaların çoğu önlenebilir.",
+        "answer": true,
+        "explanation": "Doğru! Bilinçli davranışlar hayat kurtarır."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Emniyet Kemeri Neden Hayat Kurtarır?",
+      "curiosityHook": "Sadece ön koltukta mı, yoksa arka koltukta otururken de emniyet kemeri takmak gerekir?",
+      "bodyHtml": "<p><strong>Emniyet kemeri</strong>, ani fren veya çarpışma anında sürücü ve yolcuların araç içinde savrulmasını ve araçtan dışarı fırlamasını önler. Hem ön hem <strong>arka koltukta</strong> mutlaka takılmalıdır.</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Kısa mesafede veya arka koltukta yolculuk ederken emniyet kemeri takmakla ilgili doğru kural nedir?",
+        "options": [
+          "Arka koltukta takmaya gerek yoktur.",
+          "Sadece şehirler arası yollarda takılır.",
+          "Mesafe ne olursa olsun ön ve arka tüm koltuklarda mutlaka takılmalıdır.",
+          "Yalnızca sürücü taksa yeterlidir."
+        ],
+        "answerIndex": 2,
+        "explanation": "Emniyet kemeri tüm koltuklarda ve her mesafede hayat kurtarır."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Yük Aracında Yolculuk Olur mu?",
+      "curiosityHook": "Açık kasa bir kamyonetin arkasında yolculuk eden biri ani bir frende nasıl bir tehlikeyle karşılaşır?",
+      "bodyHtml": "<p>Her taşıt üretim amacına uygun kullanılmalıdır. <strong>Yük taşıtlarında yolcu</strong>, yolcu taşıtlarında yük taşınmaz; açık kasa ve yük üzerinde yolculuk yapmak son derece tehlikelidir.</p>",
+      "activity": {
+        "type": "tf",
+        "prompt": "Üzeri açık kamyonet kasasında veya yüklerin üzerinde yolculuk yapmak çok tehlikeli ve yasaktır.",
+        "answer": true,
+        "explanation": "Doğru! Kasis, hız değişimi ve hava koşulları ağır yaralanmalara yol açar."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Trafikte Nazik İletişim",
+      "curiosityHook": "Yaya geçidinde durup sana yol veren sürücüye gülümseyip el sallayarak teşekkür ettiğinde ortam nasıl değişir?",
+      "bodyHtml": "<p>Trafik yalnızca kurallar değil, aynı zamanda insanlar arası bir <strong>iletişim</strong> alanıdır. Sözlü, yazılı ve beden diliyle kurulan saygılı iletişim gerginliği azaltır, dayanışmayı artırır.</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Üst geçit varken yoldan geçmeye çalışan bir kişiyi nasıl uyarmak en doğrusudur?",
+        "options": [
+          "Bağırıp kızgın sözler söylemek",
+          "Kornaya uzun süre basmak",
+          "Alay etmek",
+          "'Güvenliğiniz için lütfen üst geçidi kullanır mısınız?' diyerek nazikçe uyarmak"
+        ],
+        "answerIndex": 3,
+        "explanation": "Kırmadan, nezaketle yapılan uyarı karşımızdakinin hatasını düzeltmesini kolaylaştırır."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Kazalar Ülke Ekonomisini Nasıl Etkiler?",
+      "curiosityHook": "Bir trafik kazasında yalnızca araçlar mı zarar görür, yoksa yollar, levhalar ve hastane giderleri de mi maliyet oluşturur?",
+      "bodyHtml": "<p>Trafik kurallarına uymak yalnızca canımızı değil, aynı zamanda <strong>aile bütçemizi, ülke ekonomisini ve ruh sağlığımızı</strong> da korur.</p>",
+      "activity": {
+        "type": "tf",
+        "prompt": "Trafik kazaları araçlara, yollara, levhalara ve ülke ekonomisine büyük zarar verir.",
+        "answer": true,
+        "explanation": "Doğru!"
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Trafik Kazalarının 4 Temel Nedeni",
+      "svgHtml": "<svg viewBox=\"0 0 680 250\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:680px;height:auto;border-radius:14px;background:#fff7ed;\">\n  <rect x=\"0\" y=\"0\" width=\"680\" height=\"250\" rx=\"14\" fill=\"#fff7ed\"/>\n  <text x=\"340\" y=\"34\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"18\" font-weight=\"800\" fill=\"#9a3412\">Trafik Kazalarının 4 Temel Nedeni</text>\n  <g font-family=\"system-ui,sans-serif\" text-anchor=\"middle\">\n    <rect x=\"20\" y=\"56\" width=\"150\" height=\"166\" rx=\"12\" fill=\"#ffffff\" stroke=\"#ef4444\" stroke-width=\"2.5\"/>\n    <text x=\"95\" y=\"86\" font-size=\"13.5\" font-weight=\"800\" fill=\"#b91c1c\">1. İnsan Kaynaklı</text>\n    <text x=\"95\" y=\"114\" font-size=\"11.5\" fill=\"#334155\">Aşırı hız, alkol,</text>\n    <text x=\"95\" y=\"132\" font-size=\"11.5\" fill=\"#334155\">uykusuzluk, hatalı</text>\n    <text x=\"95\" y=\"150\" font-size=\"11.5\" fill=\"#334155\">sollama, telefon,</text>\n    <text x=\"95\" y=\"168\" font-size=\"11.5\" fill=\"#334155\">kemer takmamak</text>\n    <text x=\"95\" y=\"200\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">(En büyük pay!)</text>\n\n    <rect x=\"184\" y=\"56\" width=\"150\" height=\"166\" rx=\"12\" fill=\"#ffffff\" stroke=\"#f59e0b\" stroke-width=\"2\"/>\n    <text x=\"259\" y=\"86\" font-size=\"13.5\" font-weight=\"800\" fill=\"#92400e\">2. Taşıt Kaynaklı</text>\n    <text x=\"259\" y=\"118\" font-size=\"11.5\" fill=\"#334155\">Fren arızası,</text>\n    <text x=\"259\" y=\"138\" font-size=\"11.5\" fill=\"#334155\">lastik patlaması,</text>\n    <text x=\"259\" y=\"158\" font-size=\"11.5\" fill=\"#334155\">mekanik bozukluk</text>\n    <text x=\"259\" y=\"198\" font-size=\"11\" font-weight=\"700\" fill=\"#b45309\">Düzenli bakım şart!</text>\n\n    <rect x=\"348\" y=\"56\" width=\"150\" height=\"166\" rx=\"12\" fill=\"#ffffff\" stroke=\"#0ea5e9\" stroke-width=\"2\"/>\n    <text x=\"423\" y=\"86\" font-size=\"13.5\" font-weight=\"800\" fill=\"#0369a1\">3. Hava Koşulları</text>\n    <text x=\"423\" y=\"118\" font-size=\"11.5\" fill=\"#334155\">Yoğun kar, yağmur,</text>\n    <text x=\"423\" y=\"138\" font-size=\"11.5\" fill=\"#334155\">sis, gizli buzlanma</text>\n    <text x=\"423\" y=\"158\" font-size=\"11.5\" fill=\"#334155\">ve fırtına</text>\n    <text x=\"423\" y=\"198\" font-size=\"11\" font-weight=\"700\" fill=\"#0284c7\">Kış lastiği &amp; dikkat!</text>\n\n    <rect x=\"512\" y=\"56\" width=\"150\" height=\"166\" rx=\"12\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"2\"/>\n    <text x=\"587\" y=\"86\" font-size=\"13.5\" font-weight=\"800\" fill=\"#334155\">4. Yol Kaynaklı</text>\n    <text x=\"587\" y=\"118\" font-size=\"11.5\" fill=\"#334155\">Yetersiz aydınlatma,</text>\n    <text x=\"587\" y=\"138\" font-size=\"11.5\" fill=\"#334155\">eksik trafik levhası,</text>\n    <text x=\"587\" y=\"158\" font-size=\"11.5\" fill=\"#334155\">bozuk yol zemini</text>\n    <text x=\"587\" y=\"198\" font-size=\"11\" font-weight=\"700\" fill=\"#475569\">Altyapı ve denetim!</text>\n  </g>\n</svg>",
+      "bodyHtml": "<p>Trafik kazaları dört ana nedenden kaynaklanır: <strong>1) İnsan kaynaklı</strong> (alkol, aşırı hız, hatalı sollama, uykusuzluk, cep telefonu, kemersizlik), <strong>2) Taşıt kaynaklı</strong> (fren arızası, lastik patlaması, mekanik bozukluk), <strong>3) Hava koşulları</strong> (kar, yağmur, sis, buzlanma), <strong>4) Yol kaynaklı</strong> (yetersiz aydınlatma, eksik levha, bozuk yol). Ayrıca <strong>otomobil yangınlarını</strong> önlemek için düzenli bakım yapılmalı, araçta <strong>yangın tüpü</strong> bulundurulmalı ve araç içinde çakmak vb. bırakılmamalıdır.</p>",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Kaza sebeplerini ait oldukları ana grupla eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "Araç kullanırken mesaj yazmak",
+            "right": "İnsan kaynaklı neden"
+          },
+          {
+            "id": "2",
+            "left": "Frenin tutmaması veya lastik patlaması",
+            "right": "Taşıt kaynaklı neden"
+          },
+          {
+            "id": "3",
+            "left": "Yoğun sis ve gizli buzlanma",
+            "right": "Hava koşullarından kaynaklı"
+          },
+          {
+            "id": "4",
+            "left": "Yolun aydınlatılmaması ve bozuk olması",
+            "right": "Yol kaynaklı neden"
+          }
+        ],
+        "explanation": "Dört kaza nedenini eksiksiz ayırdın!"
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Trafik Kazalarına Karşı Alınacak Önlemler",
+      "bodyHtml": "<ul><li><strong>10 yaşından küçük çocuklar ön koltuğa oturmamalıdır.</strong></li><li>Küçük çocuklar yaşlarına ve ağırlıklarına uygun <strong>çocuk güvenlik koltuğunda</strong> yolculuk etmelidir.</li><li>Ön ve arka tüm koltuklarda emniyet kemeri takılmalıdır.</li><li>Okul servislerinde ayakta gidilmez, camdan sarkılmaz, el-kol çıkarılmaz, sürücünün dikkati dağıtılmaz.</li><li>Araç bakımları düzenli yaptırılır; uykusuz, yorgun veya alkollü araç kullanılmaz.</li></ul>",
+      "activity": {
+        "type": "numeric",
+        "prompt": "Güvenlik kurallarına göre kaç yaşından küçük çocukların otomobillerde ön koltuğa oturmaması gerekir?",
+        "answer": 10,
+        "unit": "yaş",
+        "explanation": "10 yaşından küçük çocuklar arka koltukta ve çocuk güvenlik koltuğu/emniyet kemeriyle oturmalıdır."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Taşıt Trafiğinde Tehlikeli Hareketler",
+      "bodyHtml": "<p><strong>Tehlikeli hareketler:</strong> Yük taşıtlarında yolcu taşımak, açık kasada veya yük üzerinde oturmak, hareket hâlindeki veya duran araçların arkasına <strong>tutunmak / asılmak</strong>, duran aracın önünden/arkasından kontrolsüz geçmek ciddi kazalara yol açar.</p><p>Otobüs ve minibüslerde koltuklar doluysa ve ayakta yolculuk etmek zorundaysak, savrulma ve düşmeyi önlemek için <strong>tutunma yerlerinden (tutamaklardan)</strong> sıkıca tutunmalıyız.</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Koltukları tamamen dolu olan bir şehir içi otobüste ayakta yolculuk etmek zorunda kalan bir yolcu güvenliği için ne yapmalıdır?",
+        "options": [
+          "Düşme ve savrulmayı önlemek için tutamaklardan sıkıca tutunmalıdır.",
+          "Kapının hemen basamağında tutunmadan durmalıdır.",
+          "Koridorda yürüyerek oyun oynamalıdır.",
+          "Pencereden dışarı sarkmalıdır."
+        ],
+        "answerIndex": 0,
+        "explanation": "Ayakta yolculukta tutamaklardan sıkıca tutunmak ani frenlerde bizi korur."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Risk, Tehlike ve Tehdit Kavramları (TYMM)",
+      "bodyHtml": "<p>Güvenlik bilincinde üç önemli kavramı ayırt etmeliyiz:</p><ul><li><strong>Tehlike:</strong> Zarar veya yaralanmaya yol açabilecek durum ya da kaynaktır (örneğin ıslak ve buzlu yol, kırmızı ışıkta hızla gelen araç).</li><li><strong>Risk:</strong> Tehlikenin gerçekleşme ve zarara yol açma olasılığıdır (emniyet kemeri takmadan yola çıkmak yaralanma riskini büyütür).</li><li><strong>Tehdit:</strong> Can ve mal güvenliğine doğrudan yönelen ciddi zarar potansiyelidir.</li></ul>",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "Emniyet kemeri takmadan veya aşırı hızla yolculuk etmek, bir kazada ağır yaralanma ___ artırır.",
+        "wordBank": [
+          "riskini",
+          "konforunu",
+          "tasarrufunu",
+          "nezaketini"
+        ],
+        "answer": "riskini",
+        "explanation": "Kural ihlalleri kaza ve yaralanma riskini büyük ölçüde artırır."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Trafikte Haklarımız ve Sorumluluklarımız",
+      "bodyHtml": "<p>Yaya, yolcu ve sürücü olarak herkesin güvenli yollarda seyahat etme <strong>hakkı</strong>; buna karşılık kurallara uyma, başkalarını rahatsız etmeme ve kamu malını koruma <strong>sorumluluğu</strong> vardır.</p><p><strong>Özel Haklara Saygı:</strong> Engelli bireylerin erişim haklarına (rampa, özel koltuk, sesli ışık) ve taşıma kutusu/kurallarına uygun şekilde <strong>evcil hayvanıyla seyahat eden yolcuların</strong> hak ve sorumluluklarına saygı gösterilmelidir.</p>",
+      "activity": {
+        "type": "sortBuckets",
+        "prompt": "İfadeleri Trafikteki Haklarımız ve Sorumluluklarımız olarak sınıflandır.",
+        "buckets": [
+          {
+            "id": "h",
+            "label": "Trafikteki Haklarımız"
+          },
+          {
+            "id": "s",
+            "label": "Trafikteki Sorumluluklarımız"
+          }
+        ],
+        "items": [
+          {
+            "id": "1",
+            "label": "Güvenli yaya geçitlerinde araçların durmasını beklemek",
+            "bucketId": "h",
+            "bucket": "h"
+          },
+          {
+            "id": "2",
+            "label": "Kırmızı ışıkta beklemek ve kaldırımdan yürümek",
+            "bucketId": "s",
+            "bucket": "s"
+          },
+          {
+            "id": "3",
+            "label": "Engelli birey olarak erişilebilir toplu taşımadan yararlanmak",
+            "bucketId": "h",
+            "bucket": "h"
+          },
+          {
+            "id": "4",
+            "label": "Toplu taşıma araçlarını temiz tutup zarar vermemek",
+            "bucketId": "s",
+            "bucket": "s"
+          }
+        ],
+        "explanation": "Haklarımızı bilmek kadar sorumluluklarımızı yerine getirmek de görevimizdir."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Trafikte İletişim Türleri: Sözlü, Yazılı ve Beden Dili",
+      "bodyHtml": "<p>Trafikte üç biçimde iletişim kurarız: <strong>1) Sözlü iletişim</strong> (nazikçe yol istemek, teşekkür etmek, kırmadan uyarmak), <strong>2) Yazılı iletişim</strong> (trafik levhaları, yol çizgileri, bilgilendirme panoları), <strong>3) Beden dili / sözsüz iletişim</strong> (göz teması kurmak, el işaretiyle teşekkür etmek, trafik polisinin işaretleri). Sabırlı ve saygılı iletişim trafik stresini ve tartışmaları önler.</p>",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Trafikteki iletişim örneklerini türleriyle eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "Yol veren sürücüye gülümseyip el sallamak",
+            "right": "Beden dili (sözsüz iletişim)"
+          },
+          {
+            "id": "2",
+            "left": "Yol kenarındaki 'Yaya Geçidi' tabelası",
+            "right": "Yazılı / görsel iletişim"
+          },
+          {
+            "id": "3",
+            "left": "'Lütfen inmek için müsaade eder misiniz?' demek",
+            "right": "Sözlü iletişim"
+          },
+          {
+            "id": "4",
+            "left": "Kırmızı ışıkta sabırla beklemek",
+            "right": "Sorumluluk ve saygı davranışı"
+          }
+        ],
+        "explanation": "Doğru iletişim trafikte huzuru sağlar."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Trafikte Saygı, Sabır ve Nezaketle Uyarı",
+      "bodyHtml": "<p>Trafikte kurallara uymayan birini gördüğümüzde öfkeyle değil, <strong>nezaket çerçevesinde ve kırmadan</strong> uyarmalıyız. Aynı şekilde biri bizi hatamız konusunda uyardığında savunmaya geçmek yerine teşekkür edip hatamızı düzeltmeliyiz. Bu yaklaşım toplumda güven ve dayanışma duygusunu güçlendirir.</p>",
+      "activity": {
+        "type": "tf",
+        "prompt": "Bir başkası bizi trafik hatamız konusunda nazikçe uyardığında onu dikkate alıp hatamızı düzeltmek olgun ve sorumlu bir davranıştır.",
+        "answer": true,
+        "explanation": "Doğru!"
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Trafik Kurallarına Uymanın Bireysel ve Toplumsal Etkileri",
+      "bodyHtml": "<p>Trafik kurallarına uymak: <strong>1)</strong> Can ve mal kaybını önler, <strong>2)</strong> Zaman ve enerji tasarrufu sağlar, <strong>3)</strong> Yol, köprü, kaldırım ve levhaların zarar görmesini önleyerek <strong>ülke ekonomisine</strong> katkı sunar, <strong>4)</strong> Kazaların yol açtığı uzun tedavi süreçlerini ve <strong>ruh sağlığı üzerindeki olumsuz etkileri</strong> engeller.</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Trafik kazalarının yol açtığı sonuçlarla ilgili aşağıdakilerden hangisi YANLIŞTIR?",
+        "options": [
+          "Yaralanmalar uzun ve maliyetli tedavi süreçlerine yol açabilir.",
+          "Kazalar yalnızca araçlara zarar verir; insanın ruh sağlığını ve ülke ekonomisini etkilemez.",
+          "Kazazedeler iyileşse bile psikolojik etkisini uzun süre hissedebilir.",
+          "Yol, köprü ve levhaların onarımı ülke ekonomisine büyük yük getirir."
+        ],
+        "answerIndex": 1,
+        "explanation": "Kazalar hem cana hem ruh sağlığına hem de ülke ekonomisine ciddi zarar verir."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Trafik Bilinci Oluşturma ve Toplumsal Katılım",
+      "bodyHtml": "<p>Yollar ne kadar modern, cezalar ne kadar yüksek olursa olsun trafik güvenliği ancak <strong>bilinçli bireylerin olumlu tutum ve davranışlarıyla</strong> sağlanır. Okulda afiş ve broşür hazırlamak, okul geçitlerinde kurallara örnek olmak ve ailemize emniyet kemerini hatırlatmak hepimizin yapabileceği katkılardır.</p>",
+      "activity": {
+        "type": "tf",
+        "prompt": "Öğrenciler de okul panolarına bilgilendirici afişler hazırlayarak ve ailelerine kuralları hatırlatarak trafik bilincinin gelişmesine katkı sağlayabilir.",
+        "answer": true,
+        "explanation": "Doğru! Trafik güvenliği hepimizin ortak sorumluluğudur."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Örnek Olay Analizi: Telefon ve Dikkatsizlik",
+      "bodyHtml": "<p>Araç kullanırken cep telefonuna bakmak veya mesaj yazmak, sürücünün gözünü yoldan ayırmasına ve tepki süresinin uzamasına yol açar. Sıkışık trafikte bile ani fren yapan öndeki araca çarpma tehlikesi doğar; emniyet kemeri takılı değilse düşük hızda bile ciddi boyun ve baş yaralanmaları yaşanabilir.</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Trafik çok yavaş akarken cep telefonundan mesaj yazan bir sürücü için hangi değerlendirme DOĞRUDUR?",
+        "options": [
+          "Emniyet kemeri takıyorsa telefonla yazışabilir.",
+          "Trafik yavaş olduğu için hiçbir tehlike yoktur.",
+          "İnsan kaynaklı ciddi bir kural ihlali yapmakta ve kaza riskini artırmaktadır.",
+          "Yalnızca yol kaynaklı bir sorun yaşanmaktadır."
+        ],
+        "answerIndex": 2,
+        "explanation": "Araç kullanırken telefonla ilgilenmek her hızda tehlikeli bir insan kaynaklı hatadır."
+      }
+    }
+  ]
+}

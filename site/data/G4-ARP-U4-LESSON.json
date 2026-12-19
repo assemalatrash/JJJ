@@ -1,0 +1,372 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Arapça",
+    "subjectId": "ARP",
+    "unit": 4,
+    "lang": "ar",
+    "coverImage": "assets/img/g4_arp_u4_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-ARP-U4-LESSON",
+    "title": "4. Ünite: المَلابِسُ (Kıyafetler)",
+    "subtitle": "Harfler: س، ش، ص، ض • Kıyafetler Sözlüğü • هذا / هذِهِ • هَلْ ...؟ نَعَمْ / لا • Benim (-ي)"
+  },
+  "cheatSheetHtml": "<div class=\"cheat-sheet\">\n      <h3>👕 4. Ünite Hızlı Özet — المَلابِسُ</h3>\n      <ul>\n        <li><strong>Harfler:</strong> س (Sin — noktasız), ش (Şın — üstte 3 nokta), ص (Sad — noktasız kalın), ض (Dad — üstte 1 nokta kalın). Hepsi iki yandan birleşir.</li>\n        <li><strong>Kıyafetler (Eril — هذا):</strong> قَميص (gömlek), مِعْطَف (palto/mont), جَوْرَب (çorap), حِذاء (ayakkabı), شِبْشِب (terlik), فُسْتان (elbise), ثَوْب (giysi).</li>\n        <li><strong>Kıyafetler (Dişil — هذِهِ, sonu ة):</strong> قُبَّعَة (şapka), تَنُّورَة (etek), بُلوزَة (bluz).</li>\n        <li><strong>Soru ve Cevap:</strong> هَلْ هذا قَميص؟ → نَعَمْ، هذا قَميص / لا، هذا مِعْطَف.</li>\n        <li><strong>Benim Eki (-ي):</strong> قَميصي جَميل (Gömleğim güzel), مِعْطَفي أَحْمَر (Paltom kırmızı), مَلابِسي جَميلَة (Kıyafetlerim güzel).</li>\n      </ul>\n    </div>",
+  "slides": [
+    {
+      "stage": "A",
+      "title": "Dolabımızda Neler Var? (المَلابِسُ)",
+      "curiosityHook": "Soğuk kış gününde palto ve şapka, yazın ince gömlek ve terlik giyeriz. Peki bu kıyafetlerin Arapça adlarını biliyor musun?",
+      "image": "assets/img/g4_arp_u4_cover.webp",
+      "imageCaption": "Kıyafetleri öğrenirken işaret sözcüklerini de keşfedeceğiz.",
+      "tts": {
+        "text": "قَميص، مِعْطَف، قُبَّعَة، حِذاء، تَنُّورَة.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      },
+      "bodyHtml": "<p>4. ünitede <strong>س، ش، ص، ض</strong> harflerini, kıyafet isimlerini ve Arapçanın en önemli iki işaret sözcüğünü (<strong>هذا</strong> ve <strong>هذِهِ</strong>) öğreneceğiz.</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "'المَلابِس' kelimesinin Türkçe anlamı nedir?",
+        "options": [
+          "Hobiler",
+          "Meyveler",
+          "Kıyafetler / Giysiler",
+          "Ulaşım araçları"
+        ],
+        "answerIndex": 2,
+        "explanation": "المَلابِس = kıyafetler."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "İki Çift Kardeş Harf: س–ش ve ص–ض",
+      "curiosityHook": "Üç dişli س ile 3 noktalı ش; yuvarlak gövdeli ص ile 1 noktalı ض! İkisini tanımak çok keyifli!",
+      "svgHtml": "<svg viewBox=\"0 0 640 232\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:12px;background:#f0f9ff;\">\n  <text x=\"320\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#0369a1\">حُروفُ الوَحْدَةِ الرّابِعَة — 4. Ünite Harfleri (س، ش، ص، ض)</text>\n  <g font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#fff\">\n    <rect x=\"20\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#0284c7\"/><text x=\"75\" y=\"54\">آخر الكلمة (Sonda)</text>\n    <rect x=\"140\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#0d9488\"/><text x=\"195\" y=\"54\">وسط الكلمة (Ortada)</text>\n    <rect x=\"260\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#2563eb\"/><text x=\"315\" y=\"54\">أول الكلمة (Başta)</text>\n    <rect x=\"380\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#7c3aed\"/><text x=\"435\" y=\"54\">منفصل (Tek)</text>\n    <rect x=\"500\" y=\"36\" width=\"120\" height=\"28\" rx=\"6\" fill=\"#0f172a\"/><text x=\"560\" y=\"54\">اسم الحرف</text>\n  </g>\n  <rect x=\"20\" y=\"70\" width=\"600\" height=\"34\" rx=\"6\" fill=\"#ffffff\" stroke=\"#bae6fd\"/>\n  <g font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">\n    <text x=\"75\" y=\"93\">ـس</text>\n    <text x=\"195\" y=\"93\">ـسـ</text>\n    <text x=\"315\" y=\"93\">سـ</text>\n    <text x=\"435\" y=\"93\">س</text>\n    <text x=\"560\" y=\"92\" font-size=\"14\" fill=\"#0369a1\">سين (Sin)</text>\n  </g>\n  <rect x=\"20\" y=\"110\" width=\"600\" height=\"34\" rx=\"6\" fill=\"#e0f2fe\" stroke=\"#bae6fd\"/>\n  <g font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">\n    <text x=\"75\" y=\"133\">ـش</text>\n    <text x=\"195\" y=\"133\">ـشـ</text>\n    <text x=\"315\" y=\"133\">شـ</text>\n    <text x=\"435\" y=\"133\">ش</text>\n    <text x=\"560\" y=\"132\" font-size=\"14\" fill=\"#0369a1\">شين (Şın)</text>\n  </g>\n  <rect x=\"20\" y=\"150\" width=\"600\" height=\"34\" rx=\"6\" fill=\"#ffffff\" stroke=\"#bae6fd\"/>\n  <g font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">\n    <text x=\"75\" y=\"173\">ـص</text>\n    <text x=\"195\" y=\"173\">ـصـ</text>\n    <text x=\"315\" y=\"173\">صـ</text>\n    <text x=\"435\" y=\"173\">ص</text>\n    <text x=\"560\" y=\"172\" font-size=\"14\" fill=\"#0369a1\">صاد (Sad)</text>\n  </g>\n  <rect x=\"20\" y=\"190\" width=\"600\" height=\"34\" rx=\"6\" fill=\"#e0f2fe\" stroke=\"#bae6fd\"/>\n  <g font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">\n    <text x=\"75\" y=\"213\">ـض</text>\n    <text x=\"195\" y=\"213\">ـضـ</text>\n    <text x=\"315\" y=\"213\">ضـ</text>\n    <text x=\"435\" y=\"213\">ض</text>\n    <text x=\"560\" y=\"212\" font-size=\"14\" fill=\"#0369a1\">ضاد (Dad)</text>\n  </g>\n</svg>",
+      "tts": {
+        "text": "سين، شين، صاد، ضاد.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      },
+      "bodyHtml": "<p><strong>س (Sin)</strong> ince 's', <strong>ش (Şın)</strong> 'ş' sesi verir. <strong>ص (Sad)</strong> kalın 's', <strong>ض (Dad)</strong> Arapçaya özgü kalın 'd' sesidir. Dördü de hem önceki hem sonraki harfe birleşir.</p>",
+      "activity": {
+        "type": "tf",
+        "prompt": "س، ش، ص، ض harflerinin dördü de kendilerinden sonraki harfe birleşebilir.",
+        "answer": true,
+        "explanation": "Doğru! Dördü de iki yandan birleşen harflerdir."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "هذا (Bu-Eril) ve هذِهِ (Bu-Dişil)",
+      "curiosityHook": "Arapçada kelimelerin sonunda 'ة' (kapalı te) varsa neden 'هذا' değil de 'هذِهِ' deriz?",
+      "tts": {
+        "text": "هذا قَميص. هذِهِ قُبَّعَة.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      },
+      "bodyHtml": "<p>Sonunda kapalı te (<strong>ة</strong>) <em>olmayan</em> kıyafetler için <strong>هذا</strong> (هذا قَميص، هذا حِذاء), sonunda <strong>ة</strong> <em>bulunan</em> dişil kıyafetler için <strong>هذِهِ</strong> (هذِهِ قُبَّعَة، هذِهِ تَنُّورَة، هذِهِ بُلوزَة) kullanılır!</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Sonunda 'ة' bulunduğu için 'هذِهِ' ile kullanılması gereken kıyafet hangisidir?",
+        "options": [
+          "مِعْطَف (palto)",
+          "حِذاء (ayakkabı)",
+          "قَميص (gömlek)",
+          "تَنُّورَة (etek)"
+        ],
+        "answerIndex": 3,
+        "explanation": "تَنُّورَة kelimesi dişil (ة) olduğu için 'هذِهِ تَنُّورَة' denir."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Evet (نَعَمْ) ve Hayır (لا) Soruları",
+      "curiosityHook": "Bir kıyafeti gösterip 'Bu çorap mı?' diye sormak için cümlenin başına hangi tek kelimeyi ekleriz?",
+      "tts": {
+        "text": "هَلْ هذا جَوْرَب؟ نَعَمْ، هذا جَوْرَب.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      },
+      "bodyHtml": "<p>Cümlenin başına <strong>هَلْ</strong> getirince soru olur: <strong>هَلْ هذا جَوْرَب؟</strong> (Bu çorap mı?)<br/>Doğruysa: <strong>نَعَمْ، هذا جَوْرَب.</strong> | Yanlışsa: <strong>لا، هذا مِعْطَف.</strong></p>",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "'Evet, bu bir şapkadır' demek için '___، هذِهِ قُبَّعَة' deriz.",
+        "wordBank": [
+          "نَعَمْ",
+          "لا",
+          "مِنْ",
+          "أَيْنَ"
+        ],
+        "answer": "نَعَمْ",
+        "explanation": "نَعَمْ = Evet."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Benim Kıyafetim! (ـي Eki)",
+      "curiosityHook": "قَميص (gömlek) kelimesinin sonuna 'ـي' eklersek 'benim gömleğim' (قَميصي) olur!",
+      "tts": {
+        "text": "قَميصي جَميل. مِعْطَفي أَحْمَر. مَلابِسي جَميلَة.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      },
+      "bodyHtml": "<p>Kelimenin sonuna eklenen <strong>ـي</strong> harfi 'benim' anlamı katar: <strong>قَميصي جَميل</strong> (Gömleğim güzel), <strong>مِعْطَفي أَحْمَر</strong> (Paltom kırmızı), <strong>مَلابِسي جَميلَة</strong> (Kıyafetlerim güzel).</p>",
+      "activity": {
+        "type": "tf",
+        "prompt": "'مِعْطَفي أَحْمَر' cümlesi 'Paltom kırmızıdır' anlamına gelir.",
+        "answer": true,
+        "explanation": "Doğru! مِعْطَف = palto, مِعْطَفي = paltom, أَحْمَر = kırmızı."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Sin (س) ve Şın (ش) Harfleri",
+      "svgHtml": "<svg viewBox=\"0 0 640 232\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:12px;background:#f0f9ff;\">\n  <text x=\"320\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#0369a1\">حُروفُ الوَحْدَةِ الرّابِعَة — 4. Ünite Harfleri (س، ش، ص، ض)</text>\n  <g font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#fff\">\n    <rect x=\"20\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#0284c7\"/><text x=\"75\" y=\"54\">آخر الكلمة (Sonda)</text>\n    <rect x=\"140\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#0d9488\"/><text x=\"195\" y=\"54\">وسط الكلمة (Ortada)</text>\n    <rect x=\"260\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#2563eb\"/><text x=\"315\" y=\"54\">أول الكلمة (Başta)</text>\n    <rect x=\"380\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#7c3aed\"/><text x=\"435\" y=\"54\">منفصل (Tek)</text>\n    <rect x=\"500\" y=\"36\" width=\"120\" height=\"28\" rx=\"6\" fill=\"#0f172a\"/><text x=\"560\" y=\"54\">اسم الحرف</text>\n  </g>\n  <rect x=\"20\" y=\"70\" width=\"600\" height=\"34\" rx=\"6\" fill=\"#ffffff\" stroke=\"#bae6fd\"/>\n  <g font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">\n    <text x=\"75\" y=\"93\">ـس</text>\n    <text x=\"195\" y=\"93\">ـسـ</text>\n    <text x=\"315\" y=\"93\">سـ</text>\n    <text x=\"435\" y=\"93\">س</text>\n    <text x=\"560\" y=\"92\" font-size=\"14\" fill=\"#0369a1\">سين (Sin)</text>\n  </g>\n  <rect x=\"20\" y=\"110\" width=\"600\" height=\"34\" rx=\"6\" fill=\"#e0f2fe\" stroke=\"#bae6fd\"/>\n  <g font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">\n    <text x=\"75\" y=\"133\">ـش</text>\n    <text x=\"195\" y=\"133\">ـشـ</text>\n    <text x=\"315\" y=\"133\">شـ</text>\n    <text x=\"435\" y=\"133\">ش</text>\n    <text x=\"560\" y=\"132\" font-size=\"14\" fill=\"#0369a1\">شين (Şın)</text>\n  </g>\n  <rect x=\"20\" y=\"150\" width=\"600\" height=\"34\" rx=\"6\" fill=\"#ffffff\" stroke=\"#bae6fd\"/>\n  <g font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">\n    <text x=\"75\" y=\"173\">ـص</text>\n    <text x=\"195\" y=\"173\">ـصـ</text>\n    <text x=\"315\" y=\"173\">صـ</text>\n    <text x=\"435\" y=\"173\">ص</text>\n    <text x=\"560\" y=\"172\" font-size=\"14\" fill=\"#0369a1\">صاد (Sad)</text>\n  </g>\n  <rect x=\"20\" y=\"190\" width=\"600\" height=\"34\" rx=\"6\" fill=\"#e0f2fe\" stroke=\"#bae6fd\"/>\n  <g font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">\n    <text x=\"75\" y=\"213\">ـض</text>\n    <text x=\"195\" y=\"213\">ـضـ</text>\n    <text x=\"315\" y=\"213\">ضـ</text>\n    <text x=\"435\" y=\"213\">ض</text>\n    <text x=\"560\" y=\"212\" font-size=\"14\" fill=\"#0369a1\">ضاد (Dad)</text>\n  </g>\n</svg>",
+      "tts": {
+        "text": "سَ سَمَك، سُ سُلَّم، سِ سِباحَة. شَ شَجَرَة، شُ شُبّاك، شِ شِتاء.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      },
+      "bodyHtml": "<p><strong>س (Sin):</strong> سَمَك (balık), ساعَة (saat), سُلَّم (merdiven), سِباحَة (yüzme), مَلابِس (kıyafetler).<br/><strong>ش (Şın — 3 nokta):</strong> شَجَرَة (ağaç), شَمْس (güneş), شُبّاك (pencere), شِتاء (kış), شِبْشِب (terlik).</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "'شِتاء' (kış) kelimesinin ilk harfi ve harekesi hangisidir?",
+        "options": [
+          "شِ (Kesra)",
+          "سِ (Sin)",
+          "شَ (Fetha)",
+          "شُ (Damme)"
+        ],
+        "answerIndex": 0,
+        "explanation": "شِتاء kesralı Şın (شِ) ile başlar."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Sad (ص) ve Dad (ض) Harfleri",
+      "tts": {
+        "text": "صَ صَلاة، صُ صُنْدوق، صِ صِفْر. ضَ ضَباب، ضُ ضُيوف، ضِ ضِفْدَع.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      },
+      "bodyHtml": "<p><strong>ص (Sad — noktasız):</strong> صَباح (sabah), صَلاة (namaz), صُنْدوق (sandık), صِفْر (sıfır), قَميص (gömlek).<br/><strong>ض (Dad — üstte 1 nokta):</strong> ضِفْدَع (kurbağa), ضُيوف (misafirler), أَخْضَر (yeşil), أَبْيَض (beyaz), رِياضَة (spor).</p>",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Kelimeleri Türkçe anlamlarıyla eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "سَمَك",
+            "right": "Balık"
+          },
+          {
+            "id": "2",
+            "left": "شَمْس",
+            "right": "Güneş"
+          },
+          {
+            "id": "3",
+            "left": "صُنْدوق",
+            "right": "Sandık / Kutu"
+          },
+          {
+            "id": "4",
+            "left": "ضِفْدَع",
+            "right": "Kurbağa"
+          }
+        ],
+        "explanation": "س، ش، ص، ض harflerinin ses ve şekil farklarını ayırt edebiliyorsun."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "9 Temel Kıyafet Kelimesi",
+      "tts": {
+        "text": "قَميص، قُبَّعَة، مِعْطَف، شِبْشِب، تَنُّورَة، جَوْرَب، حِذاء، بُلوزَة، فُسْتان.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      },
+      "bodyHtml": "<ul><li><strong>قَميص:</strong> Gömlek | <strong>مِعْطَف:</strong> Palto/Mont | <strong>فُسْتان:</strong> Elbise</li><li><strong>جَوْرَب:</strong> Çorap | <strong>حِذاء:</strong> Ayakkabı | <strong>شِبْشِب:</strong> Terlik</li><li><strong>قُبَّعَة:</strong> Şapka | <strong>تَنُّورَة:</strong> Etek | <strong>بُلوزَة:</strong> Bluz</li></ul>",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Kıyafetleri Türkçe karşılıklarıyla eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "مِعْطَف",
+            "right": "Palto / Mont"
+          },
+          {
+            "id": "2",
+            "left": "جَوْرَب",
+            "right": "Çorap"
+          },
+          {
+            "id": "3",
+            "left": "قُبَّعَة",
+            "right": "Şapka"
+          },
+          {
+            "id": "4",
+            "left": "حِذاء",
+            "right": "Ayakkabı"
+          }
+        ],
+        "explanation": "Kıyafet sözlüğünü eksiksiz tanıdın!"
+      }
+    },
+    {
+      "stage": "B",
+      "title": "هذا mı, هذِهِ mi? Sınıflandırma",
+      "bodyHtml": "<p>Altın kuralı uygula: Kelimenin sonunda <strong>ة</strong> varsa <strong>هذِهِ</strong>, yoksa <strong>هذا</strong> kullan!</p>",
+      "activity": {
+        "type": "sortBuckets",
+        "prompt": "Kıyafetleri doğru işaret sözcüğüne göre grupla.",
+        "buckets": [
+          {
+            "id": "m",
+            "label": "هذا (Eril)"
+          },
+          {
+            "id": "f",
+            "label": "هذِهِ (Dişil — ة)"
+          }
+        ],
+        "items": [
+          {
+            "id": "1",
+            "label": "قَميص",
+            "bucketId": "m",
+            "bucket": "m"
+          },
+          {
+            "id": "2",
+            "label": "قُبَّعَة",
+            "bucketId": "f",
+            "bucket": "f"
+          },
+          {
+            "id": "3",
+            "label": "فُسْتان",
+            "bucketId": "m",
+            "bucket": "m"
+          },
+          {
+            "id": "4",
+            "label": "بُلوزَة",
+            "bucketId": "f",
+            "bucket": "f"
+          }
+        ],
+        "explanation": "قُبَّعَة ve بُلوزَة sonunda ة taşıdığı için هذِهِ alır."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "هَلْ ...؟ Soru-Cevap Diyalogları",
+      "tts": {
+        "text": "هَلْ هذا قَميص؟ لا، هذا مِعْطَف. هَلْ هذِهِ قُبَّعَة؟ نَعَمْ، هذِهِ قُبَّعَة.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      },
+      "bodyHtml": "<div class='info-card'><p><strong>Soru 1:</strong> هَلْ هذا قَميص؟ → <strong>لا، هذا مِعْطَف.</strong> (Hayır, bu palto.)<br/><strong>Soru 2:</strong> هَلْ هذِهِ بُلوزَة؟ → <strong>لا، هذِهِ تَنُّورَة.</strong> (Hayır, bu etek.)</p></div>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Elinde ayakkabı (حِذاء) tutan birine 'هَلْ هذا شِبْشِب؟' (Bu terlik mi?) diye sorulursa doğru cevap ne olur?",
+        "options": [
+          "لا، هذِهِ قُبَّعَة.",
+          "لا، هذا حِذاء.",
+          "نَعَمْ، هذا قَميص.",
+          "نَعَمْ، هذا شِبْشِب."
+        ],
+        "answerIndex": 1,
+        "explanation": "Ayakkabı olduğu için 'لا، هذا حِذاء' (Hayır, bu ayakkabı) denir."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Sıfatlarla Kıyafet Tanımlama",
+      "tts": {
+        "text": "قَميصي جَميل. مِعْطَفي أَحْمَر. مَلابِسي جَميلَة.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      },
+      "bodyHtml": "<p>Arapçada sıfat, isimden <strong>sonra</strong> gelir: <strong>قَميصي جَميل</strong> (Gömleğim güzel), <strong>مِعْطَفي أَحْمَر</strong> (Paltom kırmızı). Çoğul kıyafetler (مَلابِس) dişil sıfat alır: <strong>مَلابِسي جَميلَة</strong>.</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "'Gömleğim güzeldir' cümlesinin Arapçası hangisidir?",
+        "options": [
+          "حِذائي تَنُّورَة.",
+          "جَوْرَبي شِبْشِب.",
+          "قَميصي جَميل.",
+          "قُبَّعَتي أَحْمَر."
+        ],
+        "answerIndex": 2,
+        "explanation": "قَميصي = gömleğim, جَميل = güzel."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Eksik Harf Tamamlama (س، ش، ص، ض)",
+      "bodyHtml": "<p>Sesleri dikkatle ayırt et: <strong>سِتارَة</strong> (perde), <strong>صَغير</strong> (küçük), <strong>ضَمان</strong> (garanti), <strong>شَعْر</strong> (saç), <strong>أَسْوَد</strong> (siyah), <strong>رِياضِيّات</strong> (matematik).</p>",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "'___غير' (küçük) kelimesinin başındaki eksik harf hangisidir?",
+        "wordBank": [
+          "صَ",
+          "سَ",
+          "شَ",
+          "ضَ"
+        ],
+        "answer": "صَ",
+        "explanation": "صَغير kelimesi kalın Sad (صَ) harfiyle başlar."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Mevsime Uygun Kıyafet Seçimi",
+      "bodyHtml": "<p>Kışın (<strong>شِتاء</strong>) <strong>مِعْطَف</strong> (palto) ve <strong>جَوْرَب</strong> (çorap); yazın (<strong>صَيْف</strong>) ince <strong>قَميص</strong> (gömlek) ve <strong>شِبْشِب</strong> (terlik) giyeriz.</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Kış mevsiminde (شِتاء) soğuktan korunmak için giydiğimiz kıyafet hangisidir?",
+        "options": [
+          "رُمّان (nar)",
+          "شِبْشِب (terlik)",
+          "تِلْفاز (televizyon)",
+          "مِعْطَف (palto)"
+        ],
+        "answerIndex": 3,
+        "explanation": "مِعْطَف kışlık palto/mont demektir."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "س، ش، ص، ض Harf Avı",
+      "bodyHtml": "<p>Bir kelimede birden fazla tanıdık harf bulunabilir: <strong>شِبْشِب</strong> (iki ش), <strong>قَميص</strong> (sonda ص), <strong>مَلابِس</strong> (sonda س), <strong>رِياضَة</strong> (ortada ض).</p>",
+      "activity": {
+        "type": "tf",
+        "prompt": "'قَميص' (gömlek) kelimesinin son harfi ص (Sad) harfidir.",
+        "answer": true,
+        "explanation": "Doğru! قَميص kelimesi ص ile biter."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "4. Ünite Özet Kontrolü",
+      "bodyHtml": "<p>Harika! Artık 15 Arapça harfi tanıyor, kıyafetleri biliyor ve هذا/هذِهِ ile soru-cevap kurabiliyorsun.</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Aşağıdaki eşleştirmelerden hangisi YANLIŞTIR?",
+        "options": [
+          "هذا تَنُّورَة",
+          "هذِهِ تَنُّورَة",
+          "هذا مِعْطَف",
+          "هذِهِ قُبَّعَة"
+        ],
+        "answerIndex": 0,
+        "explanation": "تَنُّورَة dişil (ة) olduğu için هذا değil هذِهِ ile kullanılır."
+      }
+    }
+  ]
+}

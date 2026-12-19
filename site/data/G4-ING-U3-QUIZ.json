@@ -1,0 +1,247 @@
+{
+  "meta": {
+    "id": "G4-ING-U3-QUIZ",
+    "title": "Unit 3: Cartoon Characters — Değerlendirme Sınavı",
+    "subtitle": "Yetenekler, Sahiplik ve Kahraman Senaryoları (100 Puan)",
+    "grade": 4,
+    "subject": "İngilizce",
+    "subjectId": "ING",
+    "unit": 3,
+    "lang": "en",
+    "maxAttempts": 4,
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır."
+  },
+  "sections": [
+    {
+      "title": "Bölüm 1: Dinleme ve Anlama (Listening)",
+      "questions": [
+        {
+          "id": "u3-q-01",
+          "type": "mcq",
+          "points": 8,
+          "tts": {
+            "text": "Foxy can play the guitar and swim, but she can't fly.",
+            "lang": "en-US",
+            "label": "Listen / Dinle"
+          },
+          "prompt": "Listen! What CAN'T Foxy do?",
+          "options": [
+            "Fly",
+            "Swim",
+            "Play the guitar",
+            "Jump"
+          ],
+          "answerIndex": 0,
+          "speakOptions": true,
+          "explanation": "Kayıtta <b>she can't fly</b> (uçamaz) ifadesi geçmektedir."
+        },
+        {
+          "id": "u3-q-02",
+          "type": "mcq",
+          "points": 8,
+          "tts": {
+            "text": "A: Whose bike is this? B: It is Ali's. It is his bike.",
+            "lang": "en-US",
+            "label": "Listen / Dinle"
+          },
+          "prompt": "Listen! Whose bike is it?",
+          "options": [
+            "Zeynep's bike",
+            "Ali's bike",
+            "Foxy's bike",
+            "Melo's bike"
+          ],
+          "answerIndex": 1,
+          "explanation": "Kayıtta <b>It is Ali's. It is his bike</b> denmektedir."
+        },
+        {
+          "id": "u3-q-03",
+          "type": "mcq",
+          "points": 7,
+          "tts": {
+            "text": "Can you take pictures? Yes, I can! This is my camera.",
+            "lang": "en-US",
+            "label": "Listen / Dinle"
+          },
+          "prompt": "Listen! What object does the speaker have?",
+          "options": [
+            "A kite",
+            "A guitar",
+            "A camera",
+            "A puzzle"
+          ],
+          "answerIndex": 2,
+          "speakOptions": true,
+          "explanation": "Konuşmacı <b>This is my camera</b> demektedir."
+        }
+      ]
+    },
+    {
+      "title": "Bölüm 2: Görsel ve Tablo Yorumlama",
+      "questions": [
+        {
+          "id": "u3-q-04",
+          "type": "mcq",
+          "points": 7,
+          "svgHtml": "<svg viewBox=\"0 0 600 220\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:600px;border-radius:14px;background:#fff7ed;border:2px solid #fdba74;\">\n  <text x=\"300\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#9a3412\">Original Hero Ability Chart (Can ✓ / Can't ✗)</text>\n  <g font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\">\n    <rect x=\"20\" y=\"45\" width=\"560\" height=\"32\" rx=\"6\" fill=\"#ffedd5\"/>\n    <text x=\"105\" y=\"66\" font-weight=\"bold\" fill=\"#7c2d12\">Hero</text>\n    <text x=\"235\" y=\"66\" font-weight=\"bold\" fill=\"#7c2d12\">Fly</text>\n    <text x=\"345\" y=\"66\" font-weight=\"bold\" fill=\"#7c2d12\">Swim</text>\n    <text x=\"455\" y=\"66\" font-weight=\"bold\" fill=\"#7c2d12\">Play Guitar</text>\n    <text x=\"545\" y=\"66\" font-weight=\"bold\" fill=\"#7c2d12\">Jump</text>\n    <text x=\"105\" y=\"106\" font-weight=\"bold\" fill=\"#1e293b\">🦊 Foxy</text><text x=\"235\" y=\"106\" fill=\"#dc2626\" font-size=\"16\">✗</text><text x=\"345\" y=\"106\" fill=\"#16a34a\" font-size=\"16\">✓</text><text x=\"455\" y=\"106\" fill=\"#16a34a\" font-size=\"16\">✓</text><text x=\"545\" y=\"106\" fill=\"#16a34a\" font-size=\"16\">✓</text>\n    <text x=\"105\" y=\"142\" font-weight=\"bold\" fill=\"#1e293b\">🤖 Robo-Bit</text><text x=\"235\" y=\"142\" fill=\"#16a34a\" font-size=\"16\">✓</text><text x=\"345\" y=\"142\" fill=\"#dc2626\" font-size=\"16\">✗</text><text x=\"455\" y=\"142\" fill=\"#16a34a\" font-size=\"16\">✓</text><text x=\"545\" y=\"142\" fill=\"#16a34a\" font-size=\"16\">✓</text>\n    <text x=\"105\" y=\"178\" font-weight=\"bold\" fill=\"#1e293b\">🐼 Melo Panda</text><text x=\"235\" y=\"178\" fill=\"#dc2626\" font-size=\"16\">✗</text><text x=\"345\" y=\"178\" fill=\"#16a34a\" font-size=\"16\">✓</text><text x=\"455\" y=\"178\" fill=\"#dc2626\" font-size=\"16\">✗</text><text x=\"545\" y=\"178\" fill=\"#16a34a\" font-size=\"16\">✓</text>\n  </g>\n</svg>",
+          "prompt": "Look at the chart. Who can FLY?",
+          "options": [
+            "Foxy",
+            "Melo Panda",
+            "All of them",
+            "Robo-Bit"
+          ],
+          "answerIndex": 3,
+          "explanation": "Tabloda Fly sütununda yalnızca <b>Robo-Bit</b> ✓ işaretlidir."
+        },
+        {
+          "id": "u3-q-05",
+          "type": "mcq",
+          "points": 7,
+          "svgHtml": "<svg viewBox=\"0 0 600 220\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:600px;border-radius:14px;background:#fff7ed;border:2px solid #fdba74;\">\n  <text x=\"300\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#9a3412\">Original Hero Ability Chart (Can ✓ / Can't ✗)</text>\n  <g font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\">\n    <rect x=\"20\" y=\"45\" width=\"560\" height=\"32\" rx=\"6\" fill=\"#ffedd5\"/>\n    <text x=\"105\" y=\"66\" font-weight=\"bold\" fill=\"#7c2d12\">Hero</text>\n    <text x=\"235\" y=\"66\" font-weight=\"bold\" fill=\"#7c2d12\">Fly</text>\n    <text x=\"345\" y=\"66\" font-weight=\"bold\" fill=\"#7c2d12\">Swim</text>\n    <text x=\"455\" y=\"66\" font-weight=\"bold\" fill=\"#7c2d12\">Play Guitar</text>\n    <text x=\"545\" y=\"66\" font-weight=\"bold\" fill=\"#7c2d12\">Jump</text>\n    <text x=\"105\" y=\"106\" font-weight=\"bold\" fill=\"#1e293b\">🦊 Foxy</text><text x=\"235\" y=\"106\" fill=\"#dc2626\" font-size=\"16\">✗</text><text x=\"345\" y=\"106\" fill=\"#16a34a\" font-size=\"16\">✓</text><text x=\"455\" y=\"106\" fill=\"#16a34a\" font-size=\"16\">✓</text><text x=\"545\" y=\"106\" fill=\"#16a34a\" font-size=\"16\">✓</text>\n    <text x=\"105\" y=\"142\" font-weight=\"bold\" fill=\"#1e293b\">🤖 Robo-Bit</text><text x=\"235\" y=\"142\" fill=\"#16a34a\" font-size=\"16\">✓</text><text x=\"345\" y=\"142\" fill=\"#dc2626\" font-size=\"16\">✗</text><text x=\"455\" y=\"142\" fill=\"#16a34a\" font-size=\"16\">✓</text><text x=\"545\" y=\"142\" fill=\"#16a34a\" font-size=\"16\">✓</text>\n    <text x=\"105\" y=\"178\" font-weight=\"bold\" fill=\"#1e293b\">🐼 Melo Panda</text><text x=\"235\" y=\"178\" fill=\"#dc2626\" font-size=\"16\">✗</text><text x=\"345\" y=\"178\" fill=\"#16a34a\" font-size=\"16\">✓</text><text x=\"455\" y=\"178\" fill=\"#dc2626\" font-size=\"16\">✗</text><text x=\"545\" y=\"178\" fill=\"#16a34a\" font-size=\"16\">✓</text>\n  </g>\n</svg>",
+          "prompt": "Look at the chart. Which sentence is TRUE about Melo Panda?",
+          "options": [
+            "He can swim and jump.",
+            "He can play the guitar.",
+            "He can fly.",
+            "He can't swim."
+          ],
+          "answerIndex": 0,
+          "speakOptions": true,
+          "explanation": "Melo Panda satırında Swim: ✓ ve Jump: ✓ vardır."
+        },
+        {
+          "id": "u3-q-06",
+          "type": "mcq",
+          "points": 7,
+          "image": "assets/img/g4_ing_u3_possessions.webp",
+          "prompt": "Look at the picture. Which object do you fly on a windy day?",
+          "options": [
+            "camera",
+            "kite",
+            "guitar",
+            "piano"
+          ],
+          "answerIndex": 1,
+          "speakOptions": true,
+          "explanation": "Rüzgarlı günde uçurulan eşya <b>kite</b> (uçurtma) dir."
+        },
+        {
+          "id": "u3-q-07",
+          "type": "tf",
+          "points": 7,
+          "svgHtml": "<svg viewBox=\"0 0 600 220\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:600px;border-radius:14px;background:#fff7ed;border:2px solid #fdba74;\">\n  <text x=\"300\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#9a3412\">Original Hero Ability Chart (Can ✓ / Can't ✗)</text>\n  <g font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\">\n    <rect x=\"20\" y=\"45\" width=\"560\" height=\"32\" rx=\"6\" fill=\"#ffedd5\"/>\n    <text x=\"105\" y=\"66\" font-weight=\"bold\" fill=\"#7c2d12\">Hero</text>\n    <text x=\"235\" y=\"66\" font-weight=\"bold\" fill=\"#7c2d12\">Fly</text>\n    <text x=\"345\" y=\"66\" font-weight=\"bold\" fill=\"#7c2d12\">Swim</text>\n    <text x=\"455\" y=\"66\" font-weight=\"bold\" fill=\"#7c2d12\">Play Guitar</text>\n    <text x=\"545\" y=\"66\" font-weight=\"bold\" fill=\"#7c2d12\">Jump</text>\n    <text x=\"105\" y=\"106\" font-weight=\"bold\" fill=\"#1e293b\">🦊 Foxy</text><text x=\"235\" y=\"106\" fill=\"#dc2626\" font-size=\"16\">✗</text><text x=\"345\" y=\"106\" fill=\"#16a34a\" font-size=\"16\">✓</text><text x=\"455\" y=\"106\" fill=\"#16a34a\" font-size=\"16\">✓</text><text x=\"545\" y=\"106\" fill=\"#16a34a\" font-size=\"16\">✓</text>\n    <text x=\"105\" y=\"142\" font-weight=\"bold\" fill=\"#1e293b\">🤖 Robo-Bit</text><text x=\"235\" y=\"142\" fill=\"#16a34a\" font-size=\"16\">✓</text><text x=\"345\" y=\"142\" fill=\"#dc2626\" font-size=\"16\">✗</text><text x=\"455\" y=\"142\" fill=\"#16a34a\" font-size=\"16\">✓</text><text x=\"545\" y=\"142\" fill=\"#16a34a\" font-size=\"16\">✓</text>\n    <text x=\"105\" y=\"178\" font-weight=\"bold\" fill=\"#1e293b\">🐼 Melo Panda</text><text x=\"235\" y=\"178\" fill=\"#dc2626\" font-size=\"16\">✗</text><text x=\"345\" y=\"178\" fill=\"#16a34a\" font-size=\"16\">✓</text><text x=\"455\" y=\"178\" fill=\"#dc2626\" font-size=\"16\">✗</text><text x=\"545\" y=\"178\" fill=\"#16a34a\" font-size=\"16\">✓</text>\n  </g>\n</svg>",
+          "prompt": "True or False: Both Foxy and Robo-Bit can play the guitar.",
+          "answer": true,
+          "explanation": "Doğru! Tabloda hem Foxy hem Robo-Bit gitar çalabiliyor (✓)."
+        }
+      ]
+    },
+    {
+      "title": "Bölüm 3: Diyalog ve Bağlam İçi Kullanım",
+      "questions": [
+        {
+          "id": "u3-q-08",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Efe: Can you climb a tree?\nMert: ______ I am very fast!",
+          "options": [
+            "No, I can't.",
+            "It is her kite.",
+            "Yes, I can.",
+            "Maybe tomorrow."
+          ],
+          "answerIndex": 2,
+          "speakOptions": true,
+          "explanation": "'I am very fast!' olumlu devam ettiği için <b>Yes, I can</b> doğrudur."
+        },
+        {
+          "id": "u3-q-09",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Ela: ______ guitar is this?\nCan: It is my guitar.",
+          "options": [
+            "Where",
+            "May",
+            "Can",
+            "Whose"
+          ],
+          "answerIndex": 3,
+          "speakOptions": true,
+          "explanation": "Eşyanın sahibini sormak için <b>Whose</b> (Kimin) kullanılır."
+        },
+        {
+          "id": "u3-q-10",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Choose the WRONG response!\nA: Can Captain Star carry heavy things?",
+          "options": [
+            "This is my ruler.",
+            "Yes, he can.",
+            "No, he can't.",
+            "Yes, he is very strong!"
+          ],
+          "answerIndex": 0,
+          "speakOptions": true,
+          "explanation": "<b>This is my ruler</b> sorunun konusuyla ilgisiz yanlış cevaptır."
+        },
+        {
+          "id": "u3-q-11",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Defne loves photos. This is ______ camera.",
+          "options": [
+            "his",
+            "her",
+            "you",
+            "where"
+          ],
+          "answerIndex": 1,
+          "speakOptions": true,
+          "explanation": "Defne için 'onun' = <b>her</b>."
+        },
+        {
+          "id": "u3-q-12",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Kaan has a blue bike. This is ______ bike.",
+          "options": [
+            "her",
+            "she",
+            "his",
+            "whose"
+          ],
+          "answerIndex": 2,
+          "speakOptions": true,
+          "explanation": "Kaan için 'onun' = <b>his</b>."
+        },
+        {
+          "id": "u3-q-13",
+          "type": "mcq",
+          "points": 7,
+          "image": "assets/img/g4_ing_u3_abilities.webp",
+          "prompt": "Which ability matches swimming underwater?",
+          "options": [
+            "climb a tree",
+            "do puzzles",
+            "ride a bike",
+            "dive"
+          ],
+          "answerIndex": 3,
+          "speakOptions": true,
+          "explanation": "Su altına dalmak = <b>dive</b>."
+        },
+        {
+          "id": "u3-q-14",
+          "type": "numeric",
+          "points": 7,
+          "svgHtml": "<svg viewBox=\"0 0 600 220\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:600px;border-radius:14px;background:#fff7ed;border:2px solid #fdba74;\">\n  <text x=\"300\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#9a3412\">Original Hero Ability Chart (Can ✓ / Can't ✗)</text>\n  <g font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\">\n    <rect x=\"20\" y=\"45\" width=\"560\" height=\"32\" rx=\"6\" fill=\"#ffedd5\"/>\n    <text x=\"105\" y=\"66\" font-weight=\"bold\" fill=\"#7c2d12\">Hero</text>\n    <text x=\"235\" y=\"66\" font-weight=\"bold\" fill=\"#7c2d12\">Fly</text>\n    <text x=\"345\" y=\"66\" font-weight=\"bold\" fill=\"#7c2d12\">Swim</text>\n    <text x=\"455\" y=\"66\" font-weight=\"bold\" fill=\"#7c2d12\">Play Guitar</text>\n    <text x=\"545\" y=\"66\" font-weight=\"bold\" fill=\"#7c2d12\">Jump</text>\n    <text x=\"105\" y=\"106\" font-weight=\"bold\" fill=\"#1e293b\">🦊 Foxy</text><text x=\"235\" y=\"106\" fill=\"#dc2626\" font-size=\"16\">✗</text><text x=\"345\" y=\"106\" fill=\"#16a34a\" font-size=\"16\">✓</text><text x=\"455\" y=\"106\" fill=\"#16a34a\" font-size=\"16\">✓</text><text x=\"545\" y=\"106\" fill=\"#16a34a\" font-size=\"16\">✓</text>\n    <text x=\"105\" y=\"142\" font-weight=\"bold\" fill=\"#1e293b\">🤖 Robo-Bit</text><text x=\"235\" y=\"142\" fill=\"#16a34a\" font-size=\"16\">✓</text><text x=\"345\" y=\"142\" fill=\"#dc2626\" font-size=\"16\">✗</text><text x=\"455\" y=\"142\" fill=\"#16a34a\" font-size=\"16\">✓</text><text x=\"545\" y=\"142\" fill=\"#16a34a\" font-size=\"16\">✓</text>\n    <text x=\"105\" y=\"178\" font-weight=\"bold\" fill=\"#1e293b\">🐼 Melo Panda</text><text x=\"235\" y=\"178\" fill=\"#dc2626\" font-size=\"16\">✗</text><text x=\"345\" y=\"178\" fill=\"#16a34a\" font-size=\"16\">✓</text><text x=\"455\" y=\"178\" fill=\"#dc2626\" font-size=\"16\">✗</text><text x=\"545\" y=\"178\" fill=\"#16a34a\" font-size=\"16\">✓</text>\n  </g>\n</svg>",
+          "prompt": "Look at the chart. How many heroes can SWIM (✓)? Write the number:",
+          "answer": 2,
+          "tolerance": 0,
+          "explanation": "Foxy ve Melo Panda yüzebilir (toplam 2 kahraman)."
+        }
+      ]
+    }
+  ]
+}

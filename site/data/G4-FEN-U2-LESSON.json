@@ -1,0 +1,399 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Fen Bilimleri",
+    "subjectId": "FEN",
+    "unit": 2,
+    "lang": "tr",
+    "coverImage": "assets/img/g4_fen_u2_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-FEN-U2-LESSON",
+    "title": "2. Ünite: Sağlıklı Besleniyorum",
+    "subtitle": "Besin İçerikleri ve Görevleri • Dengeli Beslenme ve Gıda Güvenliği • Alkol ve Sigaranın Zararları"
+  },
+  "cheatSheetHtml": "<div class=\"cheat-sheet\">\n      <h3>🥗 2. Ünite Hızlı Özet — Sağlıklı Besleniyorum</h3>\n      <ul>\n        <li><strong>Proteinler:</strong> Yapıcı-onarıcıdır; büyüme ve yaraların iyileşmesini sağlar (et, süt, yumurta, balık, baklagiller).</li>\n        <li><strong>Karbohidratlar:</strong> Vücudun ve beynin öncelikli enerji kaynağıdır (ekmek, makarna, pirinç, bulgur, patates).</li>\n        <li><strong>Yağlar:</strong> Enerji verir, vücut ısısını korur; kâğıtta şeffaf leke bırakır (zeytin, ceviz, fındık, tereyağı, ayçiçeği).</li>\n        <li><strong>Vitaminler:</strong> Düzenleyicidir, bağışıklığı güçlendirir (taze meyve ve sebzeler).</li>\n        <li><strong>Su ve Mineraller:</strong> Tüm besinlerde bulunur, düzenleyicidir; kemik, diş ve vücut sıvı dengesini korur.</li>\n        <li><strong>Gıda Güvenliği:</strong> Taze, doğal, mevsiminde beslen; son tüketim tarihine ve TSE damgasına bak; çözülmüş gıdayı tekrar dondurma.</li>\n        <li><strong>Zararlı Alışkanlıklar:</strong> Sigara (nikotin, akciğer/kalp zararı, pasif içicilik) ve alkol (karaciğer/siroz, beyin, böbrek) sağlığa zararlıdır.</li>\n      </ul>\n    </div>",
+  "slides": [
+    {
+      "stage": "A",
+      "title": "Vücudumuz Neden Besine İhtiyaç Duyar?",
+      "curiosityHook": "Koşup oynadıktan sonra neden acıkırız ve kolumuz çizildiğinde yara kendi kendine nasıl iyileşir?",
+      "image": "assets/img/g4_fen_u2_cover.webp",
+      "imageCaption": "Farklı besinler vücudumuzda farklı görevler üstlenir.",
+      "bodyHtml": "<p>Büyümek, hareket etmek, ders çalışmak ve hastalıklardan korunmak için gerekli enerjiyi ve yapı taşlarını <strong>besinlerden</strong> alırız. Her besin grubunun vücudumuzda özel bir görevi vardır.</p>",
+      "activity": {
+        "type": "tf",
+        "prompt": "Vücudumuzun sağlıklı çalışması için tek bir besin türünü sürekli yemek yeterlidir.",
+        "answer": false,
+        "explanation": "Yanlış! Farklı besin içeriklerinden dengeli biçimde tüketmemiz gerekir."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Kahvaltı Tabağında Neler Var?",
+      "curiosityHook": "Sabah kahvaltısında yediğin yumurta, tam buğday ekmeği, zeytin ve domates vücuduna hangi farklı destekleri sağlar?",
+      "svgHtml": "<svg viewBox=\"0 0 640 210\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:12px;background:#f0fdf4;\">\n  <text x=\"320\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#166534\">Besin İçerikleri ve Görevleri</text>\n  <g font-family=\"sans-serif\" text-anchor=\"middle\">\n    <rect x=\"16\" y=\"44\" width=\"116\" height=\"148\" rx=\"12\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <text x=\"74\" y=\"68\" font-size=\"13\" font-weight=\"bold\" fill=\"#991b1b\">Proteinler</text>\n    <text x=\"74\" y=\"92\" font-size=\"11\" fill=\"#7f1d1d\">Yapıcı ve</text>\n    <text x=\"74\" y=\"108\" font-size=\"11\" fill=\"#7f1d1d\">Onarıcı</text>\n    <text x=\"74\" y=\"138\" font-size=\"11\" fill=\"#450a0a\">Et, süt, yumurta,</text>\n    <text x=\"74\" y=\"154\" font-size=\"11\" fill=\"#450a0a\">balık, baklagiller</text>\n\n    <rect x=\"140\" y=\"44\" width=\"116\" height=\"148\" rx=\"12\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2\"/>\n    <text x=\"198\" y=\"68\" font-size=\"13\" font-weight=\"bold\" fill=\"#92400e\">Karbohidratlar</text>\n    <text x=\"198\" y=\"92\" font-size=\"11\" fill=\"#78350f\">Öncelikli</text>\n    <text x=\"198\" y=\"108\" font-size=\"11\" fill=\"#78350f\">Enerji Verici</text>\n    <text x=\"198\" y=\"138\" font-size=\"11\" fill=\"#451a03\">Ekmek, makarna,</text>\n    <text x=\"198\" y=\"154\" font-size=\"11\" fill=\"#451a03\">pirinç, patates</text>\n\n    <rect x=\"264\" y=\"44\" width=\"116\" height=\"148\" rx=\"12\" fill=\"#ffedd5\" stroke=\"#ea580c\" stroke-width=\"2\"/>\n    <text x=\"322\" y=\"68\" font-size=\"13\" font-weight=\"bold\" fill=\"#9a3412\">Yağlar</text>\n    <text x=\"322\" y=\"92\" font-size=\"11\" fill=\"#7c2d12\">Yedek Enerji</text>\n    <text x=\"322\" y=\"108\" font-size=\"11\" fill=\"#7c2d12\">ve Isı Koruma</text>\n    <text x=\"322\" y=\"138\" font-size=\"11\" fill=\"#431407\">Zeytin, ceviz,</text>\n    <text x=\"322\" y=\"154\" font-size=\"11\" fill=\"#431407\">fındık, tereyağı</text>\n\n    <rect x=\"388\" y=\"44\" width=\"116\" height=\"148\" rx=\"12\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"2\"/>\n    <text x=\"446\" y=\"68\" font-size=\"13\" font-weight=\"bold\" fill=\"#166534\">Vitaminler</text>\n    <text x=\"446\" y=\"92\" font-size=\"11\" fill=\"#14532d\">Düzenleyici</text>\n    <text x=\"446\" y=\"108\" font-size=\"11\" fill=\"#14532d\">ve Direnç</text>\n    <text x=\"446\" y=\"138\" font-size=\"11\" fill=\"#052e16\">Tüm taze meyve</text>\n    <text x=\"446\" y=\"154\" font-size=\"11\" fill=\"#052e16\">ve sebzeler</text>\n\n    <rect x=\"512\" y=\"44\" width=\"112\" height=\"148\" rx=\"12\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"2\"/>\n    <text x=\"568\" y=\"68\" font-size=\"13\" font-weight=\"bold\" fill=\"#075985\">Su &amp; Mineral</text>\n    <text x=\"568\" y=\"92\" font-size=\"11\" fill=\"#0c4a6e\">Düzenleyici</text>\n    <text x=\"568\" y=\"108\" font-size=\"11\" fill=\"#0c4a6e\">(Tüm Besinler)</text>\n    <text x=\"568\" y=\"138\" font-size=\"11\" fill=\"#082f49\">Su, maden suyu,</text>\n    <text x=\"568\" y=\"154\" font-size=\"11\" fill=\"#082f49\">tuz, süt, yeşillik</text>\n  </g>\n</svg>",
+      "bodyHtml": "<p>Bir kahvaltı tabağında bile beş besin içeriğini bir arada görebiliriz: yumurtada <strong>protein</strong>, ekmekte <strong>karbohidrat</strong>, zeytinde <strong>yağ</strong>, domateste <strong>vitamin, su ve mineral</strong> bulunur.</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Aşağıdaki besinlerden hangisi hayvansal kaynaklıdır?",
+        "options": [
+          "Fındık",
+          "Mercimek",
+          "Peynir",
+          "Elma"
+        ],
+        "answerIndex": 2,
+        "explanation": "Peynir sütten elde edilir ve hayvansal kaynaklı bir besindir."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Mevsiminde Meyve Sebze Neden Önemli?",
+      "curiosityHook": "Kışın portakal ve ıspanak, yazın ise karpuz ve domates yemek neden daha sağlıklıdır?",
+      "bodyHtml": "<p>Doğal mevsiminde yetişen meyve ve sebzeler daha taze, daha lezzetli ve vitamin açısından daha zengindir. Ayrıca soğuk hava depolarında uzun süre bekletilmedikleri için besin değerlerini korurlar.</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Kış mevsiminde doğal olarak yetişen ve C vitamini yönünden zengin besin hangisidir?",
+        "options": [
+          "Karpuz",
+          "Kiraz",
+          "Çilek",
+          "Portakal"
+        ],
+        "answerIndex": 3,
+        "explanation": "Portakal, mandalina ve greyfurt kış mevsiminin C vitamini deposudur."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Market Alışverişinde Etikete Bakar mısın?",
+      "curiosityHook": "Paketlenmiş bir yoğurdu sepete atmadan önce üzerindeki hangi tarih ve işaretlere dikkat edersin?",
+      "bodyHtml": "<p>Ambalajlı bir gıda alırken <strong>son tüketim tarihi (STT)</strong>, <strong>TSE damgası</strong>, ambalajın sağlam olması ve saklama koşulları mutlaka kontrol edilmelidir.</p>",
+      "activity": {
+        "type": "tf",
+        "prompt": "Ambalajı yırtılmış veya şişmiş bir konserve kutusunu indirimdeyse satın alabiliriz.",
+        "answer": false,
+        "explanation": "Yanlış! Şişmiş veya hasarlı ambalajlar gıdanın bozulduğunu gösterir; kesinlikle tüketilmemelidir."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Zararlı Alışkanlıklardan Korunmak",
+      "curiosityHook": "Kapalı bir ortamda sigara dumanı solumak, sigara içmeyen bir kişiyi de etkiler mi?",
+      "bodyHtml": "<p>Evet! Sigara içilen ortamda dumanı soluyan kişilere <strong>pasif içici</strong> denir ve onlar da ciddi sağlık riskleriyle karşılaşır. Sağlıklı bir yaşam için sigara ve alkolden uzak durmalıyız.</p>",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "Sigara içmediği hâlde dumanlı ortamda bulunarak dumanı soluyan kişilere ___ içici denir.",
+        "wordBank": [
+          "pasif",
+          "aktif",
+          "doğal",
+          "dengeli"
+        ],
+        "answer": "pasif",
+        "explanation": "Pasif içicilik özellikle çocukların akciğer sağlığı için çok zararlıdır."
+      }
+    },
+    {
+      "id": "auto_stem_G4-FEN-U2_cw_disc",
+      "stage": "A",
+      "badge": "🧩 1. Aşama: Keşif Bulmacası",
+      "title": "Yeni Kavramları Keşfet: Çapraz Bulmaca",
+      "curiosityHook": "Bu ünitede karşılaşacağın temel bilimsel kavramları eğlenceli bulmacayla önceden tanı!",
+      "bodyHtml": "<p>Aşağıdaki <strong>Yeni Kavramlar Kutusundan</strong> terimleri incele ve bulmacadaki yerlerine yerleştir. Bu aşamada amacımız yeni kelimeleri tanımak; 2. Bölümde aynı kavramları sadece <em>tanımlarından</em> kendin bulacaksın!</p>",
+      "activity": {
+        "type": "crossword",
+        "mode": "discovery",
+        "title": "Keşif Çapraz Bulmacası (Kelime Kutusu Açık)",
+        "prompt": "Önce bir ipucu satırına tıkla, sonra yukarıdaki kavram kutusundan uygun kelimeyi seç veya harfleri yaz!",
+        "entries": [
+          {
+            "num": 1,
+            "word": "PROTEİN",
+            "icon": "🥚",
+            "clue": "Büyümeyi sağlayan, yaraları iyileştiren yapıcı ve onarıcı besin grubu."
+          },
+          {
+            "num": 2,
+            "word": "VİTAMİN",
+            "icon": "🥦",
+            "clue": "Hastalıklara karşı direnç kazandıran düzenleyici besin içeriği."
+          },
+          {
+            "num": 3,
+            "word": "MİNERAL",
+            "icon": "💧",
+            "clue": "Kemik ve diş sağlığı için su ve besinlerle alınan düzenleyici maddeler."
+          },
+          {
+            "num": 4,
+            "word": "ENERJİ",
+            "icon": "⚡",
+            "clue": "Karbonhidrat ve yağların vücudumuza sağladığı temel hareket gücü."
+          }
+        ],
+        "explanation": "Harika! Ünitenin 4 temel kavramını başarıyla keşfettin ve zihnine yerleştirdin!"
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Proteinler: Yapıcı ve Onarıcı Besinler",
+      "svgHtml": "<svg viewBox=\"0 0 640 210\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:12px;background:#f0fdf4;\">\n  <text x=\"320\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#166534\">Besin İçerikleri ve Görevleri</text>\n  <g font-family=\"sans-serif\" text-anchor=\"middle\">\n    <rect x=\"16\" y=\"44\" width=\"116\" height=\"148\" rx=\"12\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <text x=\"74\" y=\"68\" font-size=\"13\" font-weight=\"bold\" fill=\"#991b1b\">Proteinler</text>\n    <text x=\"74\" y=\"92\" font-size=\"11\" fill=\"#7f1d1d\">Yapıcı ve</text>\n    <text x=\"74\" y=\"108\" font-size=\"11\" fill=\"#7f1d1d\">Onarıcı</text>\n    <text x=\"74\" y=\"138\" font-size=\"11\" fill=\"#450a0a\">Et, süt, yumurta,</text>\n    <text x=\"74\" y=\"154\" font-size=\"11\" fill=\"#450a0a\">balık, baklagiller</text>\n\n    <rect x=\"140\" y=\"44\" width=\"116\" height=\"148\" rx=\"12\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2\"/>\n    <text x=\"198\" y=\"68\" font-size=\"13\" font-weight=\"bold\" fill=\"#92400e\">Karbohidratlar</text>\n    <text x=\"198\" y=\"92\" font-size=\"11\" fill=\"#78350f\">Öncelikli</text>\n    <text x=\"198\" y=\"108\" font-size=\"11\" fill=\"#78350f\">Enerji Verici</text>\n    <text x=\"198\" y=\"138\" font-size=\"11\" fill=\"#451a03\">Ekmek, makarna,</text>\n    <text x=\"198\" y=\"154\" font-size=\"11\" fill=\"#451a03\">pirinç, patates</text>\n\n    <rect x=\"264\" y=\"44\" width=\"116\" height=\"148\" rx=\"12\" fill=\"#ffedd5\" stroke=\"#ea580c\" stroke-width=\"2\"/>\n    <text x=\"322\" y=\"68\" font-size=\"13\" font-weight=\"bold\" fill=\"#9a3412\">Yağlar</text>\n    <text x=\"322\" y=\"92\" font-size=\"11\" fill=\"#7c2d12\">Yedek Enerji</text>\n    <text x=\"322\" y=\"108\" font-size=\"11\" fill=\"#7c2d12\">ve Isı Koruma</text>\n    <text x=\"322\" y=\"138\" font-size=\"11\" fill=\"#431407\">Zeytin, ceviz,</text>\n    <text x=\"322\" y=\"154\" font-size=\"11\" fill=\"#431407\">fındık, tereyağı</text>\n\n    <rect x=\"388\" y=\"44\" width=\"116\" height=\"148\" rx=\"12\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"2\"/>\n    <text x=\"446\" y=\"68\" font-size=\"13\" font-weight=\"bold\" fill=\"#166534\">Vitaminler</text>\n    <text x=\"446\" y=\"92\" font-size=\"11\" fill=\"#14532d\">Düzenleyici</text>\n    <text x=\"446\" y=\"108\" font-size=\"11\" fill=\"#14532d\">ve Direnç</text>\n    <text x=\"446\" y=\"138\" font-size=\"11\" fill=\"#052e16\">Tüm taze meyve</text>\n    <text x=\"446\" y=\"154\" font-size=\"11\" fill=\"#052e16\">ve sebzeler</text>\n\n    <rect x=\"512\" y=\"44\" width=\"112\" height=\"148\" rx=\"12\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"2\"/>\n    <text x=\"568\" y=\"68\" font-size=\"13\" font-weight=\"bold\" fill=\"#075985\">Su &amp; Mineral</text>\n    <text x=\"568\" y=\"92\" font-size=\"11\" fill=\"#0c4a6e\">Düzenleyici</text>\n    <text x=\"568\" y=\"108\" font-size=\"11\" fill=\"#0c4a6e\">(Tüm Besinler)</text>\n    <text x=\"568\" y=\"138\" font-size=\"11\" fill=\"#082f49\">Su, maden suyu,</text>\n    <text x=\"568\" y=\"154\" font-size=\"11\" fill=\"#082f49\">tuz, süt, yeşillik</text>\n  </g>\n</svg>",
+      "bodyHtml": "<p><strong>Proteinler</strong> vücudumuzda yapıcı ve onarıcı olarak görev yapar. Büyüme, kas gelişimi, boy uzaması ve yaraların iyileşmesi için gereklidir. Et, balık, tavuk, yumurta, süt ve süt ürünleri hayvansal; nohut, fasulye, mercimek ve bezelye bitkisel protein kaynaklarıdır.</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Büyüme çağındaki bir çocuğun kas gelişimi ve yaralarının hızlı iyileşmesi için öncelikle hangi besin içeriğine ihtiyacı vardır?",
+        "options": [
+          "Protein",
+          "Sadece şeker",
+          "Sadece tuz",
+          "Yapay boya"
+        ],
+        "answerIndex": 0,
+        "explanation": "Proteinler yapıcı ve onarıcı görevleriyle büyüme ve doku onarımını sağlar."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Karbohidratlar: Öncelikli Enerji Kaynağı",
+      "bodyHtml": "<p><strong>Karbohidratlar</strong> vücudumuzun ve özellikle beynimizin temel enerji kaynağıdır. Tahıllar (buğday, arpa, yulaf), ekmek, makarna, pirinç, bulgur, patates ve meyvelerde bolca bulunur. Aşırı şekerli ve hamurlu tüketim ise vücutta yağ olarak depolanabilir.</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Koşu yarışına hazırlanan bir sporcunun ilk sırada enerji sağlayacağı besin grubu hangisidir?",
+        "options": [
+          "Yalnızca su",
+          "Karbohidratlar",
+          "Gıda katkı maddeleri",
+          "Yalnızca mineraller"
+        ],
+        "answerIndex": 1,
+        "explanation": "Vücut enerji ihtiyacını ilk olarak karbohidratlardan karşılar."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Yağlar ve Kâğıtta Leke Testi",
+      "bodyHtml": "<p><strong>Yağlar</strong> enerji vericidir; karbohidratlar yetersiz kaldığında devreye girer. Ayrıca organları darbelere karşı korur ve vücut ısısını dengeler. Zeytin, ceviz, fındık, badem, ayçiçeği bitkisel; tereyağı ve kaymak hayvansal yağ kaynaklarıdır. Yağlı bir besin kâğıda sürüldüğünde <strong>şeffaf/yarı saydam leke</strong> bırakır.</p>",
+      "activity": {
+        "type": "tf",
+        "prompt": "Bir fındık içini beyaz kâğıda sürdüğümüzde oluşan şeffaf leke, fındıkta yağ bulunduğunu kanıtlar.",
+        "answer": true,
+        "explanation": "Doğru! Yağlar kâğıt üzerinde kuruyunca geçmeyen şeffaf leke bırakır."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Vitaminler: Bağışıklığın Kalkanı",
+      "bodyHtml": "<p><strong>Vitaminler</strong> vücudumuzda <strong>düzenleyici</strong> olarak görev yapar ve hastalıklara karşı direncimizi artırır. Enerji vermezler ama diğer besinlerin görevini yapmasına yardımcı olurlar. En çok taze meyve ve sebzelerde bulunurlar.</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Vitaminlerin vücudumuzdaki temel görevi aşağıdakilerden hangisidir?",
+        "options": [
+          "Su ihtiyacını tamamen ortadan kaldırmak",
+          "Doğrudan en yüksek enerjiyi vermek",
+          "Düzenleyici olmak ve bağışıklığı desteklemek",
+          "Kemik kırıklarını tek başına kaynatmak"
+        ],
+        "answerIndex": 2,
+        "explanation": "Vitaminler düzenleyicidir ve vücut direncini güçlendirir."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Su ve Mineraller: Her Besinde Var!",
+      "bodyHtml": "<p><strong>Su ve mineraller</strong> düzenleyici olarak görev yapar ve <strong>tüm besinlerin yapısında</strong> az ya da çok bulunur. Su vücut sıcaklığını dengeler ve besinlerin taşınmasını sağlar. Kalsiyum gibi mineraller kemik ve diş sağlığı için, demir ise kan yapımı için gereklidir.</p>",
+      "activity": {
+        "type": "sortBuckets",
+        "prompt": "Besin içeriklerini vücuttaki temel görevlerine göre grupla.",
+        "buckets": [
+          {
+            "id": "yapici",
+            "label": "Yapıcı-Onarıcı"
+          },
+          {
+            "id": "enerji",
+            "label": "Enerji Verici"
+          },
+          {
+            "id": "duzen",
+            "label": "Düzenleyici"
+          }
+        ],
+        "items": [
+          {
+            "id": "n1",
+            "label": "Proteinler",
+            "bucketId": "yapici",
+            "bucket": "yapici"
+          },
+          {
+            "id": "n2",
+            "label": "Karbohidratlar",
+            "bucketId": "enerji",
+            "bucket": "enerji"
+          },
+          {
+            "id": "n3",
+            "label": "Yağlar",
+            "bucketId": "enerji",
+            "bucket": "enerji"
+          },
+          {
+            "id": "n4",
+            "label": "Vitaminler, Su ve Mineraller",
+            "bucketId": "duzen",
+            "bucket": "duzen"
+          }
+        ],
+        "explanation": "Proteinler yapıcı-onarıcı; karbohidrat ve yağlar enerji verici; vitamin, su ve mineraller düzenleyicidir."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Dengeli Beslenme ve Obezite",
+      "bodyHtml": "<p>Vücudun ihtiyacı olan tüm besin içeriklerinden <strong>yeterli ve düzenli</strong> miktarda almaya <strong>dengeli beslenme</strong> denir. Aşırı yağlı, şekerli ve paketli gıdaların fazla tüketilip hareketsiz kalınması <strong>obeziteye</strong> (aşırı şişmanlık) yol açabilir. Düzenli egzersiz ve yeterli su içmek sağlığı korur.</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Aşağıdaki öğünlerden hangisi dengeli beslenmeye en uygundur?",
+        "options": [
+          "Sadece patates kızartması ve gazlı içecek",
+          "Üç porsiyon şerbetli tatlı",
+          "Yalnızca cips ve çikolata",
+          "Izgara balık, tam tahıllı ekmek, yeşil salata ve ayran"
+        ],
+        "answerIndex": 3,
+        "explanation": "Balık (protein), ekmek (karbohidrat), salata (vitamin/mineral) ve ayran (protein/su/kalsiyum) dengeli bir öğündür."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Gıda Güvenliği ve Dondurulmuş Gıdalar",
+      "bodyHtml": "<p>Sağlıklı gıda seçimi için: <ul><li>Doğal, taze ve mevsiminde ürünleri seçeriz.</li><li><strong>TSE damgası</strong> ve <strong>Son Tüketim Tarihi (STT)</strong> kontrolü yaparız.</li><li><strong>Dondurulmuş gıdalar çözüldükten sonra asla tekrar dondurulmamalıdır</strong>; zararlı bakteriler hızla çoğalabilir.</li><li>Meyve ve sebzeleri tüketmeden önce bol suyla yıkarız.</li></ul></p>",
+      "activity": {
+        "type": "tf",
+        "prompt": "Buzluktan çıkarılıp tamamen çözülen tavuk eti pişirilmeden tekrar buzluğa konulabilir.",
+        "answer": false,
+        "explanation": "Yanlış! Çözünen dondurulmuş gıdalar tekrar dondurulursa gıda zehirlenmesine yol açabilir."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Besin İsrafını Önlemek",
+      "bodyHtml": "<p>Ülkemizde ve dünyada her gün tonlarca ekmek ve yemek çöpe atılmaktadır. Besin israfını önlemek için <strong>ihtiyacımız kadar alışveriş yapmalı</strong>, tabağımıza yiyebileceğimiz kadar yemek almalı ve bayatlayan ekmekleri çorba ya da köfte gibi tariflerde değerlendirmeliyiz.</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Besin israfını önlemek için aşağıdakilerden hangisi doğru bir davranıştır?",
+        "options": [
+          "Alışverişe çıkmadan önce ihtiyaç listesi hazırlamak",
+          "Açken markete gidip plansız alışveriş yapmak",
+          "Tabağı gereğinden fazla doldurup yarısını dökmek",
+          "Son kullanma tarihini kontrol etmeden stok yapmak"
+        ],
+        "answerIndex": 0,
+        "explanation": "İhtiyaç listesi hazırlamak gereksiz alımları ve gıda israfını önler."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Sigaranın Vücudumuza Zararları",
+      "bodyHtml": "<p>Sigara dumanında bağımlılık yapan <strong>nikotin</strong> ve binlerce zararlı madde vardır. En çok <strong>akciğerlere</strong> zarar verir, nefes darlığına, kalp-damar hastalıklarına ve diş/ağız sorunlarına yol açar. Sigara içilen kapalı alanlarda bulunmamalı ve pasif içicilikten korunmalıyız.</p>",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "Sigaranın içinde bulunan ve bağımlılığa yol açan zararlı maddeye ___ denir.",
+        "wordBank": [
+          "nikotin",
+          "vitamin",
+          "kalsiyum",
+          "protein"
+        ],
+        "answer": "nikotin",
+        "explanation": "Nikotin sigaranın bağımlılık yapan başlıca zehirli maddesidir."
+      }
+    },
+    {
+      "id": "auto_stem_G4-FEN-U2_lab_explore",
+      "stage": "B",
+      "badge": "🧪 Sanal Laboratuvar (Keşif)",
+      "title": "Dengeli Beslenme Tabağı ve Besin İçerikleri Laboratuvarı",
+      "curiosityHook": "Bilim ve matematik deneyerek öğrenilir! Aşağıdaki sanal laboratuvarda değişkenlerle oyna ve sonucu kendi gözlerinle gör.",
+      "liveSim": {
+        "scene": "nutrition_plate",
+        "title": "Dengeli Beslenme Tabağı ve Besin İçerikleri Laboratuvarı"
+      },
+      "externalLabs": [
+        {
+          "provider": "JavaLab",
+          "title": "JavaLab Beslenme ve Sindirim Simülasyonları",
+          "url": "https://javalab.org/en/category/biology_en/",
+          "embeddable": false,
+          "prompt": "Besinlerin vücudumuzdaki yolculuğunu interaktif simülasyonlarla incele!"
+        }
+      ],
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "discovery",
+        "title": "Kavram Keşif Yapbozu",
+        "prompt": "Laboratuvarda gözlemlediğin kavramların harf taşlarını birleştirerek ünitenin altın şifresini aç!",
+        "items": [
+          {
+            "word": "PROTEİN",
+            "icon": "🥚",
+            "clue": "Büyümeyi sağlayan, yaraları iyileştiren yapıcı ve onarıcı besin grubu.",
+            "keyIndex": 0
+          },
+          {
+            "word": "VİTAMİN",
+            "icon": "🥦",
+            "clue": "Hastalıklara karşı direnç kazandıran düzenleyici besin içeriği.",
+            "keyIndex": 0
+          },
+          {
+            "word": "MİNERAL",
+            "icon": "💧",
+            "clue": "Kemik ve diş sağlığı için su ve besinlerle alınan düzenleyici maddeler.",
+            "keyIndex": 0
+          },
+          {
+            "word": "ENERJİ",
+            "icon": "⚡",
+            "clue": "Karbonhidrat ve yağların vücudumuza sağladığı temel hareket gücü.",
+            "keyIndex": 0
+          }
+        ],
+        "explanation": "Süper! Hem sanal laboratuvarda deney yaptın hem de kavram yapbozunu tamamladın!"
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Alkolün Zararları ve Yeşilay",
+      "bodyHtml": "<p>Alkol tüketimi özellikle <strong>karaciğere (siroz hastalığı)</strong>, <strong>beyne</strong> (denge ve dikkat kaybı), mideye ve böbreklere ciddi zarar verir; trafik kazalarına yol açar. Ülkemizde sigara, alkol ve diğer bağımlılıklarla mücadele eden köklü kurum <strong>Yeşilay</strong>'dır.</p>",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Kavramları doğru açıklamalarıyla eşleştir.",
+        "pairs": [
+          {
+            "id": "s1",
+            "left": "Sigara",
+            "right": "En çok akciğer ve solunum yollarına zarar verir"
+          },
+          {
+            "id": "s2",
+            "left": "Alkol",
+            "right": "Karaciğerde siroz ve beyinde dikkat kaybına yol açar"
+          },
+          {
+            "id": "s3",
+            "left": "Pasif içici",
+            "right": "Başkasının sigara dumanını soluyan kişi"
+          },
+          {
+            "id": "s4",
+            "left": "Yeşilay",
+            "right": "Bağımlılıklarla mücadele eden kurum"
+          }
+        ],
+        "explanation": "Zararlı alışkanlıklardan uzak durmak sağlıklı bir geleceğin temelidir."
+      }
+    }
+  ]
+}

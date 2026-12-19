@@ -1,0 +1,206 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Sosyal Bilgiler",
+    "subjectId": "SOS",
+    "unit": 6,
+    "lang": "tr",
+    "coverImage": "assets/img/g4_sos_u6_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-SOS-U6-QUIZ",
+    "title": "6. Ünite: Yaşayan Demokrasimiz: Haklar ve Sorumluluklar — Değerlendirme Sınavı",
+    "subtitle": "Çocuk Hakları Sözleşmesi • Sorumluluklarımız • Okulda Demokratik Katılım • Bağımsızlık ve Egemenlik",
+    "maxAttempts": 4
+  },
+  "sections": [
+    {
+      "title": "Bölüm 1: Çocuk Hakları ve Sorumluluklarımız",
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "points": 7,
+          "svgHtml": "<svg viewBox=\"0 0 640 220\" width=\"100%\" style=\"max-width:640px;display:block;margin:12px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"8\" y=\"8\" width=\"624\" height=\"204\" rx=\"14\" fill=\"#f5f3ff\" stroke=\"#8b5cf6\" stroke-width=\"2\"/><text x=\"320\" y=\"34\" text-anchor=\"middle\" fill=\"#5b21b6\" font-size=\"14\" font-weight=\"bold\" font-family=\"sans-serif\">TEMEL ÇOCUK HAKLARI VE DEMOKRATİK SORUMLULUK</text><rect x=\"26\" y=\"52\" width=\"112\" height=\"92\" rx=\"10\" fill=\"#ffffff\" stroke=\"#7c3aed\" stroke-width=\"1.8\"/><text x=\"82\" y=\"82\" text-anchor=\"middle\" font-size=\"22\">📚</text><text x=\"82\" y=\"108\" text-anchor=\"middle\" fill=\"#4c1d95\" font-size=\"11.5\" font-weight=\"bold\" font-family=\"sans-serif\">Eğitim Hakkı</text><text x=\"82\" y=\"128\" text-anchor=\"middle\" fill=\"#6b7280\" font-size=\"10\" font-family=\"sans-serif\">Madde 28</text><rect x=\"148\" y=\"52\" width=\"112\" height=\"92\" rx=\"10\" fill=\"#ffffff\" stroke=\"#7c3aed\" stroke-width=\"1.8\"/><text x=\"204\" y=\"82\" text-anchor=\"middle\" font-size=\"22\">🩺</text><text x=\"204\" y=\"108\" text-anchor=\"middle\" fill=\"#4c1d95\" font-size=\"11.5\" font-weight=\"bold\" font-family=\"sans-serif\">Sağlık Hakkı</text><text x=\"204\" y=\"128\" text-anchor=\"middle\" fill=\"#6b7280\" font-size=\"10\" font-family=\"sans-serif\">Madde 24</text><rect x=\"270\" y=\"52\" width=\"112\" height=\"92\" rx=\"10\" fill=\"#ffffff\" stroke=\"#7c3aed\" stroke-width=\"1.8\"/><text x=\"326\" y=\"82\" text-anchor=\"middle\" font-size=\"22\">⚽</text><text x=\"326\" y=\"108\" text-anchor=\"middle\" fill=\"#4c1d95\" font-size=\"11.5\" font-weight=\"bold\" font-family=\"sans-serif\">Oyun Hakkı</text><text x=\"326\" y=\"128\" text-anchor=\"middle\" fill=\"#6b7280\" font-size=\"10\" font-family=\"sans-serif\">Madde 31</text><rect x=\"392\" y=\"52\" width=\"112\" height=\"92\" rx=\"10\" fill=\"#ffffff\" stroke=\"#7c3aed\" stroke-width=\"1.8\"/><text x=\"448\" y=\"82\" text-anchor=\"middle\" font-size=\"22\">🗣️</text><text x=\"448\" y=\"108\" text-anchor=\"middle\" fill=\"#4c1d95\" font-size=\"11.5\" font-weight=\"bold\" font-family=\"sans-serif\">Görüş Hakkı</text><text x=\"448\" y=\"128\" text-anchor=\"middle\" fill=\"#6b7280\" font-size=\"10\" font-family=\"sans-serif\">Madde 13</text><rect x=\"514\" y=\"52\" width=\"102\" height=\"92\" rx=\"10\" fill=\"#ffffff\" stroke=\"#7c3aed\" stroke-width=\"1.8\"/><text x=\"565\" y=\"82\" text-anchor=\"middle\" font-size=\"22\">🛡️</text><text x=\"565\" y=\"108\" text-anchor=\"middle\" fill=\"#4c1d95\" font-size=\"11.5\" font-weight=\"bold\" font-family=\"sans-serif\">Korunma</text><text x=\"565\" y=\"128\" text-anchor=\"middle\" fill=\"#6b7280\" font-size=\"10\" font-family=\"sans-serif\">Madde 32</text><rect x=\"36\" y=\"160\" width=\"568\" height=\"36\" rx=\"8\" fill=\"#ede9fe\"/><text x=\"320\" y=\"182\" text-anchor=\"middle\" fill=\"#5b21b6\" font-size=\"11.5\" font-weight=\"bold\" font-family=\"sans-serif\">Her hak bir sorumluluk getirir • 18 yaşına kadar her birey çocuktur (20 Kasım 1989)</text></svg>",
+          "prompt": "Birleşmiş Milletler Çocuk Haklarına Dair Sözleşme hangi tarihte kabul edilmiştir?",
+          "options": [
+            "10 Aralık 1948",
+            "29 Ekim 1923",
+            "19 Mayıs 1919",
+            "20 Kasım 1989"
+          ],
+          "answerIndex": 3,
+          "explanation": "20 Kasım Dünya Çocuk Hakları Günü olarak kutlanır."
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Çocuk Haklarına Dair Sözleşme'nin 1. maddesine göre kimler çocuk sayılır?",
+          "options": [
+            "18 yaşına kadar her birey",
+            "Sadece 10 yaşından küçükler",
+            "Sadece okula gidenler",
+            "Yalnızca 12 yaşına kadar olanlar"
+          ],
+          "answerIndex": 0,
+          "explanation": "18 yaşını doldurmamış herkes çocuktur."
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "İlköğretimin herkes için parasız ve zorunlu olduğunu güvence altına alan çocuk hakkı hangisidir?",
+          "options": [
+            "Özel yaşam hakkı (Madde 16)",
+            "Eğitim hakkı (Madde 28)",
+            "Dinlenme hakkı",
+            "Oyun hakkı (Madde 31)"
+          ],
+          "answerIndex": 1,
+          "explanation": "Madde 28 eğitim hakkını güvence altına alır."
+        },
+        {
+          "id": "q4",
+          "type": "tf",
+          "points": 7,
+          "prompt": "Çocukların ağır işlerde çalıştırılması ve ekonomik olarak sömürülmesi Çocuk Haklarına Dair Sözleşme'ye göre yasaktır.",
+          "answer": true,
+          "explanation": "Doğru! Madde 32 çocukları ekonomik sömürüden korur."
+        },
+        {
+          "id": "q5",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "İnsan Hakları Evrensel Beyannamesi hangi tarihte kabul edilmiştir?",
+          "options": [
+            "15 Temmuz 2016",
+            "20 Kasım 1989",
+            "10 Aralık 1948",
+            "24 Temmuz 1923"
+          ],
+          "answerIndex": 2,
+          "explanation": "10 Aralık Dünya İnsan Hakları Günüdür."
+        },
+        {
+          "id": "q6",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Aşağıdakilerden hangisi bir öğrencinin OKULDAKİ sorumluluklarından biridir?",
+          "options": [
+            "Sadece kendi odasını toplamak",
+            "Vergi vermek",
+            "Trafik cezası kesmek",
+            "Derslere zamanında katılmak ve sınıf araç gereçlerini korumak"
+          ],
+          "answerIndex": 3,
+          "explanation": "Okul kurallarına uymak ve eşyaları korumak okul sorumluluğumuzdur."
+        },
+        {
+          "id": "q7",
+          "type": "tf",
+          "points": 7,
+          "prompt": "Yaptığımız bir hatayı dürüstçe kabul edip telafi etmeye çalışmak sorumluluk bilincinin göstergesidir.",
+          "answer": true,
+          "explanation": "Doğru!"
+        }
+      ]
+    },
+    {
+      "title": "Bölüm 2: Okulda Demokrasi, Kulüpler ve Ulusal Egemenlik",
+      "questions": [
+        {
+          "id": "q8",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Okul kütüphanesine yeni kitaplar alınmasını talep eden öğrencilerin başvurabileceği en uygun demokratik yol hangisidir?",
+          "options": [
+            "Okul müdürlüğüne saygılı bir dilekçe yazmak",
+            "Kütüphaneyi protesto edip kullanmamak",
+            "Sınıfta yüksek sesle tartışmak",
+            "Hiçbir şey yapmadan beklemek"
+          ],
+          "answerIndex": 0,
+          "explanation": "Dilekçe hakkı demokratik katılımın temel araçlarındandır."
+        },
+        {
+          "id": "q9",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Drama, satranç, izcilik ve fidan dikme gibi okul etkinliklerine katılmak öğrenciye aşağıdakilerden hangisini KAZANDIRMAZ?",
+          "options": [
+            "Sosyalleşme ve öz güven",
+            "Bencil ve paylaşımcı olmayan bir tutum",
+            "İlgi ve yeteneklerini keşfetme",
+            "Takım çalışması ve iş birliği becerisi"
+          ],
+          "answerIndex": 1,
+          "explanation": "Sosyal etkinlikler paylaşma ve iş birliği duygusunu güçlendirir."
+        },
+        {
+          "id": "q10",
+          "type": "tf",
+          "points": 7,
+          "prompt": "Sınıf başkanı seçiminde herkesin tek ve eşit oy hakkına sahip olması demokratik bir ilkedir.",
+          "answer": true,
+          "explanation": "Doğru!"
+        },
+        {
+          "id": "q11",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "'Egemenlik Kayıtsız Şartsız Milletindir' ilkesi aşağıdakilerden hangisini vurgular?",
+          "options": [
+            "Yalnızca belirli kişilerin oy kullanmasını",
+            "Ülkenin tek bir aile tarafından yönetildiğini",
+            "Ülkeyi yönetme yetkisinin yalnızca millete ait olduğunu",
+            "Seçimlerin yapılmamasını"
+          ],
+          "answerIndex": 2,
+          "explanation": "Ulusal egemenlik, yönetme gücünün millette olmasıdır."
+        },
+        {
+          "id": "q12",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Milletimizin demokrasiye ve özgürlüğüne sahip çıkma kararlılığını simgeleyen gün hangisidir?",
+          "options": [
+            "13 Ekim Afet Farkındalık Günü",
+            "21 Mart Nevruz",
+            "5 Mayıs Hıdırellez",
+            "15 Temmuz Demokrasi ve Millî Birlik Günü"
+          ],
+          "answerIndex": 3,
+          "explanation": "15 Temmuz 2016 gecesi milletimiz demokrasisine sahip çıkmıştır."
+        },
+        {
+          "id": "q13",
+          "type": "mcq",
+          "points": 8,
+          "prompt": "Herkesin yasalar önünde eşit olması Türkiye Cumhuriyeti'nin hangi niteliğinin gereğidir?",
+          "options": [
+            "Hukuk devleti olması",
+            "Sadece ada devleti olması",
+            "Tek bir ekonomik faaliyete dayanması",
+            "Nüfusunun az olması"
+          ],
+          "answerIndex": 0,
+          "explanation": "Hukuk devletinde herkes kanunlar önünde eşittir."
+        },
+        {
+          "id": "q14",
+          "type": "mcq",
+          "points": 8,
+          "prompt": "Devletin ihtiyaç sahibi öğrencilere ücretsiz ders kitabı ve burs sağlaması Türkiye Cumhuriyeti'nin hangi niteliğine örnektir?",
+          "options": [
+            "Tek yönlü ticaret",
+            "Sosyal devlet",
+            "Özel şirket",
+            "Askerî yönetim"
+          ],
+          "answerIndex": 1,
+          "explanation": "Sosyal devlet, yurttaşlarının eğitim, sağlık ve refahını destekler."
+        }
+      ]
+    }
+  ]
+}

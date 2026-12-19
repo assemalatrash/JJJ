@@ -1,0 +1,831 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Arapça",
+    "subjectId": "ARP",
+    "unit": 5,
+    "lang": "ar",
+    "coverImage": "assets/img/g4_arp_u5_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-ARP-U5-PRACTICE",
+    "title": "5. Ünite: الأَعْدادُ (Sayılar 1–12) — Uygulama ve Alıştırmalar",
+    "subtitle": "32 Paralel Etkinlik: ط، ظ، ع، غ • 1–12 Sayılar • كَمْ عَدَدُ • Basit İşlemler"
+  },
+  "slides": [
+    {
+      "title": "Harf Adları (ط، ظ، ع، غ)",
+      "funIntro": "5. ünitenin 4 harfini tanıyalım!",
+      "hint": "Tı, Zı, Ayn, Gayn!",
+      "solutionSteps": "<ol><li>ط=طاء، ظ=ظاء، ع=عَين، غ=غَين.</li></ol>",
+      "explanation": "Bu 4 harf iki çift hâlinde ezberlenir.",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Harfleri Arapça adlarıyla eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "ط",
+            "right": "طاء (Tı)"
+          },
+          {
+            "id": "2",
+            "left": "ظ",
+            "right": "ظاء (Zı)"
+          },
+          {
+            "id": "3",
+            "left": "ع",
+            "right": "عَين (Ayn)"
+          },
+          {
+            "id": "4",
+            "left": "غ",
+            "right": "غَين (Gayn)"
+          }
+        ],
+        "explanation": "5. ünitenin 4 harfini eşleştirdin!"
+      },
+      "svgHtml": "<svg viewBox=\"0 0 640 232\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:12px;background:#f0f9ff;\">\n  <text x=\"320\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#0369a1\">حُروفُ الوَحْدَةِ الخامِسَة — 5. Ünite Harfleri (ط، ظ، ع، غ)</text>\n  <g font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#fff\">\n    <rect x=\"20\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#0284c7\"/><text x=\"75\" y=\"54\">آخر الكلمة (Sonda)</text>\n    <rect x=\"140\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#0d9488\"/><text x=\"195\" y=\"54\">وسط الكلمة (Ortada)</text>\n    <rect x=\"260\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#2563eb\"/><text x=\"315\" y=\"54\">أول الكلمة (Başta)</text>\n    <rect x=\"380\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#7c3aed\"/><text x=\"435\" y=\"54\">منفصل (Tek)</text>\n    <rect x=\"500\" y=\"36\" width=\"120\" height=\"28\" rx=\"6\" fill=\"#0f172a\"/><text x=\"560\" y=\"54\">اسم الحرف</text>\n  </g>\n  <rect x=\"20\" y=\"70\" width=\"600\" height=\"34\" rx=\"6\" fill=\"#ffffff\" stroke=\"#bae6fd\"/>\n  <g font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">\n    <text x=\"75\" y=\"93\">ـط</text>\n    <text x=\"195\" y=\"93\">ـطـ</text>\n    <text x=\"315\" y=\"93\">طـ</text>\n    <text x=\"435\" y=\"93\">ط</text>\n    <text x=\"560\" y=\"92\" font-size=\"14\" fill=\"#0369a1\">طاء (Tı)</text>\n  </g>\n  <rect x=\"20\" y=\"110\" width=\"600\" height=\"34\" rx=\"6\" fill=\"#e0f2fe\" stroke=\"#bae6fd\"/>\n  <g font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">\n    <text x=\"75\" y=\"133\">ـظ</text>\n    <text x=\"195\" y=\"133\">ـظـ</text>\n    <text x=\"315\" y=\"133\">ظـ</text>\n    <text x=\"435\" y=\"133\">ظ</text>\n    <text x=\"560\" y=\"132\" font-size=\"14\" fill=\"#0369a1\">ظاء (Zı)</text>\n  </g>\n  <rect x=\"20\" y=\"150\" width=\"600\" height=\"34\" rx=\"6\" fill=\"#ffffff\" stroke=\"#bae6fd\"/>\n  <g font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">\n    <text x=\"75\" y=\"173\">ـع</text>\n    <text x=\"195\" y=\"173\">ـعـ</text>\n    <text x=\"315\" y=\"173\">عـ</text>\n    <text x=\"435\" y=\"173\">ع</text>\n    <text x=\"560\" y=\"172\" font-size=\"14\" fill=\"#0369a1\">عَين (Ayn)</text>\n  </g>\n  <rect x=\"20\" y=\"190\" width=\"600\" height=\"34\" rx=\"6\" fill=\"#e0f2fe\" stroke=\"#bae6fd\"/>\n  <g font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">\n    <text x=\"75\" y=\"213\">ـغ</text>\n    <text x=\"195\" y=\"213\">ـغـ</text>\n    <text x=\"315\" y=\"213\">غـ</text>\n    <text x=\"435\" y=\"213\">غ</text>\n    <text x=\"560\" y=\"212\" font-size=\"14\" fill=\"#0369a1\">غَين (Gayn)</text>\n  </g>\n</svg>",
+      "image": "assets/img/g4_arp_u5_cover.webp",
+      "tts": {
+        "text": "طاء، ظاء، عَين، غَين.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      }
+    },
+    {
+      "title": "ط ve ظ Farkı",
+      "funIntro": "Nokta hangi harfin üstünde?",
+      "hint": "ط noktasız, ظ üstte 1 noktalı!",
+      "solutionSteps": "<ol><li>طائِرَة (ط), ظَرْف (ظ).</li></ol>",
+      "explanation": "Tek nokta sesi Tı'dan Zı'ya çevirir.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Üstünde 1 nokta bulunan ve 'ظَرْف' (zarf) kelimesinin başında yer alan harf hangisidir?",
+        "options": [
+          "ط",
+          "ظ",
+          "ع",
+          "س"
+        ],
+        "answerIndex": 1,
+        "explanation": "ظ (Zı) üstte 1 noktalıdır."
+      }
+    },
+    {
+      "title": "ع ve غ Farkı",
+      "funIntro": "Göz (عَيْن) ve orman (غابَة)!",
+      "hint": "ع noktasız, غ üstte 1 noktalı!",
+      "solutionSteps": "<ol><li>عَلَم (bayrak) ع ile, غَزال (ceylan) غ ile başlar.</li></ol>",
+      "explanation": "ع ve غ ortada ـعـ / ـغـ şeklinde kapalı yazılır.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Aşağıdaki kelimelerden hangisi noktasız ع (Ayn) harfiyle başlar?",
+        "options": [
+          "غابَة (orman)",
+          "غَزال (ceylan)",
+          "عَلَم (bayrak)",
+          "غَسّالَة (çamaşır makinesi)"
+        ],
+        "answerIndex": 2,
+        "explanation": "عَلَم (bayrak) ع harfiyle başlar."
+      }
+    },
+    {
+      "title": "ط Harfi Harekeleri",
+      "funIntro": "طَ، طُ، طِ seslerini eşleştir!",
+      "hint": "طَبْل، طُيور، طِفْل!",
+      "solutionSteps": "<ol><li>طَبْل (davul) طَ, طُيور (kuşlar) طُ, طِفْل (çocuk) طِ.</li></ol>",
+      "explanation": "Harekeler kalın harfleri belirginleştirir.",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Kelimeleri ilk harfin harekesiyle eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "طَبْل (davul)",
+            "right": "طَ (Fetha)"
+          },
+          {
+            "id": "2",
+            "left": "طُيور (kuşlar)",
+            "right": "طُ (Damme)"
+          },
+          {
+            "id": "3",
+            "left": "طِفْل (çocuk)",
+            "right": "طِ (Kesra)"
+          },
+          {
+            "id": "4",
+            "left": "طائِرَة (uçak)",
+            "right": "طَ (Fetha)"
+          }
+        ],
+        "explanation": "طَ، طُ، طِ ayrımını harika yaptın!"
+      },
+      "tts": {
+        "text": "طَبْل، طُيور، طِفْل، طائِرَة.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      }
+    },
+    {
+      "title": "ظ Harfi Kelimeleri",
+      "funIntro": "ظَرْف، ظُفْر، ظِلّ!",
+      "hint": "Gölge kelimesi hangi harekeyle başlar?",
+      "solutionSteps": "<ol><li>ظِلّ (gölge) kesralı ظِ ile başlar.</li></ol>",
+      "explanation": "ظَ (zarf), ظُ (tırnak), ظِ (gölge).",
+      "activity": {
+        "type": "mcq",
+        "prompt": "'ظِلّ' (gölge) kelimesindeki ظ harfinin harekesi hangisidir?",
+        "options": [
+          "Damme (ظُ)",
+          "Hareketsiz",
+          "Fetha (ظَ)",
+          "Kesra (ظِ)"
+        ],
+        "answerIndex": 3,
+        "explanation": "ظِلّ kesralı ظِ ile okunur."
+      }
+    },
+    {
+      "title": "ع Harfi Harekeleri",
+      "funIntro": "عَ، عُ، عِ örnekleri!",
+      "hint": "عَلَم، عُصْفور، عِنَب!",
+      "solutionSteps": "<ol><li>عَلَم (عَ), عُصْفور (عُ), عِنَب (عِ).</li></ol>",
+      "explanation": "Serçe = عُصْفور, üzüm = عِنَب.",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Kelimeleri ilk harfin harekesiyle eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "عَلَم (bayrak)",
+            "right": "عَ (Fetha)"
+          },
+          {
+            "id": "2",
+            "left": "عُصْفور (serçe)",
+            "right": "عُ (Damme)"
+          },
+          {
+            "id": "3",
+            "left": "عِنَب (üzüm)",
+            "right": "عِ (Kesra)"
+          },
+          {
+            "id": "4",
+            "left": "عَسَل (bal)",
+            "right": "عَ (Fetha)"
+          }
+        ],
+        "explanation": "عَ، عُ، عِ harekeleri tamam!"
+      },
+      "tts": {
+        "text": "عَلَم، عُصْفور، عِنَب، عَسَل.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      }
+    },
+    {
+      "title": "غ Harfi Kelimeleri",
+      "funIntro": "غَزال، غُراب، غِطاء!",
+      "hint": "Karga (غُراب) hangi harekeyi alır?",
+      "solutionSteps": "<ol><li>غُراب (karga) dammeli غُ ile başlar.</li></ol>",
+      "explanation": "غَزال (ceylan), غُراب (karga), غِطاء (örtü).",
+      "activity": {
+        "type": "mcq",
+        "prompt": "'غُراب' (karga) kelimesinin ilk harfi ve harekesi hangisidir?",
+        "options": [
+          "غُ",
+          "غَ",
+          "غِ",
+          "عُ"
+        ],
+        "answerIndex": 0,
+        "explanation": "غُراب dammeli غُ ile başlar."
+      }
+    },
+    {
+      "title": "Harf Konumu: Ortada ـعـ ve ـغـ",
+      "funIntro": "سَعيد ve بَبَّغاء kelimelerine bak!",
+      "hint": "Ortada üçgen gibi kapanırlar!",
+      "solutionSteps": "<ol><li>سَعيد (mutlu) kelimesinde ع ortada (ـعـ) yazılır.</li></ol>",
+      "explanation": "Ortada ـعـ noktasız, ـغـ tek noktalıdır.",
+      "activity": {
+        "type": "tf",
+        "prompt": "'سَعيد' (mutlu) kelimesinde ع (Ayn) harfi kelimenin ortasında yer alır.",
+        "answer": true,
+        "explanation": "Doğru! سَـ + ـعـ + ـيد = سَعيد."
+      }
+    },
+    {
+      "title": "Eksik Harfi Tamamla 1",
+      "funIntro": "___لَم (bayrak) hangi harfle başlar?",
+      "hint": "Noktasız ع harfini seç!",
+      "solutionSteps": "<ol><li>عَلَم = bayrak.</li></ol>",
+      "explanation": "عَلَم kelimesi 8. ünitede de çok çıkacak.",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "'___لَم' (bayrak) kelimesinin başındaki eksik harf hangisidir?",
+        "wordBank": [
+          "عَ",
+          "غَ",
+          "طَ",
+          "ظَ"
+        ],
+        "answer": "عَ",
+        "explanation": "عَلَم = bayrak."
+      }
+    },
+    {
+      "title": "Eksik Harfi Tamamla 2",
+      "funIntro": "___فْل (çocuk) hangi harfle başlar?",
+      "hint": "طِفْل = çocuk!",
+      "solutionSteps": "<ol><li>طِفْل kelimesi kesralı طِ ile başlar.</li></ol>",
+      "explanation": "طِفْل (çocuk), أَطْفال (çocuklar).",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "'___فْل' (çocuk) kelimesinin başındaki eksik harf hangisidir?",
+        "wordBank": [
+          "طِ",
+          "ظِ",
+          "عِ",
+          "غِ"
+        ],
+        "answer": "طِ",
+        "explanation": "طِفْل = çocuk."
+      }
+    },
+    {
+      "title": "Harf Birleştirme 1",
+      "funIntro": "ط + ب + خ birleşince ne olur?",
+      "hint": "Üçü de iki yandan birleşir!",
+      "solutionSteps": "<ol><li>ط + ب + خ = طَبَخَ (pişirdi).</li></ol>",
+      "explanation": "طَبَخَ = pişirdi.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "'ط + ب + خ' harflerinin doğru birleşimi hangisidir?",
+        "options": [
+          "ظَبَخَ",
+          "طَبَخَ",
+          "عَبَخَ",
+          "ط ب خ"
+        ],
+        "answerIndex": 1,
+        "explanation": "ط + ب + خ = طَبَخَ."
+      }
+    },
+    {
+      "title": "Harf Birleştirme 2",
+      "funIntro": "ع + م + ل birleşince ne olur?",
+      "hint": "عـ + ـمـ + ـل!",
+      "solutionSteps": "<ol><li>ع + م + ل = عَمَل (iş / çalışma).</li></ol>",
+      "explanation": "عَمَل Türkçedeki 'amel' kelimesidir.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "'ع + م + ل' harfleri birleştiğinde hangi kelime oluşur?",
+        "options": [
+          "طَمَل",
+          "عَلم",
+          "عَمَل",
+          "غَمَل"
+        ],
+        "answerIndex": 2,
+        "explanation": "ع + م + ل = عَمَل."
+      }
+    },
+    {
+      "title": "Harf Birleştirme 3",
+      "funIntro": "غ + س + ل birleşince ne olur?",
+      "hint": "غـ + ـسـ + ـل!",
+      "solutionSteps": "<ol><li>غ + س + ل = غَسَلَ (yıkadı).</li></ol>",
+      "explanation": "غَسَلَ = yıkadı.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "'غ + س + ل' harfleri birleştiğinde hangi kelime oluşur?",
+        "options": [
+          "غَلَسَ",
+          "عَسَلَ",
+          "طَسَلَ",
+          "غَسَلَ"
+        ],
+        "answerIndex": 3,
+        "explanation": "غ + س + ل = غَسَلَ."
+      }
+    },
+    {
+      "title": "Sayılar 1–4 Eşleştirme",
+      "funIntro": "واحِد، اِثْنان، ثَلاثَة، أَرْبَعَة!",
+      "hint": "1, 2, 3, 4!",
+      "solutionSteps": "<ol><li>١=واحِد، ٢=اِثْنان، ٣=ثَلاثَة، ٤=أَرْبَعَة.</li></ol>",
+      "explanation": "İlk 4 sayıyı rakamlarıyla tanı.",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "1'den 4'e kadar sayıları eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "١ (1)",
+            "right": "واحِد"
+          },
+          {
+            "id": "2",
+            "left": "٢ (2)",
+            "right": "اِثْنان"
+          },
+          {
+            "id": "3",
+            "left": "٣ (3)",
+            "right": "ثَلاثَة"
+          },
+          {
+            "id": "4",
+            "left": "٤ (4)",
+            "right": "أَرْبَعَة"
+          }
+        ],
+        "explanation": "1–4 sayıları kusursuz!"
+      },
+      "svgHtml": "<svg viewBox=\"0 0 640 210\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:12px;background:#fefce8;\">\n  <text x=\"320\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#854d0e\">الأعداد من ١ إلى ١٢ — 1'den 12'ye Arapça Sayılar</text>\n  <rect x=\"20\" y=\"38\" width=\"144\" height=\"46\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/>\n  <text x=\"48\" y=\"68\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#b45309\">١ (1)</text>\n  <text x=\"118\" y=\"67\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e293b\">واحِد</text>\n  <rect x=\"172\" y=\"38\" width=\"144\" height=\"46\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/>\n  <text x=\"200\" y=\"68\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#b45309\">٢ (2)</text>\n  <text x=\"270\" y=\"67\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e293b\">اِثْنان</text>\n  <rect x=\"324\" y=\"38\" width=\"144\" height=\"46\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/>\n  <text x=\"352\" y=\"68\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#b45309\">٣ (3)</text>\n  <text x=\"422\" y=\"67\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e293b\">ثَلاثَة</text>\n  <rect x=\"476\" y=\"38\" width=\"144\" height=\"46\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/>\n  <text x=\"504\" y=\"68\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#b45309\">٤ (4)</text>\n  <text x=\"574\" y=\"67\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e293b\">أَرْبَعَة</text>\n  <rect x=\"20\" y=\"92\" width=\"144\" height=\"46\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/>\n  <text x=\"48\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#b45309\">٥ (5)</text>\n  <text x=\"118\" y=\"121\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e293b\">خَمْسَة</text>\n  <rect x=\"172\" y=\"92\" width=\"144\" height=\"46\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/>\n  <text x=\"200\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#b45309\">٦ (6)</text>\n  <text x=\"270\" y=\"121\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e293b\">سِتَّة</text>\n  <rect x=\"324\" y=\"92\" width=\"144\" height=\"46\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/>\n  <text x=\"352\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#b45309\">٧ (7)</text>\n  <text x=\"422\" y=\"121\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e293b\">سَبْعَة</text>\n  <rect x=\"476\" y=\"92\" width=\"144\" height=\"46\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/>\n  <text x=\"504\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#b45309\">٨ (8)</text>\n  <text x=\"574\" y=\"121\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e293b\">ثَمانِيَة</text>\n  <rect x=\"20\" y=\"146\" width=\"144\" height=\"46\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/>\n  <text x=\"48\" y=\"176\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#b45309\">٩ (9)</text>\n  <text x=\"118\" y=\"175\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e293b\">تِسْعَة</text>\n  <rect x=\"172\" y=\"146\" width=\"144\" height=\"46\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/>\n  <text x=\"200\" y=\"176\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#b45309\">١٠ (10)</text>\n  <text x=\"270\" y=\"175\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e293b\">عَشَرَة</text>\n  <rect x=\"324\" y=\"146\" width=\"144\" height=\"46\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/>\n  <text x=\"352\" y=\"176\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#b45309\">١١ (11)</text>\n  <text x=\"422\" y=\"175\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e293b\">أَحَدَ عَشَرَ</text>\n  <rect x=\"476\" y=\"146\" width=\"144\" height=\"46\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/>\n  <text x=\"504\" y=\"176\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#b45309\">١٢ (12)</text>\n  <text x=\"574\" y=\"175\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e293b\">اِثْنا عَشَرَ</text>\n</svg>",
+      "tts": {
+        "text": "واحِد، اِثْنان، ثَلاثَة، أَرْبَعَة.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      }
+    },
+    {
+      "title": "Sayılar 5–8 Eşleştirme",
+      "funIntro": "خَمْسَة، سِتَّة، سَبْعَة، ثَمانِيَة!",
+      "hint": "5, 6, 7, 8!",
+      "solutionSteps": "<ol><li>٥=خَمْسَة، ٦=سِتَّة، ٧=سَبْعَة، ٨=ثَمانِيَة.</li></ol>",
+      "explanation": "سِتَّة (6) ile سَبْعَة (7) farkına dikkat!",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "5'ten 8'e kadar sayıları eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "٥ (5)",
+            "right": "خَمْسَة"
+          },
+          {
+            "id": "2",
+            "left": "٦ (6)",
+            "right": "سِتَّة"
+          },
+          {
+            "id": "3",
+            "left": "٧ (7)",
+            "right": "سَبْعَة"
+          },
+          {
+            "id": "4",
+            "left": "٨ (8)",
+            "right": "ثَمانِيَة"
+          }
+        ],
+        "explanation": "5–8 sayıları tamam!"
+      },
+      "tts": {
+        "text": "خَمْسَة، سِتَّة، سَبْعَة، ثَمانِيَة.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      }
+    },
+    {
+      "title": "Sayılar 9–12 Eşleştirme",
+      "funIntro": "تِسْعَة، عَشَرَة، أَحَدَ عَشَرَ، اِثْنا عَشَرَ!",
+      "hint": "9, 10, 11, 12!",
+      "solutionSteps": "<ol><li>٩=تِسْعَة، ١٠=عَشَرَة، ١١=أَحَدَ عَشَرَ، ١٢=اِثْنا عَشَرَ.</li></ol>",
+      "explanation": "11 ve 12 iki kelimeden oluşur.",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "9'dan 12'ye kadar sayıları eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "٩ (9)",
+            "right": "تِسْعَة"
+          },
+          {
+            "id": "2",
+            "left": "١٠ (10)",
+            "right": "عَشَرَة"
+          },
+          {
+            "id": "3",
+            "left": "١١ (11)",
+            "right": "أَحَدَ عَشَرَ"
+          },
+          {
+            "id": "4",
+            "left": "١٢ (12)",
+            "right": "اِثْنا عَشَرَ"
+          }
+        ],
+        "explanation": "9–12 sayıları harika!"
+      },
+      "tts": {
+        "text": "تِسْعَة، عَشَرَة، أَحَدَ عَشَرَ، اِثْنا عَشَرَ.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      }
+    },
+    {
+      "title": "Sayı Avı: 6 ve 7",
+      "funIntro": "سِتَّة mı سَبْعَة mı?",
+      "hint": "6 = سِتَّة (٦), 7 = سَبْعَة (٧)!",
+      "solutionSteps": "<ol><li>Arapça ٧ rakamı yukarı bakan V gibidir ve 7 (سَبْعَة) demektir.</li></ol>",
+      "explanation": "٧ (7) ile ٨ (8) birbirinin tersidir.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "'سَبْعَة' hangi sayının Arapça okunuşudur?",
+        "options": [
+          "7 (٧)",
+          "6 (٦)",
+          "8 (٨)",
+          "9 (٩)"
+        ],
+        "answerIndex": 0,
+        "explanation": "سَبْعَة = 7."
+      }
+    },
+    {
+      "title": "Sayı Avı: 11 ve 12",
+      "funIntro": "أَحَدَ عَشَرَ kaç demek?",
+      "hint": "1 + 10 = 11!",
+      "solutionSteps": "<ol><li>أَحَدَ عَشَرَ = 11, اِثْنا عَشَرَ = 12.</li></ol>",
+      "explanation": "عَشَرَ kelimesi 'on' anlamını katar.",
+      "activity": {
+        "type": "numeric",
+        "prompt": "'أَحَدَ عَشَرَ' ifadesi hangi sayıyı gösterir?",
+        "answer": 11,
+        "unit": "",
+        "explanation": "أَحَدَ عَشَرَ = 11."
+      }
+    },
+    {
+      "title": "Sıradaki Sayı Hangisi? 1",
+      "funIntro": "خَمْسَة، سِتَّة، ___، ثَمانِيَة!",
+      "hint": "6 ile 8 arasındaki sayı!",
+      "solutionSteps": "<ol><li>5, 6, 7 (سَبْعَة), 8.</li></ol>",
+      "explanation": "İleri ritmik sayma sayıları pekiştirir.",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "'خَمْسَة، سِتَّة، ___، ثَمانِيَة' dizisindeki eksik sayı hangisidir?",
+        "wordBank": [
+          "سَبْعَة",
+          "تِسْعَة",
+          "أَرْبَعَة",
+          "عَشَرَة"
+        ],
+        "answer": "سَبْعَة",
+        "explanation": "6'dan sonra 7 (سَبْعَة) gelir."
+      }
+    },
+    {
+      "title": "Sıradaki Sayı Hangisi? 2",
+      "funIntro": "تِسْعَة، عَشَرَة، أَحَدَ عَشَرَ، ___!",
+      "hint": "11'den sonra 12 gelir!",
+      "solutionSteps": "<ol><li>12 = اِثْنا عَشَرَ.</li></ol>",
+      "explanation": "1'den 12'ye kadar kesintisiz sayabiliyorsun!",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "'تِسْعَة، عَشَرَة، أَحَدَ عَشَرَ، ___' dizisini tamamlayan sayı hangisidir?",
+        "wordBank": [
+          "اِثْنا عَشَرَ",
+          "ثَمانِيَة",
+          "سَبْعَة",
+          "واحِد"
+        ],
+        "answer": "اِثْنا عَشَرَ",
+        "explanation": "12 = اِثْنا عَشَرَ."
+      }
+    },
+    {
+      "title": "Soru Kalıbı: كَمْ عَدَدُ ...؟",
+      "funIntro": "Sınıfta kaç öğrenci var?",
+      "hint": "كَمْ عَدَدُ التَّلاميذ؟",
+      "solutionSteps": "<ol><li>كَمْ عَدَدُ = ... sayısı kaçtır?</li></ol>",
+      "explanation": "Nesne sayısını sormak için hep كَمْ عَدَدُ kullanılır.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "'كَمْ عَدَدُ الكُتُب؟' sorusunun Türkçe anlamı nedir?",
+        "options": [
+          "Kitap okumayı sever misin?",
+          "Kitapların sayısı kaçtır?",
+          "Kitaplar nerede?",
+          "Bu kimin kitabı?"
+        ],
+        "answerIndex": 1,
+        "explanation": "كَمْ عَدَدُ الكُتُب؟ = Kitapların sayısı kaçtır?"
+      },
+      "tts": {
+        "text": "كَمْ عَدَدُ الكُتُب؟ ثَلاثَةُ كُتُب.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      }
+    },
+    {
+      "title": "Sayma İfadeleri 1",
+      "funIntro": "عَلَمٌ واحِدٌ ve مُعَلِّمانِ اِثْنان!",
+      "hint": "1 bayrak, 2 öğretmen!",
+      "solutionSteps": "<ol><li>1 için واحِد, 2 için اِثْنان kullanılır.</li></ol>",
+      "explanation": "Tekil ve ikil kullanımlara aşina ol.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "'عَلَمٌ واحِدٌ' ifadesinin anlamı nedir?",
+        "options": [
+          "On bayrak",
+          "İki bayrak",
+          "Bir bayrak",
+          "Üç bayrak"
+        ],
+        "answerIndex": 2,
+        "explanation": "عَلَمٌ واحِدٌ = Bir bayrak."
+      }
+    },
+    {
+      "title": "Sayma İfadeleri 2",
+      "funIntro": "ثَلاثَةُ كُتُبٍ ve خَمْسُ كُرات!",
+      "hint": "3 kitap ve 5 top!",
+      "solutionSteps": "<ol><li>ثَلاثَةُ كُتُب = 3 kitap; خَمْسُ كُرات = 5 top.</li></ol>",
+      "explanation": "كُرَة (top) → كُرات (toplar).",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Sayma ifadelerini Türkçeleriyle eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "ثَلاثَةُ كُتُب",
+            "right": "Üç kitap"
+          },
+          {
+            "id": "2",
+            "left": "خَمْسُ كُرات",
+            "right": "Beş top"
+          },
+          {
+            "id": "3",
+            "left": "أَحَدَ عَشَرَ طِفْلاً",
+            "right": "On bir çocuk"
+          },
+          {
+            "id": "4",
+            "left": "مُعَلِّمانِ اِثْنان",
+            "right": "İki öğretmen"
+          }
+        ],
+        "explanation": "Sayma tamlamalarını doğru eşleştirdin!"
+      },
+      "tts": {
+        "text": "ثَلاثَةُ كُتُب، خَمْسُ كُرات، أَحَدَ عَشَرَ طِفْلاً.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      }
+    },
+    {
+      "title": "Arapça Toplama 1",
+      "funIntro": "أَرْبَعَة + خَمْسَة = ؟",
+      "hint": "4 + 5 = 9!",
+      "solutionSteps": "<ol><li>أَرْبَعَة (4) + خَمْسَة (5) = تِسْعَة (9).</li></ol>",
+      "explanation": "Matematik ve Arapça bir arada!",
+      "activity": {
+        "type": "mcq",
+        "prompt": "'أَرْبَعَة + خَمْسَة' işleminin Arapça sonucu hangisidir?",
+        "options": [
+          "ثَمانِيَة (٨)",
+          "عَشَرَة (١٠)",
+          "سَبْعَة (٧)",
+          "تِسْعَة (٩)"
+        ],
+        "answerIndex": 3,
+        "explanation": "4 + 5 = 9 (تِسْعَة)."
+      }
+    },
+    {
+      "title": "Arapça Toplama 2",
+      "funIntro": "سِتَّة + سِتَّة = ؟",
+      "hint": "6 + 6 = 12!",
+      "solutionSteps": "<ol><li>سِتَّة (6) + سِتَّة (6) = اِثْنا عَشَرَ (12).</li></ol>",
+      "explanation": "اِثْنا عَشَرَ = 12.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "'سِتَّة + سِتَّة' işleminin Arapça sonucu hangisidir?",
+        "options": [
+          "اِثْنا عَشَرَ (١٢)",
+          "أَحَدَ عَشَرَ (١١)",
+          "عَشَرَة (١٠)",
+          "تِسْعَة (٩)"
+        ],
+        "answerIndex": 0,
+        "explanation": "6 + 6 = 12 (اِثْنا عَشَرَ)."
+      }
+    },
+    {
+      "title": "Arapça Çıkarma 1",
+      "funIntro": "عَشَرَة - ثَلاثَة = ؟",
+      "hint": "10 - 3 = 7!",
+      "solutionSteps": "<ol><li>عَشَرَة (10) - ثَلاثَة (3) = سَبْعَة (7).</li></ol>",
+      "explanation": "7 = سَبْعَة.",
+      "activity": {
+        "type": "numeric",
+        "prompt": "'عَشَرَة - ثَلاثَة' işleminin sonucu kaçtır?",
+        "answer": 7,
+        "unit": "",
+        "explanation": "10 - 3 = 7 (سَبْعَة)."
+      }
+    },
+    {
+      "title": "Arapça Çıkarma 2",
+      "funIntro": "اِثْنا عَشَرَ - أَرْبَعَة = ؟",
+      "hint": "12 - 4 = 8!",
+      "solutionSteps": "<ol><li>12 (اِثْنا عَشَرَ) - 4 (أَرْبَعَة) = 8 (ثَمانِيَة).</li></ol>",
+      "explanation": "8 = ثَمانِيَة.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "'اِثْنا عَشَرَ - أَرْبَعَة' işleminin sonucu hangisidir?",
+        "options": [
+          "سَبْعَة (٧)",
+          "ثَمانِيَة (٨)",
+          "تِسْعَة (٩)",
+          "سِتَّة (٦)"
+        ],
+        "answerIndex": 1,
+        "explanation": "12 - 4 = 8 (ثَمانِيَة)."
+      }
+    },
+    {
+      "title": "Selamlaşma: السَّلامُ عَلَيْكُمْ",
+      "funIntro": "Tarık dedesine selam veriyor!",
+      "hint": "Karşılığı ne olmalı?",
+      "solutionSteps": "<ol><li>السَّلامُ عَلَيْكُمْ → وَعَلَيْكُمُ السَّلام.</li></ol>",
+      "explanation": "Güzel selamlaşma bağı güçlendirir.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Tarık: 'السَّلامُ عَلَيْكُمْ!' dediğinde dedesi nasıl karşılık verir?",
+        "options": [
+          "كَمْ عَدَدُ الكُتُب؟",
+          "اِثْنا عَشَرَ!",
+          "وَعَلَيْكُمُ السَّلام!",
+          "في أَمانِ الله!"
+        ],
+        "answerIndex": 2,
+        "explanation": "السَّلامُ عَلَيْكُمْ cevabı وَعَلَيْكُمُ السَّلام'dır."
+      },
+      "tts": {
+        "text": "السَّلامُ عَلَيْكُمْ! وَعَلَيْكُمُ السَّلام!",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      }
+    },
+    {
+      "title": "Tek ve Çift Sayılar Kutusu",
+      "funIntro": "1–12 arası sayıları ayır!",
+      "hint": "Tekler ve çiftler!",
+      "solutionSteps": "<ol><li>Tek: واحِد (1), ثَلاثَة (3), خَمْسَة (5). Çift: اِثْنان (2), أَرْبَعَة (4), سِتَّة (6).</li></ol>",
+      "explanation": "Sayıları hem Türkçe hem Arapça değerleriyle eşleştirdin.",
+      "activity": {
+        "type": "sortBuckets",
+        "prompt": "Sayıları Tek ve Çift olarak grupla.",
+        "buckets": [
+          {
+            "id": "tek",
+            "label": "Tek Sayı"
+          },
+          {
+            "id": "cift",
+            "label": "Çift Sayı"
+          }
+        ],
+        "items": [
+          {
+            "id": "1",
+            "label": "ثَلاثَة (٣)",
+            "bucketId": "tek",
+            "bucket": "tek"
+          },
+          {
+            "id": "2",
+            "label": "سِتَّة (٦)",
+            "bucketId": "cift",
+            "bucket": "cift"
+          },
+          {
+            "id": "3",
+            "label": "تِسْعَة (٩)",
+            "bucketId": "tek",
+            "bucket": "tek"
+          },
+          {
+            "id": "4",
+            "label": "اِثْنا عَشَرَ (١٢)",
+            "bucketId": "cift",
+            "bucket": "cift"
+          }
+        ],
+        "explanation": "3 ve 9 tek; 6 ve 12 çift sayılardır."
+      }
+    },
+    {
+      "title": "Kırtasiye Problemi",
+      "funIntro": "Selma'nın kalemlerini sayalım!",
+      "hint": "3 kırmızı + 5 mavi kalem!",
+      "solutionSteps": "<ol><li>3 + 5 = 8 kalem.</li><li>8 sayısının Arapçası ثَمانِيَة'dir.</li></ol>",
+      "explanation": "Günlük hayat problemlerini Arapça çözebilirsin.",
+      "activity": {
+        "type": "problem3line",
+        "title": "Kırtasiye Problemi (3 Adımlı)",
+        "prompt": "Selma'nın çantasında 3 (ثَلاثَة) kırmızı kalem ve 5 (خَمْسَة) mavi kalem vardır. Toplam kaç kalemi vardır?",
+        "line1": [
+          {
+            "t": "text",
+            "v": "Toplam Kalem = Kırmızı"
+          },
+          {
+            "t": "slot",
+            "id": "arp5_s1",
+            "options": [
+              "+",
+              "−",
+              "·"
+            ],
+            "answer": "+"
+          },
+          {
+            "t": "text",
+            "v": "Mavi"
+          }
+        ],
+        "line2": [
+          {
+            "t": "text",
+            "v": "Toplam ="
+          },
+          {
+            "t": "input",
+            "id": "arp5_i1",
+            "answer": 3
+          },
+          {
+            "t": "text",
+            "v": "+"
+          },
+          {
+            "t": "input",
+            "id": "arp5_i2",
+            "answer": 5
+          }
+        ],
+        "line3": {
+          "label": "Sonuç =",
+          "answer": 8,
+          "unit": "kalem (ثَمانِيَة)",
+          "unitOptions": [
+            "kalem (ثَمانِيَة)",
+            "kalem (سَبْعَة)",
+            "kalem (تِسْعَة)",
+            "kalem (عَشَرَة)"
+          ]
+        },
+        "hint": "3 (ثَلاثَة) ile 5 (خَمْسَة) sayılarını topla ve 8'in Arapça karşılığını seç!",
+        "solutionSteps": "<ol><li>Kırmızı (3) + Mavi (5) = 8 kalem.</li><li>8 sayısının Arapçası <strong>ثَمانِيَة</strong>'dir.</li></ol>",
+        "explanation": "Harika! 3 + 5 = 8 (ثَمانِيَة) kalem."
+      }
+    },
+    {
+      "title": "Yanlış İfadeyi Bul! (5. Ünite)",
+      "funIntro": "Dört bilgiden biri hatalı!",
+      "hint": "ط–ظ ve ع–غ noktalarına bak!",
+      "solutionSteps": "<ol><li>ع harfi noktasız, غ harfi üstte 1 noktalıdır.</li></ol>",
+      "explanation": "Nokta kuralları asla değişmez.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+        "options": [
+          "تِسْعَة sayısı 9 demektir.",
+          "كَمْ عَدَدُ ...؟ 'Kaç tane ...?' anlamındadır.",
+          "غ (Gayn) harfinin üstünde 1 nokta vardır.",
+          "ع (Ayn) harfinin üstünde 1 nokta vardır."
+        ],
+        "answerIndex": 3,
+        "explanation": "Yanlış! ع harfi noktasızdır; üstünde 1 nokta olan غ harfidir."
+      }
+    },
+    {
+      "title": "5. Ünite Büyük Kontrol",
+      "funIntro": "Sayılar ustası mısın?",
+      "hint": "11 ve 12'yi tekrar kontrol et!",
+      "solutionSteps": "<ol><li>١١ = أَحَدَ عَشَرَ, ١٢ = اِثْنا عَشَرَ.</li></ol>",
+      "explanation": "Harika! 5. üniteyi tamamladın.",
+      "activity": {
+        "type": "tf",
+        "prompt": "'أَحَدَ عَشَرَ' (11) sayısından hemen sonra 'اِثْنا عَشَرَ' (12) sayısı gelir.",
+        "answer": true,
+        "explanation": "Doğru! 11 → 12 sıralaması budur."
+      }
+    }
+  ]
+}

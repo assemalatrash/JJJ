@@ -1,0 +1,728 @@
+{
+  "meta": {
+    "id": "G4-ING-U8-PRACTICE",
+    "title": "Unit 8: My Clothes — Kapsamlı Alıştırmalar ve Etkinlikler",
+    "subtitle": "10 Kategoride Mevsim Çarkı, Bulmaca, Şarkı, Zar Oyunu ve Pekiştirme",
+    "grade": 4,
+    "subject": "İngilizce",
+    "subjectId": "ING",
+    "unit": 8,
+    "lang": "en",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır."
+  },
+  "slides": [
+    {
+      "id": "u8-p-01",
+      "badge": "1 • Görsel Kelime Isınması",
+      "title": "Match Clothes & Meanings!",
+      "funIntro": "🧥 Dolaptaki kıyafet etiketleri düşmüş! Hepsini doğru eşleştirelim.",
+      "image": "assets/img/g4_ing_u8_closet.webp",
+      "activity": {
+        "type": "matchPairs",
+        "title": "Kıyafetleri Eşleştir",
+        "prompt": "Kıyafeti Türkçesiyle eşleştir:",
+        "pairs": [
+          {
+            "id": "p1",
+            "left": "raincoat",
+            "right": "yağmurluk",
+            "tts": "raincoat"
+          },
+          {
+            "id": "p2",
+            "left": "sweater",
+            "right": "kazak",
+            "tts": "sweater"
+          },
+          {
+            "id": "p3",
+            "left": "scarf",
+            "right": "atkı",
+            "tts": "scarf"
+          },
+          {
+            "id": "p4",
+            "left": "gloves",
+            "right": "eldiven",
+            "tts": "gloves"
+          }
+        ],
+        "hint": "Ses düğmelerine tıklayarak telaffuzu dinle!",
+        "solutionSteps": "<ul><li><b>raincoat</b> = yağmurluk</li><li><b>sweater</b> = kazak</li><li><b>scarf</b> = atkı</li><li><b>gloves</b> = eldiven</li></ul>",
+        "explanation": "Süper! Dolabın tertemiz oldu!"
+      }
+    },
+    {
+      "id": "u8-p-02",
+      "badge": "2 • Dinleme Etkinliği (Listen & Choose)",
+      "title": "Listen to the Weather Alert!",
+      "funIntro": "🎧 Dışarı çıkmadan önce hava raporunu dinle ve doğru kıyafeti seç!",
+      "activity": {
+        "type": "listeningMcq",
+        "title": "Dinle ve Kıyafet Seç",
+        "tts": {
+          "text": "It is very windy and rainy today! Put on your yellow raincoat and boots.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "prompt": "Bugün ne giymeliyiz?",
+        "options": [
+          "Yellow raincoat and boots",
+          "Shorts and sunglasses",
+          "T-shirt and cap",
+          "Only sneakers"
+        ],
+        "answerIndex": 0,
+        "speakOptions": true,
+        "showTranscriptOnSuccess": true,
+        "hint": "<b>yellow raincoat and boots</b> ifadesini dinle!",
+        "solutionSteps": "<ol><li>Yağmurlu ve rüzgarlı havada <b>raincoat and boots</b> giyilir.</li></ol>",
+        "explanation": "Harika! Islanmadan okula gidebilirsin!"
+      }
+    },
+    {
+      "id": "u8-p-03",
+      "badge": "3 • İkili Diyalog (Borrowing)",
+      "title": "May I Borrow Your Hat?",
+      "funIntro": "🗣️ Hava birden soğudu! Arkadaşından şapkasını kibarca ödünç iste.",
+      "image": "assets/img/g4_ing_u8_rainy_sharing.webp",
+      "activity": {
+        "type": "mcq",
+        "title": "Diyalogu Tamamla",
+        "prompt": "Ece: ______ your umbrella?\nAli: Sure! Here you are.",
+        "options": [
+          "May I borrow",
+          "What time is",
+          "Where is",
+          "Do you like"
+        ],
+        "answerIndex": 0,
+        "speakOptions": true,
+        "hint": "Ödünç isteme kalıbı: <b>May I borrow...?</b>",
+        "solutionSteps": "<ol><li><b>May I borrow your umbrella?</b> = Şemsiyeni ödünç alabilir miyim?</li></ol>",
+        "explanation": "Süper! Çok kibar bir istek!"
+      }
+    },
+    {
+      "id": "u8-p-04",
+      "badge": "4 • Masa Oyunu (Season Board Game)",
+      "title": "🎲 Roll the Dice: Seasons Count!",
+      "funIntro": "🎲 Zar 4 geldi! Bir yıldaki mevsim sayısını yaz ve parkta 4 adım ilerle!",
+      "svgHtml": "<svg viewBox=\"0 0 600 200\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:600px;border-radius:14px;background:#f0f9ff;border:2px solid #7dd3fc;\">\n  <text x=\"300\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#0c4a6e\">Four Seasons &amp; Weather (4 Mevsim ve Hava Durumu)</text>\n  <g font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\">\n    <rect x=\"20\" y=\"45\" width=\"128\" height=\"135\" rx=\"12\" fill=\"#ecfdf5\" stroke=\"#10b981\" stroke-width=\"2\"/>\n    <text x=\"84\" y=\"80\" font-size=\"26\">🌸</text><text x=\"84\" y=\"108\" font-weight=\"bold\" fill=\"#065f46\">Spring</text><text x=\"84\" y=\"130\" fill=\"#047857\">warm &amp; rainy</text><text x=\"84\" y=\"156\" fill=\"#334155\">jacket, umbrella</text>\n\n    <rect x=\"164\" y=\"45\" width=\"128\" height=\"135\" rx=\"12\" fill=\"#fefce8\" stroke=\"#eab308\" stroke-width=\"2\"/>\n    <text x=\"228\" y=\"80\" font-size=\"26\">☀️</text><text x=\"228\" y=\"108\" font-weight=\"bold\" fill=\"#854d0e\">Summer</text><text x=\"228\" y=\"130\" fill=\"#a16207\">hot &amp; sunny</text><text x=\"228\" y=\"156\" fill=\"#334155\">t-shirt, sunglasses</text>\n\n    <rect x=\"308\" y=\"45\" width=\"128\" height=\"135\" rx=\"12\" fill=\"#fff7ed\" stroke=\"#f97316\" stroke-width=\"2\"/>\n    <text x=\"372\" y=\"80\" font-size=\"26\">🍂</text><text x=\"372\" y=\"108\" font-weight=\"bold\" fill=\"#9a3412\">Autumn</text><text x=\"372\" y=\"130\" fill=\"#c2410c\">cool &amp; windy</text><text x=\"372\" y=\"156\" fill=\"#334155\">raincoat, boots</text>\n\n    <rect x=\"452\" y=\"45\" width=\"128\" height=\"135\" rx=\"12\" fill=\"#eff6ff\" stroke=\"#3b82f6\" stroke-width=\"2\"/>\n    <text x=\"516\" y=\"80\" font-size=\"26\">❄️</text><text x=\"516\" y=\"108\" font-weight=\"bold\" fill=\"#1e3a8a\">Winter</text><text x=\"516\" y=\"130\" fill=\"#1d4ed8\">cold &amp; snowy</text><text x=\"516\" y=\"156\" fill=\"#334155\">coat, scarf, gloves</text>\n  </g>\n</svg>",
+      "activity": {
+        "type": "numeric",
+        "title": "Mevsim Sayımı",
+        "prompt": "Bir yılda (Spring, Summer, Autumn, Winter) toplam kaç mevsim vardır? Rakamla yaz:",
+        "answer": 4,
+        "tolerance": 0,
+        "hint": "4 kutuyu say: Spring, Summer, Autumn, Winter!",
+        "solutionSteps": "<ol><li>Bir yılda <b>4</b> mevsim vardır.</li></ol>",
+        "explanation": "🎉 Zarı kazandın! 4 mevsim!"
+      }
+    },
+    {
+      "id": "u8-p-05",
+      "badge": "5 • Bulmaca (Clothes Crossword)",
+      "title": "🧩 Complete the Clothes Puzzle!",
+      "funIntro": "🧩 Bulmacada 5 harfli kışlık bir ayakkabı eksik! Bulabilir misin?",
+      "tableHtml": "<table class='jjj-table' style='text-align:center;font-weight:bold;'><tbody><tr><td>1→</td><td>S</td><td>C</td><td>A</td><td>R</td><td>F</td></tr><tr><td>2→</td><td style='background:#fef08a;'>?</td><td style='background:#fef08a;'>?</td><td style='background:#fef08a;'>?</td><td style='background:#fef08a;'>?</td><td style='background:#fef08a;'>?</td></tr></tbody></table>",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Bulmacayı Tamamla",
+        "prompt": "2→ İpucu (5 harf): 'Yağmurda ve karda giydiğimiz botlar' → ___",
+        "wordBank": [
+          "boots",
+          "dress",
+          "sunny",
+          "jeans"
+        ],
+        "answer": "boots",
+        "tts": {
+          "text": "boots",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "Botlar = <b>B-O-O-T-S</b> (5 harf).",
+        "solutionSteps": "<ol><li><b>BOOTS</b> = botlar (5 harf).</li></ol>",
+        "explanation": "🧩 Bulmaca çözüldü! <b>B-O-O-T-S</b>!"
+      }
+    },
+    {
+      "id": "u8-p-06",
+      "badge": "6 • Sanat ve El İşi (Craft Time)",
+      "title": "🎡 Make a Season Clothes Wheel!",
+      "funIntro": "✂️ Dört mevsim kıyafet çarkımızı yapıyoruz! Adımları sıraya diz.",
+      "svgHtml": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:600px;border-radius:14px;background:#fdf4ff;border:2px solid #e879f9;\">\n  <text x=\"300\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#701a75\">Make a Season Clothes Wheel!</text>\n  <g font-family=\"sans-serif\" text-anchor=\"middle\" font-size=\"12\" fill=\"#581c87\">\n    <rect x=\"25\" y=\"50\" width=\"120\" height=\"100\" rx=\"12\" fill=\"#fff\" stroke=\"#c026d3\" stroke-width=\"2\"/>\n    <text x=\"85\" y=\"82\" font-size=\"24\">⭕</text><text x=\"85\" y=\"112\" font-weight=\"bold\">Step 1</text><text x=\"85\" y=\"132\">Draw 4 seasons</text>\n    <text x=\"163\" y=\"104\" font-size=\"20\" fill=\"#c026d3\">➔</text>\n    <rect x=\"180\" y=\"50\" width=\"120\" height=\"100\" rx=\"12\" fill=\"#fff\" stroke=\"#c026d3\" stroke-width=\"2\"/>\n    <text x=\"240\" y=\"82\" font-size=\"24\">🧥</text><text x=\"240\" y=\"112\" font-weight=\"bold\">Step 2</text><text x=\"240\" y=\"132\">Cut clothes</text>\n    <text x=\"318\" y=\"104\" font-size=\"20\" fill=\"#c026d3\">➔</text>\n    <rect x=\"335\" y=\"50\" width=\"120\" height=\"100\" rx=\"12\" fill=\"#fff\" stroke=\"#c026d3\" stroke-width=\"2\"/>\n    <text x=\"395\" y=\"82\" font-size=\"24\">🧴</text><text x=\"395\" y=\"112\" font-weight=\"bold\">Step 3</text><text x=\"395\" y=\"132\">Glue &amp; label</text>\n    <text x=\"473\" y=\"104\" font-size=\"20\" fill=\"#c026d3\">➔</text>\n    <rect x=\"490\" y=\"50\" width=\"90\" height=\"100\" rx=\"12\" fill=\"#fae8ff\" stroke=\"#a21caf\" stroke-width=\"2\"/>\n    <text x=\"535\" y=\"82\" font-size=\"24\">🗣️</text><text x=\"535\" y=\"112\" font-weight=\"bold\">Step 4</text><text x=\"535\" y=\"132\">Describe it!</text>\n  </g>\n</svg>",
+      "activity": {
+        "type": "wordOrder",
+        "title": "Çark Adımlarını Sırala",
+        "prompt": "Mevsim çarkı yapım adımlarını doğru sıraya diz:",
+        "words": [
+          "Draw four seasons",
+          "Cut clothes",
+          "Glue and label",
+          "Describe it"
+        ],
+        "hint": "Yukarıdaki şemada Step 1 → Step 4 sırasına bak!",
+        "solutionSteps": "<ol><li><b>Draw four seasons</b></li><li><b>Cut clothes</b></li><li><b>Glue and label</b></li><li><b>Describe it</b></li></ol>",
+        "explanation": "🎡 Harika bir mevsim çarkı hazırladın!",
+        "answer": "Draw four seasons Cut clothes Glue and label Describe it"
+      }
+    },
+    {
+      "id": "u8-p-07",
+      "badge": "7 • Şarkı ve Ritim (Song Time)",
+      "title": "🎵 Chant: Dress for the Weather!",
+      "funIntro": "🎶 Hava durumu şarkımızı dinle ve boşluğa gelen kıyafeti tamamla!",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Şarkıyı Tamamla",
+        "prompt": "🎵 Sunny summer, wear a hat! / Rainy autumn, look at that! / Snowy winter, cold and white, / Wear your warm ___ day and night!",
+        "wordBank": [
+          "coat",
+          "shorts",
+          "kite",
+          "pilot"
+        ],
+        "answer": "coat",
+        "tts": {
+          "text": "Sunny summer, wear a hat! Rainy autumn, look at that! Snowy winter, cold and white, wear your warm coat day and night!",
+          "lang": "en-US",
+          "label": "Şarkıyı Dinle"
+        },
+        "hint": "Karlı kışta bizi sıcak tutan: <b>coat</b> (palto)!",
+        "solutionSteps": "<ol><li>Kışın sıcak tutan kıyafet = <b>coat</b>.</li></ol>",
+        "explanation": "🎶 Harika söyledin! <b>Wear your warm coat!</b>"
+      }
+    },
+    {
+      "id": "u8-p-08",
+      "badge": "8 • Pekiştirme Testi (Practice Time)",
+      "title": "Find the WRONG Advice!",
+      "funIntro": "🕵️ Hava çok sıcak ve güneşli! Aşağıdaki önerilerden hangisi YANLIŞ?",
+      "activity": {
+        "type": "mcq",
+        "title": "Yanlış Öneriyi Bul",
+        "prompt": "It is very hot and sunny today! Which advice is WRONG?",
+        "options": [
+          "Put on your heavy coat and gloves!",
+          "Wear your sunglasses!",
+          "Wear your t-shirt!",
+          "Drink cold water!"
+        ],
+        "answerIndex": 0,
+        "speakOptions": true,
+        "hint": "Sıcak günde kalın palto ve eldiven giyilmez!",
+        "solutionSteps": "<ol><li><b>heavy coat and gloves</b> kışlık kıyafettir, sıcak güne uymaz.</li></ol>",
+        "explanation": "🕵️ Süper yakaladın!"
+      }
+    },
+    {
+      "id": "u8-p-09",
+      "badge": "8 • Pekiştirme Testi (Doğru / Yanlış)",
+      "title": "Weather Check!",
+      "funIntro": "☔ Şemsiye ne zaman kullanılır? Hemen kontrol edelim!",
+      "activity": {
+        "type": "tf",
+        "title": "Doğru mu, Yanlış mı?",
+        "prompt": "We use an umbrella on rainy days.",
+        "answer": true,
+        "hint": "<b>umbrella</b> = şemsiye, <b>rainy</b> = yağmurlu.",
+        "solutionSteps": "<ol><li>Yağmurlu günlerde şemsiye kullanırız → Doğru!</li></ol>",
+        "explanation": "Doğru! <b>umbrella on rainy days!</b>"
+      }
+    },
+    {
+      "id": "u8-p-10",
+      "badge": "9 • Performans Görevi ve Öz Değerlendirme",
+      "title": "⭐ My Weather Closet & Self-Check",
+      "funIntro": "👗 Defterine bugünün hava durumunu çiz ve ne giydiğini İngilizce yaz!",
+      "bodyHtml": "<p><strong>Mikro Görev:</strong> Defterine bugünün havasını çiz (örn. <i>Today it is sunny and warm. I am wearing my t-shirt and jeans.</i>).</p><p><strong>Öz Değerlendirme:</strong> Bu ünitenin sonunda hava durumunu, mevsimleri, kıyafetleri ve kibarca ödünç istemeyi İngilizce söyleyebiliyorum!</p>",
+      "activity": {
+        "type": "mcq",
+        "title": "Öz Değerlendirme",
+        "prompt": "Unit 8 kazanımlarında kendine kaç yıldız veriyorsun?",
+        "options": [
+          "⭐⭐⭐⭐⭐ (5/5) Her mevsime hazırım!",
+          "⭐⭐⭐⭐ (4/5) Çoğunu çok iyi biliyorum!",
+          "⭐⭐⭐ (3/5) Kıyafet isimlerini biraz tekrar edeceğim.",
+          "⭐⭐ (2/5) Dersi bir kez daha gözden geçireceğim."
+        ],
+        "answerIndex": 0,
+        "hint": "Dürüstçe seç!",
+        "solutionSteps": "<p>Sonraki Flashcard slaytı ile son sesli tekrarını yapabilirsin!</p>",
+        "explanation": "🌟 Harika!"
+      }
+    },
+    {
+      "id": "u8-p-11",
+      "badge": "10 • Kelime Kartları (Flashcards)",
+      "title": "🔊 Final Flashcard Review",
+      "funIntro": "🃏 Sınav öncesi altın hava ve kıyafet kalıplarını sesli kartlarla eşleştir!",
+      "activity": {
+        "type": "matchPairs",
+        "title": "Altın Kalıpları Eşleştir",
+        "prompt": "Kalıpları dinle ve Türkçeleriyle eşleştir:",
+        "pairs": [
+          {
+            "id": "f1",
+            "left": "What's the weather like?",
+            "right": "Hava nasıl?",
+            "tts": "What's the weather like?"
+          },
+          {
+            "id": "f2",
+            "left": "May I borrow your coat?",
+            "right": "Paltonu ödünç alabilir miyim?",
+            "tts": "May I borrow your coat?"
+          },
+          {
+            "id": "f3",
+            "left": "Put on your boots!",
+            "right": "Botlarını giy!",
+            "tts": "Put on your boots!"
+          },
+          {
+            "id": "f4",
+            "left": "It is snowy.",
+            "right": "Hava karlı.",
+            "tts": "It is snowy."
+          }
+        ],
+        "hint": "Sesleri dinleyip yüksek sesle tekrar et!",
+        "solutionSteps": "<p>Tüm hava durumu ve kıyafet kalıpları pekiştirildi!</p>",
+        "explanation": "🏆 Unit 8 alıştırmaları tamamlandı! Şimdi 100 puanlık sınava hazırsın!"
+      }
+    },
+    {
+      "id": "u8-p-ex01",
+      "badge": "Ek Alıştırma • Hava Durumu",
+      "title": "What's the Weather Like?",
+      "funIntro": "☀️ Pencereden dışarı bak! Hava nasıl?",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Soruyu Tamamla",
+        "prompt": "What is the ___ like today? — It is sunny.",
+        "wordBank": [
+          "weather",
+          "season",
+          "shirt",
+          "school"
+        ],
+        "answer": "weather",
+        "tts": {
+          "text": "What is the weather like today? It is sunny.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "Hava durumu = weather.",
+        "solutionSteps": "<ol><li><b>What is the weather like?</b> = Hava nasıl?</li></ol>",
+        "explanation": "Doğru! <b>weather</b>."
+      }
+    },
+    {
+      "id": "u8-p-ex02",
+      "badge": "Ek Alıştırma • Kıyafet Seçimi",
+      "title": "It's Rainy!",
+      "funIntro": "🌧️ Dışarıda yağmur yağıyor! Yanına ne almalısın?",
+      "activity": {
+        "type": "mcq",
+        "title": "Doğru Kıyafet",
+        "prompt": "It is rainy today. Take your ___ and wear your raincoat.",
+        "options": [
+          "sunglasses",
+          "umbrella",
+          "shorts",
+          "t-shirt"
+        ],
+        "answerIndex": 1,
+        "tts": {
+          "text": "It is rainy today. Take your umbrella.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "umbrella = şemsiye.",
+        "solutionSteps": "<ol><li>Yağmurda <b>umbrella</b> alınır.</li></ol>",
+        "explanation": "Harika! <b>umbrella</b>."
+      }
+    },
+    {
+      "id": "u8-p-ex03",
+      "badge": "Ek Alıştırma • Eşleştirme",
+      "title": "Seasons Match",
+      "funIntro": "🍂 Dört mevsimi Türkçeleriyle eşleştir!",
+      "activity": {
+        "type": "matchPairs",
+        "title": "Mevsimleri Eşleştir",
+        "prompt": "Mevsim adlarını anlamlarıyla eşleştir:",
+        "pairs": [
+          {
+            "id": "m1",
+            "left": "spring",
+            "right": "ilkbahar",
+            "tts": "spring"
+          },
+          {
+            "id": "m2",
+            "left": "summer",
+            "right": "yaz",
+            "tts": "summer"
+          },
+          {
+            "id": "m3",
+            "left": "autumn",
+            "right": "sonbahar",
+            "tts": "autumn"
+          },
+          {
+            "id": "m4",
+            "left": "winter",
+            "right": "kış",
+            "tts": "winter"
+          }
+        ],
+        "hint": "Her mevsimi sesli dinleyebilirsin.",
+        "solutionSteps": "<ul><li>spring = ilkbahar</li><li>summer = yaz</li><li>autumn = sonbahar</li><li>winter = kış</li></ul>",
+        "explanation": "Süper!"
+      }
+    },
+    {
+      "id": "u8-p-ex04",
+      "badge": "Ek Alıştırma • Kış Kıyafetleri",
+      "title": "It's Snowy and Cold!",
+      "funIntro": "❄️ Kar yağıyor! Üşümemek için ne giyeriz?",
+      "activity": {
+        "type": "mcq",
+        "title": "Kış Kıyafeti",
+        "prompt": "It is cold and snowy. Put on your ___!",
+        "options": [
+          "coat and gloves",
+          "shorts and sandals",
+          "t-shirt and cap",
+          "swimsuit"
+        ],
+        "answerIndex": 0,
+        "tts": {
+          "text": "It is cold and snowy. Put on your coat and gloves!",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "coat = kaban, gloves = eldiven.",
+        "solutionSteps": "<ol><li><b>coat and gloves</b> kışın giyilir.</li></ol>",
+        "explanation": "Doğru!"
+      }
+    },
+    {
+      "id": "u8-p-ex05",
+      "badge": "Ek Alıştırma • Kibar Ödünç İsteme",
+      "title": "May I Borrow Your Hat?",
+      "funIntro": "🎩 Şapkanı unuttun! Arkadaşından kibarca ödünç iste.",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Boşluğu Doldur",
+        "prompt": "May I ___ your umbrella? — Sure, here you are.",
+        "wordBank": [
+          "borrow",
+          "wear",
+          "rain",
+          "snow"
+        ],
+        "answer": "borrow",
+        "tts": {
+          "text": "May I borrow your umbrella?",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "Ödünç almak = borrow.",
+        "solutionSteps": "<ol><li><b>May I borrow ...?</b> = Ödünç alabilir miyim?</li></ol>",
+        "explanation": "Harika! <b>borrow</b>."
+      }
+    },
+    {
+      "id": "u8-p-ex06",
+      "badge": "Ek Alıştırma • Sınıflandırma",
+      "title": "Summer vs. Winter Clothes",
+      "funIntro": "🧥 Yazlık ve kışlık kıyafetleri dolaplara ayır!",
+      "activity": {
+        "type": "sortBuckets",
+        "title": "Dolabı Düzenle",
+        "prompt": "Kıyafetleri uygun mevsime yerleştir:",
+        "buckets": [
+          {
+            "id": "sum",
+            "label": "Summer (Yazlık)"
+          },
+          {
+            "id": "win",
+            "label": "Winter (Kışlık)"
+          }
+        ],
+        "items": [
+          {
+            "id": "s1",
+            "label": "shorts",
+            "bucketId": "sum",
+            "bucket": "sum"
+          },
+          {
+            "id": "s2",
+            "label": "scarf",
+            "bucketId": "win",
+            "bucket": "win"
+          },
+          {
+            "id": "s3",
+            "label": "sunglasses",
+            "bucketId": "sum",
+            "bucket": "sum"
+          },
+          {
+            "id": "s4",
+            "label": "boots",
+            "bucketId": "win",
+            "bucket": "win"
+          }
+        ],
+        "hint": "Şort ve güneş gözlüğü yazın; atkı ve bot kışın giyilir.",
+        "solutionSteps": "<ol><li>Summer: shorts, sunglasses</li><li>Winter: scarf, boots</li></ol>",
+        "explanation": "Mükemmel!"
+      }
+    },
+    {
+      "id": "u8-p-ex07",
+      "badge": "Ek Alıştırma • Eşleştirme",
+      "title": "Weather Words Match",
+      "funIntro": "🌦️ Hava durumu kelimelerini eşleştir!",
+      "activity": {
+        "type": "matchPairs",
+        "title": "Hava Durumu",
+        "prompt": "İngilizce hava ifadelerini Türkçeleriyle eşleştir:",
+        "pairs": [
+          {
+            "id": "m1",
+            "left": "sunny",
+            "right": "güneşli",
+            "tts": "sunny"
+          },
+          {
+            "id": "m2",
+            "left": "windy",
+            "right": "rüzgârlı",
+            "tts": "windy"
+          },
+          {
+            "id": "m3",
+            "left": "cloudy",
+            "right": "bulutlu",
+            "tts": "cloudy"
+          },
+          {
+            "id": "m4",
+            "left": "freezing",
+            "right": "dondurucu soğuk",
+            "tts": "freezing"
+          }
+        ],
+        "hint": "Her kelimeyi sesli dinle.",
+        "solutionSteps": "<ul><li>sunny = güneşli</li><li>windy = rüzgârlı</li><li>cloudy = bulutlu</li><li>freezing = dondurucu</li></ul>",
+        "explanation": "Harika!"
+      }
+    },
+    {
+      "id": "u8-p-ex08",
+      "badge": "Ek Alıştırma • Giyme Komutu",
+      "title": "Put On Your Scarf!",
+      "funIntro": "🧣 'Put on' ne anlama gelir?",
+      "activity": {
+        "type": "mcq",
+        "title": "Anlamı Bul",
+        "prompt": "'Put on your jacket' means:",
+        "options": [
+          "Ceketini giy",
+          "Ceketini çıkar",
+          "Ceketini yıka",
+          "Ceketini katla"
+        ],
+        "answerIndex": 0,
+        "tts": {
+          "text": "Put on your jacket.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "put on = giymek.",
+        "solutionSteps": "<ol><li><b>Put on</b> = giymek / takmak.</li></ol>",
+        "explanation": "Doğru!"
+      }
+    },
+    {
+      "id": "u8-p-ex09",
+      "badge": "Ek Alıştırma • Doğru / Yanlış",
+      "title": "Season Check",
+      "funIntro": "🏖️ Yaz mevsiminin havasını kontrol et!",
+      "activity": {
+        "type": "tf",
+        "title": "Mevsim Kontrolü",
+        "prompt": "In summer, the weather is usually hot and sunny.",
+        "answer": true,
+        "tts": {
+          "text": "In summer, the weather is usually hot and sunny.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "summer = yaz, hot = sıcak, sunny = güneşli.",
+        "solutionSteps": "<ol><li>Doğru!</li></ol>",
+        "explanation": "Evet!"
+      }
+    },
+    {
+      "id": "u8-p-ex10",
+      "badge": "Ek Alıştırma • Okuma",
+      "title": "Read About Winter Day",
+      "funIntro": "📖 Kış günündeki diyaloğu oku!",
+      "activity": {
+        "type": "mcq",
+        "title": "Okuma Sorusu",
+        "prompt": "It is January in Erzurum. It is snowy and cold. Ali is wearing his boots, coat, and gloves. What is the weather like?",
+        "options": [
+          "Hot and sunny",
+          "Warm and windy",
+          "Snowy and cold",
+          "Rainy and hot"
+        ],
+        "answerIndex": 2,
+        "tts": {
+          "text": "It is snowy and cold.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "Metinde 'snowy and cold' yazıyor.",
+        "solutionSteps": "<ol><li><b>Snowy and cold</b>.</li></ol>",
+        "explanation": "Doğru!"
+      }
+    },
+    {
+      "id": "u8-p-ex11",
+      "badge": "Ek Alıştırma • Boşluk Doldurma",
+      "title": "Wear Your Hat",
+      "funIntro": "🧢 Güneşli günde şapka takalım!",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Boşluğu Doldur",
+        "prompt": "It is sunny. ___ your sunglasses, please.",
+        "wordBank": [
+          "Wear",
+          "Mix",
+          "Pour",
+          "Swim"
+        ],
+        "answer": "Wear",
+        "tts": {
+          "text": "It is sunny. Wear your sunglasses, please.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "Giymek / takmak = wear.",
+        "solutionSteps": "<ol><li><b>Wear</b> = giy / tak.</li></ol>",
+        "explanation": "Harika! <b>Wear</b>."
+      }
+    },
+    {
+      "id": "u8-p-ex12",
+      "badge": "Ek Alıştırma • Diyalog",
+      "title": "Sorry, It Is Broken!",
+      "funIntro": "☂️ Şemsiyen kırık, arkadaşın istediğinde kibarca nasıl söylersin?",
+      "activity": {
+        "type": "mcq",
+        "title": "Kibar Cevap",
+        "prompt": "A: May I borrow your umbrella? / B: Sorry, ___.",
+        "options": [
+          "it is broken",
+          "here you are",
+          "it is sunny",
+          "I am nine"
+        ],
+        "answerIndex": 0,
+        "tts": {
+          "text": "Sorry, it is broken.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "broken = kırık / bozuk.",
+        "solutionSteps": "<ol><li><b>Sorry, it is broken.</b> = Üzgünüm, kırık.</li></ol>",
+        "explanation": "Doğru!"
+      }
+    },
+    {
+      "id": "u8-p-ex13",
+      "badge": "Ek Alıştırma • Doğru / Yanlış",
+      "title": "Clothing Check",
+      "funIntro": "🧦 Çorapların İngilizcesini kontrol et!",
+      "activity": {
+        "type": "tf",
+        "title": "Kelime Kontrolü",
+        "prompt": "'Socks' means 'çoraplar'.",
+        "answer": true,
+        "tts": {
+          "text": "socks",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "socks = çoraplar.",
+        "solutionSteps": "<ol><li>Doğru!</li></ol>",
+        "explanation": "Evet!"
+      }
+    },
+    {
+      "id": "u8-p-ex14",
+      "badge": "Ek Alıştırma • Boşluk Doldurma",
+      "title": "Autumn Leaves",
+      "funIntro": "🍁 Yapraklar hangi mevsimde dökülür?",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Mevsimi Seç",
+        "prompt": "It is windy and cool in ___.",
+        "wordBank": [
+          "autumn",
+          "summer",
+          "hot",
+          "dress"
+        ],
+        "answer": "autumn",
+        "tts": {
+          "text": "It is windy and cool in autumn.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "Sonbahar = autumn.",
+        "solutionSteps": "<ol><li><b>autumn</b> = sonbahar.</li></ol>",
+        "explanation": "Harika! <b>autumn</b>."
+      }
+    },
+    {
+      "id": "u8-p-ex15",
+      "badge": "Ek Alıştırma • Farklı Olanı Bul",
+      "title": "Odd One Out",
+      "funIntro": "🕵️ Üçü kıyafet, biri hava durumu!",
+      "activity": {
+        "type": "mcq",
+        "title": "Farklı Olanı Bul",
+        "prompt": "Which word is NOT a piece of clothing?",
+        "options": [
+          "jeans",
+          "dress",
+          "sweater",
+          "windy"
+        ],
+        "answerIndex": 3,
+        "tts": {
+          "text": "jeans, dress, sweater, windy.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "windy = rüzgârlı (hava durumu).",
+        "solutionSteps": "<ol><li><b>windy</b> kıyafet değildir.</li></ol>",
+        "explanation": "Doğru! <b>windy</b>."
+      }
+    }
+  ]
+}

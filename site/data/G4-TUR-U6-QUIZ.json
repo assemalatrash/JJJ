@@ -1,0 +1,252 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Türkçe",
+    "subjectId": "TUR",
+    "unit": 6,
+    "lang": "tr",
+    "coverImage": "assets/img/g4_tur_u6_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-TUR-U6-QUIZ",
+    "title": "6. Tema: Sanat — Değerlendirme Sınavı",
+    "subtitle": "Sanat Dalları ve El Sanatları • İmza ve Form Doldurma • Karşılaştırma Cümleleri • Sütun Grafiği Okuma • Güvenli İnternet • Afiş",
+    "maxAttempts": 4
+  },
+  "sections": [
+    {
+      "title": "1. Bölüm: Sanat, Karşılaştırma ve Formlar",
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "İnce gümüş tellerin örülerek işlendiği geleneksel el sanatımız hangisidir?",
+          "options": [
+            "Minyaür",
+            "Ebru",
+            "Hat",
+            "Telkâri"
+          ],
+          "answerIndex": 3,
+          "explanation": "Telkâri, gümüş tellerin sabırla işlenmesiyle yapılan geleneksel bir sanattır."
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Aşağıdaki cümlelerin hangisinde KARŞILAŞTIRMA yapılmıştır?",
+          "options": [
+            "Keman, flütten daha zor öğrenilirmiş.",
+            "Resim atölyesi çok aydınlıktı.",
+            "Okul korosu güzel bir şarkı söyledi.",
+            "Öğretmenimiz yeni boyalar dağıttı."
+          ],
+          "answerIndex": 0,
+          "explanation": "'daha' sözcüğüyle keman ve flüt öğrenme zorluğu bakımından karşılaştırılmıştır."
+        },
+        {
+          "id": "q3",
+          "type": "tf",
+          "points": 7,
+          "prompt": "İmza kişiye özeldir ve bir başkası bizim yerimize imza atamaz.",
+          "answer": true,
+          "explanation": "İmza kişisel onaydır, başkası tarafından taklit edilmez veya atılmaz."
+        },
+        {
+          "id": "q4",
+          "type": "fillBlank",
+          "points": 7,
+          "prompt": "Bir etkinliği duyurmak için hazırlanan görselli ve kısa yazılı panoya ____ denir.",
+          "wordBank": [
+            "afiş",
+            "mektup",
+            "sözlük",
+            "kaynakça"
+          ],
+          "answer": "afiş",
+          "explanation": "Afiş, etkinliğin adını, yerini, tarihini ve saatini dikkat çekici biçimde duyurur."
+        },
+        {
+          "id": "q5",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Bir kütüphane üyelik formunda aşağıdakilerden hangisi mutlaka doğru yazılmalıdır?",
+          "options": [
+            "En sevilen dondurma tadı",
+            "Ad, soyad ve iletişim bilgisi",
+            "Arkadaşın ayakkabı numarası",
+            "Sadece resim çizimi"
+          ],
+          "answerIndex": 1,
+          "explanation": "Üyelik formlarında kimlik ve iletişim bilgileri doğru ve eksiksiz doldurulur."
+        },
+        {
+          "id": "q6",
+          "type": "matchPairs",
+          "points": 8,
+          "prompt": "Sanat dallarını özellikleriyle eşleştir.",
+          "pairs": [
+            {
+              "id": "p1",
+              "left": "Ebru",
+              "right": "Su yüzeyinde desen oluşturma"
+            },
+            {
+              "id": "p2",
+              "left": "Tiyatro",
+              "right": "Sahnede canlı oyun sergileme"
+            },
+            {
+              "id": "p3",
+              "left": "Mimari",
+              "right": "Estetik yapılar tasarlama"
+            },
+            {
+              "id": "p4",
+              "left": "Edebiyat",
+              "right": "Söz ve yazıyla sanat yapma"
+            }
+          ],
+          "explanation": "Her sanat dalı kendi ifade aracına sahiptir."
+        },
+        {
+          "id": "q7",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "'Bu yılki sergi geçen yıla göre daha çok ziyaretçi çekti.' cümlesinde karşılaştırmayı sağlayan ifade hangisidir?",
+          "options": [
+            "ziyaretçi",
+            "sergi",
+            "göre / daha",
+            "çekti"
+          ],
+          "answerIndex": 2,
+          "explanation": "'göre' ve 'daha' sözcükleri iki yılın ziyaretçi sayısını karşılaştırmaktadır."
+        }
+      ]
+    },
+    {
+      "title": "2. Bölüm: Sütun Grafiği ve Güvenli İnternet",
+      "questions": [
+        {
+          "id": "q8",
+          "type": "mcq",
+          "points": 7,
+          "svgHtml": "<svg viewBox=\"0 0 680 220\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:680px;height:auto;border-radius:14px;background:#f8fafc;border:1px solid #cbd5e1;\"><text x=\"340.0\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0f172a\">Okul Sergisinde Beğenilen Eser Sayısı</text><line x1=\"60\" y1=\"45\" x2=\"60\" y2=\"175\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"60\" y1=\"175\" x2=\"656\" y2=\"175\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"55\" y1=\"175.0\" x2=\"656\" y2=\"175.0\" stroke=\"#e2e8f0\" stroke-dasharray=\"4 3\"/><text x=\"50\" y=\"179.0\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#475569\">0</text><line x1=\"55\" y1=\"115.0\" x2=\"656\" y2=\"115.0\" stroke=\"#e2e8f0\" stroke-dasharray=\"4 3\"/><text x=\"50\" y=\"119.0\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#475569\">15</text><line x1=\"55\" y1=\"55.0\" x2=\"656\" y2=\"55.0\" stroke=\"#e2e8f0\" stroke-dasharray=\"4 3\"/><text x=\"50\" y=\"59.0\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#475569\">30</text><rect x=\"110.5\" y=\"103.0\" width=\"64\" height=\"72.0\" rx=\"6\" fill=\"#ec4899\"/><text x=\"142.5\" y=\"97.0\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">18</text><text x=\"142.5\" y=\"195\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Ebru</text><rect x=\"255.5\" y=\"119.0\" width=\"64\" height=\"56.0\" rx=\"6\" fill=\"#10b981\"/><text x=\"287.5\" y=\"113.0\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">14</text><text x=\"287.5\" y=\"195\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Seramik</text><rect x=\"400.5\" y=\"79.0\" width=\"64\" height=\"96.0\" rx=\"6\" fill=\"#3b82f6\"/><text x=\"432.5\" y=\"73.0\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">24</text><text x=\"432.5\" y=\"195\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Resim</text><rect x=\"545.5\" y=\"135.0\" width=\"64\" height=\"40.0\" rx=\"6\" fill=\"#f59e0b\"/><text x=\"577.5\" y=\"129.0\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">10</text><text x=\"577.5\" y=\"195\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Fotoğraf</text></svg>",
+          "prompt": "Grafiğe göre en çok beğenilen sanat dalı hangisidir?",
+          "options": [
+            "Ebru",
+            "Seramik",
+            "Fotoğraf",
+            "Resim"
+          ],
+          "answerIndex": 3,
+          "explanation": "Resim 24 ile en yüksek sütuna sahiptir."
+        },
+        {
+          "id": "q9",
+          "type": "numeric",
+          "points": 7,
+          "svgHtml": "<svg viewBox=\"0 0 680 220\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:680px;height:auto;border-radius:14px;background:#f8fafc;border:1px solid #cbd5e1;\"><text x=\"340.0\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0f172a\">Okul Sergisinde Beğenilen Eser Sayısı</text><line x1=\"60\" y1=\"45\" x2=\"60\" y2=\"175\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"60\" y1=\"175\" x2=\"656\" y2=\"175\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"55\" y1=\"175.0\" x2=\"656\" y2=\"175.0\" stroke=\"#e2e8f0\" stroke-dasharray=\"4 3\"/><text x=\"50\" y=\"179.0\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#475569\">0</text><line x1=\"55\" y1=\"115.0\" x2=\"656\" y2=\"115.0\" stroke=\"#e2e8f0\" stroke-dasharray=\"4 3\"/><text x=\"50\" y=\"119.0\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#475569\">15</text><line x1=\"55\" y1=\"55.0\" x2=\"656\" y2=\"55.0\" stroke=\"#e2e8f0\" stroke-dasharray=\"4 3\"/><text x=\"50\" y=\"59.0\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#475569\">30</text><rect x=\"110.5\" y=\"103.0\" width=\"64\" height=\"72.0\" rx=\"6\" fill=\"#ec4899\"/><text x=\"142.5\" y=\"97.0\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">18</text><text x=\"142.5\" y=\"195\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Ebru</text><rect x=\"255.5\" y=\"119.0\" width=\"64\" height=\"56.0\" rx=\"6\" fill=\"#10b981\"/><text x=\"287.5\" y=\"113.0\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">14</text><text x=\"287.5\" y=\"195\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Seramik</text><rect x=\"400.5\" y=\"79.0\" width=\"64\" height=\"96.0\" rx=\"6\" fill=\"#3b82f6\"/><text x=\"432.5\" y=\"73.0\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">24</text><text x=\"432.5\" y=\"195\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Resim</text><rect x=\"545.5\" y=\"135.0\" width=\"64\" height=\"40.0\" rx=\"6\" fill=\"#f59e0b\"/><text x=\"577.5\" y=\"129.0\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">10</text><text x=\"577.5\" y=\"195\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Fotoğraf</text></svg>",
+          "prompt": "Grafiğe göre Ebru ve Seramik eserlerinin toplam sayısı kaçtır?",
+          "answer": 32,
+          "unit": "eser",
+          "explanation": "18 + 14 = 32 eser."
+        },
+        {
+          "id": "q10",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Güvenli internet kullanımı için aşağıdakilerden hangisi DOĞRUDUR?",
+          "options": [
+            "Tanımadığımız sitelere kişisel bilgilerimizi vermemeliyiz.",
+            "Şifremizi kolay tahmin edilsin diye '1234' yapmalıyız.",
+            "Her reklama tıklamalıyız.",
+            "Bulduğumuz ilk bilgiyi hiç sorgulamamalıyız."
+          ],
+          "answerIndex": 0,
+          "explanation": "Kişisel verileri korumak güvenli internetin temel kuralıdır."
+        },
+        {
+          "id": "q11",
+          "type": "tf",
+          "points": 7,
+          "prompt": "Bir blog yazısının güvenilirliğini değerlendirirken yazarın kim olduğuna ve kaynak gösterip göstermediğine bakarız.",
+          "answer": true,
+          "explanation": "Kaynakça ve yazar bilgisi içeriğin güvenilirliğini ölçmeye yarar."
+        },
+        {
+          "id": "q12",
+          "type": "fillBlank",
+          "points": 7,
+          "prompt": "Sayısal verileri dikey veya yatay çubuklarla karşılaştıran görsele ____ denir.",
+          "wordBank": [
+            "sütun grafiği",
+            "şiir",
+            "mektup",
+            "deyim"
+          ],
+          "answer": "sütun grafiği",
+          "explanation": "Sütun grafiği verileri hızlıca karşılaştırmamızı sağlar."
+        },
+        {
+          "id": "q13",
+          "type": "sortBuckets",
+          "points": 8,
+          "prompt": "Maddeleri 'Afişte Olmalı' veya 'Afişte Olmamalı' olarak grupla.",
+          "buckets": [
+            {
+              "id": "evet",
+              "label": "Afişte Olmalı"
+            },
+            {
+              "id": "hayir",
+              "label": "Afişte Olmamalı"
+            }
+          ],
+          "items": [
+            {
+              "id": "i1",
+              "label": "Etkinliğin tarihi ve saati",
+              "bucketId": "evet",
+              "bucket": "evet"
+            },
+            {
+              "id": "i2",
+              "label": "Etkinlik yeri ve adı",
+              "bucketId": "evet",
+              "bucket": "evet"
+            },
+            {
+              "id": "i3",
+              "label": "İki sayfa uzunluğunda küçük yazılı metin",
+              "bucketId": "hayir",
+              "bucket": "hayir"
+            },
+            {
+              "id": "i4",
+              "label": "Kişisel ev adresi ve şifre",
+              "bucketId": "hayir",
+              "bucket": "hayir"
+            }
+          ],
+          "explanation": "Afiş kısa, net, okunaklı ve temel etkinlik bilgilerini içermelidir."
+        },
+        {
+          "id": "q14",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Sergi grafiğinde Resim (24) ile Fotoğraf (10) arasındaki fark kaçtır?",
+          "options": [
+            "10",
+            "14",
+            "12",
+            "16"
+          ],
+          "answerIndex": 1,
+          "explanation": "24 - 10 = 14."
+        }
+      ]
+    }
+  ]
+}

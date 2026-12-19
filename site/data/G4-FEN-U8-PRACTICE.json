@@ -1,0 +1,750 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Fen Bilimleri",
+    "subjectId": "FEN",
+    "unit": 8,
+    "lang": "tr",
+    "coverImage": "assets/img/g4_fen_u8_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-FEN-U8-PRACTICE",
+    "title": "8. Ünite: Sürdürülebilir Yaşam Alanları — Uygulama ve Alıştırmalar",
+    "subtitle": "32 Paralel Etkinlik: Bilinçli Tüketici • Su/Besin/Elektrik Tasarrufu • Geri Dönüşüm • Sürdürülebilir Şehirler"
+  },
+  "slides": [
+    {
+      "title": "İstek mi, İhtiyaç mı?",
+      "funIntro": "Bilinçli tüketici önce neyi alır?",
+      "hint": "Yaşamsal ve temel gereksinimler ihtiyaçtır!",
+      "solutionSteps": "<ol><li>Kışlık mont, defter, sağlıklı gıda ihtiyaç; onuncu benzer oyuncak istektir.</li></ol>",
+      "explanation": "Önce ihtiyaçları karşılamak bütçeyi ve doğayı korur.",
+      "activity": {
+        "type": "sortBuckets",
+        "prompt": "Ürünleri Temel İhtiyaç ve İstek olarak sınıflandır.",
+        "buckets": [
+          {
+            "id": "ih",
+            "label": "Temel İhtiyaç"
+          },
+          {
+            "id": "is",
+            "label": "İstek"
+          }
+        ],
+        "items": [
+          {
+            "id": "1",
+            "label": "Kışlık su geçirmez bot",
+            "bucketId": "ih",
+            "bucket": "ih"
+          },
+          {
+            "id": "2",
+            "label": "Koleksiyonluk 8. oyuncak araba",
+            "bucketId": "is",
+            "bucket": "is"
+          },
+          {
+            "id": "3",
+            "label": "Okul defteri ve kalem",
+            "bucketId": "ih",
+            "bucket": "ih"
+          },
+          {
+            "id": "4",
+            "label": "Sadece reklamda görülen pahalı süs",
+            "bucketId": "is",
+            "bucket": "is"
+          }
+        ],
+        "explanation": "İhtiyaçları önceliklendirmek bilinçli tüketiciliktir."
+      },
+      "image": "assets/img/g4_fen_u8_cover.webp"
+    },
+    {
+      "title": "Enerji Etiketi Şampiyonu",
+      "funIntro": "Hangi sınıf en az elektrik harcar?",
+      "hint": "A'dan G'ye renk skalasını hatırla!",
+      "solutionSteps": "<ol><li>A sınıfı (yeşil) en yüksek verimliliğe sahiptir; G sınıfı en çok enerji harcar.</li></ol>",
+      "explanation": "Beyaz eşyada A sınıfı seçmek yıllarca tasarruf sağlar.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Çamaşır makinesi alırken üzerinde A, C, E ve G etiketli 4 model görüyorsunuz. En tasarruflu olan hangisidir?",
+        "options": [
+          "A sınıfı",
+          "C sınıfı",
+          "E sınıfı",
+          "G sınıfı"
+        ],
+        "answerIndex": 0,
+        "explanation": "A sınıfı en düşük elektrik tüketimine sahip verimli sınıftır."
+      },
+      "svgHtml": "<svg viewBox=\"0 0 640 205\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:12px;background:#f0fdf4;\">\n  <text x=\"320\" y=\"25\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#14532d\">Geri Dönüşüm Kutuları ve Enerji Verimliliği</text>\n  <g font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\">\n    <rect x=\"24\" y=\"46\" width=\"108\" height=\"82\" rx=\"10\" fill=\"#2563eb\"/><text x=\"78\" y=\"84\" fill=\"#fff\">KÂĞIT</text><text x=\"78\" y=\"106\" fill=\"#dbeafe\" font-size=\"11\">Mavi Kutu</text>\n    <rect x=\"144\" y=\"46\" width=\"108\" height=\"82\" rx=\"10\" fill=\"#eab308\"/><text x=\"198\" y=\"84\" fill=\"#fff\">PLASTİK</text><text x=\"198\" y=\"106\" fill=\"#fef9c3\" font-size=\"11\">Sarı Kutu</text>\n    <rect x=\"264\" y=\"46\" width=\"108\" height=\"82\" rx=\"10\" fill=\"#64748b\"/><text x=\"318\" y=\"84\" fill=\"#fff\">METAL</text><text x=\"318\" y=\"106\" fill=\"#f1f5f9\" font-size=\"11\">Gri Kutu</text>\n    <rect x=\"384\" y=\"46\" width=\"108\" height=\"82\" rx=\"10\" fill=\"#16a34a\"/><text x=\"438\" y=\"84\" fill=\"#fff\">CAM</text><text x=\"438\" y=\"106\" fill=\"#dcfce7\" font-size=\"11\">Yeşil Kutu</text>\n    <rect x=\"504\" y=\"46\" width=\"112\" height=\"82\" rx=\"10\" fill=\"#92400e\"/><text x=\"560\" y=\"84\" fill=\"#fff\">ORGANİK</text><text x=\"560\" y=\"106\" fill=\"#fef3c7\" font-size=\"11\">Kahverengi</text>\n  </g>\n  <rect x=\"44\" y=\"144\" width=\"552\" height=\"44\" rx=\"10\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"1.5\"/>\n  <text x=\"320\" y=\"171\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#166534\">Enerji Etiketi: A Sınıfı (En Tasarruflu) ◀━━━━━▶ G Sınıfı (En Çok Enerji Tüketen)</text>\n</svg>"
+    },
+    {
+      "title": "Damlatan Musluk Hesabı",
+      "funIntro": "Küçük bir damla ne kadar su harcar?",
+      "hint": "Günde 25 litre akıtan bozuk musluk 10 günde ne kadar harcar?",
+      "solutionSteps": "<ol><li>10 × 25 = 250 litre temiz su boşa akar!</li></ol>",
+      "explanation": "Damlatan musluklar vakit kaybetmeden onarılmalıdır.",
+      "activity": {
+        "type": "numeric",
+        "prompt": "Damlatan bir musluk günde 25 litre temiz su harcıyor. Bu musluk 10 gün boyunca tamir edilmezse toplam kaç litre su israf olur?",
+        "answer": 250,
+        "unit": "L",
+        "explanation": "10 × 25 = 250 litre su boşa akar."
+      }
+    },
+    {
+      "title": "Diş Fırçalarken Su Tasarrufu",
+      "funIntro": "Musluğu kapatmak kaç litre kurtarır?",
+      "hint": "Günde 2 kez fırçalarken 12'şer litre!",
+      "solutionSteps": "<ol><li>Günde 2 × 12 = 24 litre su tasarruf edilir.</li></ol>",
+      "explanation": "Küçük bir el hareketi yılda binlerce litre su kurtarır.",
+      "activity": {
+        "type": "numeric",
+        "prompt": "Diş fırçalarken musluğu kapatmak her seferinde 12 litre su kurtarıyor. Günde 2 kez dişini fırçalayan bir öğrenci günde kaç litre su tasarruf eder?",
+        "answer": 24,
+        "unit": "L",
+        "explanation": "2 × 12 = 24 litre su tasarruf edilir."
+      }
+    },
+    {
+      "title": "Bulaşık Makinesi mi, Elde Yıkama mı?",
+      "funIntro": "Hangisi daha az su harcar?",
+      "hint": "Tam dolu makine çok daha tasarrufludur!",
+      "solutionSteps": "<ol><li>Akan muslukta elde yıkama 100 litreye yakın su harcarken modern makine 10–12 litre su harcar.</li></ol>",
+      "explanation": "Makineleri tam dolu ve ekonomik programda çalıştırmalıyız.",
+      "activity": {
+        "type": "tf",
+        "prompt": "Bulaşıkları tam dolu bir bulaşık makinesinde yıkamak, akan musluk altında elde yıkamaya göre çok daha fazla su tasarrufu sağlar.",
+        "answer": true,
+        "explanation": "Doğru! Makine yaklaşık 8–10 kat daha az su kullanır."
+      }
+    },
+    {
+      "title": "Damla Sulama Avantajı",
+      "funIntro": "Çiftçiler suyu nasıl koruyabilir?",
+      "hint": "Suyu buharlaştırmadan doğrudan köke ver!",
+      "solutionSteps": "<ol><li>Damla sulama su kaybını en aza indirir ve bitkinin verimini artırır.</li></ol>",
+      "explanation": "Tarımda su tasarrufu ülkemizin geleceği için kritiktir.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Tarımda su tasarrufunu en üst düzeye çıkaran sulama yöntemi hangisidir?",
+        "options": [
+          "Güneşin en sıcak saatinde havaya su püskürtme",
+          "Damla sulama",
+          "Açık kanallarla kontrolsüz sulama",
+          "Tarlayı tamamen su altında bırakma"
+        ],
+        "answerIndex": 1,
+        "explanation": "Damla sulama suyu doğrudan bitki köküne ulaştırır."
+      }
+    },
+    {
+      "title": "Yağmur Suyu Hasadı",
+      "funIntro": "Çatıdan akan yağmur suyunu değerlendirebilir miyiz?",
+      "hint": "Depoda topla, bahçe sulamada kullan!",
+      "solutionSteps": "<ol><li>Yağmur suyu hasadı şebeke suyunun gereksiz tüketimini azaltır.</li></ol>",
+      "explanation": "Sürdürülebilir binalarda yağmur suyu tankları bulunur.",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "Çatılardan akan yağmur sularının depolanarak bahçe sulama gibi işlerde kullanılmasına yağmur suyu ___ denir.",
+        "wordBank": [
+          "hasadı",
+          "kirliliği",
+          "erimesi",
+          "donması"
+        ],
+        "answer": "hasadı",
+        "explanation": "Yağmur suyu hasadı temiz su kaynaklarını korur."
+      }
+    },
+    {
+      "title": "Su Ayak İzi Nedir?",
+      "funIntro": "Bir tişörtün üretiminde bile su harcanır!",
+      "hint": "Görünmeyen su tüketimini fark et!",
+      "solutionSteps": "<ol><li>Kıyafet, kâğıt ve yiyeceklerin üretiminde harcanan toplam su miktarı su ayak izidir.</li></ol>",
+      "explanation": "Gereksiz alışveriş yapmamak suyu da korur.",
+      "activity": {
+        "type": "tf",
+        "prompt": "İhtiyacımız olmayan kıyafet ve eşyaları almamak, onların üretiminde harcanan su miktarını (su ayak izimizi) azaltır.",
+        "answer": true,
+        "explanation": "Doğru! Tüketimi azaltmak dolaylı su kullanımını da düşürür."
+      }
+    },
+    {
+      "title": "Atık Yağ Tehlikesi!",
+      "funIntro": "Kızartma yağını lavaboya dökersek ne olur?",
+      "hint": "1 litre yağ = 1 milyon litre kirli su!",
+      "solutionSteps": "<ol><li>Atık yağlar hem boruları tıkar hem deniz ve akarsulardaki canlıları zehirler.</li></ol>",
+      "explanation": "Atık yağlar soğuyunca şişelenip toplama noktasına verilir.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Evde kızartma sonrası kalan bitkisel atık yağlar için en doğru işlem hangisidir?",
+        "options": [
+          "Tuvalete boşaltmak",
+          "Sıcak suyla karıştırıp lavaboya dökmek",
+          "Soğuduktan sonra pet şişede biriktirip atık yağ toplama noktasına teslim etmek",
+          "Saksı toprağına dökmek"
+        ],
+        "answerIndex": 2,
+        "explanation": "Atık yağlar geri dönüşümle biyodizel yakıta dönüştürülebilir."
+      }
+    },
+    {
+      "title": "Besin İsrafı ve Planlama",
+      "funIntro": "Buzdolabında sebzeler bozulmadan ne yapmalıyız?",
+      "hint": "Önce eski tarihli olanı tüket!",
+      "solutionSteps": "<ol><li>İhtiyaç listesiyle alışveriş yapmak ve ürünleri uygun sıcaklıkta saklamak gıda israfını önler.</li></ol>",
+      "explanation": "Her kurtarılan lokma emeğe ve doğaya saygıdır.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Evde gıda israfını önlemek için aşağıdakilerden hangisi doğru bir alışkanlıktır?",
+        "options": [
+          "Dolapta ne olduğuna bakmadan sürekli yeni ürün almak",
+          "Artan yemekleri hemen çöpe atmak",
+          "Ekmekleri açıkta bırakıp kurutmak",
+          "Son tüketim tarihi yaklaşan ürünleri dolabın ön tarafına koyup önce tüketmek"
+        ],
+        "answerIndex": 3,
+        "explanation": "İlk giren ilk çıkar kuralı gıdaların bozulmadan tüketilmesini sağlar."
+      }
+    },
+    {
+      "title": "Kompost Yapımı",
+      "funIntro": "Elma kabuğu ve çay posası çöp müdür?",
+      "hint": "Toprağı besleyen doğal gübreye dönüşür!",
+      "solutionSteps": "<ol><li>Organik mutfak atıkları kompost yapılarak bahçe toprağını zenginleştirir.</li></ol>",
+      "explanation": "Kompost evsel çöp miktarını büyük ölçüde azaltır.",
+      "activity": {
+        "type": "tf",
+        "prompt": "Meyve-sebze kabukları gibi organik atıklardan kompost (doğal gübre) üretilebilir.",
+        "answer": true,
+        "explanation": "Doğru! Organik atıklar toprağa besin olarak geri döner."
+      }
+    },
+    {
+      "title": "Yeniden Kullanım Fikirleri",
+      "funIntro": "Eşyayı çöpe atmadan önce ikinci bir hayat ver!",
+      "hint": "Fabrika işlemi olmadan evde değerlendirme!",
+      "solutionSteps": "<ol><li>Eski tişörtten bez çanta, cam kavanozdan kalemlik yapmak yeniden kullanımdır.</li></ol>",
+      "explanation": "Yeniden kullanım sıfır enerji harcar!",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Aşağıdakilerden hangisi 'yeniden kullanım' örneğidir?",
+        "options": [
+          "Küçülen ama sağlam montu ihtiyaç sahibi başka bir çocuğa vermek",
+          "Plastik şişeyi fabrikada eritip yeni iplik yapmak",
+          "Eski gazeteyi kâğıt fabrikasına göndermek",
+          "Alüminyum kutuyu eritip yeni kutu üretmek"
+        ],
+        "answerIndex": 0,
+        "explanation": "İşlem görmeden başka biri tarafından veya başka amaçla kullanmak yeniden kullanımdır."
+      }
+    },
+    {
+      "title": "Geri Dönüşüm Süreci",
+      "funIntro": "Fabrikada ham maddeye dönüşen atıklar!",
+      "hint": "Kâğıt, plastik, cam, metal!",
+      "solutionSteps": "<ol><li>Geri dönüşüm doğal ham madde ve enerji tüketimini azaltır.</li></ol>",
+      "explanation": "Atıkları temiz ve ayrı toplamak süreci kolaylaştırır.",
+      "activity": {
+        "type": "sortBuckets",
+        "prompt": "Örnekleri Yeniden Kullanım ve Geri Dönüşüm olarak sınıflandır.",
+        "buckets": [
+          {
+            "id": "yk",
+            "label": "Yeniden Kullanım"
+          },
+          {
+            "id": "gd",
+            "label": "Geri Dönüşüm"
+          }
+        ],
+        "items": [
+          {
+            "id": "1",
+            "label": "Boş ayakkabı kutusunu oyuncak kutusu yapmak",
+            "bucketId": "yk",
+            "bucket": "yk"
+          },
+          {
+            "id": "2",
+            "label": "Toplanan cam şişeleri fabrikada eritip yeni şişe yapmak",
+            "bucketId": "gd",
+            "bucket": "gd"
+          },
+          {
+            "id": "3",
+            "label": "Alışverişte aynı bez torbayı defalarca kullanmak",
+            "bucketId": "yk",
+            "bucket": "yk"
+          },
+          {
+            "id": "4",
+            "label": "Hurda metalleri işleyip yeni çelik üretmek",
+            "bucketId": "gd",
+            "bucket": "gd"
+          }
+        ],
+        "explanation": "Evde doğrudan değerlendirme yeniden kullanım; fabrikada işleme geri dönüşümdür."
+      }
+    },
+    {
+      "title": "5 Renkli Geri Dönüşüm Kutusu",
+      "funIntro": "Renk kodlarını ezbere biliyor musun?",
+      "hint": "Mavi=Kâğıt, Sarı=Plastik, Gri=Metal, Yeşil=Cam, Kahverengi=Organik!",
+      "solutionSteps": "<ol><li>Doğru kutuya atılan atık kirlenmeden geri kazanılır.</li></ol>",
+      "explanation": "Sıfır Atık renklerini okulda ve evde uygulayalım.",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Atıkları doğru renkli geri dönüşüm kutusuyla eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "Eski gazete ve karton",
+            "right": "Mavi kutu"
+          },
+          {
+            "id": "2",
+            "left": "Su şişesi (PET)",
+            "right": "Sarı kutu"
+          },
+          {
+            "id": "3",
+            "left": "Kırık olmayan cam şişe",
+            "right": "Yeşil kutu"
+          },
+          {
+            "id": "4",
+            "left": "Meyve kabuğu (organik)",
+            "right": "Kahverengi kutu"
+          }
+        ],
+        "explanation": "Mavi kâğıt, sarı plastik, yeşil cam, gri metal, kahverengi organik içindir."
+      }
+    },
+    {
+      "title": "Metal Kutu Hangi Kutuya?",
+      "funIntro": "Boş metal konserve kutusu nereye atılır?",
+      "hint": "Gri kutu metal içindir!",
+      "solutionSteps": "<ol><li>Metal atıklar (alüminyum, teneke, demir) gri geri dönüşüm kutusuna atılır.</li></ol>",
+      "explanation": "Metal geri dönüşümü çok büyük enerji tasarrufu sağlar.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Boş bir metal içecek veya konserve kutusu hangi renk geri dönüşüm kutusuna atılmalıdır?",
+        "options": [
+          "Kahverengi kutu",
+          "Gri kutu",
+          "Yeşil kutu",
+          "Mavi kutu"
+        ],
+        "answerIndex": 1,
+        "explanation": "Gri kutu metal atıklar için ayrılmıştır."
+      }
+    },
+    {
+      "title": "Kâğıt Tasarrufu = Orman Koruma",
+      "funIntro": "1 ton kâğıt geri dönüştürülürse yaklaşık 17 ağaç kurtulur!",
+      "hint": "2 ton kâğıt kaç ağaç kurtarır?",
+      "solutionSteps": "<ol><li>2 × 17 = 34 ağaç!</li></ol>",
+      "explanation": "Defterlerin her iki yüzünü de kullanmak ormanları yaşatır.",
+      "activity": {
+        "type": "numeric",
+        "prompt": "1 ton atık kâğıdın geri dönüştürülmesi yaklaşık 17 yetişkin ağacı kesilmekten kurtarır. 3 ton kâğıt geri dönüştürülürse yaklaşık kaç ağaç kurtarılır?",
+        "answer": 51,
+        "unit": "ağaç",
+        "explanation": "3 × 17 = 51 ağaç kurtarılır."
+      }
+    },
+    {
+      "title": "Tek Kullanımlık Plastiklere Hayır!",
+      "funIntro": "Plastik poşet yerine ne kullanalım?",
+      "hint": "Bez çanta ve matara!",
+      "solutionSteps": "<ol><li>Tek kullanımlık plastikler doğada yüzlerce yıl yok olmaz.</li><li>Matara ve bez çanta kullanmak plastik kirliliğini azaltır.</li></ol>",
+      "explanation": "En iyi atık, hiç üretilmeyen atıktır!",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Okula su götürürken plastik atık oluşumunu önlemek için en doğru seçim hangisidir?",
+        "options": [
+          "Plastik bardak kullanmak",
+          "Her gün yeni bir tek kullanımlık plastik şişe alıp atmak",
+          "Yıkanıp tekrar kullanılabilen sağlıklı matara kullanmak",
+          "Boş şişeleri bahçeye bırakmak"
+        ],
+        "answerIndex": 2,
+        "explanation": "Matara kullanımı yılda yüzlerce plastik şişe atığını önler."
+      }
+    },
+    {
+      "title": "Isı Yalıtımı ve Yakıt Tasarrufu",
+      "funIntro": "Evimiz kışın neden çabuk soğur?",
+      "hint": "Yalıtımsız duvar ve pencerelerden ısı kaçar!",
+      "solutionSteps": "<ol><li>Mantolama (ısı yalıtımı) ve çift cam, ısınma enerjisinden büyük tasarruf sağlar.</li></ol>",
+      "explanation": "Daha az yakıt = daha temiz hava!",
+      "activity": {
+        "type": "tf",
+        "prompt": "Binalarda ısı yalıtımı yapılması hem kışın yakıt tüketimini hem de hava kirliliğini azaltır.",
+        "answer": true,
+        "explanation": "Doğru! Daha az yakıt yakıldığı için atmosfere daha az zararlı gaz salınır."
+      }
+    },
+    {
+      "title": "Kalorifer Önü Kuralı",
+      "funIntro": "Koltukları peteklerin önüne koymalı mıyız?",
+      "hint": "Isı odaya yayılamaz!",
+      "solutionSteps": "<ol><li>Kalorifer peteklerinin önünü açık tutmak ve arkasına ısı yansıtıcı levha koymak verimi artırır.</li></ol>",
+      "explanation": "Basit düzenlemeler evi daha iyi ısıtır.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Kışın oda sıcaklığını koruyup yakıt tasarrufu yapmak için aşağıdakilerden hangisi DOĞRUDUR?",
+        "options": [
+          "Pencereyi açık bırakıp kombiyi en yükseğe açmak",
+          "Peteklerin üstünü kalın battaniyeyle örtmek",
+          "Güneşli saatlerde kalın perdeleri kapalı tutmak",
+          "Kalorifer peteklerinin önünü mobilya ve uzun perdelerle kapatmamak"
+        ],
+        "answerIndex": 3,
+        "explanation": "Peteklerin önü açık olunca sıcak hava odaya kolayca yayılır."
+      }
+    },
+    {
+      "title": "Sürdürülebilir Yaşam Alanı Nedir?",
+      "funIntro": "Doğa ile barışık modern mahalle!",
+      "hint": "Temiz enerji + su verimliliği + yeşil alan + sıfır atık!",
+      "solutionSteps": "<ol><li>Sürdürülebilir yaşam alanları hem insanların konforunu hem doğanın dengesini korur.</li></ol>",
+      "explanation": "Geleceğin şehirleri sürdürülebilir tasarlanır.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Aşağıdakilerden hangisi sürdürülebilir bir yaşam alanının temel ilkelerinden biri DEĞİLDİR?",
+        "options": [
+          "Doğal kaynakları hızla ve sınırsızca tüketmek",
+          "Güneş ve rüzgâr gibi temiz enerjileri kullanmak",
+          "Yağmur suyunu toplayıp verimli değerlendirmek",
+          "Atıkları kaynağında ayrıştırıp geri dönüştürmek"
+        ],
+        "answerIndex": 0,
+        "explanation": "Sürdürülebilirlik kaynakları tüketmek değil, koruyarak dengeli kullanmaktır."
+      }
+    },
+    {
+      "title": "Yeşil Çatıların Faydaları",
+      "funIntro": "Binaların çatısında bahçe olur mu?",
+      "hint": "Hem serinlik hem oksijen hem yağmur suyu tutma!",
+      "solutionSteps": "<ol><li>Yeşil çatılar yazın binayı serin tutar, yağmur suyunu emer ve şehre oksijen kazandırır.</li></ol>",
+      "explanation": "Modern ekolojik mimaride yeşil çatılar yaygındır.",
+      "activity": {
+        "type": "tf",
+        "prompt": "Binalarda yeşil çatı kullanılması hem şehirdeki yeşil alanı artırır hem de yazın klima enerji tüketimini azaltır.",
+        "answer": true,
+        "explanation": "Doğru! Bitkiler doğal serinletme ve yalıtım sağlar."
+      }
+    },
+    {
+      "title": "Dikey Bahçeler ve Kent Bostanları",
+      "funIntro": "Şehirde taze sebze yetiştirilebilir mi?",
+      "hint": "Balkon, duvar ve mahalle bostanları!",
+      "solutionSteps": "<ol><li>Yerel gıda üretimi taşıma mesafesini azaltır ve taze gıdaya erişimi kolaylaştırır.</li></ol>",
+      "explanation": "Dikey bahçeler küçük alanlarda bol yeşillik sunar.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Şehirlerde mahalle bostanları ve dikey bahçeler kurulmasının sürdürülebilirliğe katkısı nedir?",
+        "options": [
+          "Trafik gürültüsünü çoğaltır.",
+          "Yerel ve taze gıdaya erişimi kolaylaştırır, havayı temizler.",
+          "Su israfını büyütür.",
+          "Şehirdeki beton miktarını artırır."
+        ],
+        "answerIndex": 1,
+        "explanation": "Kent tarımı ve dikey bahçeler hem gıda erişimini hem hava kalitesini güçlendirir."
+      }
+    },
+    {
+      "title": "Yeşil Ulaşım Seçenekleri",
+      "funIntro": "Kısa mesafelerde araba yerine ne seçelim?",
+      "hint": "Yürümek, bisiklet ve elektrikli toplu taşıma!",
+      "solutionSteps": "<ol><li>Fosil yakıtlı araç kullanımını azaltmak karbon salımını ve gürültüyü düşürür.</li></ol>",
+      "explanation": "Bisiklet hem sağlıklıdır hem çevre dostudur.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Okulu evine 10 dakikalık yürüme mesafesinde olan bir öğrenci için en sürdürülebilir ve sağlıklı ulaşım yolu hangisidir?",
+        "options": [
+          "Motorlu tekne kullanmak",
+          "Her gün tek başına büyük bir otomobille gitmek",
+          "Yürümek veya güvenli bisiklet yolundan bisikletle gitmek",
+          "Helikopter kiralamak"
+        ],
+        "answerIndex": 2,
+        "explanation": "Yürümek ve bisiklet sıfır kirlilik üretir ve sağlığı destekler."
+      }
+    },
+    {
+      "title": "Sıfır Atık Okul Projesi",
+      "funIntro": "Sınıfımızda neler yapabiliriz?",
+      "hint": "Çift taraflı kâğıt, geri dönüşüm köşesi, matara!",
+      "solutionSteps": "<ol><li>Sınıfta atık kâğıt kutusu ve enerji nöbetçiliği oluşturmak harika bir başlangıçtır.</li></ol>",
+      "explanation": "Değişim kendi sınıfımızdan başlar!",
+      "activity": {
+        "type": "tf",
+        "prompt": "Sınıfta kâğıtların her iki yüzünü kullanmak ve geri dönüşüm kutusu bulundurmak Sıfır Atık hedefine katkı sağlar.",
+        "answer": true,
+        "explanation": "Doğru! Küçük sınıf alışkanlıkları büyük çevre etkileri yaratır."
+      }
+    },
+    {
+      "title": "Bilinçli Tüketici Hakları",
+      "funIntro": "Aldığın ürün bozuk çıkarsa ne yaparsın?",
+      "hint": "Fiş veya faturanı sakla!",
+      "solutionSteps": "<ol><li>Alışveriş sonrası fiş/fatura ve garanti belgesi almak tüketici haklarımızı korur.</li></ol>",
+      "explanation": "Bilinçli tüketici haklarını bilir ve uygular.",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "Bilinçli bir tüketici, aldığı ürünün arızalı çıkması durumunda değişim veya iade yapabilmek için alışveriş ___ veya faturasını saklar.",
+        "wordBank": [
+          "fişini",
+          "reklamını",
+          "poşetini",
+          "rengini"
+        ],
+        "answer": "fişini",
+        "explanation": "Fiş ve fatura yasal tüketici haklarımızın belgesidir."
+      }
+    },
+    {
+      "title": "Ekolojik Ayak İzi",
+      "funIntro": "Doğaya bıraktığımız izi nasıl küçültürüz?",
+      "hint": "Daha az atık, daha az enerji, daha çok yeşil!",
+      "solutionSteps": "<ol><li>Tasarruf, geri dönüşüm ve temiz enerji ekolojik ayak izimizi küçültür.</li></ol>",
+      "explanation": "Gezegenimize nazik davranmak bizim elimizde.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Doğaya verdiğimiz etkiyi (ekolojik ayak izimizi) küçültmek için aşağıdakilerden hangisini yapmalıyız?",
+        "options": [
+          "Tek kullanımlık plastik tüketimini artırmak",
+          "Işıkları gece gündüz açık bırakmak",
+          "Atıkları ayrıştırmadan çöpe atmak",
+          "Enerji ve su tasarrufu yapıp geri dönüşüme katılmak"
+        ],
+        "answerIndex": 3,
+        "explanation": "Tasarruf ve geri dönüşüm doğa üzerindeki yükü azaltır."
+      }
+    },
+    {
+      "title": "Eski Kıyafet ve Oyuncaklar",
+      "funIntro": "Artık oynamadığın sağlam oyuncakları ne yapmalısın?",
+      "hint": "Paylaşmak yeniden kullanımdır!",
+      "solutionSteps": "<ol><li>Sağlam eşyaları kardeşlere, kütüphanelere veya ihtiyaç sahiplerine vermek hem paylaşma hem tasarruftur.</li></ol>",
+      "explanation": "Paylaşmak kaynakları korur ve mutluluk verir.",
+      "activity": {
+        "type": "tf",
+        "prompt": "Artık okuduğumuz sağlam hikâye kitaplarını okul kütüphanesine bağışlamak yeniden kullanıma güzel bir örnektir.",
+        "answer": true,
+        "explanation": "Doğru! Kitaplar pek çok öğrenci tarafından yeniden okunabilir."
+      }
+    },
+    {
+      "title": "Ağaç Dikme Seferberliği",
+      "funIntro": "Bir fidan neler kazandırır?",
+      "hint": "Oksijen, gölge, kuş yuvası ve temiz toprak!",
+      "solutionSteps": "<ol><li>Ağaçlar erozyonu önler, havadaki karbondioksiti emer ve iklimi dengeler.</li></ol>",
+      "explanation": "Her fidan geleceğe nefestir.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Aşağıdakilerden hangisi ormanların ve ağaçlandırmanın faydalarından biri DEĞİLDİR?",
+        "options": [
+          "Hava kirliliğini artırmak",
+          "Oksijen üretmek ve havayı temizlemek",
+          "Toprak erozyonunu önlemek",
+          "Birçok canlıya yuva olmak"
+        ],
+        "answerIndex": 0,
+        "explanation": "Ormanlar hava kirliliğini artırmaz, tam tersine azaltır."
+      }
+    },
+    {
+      "title": "Sürdürülebilir Ev Tasarımı",
+      "funIntro": "Kendi eko-evini tasarlıyorsun!",
+      "hint": "Hangi 4 özelliği mutlaka eklersin?",
+      "solutionSteps": "<ol><li>Güneş paneli (temiz enerji), yağmur suyu tankı (su), ısı yalıtımı (verimlilik), geri dönüşüm noktası (sıfır atık).</li></ol>",
+      "explanation": "Mühendislik ve çevre bilinci birleşince harika projeler doğar.",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Sürdürülebilir ev parçalarını sağladığı faydayla eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "Çatı güneş paneli",
+            "right": "Temiz elektrik üretimi"
+          },
+          {
+            "id": "2",
+            "left": "Yağmur suyu deposu",
+            "right": "Bahçe sulamada su tasarrufu"
+          },
+          {
+            "id": "3",
+            "left": "Dış cephe yalıtımı",
+            "right": "Isınma enerjisinde verimlilik"
+          },
+          {
+            "id": "4",
+            "left": "Kompost kutusu",
+            "right": "Organik atıklardan doğal gübre"
+          }
+        ],
+        "explanation": "Dört unsur bir arada gerçek bir eko-ev oluşturur."
+      }
+    },
+    {
+      "title": "Tasarruflu Aile Bütçesi",
+      "funIntro": "Tasarruf sadece doğaya mı yarar?",
+      "hint": "Aile ekonomisine de büyük katkı sağlar!",
+      "solutionSteps": "<ol><li>Elektrik, su ve gıda tasarrufu faturaları düşürerek aile bütçesini güçlendirir.</li></ol>",
+      "explanation": "Tasarruf hem evimize hem ülkemize kazandırır.",
+      "activity": {
+        "type": "tf",
+        "prompt": "Evde elektrik, su ve besin tasarrufu yapmak hem doğal kaynakları hem de aile bütçesini korur.",
+        "answer": true,
+        "explanation": "Doğru! İsrafı önlemek her yönden kazanç sağlar."
+      }
+    },
+    {
+      "title": "Yanlış İfadeyi Bul! (Ünite 8)",
+      "funIntro": "4 ifadeden biri hatalı!",
+      "hint": "Geri dönüşüm ve enerji etiketi bilgilerini kontrol et.",
+      "solutionSteps": "<ol><li>Enerji verimliliği etiketinde en tasarruflu sınıf G değil, A sınıfıdır.</li></ol>",
+      "explanation": "A = En Tasarruflu, G = En Çok Tüketen!",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Sürdürülebilir yaşamla ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+        "options": [
+          "Kâğıt geri dönüşümü ormanların korunmasına yardımcı olur.",
+          "Enerji etiketinde G sınıfı cihazlar en az elektrik harcayan en tasarruflu ürünlerdir.",
+          "Damla sulama tarımda su tasarrufu sağlar.",
+          "Atık kızartma yağları lavaboya dökülmemelidir."
+        ],
+        "answerIndex": 1,
+        "explanation": "En tasarruflu sınıf A sınıfıdır; G sınıfı en fazla enerji tüketir."
+      }
+    },
+    {
+      "title": "8. Ünite ve 4. Sınıf Fen Finali!",
+      "funIntro": "Tüm 8 üniteyi tamamladın, tebrikler!",
+      "hint": "3R (Azalt, Yeniden Kullan, Geri Dönüştür) ilkesini hatırla!",
+      "solutionSteps": "<ol><li>Bilime yolculuktan sürdürülebilir yaşama kadar 4. sınıf fen bilimlerinin tüm konularında ustalaştın!</li></ol>",
+      "explanation": "Geleceğin bilinçli bilim insanı sensin!",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Sürdürülebilir bir Dünya için günlük yaşamda uygulamamız gereken üç altın ilke (3R) hangisidir?",
+        "options": [
+          "Kaynakları Bitir — Yalıtım Yapma — Ağaç Kes",
+          "Daha Çok Harca — Hemen At — Hiç Ayırma",
+          "Tüketimi Azalt — Yeniden Kullan — Geri Dönüştür",
+          "Suyu Açık Bırak — Işıkları Kapatma — Plastik Kullan"
+        ],
+        "answerIndex": 2,
+        "explanation": "Azalt, Yeniden Kullan ve Geri Dönüştür sürdürülebilir geleceğin anahtarıdır."
+      }
+    },
+    {
+      "id": "auto_stem_G4-FEN-U8_lab_mission",
+      "badge": "🧪 Uygulamalı Sanal Laboratuvar Görevi",
+      "title": "Sanal Eko-Şehir Görevi: %80+ Sürdürülebilirlik Skoruna Ulaş!",
+      "funIntro": "Laboratuvar önlüğünü giy! Bu kez deney düzeneğinde hedefi kendin tuttur ve kavram şifresini tanımdan çöz!",
+      "liveSim": {
+        "scene": "eco_city",
+        "title": "Sanal Eko-Şehir Görevi: %80+ Sürdürülebilirlik Skoruna Ulaş!",
+        "mission": {
+          "target": "eco_80",
+          "prompt": "En az 3 tasarruf ve geri dönüşüm önlemini aktif ederek şehrin skorunu %80 üzerine çıkar!"
+        }
+      },
+      "externalLabs": [
+        {
+          "provider": "JavaLab",
+          "title": "JavaLab Çevre ve Yenilenebilir Enerji",
+          "url": "https://javalab.org/en/category/earth_science_en/",
+          "embeddable": false,
+          "prompt": "Temiz enerji ve doğa döngüsü simülasyonlarını keşfet!"
+        }
+      ],
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "definition",
+        "title": "Tanımdan Şifre Çöz (Kavram Yapbozu)",
+        "prompt": "Bu bölümde kelime ipucu yok! Bilimsel tanımları oku, harfleri dizerek ünitenin gizli şifresini çöz:",
+        "items": [
+          {
+            "word": "TASARRUF",
+            "icon": "💧",
+            "clue": "Su, elektrik ve besin kaynaklarını israf etmeden bilinçli kullanma.",
+            "keyIndex": 0
+          },
+          {
+            "word": "DÖNÜŞÜM",
+            "icon": "♻️",
+            "clue": "Kâğıt, cam, plastik ve metal atıkların yeniden ham maddeye kazandırılması.",
+            "keyIndex": 0
+          },
+          {
+            "word": "İSRAF",
+            "icon": "⚠️",
+            "clue": "Kaynakları gereksiz ve ölçüsüz biçimde tüketip boşa harcama davranışı.",
+            "keyIndex": 0
+          },
+          {
+            "word": "BİLİNÇLİ",
+            "icon": "🛒",
+            "clue": "İhtiyaç ve istek ayrımı yapan, son kullanma tarihine bakan tüketici özelliği.",
+            "keyIndex": 0
+          }
+        ],
+        "hint": "Her tanımın kaç harfli olduğuna bak ve emin olamadığında '💡 1 Harf' butonundan destek al!",
+        "solutionSteps": "<ol><li><strong>TASARRUF</strong>: Su, elektrik ve besin kaynaklarını israf etmeden bilinçli kullanma.</li><li><strong>DÖNÜŞÜM</strong>: Kâğıt, cam, plastik ve metal atıkların yeniden ham maddeye kazandırılması.</li><li><strong>İSRAF</strong>: Kaynakları gereksiz ve ölçüsüz biçimde tüketip boşa harcama davranışı.</li><li><strong>BİLİNÇLİ</strong>: İhtiyaç ve istek ayrımı yapan, son kullanma tarihine bakan tüketici özelliği.</li></ol>",
+        "explanation": "Muhteşem! Tanımlardan tüm bilimsel kavramları bularak gizli şifreyi kırdın!"
+      }
+    },
+    {
+      "id": "auto_stem_G4-FEN-U8_cw_def",
+      "badge": "🧠 2. Aşama: Kavram Avcısı Bulmacası",
+      "title": "Tanımdan Kavramı Bul: Çapraz Bulmaca",
+      "funIntro": "1. Bölümde keşfettiğin terimleri şimdi kelimeler gizliyken sadece bilimsel tanımlarından bulabilir misin?",
+      "activity": {
+        "type": "crossword",
+        "mode": "definition",
+        "title": "Kavram Avcısı Çapraz Bulmacası (Tanım Modu)",
+        "prompt": "Soldaki/aşağıdaki bilimsel tanımları oku ve doğru kavramı çapraz bulmacaya yaz (Kelime kutusu kapalıdır!):",
+        "entries": [
+          {
+            "num": 1,
+            "word": "TASARRUF",
+            "icon": "💧",
+            "clue": "Su, elektrik ve besin kaynaklarını israf etmeden bilinçli kullanma."
+          },
+          {
+            "num": 2,
+            "word": "DÖNÜŞÜM",
+            "icon": "♻️",
+            "clue": "Kâğıt, cam, plastik ve metal atıkların yeniden ham maddeye kazandırılması."
+          },
+          {
+            "num": 3,
+            "word": "İSRAF",
+            "icon": "⚠️",
+            "clue": "Kaynakları gereksiz ve ölçüsüz biçimde tüketip boşa harcama davranışı."
+          },
+          {
+            "num": 4,
+            "word": "BİLİNÇLİ",
+            "icon": "🛒",
+            "clue": "İhtiyaç ve istek ayrımı yapan, son kullanma tarihine bakan tüketici özelliği."
+          }
+        ],
+        "hint": "Kesişen harfler sana en büyük ipucunu verir! Zorlandığın kelimede '💡 1 Harf İpucu Aç' butonunu kullanabilirsin.",
+        "solutionSteps": "<ul><li><strong>1. TASARRUF</strong> — Su, elektrik ve besin kaynaklarını israf etmeden bilinçli kullanma.</li><li><strong>2. DÖNÜŞÜM</strong> — Kâğıt, cam, plastik ve metal atıkların yeniden ham maddeye kazandırılması.</li><li><strong>3. İSRAF</strong> — Kaynakları gereksiz ve ölçüsüz biçimde tüketip boşa harcama davranışı.</li><li><strong>4. BİLİNÇLİ</strong> — İhtiyaç ve istek ayrımı yapan, son kullanma tarihine bakan tüketici özelliği.</li></ul>",
+        "explanation": "Bravo! Artık bu ünitenin tüm bilimsel terimlerini tanımlarından anında tanıyorsun!"
+      }
+    }
+  ]
+}

@@ -1,0 +1,704 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Türkçe",
+    "subjectId": "TUR",
+    "unit": 6,
+    "lang": "tr",
+    "coverImage": "assets/img/g4_tur_u6_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-TUR-U6-PRACTICE",
+    "title": "6. Tema: Sanat — Kapsamlı Alıştırmalar",
+    "subtitle": "Sanat Dalları ve El Sanatları • İmza ve Form Doldurma • Karşılaştırma Cümleleri • Sütun Grafiği Okuma • Güvenli İnternet • Afiş"
+  },
+  "slides": [
+    {
+      "title": "Alıştırma 1: Geleneksel Sanatlarımız — Ebru",
+      "funIntro": "Su üzerine damlatılan boyalar kâğıda nasıl geçer?",
+      "hint": "Kitreli su yüzeyinde desen yapılıp kâğıda aktarılır.",
+      "solutionSteps": "<ol><li>Bu benzersiz geleneksel sanatımız 'Ebru'dur.</li></ol>",
+      "explanation": "Ebru, UNESCO İnsanlığın Somut Olmayan Kültürel Mirası listesindedir.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Kitreli su yüzeyine boyalar damlatılıp desen oluşturularak kâğıda aktarılan sanat hangisidir?",
+        "options": [
+          "Ebru",
+          "Heykel",
+          "Sinema",
+          "Fotoğrafçılık"
+        ],
+        "answerIndex": 0
+      },
+      "image": "assets/img/g4_tur_u6_cover.webp"
+    },
+    {
+      "title": "Alıştırma 2: Telkâri Sanatı",
+      "funIntro": "Gümüş telleri dantel gibi işleyen el sanatımız!",
+      "hint": "Mardin ve Beypazarı yörelerinde çok ünlüdür.",
+      "solutionSteps": "<ol><li>İnce gümüş tellerle yapılan sanata 'telkâri' denir.</li></ol>",
+      "explanation": "Telkâri büyük bir ince işçilik ve sabır gerektirir.",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Boşluğu Tamamla",
+        "prompt": "İnce gümüş tellerin örülerek şekillendirilmesiyle yapılan geleneksel sanata ____ denir.",
+        "wordBank": [
+          "telkâri",
+          "sinema",
+          "mimari",
+          "tiyatro"
+        ],
+        "answer": "telkâri"
+      }
+    },
+    {
+      "title": "Alıştırma 3: Bakırcılık ve Demircilik",
+      "funIntro": "Çekiçle şekil verilen geleneksel zanaatlar!",
+      "hint": "Bakır tepsi, cezve ve ibrikler nasıl yapılır?",
+      "solutionSteps": "<ol><li>Bakır levhaların dövülüp motiflerle işlenmesine 'bakırcılık' denir.</li></ol>",
+      "explanation": "Geleneksel el sanatları hem işlevsel hem estetik ürünler üretir.",
+      "activity": {
+        "type": "tf",
+        "title": "Doğru mu, Yanlış mı?",
+        "prompt": "Bakırcılık, çinicilik ve halı dokumacılığı geleneksel el sanatlarımızdandır.",
+        "answer": true
+      }
+    },
+    {
+      "title": "Alıştırma 4: Sanat Dallarını Eşleştir",
+      "funIntro": "Dört sanat dalını kullandığı araçla eşleştir!",
+      "hint": "Fırça, nota, sahne, kil.",
+      "solutionSteps": "<ol><li>Resim → Fırça/boya, Müzik → Nota/enstrüman, Tiyatro → Sahne/oyuncu, Seramik → Kil/çark.</li></ol>",
+      "explanation": "Her sanat dalı duyguları farklı bir araçla ifade eder.",
+      "activity": {
+        "type": "matchPairs",
+        "title": "Eşleştir",
+        "prompt": "Sanat dallarını temel araçlarıyla eşleştir.",
+        "pairs": [
+          {
+            "id": "p1",
+            "left": "Resim",
+            "right": "Fırça ve boya"
+          },
+          {
+            "id": "p2",
+            "left": "Müzik",
+            "right": "Nota ve çalgı"
+          },
+          {
+            "id": "p3",
+            "left": "Tiyatro",
+            "right": "Sahne ve diyalog"
+          },
+          {
+            "id": "p4",
+            "left": "Seramik",
+            "right": "Kil ve çömlek çarkı"
+          }
+        ]
+      }
+    },
+    {
+      "title": "Alıştırma 5: Dinleme — Okul Korosu",
+      "funIntro": "Müzik çalışmasını anlatan özgün metni dinle!",
+      "hint": "Koro üyeleri konserde neden çok beğenildi?",
+      "solutionSteps": "<ol><li>Birbirlerini dinleyip uyum içinde, düzenli prova yaptıkları için başarılı oldular.</li></ol>",
+      "explanation": "Sanatta ekip uyumu ve düzenli çalışma başarıyı getirir.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Dinlediğin metne göre okul korosunun başarısının sırrı nedir?",
+        "options": [
+          "Sadece bir gün prova yapmak",
+          "Birbirlerini dinleyip düzenli ve uyumlu çalışmak",
+          "Herkesin farklı şarkı söylemesi",
+          "Çok yüksek sesle bağırmak"
+        ],
+        "answerIndex": 1
+      },
+      "tts": {
+        "text": "4/B sınıfı yıl sonu konseri için bir koro kurdu. İlk günlerde herkes farklı hızda söylediği için sesler karıştı. Müzik öğretmenleri, 'İyi bir koro, birbirini dinleyen arkadaşlardan oluşur.' dedi. Öğrenciler haftalarca düzenli ve uyum içinde çalıştı. Konser günü salon alkışlarla inledi.",
+        "lang": "tr-TR",
+        "label": "Metni Dinle"
+      }
+    },
+    {
+      "title": "Alıştırma 6: Sanat mı, Spor mu?",
+      "funIntro": "Kavramları doğru kutuya ayır!",
+      "hint": "Ebru, heykel, tiyatro sanat; voleybol ve yüzme spordur.",
+      "solutionSteps": "<ol><li>Her alanı doğru kategoriye bırak.</li></ol>",
+      "explanation": "Hem sanat hem spor hayatımıza değer katar.",
+      "activity": {
+        "type": "sortBuckets",
+        "title": "Grupla",
+        "prompt": "Etkinlikleri doğru kutuya ayır.",
+        "buckets": [
+          {
+            "id": "sanat",
+            "label": "Sanat Dalı"
+          },
+          {
+            "id": "spor",
+            "label": "Spor Dalı"
+          }
+        ],
+        "items": [
+          {
+            "id": "i1",
+            "label": "Ebru sanatı",
+            "bucketId": "sanat",
+            "bucket": "sanat"
+          },
+          {
+            "id": "i2",
+            "label": "Heykel",
+            "bucketId": "sanat",
+            "bucket": "sanat"
+          },
+          {
+            "id": "i3",
+            "label": "Voleybol",
+            "bucketId": "spor",
+            "bucket": "spor"
+          },
+          {
+            "id": "i4",
+            "label": "Yüzme",
+            "bucketId": "spor",
+            "bucket": "spor"
+          }
+        ]
+      }
+    },
+    {
+      "title": "Alıştırma 7: Karşılaştırma Cümlesini Bul (1)",
+      "funIntro": "Hangi cümlede iki şey kıyaslanıyor?",
+      "hint": "'daha, en, kadar, gibi, göre' sözcüklerine dikkat et!",
+      "solutionSteps": "<ol><li>'Seramik vazom, geçen hafta yaptığımdan daha düzgün oldu.' cümlesinde iki vazo karşılaştırılmıştır.</li></ol>",
+      "explanation": "Karşılaştırma cümleleri benzerlik veya üstünlük belirtir.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Aşağıdaki cümlelerden hangisi bir KARŞILAŞTIRMA cümlesidir?",
+        "options": [
+          "Atölyede yeni boyalar var.",
+          "Yarın resim sergisi açılacak.",
+          "Seramik vazom, geçen hafta yaptığımdan daha düzgün oldu.",
+          "Fırçaları suyla temizledik."
+        ],
+        "answerIndex": 2
+      },
+      "svgHtml": "<svg viewBox=\"0 0 680 155\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:680px;height:auto;border-radius:14px;background:#eef2ff;border:1px solid #f1f5f9;\"><text x=\"340.0\" y=\"29\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1e293b\">Karşılaştırma Sözcükleri</text><rect x=\"20\" y=\"48\" width=\"149\" height=\"86\" rx=\"12\" fill=\"#ffffff\" stroke=\"#6366f1\" stroke-width=\"2\"/><text x=\"94.5\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#6366f1\">daha</text><text x=\"94.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Keman gitardan DAHA incedir.</text><rect x=\"183\" y=\"48\" width=\"149\" height=\"86\" rx=\"12\" fill=\"#ffffff\" stroke=\"#6366f1\" stroke-width=\"2\"/><text x=\"257.5\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#6366f1\">en</text><text x=\"257.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">EN sevdiğim renk mavidir.</text><rect x=\"346\" y=\"48\" width=\"149\" height=\"86\" rx=\"12\" fill=\"#ffffff\" stroke=\"#6366f1\" stroke-width=\"2\"/><text x=\"420.5\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#6366f1\">kadar</text><text x=\"420.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Resim de müzik KADAR güzeldir.</text><rect x=\"509\" y=\"48\" width=\"149\" height=\"86\" rx=\"12\" fill=\"#ffffff\" stroke=\"#6366f1\" stroke-width=\"2\"/><text x=\"583.5\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#6366f1\">göre</text><text x=\"583.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Düne GÖRE daha hızlı çizdim.</text></svg>"
+    },
+    {
+      "title": "Alıştırma 8: Karşılaştırma Cümlesini Bul (2)",
+      "funIntro": "'Kadar' ile benzerlik karşılaştırması!",
+      "hint": "İki sanat dalı eşit ölçüde seviliyor olabilir.",
+      "solutionSteps": "<ol><li>'Tiyatro da sinema kadar etkileyicidir.' eşitlik/benzerlik karşılaştırmasıdır.</li></ol>",
+      "explanation": "'Kadar' sözcüğü iki varlığı eşitlik yönünden karşılaştırır.",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Boşluğu Tamamla",
+        "prompt": "Tiyatro izlemek de kitap okumak ____ keyiflidir.",
+        "wordBank": [
+          "kadar",
+          "çünkü",
+          "ama",
+          "fakat"
+        ],
+        "answer": "kadar"
+      }
+    },
+    {
+      "title": "Alıştırma 9: 'En' ile Karşılaştırma",
+      "funIntro": "'En' kelimesi neden karşılaştırma yapar?",
+      "hint": "Bir şeyi diğer tüm seçeneklerle kıyaslayıp zirveye koyar!",
+      "solutionSteps": "<ol><li>'Sergideki en renkli tablo Zeynep'in eseriydi.' diğer tüm tablolarla karşılaştırma yapar.</li></ol>",
+      "explanation": "'En' sözcüğü üstünlük karşılaştırması bildirir.",
+      "activity": {
+        "type": "tf",
+        "title": "Doğru mu, Yanlış mı?",
+        "prompt": "'Sınıfımızın en düzenli defteri Ece'nindir.' cümlesinde karşılaştırma vardır.",
+        "answer": true
+      }
+    },
+    {
+      "title": "Alıştırma 10: Karşılaştırma Kutulama",
+      "funIntro": "Karşılaştırma var mı, yok mu?",
+      "hint": "İki durum veya varlık kıyaslanıyorsa 'Var' kutusuna al.",
+      "solutionSteps": "<ol><li>'daha uzun' ve 'kadar güzel' karşılaştırma; diğerleri düz bilgi cümlesidir.</li></ol>",
+      "explanation": "Karşılaştırma için en az iki öge veya durum kıyaslanmalıdır.",
+      "activity": {
+        "type": "sortBuckets",
+        "title": "Grupla",
+        "prompt": "Cümleleri ayır.",
+        "buckets": [
+          {
+            "id": "v",
+            "label": "Karşılaştırma Var"
+          },
+          {
+            "id": "y",
+            "label": "Karşılaştırma Yok"
+          }
+        ],
+        "items": [
+          {
+            "id": "i1",
+            "label": "Bu şarkı diğerinden daha neşeli.",
+            "bucketId": "v",
+            "bucket": "v"
+          },
+          {
+            "id": "i2",
+            "label": "Gitarım da bağlama kadar güzel tınlıyor.",
+            "bucketId": "v",
+            "bucket": "v"
+          },
+          {
+            "id": "i3",
+            "label": "Müze saat dokuzda açılıyor.",
+            "bucketId": "y",
+            "bucket": "y"
+          },
+          {
+            "id": "i4",
+            "label": "Sulu boya kutumu masaya koydum.",
+            "bucketId": "y",
+            "bucket": "y"
+          }
+        ]
+      }
+    },
+    {
+      "title": "Alıştırma 11: 'İse' ile Karşılaştırma",
+      "funIntro": "'İse' kelimesi iki farklı durumu nasıl kıyaslar?",
+      "hint": "Örnek: 'Ali resim yapmayı, Ayşe ise keman çalmayı seviyor.'",
+      "solutionSteps": "<ol><li>Ali ve Ayşe'nin tercihleri 'ise' ile karşılaştırılmıştır.</li></ol>",
+      "explanation": "'İse' sözcüğü iki kişinin veya durumun farklılığını karşılaştırır.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "'Mert sulu boya yaparken Kerem ise pastel boya tercih etti.' cümlesinde ne yapılmıştır?",
+        "options": [
+          "Şaşırma",
+          "Soru sorma",
+          "Uyarı",
+          "Karşılaştırma"
+        ],
+        "answerIndex": 3
+      }
+    },
+    {
+      "title": "Alıştırma 12: Karşılaştırma Olmayanı Bul",
+      "funIntro": "Üç cümlede karşılaştırma var, birinde yok!",
+      "hint": "daha / en / göre olmayan cümleyi bul.",
+      "solutionSteps": "<ol><li>'Bugün okul bahçesinde konser verildi.' düz bir bildirim cümlesidir.</li></ol>",
+      "explanation": "Her uzun cümle karşılaştırma değildir.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Aşağıdaki cümlelerden hangisinde KARŞILAŞTIRMA YOKTUR?",
+        "options": [
+          "Bugün okul bahçesinde konser verildi.",
+          "Düne göre bugün daha iyi çaldın.",
+          "Bu müze şehrin en eski müzesidir.",
+          "Sulu boya pastelden daha akıcıdır."
+        ],
+        "answerIndex": 0
+      }
+    },
+    {
+      "title": "Alıştırma 13: Sanatçıya Saygı",
+      "funIntro": "Bir sanat sergisinde nasıl davranmalıyız?",
+      "hint": "Eserlere dokunmamalı, sessiz ve dikkatli incelemeliyiz.",
+      "solutionSteps": "<ol><li>Eserlere dokunmak boyalara ve tarihi dokuya zarar verebilir.</li></ol>",
+      "explanation": "Müze ve sergi kurallarına uymak kültürel bilincin göstergesidir.",
+      "activity": {
+        "type": "tf",
+        "title": "Doğru mu, Yanlış mı?",
+        "prompt": "Sanat galerisinde sergilenen tablolara elimizle dokunmamalıyız.",
+        "answer": true
+      }
+    },
+    {
+      "title": "Alıştırma 14: Form Doldurma Kuralları",
+      "funIntro": "Resim kursu kayıt formunu dolduruyorsun!",
+      "hint": "Bilgiler doğru, eksiksiz ve okunaklı olmalıdır.",
+      "solutionSteps": "<ol><li>Ad-soyad, doğum tarihi ve veli iletişim bilgileri eksiksiz yazılmalıdır.</li></ol>",
+      "explanation": "Formlar resmî veya kurumsal başvurularda düzenli bilgi toplar.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Bir kurs kayıt formunu doldururken hangisine dikkat etmeliyiz?",
+        "options": [
+          "Sadece ilk satırı doldurup bırakmaya",
+          "Bilgileri doğru, eksiksiz ve okunaklı yazmaya",
+          "Takma ad yazmaya",
+          "Yazıyı karalamaya"
+        ],
+        "answerIndex": 1
+      }
+    },
+    {
+      "title": "Alıştırma 15: İmza Kuralları",
+      "funIntro": "İmza nasıl atılır?",
+      "hint": "Kişiye özeldir, ad-soyadın el yazısıyla özgün biçimidir ve hep aynı kullanılır.",
+      "solutionSteps": "<ol><li>İmza başkasının yerine atılmaz ve her yerde farklı çizilmez.</li></ol>",
+      "explanation": "İmza bir belgedeki bilgileri onayladığımızı gösterir.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "İmza ile ilgili aşağıdakilerden hangisi DOĞRUDUR?",
+        "options": [
+          "İmza yerine rastgele ev resmi çizilir.",
+          "Arkadaşımızın yerine imza atabiliriz.",
+          "İmza kişiye özeldir ve her belgede tutarlı kullanılır.",
+          "İmza sadece kitap kapaklarına atılır."
+        ],
+        "answerIndex": 2
+      }
+    },
+    {
+      "title": "Alıştırma 16: Afiş Hazırlama",
+      "funIntro": "Okul resim sergisi için afiş hazırlıyorsun!",
+      "hint": "Ziyaretçilerin sergiye gelebilmesi için hangi bilgiler şart?",
+      "solutionSteps": "<ol><li>Serginin adı, tarihi, saati ve yeri mutlaka yazılmalıdır.</li></ol>",
+      "explanation": "Afiş kısa, okunaklı, görselli ve bilgi verici olmalıdır.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Bir okul konseri afişinde hangisi MUTLAKA bulunmalıdır?",
+        "options": [
+          "On sayfalık uzun bir hikâye",
+          "Şarkıların tüm notaları",
+          "Öğrencilerin boy uzunlukları",
+          "Konserin adı, tarihi, saati ve yeri"
+        ],
+        "answerIndex": 3
+      }
+    },
+    {
+      "title": "Alıştırma 17: Afişte Slogan",
+      "funIntro": "Afişteki kısa ve akılda kalıcı cümleye ne denir?",
+      "hint": "Örnek: 'Renklerle Hayalini Çiz!'",
+      "solutionSteps": "<ol><li>Dikkat çekici kısa ifadeye 'slogan' denir.</li></ol>",
+      "explanation": "İyi bir slogan afişin mesajını akılda kalıcı kılar.",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Boşluğu Tamamla",
+        "prompt": "Afişlerde okuyucunun ilgisini çeken kısa ve etkileyici söze ____ denir.",
+        "wordBank": [
+          "slogan",
+          "paragraf",
+          "kaynakça",
+          "lejant"
+        ],
+        "answer": "slogan"
+      }
+    },
+    {
+      "title": "Alıştırma 18: Form Alanlarını Eşleştir",
+      "funIntro": "Kütüphane formundaki alanları doğru bilgiyle eşleştir!",
+      "hint": "Ad-soyad, doğum tarihi, sınıf, imza.",
+      "solutionSteps": "<ol><li>Her alan kendi türünde bilgi ister.</li></ol>",
+      "explanation": "Formları doğru doldurmak günlük yaşam becerisidir.",
+      "activity": {
+        "type": "matchPairs",
+        "title": "Eşleştir",
+        "prompt": "Form alanlarını örnek bilgilerle eşleştir.",
+        "pairs": [
+          {
+            "id": "p1",
+            "left": "Adı Soyadı",
+            "right": "Ece Yılmaz"
+          },
+          {
+            "id": "p2",
+            "left": "Doğum Tarihi",
+            "right": "14.05.2016"
+          },
+          {
+            "id": "p3",
+            "left": "Sınıfı / Şubesi",
+            "right": "4/A"
+          },
+          {
+            "id": "p4",
+            "left": "İmza",
+            "right": "Kişiye özel el yazısı onay"
+          }
+        ]
+      }
+    },
+    {
+      "title": "Alıştırma 19: Afiş Kontrolü",
+      "funIntro": "Afişte çok küçük puntolu uzun paragraflar olmalı mı?",
+      "hint": "Hayır! Afiş uzaktan hızla okunabilmelidir.",
+      "solutionSteps": "<ol><li>Büyük, sade başlıklar ve net görseller afişi etkili kılar.</li></ol>",
+      "explanation": "Afiş tasarımı sade ve dikkat çekici olmalıdır.",
+      "activity": {
+        "type": "tf",
+        "title": "Doğru mu, Yanlış mı?",
+        "prompt": "İyi bir afiş, uzaktan bakıldığında bile kolayca okunabilen sade ve net bilgiler içerir.",
+        "answer": true
+      }
+    },
+    {
+      "title": "Alıştırma 20: Sütun Grafiği — En Çok Tercih Edilen",
+      "funIntro": "Grafiğe bak ve en yüksek sütunu bul!",
+      "hint": "Sütunların üstündeki sayıları karşılaştır.",
+      "solutionSteps": "<ol><li>Müzik: 22, Resim: 18, Tiyatro: 12, Ebru: 8 → En yüksek değer 22 (Müzik).</li></ol>",
+      "explanation": "Sütun grafiği verileri hızlıca karşılaştırmamızı sağlar.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Grafiğe göre öğrencilerin EN ÇOK katıldığı sanat atölyesi hangisidir?",
+        "options": [
+          "Müzik",
+          "Resim",
+          "Tiyatro",
+          "Ebru"
+        ],
+        "answerIndex": 0
+      },
+      "svgHtml": "<svg viewBox=\"0 0 680 220\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:680px;height:auto;border-radius:14px;background:#f8fafc;border:1px solid #cbd5e1;\"><text x=\"340.0\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0f172a\">Okul Sanat Atölyesi Katılımcıları</text><line x1=\"60\" y1=\"45\" x2=\"60\" y2=\"175\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"60\" y1=\"175\" x2=\"656\" y2=\"175\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"55\" y1=\"175.0\" x2=\"656\" y2=\"175.0\" stroke=\"#e2e8f0\" stroke-dasharray=\"4 3\"/><text x=\"50\" y=\"179.0\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#475569\">0</text><line x1=\"55\" y1=\"115.0\" x2=\"656\" y2=\"115.0\" stroke=\"#e2e8f0\" stroke-dasharray=\"4 3\"/><text x=\"50\" y=\"119.0\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#475569\">13</text><line x1=\"55\" y1=\"55.0\" x2=\"656\" y2=\"55.0\" stroke=\"#e2e8f0\" stroke-dasharray=\"4 3\"/><text x=\"50\" y=\"59.0\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#475569\">26</text><rect x=\"110.5\" y=\"73.5\" width=\"64\" height=\"101.5\" rx=\"6\" fill=\"#3b82f6\"/><text x=\"142.5\" y=\"67.5\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">22</text><text x=\"142.5\" y=\"195\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Müzik</text><rect x=\"255.5\" y=\"91.9\" width=\"64\" height=\"83.1\" rx=\"6\" fill=\"#ec4899\"/><text x=\"287.5\" y=\"85.9\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">18</text><text x=\"287.5\" y=\"195\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Resim</text><rect x=\"400.5\" y=\"119.6\" width=\"64\" height=\"55.4\" rx=\"6\" fill=\"#10b981\"/><text x=\"432.5\" y=\"113.6\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">12</text><text x=\"432.5\" y=\"195\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Tiyatro</text><rect x=\"545.5\" y=\"138.1\" width=\"64\" height=\"36.9\" rx=\"6\" fill=\"#f59e0b\"/><text x=\"577.5\" y=\"132.1\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">8</text><text x=\"577.5\" y=\"195\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Ebru</text></svg>"
+    },
+    {
+      "title": "Alıştırma 21: Sütun Grafiği — En Az Tercih Edilen",
+      "funIntro": "Aynı grafikte en kısa sütun hangisi?",
+      "hint": "En küçük sayıya bak.",
+      "solutionSteps": "<ol><li>Ebru atölyesi 8 öğrenci ile en az katılımcıya sahiptir.</li></ol>",
+      "explanation": "En kısa sütun en düşük değeri gösterir.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Aynı grafiğe göre EN AZ katılımcı hangi atölyededir?",
+        "options": [
+          "Müzik",
+          "Ebru",
+          "Tiyatro",
+          "Resim"
+        ],
+        "answerIndex": 1
+      }
+    },
+    {
+      "title": "Alıştırma 22: Sütun Grafiği — Fark Hesabı",
+      "funIntro": "Resim ile Tiyatro arasındaki fark kaç?",
+      "hint": "Resim (18) - Tiyatro (12).",
+      "solutionSteps": "<ol><li>18 - 12 = 6 öğrenci fark vardır.</li></ol>",
+      "explanation": "Grafiklerden toplama ve çıkarma ile yeni sonuçlar üretebiliriz.",
+      "activity": {
+        "type": "numeric",
+        "title": "Sayısal Yanıt",
+        "prompt": "Grafiğe göre Resim (18) katılımcıları, Tiyatro (12) katılımcılarından kaç fazladır?",
+        "answer": 6,
+        "unit": "öğrenci"
+      }
+    },
+    {
+      "title": "Alıştırma 23: Sütun Grafiği — Toplam Katılımcı",
+      "funIntro": "Dört atölyedeki toplam öğrenci sayısını bul!",
+      "hint": "22 + 18 + 12 + 8 işlemini yap.",
+      "solutionSteps": "<ol><li>22 + 18 = 40; 12 + 8 = 20; 40 + 20 = 60 öğrenci.</li></ol>",
+      "explanation": "Tüm sütunların toplamı genel toplamı verir.",
+      "activity": {
+        "type": "numeric",
+        "title": "Sayısal Yanıt",
+        "prompt": "Dört sanat atölyesine toplam kaç öğrenci katılmıştır?",
+        "answer": 60,
+        "unit": "öğrenci"
+      }
+    },
+    {
+      "title": "Alıştırma 24: Grafik Başlığı Neden Önemlidir?",
+      "funIntro": "Başlığı olmayan bir grafik neyi anlattığını belli eder mi?",
+      "hint": "Başlık grafiğin konusunu açıklar.",
+      "solutionSteps": "<ol><li>Grafik başlığı ve eksen adları verilerin neye ait olduğunu gösterir.</li></ol>",
+      "explanation": "Her grafiğin açıklayıcı bir başlığı ve eksen etiketleri olmalıdır.",
+      "activity": {
+        "type": "tf",
+        "title": "Doğru mu, Yanlış mı?",
+        "prompt": "Bir sütun grafiğinde başlık ve eksen adları, verileri doğru yorumlamamızı sağlar.",
+        "answer": true
+      }
+    },
+    {
+      "title": "Alıştırma 25: Yeni Grafik — Müze Ziyaretleri",
+      "funIntro": "Hafta sonu müze ziyaretçi grafiğini incele!",
+      "hint": "Pazar günü kaç kişi gelmiş?",
+      "solutionSteps": "<ol><li>Cumartesi: 30, Pazar: 45 → Pazar günü 15 kişi daha fazla.</li></ol>",
+      "explanation": "Sütun grafikleri günler veya aylar arasındaki değişimi net gösterir.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Cumartesi 30, Pazar 45 öğrencinin gezdiği sergide Pazar günü Cumartesi'den kaç fazla öğrenci gelmiştir?",
+        "options": [
+          "10",
+          "20",
+          "15",
+          "25"
+        ],
+        "answerIndex": 2
+      },
+      "svgHtml": "<svg viewBox=\"0 0 680 220\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:680px;height:auto;border-radius:14px;background:#f8fafc;border:1px solid #cbd5e1;\"><text x=\"340.0\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0f172a\">Hafta Sonu Sergi Ziyaretçileri</text><line x1=\"60\" y1=\"45\" x2=\"60\" y2=\"175\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"60\" y1=\"175\" x2=\"656\" y2=\"175\" stroke=\"#64748b\" stroke-width=\"2\"/><line x1=\"55\" y1=\"175.0\" x2=\"656\" y2=\"175.0\" stroke=\"#e2e8f0\" stroke-dasharray=\"4 3\"/><text x=\"50\" y=\"179.0\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#475569\">0</text><line x1=\"55\" y1=\"115.0\" x2=\"656\" y2=\"115.0\" stroke=\"#e2e8f0\" stroke-dasharray=\"4 3\"/><text x=\"50\" y=\"119.0\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#475569\">25</text><line x1=\"55\" y1=\"55.0\" x2=\"656\" y2=\"55.0\" stroke=\"#e2e8f0\" stroke-dasharray=\"4 3\"/><text x=\"50\" y=\"59.0\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#475569\">50</text><rect x=\"183.0\" y=\"103.0\" width=\"64\" height=\"72.0\" rx=\"6\" fill=\"#8b5cf6\"/><text x=\"215.0\" y=\"97.0\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">30</text><text x=\"215.0\" y=\"195\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Cumartesi</text><rect x=\"473.0\" y=\"67.0\" width=\"64\" height=\"108.0\" rx=\"6\" fill=\"#ec4899\"/><text x=\"505.0\" y=\"61.0\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">45</text><text x=\"505.0\" y=\"195\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Pazar</text></svg>"
+    },
+    {
+      "title": "Alıştırma 26: Grafik Yorumu",
+      "funIntro": "Sütunların yüksekliği neyle orantılıdır?",
+      "hint": "Sayı büyüdükçe sütun uzar.",
+      "solutionSteps": "<ol><li>Sütun yüksekliği temsil ettiği sayısal değerle doğru orantılıdır.</li></ol>",
+      "explanation": "Görsel yükseklik sayesinde sayıları anında kıyaslarız.",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Boşluğu Tamamla",
+        "prompt": "Sütun grafiğinde bir değer büyüdükçe o kategorinin sütunu daha ____ çizilir.",
+        "wordBank": [
+          "uzun",
+          "kısa",
+          "dar",
+          "renksiz"
+        ],
+        "answer": "uzun"
+      }
+    },
+    {
+      "title": "Alıştırma 27: Güvenli Şifre Seçimi",
+      "funIntro": "Hangi şifre daha güvenlidir?",
+      "hint": "Doğum tarihi veya '123456' kolay tahmin edilir; harf, rakam ve sembol karışımı güçlüdür.",
+      "solutionSteps": "<ol><li>Harf ve rakamlardan oluşan tahmin edilmesi zor şifreler hesabımızı korur.</li></ol>",
+      "explanation": "Güçlü şifre seçmek ve kimseyle paylaşmamak güvenli internetin ilk adımıdır.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Aşağıdakilerden hangisi güvenli bir internet alışkanlığıdır?",
+        "options": [
+          "Şifreyi tüm arkadaşlara söylemek",
+          "Şifreyi defter kapağına yazıp okulda bırakmak",
+          "Şifreyi '12345' yapmak",
+          "Güçlü şifre seçip yalnızca aile büyüğüyle bilmek"
+        ],
+        "answerIndex": 3
+      }
+    },
+    {
+      "title": "Alıştırma 28: Blog ve Site Değerlendirme",
+      "funIntro": "Bir sanat bloğundaki bilgiye hemen inanmalı mıyız?",
+      "hint": "Yazar, güncelleme tarihi ve kaynakçayı kontrol et!",
+      "solutionSteps": "<ol><li>Güvenilir bloglar ve siteler bilgilerinin kaynağını belirtir.</li></ol>",
+      "explanation": "İnternetteki her yazı doğru değildir; doğrulama yapmak şarttır.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Bir genel ağ sitesindeki veya blogdaki bilginin güvenilirliğini nasıl kontrol ederiz?",
+        "options": [
+          "Yazarını, güncelliğini ve kaynaklarını inceleyerek",
+          "Sadece arka plan rengine bakarak",
+          "Sayfada kaç reklam olduğunu sayarak",
+          "Hiç kontrol etmeden kopyalayarak"
+        ],
+        "answerIndex": 0
+      }
+    },
+    {
+      "title": "Alıştırma 29: Güvenli / Güvensiz Kutulama",
+      "funIntro": "İnternet davranışlarını doğru kutuya yerleştir!",
+      "hint": "Kişisel verileri korumak güvenli, rastgele linklere tıklamak güvensizdir.",
+      "solutionSteps": "<ol><li>Her davranışı dikkatle değerlendir.</li></ol>",
+      "explanation": "Bilinçli internet kullanıcıları kendilerini ve verilerini korur.",
+      "activity": {
+        "type": "sortBuckets",
+        "title": "Grupla",
+        "prompt": "Davranışları ayır.",
+        "buckets": [
+          {
+            "id": "g",
+            "label": "Güvenli"
+          },
+          {
+            "id": "gs",
+            "label": "Güvensiz"
+          }
+        ],
+        "items": [
+          {
+            "id": "i1",
+            "label": "Resmî müze sitesinden araştırma yapmak",
+            "bucketId": "g",
+            "bucket": "g"
+          },
+          {
+            "id": "i2",
+            "label": "Tanımadığın kişiye fotoğraf ve adres göndermek",
+            "bucketId": "gs",
+            "bucket": "gs"
+          },
+          {
+            "id": "i3",
+            "label": "Şüpheli bir pencere çıkınca büyüğüne haber vermek",
+            "bucketId": "g",
+            "bucket": "g"
+          },
+          {
+            "id": "i4",
+            "label": "'Bedava ödül kazandın' linkine hemen tıklamak",
+            "bucketId": "gs",
+            "bucket": "gs"
+          }
+        ]
+      }
+    },
+    {
+      "title": "Alıştırma 30: Yanlış İfadeyi Bul!",
+      "funIntro": "6. Tema bilgilerinden hatalı olanı yakala!",
+      "hint": "İmza başkasının yerine atılabilir mi?",
+      "solutionSteps": "<ol><li>'İmza, arkadaşımızın yerine de atılabilir.' ifadesi tamamen yanlıştır.</li></ol>",
+      "explanation": "İmza yalnızca kişinin kendisine aittir.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Aşağıdaki bilgilerden hangisi YANLIŞTIR?",
+        "options": [
+          "Ebru, su üzerinde boyalarla yapılan bir sanattır.",
+          "İmza, arkadaşımızın yerine de atılabilir.",
+          "'daha, en, kadar' karşılaştırma cümlelerinde sık kullanılır.",
+          "Sütun grafiği verileri karşılaştırmayı kolaylaştırır."
+        ],
+        "answerIndex": 1
+      }
+    },
+    {
+      "title": "Alıştırma 31: Dijital Nezaket",
+      "funIntro": "İnternette yorum yazarken nasıl bir dil kullanmalıyız?",
+      "hint": "Gerçek hayatta olduğu gibi saygılı ve nazik!",
+      "solutionSteps": "<ol><li>Kırıcı ve kaba ifadeler yerine saygılı bir dil kullanmak dijital nezakettir.</li></ol>",
+      "explanation": "Nezaket kuralları hem yüz yüze hem dijital ortamda geçerlidir.",
+      "activity": {
+        "type": "tf",
+        "title": "Doğru mu, Yanlış mı?",
+        "prompt": "İnternet ortamında başkalarının çalışmaları hakkında yorum yaparken saygılı ve nazik bir dil kullanmalıyız.",
+        "answer": true
+      }
+    },
+    {
+      "title": "Alıştırma 32: 6. Tema Öz Değerlendirme",
+      "funIntro": "Harika! 6. Tema Sanat alıştırmalarını başarıyla bitirdin!",
+      "hint": "Sanat dalları, karşılaştırma, form, grafik ve güvenli internet artık cepte.",
+      "solutionSteps": "<ol><li>Sanat ve bilinçli teknoloji kullanımı bizi her yönden geliştirir.</li></ol>",
+      "explanation": "6. Tema: Sanat alıştırmalarını başarıyla tamamladın!",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Aşağıdaki cümlelerden hangisi 'en' ile kurulmuş bir karşılaştırma cümlesidir?",
+        "options": [
+          "Bugün resim çizdim.",
+          "Atölye yarın açık.",
+          "En beğendiğim eser ebru tablosuydu.",
+          "Boya kalemlerim çantada."
+        ],
+        "answerIndex": 2
+      }
+    }
+  ]
+}

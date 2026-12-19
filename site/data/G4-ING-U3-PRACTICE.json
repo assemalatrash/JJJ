@@ -1,0 +1,730 @@
+{
+  "meta": {
+    "id": "G4-ING-U3-PRACTICE",
+    "title": "Unit 3: Cartoon Characters — Kapsamlı Alıştırmalar ve Etkinlikler",
+    "subtitle": "10 Kategoride Kahraman Oyunları, Parmak Kuklası, Gizli Cümle ve Pekiştirme",
+    "grade": 4,
+    "subject": "İngilizce",
+    "subjectId": "ING",
+    "unit": 3,
+    "lang": "en",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır."
+  },
+  "slides": [
+    {
+      "id": "u3-p-01",
+      "badge": "1 • Görsel Kelime Isınması",
+      "title": "Match the Super Actions!",
+      "funIntro": "⚡ Kahramanların güç kartları karışmış! Hepsini doğru anlamlarıyla eşleştir.",
+      "image": "assets/img/g4_ing_u3_abilities.webp",
+      "activity": {
+        "type": "matchPairs",
+        "title": "Güç Kartlarını Eşleştir",
+        "prompt": "İngilizce yeteneği Türkçesiyle eşleştir:",
+        "pairs": [
+          {
+            "id": "p1",
+            "left": "take pictures",
+            "right": "fotoğraf çekmek",
+            "tts": "take pictures"
+          },
+          {
+            "id": "p2",
+            "left": "do puzzles",
+            "right": "yapboz yapmak",
+            "tts": "do puzzles"
+          },
+          {
+            "id": "p3",
+            "left": "catch a ball",
+            "right": "top yakalamak",
+            "tts": "catch a ball"
+          },
+          {
+            "id": "p4",
+            "left": "carry heavy things",
+            "right": "ağır şeyleri taşımak",
+            "tts": "carry heavy things"
+          }
+        ],
+        "hint": "Ses düğmelerine tıklayıp telaffuzları dinleyebilirsin.",
+        "solutionSteps": "<ul><li><b>take pictures</b> = fotoğraf çekmek</li><li><b>do puzzles</b> = yapboz yapmak</li><li><b>catch a ball</b> = top yakalamak</li><li><b>carry heavy things</b> = ağır şeyleri taşımak</li></ul>",
+        "explanation": "Süper! Kahramanların güç kartları hazır!"
+      }
+    },
+    {
+      "id": "u3-p-02",
+      "badge": "2 • Dinleme Etkinliği (Listen & Tick)",
+      "title": "What Can Melo Panda Do?",
+      "funIntro": "🎧 Melo Panda yetenek yarışmasına katılıyor! Dinle ve yapabildiği beceriyi seç.",
+      "svgHtml": "<svg viewBox=\"0 0 600 220\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:600px;border-radius:14px;background:#fff7ed;border:2px solid #fdba74;\">\n  <text x=\"300\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#9a3412\">Original Hero Ability Chart (Can ✓ / Can't ✗)</text>\n  <g font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\">\n    <rect x=\"20\" y=\"45\" width=\"560\" height=\"32\" rx=\"6\" fill=\"#ffedd5\"/>\n    <text x=\"105\" y=\"66\" font-weight=\"bold\" fill=\"#7c2d12\">Hero</text>\n    <text x=\"235\" y=\"66\" font-weight=\"bold\" fill=\"#7c2d12\">Fly</text>\n    <text x=\"345\" y=\"66\" font-weight=\"bold\" fill=\"#7c2d12\">Swim</text>\n    <text x=\"455\" y=\"66\" font-weight=\"bold\" fill=\"#7c2d12\">Play Guitar</text>\n    <text x=\"545\" y=\"66\" font-weight=\"bold\" fill=\"#7c2d12\">Jump</text>\n    <text x=\"105\" y=\"106\" font-weight=\"bold\" fill=\"#1e293b\">🦊 Foxy</text><text x=\"235\" y=\"106\" fill=\"#dc2626\" font-size=\"16\">✗</text><text x=\"345\" y=\"106\" fill=\"#16a34a\" font-size=\"16\">✓</text><text x=\"455\" y=\"106\" fill=\"#16a34a\" font-size=\"16\">✓</text><text x=\"545\" y=\"106\" fill=\"#16a34a\" font-size=\"16\">✓</text>\n    <text x=\"105\" y=\"142\" font-weight=\"bold\" fill=\"#1e293b\">🤖 Robo-Bit</text><text x=\"235\" y=\"142\" fill=\"#16a34a\" font-size=\"16\">✓</text><text x=\"345\" y=\"142\" fill=\"#dc2626\" font-size=\"16\">✗</text><text x=\"455\" y=\"142\" fill=\"#16a34a\" font-size=\"16\">✓</text><text x=\"545\" y=\"142\" fill=\"#16a34a\" font-size=\"16\">✓</text>\n    <text x=\"105\" y=\"178\" font-weight=\"bold\" fill=\"#1e293b\">🐼 Melo Panda</text><text x=\"235\" y=\"178\" fill=\"#dc2626\" font-size=\"16\">✗</text><text x=\"345\" y=\"178\" fill=\"#16a34a\" font-size=\"16\">✓</text><text x=\"455\" y=\"178\" fill=\"#dc2626\" font-size=\"16\">✗</text><text x=\"545\" y=\"178\" fill=\"#16a34a\" font-size=\"16\">✓</text>\n  </g>\n</svg>",
+      "activity": {
+        "type": "listeningMcq",
+        "title": "Dinle ve Seç",
+        "tts": {
+          "text": "Melo Panda is cute and strong! He can swim and jump, but he can't fly.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "prompt": "Ses kaydına göre Melo Panda hangi ikisini yapabilir?",
+        "options": [
+          "Swim and jump",
+          "Fly and swim",
+          "Play guitar and fly",
+          "Drive a car and fly"
+        ],
+        "answerIndex": 0,
+        "speakOptions": true,
+        "showTranscriptOnSuccess": true,
+        "hint": "<i>'He can swim and jump'</i> cümlesine dikkat et.",
+        "solutionSteps": "<ol><li>Kayıtta <b>swim</b> (yüzmek) ve <b>jump</b> (zıplamak) yapabildiği söyleniyor.</li></ol>",
+        "explanation": "Harika! Melo Panda yüzebilir ve zıplayabilir!"
+      }
+    },
+    {
+      "id": "u3-p-03",
+      "badge": "3 • İkili Diyalog (Work in Pairs)",
+      "title": "Whose Camera Is This?",
+      "funIntro": "📸 Parkta bir fotoğraf makinesi bulduk! Diyalogu tamamlayıp sahibine ulaştıralım.",
+      "image": "assets/img/g4_ing_u3_possessions.webp",
+      "activity": {
+        "type": "mcq",
+        "title": "Diyalogu Tamamla",
+        "prompt": "Beren: Is this your camera, Emir?\nEmir: No, it isn't. It is Zeynep's. It is ______ camera.",
+        "options": [
+          "her",
+          "his",
+          "my",
+          "your"
+        ],
+        "answerIndex": 0,
+        "speakOptions": true,
+        "hint": "Zeynep bir kız ismi! 'Onun (kız)' için hangi kelimeyi seçeriz?",
+        "solutionSteps": "<ol><li>Kamera Zeynep'e ait.</li><li>Kızlar için 'onun' = <b>her</b>.</li></ol>",
+        "explanation": "Süper! <b>It is her camera.</b>"
+      }
+    },
+    {
+      "id": "u3-p-04",
+      "badge": "4 • Masa Oyunu (Hero Board Game)",
+      "title": "🎲 Roll the Dice: Super Jump!",
+      "funIntro": "🎲 Zar 6 geldi! Bitiş çizgisine ulaşmak için kahraman bilmecesini çöz!",
+      "svgHtml": "<svg viewBox=\"0 0 600 220\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:600px;border-radius:14px;background:#fff7ed;border:2px solid #fdba74;\">\n  <text x=\"300\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#9a3412\">Original Hero Ability Chart (Can ✓ / Can't ✗)</text>\n  <g font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\">\n    <rect x=\"20\" y=\"45\" width=\"560\" height=\"32\" rx=\"6\" fill=\"#ffedd5\"/>\n    <text x=\"105\" y=\"66\" font-weight=\"bold\" fill=\"#7c2d12\">Hero</text>\n    <text x=\"235\" y=\"66\" font-weight=\"bold\" fill=\"#7c2d12\">Fly</text>\n    <text x=\"345\" y=\"66\" font-weight=\"bold\" fill=\"#7c2d12\">Swim</text>\n    <text x=\"455\" y=\"66\" font-weight=\"bold\" fill=\"#7c2d12\">Play Guitar</text>\n    <text x=\"545\" y=\"66\" font-weight=\"bold\" fill=\"#7c2d12\">Jump</text>\n    <text x=\"105\" y=\"106\" font-weight=\"bold\" fill=\"#1e293b\">🦊 Foxy</text><text x=\"235\" y=\"106\" fill=\"#dc2626\" font-size=\"16\">✗</text><text x=\"345\" y=\"106\" fill=\"#16a34a\" font-size=\"16\">✓</text><text x=\"455\" y=\"106\" fill=\"#16a34a\" font-size=\"16\">✓</text><text x=\"545\" y=\"106\" fill=\"#16a34a\" font-size=\"16\">✓</text>\n    <text x=\"105\" y=\"142\" font-weight=\"bold\" fill=\"#1e293b\">🤖 Robo-Bit</text><text x=\"235\" y=\"142\" fill=\"#16a34a\" font-size=\"16\">✓</text><text x=\"345\" y=\"142\" fill=\"#dc2626\" font-size=\"16\">✗</text><text x=\"455\" y=\"142\" fill=\"#16a34a\" font-size=\"16\">✓</text><text x=\"545\" y=\"142\" fill=\"#16a34a\" font-size=\"16\">✓</text>\n    <text x=\"105\" y=\"178\" font-weight=\"bold\" fill=\"#1e293b\">🐼 Melo Panda</text><text x=\"235\" y=\"178\" fill=\"#dc2626\" font-size=\"16\">✗</text><text x=\"345\" y=\"178\" fill=\"#16a34a\" font-size=\"16\">✓</text><text x=\"455\" y=\"178\" fill=\"#dc2626\" font-size=\"16\">✗</text><text x=\"545\" y=\"178\" fill=\"#16a34a\" font-size=\"16\">✓</text>\n  </g>\n</svg>",
+      "activity": {
+        "type": "numeric",
+        "title": "Tablo Sayım Görevi",
+        "prompt": "Yukarıdaki tabloda 3 kahramandan kaç tanesi zıplayabiliyor (Jump ✓)? Rakamla yaz:",
+        "answer": 3,
+        "tolerance": 0,
+        "hint": "En sağdaki 'Jump' sütunundaki yeşil tikleri (✓) say!",
+        "solutionSteps": "<ol><li>Foxy: ✓, Robo-Bit: ✓, Melo Panda: ✓</li><li>Toplam <b>3</b> kahraman zıplayabiliyor!</li></ol>",
+        "explanation": "🎉 Zarı kazandın! 3 kahramanın hepsi zıplayabiliyor!"
+      }
+    },
+    {
+      "id": "u3-p-05",
+      "badge": "5 • Bulmaca (Gizli Cümle — Unscramble)",
+      "title": "🧩 Unscramble the Secret Hero Message!",
+      "funIntro": "🔐 Robo-Bit'in gizli mesajı karışmış! Kelimeleri dizip şifreyi çöz!",
+      "activity": {
+        "type": "wordOrder",
+        "title": "Gizli Cümleyi Çöz",
+        "prompt": "Kelimeleri doğru sıraya diz: 'O (erkek) ağaca tırmanabilir.'",
+        "words": [
+          "He",
+          "can",
+          "climb",
+          "a",
+          "tree."
+        ],
+        "tts": {
+          "text": "He can climb a tree.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "Cümle <b>He can</b> ile başlar.",
+        "solutionSteps": "<ol><li><b>He</b> + <b>can</b> + <b>climb a tree.</b></li></ol>",
+        "explanation": "🔓 Şifre çözüldü! <b>He can climb a tree.</b>",
+        "answer": "He can climb a tree."
+      }
+    },
+    {
+      "id": "u3-p-06",
+      "badge": "6 • Sanat ve El İşi (Craft Time)",
+      "title": "🎭 Make a Hero Finger Puppet!",
+      "funIntro": "✂️ Kendi parmak kuklanı yapıp İngilizce konuşturmaya hazır mısın? Adımları sıraya diz!",
+      "svgHtml": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:600px;border-radius:14px;background:#fef3c7;border:2px solid #f59e0b;\">\n  <text x=\"300\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#92400e\">Make a Hero Finger Puppet!</text>\n  <g font-family=\"sans-serif\" text-anchor=\"middle\" font-size=\"12\" fill=\"#78350f\">\n    <rect x=\"25\" y=\"50\" width=\"120\" height=\"100\" rx=\"12\" fill=\"#fff\" stroke=\"#d97706\" stroke-width=\"2\"/>\n    <text x=\"85\" y=\"82\" font-size=\"24\">🦊</text><text x=\"85\" y=\"112\" font-weight=\"bold\">Step 1</text><text x=\"85\" y=\"132\">Draw your hero</text>\n    <text x=\"163\" y=\"104\" font-size=\"20\" fill=\"#d97706\">➔</text>\n    <rect x=\"180\" y=\"50\" width=\"120\" height=\"100\" rx=\"12\" fill=\"#fff\" stroke=\"#d97706\" stroke-width=\"2\"/>\n    <text x=\"240\" y=\"82\" font-size=\"24\">✂️</text><text x=\"240\" y=\"112\" font-weight=\"bold\">Step 2</text><text x=\"240\" y=\"132\">Cut it out</text>\n    <text x=\"318\" y=\"104\" font-size=\"20\" fill=\"#d97706\">➔</text>\n    <rect x=\"335\" y=\"50\" width=\"120\" height=\"100\" rx=\"12\" fill=\"#fff\" stroke=\"#d97706\" stroke-width=\"2\"/>\n    <text x=\"395\" y=\"82\" font-size=\"24\">🩹</text><text x=\"395\" y=\"112\" font-weight=\"bold\">Step 3</text><text x=\"395\" y=\"132\">Tape the ring</text>\n    <text x=\"473\" y=\"104\" font-size=\"20\" fill=\"#d97706\">➔</text>\n    <rect x=\"490\" y=\"50\" width=\"90\" height=\"100\" rx=\"12\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"2\"/>\n    <text x=\"535\" y=\"82\" font-size=\"24\">🎭</text><text x=\"535\" y=\"112\" font-weight=\"bold\">Step 4</text><text x=\"535\" y=\"132\">Act it out!</text>\n  </g>\n</svg>",
+      "activity": {
+        "type": "wordOrder",
+        "title": "Kukla Yapım Adımlarını Sırala",
+        "prompt": "Parmak kuklası yapım adımlarını doğru sıraya diz:",
+        "words": [
+          "Draw your hero",
+          "Cut it out",
+          "Tape the ring",
+          "Act it out"
+        ],
+        "hint": "Yukarıdaki şemada Step 1 → Step 4 sırasına bak.",
+        "solutionSteps": "<ol><li><b>Draw your hero</b></li><li><b>Cut it out</b></li><li><b>Tape the ring</b></li><li><b>Act it out</b></li></ol>",
+        "explanation": "🎭 Harika parmak kuklan konuşmaya hazır!",
+        "answer": "Draw your hero Cut it out Tape the ring Act it out"
+      }
+    },
+    {
+      "id": "u3-p-07",
+      "badge": "7 • Şarkı ve Ritim (Song Time)",
+      "title": "🎵 Chant: Super Me!",
+      "funIntro": "🎶 Kahraman şarkımızı dinle ve boşluğa gelen yeteneği bul!",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Şarkıyı Tamamla",
+        "prompt": "🎵 I can jump and I can run! / Playing music is so fun! / I can ride my shiny ___, / And fly a kite up in the sky!",
+        "wordBank": [
+          "bike",
+          "piano",
+          "camera",
+          "ruler"
+        ],
+        "answer": "bike",
+        "tts": {
+          "text": "I can jump and I can run! Playing music is so fun! I can ride my shiny bike, and fly a kite up in the sky!",
+          "lang": "en-US",
+          "label": "Şarkıyı Dinle"
+        },
+        "hint": "<b>ride</b> (sürmek) eylemiyle kullanılan araç hangisi?",
+        "solutionSteps": "<ol><li><b>ride a bike</b> = bisiklet sürmek.</li></ol>",
+        "explanation": "🎶 Harika ritim! <b>ride my shiny bike!</b>"
+      }
+    },
+    {
+      "id": "u3-p-08",
+      "badge": "8 • Pekiştirme Testi (Practice Time)",
+      "title": "Find the WRONG Response!",
+      "funIntro": "🕵️ Dedektif zamanı! Aşağıdaki cevaplardan biri bu soruya hiç uymuyor. Hangisi?",
+      "activity": {
+        "type": "mcq",
+        "title": "Yanlış Cevabı Bul",
+        "prompt": "A: Can you dive?\nAşağıdaki cevaplardan hangisi YANLIŞTIR?",
+        "options": [
+          "It is my guitar.",
+          "Yes, I can.",
+          "No, I can't.",
+          "Yes, I can dive well!"
+        ],
+        "answerIndex": 0,
+        "speakOptions": true,
+        "hint": "'Dalabilir misin?' sorusuna 'Bu benim gitarım' diye cevap verilmez!",
+        "solutionSteps": "<ol><li><b>Can you...?</b> sorusuna <b>Yes, I can</b> veya <b>No, I can't</b> ile cevap verilir.</li><li><b>It is my guitar</b> sahiplik cevabıdır, bu soruya uymaz.</li></ol>",
+        "explanation": "🕵️ Süper dikkat! <b>It is my guitar</b> yanlış cevaptı!"
+      }
+    },
+    {
+      "id": "u3-p-09",
+      "badge": "8 • Pekiştirme Testi (Doğru / Yanlış)",
+      "title": "Check the Hero Sentence!",
+      "funIntro": "🦊 Foxy hakkında verilen bilgi doğru mu kontrol edelim!",
+      "svgHtml": "<svg viewBox=\"0 0 600 220\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:600px;border-radius:14px;background:#fff7ed;border:2px solid #fdba74;\">\n  <text x=\"300\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#9a3412\">Original Hero Ability Chart (Can ✓ / Can't ✗)</text>\n  <g font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\">\n    <rect x=\"20\" y=\"45\" width=\"560\" height=\"32\" rx=\"6\" fill=\"#ffedd5\"/>\n    <text x=\"105\" y=\"66\" font-weight=\"bold\" fill=\"#7c2d12\">Hero</text>\n    <text x=\"235\" y=\"66\" font-weight=\"bold\" fill=\"#7c2d12\">Fly</text>\n    <text x=\"345\" y=\"66\" font-weight=\"bold\" fill=\"#7c2d12\">Swim</text>\n    <text x=\"455\" y=\"66\" font-weight=\"bold\" fill=\"#7c2d12\">Play Guitar</text>\n    <text x=\"545\" y=\"66\" font-weight=\"bold\" fill=\"#7c2d12\">Jump</text>\n    <text x=\"105\" y=\"106\" font-weight=\"bold\" fill=\"#1e293b\">🦊 Foxy</text><text x=\"235\" y=\"106\" fill=\"#dc2626\" font-size=\"16\">✗</text><text x=\"345\" y=\"106\" fill=\"#16a34a\" font-size=\"16\">✓</text><text x=\"455\" y=\"106\" fill=\"#16a34a\" font-size=\"16\">✓</text><text x=\"545\" y=\"106\" fill=\"#16a34a\" font-size=\"16\">✓</text>\n    <text x=\"105\" y=\"142\" font-weight=\"bold\" fill=\"#1e293b\">🤖 Robo-Bit</text><text x=\"235\" y=\"142\" fill=\"#16a34a\" font-size=\"16\">✓</text><text x=\"345\" y=\"142\" fill=\"#dc2626\" font-size=\"16\">✗</text><text x=\"455\" y=\"142\" fill=\"#16a34a\" font-size=\"16\">✓</text><text x=\"545\" y=\"142\" fill=\"#16a34a\" font-size=\"16\">✓</text>\n    <text x=\"105\" y=\"178\" font-weight=\"bold\" fill=\"#1e293b\">🐼 Melo Panda</text><text x=\"235\" y=\"178\" fill=\"#dc2626\" font-size=\"16\">✗</text><text x=\"345\" y=\"178\" fill=\"#16a34a\" font-size=\"16\">✓</text><text x=\"455\" y=\"178\" fill=\"#dc2626\" font-size=\"16\">✗</text><text x=\"545\" y=\"178\" fill=\"#16a34a\" font-size=\"16\">✓</text>\n  </g>\n</svg>",
+      "activity": {
+        "type": "tf",
+        "title": "Doğru mu, Yanlış mı?",
+        "prompt": "Tabloya göre 'Foxy can fly.' cümlesi doğrudur.",
+        "answer": false,
+        "hint": "Foxy satırında 'Fly' altında kırmızı çarpı (✗) var!",
+        "solutionSteps": "<ol><li>Tabloda Foxy → Fly: ✗.</li><li>Doğru cümle: <b>Foxy can't fly.</b></li></ol>",
+        "explanation": "Doğru! Foxy uçamaz (<b>can't fly</b>)."
+      }
+    },
+    {
+      "id": "u3-p-10",
+      "badge": "9 • Performans Görevi ve Öz Değerlendirme",
+      "title": "⭐ Design Your Own Hero & Self-Check",
+      "funIntro": "🦸 Kendi özgün çizgi kahramanını çiz, 2 yeteneğini (can) ve 1 yapamadığını (can't) yaz!",
+      "bodyHtml": "<p><strong>Mikro Görev:</strong> Defterine kendi özgün kahramanını çiz (ör. <i>Super Cat</i>) ve altına 3 cümle yaz: <i>He/She can... / He/She can't... / This is his/her...</i></p><p><strong>Öz Değerlendirme:</strong> Bu ünitenin sonunda yetenekleri (can/can't) ve sahiplik ifadelerini (my/your/his/her) rahatça kullanabiliyorum!</p>",
+      "activity": {
+        "type": "mcq",
+        "title": "Öz Değerlendirme",
+        "prompt": "Unit 3 kazanımlarında kendine kaç yıldız veriyorsun?",
+        "options": [
+          "⭐⭐⭐⭐⭐ (5/5) Süper kahraman gibiyim!",
+          "⭐⭐⭐⭐ (4/5) Çoğunu çok iyi yapıyorum!",
+          "⭐⭐⭐ (3/5) His/Her konusunu biraz daha tekrar edeceğim.",
+          "⭐⭐ (2/5) Kelime kartlarını bir kez daha dinleyeceğim."
+        ],
+        "answerIndex": 0,
+        "hint": "Kendini dürüstçe değerlendir!",
+        "solutionSteps": "<p>Bir sonraki Flashcard slaytında tüm önemli kalıpları sesli tekrar edebilirsin.</p>",
+        "explanation": "🌟 Harika! Kendine güvenin çok güzel!"
+      }
+    },
+    {
+      "id": "u3-p-11",
+      "badge": "10 • Kelime Kartları (Flashcards)",
+      "title": "🔊 Final Flashcard Review",
+      "funIntro": "🃏 Sınava geçmeden önce ünitenin temel kalıplarını sesli kartlarla eşleştir!",
+      "activity": {
+        "type": "matchPairs",
+        "title": "Altın Kalıpları Eşleştir",
+        "prompt": "Sesli kartları Türkçe karşılıklarıyla eşleştir:",
+        "pairs": [
+          {
+            "id": "f1",
+            "left": "Whose ball is this?",
+            "right": "Bu top kimin?",
+            "tts": "Whose ball is this?"
+          },
+          {
+            "id": "f2",
+            "left": "This is his bike.",
+            "right": "Bu onun (erkek) bisikleti.",
+            "tts": "This is his bike."
+          },
+          {
+            "id": "f3",
+            "left": "This is her kite.",
+            "right": "Bu onun (kız) uçurtması.",
+            "tts": "This is her kite."
+          },
+          {
+            "id": "f4",
+            "left": "Can you swim?",
+            "right": "Yüzebilir misin?",
+            "tts": "Can you swim?"
+          }
+        ],
+        "hint": "Her ifadenin sesini dinleyip yüksek sesle tekrar et!",
+        "solutionSteps": "<p>Tüm yetenek ve sahiplik kalıpları pekiştirildi!</p>",
+        "explanation": "🏆 Unit 3 alıştırmaları bitti! Şimdi 100 puanlık sınava hazırsın!"
+      }
+    },
+    {
+      "id": "u3-p-ex01",
+      "badge": "Ek Alıştırma • Yetenekler",
+      "title": "What Can You Do?",
+      "funIntro": "🦸 Süper kahramanımızın yeteneğini tamamla!",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Boşluğu Doldur",
+        "prompt": "A bird ___ fly, but a fish can't.",
+        "wordBank": [
+          "can",
+          "can't",
+          "is",
+          "are"
+        ],
+        "answer": "can",
+        "tts": {
+          "text": "A bird can fly, but a fish can't.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "Yapabilme yeteneği 'can' ile anlatılır.",
+        "solutionSteps": "<ol><li><b>can</b> = yapabilir.</li></ol>",
+        "explanation": "Harika! <b>can</b>."
+      }
+    },
+    {
+      "id": "u3-p-ex02",
+      "badge": "Ek Alıştırma • Olumsuz Yetenek",
+      "title": "What Can't It Do?",
+      "funIntro": "🐢 Kaplumbağalar çok hızlı koşabilir mi?",
+      "activity": {
+        "type": "mcq",
+        "title": "Doğru Cümle",
+        "prompt": "A turtle ___ run fast.",
+        "options": [
+          "can",
+          "can't",
+          "is",
+          "are"
+        ],
+        "answerIndex": 1,
+        "tts": {
+          "text": "A turtle can't run fast.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "Yapamama durumu 'can't' ile ifade edilir.",
+        "solutionSteps": "<ol><li><b>can't</b> = yapamaz.</li></ol>",
+        "explanation": "Doğru! <b>can't</b>."
+      }
+    },
+    {
+      "id": "u3-p-ex03",
+      "badge": "Ek Alıştırma • Eşleştirme",
+      "title": "Match Action Verbs",
+      "funIntro": "⚡ Yetenek fiillerini anlamlarıyla eşleştir!",
+      "activity": {
+        "type": "matchPairs",
+        "title": "Fiilleri Eşleştir",
+        "prompt": "Eylemleri Türkçe karşılıklarıyla eşleştir:",
+        "pairs": [
+          {
+            "id": "m1",
+            "left": "ride a bike",
+            "right": "bisiklet sürmek",
+            "tts": "ride a bike"
+          },
+          {
+            "id": "m2",
+            "left": "play the piano",
+            "right": "piyano çalmak",
+            "tts": "play the piano"
+          },
+          {
+            "id": "m3",
+            "left": "dive",
+            "right": "dalmak",
+            "tts": "dive"
+          },
+          {
+            "id": "m4",
+            "left": "climb a tree",
+            "right": "ağaca tırmanmak",
+            "tts": "climb a tree"
+          }
+        ],
+        "hint": "Her eylemi sesli dinleyebilirsin.",
+        "solutionSteps": "<ul><li>ride a bike = bisiklet sürmek</li><li>play the piano = piyano çalmak</li><li>dive = dalmak</li><li>climb a tree = ağaca tırmanmak</li></ul>",
+        "explanation": "Süper!"
+      }
+    },
+    {
+      "id": "u3-p-ex04",
+      "badge": "Ek Alıştırma • Sahiplik (Possessives)",
+      "title": "My, Your, His, Her",
+      "funIntro": "🎸 Bu gitar kimin? Doğru sahiplik sıfatını seç!",
+      "activity": {
+        "type": "mcq",
+        "title": "Sahiplik Sıfatı",
+        "prompt": "This is Maya. ___ guitar is blue.",
+        "options": [
+          "His",
+          "Her",
+          "My",
+          "Your"
+        ],
+        "answerIndex": 1,
+        "tts": {
+          "text": "This is Maya. Her guitar is blue.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "Maya kız olduğu için 'onun' = Her.",
+        "solutionSteps": "<ol><li>Kızlar için <b>Her</b>, erkekler için <b>His</b>.</li></ol>",
+        "explanation": "Doğru! <b>Her</b>."
+      }
+    },
+    {
+      "id": "u3-p-ex05",
+      "badge": "Ek Alıştırma • Sahiplik (2)",
+      "title": "Whose Ball Is This?",
+      "funIntro": "⚽ Top Mert'in! Cümleyi tamamla.",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Boşluğu Doldur",
+        "prompt": "This is Mert. It is ___ ball.",
+        "wordBank": [
+          "his",
+          "her",
+          "my",
+          "our"
+        ],
+        "answer": "his",
+        "tts": {
+          "text": "This is Mert. It is his ball.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "Mert erkek olduğu için 'his' kullanılır.",
+        "solutionSteps": "<ol><li><b>his</b> = onun (erkek).</li></ol>",
+        "explanation": "Harika! <b>his</b>."
+      }
+    },
+    {
+      "id": "u3-p-ex06",
+      "badge": "Ek Alıştırma • Sınıflandırma",
+      "title": "Can / Can't for a Frog",
+      "funIntro": "🐸 Kurbağa neleri yapabilir, neleri yapamaz?",
+      "activity": {
+        "type": "sortBuckets",
+        "title": "Kurbağa Yetenekleri",
+        "prompt": "Eylemleri bir kurbağaya göre sınıflandır:",
+        "buckets": [
+          {
+            "id": "yes",
+            "label": "A frog CAN..."
+          },
+          {
+            "id": "no",
+            "label": "A frog CAN'T..."
+          }
+        ],
+        "items": [
+          {
+            "id": "s1",
+            "label": "jump high",
+            "bucketId": "yes",
+            "bucket": "yes"
+          },
+          {
+            "id": "s2",
+            "label": "fly a plane",
+            "bucketId": "no",
+            "bucket": "no"
+          },
+          {
+            "id": "s3",
+            "label": "swim",
+            "bucketId": "yes",
+            "bucket": "yes"
+          },
+          {
+            "id": "s4",
+            "label": "drive a car",
+            "bucketId": "no",
+            "bucket": "no"
+          }
+        ],
+        "hint": "Kurbağa zıplar ve yüzer ama uçak/araba kullanamaz.",
+        "solutionSteps": "<ol><li>CAN: jump high, swim</li><li>CAN'T: fly a plane, drive a car</li></ol>",
+        "explanation": "Mükemmel!"
+      }
+    },
+    {
+      "id": "u3-p-ex07",
+      "badge": "Ek Alıştırma • Soru ve Cevap",
+      "title": "Can He Swim?",
+      "funIntro": "🏊 'Can he...?' sorusuna doğru kısa cevabı bul.",
+      "activity": {
+        "type": "mcq",
+        "title": "Kısa Cevap",
+        "prompt": "A: Can your brother swim? / B: Yes, ___.",
+        "options": [
+          "he can",
+          "she can",
+          "he can't",
+          "I can"
+        ],
+        "answerIndex": 0,
+        "tts": {
+          "text": "Can your brother swim? Yes, he can.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "brother = he; olumlu = he can.",
+        "solutionSteps": "<ol><li>Yes, <b>he can</b>.</li></ol>",
+        "explanation": "Doğru! <b>he can</b>."
+      }
+    },
+    {
+      "id": "u3-p-ex08",
+      "badge": "Ek Alıştırma • Eşleştirme",
+      "title": "Possessive Pronouns Match",
+      "funIntro": "🔑 Sahiplik kelimelerini Türkçeleriyle eşleştir!",
+      "activity": {
+        "type": "matchPairs",
+        "title": "Sahiplik Eşleştir",
+        "prompt": "Sahiplik sıfatlarını anlamlarıyla eşleştir:",
+        "pairs": [
+          {
+            "id": "m1",
+            "left": "my",
+            "right": "benim",
+            "tts": "my"
+          },
+          {
+            "id": "m2",
+            "left": "your",
+            "right": "senin",
+            "tts": "your"
+          },
+          {
+            "id": "m3",
+            "left": "his",
+            "right": "onun (erkek)",
+            "tts": "his"
+          },
+          {
+            "id": "m4",
+            "left": "her",
+            "right": "onun (kız)",
+            "tts": "her"
+          }
+        ],
+        "hint": "Örnek: my book = benim kitabım.",
+        "solutionSteps": "<ul><li>my = benim</li><li>your = senin</li><li>his = onun (erkek)</li><li>her = onun (kız)</li></ul>",
+        "explanation": "Harika!"
+      }
+    },
+    {
+      "id": "u3-p-ex09",
+      "badge": "Ek Alıştırma • Doğru / Yanlış",
+      "title": "Hero Abilities",
+      "funIntro": "🦸‍♂️ 'do puzzles' ne demektir?",
+      "activity": {
+        "type": "tf",
+        "title": "Anlam Kontrolü",
+        "prompt": "'I can do puzzles' means 'Yapboz yapabilirim.'",
+        "answer": true,
+        "tts": {
+          "text": "I can do puzzles.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "puzzle = yapboz.",
+        "solutionSteps": "<ol><li><b>do puzzles</b> = yapboz yapmak → Doğru!</li></ol>",
+        "explanation": "Doğru!"
+      }
+    },
+    {
+      "id": "u3-p-ex10",
+      "badge": "Ek Alıştırma • Okuma",
+      "title": "Read About Robo-Kid",
+      "funIntro": "🤖 Özgün kahramanımız Robo-Kid'i tanıyalım!",
+      "activity": {
+        "type": "mcq",
+        "title": "Okuma Sorusu",
+        "prompt": "Robo-Kid can jump and carry heavy boxes, but he can't swim. What CAN'T Robo-Kid do?",
+        "options": [
+          "Jump",
+          "Carry heavy boxes",
+          "Swim",
+          "Walk"
+        ],
+        "answerIndex": 2,
+        "tts": {
+          "text": "Robo-Kid can jump and carry heavy boxes, but he can't swim.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "'but he can't swim' cümlesine dikkat et.",
+        "solutionSteps": "<ol><li>Robo-Kid yüzemez → <b>Swim</b>.</li></ol>",
+        "explanation": "Süper! <b>Swim</b>."
+      }
+    },
+    {
+      "id": "u3-p-ex11",
+      "badge": "Ek Alıştırma • Boşluk Doldurma",
+      "title": "Take Pictures",
+      "funIntro": "📷 Fotoğraf çekmek için hangi fiil kullanılır?",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Fiili Seç",
+        "prompt": "I can ___ pictures with my camera.",
+        "wordBank": [
+          "take",
+          "ride",
+          "climb",
+          "dive"
+        ],
+        "answer": "take",
+        "tts": {
+          "text": "I can take pictures with my camera.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "Fotoğraf çekmek = take pictures.",
+        "solutionSteps": "<ol><li><b>take pictures</b> = fotoğraf çekmek.</li></ol>",
+        "explanation": "Doğru! <b>take</b>."
+      }
+    },
+    {
+      "id": "u3-p-ex12",
+      "badge": "Ek Alıştırma • Diyalog",
+      "title": "Whose Bag Is This?",
+      "funIntro": "🎒 Sahiplik sorusunu tamamla!",
+      "activity": {
+        "type": "mcq",
+        "title": "Soru Kelimesi",
+        "prompt": "A: ___ kite is this? / B: It is my kite.",
+        "options": [
+          "Whose",
+          "Where",
+          "When",
+          "How"
+        ],
+        "answerIndex": 0,
+        "tts": {
+          "text": "Whose kite is this? It is my kite.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "'Kimin?' sorusu 'Whose' ile sorulur.",
+        "solutionSteps": "<ol><li><b>Whose</b> = Kimin.</li></ol>",
+        "explanation": "Harika! <b>Whose</b>."
+      }
+    },
+    {
+      "id": "u3-p-ex13",
+      "badge": "Ek Alıştırma • Doğru / Yanlış",
+      "title": "Grammar Check",
+      "funIntro": "🔎 'Can' kelimesinden sonra fiile -s takısı gelir mi?",
+      "activity": {
+        "type": "tf",
+        "title": "Dil Bilgisi",
+        "prompt": "'She can sings well' is a grammatically correct sentence.",
+        "answer": false,
+        "tts": {
+          "text": "She can sing well.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "'can' sonrasında fiil her zaman yalın (sing) kullanılır!",
+        "solutionSteps": "<ol><li>Doğrusu: <b>She can sing well.</b></li></ol>",
+        "explanation": "Harika yakaladın! Fiil yalın olmalıdır."
+      }
+    },
+    {
+      "id": "u3-p-ex14",
+      "badge": "Ek Alıştırma • Kelime Tamamlama",
+      "title": "Drive a Car",
+      "funIntro": "🚗 Araba sürmek için hangi fiili kullanırız?",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Doğru Fiil",
+        "prompt": "My father can ___ a car.",
+        "wordBank": [
+          "drive",
+          "fly",
+          "play",
+          "jump"
+        ],
+        "answer": "drive",
+        "tts": {
+          "text": "My father can drive a car.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "Araba sürmek = drive a car (bisiklet = ride a bike).",
+        "solutionSteps": "<ol><li><b>drive a car</b> = araba sürmek.</li></ol>",
+        "explanation": "Doğru! <b>drive</b>."
+      }
+    },
+    {
+      "id": "u3-p-ex15",
+      "badge": "Ek Alıştırma • Farklı Olanı Bul",
+      "title": "Odd One Out",
+      "funIntro": "🕵️ Üçü müzik aleti, biri spor! Hangisi farklı?",
+      "activity": {
+        "type": "mcq",
+        "title": "Farklı Olanı Bul",
+        "prompt": "Which one is NOT a musical instrument?",
+        "options": [
+          "guitar",
+          "piano",
+          "drum",
+          "football"
+        ],
+        "answerIndex": 3,
+        "tts": {
+          "text": "guitar, piano, drum, football.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "football bir spor dalıdır.",
+        "solutionSteps": "<ol><li><b>football</b> müzik aleti değildir.</li></ol>",
+        "explanation": "Süper! <b>football</b>."
+      }
+    }
+  ]
+}

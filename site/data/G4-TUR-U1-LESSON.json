@@ -1,0 +1,362 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Türkçe",
+    "subjectId": "TUR",
+    "unit": 1,
+    "lang": "tr",
+    "coverImage": "assets/img/g4_tur_u1_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-TUR-U1-LESSON",
+    "title": "1. Tema: Çocuk Dünyası",
+    "subtitle": "Sözlük Sırası • Eş ve Zıt Anlam • Metin Türleri • Konu, Ana Fikir ve Ana Duygu • Noktalama İşaretleri"
+  },
+  "cheatSheetHtml": "<h3>1. Tema Hızlı Özet — Çocuk Dünyası</h3><ul><li><strong>Alfabetik Sıra:</strong> Kelimeler ilk harflerine göre (A–Z) sıralanır; ilk harfler aynıysa ikinci, üçüncü harfe bakılır.</li><li><strong>Eş Anlamlı (Anlamdaş):</strong> Yazılışı farklı, anlamı aynı kelimeler (ör. <em>okul–mektep, mutluluk–sevinç, hikâye–öykü</em>).</li><li><strong>Zıt Anlamlı (Karşıt):</strong> Birbirinin tam tersi anlamlı kelimeler (ör. <em>uzun–kısa, sabah–akşam, sıcak–soğuk</em>). Olumsuzluk eki (-ma/-me) zıt anlam yapmaz!</li><li><strong>Metin Türleri:</strong> <em>Şiir</em> (dize ve kıta, ana duygu), <em>Hikâye Edici</em> (serim–düğüm–çözüm), <em>Bilgilendirici</em> (giriş–gelişme–sonuç).</li><li><strong>Noktalama:</strong> Nokta (.), virgül (,), iki nokta (:), ünlem (!), üç nokta (...), konuşma çizgisi (—).</li></ul>",
+  "slides": [
+    {
+      "stage": "A",
+      "title": "Hazırlık 1: Çocukluk Oyunları ve Kelimeler",
+      "curiosityHook": "Hiç düşündün mü: Bir uçurtmayı anlatmak için seçtiğin tek bir kelime, dinleyenin zihninde nasıl bambaşka bir gökyüzü çizer?",
+      "image": "assets/img/g4_tur_u1_cover.webp",
+      "imageCaption": "Çocuk dünyası; merak, oyun ve renkli kelimelerle büyür.",
+      "bodyHtml": "<p>Bu temada kelimelerin dünyasına yolculuk edeceğiz. Önce bildiklerimizi hatırlayalım: Kelimeleri anlamak, hem okuduğumuz hikâyeleri hem de arkadaşlarımızla kurduğumuz sohbetleri güzelleştirir.</p>",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Aşağıdaki kelimelerden hangisi oyun ve eğlence dünyasıyla doğrudan ilgilidir?",
+        "options": [
+          "Uçurtma",
+          "Tencere",
+          "Çekiç",
+          "Süpürge"
+        ],
+        "answerIndex": 0
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Hazırlık 2: Harflerin Sırasını Hatırlayalım",
+      "curiosityHook": "Sözlükte 50 bin kelimenin arasından aradığın tek kelimeyi sadece birkaç saniyede bulabilmenin gizli sırrı nedir?",
+      "svgHtml": "<svg viewBox=\"0 0 680 155\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:680px;height:auto;border-radius:14px;background:#fdf2f8;border:1px solid #f1f5f9;\"><text x=\"340.0\" y=\"29\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1e293b\">Türk Alfabesinde Sıralama Mantığı</text><rect x=\"20\" y=\"48\" width=\"204\" height=\"86\" rx=\"12\" fill=\"#ffffff\" stroke=\"#ec4899\" stroke-width=\"2\"/><text x=\"122.0\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#ec4899\">1. Adım</text><text x=\"122.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">İlk harfe bak</text><rect x=\"238\" y=\"48\" width=\"204\" height=\"86\" rx=\"12\" fill=\"#ffffff\" stroke=\"#ec4899\" stroke-width=\"2\"/><text x=\"340.0\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#ec4899\">2. Adım</text><text x=\"340.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Aynıysa 2. harf</text><rect x=\"456\" y=\"48\" width=\"204\" height=\"86\" rx=\"12\" fill=\"#ffffff\" stroke=\"#ec4899\" stroke-width=\"2\"/><text x=\"558.0\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#ec4899\">3. Adım</text><text x=\"558.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Aynıysa 3. harf</text></svg>",
+      "bodyHtml": "<p>Türkçemizde <strong>29 harf</strong> vardır: A'dan Z'ye düzenli bir sıra izler. Sözlükler, telefon rehberleri ve sınıf listeleri hep bu sırayla düzenlenir.</p>",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Alfabemizde 'K' harfinden hemen sonra hangi harf gelir?",
+        "options": [
+          "J",
+          "L",
+          "M",
+          "İ"
+        ],
+        "answerIndex": 1
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Hazırlık 3: Aynı Anlam mı, Zıt Anlam mı?",
+      "curiosityHook": "'Büyük' yerine 'iri', 'küçük' yerine 'ufak' dediğimizde cümle nasıl renklenir?",
+      "bodyHtml": "<p>Bazı kelimeler aynı anlamı taşır (<strong>eş anlamlı</strong>), bazıları ise birbirinin tam tersidir (<strong>zıt anlamlı</strong>). Günlük konuşmamızda her ikisini de sık sık kullanırız.</p>",
+      "activity": {
+        "type": "tf",
+        "title": "Doğru mu, Yanlış mı?",
+        "prompt": "'Sevinç' ve 'neşe' kelimeleri birbirinin zıt anlamlısıdır.",
+        "answer": false
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Hazırlık 4: Şiir mi, Hikâye mi?",
+      "curiosityHook": "Bir metne uzaktan baktığında bile onun şiir mi yoksa düz yazı mı olduğunu saniyeler içinde nasıl anlarsın?",
+      "bodyHtml": "<p><strong>Şiirler</strong> alt alta yazılmış dizelerden (mısralardan) oluşur ve bize güçlü bir <em>duygu</em> hissettirir. <strong>Hikâyeler</strong> ise paragraflar hâlinde yazılır ve bir <em>olayı</em> anlatır.</p>",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Boşluğu Tamamla",
+        "prompt": "Şiiri oluşturan her bir satıra ____ adı verilir.",
+        "wordBank": [
+          "dize",
+          "paragraf",
+          "başlık",
+          "nokta"
+        ],
+        "answer": "dize"
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Hazırlık 5: Noktalama İşaretleri Neden Var?",
+      "curiosityHook": "Bir trafik lambası olmasaydı arabalar nasıl karışırsa, noktalama işaretleri olmasaydı cümlelerimiz de öyle karışır!",
+      "bodyHtml": "<p>Noktalama işaretleri okurken nerede duracağımızı, nerede sesimizi yükselteceğimizi ve kimin konuştuğunu anlamamızı sağlar.</p>",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Şaşkınlık, sevinç veya korku bildiren cümlelerin sonuna hangi işaret konur?",
+        "options": [
+          "Nokta (.)",
+          "Virgül (,)",
+          "Ünlem (!)",
+          "İki nokta (:)"
+        ],
+        "answerIndex": 2
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Bölüm 1: Sözlük Sırası ve Bağlamdan Anlam Tahmini",
+      "svgHtml": "<svg viewBox=\"0 0 680 155\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:680px;height:auto;border-radius:14px;background:#fdf2f8;border:1px solid #f1f5f9;\"><text x=\"340.0\" y=\"29\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1e293b\">Örnek Alfabetik Sıralama</text><rect x=\"20\" y=\"48\" width=\"149\" height=\"86\" rx=\"12\" fill=\"#ffffff\" stroke=\"#db2777\" stroke-width=\"2\"/><text x=\"94.5\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#db2777\">1. sıra</text><text x=\"94.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">bahçe</text><rect x=\"183\" y=\"48\" width=\"149\" height=\"86\" rx=\"12\" fill=\"#ffffff\" stroke=\"#db2777\" stroke-width=\"2\"/><text x=\"257.5\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#db2777\">2. sıra</text><text x=\"257.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">balon</text><rect x=\"346\" y=\"48\" width=\"149\" height=\"86\" rx=\"12\" fill=\"#ffffff\" stroke=\"#db2777\" stroke-width=\"2\"/><text x=\"420.5\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#db2777\">3. sıra</text><text x=\"420.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">bayrak</text><rect x=\"509\" y=\"48\" width=\"149\" height=\"86\" rx=\"12\" fill=\"#ffffff\" stroke=\"#db2777\" stroke-width=\"2\"/><text x=\"583.5\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#db2777\">4. sıra</text><text x=\"583.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">bulut</text></svg>",
+      "bodyHtml": "<p>İlk harfleri aynı olan kelimeleri sıralarken <strong>ikinci harflere</strong>, onlar da aynıysa <strong>üçüncü harflere</strong> bakarız. Örneğin <em>bahçe, balon, bayrak</em> kelimelerinde 'ba' ortaktır; üçüncü harfler <strong>h – l – y</strong> sırasındadır.</p><p>Bir metinde bilmediğimiz bir kelimeyle karşılaşırsak, cümledeki diğer ipuçlarından (bağlamdan) anlamını tahmin edip sonra sözlükten kontrol ederiz.</p>",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Aşağıdaki kelimelerden hangisi sözlükte diğerlerinden ÖNCE yer alır?",
+        "options": [
+          "kalem",
+          "karpuz",
+          "kalkan",
+          "kale"
+        ],
+        "answerIndex": 3
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Bölüm 2: Okuma ve Dinleme — Kâğıt Gemiler",
+      "tts": {
+        "text": "Yağmur dinince Defne ile kardeşi Kerem bahçeye çıktılar. Su birikintisinin kenarına oturup renkli kâğıtlardan gemiler yaptılar. Defne mavi gemisini suya bıraktı, Kerem ise sarı gemisine minik bir bayrak çizdi. Rüzgâr esince iki gemi yan yana süzüldü. İkisi de paylaşmanın oyunları daha güzel kıldığını hissetti.",
+        "lang": "tr-TR",
+        "label": "Metni Dinle"
+      },
+      "bodyHtml": "<div class='reading-box'><strong>Kâğıt Gemiler (Özgün Metin)</strong><br>Yağmur dinince Defne ile kardeşi Kerem bahçeye çıktılar. Su birikintisinin kenarına oturup renkli kâğıtlardan gemiler yaptılar. Defne mavi gemisini suya bıraktı, Kerem ise sarı gemisine minik bir bayrak çizdi. Rüzgâr esince iki gemi yan yana süzüldü. İkisi de paylaşmanın oyunları daha güzel kıldığını hissetti.</div><p><strong>Konu:</strong> Metinde anlatılan olay veya durumdur (Defne ve Kerem'in kâğıt gemi oyunu).<br><strong>Ana Fikir:</strong> Metnin bize vermek istediği derstir (Paylaşmak oyunları daha güzel kılar).</p>",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "'Kâğıt Gemiler' metninin ana fikri aşağıdakilerden hangisidir?",
+        "options": [
+          "Paylaşmak oyunları daha güzel kılar.",
+          "Yağmurda dışarı çıkmamak gerekir.",
+          "Sarı renk maviden daha parlaktır.",
+          "Kâğıt gemiler sadece denizde yüzer."
+        ],
+        "answerIndex": 0
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Bölüm 3: Şiirde Ana Duygu ve Dize Yapısı",
+      "tts": {
+        "text": "Sabah güneş gülümser, / Penceremde kuş öter. / Çantam hazır, yol yakın, / Okul bana neşe katar.",
+        "lang": "tr-TR",
+        "label": "Şiiri Dinle"
+      },
+      "bodyHtml": "<div class='reading-box'><em>Sabah güneş gülümser,<br>Penceremde kuş öter.<br>Çantam hazır, yol yakın,<br>Okul bana neşe katar.</em></div><p>Dört dizeden oluşan şiir bölümlerine <strong>dörtlük (kıta)</strong> denir. Şiirde okura hissettirilmek istenen temel duyguya <strong>ana duygu</strong> adı verilir.</p>",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Yukarıdaki dörtlüğün ana duygusu nedir?",
+        "options": [
+          "Üzüntü",
+          "Okul sevgisi ve neşe",
+          "Korku",
+          "Öfke"
+        ],
+        "answerIndex": 1
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Bölüm 4: Eş Anlamlı (Anlamdaş) Kelimeler",
+      "svgHtml": "<svg viewBox=\"0 0 680 155\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:680px;height:auto;border-radius:14px;background:#f5f3ff;border:1px solid #f1f5f9;\"><text x=\"340.0\" y=\"29\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1e293b\">Eş Anlamlı Çiftler</text><rect x=\"20\" y=\"48\" width=\"149\" height=\"86\" rx=\"12\" fill=\"#ffffff\" stroke=\"#8b5cf6\" stroke-width=\"2\"/><text x=\"94.5\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#8b5cf6\">okul</text><text x=\"94.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">mektep</text><rect x=\"183\" y=\"48\" width=\"149\" height=\"86\" rx=\"12\" fill=\"#ffffff\" stroke=\"#8b5cf6\" stroke-width=\"2\"/><text x=\"257.5\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#8b5cf6\">hikâye</text><text x=\"257.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">öykü</text><rect x=\"346\" y=\"48\" width=\"149\" height=\"86\" rx=\"12\" fill=\"#ffffff\" stroke=\"#8b5cf6\" stroke-width=\"2\"/><text x=\"420.5\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#8b5cf6\">misafir</text><text x=\"420.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">konuk</text><rect x=\"509\" y=\"48\" width=\"149\" height=\"86\" rx=\"12\" fill=\"#ffffff\" stroke=\"#8b5cf6\" stroke-width=\"2\"/><text x=\"583.5\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#8b5cf6\">hediye</text><text x=\"583.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">armağan</text></svg>",
+      "bodyHtml": "<p>Yazılışları ve okunuşları farklı ama anlamları aynı olan kelimelere <strong>eş anlamlı kelimeler</strong> denir. Cümlede biri yerine diğeri kullanıldığında cümlenin anlamı bozulmaz.</p>",
+      "activity": {
+        "type": "matchPairs",
+        "title": "Eşleştir",
+        "prompt": "Kelimeleri eş anlamlılarıyla eşleştir.",
+        "pairs": [
+          {
+            "id": "p1",
+            "left": "konuk",
+            "right": "misafir"
+          },
+          {
+            "id": "p2",
+            "left": "armağan",
+            "right": "hediye"
+          },
+          {
+            "id": "p3",
+            "left": "öykü",
+            "right": "hikâye"
+          },
+          {
+            "id": "p4",
+            "left": "vatan",
+            "right": "yurt"
+          }
+        ]
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Bölüm 5: Zıt Anlamlı Kelimeler (Dikkat Tuzağı!)",
+      "bodyHtml": "<p>Anlamca birbirinin tam tersi olan kelimelere <strong>zıt anlamlı kelimeler</strong> denir: <em>geniş–dar, hızlı–yavaş, taze–bayat, ağır–hafif</em>.</p><p><strong>Önemli Kural:</strong> Bir kelimenin olumsuzu onun zıt anlamlısı <u>değildir</u>! Örneğin <em>gelmek</em> kelimesinin zıt anlamlısı <em>gelmemek</em> değil, <strong>gitmek</strong>tir.</p>",
+      "activity": {
+        "type": "sortBuckets",
+        "title": "Grupla",
+        "prompt": "Kelime çiftlerini 'Zıt Anlamlı' veya 'Zıt Anlamlı Değil (Olumsuz)' kutularına ayır.",
+        "buckets": [
+          {
+            "id": "zit",
+            "label": "Zıt Anlamlı"
+          },
+          {
+            "id": "degil",
+            "label": "Zıt Anlamlı Değil"
+          }
+        ],
+        "items": [
+          {
+            "id": "i1",
+            "label": "sıcak – soğuk",
+            "bucketId": "zit",
+            "bucket": "zit"
+          },
+          {
+            "id": "i2",
+            "label": "koşmak – koşmamak",
+            "bucketId": "degil",
+            "bucket": "degil"
+          },
+          {
+            "id": "i3",
+            "label": "erken – geç",
+            "bucketId": "zit",
+            "bucket": "zit"
+          },
+          {
+            "id": "i4",
+            "label": "gülmek – gülmemek",
+            "bucketId": "degil",
+            "bucket": "degil"
+          }
+        ]
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Bölüm 6: Metin Türleri — Hikâye Edici, Bilgilendirici, Şiir",
+      "svgHtml": "<svg viewBox=\"0 0 680 155\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:680px;height:auto;border-radius:14px;background:#f0f9ff;border:1px solid #f1f5f9;\"><text x=\"340.0\" y=\"29\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1e293b\">Üç Temel Metin Türü</text><rect x=\"20\" y=\"48\" width=\"204\" height=\"86\" rx=\"12\" fill=\"#ffffff\" stroke=\"#0ea5e9\" stroke-width=\"2\"/><text x=\"122.0\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0ea5e9\">Hikâye Edici</text><text x=\"122.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Serim–Düğüm–Çözüm</text><rect x=\"238\" y=\"48\" width=\"204\" height=\"86\" rx=\"12\" fill=\"#ffffff\" stroke=\"#0ea5e9\" stroke-width=\"2\"/><text x=\"340.0\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0ea5e9\">Bilgilendirici</text><text x=\"340.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Giriş–Gelişme–Sonuç</text><rect x=\"456\" y=\"48\" width=\"204\" height=\"86\" rx=\"12\" fill=\"#ffffff\" stroke=\"#0ea5e9\" stroke-width=\"2\"/><text x=\"558.0\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0ea5e9\">Şiir</text><text x=\"558.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Dize ve Dörtlük</text></svg>",
+      "bodyHtml": "<p><strong>Hikâye edici metinler</strong> bir olayı yer, zaman ve kişilere bağlı anlatır (Serim–Düğüm–Çözüm). <strong>Bilgilendirici metinler</strong> bilgi verir, öğretir (Giriş–Gelişme–Sonuç). <strong>Şiir</strong> ise duyguları ahenkli dizelerle yansıtır.</p>",
+      "activity": {
+        "type": "sortBuckets",
+        "title": "Grupla",
+        "prompt": "Özellikleri doğru metin türüyle eşleştir.",
+        "buckets": [
+          {
+            "id": "hikaye",
+            "label": "Hikâye Edici"
+          },
+          {
+            "id": "bilgi",
+            "label": "Bilgilendirici"
+          },
+          {
+            "id": "siir",
+            "label": "Şiir"
+          }
+        ],
+        "items": [
+          {
+            "id": "i1",
+            "label": "Olay, yer ve kahramanlar vardır",
+            "bucketId": "hikaye",
+            "bucket": "hikaye"
+          },
+          {
+            "id": "i2",
+            "label": "Kanıtlanmış bilgiler öğretir",
+            "bucketId": "bilgi",
+            "bucket": "bilgi"
+          },
+          {
+            "id": "i3",
+            "label": "Dizeler ve dörtlüklerle yazılır",
+            "bucketId": "siir",
+            "bucket": "siir"
+          },
+          {
+            "id": "i4",
+            "label": "Serim, düğüm, çözüm bölümlerinden oluşur",
+            "bucketId": "hikaye",
+            "bucket": "hikaye"
+          }
+        ]
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Bölüm 7: Nokta (.) ve Virgül (,) Kullanımı",
+      "svgHtml": "<svg viewBox=\"0 0 680 126\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:680px;height:auto;border-radius:14px;background:#ffffff;border:1.5px solid #f9a8d4;\"><text x=\"340.0\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#9d174d\">Nokta ve Virgül Nerede Kullanılır?</text><rect x=\"18\" y=\"44\" width=\"44\" height=\"28\" rx=\"7\" fill=\"#ec4899\"/><text x=\"40\" y=\"63\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"800\" fill=\"#ffffff\">.</text><text x=\"74\" y=\"63\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">Nokta:</text><text x=\"215\" y=\"63\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Tamamlanmış cümle sonu, sıra sayıları (4.), tarih (15.09.2026)</text><rect x=\"18\" y=\"78\" width=\"44\" height=\"28\" rx=\"7\" fill=\"#ec4899\"/><text x=\"40\" y=\"97\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"800\" fill=\"#ffffff\">,</text><text x=\"74\" y=\"97\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">Virgül:</text><text x=\"215\" y=\"97\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Eş görevli kelimeler arası, hitap sözleri (Sevgili Arkadaşım,)</text></svg>",
+      "bodyHtml": "<p><strong>Nokta:</strong> Anlamı tamamlanmış cümlelerin sonuna, saat–dakika arasına (09.30) ve sıra bildiren sayıların sonuna (1.) konur.<br><strong>Virgül:</strong> Sıralanan eş görevli kelimelerin arasına (<em>elma, armut, erik</em>) ve hitap sözlerinden sonra konur.</p>",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Boşluğu Tamamla",
+        "prompt": "Pazardan çilek____ muz ve kiraz aldık.",
+        "wordBank": [
+          ",",
+          ".",
+          "!",
+          ":"
+        ],
+        "answer": ","
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Bölüm 8: İki Nokta (:) ve Konuşma Çizgisi (—)",
+      "svgHtml": "<svg viewBox=\"0 0 680 126\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:680px;height:auto;border-radius:14px;background:#ffffff;border:1.5px solid #f9a8d4;\"><text x=\"340.0\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#9d174d\">Konuşma ve Açıklama İşaretleri</text><rect x=\"18\" y=\"44\" width=\"44\" height=\"28\" rx=\"7\" fill=\"#ec4899\"/><text x=\"40\" y=\"63\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"800\" fill=\"#ffffff\">:</text><text x=\"74\" y=\"63\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">İki Nokta:</text><text x=\"215\" y=\"63\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Örnek verilecek veya konuşma başlayacak cümleden sonra</text><rect x=\"18\" y=\"78\" width=\"44\" height=\"28\" rx=\"7\" fill=\"#ec4899\"/><text x=\"40\" y=\"97\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"800\" fill=\"#ffffff\">—</text><text x=\"74\" y=\"97\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">Konuşma Çizgisi:</text><text x=\"215\" y=\"97\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Satır başında karakterlerin konuşmalarını göstermek için</text></svg>",
+      "bodyHtml": "<p>Bir hikâyede kahramanlar konuşmadan önce <strong>iki nokta (:)</strong>, konuşma satırının başına ise <strong>konuşma çizgisi (—)</strong> konur.<br><em>Örnek:</em><br>Öğretmen sordu:<br>— Bugün hangi kitabı seçtiniz?</p>",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Aşağıdaki cümlelerin hangisinde konuşma çizgisi (—) doğru kullanılmıştır?",
+        "options": [
+          "— Okula giderken çantamı aldım.",
+          "Anne sordu: — Ödevini bitirdin mi?",
+          "Kerem gülümseyerek dedi ki:\n— Yarın birlikte uçurtma uçuralım!",
+          "Bugün — hava çok güzel."
+        ],
+        "answerIndex": 2
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Bölüm 9: Ünlem (!) ve Üç Nokta (...)",
+      "svgHtml": "<svg viewBox=\"0 0 680 126\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:680px;height:auto;border-radius:14px;background:#ffffff;border:1.5px solid #f9a8d4;\"><text x=\"340.0\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#9d174d\">Duygu ve Eksiltili Cümle İşaretleri</text><rect x=\"18\" y=\"44\" width=\"44\" height=\"28\" rx=\"7\" fill=\"#ec4899\"/><text x=\"40\" y=\"63\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"800\" fill=\"#ffffff\">!</text><text x=\"74\" y=\"63\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">Ünlem İşareti:</text><text x=\"215\" y=\"63\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Sevinç, korku, şaşma, seslenme ve uyarı cümlelerinin sonunda</text><rect x=\"18\" y=\"78\" width=\"44\" height=\"28\" rx=\"7\" fill=\"#ec4899\"/><text x=\"40\" y=\"97\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"800\" fill=\"#ffffff\">...</text><text x=\"74\" y=\"97\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">Üç Nokta:</text><text x=\"215\" y=\"97\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Anlamı tamamlanmamış cümleler ve 'benzerleri devam eder' anlamında</text></svg>",
+      "bodyHtml": "<p><strong>Ünlem (!):</strong> 'Yaşasın, tatil başladı!' veya 'Dikkat, basamak ıslak!' gibi duygu ve uyarı cümlelerinin sonuna konur.<br><strong>Üç nokta (...):</strong> Bitmemiş cümlelerde veya örneklerin devam ettiğini göstermek için kullanılır: <em>Bahçede papatyalar, güller, laleler...</em></p>",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "'Eyvah, yağmur birden bastırdı( )' cümlesinde parantez içine hangi işaret gelmelidir?",
+        "options": [
+          ".",
+          ",",
+          "...",
+          "!"
+        ],
+        "answerIndex": 3
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Bölüm 10: Tema Özeti ve Kendi Sözlüğüm",
+      "bodyHtml": "<p>Harika! 1. Temada sözlük sırasını, eş ve zıt anlamlı kelimeleri, metnin konusunu/ana fikrini, şiirde ana duyguyu, metin türlerini ve 6 temel noktalama işaretini öğrendin. Artık kendi kelimelerinden küçük bir sözlük defteri bile oluşturabilirsin!</p>",
+      "activity": {
+        "type": "numeric",
+        "title": "Sayısal Yanıt",
+        "prompt": "Türk alfabesinde toplam kaç harf vardır?",
+        "answer": 29,
+        "unit": "harf"
+      }
+    }
+  ]
+}

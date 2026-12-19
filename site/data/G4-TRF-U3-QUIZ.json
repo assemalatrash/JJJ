@@ -1,0 +1,200 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Trafik Güvenliği",
+    "subjectId": "TRF",
+    "unit": 3,
+    "lang": "tr",
+    "coverImage": "assets/img/g4_trf_u3_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-TRF-U3-QUIZ",
+    "title": "3. Ünite: Trafikte Haklar, Sorumluluklar ve İletişim — Değerlendirme Sınavı",
+    "subtitle": "Kazaların Nedenleri ve Önlemler • Tehlikeli Hareketler • Risk-Tehlike-Tehdit • Saygı, Sabır ve İletişim",
+    "maxAttempts": 4
+  },
+  "sections": [
+    {
+      "title": "Bölüm 1: Kaza Nedenleri, Önlemler ve Tehlikeli Hareketler",
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "points": 7,
+          "svgHtml": "<svg viewBox=\"0 0 680 250\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:680px;height:auto;border-radius:14px;background:#fff7ed;\">\n  <rect x=\"0\" y=\"0\" width=\"680\" height=\"250\" rx=\"14\" fill=\"#fff7ed\"/>\n  <text x=\"340\" y=\"34\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"18\" font-weight=\"800\" fill=\"#9a3412\">Trafik Kazalarının 4 Temel Nedeni</text>\n  <g font-family=\"system-ui,sans-serif\" text-anchor=\"middle\">\n    <rect x=\"20\" y=\"56\" width=\"150\" height=\"166\" rx=\"12\" fill=\"#ffffff\" stroke=\"#ef4444\" stroke-width=\"2.5\"/>\n    <text x=\"95\" y=\"86\" font-size=\"13.5\" font-weight=\"800\" fill=\"#b91c1c\">1. İnsan Kaynaklı</text>\n    <text x=\"95\" y=\"114\" font-size=\"11.5\" fill=\"#334155\">Aşırı hız, alkol,</text>\n    <text x=\"95\" y=\"132\" font-size=\"11.5\" fill=\"#334155\">uykusuzluk, hatalı</text>\n    <text x=\"95\" y=\"150\" font-size=\"11.5\" fill=\"#334155\">sollama, telefon,</text>\n    <text x=\"95\" y=\"168\" font-size=\"11.5\" fill=\"#334155\">kemer takmamak</text>\n    <text x=\"95\" y=\"200\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">(En büyük pay!)</text>\n\n    <rect x=\"184\" y=\"56\" width=\"150\" height=\"166\" rx=\"12\" fill=\"#ffffff\" stroke=\"#f59e0b\" stroke-width=\"2\"/>\n    <text x=\"259\" y=\"86\" font-size=\"13.5\" font-weight=\"800\" fill=\"#92400e\">2. Taşıt Kaynaklı</text>\n    <text x=\"259\" y=\"118\" font-size=\"11.5\" fill=\"#334155\">Fren arızası,</text>\n    <text x=\"259\" y=\"138\" font-size=\"11.5\" fill=\"#334155\">lastik patlaması,</text>\n    <text x=\"259\" y=\"158\" font-size=\"11.5\" fill=\"#334155\">mekanik bozukluk</text>\n    <text x=\"259\" y=\"198\" font-size=\"11\" font-weight=\"700\" fill=\"#b45309\">Düzenli bakım şart!</text>\n\n    <rect x=\"348\" y=\"56\" width=\"150\" height=\"166\" rx=\"12\" fill=\"#ffffff\" stroke=\"#0ea5e9\" stroke-width=\"2\"/>\n    <text x=\"423\" y=\"86\" font-size=\"13.5\" font-weight=\"800\" fill=\"#0369a1\">3. Hava Koşulları</text>\n    <text x=\"423\" y=\"118\" font-size=\"11.5\" fill=\"#334155\">Yoğun kar, yağmur,</text>\n    <text x=\"423\" y=\"138\" font-size=\"11.5\" fill=\"#334155\">sis, gizli buzlanma</text>\n    <text x=\"423\" y=\"158\" font-size=\"11.5\" fill=\"#334155\">ve fırtına</text>\n    <text x=\"423\" y=\"198\" font-size=\"11\" font-weight=\"700\" fill=\"#0284c7\">Kış lastiği &amp; dikkat!</text>\n\n    <rect x=\"512\" y=\"56\" width=\"150\" height=\"166\" rx=\"12\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"2\"/>\n    <text x=\"587\" y=\"86\" font-size=\"13.5\" font-weight=\"800\" fill=\"#334155\">4. Yol Kaynaklı</text>\n    <text x=\"587\" y=\"118\" font-size=\"11.5\" fill=\"#334155\">Yetersiz aydınlatma,</text>\n    <text x=\"587\" y=\"138\" font-size=\"11.5\" fill=\"#334155\">eksik trafik levhası,</text>\n    <text x=\"587\" y=\"158\" font-size=\"11.5\" fill=\"#334155\">bozuk yol zemini</text>\n    <text x=\"587\" y=\"198\" font-size=\"11\" font-weight=\"700\" fill=\"#475569\">Altyapı ve denetim!</text>\n  </g>\n</svg>",
+          "prompt": "Aşağıdakilerden hangisi trafik kazalarının 'insan kaynaklı' nedenlerinden biridir?",
+          "options": [
+            "Ani lastik patlaması",
+            "Yoğun sis nedeniyle görüşün azalması",
+            "Uykusuz ve yorgun hâlde araç kullanmak",
+            "Yolun aydınlatmasının bozuk olması"
+          ],
+          "answerIndex": 2,
+          "explanation": "Uykusuzluk, hız, alkol ve telefon insan kaynaklı nedenlerdir."
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Otomobil yangınlarına karşı korunmak için aşağıdakilerden hangisi yapılmalıdır?",
+          "options": [
+            "Araç içinde çakmak ve yanıcı maddeler bırakmak",
+            "Yangın tüpünü evde bırakmak",
+            "Sadece kışın bakım yaptırmak",
+            "Araç bakımlarını düzenli yaptırmak ve araçta yangın tüpü bulundurmak"
+          ],
+          "answerIndex": 3,
+          "explanation": "Düzenli bakım ve araçta yangın tüpü bulundurmak yangınlara karşı temel önlemdir."
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Otomobillerde kaç yaşından küçük çocukların ön koltuğa oturmaması ve küçük çocukların çocuk güvenlik koltuğunda gitmesi gerekir?",
+          "options": [
+            "10 yaşından küçük",
+            "5 yaşından küçük",
+            "6 yaşından küçük",
+            "15 yaşından küçük"
+          ],
+          "answerIndex": 0,
+          "explanation": "10 yaşından küçük çocuklar ön koltuğa oturmamalıdır."
+        },
+        {
+          "id": "q4",
+          "type": "tf",
+          "points": 7,
+          "prompt": "Emniyet kemeri sadece ön koltukta oturanlar için zorunludur; arka koltukta takmaya gerek yoktur.",
+          "answer": false,
+          "explanation": "Yanlış! Ön ve arka tüm koltuklarda emniyet kemeri takılmalıdır."
+        },
+        {
+          "id": "q5",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Okul servisiyle seyahat eden öğrencilerin uyması gereken kurallardan hangisi DOĞRUDUR?",
+          "options": [
+            "Pencereden el ve kol çıkarmak",
+            "Koltukta oturup emniyet kemerini takmak ve camdan sarkmamak",
+            "Sürücünün dikkatini dağıtacak şekilde bağırmak",
+            "Servis hareket hâlindeyken ayakta dolaşmak"
+          ],
+          "answerIndex": 1,
+          "explanation": "Serviste oturmak, kemer takmak ve sarkmamak zorunludur."
+        },
+        {
+          "id": "q6",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Aşağıdakilerden hangisi taşıt trafiğinde son derece tehlikeli bir harekettir?",
+          "options": [
+            "Yaya geçidinde yeşil ışığı beklemek",
+            "Yolcu otobüsünde ayaktayken tutamaklardan tutunmak",
+            "Yük kamyonetinin açık kasasında yolculuk etmek veya araç arkasına asılmak",
+            "Kaldırım tarafındaki kapıdan inmek"
+          ],
+          "answerIndex": 2,
+          "explanation": "Yük aracında yolcu taşınmaz ve araçlara asılınmaz."
+        },
+        {
+          "id": "q7",
+          "type": "tf",
+          "points": 7,
+          "prompt": "Bozuk yol zemini, yetersiz aydınlatma ve eksik levhalar trafik kazalarının yol kaynaklı nedenleridir.",
+          "answer": true,
+          "explanation": "Doğru!"
+        }
+      ]
+    },
+    {
+      "title": "Bölüm 2: Haklar, Sorumluluklar, İletişim ve Ekonomi",
+      "questions": [
+        {
+          "id": "q8",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Trafikte kurallara uymayan bir yayayı veya yolcuyu uyarırken nasıl davranmalıyız?",
+          "options": [
+            "Yüksek sesle bağırıp tartışma çıkarmalıyız.",
+            "Hiçbir şey söylemeyip alay etmeliyiz.",
+            "Kaba el kol hareketleri yapmalıyız.",
+            "Nezaket kuralları içinde, kırmadan ve saygılı ifadelerle uyarmalıyız."
+          ],
+          "answerIndex": 3,
+          "explanation": "Nazik uyarı hatanın düzeltilmesini sağlar ve tartışmayı önler."
+        },
+        {
+          "id": "q9",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Yaya geçidinde kendisi için duran sürücüye gülümseyerek el işaretiyle teşekkür eden yaya hangi iletişim türünü kullanmıştır?",
+          "options": [
+            "Beden dili (sözsüz iletişim)",
+            "Yazılı iletişim",
+            "Telefon iletişimi",
+            "Korna iletişimi"
+          ],
+          "answerIndex": 0,
+          "explanation": "Gülümseme, göz teması ve el işareti beden dilidir."
+        },
+        {
+          "id": "q10",
+          "type": "tf",
+          "points": 7,
+          "prompt": "Trafik kazaları yalnızca maddi hasar değil, kazazedelerin ruh sağlığı üzerinde de uzun süreli olumsuz etkiler bırakabilir.",
+          "answer": true,
+          "explanation": "Doğru!"
+        },
+        {
+          "id": "q11",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Trafik kurallarına uymak ülke ekonomisine nasıl katkı sağlar?",
+          "options": [
+            "Yakıt tüketimini artırarak",
+            "Araç, yol, köprü ve levha hasarlarını ile tedavi maliyetlerini önleyerek",
+            "Zaman kaybını büyüterek",
+            "Daha çok tamir masrafı çıkararak"
+          ],
+          "answerIndex": 1,
+          "explanation": "Kazaların önlenmesi büyük maddi kayıpları ve onarım giderlerini engeller."
+        },
+        {
+          "id": "q12",
+          "type": "tf",
+          "points": 7,
+          "prompt": "Trafikte engelli bireylerin ve kurallara uygun şekilde evcil hayvanıyla seyahat eden yolcuların haklarına saygı göstermeliyiz.",
+          "answer": true,
+          "explanation": "Doğru!"
+        },
+        {
+          "id": "q13",
+          "type": "mcq",
+          "points": 8,
+          "prompt": "Yolların buzlu olması bir 'tehlike' iken bu yolda kış lastiği olmadan aşırı hız yapmak aşağıdakilerden hangisini doğrudan artırır?",
+          "options": [
+            "Trafik nezaketini",
+            "Yolculuk konforunu",
+            "Kaza yapma riskini",
+            "Yakıt tasarrufunu"
+          ],
+          "answerIndex": 2,
+          "explanation": "Tehlikeli koşulda tedbirsiz davranmak kaza riskini ciddi biçimde artırır."
+        },
+        {
+          "id": "q14",
+          "type": "mcq",
+          "points": 8,
+          "prompt": "Trafik güvenliğinin toplumda kalıcı hâle gelmesi için en belirleyici unsur aşağıdakilerden hangisidir?",
+          "options": [
+            "Sadece yolların genişletilmesi",
+            "Yalnızca trafik polislerinin kurallara uyması",
+            "Araç renklerinin değiştirilmesi",
+            "Tüm bireylerin bilinçli, sabırlı, saygılı ve sorumlu davranması"
+          ],
+          "answerIndex": 3,
+          "explanation": "En gelişmiş yollarda bile güvenliği sağlayan temel unsur bilinçli ve sorumlu insandır."
+        }
+      ]
+    }
+  ]
+}

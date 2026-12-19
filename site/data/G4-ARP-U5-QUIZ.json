@@ -1,0 +1,203 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Arapça",
+    "subjectId": "ARP",
+    "unit": 5,
+    "lang": "ar",
+    "coverImage": "assets/img/g4_arp_u5_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-ARP-U5-QUIZ",
+    "title": "5. Ünite: الأَعْدادُ (Sayılar 1–12) — Değerlendirme Sınavı",
+    "subtitle": "Harfler: ط، ظ، ع، غ • 1'den 12'ye Arapça Sayılar • كَمْ عَدَدُ ...؟ • Basit İşlemler",
+    "maxAttempts": 4
+  },
+  "sections": [
+    {
+      "title": "Bölüm 1: Harfler (ط، ظ، ع، غ)",
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "points": 7,
+          "svgHtml": "<svg viewBox=\"0 0 640 232\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:12px;background:#f0f9ff;\">\n  <text x=\"320\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#0369a1\">حُروفُ الوَحْدَةِ الخامِسَة — 5. Ünite Harfleri (ط، ظ، ع، غ)</text>\n  <g font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#fff\">\n    <rect x=\"20\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#0284c7\"/><text x=\"75\" y=\"54\">آخر الكلمة (Sonda)</text>\n    <rect x=\"140\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#0d9488\"/><text x=\"195\" y=\"54\">وسط الكلمة (Ortada)</text>\n    <rect x=\"260\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#2563eb\"/><text x=\"315\" y=\"54\">أول الكلمة (Başta)</text>\n    <rect x=\"380\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#7c3aed\"/><text x=\"435\" y=\"54\">منفصل (Tek)</text>\n    <rect x=\"500\" y=\"36\" width=\"120\" height=\"28\" rx=\"6\" fill=\"#0f172a\"/><text x=\"560\" y=\"54\">اسم الحرف</text>\n  </g>\n  <rect x=\"20\" y=\"70\" width=\"600\" height=\"34\" rx=\"6\" fill=\"#ffffff\" stroke=\"#bae6fd\"/>\n  <g font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">\n    <text x=\"75\" y=\"93\">ـط</text>\n    <text x=\"195\" y=\"93\">ـطـ</text>\n    <text x=\"315\" y=\"93\">طـ</text>\n    <text x=\"435\" y=\"93\">ط</text>\n    <text x=\"560\" y=\"92\" font-size=\"14\" fill=\"#0369a1\">طاء (Tı)</text>\n  </g>\n  <rect x=\"20\" y=\"110\" width=\"600\" height=\"34\" rx=\"6\" fill=\"#e0f2fe\" stroke=\"#bae6fd\"/>\n  <g font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">\n    <text x=\"75\" y=\"133\">ـظ</text>\n    <text x=\"195\" y=\"133\">ـظـ</text>\n    <text x=\"315\" y=\"133\">ظـ</text>\n    <text x=\"435\" y=\"133\">ظ</text>\n    <text x=\"560\" y=\"132\" font-size=\"14\" fill=\"#0369a1\">ظاء (Zı)</text>\n  </g>\n  <rect x=\"20\" y=\"150\" width=\"600\" height=\"34\" rx=\"6\" fill=\"#ffffff\" stroke=\"#bae6fd\"/>\n  <g font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">\n    <text x=\"75\" y=\"173\">ـع</text>\n    <text x=\"195\" y=\"173\">ـعـ</text>\n    <text x=\"315\" y=\"173\">عـ</text>\n    <text x=\"435\" y=\"173\">ع</text>\n    <text x=\"560\" y=\"172\" font-size=\"14\" fill=\"#0369a1\">عَين (Ayn)</text>\n  </g>\n  <rect x=\"20\" y=\"190\" width=\"600\" height=\"34\" rx=\"6\" fill=\"#e0f2fe\" stroke=\"#bae6fd\"/>\n  <g font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">\n    <text x=\"75\" y=\"213\">ـغ</text>\n    <text x=\"195\" y=\"213\">ـغـ</text>\n    <text x=\"315\" y=\"213\">غـ</text>\n    <text x=\"435\" y=\"213\">غ</text>\n    <text x=\"560\" y=\"212\" font-size=\"14\" fill=\"#0369a1\">غَين (Gayn)</text>\n  </g>\n</svg>",
+          "prompt": "Aşağıdaki harflerden hangisinin üstünde 1 nokta vardır?",
+          "options": [
+            "ظ ve غ",
+            "ط ve ع",
+            "ط ve ظ",
+            "ع ve ط"
+          ],
+          "answerIndex": 0,
+          "explanation": "ظ ve غ noktalı; ط ve ع noktasızdır."
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "'عُصْفور' (serçe) kelimesinin ilk harfi ve harekesi nedir?",
+          "options": [
+            "عِ",
+            "عُ",
+            "غُ",
+            "عَ"
+          ],
+          "answerIndex": 1,
+          "explanation": "عُصْفور dammeli Ayn (عُ) ile başlar."
+        },
+        {
+          "id": "q3",
+          "type": "tf",
+          "points": 7,
+          "prompt": "ط (Tı) harfi kendisinden sonraki harfe birleşebilir.",
+          "answer": true,
+          "explanation": "Doğru! ط، ظ، ع، غ hepsi iki yandan birleşir."
+        },
+        {
+          "id": "q4",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "'مُغْلَق' (kapalı) kelimesinde ortada bulunan noktalı harf hangisidir?",
+          "options": [
+            "ط (Tı)",
+            "ظ (Zı)",
+            "غ (Gayn)",
+            "ع (Ayn)"
+          ],
+          "answerIndex": 2,
+          "explanation": "مُغْلَق kelimesinde ortada ـغـ harfi vardır."
+        },
+        {
+          "id": "q5",
+          "type": "fillBlank",
+          "points": 7,
+          "prompt": "'مِ___لَّة' (şemsiye) kelimesindeki eksik harfi seçip tamamla:",
+          "wordBank": [
+            "ظَ",
+            "طَ",
+            "عَ",
+            "غَ"
+          ],
+          "answer": "ظَ",
+          "explanation": "مِظَلَّة ortasında ظ harfi taşır."
+        },
+        {
+          "id": "q6",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "'طِفْل' (çocuk) kelimesindeki ط harfinin harekesi nedir?",
+          "options": [
+            "Hareketsiz",
+            "Fetha (طَ)",
+            "Damme (طُ)",
+            "Kesra (طِ)"
+          ],
+          "answerIndex": 3,
+          "explanation": "طِفْل kesralı Tı (طِ) ile okunur."
+        },
+        {
+          "id": "q7",
+          "type": "mcq",
+          "points": 8,
+          "prompt": "'عَسَل' kelimesinin Türkçe karşılığı nedir?",
+          "options": [
+            "Bal",
+            "Ekmek",
+            "Nar",
+            "Gömlek"
+          ],
+          "answerIndex": 0,
+          "explanation": "عَسَل = bal."
+        }
+      ]
+    },
+    {
+      "title": "Bölüm 2: 1–12 Sayılar ve İşlemler",
+      "questions": [
+        {
+          "id": "q8",
+          "type": "mcq",
+          "points": 7,
+          "svgHtml": "<svg viewBox=\"0 0 640 210\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:12px;background:#fefce8;\">\n  <text x=\"320\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#854d0e\">الأعداد من ١ إلى ١٢ — 1'den 12'ye Arapça Sayılar</text>\n  <rect x=\"20\" y=\"38\" width=\"144\" height=\"46\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/>\n  <text x=\"48\" y=\"68\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#b45309\">١ (1)</text>\n  <text x=\"118\" y=\"67\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e293b\">واحِد</text>\n  <rect x=\"172\" y=\"38\" width=\"144\" height=\"46\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/>\n  <text x=\"200\" y=\"68\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#b45309\">٢ (2)</text>\n  <text x=\"270\" y=\"67\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e293b\">اِثْنان</text>\n  <rect x=\"324\" y=\"38\" width=\"144\" height=\"46\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/>\n  <text x=\"352\" y=\"68\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#b45309\">٣ (3)</text>\n  <text x=\"422\" y=\"67\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e293b\">ثَلاثَة</text>\n  <rect x=\"476\" y=\"38\" width=\"144\" height=\"46\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/>\n  <text x=\"504\" y=\"68\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#b45309\">٤ (4)</text>\n  <text x=\"574\" y=\"67\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e293b\">أَرْبَعَة</text>\n  <rect x=\"20\" y=\"92\" width=\"144\" height=\"46\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/>\n  <text x=\"48\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#b45309\">٥ (5)</text>\n  <text x=\"118\" y=\"121\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e293b\">خَمْسَة</text>\n  <rect x=\"172\" y=\"92\" width=\"144\" height=\"46\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/>\n  <text x=\"200\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#b45309\">٦ (6)</text>\n  <text x=\"270\" y=\"121\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e293b\">سِتَّة</text>\n  <rect x=\"324\" y=\"92\" width=\"144\" height=\"46\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/>\n  <text x=\"352\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#b45309\">٧ (7)</text>\n  <text x=\"422\" y=\"121\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e293b\">سَبْعَة</text>\n  <rect x=\"476\" y=\"92\" width=\"144\" height=\"46\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/>\n  <text x=\"504\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#b45309\">٨ (8)</text>\n  <text x=\"574\" y=\"121\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e293b\">ثَمانِيَة</text>\n  <rect x=\"20\" y=\"146\" width=\"144\" height=\"46\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/>\n  <text x=\"48\" y=\"176\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#b45309\">٩ (9)</text>\n  <text x=\"118\" y=\"175\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e293b\">تِسْعَة</text>\n  <rect x=\"172\" y=\"146\" width=\"144\" height=\"46\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/>\n  <text x=\"200\" y=\"176\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#b45309\">١٠ (10)</text>\n  <text x=\"270\" y=\"175\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e293b\">عَشَرَة</text>\n  <rect x=\"324\" y=\"146\" width=\"144\" height=\"46\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/>\n  <text x=\"352\" y=\"176\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#b45309\">١١ (11)</text>\n  <text x=\"422\" y=\"175\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e293b\">أَحَدَ عَشَرَ</text>\n  <rect x=\"476\" y=\"146\" width=\"144\" height=\"46\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/>\n  <text x=\"504\" y=\"176\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" fill=\"#b45309\">١٢ (12)</text>\n  <text x=\"574\" y=\"175\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e293b\">اِثْنا عَشَرَ</text>\n</svg>",
+          "prompt": "'خَمْسَة' sayısı hangi rakamı ifade eder?",
+          "options": [
+            "8 (٨)",
+            "5 (٥)",
+            "4 (٤)",
+            "6 (٦)"
+          ],
+          "answerIndex": 1,
+          "explanation": "خَمْسَة = 5."
+        },
+        {
+          "id": "q9",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "'أَحَدَ عَشَرَ' sayısının rakam karşılığı nedir?",
+          "options": [
+            "1 (١)",
+            "10 (١٠)",
+            "11 (١١)",
+            "12 (١٢)"
+          ],
+          "answerIndex": 2,
+          "explanation": "أَحَدَ عَشَرَ = 11."
+        },
+        {
+          "id": "q10",
+          "type": "numeric",
+          "points": 7,
+          "prompt": "أَرْبَعَة + خَمْسَة işleminin sonucu kaçtır?",
+          "answer": 9,
+          "unit": "(تِسْعَة)",
+          "explanation": "4 + 5 = 9 (تِسْعَة)."
+        },
+        {
+          "id": "q11",
+          "type": "numeric",
+          "points": 7,
+          "prompt": "اِثْنا عَشَرَ − ثَلاثَة işleminin sonucu kaçtır?",
+          "answer": 9,
+          "unit": "(تِسْعَة)",
+          "explanation": "12 − 3 = 9 (تِسْعَة)."
+        },
+        {
+          "id": "q12",
+          "type": "tf",
+          "points": 7,
+          "prompt": "'كَمْ عَدَدُ الكُتُب؟' sorusu 'Kitapların sayısı kaç?' anlamına gelir.",
+          "answer": true,
+          "explanation": "Doğru! كَمْ عَدَدُ = sayısı kaç?"
+        },
+        {
+          "id": "q13",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Doğu Arap rakamlarından '٨' hangi sayıyı gösterir?",
+          "options": [
+            "7 (سَبْعَة)",
+            "4 (أَرْبَعَة)",
+            "9 (تِسْعَة)",
+            "8 (ثَمانِيَة)"
+          ],
+          "answerIndex": 3,
+          "explanation": "٨ aşağı bakar ve 8 (ثَمانِيَة) sayısını gösterir."
+        },
+        {
+          "id": "q14",
+          "type": "mcq",
+          "points": 8,
+          "prompt": "'عَلَمٌ واحِد' ifadesinin Türkçe anlamı nedir?",
+          "options": [
+            "Bir bayrak",
+            "İki öğretmen",
+            "Üç kitap",
+            "Beş top"
+          ],
+          "answerIndex": 0,
+          "explanation": "عَلَم = bayrak, واحِد = bir."
+        }
+      ]
+    }
+  ]
+}

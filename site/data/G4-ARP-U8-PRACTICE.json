@@ -1,0 +1,819 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Arapça",
+    "subjectId": "ARP",
+    "unit": 8,
+    "lang": "ar",
+    "coverImage": "assets/img/g4_arp_u8_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-ARP-U8-PRACTICE",
+    "title": "8. Ünite: وَطَني (Vatanım) — Uygulama ve Alıştırmalar",
+    "subtitle": "32 Paralel Etkinlik: هـ، و، ي • 28 Harf Finali • Türkiye, 4 Deniz ve Bayramlarımız"
+  },
+  "slides": [
+    {
+      "title": "Son 3 Harf: هـ، و، ي",
+      "funIntro": "Arap alfabesinin 28. harfine ulaştık!",
+      "hint": "He, Vav, Ye!",
+      "solutionSteps": "<ol><li>هـ=هاء، و=واو، ي=ياء.</li></ol>",
+      "explanation": "Bu 3 harfle 28 harfin tamamını öğrenmiş oldun!",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Son 3 harfi Arapça adlarıyla eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "هـ",
+            "right": "هاء (He)"
+          },
+          {
+            "id": "2",
+            "left": "و",
+            "right": "واو (Vav)"
+          },
+          {
+            "id": "3",
+            "left": "ي",
+            "right": "ياء (Ye)"
+          },
+          {
+            "id": "4",
+            "left": "28",
+            "right": "Arap alfabesindeki toplam harf"
+          }
+        ],
+        "explanation": "Tebrikler! 28 harfin tamamı senin!"
+      },
+      "svgHtml": "<svg viewBox=\"0 0 640 192\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:12px;background:#f0f9ff;\">\n  <text x=\"320\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#0369a1\">حُروفُ الوَحْدَةِ الثّامِنَة — 8. Ünite Harfleri (هـ، و، ي)</text>\n  <g font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#fff\">\n    <rect x=\"20\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#0284c7\"/><text x=\"75\" y=\"54\">آخر الكلمة (Sonda)</text>\n    <rect x=\"140\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#0d9488\"/><text x=\"195\" y=\"54\">وسط الكلمة (Ortada)</text>\n    <rect x=\"260\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#2563eb\"/><text x=\"315\" y=\"54\">أول الكلمة (Başta)</text>\n    <rect x=\"380\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#7c3aed\"/><text x=\"435\" y=\"54\">منفصل (Tek)</text>\n    <rect x=\"500\" y=\"36\" width=\"120\" height=\"28\" rx=\"6\" fill=\"#0f172a\"/><text x=\"560\" y=\"54\">اسم الحرف</text>\n  </g>\n  <rect x=\"20\" y=\"70\" width=\"600\" height=\"34\" rx=\"6\" fill=\"#ffffff\" stroke=\"#bae6fd\"/>\n  <g font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">\n    <text x=\"75\" y=\"93\">ـه</text>\n    <text x=\"195\" y=\"93\">ـهـ</text>\n    <text x=\"315\" y=\"93\">هـ</text>\n    <text x=\"435\" y=\"93\">ه</text>\n    <text x=\"560\" y=\"92\" font-size=\"14\" fill=\"#0369a1\">هاء (He)</text>\n  </g>\n  <rect x=\"20\" y=\"110\" width=\"600\" height=\"34\" rx=\"6\" fill=\"#e0f2fe\" stroke=\"#bae6fd\"/>\n  <g font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">\n    <text x=\"75\" y=\"133\">ـو</text>\n    <text x=\"195\" y=\"133\">ـو</text>\n    <text x=\"315\" y=\"133\">و</text>\n    <text x=\"435\" y=\"133\">و</text>\n    <text x=\"560\" y=\"132\" font-size=\"14\" fill=\"#0369a1\">واو (Vav)</text>\n  </g>\n  <rect x=\"20\" y=\"150\" width=\"600\" height=\"34\" rx=\"6\" fill=\"#ffffff\" stroke=\"#bae6fd\"/>\n  <g font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">\n    <text x=\"75\" y=\"173\">ـي</text>\n    <text x=\"195\" y=\"173\">ـيـ</text>\n    <text x=\"315\" y=\"173\">يـ</text>\n    <text x=\"435\" y=\"173\">ي</text>\n    <text x=\"560\" y=\"172\" font-size=\"14\" fill=\"#0369a1\">ياء (Ye)</text>\n  </g>\n</svg>",
+      "image": "assets/img/g4_arp_u8_cover.webp",
+      "tts": {
+        "text": "هاء، واو، ياء.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      }
+    },
+    {
+      "title": "هـ (He) Harfinin 4 Hâli",
+      "funIntro": "Başta هـ، ortada ـهـ، sonda ـه / ه!",
+      "hint": "هِلال، نَهْر، وَجْه!",
+      "solutionSteps": "<ol><li>هـ harfi konumuna göre en çok şekil değiştiren harftir.</li></ol>",
+      "explanation": "هـ harfini her konumda tanımak okumayı çok kolaylaştırır.",
+      "activity": {
+        "type": "tf",
+        "prompt": "'نَهْر' (nehir) kelimesinde هـ (He) harfi kelimenin ortasında (ـهـ) yer alır.",
+        "answer": true,
+        "explanation": "Doğru! نَـ + ـهـ + ـر = نَهْر."
+      }
+    },
+    {
+      "title": "و (Vav) Birleşme Kuralı",
+      "funIntro": "6. ve son birleşmeyen harf!",
+      "hint": "أ، د، ذ، ر، ز، و!",
+      "solutionSteps": "<ol><li>و harfi önceki harfe birleşir (ـو), sonraki harfe birleşmez.</li></ol>",
+      "explanation": "Böylece 6 birleşmeyen harfin tamamı bitti: أ، د، ذ، ر، ز، و.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Aşağıdaki 6 harften oluşan grupta kendisinden sonraki harfe BİRLEŞMEYEN harfler tam olarak verilmiştir. Hangisi doğrudur?",
+        "options": [
+          "س، ش، ص، ض، ط، ظ",
+          "أ، ب، ت، ث، ج، ح",
+          "أ، د، ذ، ر، ز، و",
+          "ل، م، ن، هـ، و، ي"
+        ],
+        "answerIndex": 2,
+        "explanation": "Arapçada sonraya birleşmeyen tam 6 harf vardır: أ، د، ذ، ر، ز، و."
+      }
+    },
+    {
+      "title": "ي (Ye) Harfi Tanıma",
+      "funIntro": "Altta 2 noktalı harf!",
+      "hint": "يَد (el), عَيْن (göz), كُرْسي (sandalye)!",
+      "solutionSteps": "<ol><li>ي harfi başta يـ, ortada ـيـ, sonda ـي / ي yazılır; altta 2 noktalıdır.</li></ol>",
+      "explanation": "ت üstte 2, ي altta 2 noktalıdır.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Altında 2 nokta bulunan harf hangisidir?",
+        "options": [
+          "ت",
+          "ب",
+          "ن",
+          "ي"
+        ],
+        "answerIndex": 3,
+        "explanation": "ي (Ye) altta 2 noktalıdır."
+      }
+    },
+    {
+      "title": "هـ Harfi Harekeleri",
+      "funIntro": "هَ، هُ، هِ sesleri!",
+      "hint": "هَدِيَّة، هُدْهُد، هِلال!",
+      "solutionSteps": "<ol><li>هَدِيَّة (hediye) هَ, هُدْهُد (ibibik) هُ, هِلال (hilal) هِ.</li></ol>",
+      "explanation": "هِلال = hilal (bayrağımızdaki ay!).",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Kelimeleri ilk harfin harekesiyle eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "هَدِيَّة (hediye)",
+            "right": "هَ (Fetha)"
+          },
+          {
+            "id": "2",
+            "left": "هُدْهُد (ibibik)",
+            "right": "هُ (Damme)"
+          },
+          {
+            "id": "3",
+            "left": "هِلال (hilal)",
+            "right": "هِ (Kesra)"
+          },
+          {
+            "id": "4",
+            "left": "هَرَم (piramit)",
+            "right": "هَ (Fetha)"
+          }
+        ],
+        "explanation": "هَ، هُ، هِ tamam!"
+      },
+      "tts": {
+        "text": "هَدِيَّة، هُدْهُد، هِلال، هَرَم.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      }
+    },
+    {
+      "title": "و Harfi Harekeleri",
+      "funIntro": "وَ، وُ، وِ örnekleri!",
+      "hint": "وَطَن، وُضوء، وِسادَة!",
+      "solutionSteps": "<ol><li>وَطَن (vatan) وَ, وُضوء (abdest) وُ, وِسادَة (yastık) وِ.</li></ol>",
+      "explanation": "وَطَن kelimesi ünitemizin kalbidir!",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Kelimeleri ilk harfin harekesiyle eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "وَطَن (vatan)",
+            "right": "وَ (Fetha)"
+          },
+          {
+            "id": "2",
+            "left": "وُضوء (abdest)",
+            "right": "وُ (Damme)"
+          },
+          {
+            "id": "3",
+            "left": "وِسادَة (yastık)",
+            "right": "وِ (Kesra)"
+          },
+          {
+            "id": "4",
+            "left": "وَرْدَة (gül)",
+            "right": "وَ (Fetha)"
+          }
+        ],
+        "explanation": "وَ، وُ، وِ harika!"
+      },
+      "tts": {
+        "text": "وَطَن، وُضوء، وِسادَة، وَرْدَة.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      }
+    },
+    {
+      "title": "ي Harfi Harekeleri",
+      "funIntro": "يَ، يُ، يِ sesleri!",
+      "hint": "يَد، يوسُف، يَمين!",
+      "solutionSteps": "<ol><li>يَد (el) يَ, يُوسُف (Yusuf) يُ, يَمين (sağ) يَ.</li></ol>",
+      "explanation": "يَد = el.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "'يَد' (el) kelimesindeki ي harfinin harekesi hangisidir?",
+        "options": [
+          "Fetha (يَ)",
+          "Damme (يُ)",
+          "Kesra (يِ)",
+          "Hareketsiz"
+        ],
+        "answerIndex": 0,
+        "explanation": "يَد fethalı يَ ile okunur."
+      }
+    },
+    {
+      "title": "Harf Birleştirme 1: وَطَني",
+      "funIntro": "و + ط + ن + ي birleşince ne olur?",
+      "hint": "و sonraya birleşmez!",
+      "solutionSteps": "<ol><li>و ayrı kalır; طـ + ـنـ + ـي birleşir → وَطَني (Vatanım).</li></ol>",
+      "explanation": "وَطَني = Vatanım.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "'و + ط + ن + ي' harflerinin doğru birleşimi hangisidir?",
+        "options": [
+          "وطني",
+          "وَطَني",
+          "وَعَني",
+          "وَظَني"
+        ],
+        "answerIndex": 1,
+        "explanation": "و sonraya birleşmez: وَطَني."
+      }
+    },
+    {
+      "title": "Harf Birleştirme 2: نَهْر",
+      "funIntro": "ن + هـ + ر birleşince ne olur?",
+      "hint": "نـ + ـهـ + ـر!",
+      "solutionSteps": "<ol><li>ن + هـ + ر = نَهْر (nehir).</li></ol>",
+      "explanation": "ر önceki هـ harfine birleşir.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "'ن + هـ + ر' harfleri birleştiğinde hangi kelime oluşur?",
+        "options": [
+          "بَهْر",
+          "نَزْر",
+          "نَهْر",
+          "هَنْر"
+        ],
+        "answerIndex": 2,
+        "explanation": "ن + هـ + ر = نَهْر."
+      }
+    },
+    {
+      "title": "Harf Birleştirme 3: هِلال",
+      "funIntro": "هـ + ل + ا + ل birleşince ne olur?",
+      "hint": "ا sonraya birleşmez!",
+      "solutionSteps": "<ol><li>هِـ + ـلا birleşir, son ل ayrı kalır → هِلال (hilal).</li></ol>",
+      "explanation": "هِلال = hilal.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "'هـ + ل + ا + ل' harflerinin doğru birleşimi hangisidir?",
+        "options": [
+          "هِلَل",
+          "لِهال",
+          "هِالال",
+          "هِلال"
+        ],
+        "answerIndex": 3,
+        "explanation": "هـ + ل + ا + ل = هِلال."
+      }
+    },
+    {
+      "title": "Harf Birleştirme 4: يَوم",
+      "funIntro": "ي + و + م birleşince ne olur?",
+      "hint": "و sonraya birleşmez!",
+      "solutionSteps": "<ol><li>يـ + ـو birleşir, م ayrı kalır → يَوْم (gün).</li></ol>",
+      "explanation": "يَوْم = gün.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "'ي + و + م' harflerinin doğru birleşimi hangisidir?",
+        "options": [
+          "يَوْم",
+          "تَوْم",
+          "بَوْم",
+          "مَوْي"
+        ],
+        "answerIndex": 0,
+        "explanation": "ي + و + م = يَوْم (gün)."
+      }
+    },
+    {
+      "title": "Vatan Kavramları",
+      "funIntro": "وَطَني، عَلَمي، خَريطَةُ تُرْكِيا!",
+      "hint": "Vatanım, bayrağım, Türkiye haritası!",
+      "solutionSteps": "<ol><li>وَطَني=vatanım, عَلَمي=bayrağım, خَريطَةُ تُرْكِيا=Türkiye haritası, عاصِمَة=başkent.</li></ol>",
+      "explanation": "Temel vatan kelimelerini eşleştir.",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Vatan kavramlarını Türkçeleriyle eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "وَطَني",
+            "right": "Vatanım"
+          },
+          {
+            "id": "2",
+            "left": "عَلَمي",
+            "right": "Bayrağım"
+          },
+          {
+            "id": "3",
+            "left": "خَريطَةُ تُرْكِيا",
+            "right": "Türkiye haritası"
+          },
+          {
+            "id": "4",
+            "left": "عاصِمَة",
+            "right": "Başkent"
+          }
+        ],
+        "explanation": "Vatan kavramlarını eksiksiz eşleştirdin!"
+      },
+      "tts": {
+        "text": "وَطَني، عَلَمي، خَريطَةُ تُرْكِيا، عاصِمَة.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      }
+    },
+    {
+      "title": "Türkiye'nin Başkenti",
+      "funIntro": "أَنْقَرَةُ عاصِمَةُ تُرْكِيا!",
+      "hint": "Ankara Türkiye'nin başkentidir!",
+      "solutionSteps": "<ol><li>عاصِمَة = başkent; أَنْقَرَة = Ankara.</li></ol>",
+      "explanation": "Bu cümleyi gururla söyle!",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "'___ عاصِمَةُ تُرْكِيا.' (Ankara Türkiye'nin başkentidir.) cümlesindeki boşluğa ne gelir?",
+        "wordBank": [
+          "أَنْقَرَةُ",
+          "إِسْطَنْبول",
+          "إِزْمير",
+          "بُورْصَة"
+        ],
+        "answer": "أَنْقَرَةُ",
+        "explanation": "أَنْقَرَةُ عاصِمَةُ تُرْكِيا."
+      },
+      "tts": {
+        "text": "أَنْقَرَةُ عاصِمَةُ تُرْكِيا.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      }
+    },
+    {
+      "title": "Güzel Şehir İstanbul",
+      "funIntro": "إِسْطَنْبولُ مَدينَةٌ جَميلَة!",
+      "hint": "مَدينَة = şehir, جَميلَة = güzel!",
+      "solutionSteps": "<ol><li>إِسْطَنْبولُ مَدينَةٌ جَميلَة = İstanbul güzel bir şehirdir.</li></ol>",
+      "explanation": "مَدينَة dişil olduğu için جَميلَة sıfatı da ة alır.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "'إِسْطَنْبولُ مَدينَةٌ جَميلَة' cümlesinin Türkçe anlamı nedir?",
+        "options": [
+          "İstanbul'da deniz yoktur.",
+          "İstanbul güzel bir şehirdir.",
+          "İstanbul küçük bir köydür.",
+          "İstanbul Türkiye'nin başkentidir."
+        ],
+        "answerIndex": 1,
+        "explanation": "مَدينَةٌ جَميلَة = güzel bir şehir."
+      }
+    },
+    {
+      "title": "Türkiye'nin 4 Denizi",
+      "funIntro": "Haritamızı incele!",
+      "hint": "Karadeniz, Marmara, Ege, Akdeniz!",
+      "solutionSteps": "<ol><li>البَحْرُ الأَسْوَد (Karadeniz), بَحْرُ مَرْمَرَة (Marmara), بَحْرُ إِيجَة (Ege), البَحْرُ الأَبْيَضُ المُتَوَسِّط (Akdeniz).</li></ol>",
+      "explanation": "4 denizi Arapça adlarıyla tanı!",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Türkiye'yi çevreleyen 4 denizi eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "البَحْرُ الأَسْوَد",
+            "right": "Karadeniz"
+          },
+          {
+            "id": "2",
+            "left": "بَحْرُ مَرْمَرَة",
+            "right": "Marmara Denizi"
+          },
+          {
+            "id": "3",
+            "left": "بَحْرُ إِيجَة",
+            "right": "Ege Denizi"
+          },
+          {
+            "id": "4",
+            "left": "البَحْرُ الأَبْيَضُ المُتَوَسِّط",
+            "right": "Akdeniz"
+          }
+        ],
+        "explanation": "4 denizimizi kusursuz eşleştirdin!"
+      },
+      "svgHtml": "<svg viewBox=\"0 0 640 195\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:12px;background:#eff6ff;\">\n  <text x=\"320\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#1e3a8a\">بِحارُ تُرْكِيا الأَرْبَعَة — Türkiye'nin Dört Denizi</text>\n  <rect x=\"190\" y=\"68\" width=\"260\" height=\"66\" rx=\"14\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n  <text x=\"320\" y=\"96\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#991b1b\">تُرْكِيا — أنقرة (العاصمة)</text>\n  <text x=\"320\" y=\"118\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#7f1d1d\">Başkent Ankara • Güzel Şehir İstanbul</text>\n\n  <rect x=\"200\" y=\"34\" width=\"240\" height=\"26\" rx=\"8\" fill=\"#0284c7\"/>\n  <text x=\"320\" y=\"51\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#fff\">البَحْرُ الأَسْوَد (Karadeniz — Kuzey)</text>\n\n  <rect x=\"200\" y=\"146\" width=\"240\" height=\"28\" rx=\"8\" fill=\"#0369a1\"/>\n  <text x=\"320\" y=\"164\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#fff\">البَحْرُ الأَبْيَضُ المُتَوَسِّط (Akdeniz — Güney)</text>\n\n  <rect x=\"16\" y=\"70\" width=\"164\" height=\"30\" rx=\"8\" fill=\"#0ea5e9\"/>\n  <text x=\"98\" y=\"89\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#fff\">بَحْرُ مَرْمَرَة (Marmara)</text>\n\n  <rect x=\"16\" y=\"108\" width=\"164\" height=\"30\" rx=\"8\" fill=\"#0284c7\"/>\n  <text x=\"98\" y=\"127\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#fff\">بَحْرُ إِيجَة (Ege Denizi)</text>\n\n  <rect x=\"462\" y=\"82\" width=\"162\" height=\"44\" rx=\"8\" fill=\"#dcfce7\" stroke=\"#16a34a\"/>\n  <text x=\"543\" y=\"101\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#166534\">أُحِبُّ وَطَنِي</text>\n  <text x=\"543\" y=\"118\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#14532d\">Vatanımı Seviyorum</text>\n</svg>",
+      "tts": {
+        "text": "البَحْرُ الأَسْوَد، بَحْرُ مَرْمَرَة، بَحْرُ إِيجَة، البَحْرُ الأَبْيَضُ المُتَوَسِّط.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      }
+    },
+    {
+      "title": "Kuzey ve Güney Denizleri",
+      "funIntro": "Kuzeyde Karadeniz, güneyde Akdeniz!",
+      "hint": "أَسْوَد = siyah/kara, أَبْيَض = beyaz/ak!",
+      "solutionSteps": "<ol><li>البَحْرُ الأَسْوَد (Karadeniz) kuzeyde, البَحْرُ الأَبْيَضُ المُتَوَسِّط (Akdeniz) güneydedir.</li></ol>",
+      "explanation": "Renk isimleri deniz adlarında gizli!",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Türkiye'nin güneyinde yer alan 'البَحْرُ الأَبْيَضُ المُتَوَسِّط' hangi denizimizdir?",
+        "options": [
+          "Ege Denizi",
+          "Marmara Denizi",
+          "Akdeniz",
+          "Karadeniz"
+        ],
+        "answerIndex": 2,
+        "explanation": "البَحْرُ الأَبْيَضُ المُتَوَسِّط = Akdeniz."
+      }
+    },
+    {
+      "title": "23 Nisan: Çocuk Bayramı",
+      "funIntro": "٢٣ نَيْسان عِيدُ الطِّفْلِ وَالسِّيادَةِ الوَطَنِيَّة!",
+      "hint": "Ulusal Egemenlik ve Çocuk Bayramı!",
+      "solutionSteps": "<ol><li>٢٣ نَيْسان = 23 Nisan; عِيدُ الطِّفْل = Çocuk Bayramı.</li></ol>",
+      "explanation": "طِفْل (çocuk) kelimesini 5. üniteden hatırlıyorsun!",
+      "activity": {
+        "type": "mcq",
+        "prompt": "'٢٣ نَيْسان عِيدُ الطِّفْلِ وَالسِّيادَةِ الوَطَنِيَّة' hangi bayramımızdır?",
+        "options": [
+          "29 Ekim Cumhuriyet Bayramı",
+          "19 Mayıs Gençlik ve Spor Bayramı",
+          "30 Ağustos Zafer Bayramı",
+          "23 Nisan Ulusal Egemenlik ve Çocuk Bayramı"
+        ],
+        "answerIndex": 3,
+        "explanation": "٢٣ نَيْسان = 23 Nisan Ulusal Egemenlik ve Çocuk Bayramı."
+      },
+      "tts": {
+        "text": "ثَلاثَةٌ وَعِشْرونَ نَيْسان عِيدُ الطِّفْلِ وَالسِّيادَةِ الوَطَنِيَّة.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      }
+    },
+    {
+      "title": "19 Mayıs: Gençlik ve Spor Bayramı",
+      "funIntro": "١٩ أَيّار ذِكْرى أَتاتُورْك وَعِيدُ الشَّبابِ وَالرِّياضَة!",
+      "hint": "Atatürk'ü Anma, Gençlik ve Spor Bayramı!",
+      "solutionSteps": "<ol><li>١٩ أَيّار = 19 Mayıs; الشَّباب = gençlik, الرِّياضَة = spor.</li></ol>",
+      "explanation": "الرِّياضَة kelimesini 3. üniteden (hobiler) tanıyorsun!",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "19 Mayıs bayramında 'gençlik ve spor' anlamına gelen 'عِيدُ الشَّبابِ وَ___' ifadesini tamamla.",
+        "wordBank": [
+          "الرِّياضَة",
+          "النَّصْر",
+          "الطِّفْل",
+          "الفِطْر"
+        ],
+        "answer": "الرِّياضَة",
+        "explanation": "عِيدُ الشَّبابِ وَالرِّياضَة = Gençlik ve Spor Bayramı."
+      }
+    },
+    {
+      "title": "30 Ağustos: Zafer Bayramı",
+      "funIntro": "٣٠ آب عِيدُ النَّصْر!",
+      "hint": "النَّصْر = Zafer!",
+      "solutionSteps": "<ol><li>٣٠ آب = 30 Ağustos; عِيدُ النَّصْر = Zafer Bayramı.</li></ol>",
+      "explanation": "Kısa ve akılda kalıcı: عِيدُ النَّصْر.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "'٣٠ آب عِيدُ النَّصْر' hangi millî bayramımızdır?",
+        "options": [
+          "30 Ağustos Zafer Bayramı",
+          "29 Ekim Cumhuriyet Bayramı",
+          "23 Nisan Çocuk Bayramı",
+          "19 Mayıs Gençlik Bayramı"
+        ],
+        "answerIndex": 0,
+        "explanation": "عِيدُ النَّصْر = Zafer Bayramı."
+      }
+    },
+    {
+      "title": "29 Ekim: Cumhuriyet Bayramı",
+      "funIntro": "٢٩ أُكْتوبَر عِيدُ الجُمْهورِيَّة!",
+      "hint": "الجُمْهورِيَّة = Cumhuriyet!",
+      "solutionSteps": "<ol><li>٢٩ أُكْتوبَر = 29 Ekim; عِيدُ الجُمْهورِيَّة = Cumhuriyet Bayramı.</li></ol>",
+      "explanation": "Türkçeyle neredeyse aynı telaffuz: الجُمْهورِيَّة!",
+      "activity": {
+        "type": "mcq",
+        "prompt": "'٢٩ أُكْتوبَر عِيدُ الجُمْهورِيَّة' hangi bayramımızdır?",
+        "options": [
+          "Ramazan Bayramı",
+          "29 Ekim Cumhuriyet Bayramı",
+          "30 Ağustos Zafer Bayramı",
+          "19 Mayıs Gençlik Bayramı"
+        ],
+        "answerIndex": 1,
+        "explanation": "عِيدُ الجُمْهورِيَّة = Cumhuriyet Bayramı."
+      },
+      "tts": {
+        "text": "تِسْعَةٌ وَعِشْرونَ أُكْتوبَر عِيدُ الجُمْهورِيَّة.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      }
+    },
+    {
+      "title": "4 Millî Bayram Eşleştirmesi",
+      "funIntro": "Tarihlerle bayramları birleştir!",
+      "hint": "23 Nisan, 19 Mayıs, 30 Ağustos, 29 Ekim!",
+      "solutionSteps": "<ol><li>٢٣ نَيْسان، ١٩ أَيّار، ٣٠ آب، ٢٩ أُكْتوبَر.</li></ol>",
+      "explanation": "Dört millî bayramımızı Arapça biliyorsun!",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Millî bayramları Arapça adlarıyla eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "23 Nisan",
+            "right": "عِيدُ الطِّفْلِ وَالسِّيادَةِ الوَطَنِيَّة"
+          },
+          {
+            "id": "2",
+            "left": "19 Mayıs",
+            "right": "ذِكْرى أَتاتُورْك وَعِيدُ الشَّبابِ وَالرِّياضَة"
+          },
+          {
+            "id": "3",
+            "left": "30 Ağustos",
+            "right": "عِيدُ النَّصْر"
+          },
+          {
+            "id": "4",
+            "left": "29 Ekim",
+            "right": "عِيدُ الجُمْهورِيَّة"
+          }
+        ],
+        "explanation": "4 millî bayram eşleştirmesi kusursuz!"
+      }
+    },
+    {
+      "title": "Dinî Bayramlarımız",
+      "funIntro": "عِيدُ الفِطْر ve عِيدُ الأَضْحى!",
+      "hint": "Ramazan Bayramı ve Kurban Bayramı!",
+      "solutionSteps": "<ol><li>عِيدُ الفِطْر = Ramazan Bayramı, عِيدُ الأَضْحى = Kurban Bayramı.</li></ol>",
+      "explanation": "İki dinî bayramımız sevgi ve paylaşma günleridir.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "'عِيدُ الأَضْحى' hangi dinî bayramımızdır?",
+        "options": [
+          "Zafer Bayramı",
+          "Ramazan Bayramı",
+          "Kurban Bayramı",
+          "Cumhuriyet Bayramı"
+        ],
+        "answerIndex": 2,
+        "explanation": "عِيدُ الأَضْحى = Kurban Bayramı; عِيدُ الفِطْر = Ramazan Bayramı."
+      },
+      "tts": {
+        "text": "عِيدُ الفِطْر، عِيدُ الأَضْحى.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      }
+    },
+    {
+      "title": "Millî mi, Dinî mi? Bayram Kutusu",
+      "funIntro": "Bayramları doğru gruba ayır!",
+      "hint": "4 millî, 2 dinî bayram!",
+      "solutionSteps": "<ol><li>Millî: عِيدُ الجُمْهورِيَّة، عِيدُ النَّصْر; Dinî: عِيدُ الفِطْر، عِيدُ الأَضْحى.</li></ol>",
+      "explanation": "Bayram türlerini kolayca ayırdın.",
+      "activity": {
+        "type": "sortBuckets",
+        "prompt": "Bayramları Millî ve Dinî Bayram olarak grupla.",
+        "buckets": [
+          {
+            "id": "milli",
+            "label": "Millî Bayram"
+          },
+          {
+            "id": "dini",
+            "label": "Dinî Bayram"
+          }
+        ],
+        "items": [
+          {
+            "id": "1",
+            "label": "عِيدُ الجُمْهورِيَّة",
+            "bucketId": "milli",
+            "bucket": "milli"
+          },
+          {
+            "id": "2",
+            "label": "عِيدُ الفِطْر",
+            "bucketId": "dini",
+            "bucket": "dini"
+          },
+          {
+            "id": "3",
+            "label": "عِيدُ النَّصْر",
+            "bucketId": "milli",
+            "bucket": "milli"
+          },
+          {
+            "id": "4",
+            "label": "عِيدُ الأَضْحى",
+            "bucketId": "dini",
+            "bucket": "dini"
+          }
+        ],
+        "explanation": "Millî ve dinî bayramları doğru grupladın!"
+      }
+    },
+    {
+      "title": "Değerler: الصَّداقَةُ كَنْز",
+      "funIntro": "Arkadaşlık bir hazinedir!",
+      "hint": "صَداقَة = arkadaşlık, كَنْز = hazine!",
+      "solutionSteps": "<ol><li>الصَّداقَةُ كَنْز = Arkadaşlık bir hazinedir.</li></ol>",
+      "explanation": "Güzel dostluklar hayatı zenginleştirir.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "'الصَّداقَةُ كَنْز' özdeyişinin Türkçe anlamı nedir?",
+        "options": [
+          "Vatan sevgisi imandandır.",
+          "Zaman en değerli servettir.",
+          "Müminler kardeştir.",
+          "Arkadaşlık bir hazinedir."
+        ],
+        "answerIndex": 3,
+        "explanation": "الصَّداقَةُ كَنْز = Arkadaşlık bir hazinedir."
+      },
+      "tts": {
+        "text": "الصَّداقَةُ كَنْز.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      }
+    },
+    {
+      "title": "Değerler: حُبُّ الوَطَنِ مِنَ الإِيمان",
+      "funIntro": "Vatan sevgisi imandandır!",
+      "hint": "حُبّ = sevgi, وَطَن = vatan!",
+      "solutionSteps": "<ol><li>حُبُّ الوَطَنِ مِنَ الإِيمان = Vatan sevgisi imandandır.</li></ol>",
+      "explanation": "Vatanımızı sevmek ve korumak hepimizin görevidir.",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "'حُبُّ ___ مِنَ الإِيمان.' (Vatan sevgisi imandandır.) sözündeki boşluğa ne gelir?",
+        "wordBank": [
+          "الوَطَنِ",
+          "القِطار",
+          "الثَّلْج",
+          "الكُرَة"
+        ],
+        "answer": "الوَطَنِ",
+        "explanation": "حُبُّ الوَطَنِ مِنَ الإِيمان."
+      },
+      "tts": {
+        "text": "حُبُّ الوَطَنِ مِنَ الإِيمان.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      }
+    },
+    {
+      "title": "Değerler: إِنَّما المُؤْمِنونَ إِخْوَة",
+      "funIntro": "Müminler ancak kardeştir!",
+      "hint": "إِخْوَة = kardeşler!",
+      "solutionSteps": "<ol><li>إِنَّما المُؤْمِنونَ إِخْوَة = Müminler ancak kardeştir.</li></ol>",
+      "explanation": "1. ünitedeki 'المُؤْمِنُ أَخو المُؤْمِن' ile aynı kardeşlik bilinci!",
+      "activity": {
+        "type": "tf",
+        "prompt": "'إِنَّما المُؤْمِنونَ إِخْوَة' ifadesi 'Müminler ancak kardeştir' anlamına gelir.",
+        "answer": true,
+        "explanation": "Doğru!"
+      }
+    },
+    {
+      "title": "28 Harf Büyük Tekrarı: Sayı Kontrolü",
+      "funIntro": "Arap alfabesinde kaç harf vardır?",
+      "hint": "1'den 8. üniteye kadar hepsini öğrendin!",
+      "solutionSteps": "<ol><li>U1(4)+U2(3)+U3(4)+U4(4)+U5(4)+U6(3)+U7(3)+U8(3) = 28 harf!</li></ol>",
+      "explanation": "4. sınıf Arapçada 28 harfin tamamını bitirdin!",
+      "activity": {
+        "type": "numeric",
+        "prompt": "Arap alfabesinde toplam kaç harf vardır?",
+        "answer": 28,
+        "unit": "harf",
+        "explanation": "Arap alfabesi 28 harften oluşur."
+      }
+    },
+    {
+      "title": "28 Harf Büyük Tekrarı: Birleşmeyenler",
+      "funIntro": "Sonraya birleşmeyen kaç harf vardı?",
+      "hint": "أ، د، ذ، ر، ز، و!",
+      "solutionSteps": "<ol><li>أ، د، ذ، ر، ز، و olmak üzere tam 6 harf sonraya birleşmez.</li></ol>",
+      "explanation": "Bu 6 harfi bilen herkes Arapça kelimeleri doğru birleştirir.",
+      "activity": {
+        "type": "numeric",
+        "prompt": "Arapçada kendisinden sonraki harfe birleşmeyen toplam kaç harf vardır?",
+        "answer": 6,
+        "unit": "harf",
+        "explanation": "أ، د، ذ، ر، ز، و (6 harf)."
+      }
+    },
+    {
+      "title": "Eksik Harfi Tamamla (8. Ünite)",
+      "funIntro": "___طَني (vatanım) hangi harfle başlar?",
+      "hint": "و (Vav) harfi!",
+      "solutionSteps": "<ol><li>وَطَني = vatanım.</li></ol>",
+      "explanation": "و sonraya birleşmediği için ط ayrı başlar.",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "'___طَني' (vatanım) kelimesinin başındaki eksik harf hangisidir?",
+        "wordBank": [
+          "وَ",
+          "هَ",
+          "يَ",
+          "لَ"
+        ],
+        "answer": "وَ",
+        "explanation": "وَطَني = vatanım."
+      }
+    },
+    {
+      "title": "Bayramlar Toplam Problemi",
+      "funIntro": "Ünitede kaç bayram öğrendik?",
+      "hint": "4 millî + 2 dinî bayram!",
+      "solutionSteps": "<ol><li>4 millî bayram + 2 dinî bayram = 6 bayram.</li><li>6 sayısının Arapçası سِتَّة'dir.</li></ol>",
+      "explanation": "Hem sayıları hem bayramları pekiştirdik!",
+      "activity": {
+        "type": "problem3line",
+        "title": "Bayramlarımız Problemi (3 Adımlı)",
+        "prompt": "8. ünitede 4 millî bayram (23 Nisan, 19 Mayıs, 30 Ağustos, 29 Ekim) ve 2 dinî bayram (Ramazan ve Kurban) öğrendik. Toplam kaç bayram öğrendik?",
+        "line1": [
+          {
+            "t": "text",
+            "v": "Toplam Bayram = Millî Bayramlar"
+          },
+          {
+            "t": "slot",
+            "id": "arp8_s1",
+            "options": [
+              "+",
+              "−"
+            ],
+            "answer": "+"
+          },
+          {
+            "t": "text",
+            "v": "Dinî Bayramlar"
+          }
+        ],
+        "line2": [
+          {
+            "t": "text",
+            "v": "Toplam ="
+          },
+          {
+            "t": "input",
+            "id": "arp8_i1",
+            "answer": 4
+          },
+          {
+            "t": "text",
+            "v": "+"
+          },
+          {
+            "t": "input",
+            "id": "arp8_i2",
+            "answer": 2
+          }
+        ],
+        "line3": {
+          "label": "Sonuç =",
+          "answer": 6,
+          "unit": "bayram (سِتَّة)",
+          "unitOptions": [
+            "bayram (أَرْبَعَة)",
+            "bayram (خَمْسَة)",
+            "bayram (سِتَّة)",
+            "bayram (ثَمانِيَة)"
+          ]
+        },
+        "hint": "4 millî bayram + 2 dinî bayram = 6 (سِتَّة) bayram!",
+        "solutionSteps": "<ol><li>4 + 2 = 6 bayram.</li><li>6 sayısının Arapçası <strong>سِتَّة</strong>'dir.</li></ol>",
+        "explanation": "Harika! Toplam 6 (سِتَّة) bayram öğrendik."
+      }
+    },
+    {
+      "title": "Yanlış İfadeyi Bul! (8. Ünite)",
+      "funIntro": "Dört bilgiden biri hatalı!",
+      "hint": "Başkent ve denizleri kontrol et!",
+      "solutionSteps": "<ol><li>Türkiye'nin başkenti Ankara'dır (أَنْقَرَةُ عاصِمَةُ تُرْكِيا).</li></ol>",
+      "explanation": "Coğrafya ve Arapça bilgini birleştirdin.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+        "options": [
+          "إِسْطَنْبولُ عاصِمَةُ تُرْكِيا (İstanbul Türkiye'nin başkentidir).",
+          "أَنْقَرَةُ عاصِمَةُ تُرْكِيا (Ankara Türkiye'nin başkentidir).",
+          "البَحْرُ الأَسْوَد Karadeniz demektir.",
+          "عِيدُ الجُمْهورِيَّة 29 Ekim'de kutlanır."
+        ],
+        "answerIndex": 0,
+        "explanation": "Yanlış! Türkiye'nin başkenti İstanbul değil, Ankara'dır (أَنْقَرَة)."
+      }
+    },
+    {
+      "title": "4. Sınıf Arapça Mezuniyet Kontrolü!",
+      "funIntro": "8 ünite, 28 harf tamamlandı!",
+      "hint": "Kendinle gurur duy!",
+      "solutionSteps": "<ol><li>Artık 28 Arapça harfi, harekeleri, harf birleştirmeyi ve 8 ünitenin tüm günlük diyaloglarını biliyorsun!</li></ol>",
+      "explanation": "Harika bir yıl tamamladın! Başarılarının devamını dileriz.",
+      "activity": {
+        "type": "tf",
+        "prompt": "Arap alfabesindeki 28 harfin tamamını, 3 temel harekeyi ve 8 ünitenin kelimelerini öğrendim; sınavlara hazırım!",
+        "answer": true,
+        "explanation": "Tebrikler! 4. Sınıf Arapça yolculuğunu başarıyla tamamladın!"
+      }
+    }
+  ]
+}

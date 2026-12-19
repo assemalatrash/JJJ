@@ -1,0 +1,751 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Matematik",
+    "subjectId": "MAT",
+    "unit": 2,
+    "lang": "tr",
+    "coverImage": "assets/img/g4_mat_u2_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-MAT-U2-PRACTICE",
+    "title": "2. Ünite: Toplama ve Çıkarma Tahmini, Zihinden İşlem ve Problemler — Kapsamlı Alıştırmalar ve Etkinlikler",
+    "subtitle": "Toplam ve Fark Tahmini • 100'ün Katlarıyla Zihinden Toplama • Çok Adımlı Problemler"
+  },
+  "slides": [
+    {
+      "title": "Görsel Isınma: Pazar Sepeti Tahmini",
+      "funIntro": "Pazar tezgâhından elma ve portakal aldık! Gerçek hesaba geçmeden yüzlüğe yuvarlayıp tahmin edelim.",
+      "image": "assets/img/g4_mat_u2_cover.webp",
+      "hint": "682 → 700, 419 → 400.",
+      "solutionSteps": "<ol><li>682 en yakın yüzlüğe 700 yuvarlanır.</li><li>419 en yakın yüzlüğe 400 yuvarlanır.</li><li>Tahminî toplam: 700 + 400 = <strong>1 100</strong>.</li></ol>",
+      "explanation": "Tahminî toplam 1 100, gerçek toplam 1 101 (sadece 1 fark!).",
+      "activity": {
+        "type": "numeric",
+        "title": "Yüzlüğe Yuvarlayarak Tahmin",
+        "prompt": "682 + 419 işleminin en yakın yüzlüğe yuvarlanarak bulunan tahminî toplamı kaçtır?",
+        "answer": 1100,
+        "unit": "",
+        "explanation": "700 + 400 = 1 100."
+      }
+    },
+    {
+      "title": "Tablo Egzersizi: Tahmin ve Gerçek Farkı",
+      "funIntro": "İki sonucu karşılaştırıp tahmin dedektifliğini göster!",
+      "hint": "Önce 3 460 + 1 320 tahminini bul, sonra 3 458 + 1 324 gerçek toplamından çıkar.",
+      "solutionSteps": "<ol><li>En yakın onluğa yuvarla: 3 460 + 1 320 = 4 780.</li><li>Gerçek toplam: 3 458 + 1 324 = 4 782.</li><li>Fark: 4 782 − 4 780 = <strong>2</strong>.</li></ol>",
+      "explanation": "Tahminî sonuç gerçek sonuçtan sadece 2 küçüktür.",
+      "activity": {
+        "type": "numeric",
+        "title": "İsabet Farkı",
+        "prompt": "3 458 + 1 324 işleminde en yakın onluğa yuvarlanarak yapılan tahmin ile gerçek sonuç arasındaki fark kaçtır?",
+        "answer": 2,
+        "unit": "",
+        "explanation": "4 782 − 4 780 = 2."
+      }
+    },
+    {
+      "title": "Zihinden Toplama Yarışı",
+      "funIntro": "Süre başladı! 100'ün katlarını zihinden ekleyerek hız rekoru kır.",
+      "hint": "5 640 + 800 yaparken 600 + 800 = 1 400 olduğunu hatırla.",
+      "solutionSteps": "<ol><li>5 000 + (600 + 800) + 40</li><li>5 000 + 1 400 + 40 = <strong>6 440</strong>.</li></ol>",
+      "explanation": "5 640 + 800 = 6 440.",
+      "activity": {
+        "type": "numeric",
+        "title": "Hızlı Zihinden Toplama",
+        "prompt": "5 640 + 800 işleminin zihinden sonucu kaçtır?",
+        "answer": 6440,
+        "unit": "",
+        "explanation": "5 640 + 800 = 6 440."
+      }
+    },
+    {
+      "title": "Çıkarma Tahmini Masa Oyunu",
+      "funIntro": "Piyonunu doğru tahmin karesine taşı!",
+      "svgHtml": "<svg viewBox=\"0 0 600 120\" width=\"100%\" style=\"max-width:600px;background:#f8fafc;border-radius:12px;border:1px solid #e2e8f0;\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"300\" y=\"26\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#0f172a\">Tahminî Farkı Bul</text><line x1=\"40\" y1=\"68\" x2=\"560\" y2=\"68\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"565,68 553,62 553,74\" fill=\"#334155\"/><polygon points=\"35,68 47,62 47,74\" fill=\"#334155\"/><line x1=\"60.0\" y1=\"58\" x2=\"60.0\" y2=\"78\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"60.0\" cy=\"68\" r=\"5\" fill=\"#2563eb\"/><text x=\"60.0\" y=\"100\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#0f172a\">4 500</text><line x1=\"180.0\" y1=\"58\" x2=\"180.0\" y2=\"78\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"180.0\" cy=\"68\" r=\"5\" fill=\"#2563eb\"/><text x=\"180.0\" y=\"100\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#0f172a\">4 600</text><line x1=\"300.0\" y1=\"58\" x2=\"300.0\" y2=\"78\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"300.0\" cy=\"68\" r=\"7\" fill=\"#ef4444\"/><text x=\"300.0\" y=\"100\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#b91c1c\">4 700</text><line x1=\"420.0\" y1=\"58\" x2=\"420.0\" y2=\"78\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"420.0\" cy=\"68\" r=\"5\" fill=\"#2563eb\"/><text x=\"420.0\" y=\"100\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#0f172a\">4 800</text><line x1=\"540.0\" y1=\"58\" x2=\"540.0\" y2=\"78\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"540.0\" cy=\"68\" r=\"5\" fill=\"#2563eb\"/><text x=\"540.0\" y=\"100\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#0f172a\">4 900</text></svg>",
+      "hint": "8 290 → 8 300, 3 612 → 3 600.",
+      "solutionSteps": "<ol><li>8 290 en yakın yüzlüğe 8 300 olur.</li><li>3 612 en yakın yüzlüğe 3 600 olur.</li><li>8 300 − 3 600 = <strong>4 700</strong>.</li></ol>",
+      "explanation": "Tahminî fark 4 700'dür.",
+      "activity": {
+        "type": "numeric",
+        "title": "Yüzlüğe Yuvarlayarak Çıkarma",
+        "prompt": "8 290 − 3 612 işleminin en yakın yüzlüğe yuvarlanarak bulunan tahminî farkı kaçtır?",
+        "answer": 4700,
+        "unit": "",
+        "explanation": "8 300 − 3 600 = 4 700."
+      }
+    },
+    {
+      "title": "Sayı Bulmacası: Eksik Toplanan",
+      "funIntro": "Kutunun içine saklanan gizemli sayıyı bulalım!",
+      "hint": "Toplamdan (6 200) verilen toplananı (2 850) çıkar.",
+      "solutionSteps": "<ol><li>□ + 2 850 = 6 200</li><li>□ = 6 200 − 2 850 = <strong>3 350</strong>.</li></ol>",
+      "explanation": "3 350 + 2 850 = 6 200.",
+      "activity": {
+        "type": "numeric",
+        "title": "Gizli Sayı",
+        "prompt": "□ + 2 850 = 6 200 eşitliğinde □ yerine hangi sayı gelmelidir?",
+        "answer": 3350,
+        "unit": "",
+        "explanation": "6 200 − 2 850 = 3 350."
+      }
+    },
+    {
+      "title": "Sınıflandırma: Tahmin Büyük mü, Küçük mü?",
+      "funIntro": "Her işlemin en yakın yüzlüğe tahminî sonucunun gerçek sonuçtan büyük mü küçük mü olduğunu ayır!",
+      "hint": "İki toplanan da yukarı yuvarlanırsa tahmin büyük, ikisi de aşağı yuvarlanırsa tahmin küçük olur.",
+      "solutionSteps": "<ol><li>1 480 + 2 390 → 1 500 + 2 400 (Tahmin büyük)</li><li>3 210 + 1 420 → 3 200 + 1 400 (Tahmin küçük)</li></ol>",
+      "explanation": "Yuvarlama yönü tahminin gerçek sonuca göre konumunu belirler.",
+      "activity": {
+        "type": "sortBuckets",
+        "title": "Tahmin Yönü Sınıflandırması",
+        "prompt": "İşlemleri en yakın yüzlüğe yuvarlama tahminine göre doğru kutuya koy.",
+        "buckets": [
+          {
+            "id": "big",
+            "label": "Tahmin Gerçekten BÜYÜK"
+          },
+          {
+            "id": "small",
+            "label": "Tahmin Gerçekten KÜÇÜK"
+          }
+        ],
+        "items": [
+          {
+            "id": "t1",
+            "label": "1 480 + 2 390",
+            "bucketId": "big",
+            "bucket": "big"
+          },
+          {
+            "id": "t2",
+            "label": "3 210 + 1 420",
+            "bucketId": "small",
+            "bucket": "small"
+          },
+          {
+            "id": "t3",
+            "label": "2 570 + 1 680",
+            "bucketId": "big",
+            "bucket": "big"
+          },
+          {
+            "id": "t4",
+            "label": "4 125 + 2 315",
+            "bucketId": "small",
+            "bucket": "small"
+          }
+        ],
+        "explanation": "Yukarı yuvarlanan çiftlerde tahmin büyük, aşağı yuvarlanan çiftlerde tahmin küçük olur."
+      }
+    },
+    {
+      "title": "3 Adımlı Alıştırma: Spor Mağazası Alışverişi",
+      "funIntro": "Bisiklet ve kask alan Deniz'in kalan parasını adım adım bulalım!",
+      "hint": "Önce harcanan toplamı bul, sonra 4 500 TL'den çıkar.",
+      "solutionSteps": "<ol><li>Harcanan: 2 850 + 480 = 3 330 TL.</li><li>Kalan: 4 500 − 3 330 = <strong>1 170 TL</strong>.</li></ol>",
+      "explanation": "Deniz'in geriye 1 170 TL'si kalır.",
+      "activity": {
+        "type": "problem3line",
+        "title": "Kalan Bütçe Hesabı",
+        "prompt": "4 500 TL bütçesi olan Deniz, 2 850 TL'ye bisiklet ve 480 TL'ye kask aldı. Geriye kaç TL'si kaldı?",
+        "line1": [
+          {
+            "t": "text",
+            "v": "Kalan = Bütçe"
+          },
+          {
+            "t": "slot",
+            "id": "u2p_s1",
+            "options": [
+              "+",
+              "−",
+              "·"
+            ],
+            "answer": "−"
+          },
+          {
+            "t": "text",
+            "v": "Toplam Harcama"
+          }
+        ],
+        "line2": [
+          {
+            "t": "text",
+            "v": "Kalan ="
+          },
+          {
+            "t": "input",
+            "id": "u2p_i1",
+            "answer": 4500
+          },
+          {
+            "t": "text",
+            "v": "−"
+          },
+          {
+            "t": "input",
+            "id": "u2p_i2",
+            "answer": 3330
+          }
+        ],
+        "line3": {
+          "label": "Kalan =",
+          "answer": 1170,
+          "tolerance": 0.01,
+          "unit": "(TL)",
+          "unitOptions": [
+            "(TL)",
+            "(adet)",
+            "(kg)",
+            "(metre)"
+          ]
+        },
+        "explanation": "2 850 + 480 = 3 330 TL harcandı; 4 500 − 3 330 = 1 170 TL kaldı."
+      }
+    },
+    {
+      "title": "El İşi / Günlük Hayat: Alışveriş Fişi Tasarımı",
+      "funIntro": "Kendi market fişini hazırla ve kasiyer gibi para üstünü hesapla!",
+      "hint": "Üç ürünün fiyatını topla, 1 000 TL'den çıkar.",
+      "solutionSteps": "<ol><li>245 + 315 + 190 = 750 TL.</li><li>Para üstü: 1 000 − 750 = <strong>250 TL</strong>.</li></ol>",
+      "explanation": "Toplam 750 TL tuttuğu için 1 000 TL'den 250 TL para üstü alınır.",
+      "activity": {
+        "type": "numeric",
+        "title": "Para Üstü Hesabı",
+        "prompt": "245 TL, 315 TL ve 190 TL'lik üç ürün alıp kasaya 1 000 TL verirsen kaç TL para üstü alırsın?",
+        "answer": 250,
+        "unit": "TL",
+        "explanation": "245 + 315 + 190 = 750; 1 000 − 750 = 250 TL."
+      }
+    },
+    {
+      "title": "Ağaç Dikme Şenliği Problemi",
+      "funIntro": "Parka çam ve meşe fidanları dikiliyor!",
+      "image": "assets/img/g4_mat_u2_scene.webp",
+      "hint": "Meşe sayısı çamdan 340 eksik; önce meşeyi bul, sonra ikisini topla.",
+      "solutionSteps": "<ol><li>Çam: 1 620</li><li>Meşe: 1 620 − 340 = 1 280</li><li>Toplam: 1 620 + 1 280 = <strong>2 900</strong> fidan.</li></ol>",
+      "explanation": "Toplam 2 900 fidan dikilmiştir.",
+      "activity": {
+        "type": "numeric",
+        "title": "Toplam Fidan",
+        "prompt": "Bir parka 1 620 çam fidanı ve çam fidanlarından 340 eksik meşe fidanı dikildi. Toplam kaç fidan dikilmiştir?",
+        "answer": 2900,
+        "unit": "fidan",
+        "explanation": "Meşe = 1 280; Toplam = 1 620 + 1 280 = 2 900."
+      }
+    },
+    {
+      "title": "Ünite Sonu Tekrarı: Yanlış İfadeyi Bul!",
+      "funIntro": "Dört ifadeden biri hatalı hesaplanmış. Dikkatli gözlerle hatayı yakala!",
+      "hint": "Her seçeneğin işlemini zihinden kontrol et.",
+      "solutionSteps": "<ol><li>A: 2 350 + 400 = 2 750 (Doğru)</li><li>B: 4 820 − 1 790 yüzlüğe tahmini: 4 800 − 1 800 = 3 000 (Doğru)</li><li>C: 3 740 + 500 = 4 140 (YANLIŞ! 4 240 olmalı)</li><li>D: Eksilen = Çıkan + Fark (Doğru)</li></ol>",
+      "explanation": "3 740 + 500 = 4 240 eder, 4 140 değil.",
+      "activity": {
+        "type": "mcq",
+        "title": "Yanlış İfadeyi Bul",
+        "prompt": "Aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+        "options": [
+          "2 350 + 400 işleminin zihinden sonucu 2 750'dir.",
+          "4 820 − 1 790 işleminin en yakın yüzlüğe tahmini 3 000'dir.",
+          "3 740 + 500 işleminin zihinden sonucu 4 140'tır.",
+          "Çıkarma işleminde eksilen, çıkan ile farkın toplamına eşittir."
+        ],
+        "answerIndex": 2,
+        "explanation": "3 740 + 500 = 4 240'tır; bu yüzden C yanlıştır."
+      }
+    },
+    {
+      "title": "Performans Görevi ve Öz Değerlendirme",
+      "funIntro": "Ailenin haftalık market listesi için en yakın onluğa tahmin yapıp gerçek toplamla karşılaştır! Kendine 1–5 yıldız ver.",
+      "hint": "Tahmin yaparken sayıları doğru yuvarladığından emin ol.",
+      "solutionSteps": "<ol><li>3 farklı ürün fiyatı seç (ör. 148 TL, 212 TL, 95 TL).</li><li>Onluğa yuvarla: 150 + 210 + 100 = 460 TL.</li><li>Gerçek toplam: 455 TL (Fark sadece 5 TL!).</li></ol>",
+      "explanation": "Tahmin ve çok adımlı problem çözme becerilerini başarıyla tamamladın.",
+      "activity": {
+        "type": "tf",
+        "title": "Kavram Kartı Kontrolü",
+        "prompt": "En yakın onluğa yuvarlayarak yapılan tahminler genellikle en yakın yüzlüğe yapılan tahminlerden gerçek sonuca daha yakındır.",
+        "answer": true,
+        "explanation": "Doğru! Onluğa yuvarlamada en fazla 5 birimlik sapma olurken, yüzlüğe yuvarlamada 50 birime kadar sapma olabilir."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 1: Onluğa Yuvarlayarak Toplam Tahmini",
+      "funIntro": "Önce her sayıyı en yakın onluğa yuvarla.",
+      "hint": "436 → 440, 252 → 250.",
+      "solutionSteps": "<ol><li>440 + 250 = <strong>690</strong></li></ol>",
+      "explanation": "Tahminî toplam 690'dır.",
+      "activity": {
+        "type": "numeric",
+        "title": "Tahminî Toplam",
+        "prompt": "436 + 252 işlemini en yakın onluğa yuvarlayarak tahmin et.",
+        "answer": 690,
+        "unit": "",
+        "explanation": "440 + 250 = 690."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 2: Yüzlüğe Yuvarlayarak Toplam Tahmini",
+      "funIntro": "3 basamaklıları yüzlüğe yuvarlayıp topla.",
+      "hint": "689 → 700, 314 → 300.",
+      "solutionSteps": "<ol><li>700 + 300 = <strong>1 000</strong></li></ol>",
+      "explanation": "Tahminî toplam 1 000'dir.",
+      "activity": {
+        "type": "numeric",
+        "title": "Yüzlüğe Tahmin",
+        "prompt": "689 + 314 işlemini en yakın yüzlüğe yuvarlayarak tahmin et.",
+        "answer": 1000,
+        "unit": "",
+        "explanation": "700 + 300 = 1 000."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 3: Gerçek ve Tahminî Fark (Onluk)",
+      "funIntro": "İki sonucu birbirinden çıkar.",
+      "hint": "Gerçek: 1 248 + 2 134 = 3 382. Tahmin: 1 250 + 2 130 = 3 380.",
+      "solutionSteps": "<ol><li>3 382 − 3 380 = <strong>2</strong></li></ol>",
+      "explanation": "Tahmin ile gerçek sonuç arasındaki fark 2'dir.",
+      "activity": {
+        "type": "numeric",
+        "title": "Tahmin Farkı",
+        "prompt": "1 248 + 2 134 işleminde en yakın onluğa tahmin ile gerçek toplam arasındaki fark kaçtır?",
+        "answer": 2,
+        "unit": "",
+        "explanation": "3 382 − 3 380 = 2."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 4: Gerçek ve Tahminî Fark (Yüzlük)",
+      "funIntro": "Yüzlüğe yuvarlama farkını hesapla.",
+      "hint": "Gerçek: 2 480 + 1 510 = 3 990. Tahmin: 2 500 + 1 500 = 4 000.",
+      "solutionSteps": "<ol><li>4 000 − 3 990 = <strong>10</strong></li></ol>",
+      "explanation": "Fark 10'dur.",
+      "activity": {
+        "type": "numeric",
+        "title": "Yüzlük Tahmin Farkı",
+        "prompt": "2 480 + 1 510 işleminde en yakın yüzlüğe tahmin ile gerçek toplam arasındaki fark kaçtır?",
+        "answer": 10,
+        "unit": "",
+        "explanation": "4 000 − 3 990 = 10."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 5: Zihinden 100 Ekle",
+      "funIntro": "Yüzler basamağını 1 artır!",
+      "hint": "3 418 + 100 = ?",
+      "solutionSteps": "<ol><li>4 yüzlük + 1 yüzlük = 5 yüzlük → <strong>3 518</strong></li></ol>",
+      "explanation": "3 518.",
+      "activity": {
+        "type": "numeric",
+        "title": "Zihinden Toplama",
+        "prompt": "3 418 + 100 işleminin zihinden sonucu kaçtır?",
+        "answer": 3518,
+        "unit": "",
+        "explanation": "3 518."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 6: Zihinden 300 Ekle",
+      "funIntro": "Yüzler basamağına 3 ekle.",
+      "hint": "2 560 + 300 = ?",
+      "solutionSteps": "<ol><li>500 + 300 = 800 → <strong>2 860</strong></li></ol>",
+      "explanation": "2 860.",
+      "activity": {
+        "type": "numeric",
+        "title": "Zihinden Toplama",
+        "prompt": "2 560 + 300 işleminin zihinden sonucu kaçtır?",
+        "answer": 2860,
+        "unit": "",
+        "explanation": "2 860."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 7: Zihinden 500 Ekle (Binliğe Geçiş)",
+      "funIntro": "Yüzlük toplamı 10'u geçerse binliği artır!",
+      "hint": "6 720 + 500 → 700 + 500 = 1 200.",
+      "solutionSteps": "<ol><li>6 000 + 1 200 + 20 = <strong>7 220</strong></li></ol>",
+      "explanation": "7 220.",
+      "activity": {
+        "type": "numeric",
+        "title": "Zihinden Toplama",
+        "prompt": "6 720 + 500 işleminin zihinden sonucu kaçtır?",
+        "answer": 7220,
+        "unit": "",
+        "explanation": "7 220."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 8: Zihinden 900 Ekle",
+      "funIntro": "1 000 ekleyip 100 çıkarmayı da deneyebilirsin!",
+      "hint": "4 345 + 1 000 = 5 345; 5 345 − 100 = ?",
+      "solutionSteps": "<ol><li><strong>5 245</strong></li></ol>",
+      "explanation": "4 345 + 900 = 5 245.",
+      "activity": {
+        "type": "numeric",
+        "title": "Zihinden Toplama",
+        "prompt": "4 345 + 900 işleminin zihinden sonucu kaçtır?",
+        "answer": 5245,
+        "unit": "",
+        "explanation": "5 245."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 9: Çıkarma Tahmini (Onluğa)",
+      "funIntro": "Eksileni ve çıkanı en yakın onluğa yuvarla.",
+      "hint": "948 → 950, 323 → 320.",
+      "solutionSteps": "<ol><li>950 − 320 = <strong>630</strong></li></ol>",
+      "explanation": "Tahminî fark 630'dur.",
+      "activity": {
+        "type": "numeric",
+        "title": "Onluk Fark Tahmini",
+        "prompt": "948 − 323 işlemini en yakın onluğa yuvarlayarak tahmin et.",
+        "answer": 630,
+        "unit": "",
+        "explanation": "950 − 320 = 630."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 10: Çıkarma Tahmini (Yüzlüğe)",
+      "funIntro": "4 basamaklı çıkarmayı hızla tahmin et.",
+      "hint": "5 612 → 5 600, 2 389 → 2 400.",
+      "solutionSteps": "<ol><li>5 600 − 2 400 = <strong>3 200</strong></li></ol>",
+      "explanation": "Tahminî fark 3 200'dür.",
+      "activity": {
+        "type": "numeric",
+        "title": "Yüzlük Fark Tahmini",
+        "prompt": "5 612 − 2 389 işlemini en yakın yüzlüğe yuvarlayarak tahmin et.",
+        "answer": 3200,
+        "unit": "",
+        "explanation": "5 600 − 2 400 = 3 200."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 11: Problem — İki Şehir Mesafesi",
+      "funIntro": "Gidilen iki bölümü topla.",
+      "hint": "1 180 + 845 = ?",
+      "solutionSteps": "<ol><li>1 180 + 845 = <strong>2 025 km</strong></li></ol>",
+      "explanation": "Toplam mesafe 2 025 km'dir.",
+      "activity": {
+        "type": "numeric",
+        "title": "Toplam Yol",
+        "prompt": "Bir kargo aracı ilk gün 1 180 km, ikinci gün 845 km yol gitti. İki günde toplam kaç km yol gitti?",
+        "answer": 2025,
+        "unit": "km",
+        "explanation": "2 025 km."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 12: Problem — Fazlası Kelimesi",
+      "funIntro": "Önce Salı gününü bul, sonra topla.",
+      "hint": "Salı: 850 + 190 = 1 040.",
+      "solutionSteps": "<ol><li>Pazartesi: 850</li><li>Salı: 1 040</li><li>Toplam: <strong>1 890</strong></li></ol>",
+      "explanation": "İki günde 1 890 ziyaretçi geldi.",
+      "activity": {
+        "type": "numeric",
+        "title": "İki Günlük Ziyaretçi",
+        "prompt": "Bir müzeyi Pazartesi 850, Salı günü Pazartesi'den 190 fazla kişi ziyaret etti. Toplam kaç kişi ziyaret etmiştir?",
+        "answer": 1890,
+        "unit": "kişi",
+        "explanation": "850 + 1 040 = 1 890."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 13: Problem — Eksiği Kelimesi",
+      "funIntro": "Önce ikinci sayıyı bul.",
+      "hint": "Kız öğrenci: 1 420 − 260 = 1 160.",
+      "solutionSteps": "<ol><li>1 420 + 1 160 = <strong>2 580</strong></li></ol>",
+      "explanation": "Toplam 2 580 öğrenci vardır.",
+      "activity": {
+        "type": "numeric",
+        "title": "Toplam Öğrenci",
+        "prompt": "Bir yarışmaya 1 420 erkek, erkeklerden 260 eksik kız öğrenci katıldı. Toplam kaç öğrenci katılmıştır?",
+        "answer": 2580,
+        "unit": "öğrenci",
+        "explanation": "2 580 öğrenci."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 14: Problem — Kumbara Birikimi",
+      "funIntro": "Toplam birikimden harcamayı çıkar.",
+      "hint": "1 350 + 980 = 2 330 TL.",
+      "solutionSteps": "<ol><li>2 330 − 1 490 = <strong>840 TL</strong></li></ol>",
+      "explanation": "Kumbarada 840 TL kalır.",
+      "activity": {
+        "type": "numeric",
+        "title": "Kalan Para",
+        "prompt": "1 350 TL'si olan Defne 980 TL daha biriktirdi, sonra 1 490 TL'ye tablet aldı. Kaç TL'si kaldı?",
+        "answer": 840,
+        "unit": "TL",
+        "explanation": "2 330 − 1 490 = 840 TL."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 15: Problem — Eksik Toplanan",
+      "funIntro": "Toplamdan verilen iki sayıyı çıkar.",
+      "hint": "1 200 + 1 550 = 2 750.",
+      "solutionSteps": "<ol><li>4 000 − 2 750 = <strong>1 250</strong></li></ol>",
+      "explanation": "Üçüncü sayı 1 250'dir.",
+      "activity": {
+        "type": "numeric",
+        "title": "Üçüncü Sayı",
+        "prompt": "Üç sayının toplamı 4 000'dir. İlk ikisi 1 200 ve 1 550 ise üçüncü sayı kaçtır?",
+        "answer": 1250,
+        "unit": "",
+        "explanation": "4 000 − 2 750 = 1 250."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 16: Problem — Sayıların Farkı",
+      "funIntro": "Önce en büyük ve en küçük sayıyı seç.",
+      "hint": "En büyük: 6 420, en küçük: 2 185.",
+      "solutionSteps": "<ol><li>6 420 − 2 185 = <strong>4 235</strong></li></ol>",
+      "explanation": "Fark 4 235'tir.",
+      "activity": {
+        "type": "numeric",
+        "title": "En Büyük − En Küçük",
+        "prompt": "4 510, 6 420, 2 185 ve 5 900 sayılarının en büyüğü ile en küçüğünün farkı kaçtır?",
+        "answer": 4235,
+        "unit": "",
+        "explanation": "4 235."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 17: Problem — Stadyum Koltukları",
+      "funIntro": "Toplam kapasiteden dolu koltukları çıkar.",
+      "hint": "Dolu: 4 250 + 3 180 = 7 430.",
+      "solutionSteps": "<ol><li>9 000 − 7 430 = <strong>1 570</strong> boş koltuk.</li></ol>",
+      "explanation": "1 570 boş koltuk vardır.",
+      "activity": {
+        "type": "numeric",
+        "title": "Boş Koltuk",
+        "prompt": "9 000 kişilik salonda 4 250 yetişkin ve 3 180 çocuk var. Kaç koltuk boştur?",
+        "answer": 1570,
+        "unit": "koltuk",
+        "explanation": "1 570."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 18: Tahminî Alışveriş Kontrolü",
+      "funIntro": "500 TL bütçeyle kontrol et.",
+      "hint": "245 → 250, 198 → 200.",
+      "solutionSteps": "<ol><li>250 + 200 = 450 TL ≤ 500 TL (Yeterli!)</li></ol>",
+      "explanation": "500 TL rahatlıkla yeter.",
+      "activity": {
+        "type": "tf",
+        "title": "Bütçe Yeter mi?",
+        "prompt": "245 TL ve 198 TL'lik iki ürün için 500 TL yeterlidir.",
+        "answer": true,
+        "explanation": "Gerçek toplam 443 TL < 500 TL."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 19: Problem — Yaş Problemi",
+      "funIntro": "İki kişinin yaş farkı hiç değişmez!",
+      "hint": "Baba şimdi 38, Ali 10 yaşında.",
+      "solutionSteps": "<ol><li>38 − 10 = <strong>28</strong></li></ol>",
+      "explanation": "5 yıl sonra da yaş farkı 28'dir.",
+      "activity": {
+        "type": "numeric",
+        "title": "Yaş Farkı",
+        "prompt": "Annesi 38, Ali 10 yaşındadır. 5 yıl sonra aralarındaki yaş farkı kaç olur?",
+        "answer": 28,
+        "unit": "yaş",
+        "explanation": "Yaş farkı değişmez: 28."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 20: Problem — Toplam Yaş",
+      "funIntro": "5 yıl sonra İKİSİ de 5 yaş büyür!",
+      "hint": "Şimdiki toplam: 38 + 10 = 48.",
+      "solutionSteps": "<ol><li>48 + 5 + 5 = <strong>58</strong></li></ol>",
+      "explanation": "5 yıl sonra yaşları toplamı 58 olur.",
+      "activity": {
+        "type": "numeric",
+        "title": "Gelecek Toplam",
+        "prompt": "Abla 14, kardeşi 9 yaşındadır. 5 yıl sonra ikisinin yaşları toplamı kaç olur?",
+        "answer": 33,
+        "unit": "yaş",
+        "explanation": "14 + 9 + 10 = 33."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 21: Verilmeyen Çıkan",
+      "funIntro": "Eksilenden farkı çıkar!",
+      "hint": "5 400 − □ = 2 750 → □ = 5 400 − 2 750.",
+      "solutionSteps": "<ol><li>5 400 − 2 750 = <strong>2 650</strong></li></ol>",
+      "explanation": "Çıkan sayı 2 650'dir.",
+      "activity": {
+        "type": "numeric",
+        "title": "Çıkanı Bul",
+        "prompt": "5 400 − □ = 2 750 eşitliğinde □ kaçtır?",
+        "answer": 2650,
+        "unit": "",
+        "explanation": "2 650."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 22: Zihinden İki Yüzlük Ekle",
+      "funIntro": "200 + 400 = 600.",
+      "hint": "7 130 + 600 = ?",
+      "solutionSteps": "<ol><li><strong>7 730</strong></li></ol>",
+      "explanation": "7 730.",
+      "activity": {
+        "type": "numeric",
+        "title": "Hızlı Toplam",
+        "prompt": "7 130 + 200 + 400 işleminin zihinden sonucu kaçtır?",
+        "answer": 7730,
+        "unit": "",
+        "explanation": "7 730."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 23: Problem — Kütüphane Bağışı",
+      "funIntro": "Başlangıca gelenleri ekle, gidenleri çıkar.",
+      "hint": "2 450 + 680 = 3 130.",
+      "solutionSteps": "<ol><li>3 130 − 530 = <strong>2 600</strong></li></ol>",
+      "explanation": "2 600 kitap vardır.",
+      "activity": {
+        "type": "numeric",
+        "title": "Güncel Kitap",
+        "prompt": "2 450 kitabı olan okul kütüphanesine 680 kitap bağışlandı, 530 eski kitap ayrıldı. Kaç kitap kaldı?",
+        "answer": 2600,
+        "unit": "kitap",
+        "explanation": "2 600."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 24: Tahmin Karşılaştırması",
+      "funIntro": "Hangi yuvarlama daha yakın?",
+      "hint": "Onluğa yuvarlama her zaman daha küçük sapma verir.",
+      "solutionSteps": "<ol><li>En yakın onluğa yuvarlama en fazla 5, yüzlüğe yuvarlama en fazla 50 sapar.</li></ol>",
+      "explanation": "Onluğa yuvarlama daha hassas tahmin verir.",
+      "activity": {
+        "type": "mcq",
+        "title": "Daha Hassas Tahmin",
+        "prompt": "4 247 + 1 654 işleminde hangi yuvarlama gerçek sonuca DAHA YAKIN sonuç verir?",
+        "options": [
+          "En yakın onluğa yuvarlama",
+          "En yakın yüzlüğe yuvarlama",
+          "En yakın binliğe yuvarlama",
+          "Hepsi aynıdır"
+        ],
+        "answerIndex": 0,
+        "explanation": "Onluğa yuvarlama: 4 250 + 1 650 = 5 900 (Gerçek: 5 901, fark 1!)."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 25: Problem — Yıllık Üretim",
+      "funIntro": "İki dönemi topla.",
+      "hint": "İlk yarı: 3 840, ikinci yarı: 4 160.",
+      "solutionSteps": "<ol><li>3 840 + 4 160 = <strong>8 000</strong></li></ol>",
+      "explanation": "Yıllık toplam 8 000 kutudur.",
+      "activity": {
+        "type": "numeric",
+        "title": "Yıllık Üretim",
+        "prompt": "Bir atölye ilk 6 ayda 3 840, son 6 ayda 4 160 kutu üretti. Yıl sonunda toplam kaç kutu üretildi?",
+        "answer": 8000,
+        "unit": "kutu",
+        "explanation": "8 000."
+      }
+    },
+    {
+      "id": "auto_stem_G4-MAT-U2_lab_mission",
+      "badge": "🧪 Uygulamalı Sanal Laboratuvar Görevi",
+      "title": "Sanal Zihinden İşlem Görevi: 2.400'den 3.200'e Zıpla!",
+      "funIntro": "Laboratuvar önlüğünü giy! Bu kez deney düzeneğinde hedefi kendin tuttur ve kavram şifresini tanımdan çöz!",
+      "liveSim": {
+        "scene": "mental_math",
+        "title": "Sanal Zihinden İşlem Görevi: 2.400'den 3.200'e Zıpla!",
+        "mission": {
+          "startVal": 2400,
+          "targetVal": 3200,
+          "prompt": "+500 ve +100 adımlarını kullanarak tam 3.200 hedefine ulaş!"
+        }
+      },
+      "externalLabs": [
+        {
+          "provider": "Mathigon Polypad",
+          "title": "Mathigon Sayı Doğrusu ve Zihinden İşlem",
+          "url": "https://mathigon.org/polypad",
+          "embeddable": false,
+          "prompt": "Etkileşimli sayı doğrusu üzerinde toplama ve çıkarma adımlarını modelle!"
+        }
+      ],
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "definition",
+        "title": "Tanımdan Şifre Çöz (Kavram Yapbozu)",
+        "prompt": "Bu bölümde kelime ipucu yok! Bilimsel tanımları oku, harfleri dizerek ünitenin gizli şifresini çöz:",
+        "items": [
+          {
+            "word": "TAHMİN",
+            "icon": "🔮",
+            "clue": "Sayıları yuvarlayarak işlemin sonucunu zihinden yaklaşık olarak öngörme.",
+            "keyIndex": 0
+          },
+          {
+            "word": "FARK",
+            "icon": "➖",
+            "clue": "Çıkarma işleminde eksilen sayıdan çıkan sayı çıkarıldığında kalan sonuç.",
+            "keyIndex": 0
+          },
+          {
+            "word": "ZİHİNDEN",
+            "icon": "🧠",
+            "clue": "Kâğıt kalem kullanmadan 100'ün katlarıyla hızlıca yapılan hesaplama yolu.",
+            "keyIndex": 0
+          },
+          {
+            "word": "PROBLEM",
+            "icon": "📝",
+            "clue": "Verilen ve isteneni belirleyerek bir veya çok adımda çözülen matematik sorusu.",
+            "keyIndex": 0
+          }
+        ],
+        "hint": "Her tanımın kaç harfli olduğuna bak ve emin olamadığında '💡 1 Harf' butonundan destek al!",
+        "solutionSteps": "<ol><li><strong>TAHMİN</strong>: Sayıları yuvarlayarak işlemin sonucunu zihinden yaklaşık olarak öngörme.</li><li><strong>FARK</strong>: Çıkarma işleminde eksilen sayıdan çıkan sayı çıkarıldığında kalan sonuç.</li><li><strong>ZİHİNDEN</strong>: Kâğıt kalem kullanmadan 100'ün katlarıyla hızlıca yapılan hesaplama yolu.</li><li><strong>PROBLEM</strong>: Verilen ve isteneni belirleyerek bir veya çok adımda çözülen matematik sorusu.</li></ol>",
+        "explanation": "Muhteşem! Tanımlardan tüm bilimsel kavramları bularak gizli şifreyi kırdın!"
+      }
+    },
+    {
+      "id": "auto_stem_G4-MAT-U2_cw_def",
+      "badge": "🧠 2. Aşama: Kavram Avcısı Bulmacası",
+      "title": "Tanımdan Kavramı Bul: Çapraz Bulmaca",
+      "funIntro": "1. Bölümde keşfettiğin terimleri şimdi kelimeler gizliyken sadece bilimsel tanımlarından bulabilir misin?",
+      "activity": {
+        "type": "crossword",
+        "mode": "definition",
+        "title": "Kavram Avcısı Çapraz Bulmacası (Tanım Modu)",
+        "prompt": "Soldaki/aşağıdaki bilimsel tanımları oku ve doğru kavramı çapraz bulmacaya yaz (Kelime kutusu kapalıdır!):",
+        "entries": [
+          {
+            "num": 1,
+            "word": "TAHMİN",
+            "icon": "🔮",
+            "clue": "Sayıları yuvarlayarak işlemin sonucunu zihinden yaklaşık olarak öngörme."
+          },
+          {
+            "num": 2,
+            "word": "FARK",
+            "icon": "➖",
+            "clue": "Çıkarma işleminde eksilen sayıdan çıkan sayı çıkarıldığında kalan sonuç."
+          },
+          {
+            "num": 3,
+            "word": "ZİHİNDEN",
+            "icon": "🧠",
+            "clue": "Kâğıt kalem kullanmadan 100'ün katlarıyla hızlıca yapılan hesaplama yolu."
+          },
+          {
+            "num": 4,
+            "word": "PROBLEM",
+            "icon": "📝",
+            "clue": "Verilen ve isteneni belirleyerek bir veya çok adımda çözülen matematik sorusu."
+          }
+        ],
+        "hint": "Kesişen harfler sana en büyük ipucunu verir! Zorlandığın kelimede '💡 1 Harf İpucu Aç' butonunu kullanabilirsin.",
+        "solutionSteps": "<ul><li><strong>1. TAHMİN</strong> — Sayıları yuvarlayarak işlemin sonucunu zihinden yaklaşık olarak öngörme.</li><li><strong>2. FARK</strong> — Çıkarma işleminde eksilen sayıdan çıkan sayı çıkarıldığında kalan sonuç.</li><li><strong>3. ZİHİNDEN</strong> — Kâğıt kalem kullanmadan 100'ün katlarıyla hızlıca yapılan hesaplama yolu.</li><li><strong>4. PROBLEM</strong> — Verilen ve isteneni belirleyerek bir veya çok adımda çözülen matematik sorusu.</li></ul>",
+        "explanation": "Bravo! Artık bu ünitenin tüm bilimsel terimlerini tanımlarından anında tanıyorsun!"
+      }
+    }
+  ]
+}

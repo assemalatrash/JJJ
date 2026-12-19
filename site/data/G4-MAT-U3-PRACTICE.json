@@ -1,0 +1,758 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Matematik",
+    "subjectId": "MAT",
+    "unit": 3,
+    "lang": "tr",
+    "coverImage": "assets/img/g4_mat_u3_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-MAT-U3-PRACTICE",
+    "title": "3. Ünite: Doğal Sayılarla Çarpma, Bölme ve Eşitlik — Kapsamlı Alıştırmalar ve Etkinlikler",
+    "subtitle": "3·2 Basamaklı Çarpma • Kısa Yoldan Çarpma • 4÷1 ve 3÷2 Bölme • Eşitlik Terazisi"
+  },
+  "slides": [
+    {
+      "title": "Görsel Kavram Isınması: Çarpma Dizisi",
+      "funIntro": "Bahçedeki elma kasalarının toplamını çarpma ile şimşek gibi bul!",
+      "image": "assets/img/g4_mat_u3_cover.webp",
+      "hint": "18 · 12 işlemini 18 · 10 + 18 · 2 şeklinde parçalayabilirsin.",
+      "solutionSteps": "<ol><li>18 · 10 = 180</li><li>18 · 2 = 36</li><li>180 + 36 = <strong>216</strong></li></ol>",
+      "explanation": "18 · 12 = 216 kasa elma.",
+      "activity": {
+        "type": "numeric",
+        "title": "Toplam Kasa",
+        "prompt": "18 sırada her birinde 12 kasa elma varsa toplam kaç kasa vardır?",
+        "answer": 216,
+        "unit": "kasa",
+        "explanation": "18 · 12 = 216."
+      }
+    },
+    {
+      "title": "Kısa Yoldan Çarpma Atölyesi",
+      "funIntro": "5, 25 ve 50 ile kısa yoldan çarpma kurallarını konuştur!",
+      "hint": "50 ile çarparken 100 ile çarpıp yarısını al: 34 · 100 = 3 400, yarısı?",
+      "solutionSteps": "<ol><li>34 · 100 = 3 400</li><li>3 400 ÷ 2 = <strong>1 700</strong>.</li></ol>",
+      "explanation": "34 · 50 = 1 700.",
+      "activity": {
+        "type": "numeric",
+        "title": "50 ile Kısa Yol",
+        "prompt": "34 · 50 işleminin kısa yoldan sonucu kaçtır?",
+        "answer": 1700,
+        "unit": "",
+        "explanation": "3 400 ÷ 2 = 1 700."
+      }
+    },
+    {
+      "title": "3 Çarpanlı Gruplama Mücadelesi",
+      "funIntro": "Çarpanları akıllıca eşleştirip 10 veya 100 elde et!",
+      "hint": "Önce 4 · 25 = 100 yap, sonra 19 ile çarp!",
+      "solutionSteps": "<ol><li>(4 · 25) · 19 = 100 · 19</li><li>Sonuç: <strong>1 900</strong>.</li></ol>",
+      "explanation": "4 · 25 = 100 olduğu için 100 · 19 = 1 900 kolayca bulunur.",
+      "activity": {
+        "type": "numeric",
+        "title": "Akıllı Gruplama",
+        "prompt": "4 · 19 · 25 işleminin sonucu kaçtır?",
+        "answer": 1900,
+        "unit": "",
+        "explanation": "(4 · 25) · 19 = 100 · 19 = 1 900."
+      }
+    },
+    {
+      "title": "Bölme Labirenti Masa Oyunu",
+      "funIntro": "Doğru bölümü bularak labirentin çıkış kapısını aç!",
+      "hint": "1 248'i 4'e bölerken 12 ÷ 4 = 3, 4 ÷ 4 = 1, 8 ÷ 4 = 2!",
+      "solutionSteps": "<ol><li>12 yüzlük ÷ 4 = 3 yüzlük</li><li>4 onluk ÷ 4 = 1 onluk</li><li>8 birlik ÷ 4 = 2 birlik → <strong>312</strong>.</li></ol>",
+      "explanation": "1 248 ÷ 4 = 312.",
+      "activity": {
+        "type": "numeric",
+        "title": "4 Basamaklıyı 1 Basamaklıya Bölme",
+        "prompt": "1 248 ÷ 4 işleminin sonucu kaçtır?",
+        "answer": 312,
+        "unit": "",
+        "explanation": "1 248 ÷ 4 = 312."
+      }
+    },
+    {
+      "title": "Terazi Bulmacası: Verilmeyen Sayı",
+      "funIntro": "İki kefeyi tam dengeye getirecek gizli sayıyı bul!",
+      "svgHtml": "<svg viewBox=\"0 0 560 190\" width=\"100%\" style=\"max-width:560px;background:#f8fafc;border-radius:12px;border:1px solid #e2e8f0;\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"280\" y=\"24\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#0f172a\">Terazi Bulmacası</text><polygon points=\"280,68 258,165 302,165\" fill=\"#64748b\"/><rect x=\"220\" y=\"165\" width=\"120\" height=\"14\" rx=\"6\" fill=\"#334155\"/><g transform=\"rotate(0 280 68)\"><line x1=\"115\" y1=\"68\" x2=\"445\" y2=\"68\" stroke=\"#0f172a\" stroke-width=\"6\" stroke-linecap=\"round\"/><line x1=\"115\" y1=\"68\" x2=\"90\" y2=\"115\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"115\" y1=\"68\" x2=\"140\" y2=\"115\" stroke=\"#94a3b8\" stroke-width=\"2\"/><rect x=\"55\" y=\"115\" width=\"120\" height=\"34\" rx=\"10\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"115\" y=\"137\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"800\" fill=\"#1e3a8a\">96 ÷ 4</text><line x1=\"445\" y1=\"68\" x2=\"420\" y2=\"115\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"445\" y1=\"68\" x2=\"470\" y2=\"115\" stroke=\"#94a3b8\" stroke-width=\"2\"/><rect x=\"385\" y=\"115\" width=\"120\" height=\"34\" rx=\"10\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"445\" y=\"137\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"800\" fill=\"#92400e\">? · 3</text></g><circle cx=\"280\" cy=\"68\" r=\"16\" fill=\"#16a34a\"/><text x=\"280\" y=\"74\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"900\" fill=\"#ffffff\">=</text></svg>",
+      "hint": "Önce sol kefeyi hesapla: 96 ÷ 4 = 24. Sonra 24'ü 3'e böl!",
+      "solutionSteps": "<ol><li>Sol kefe: 96 ÷ 4 = 24.</li><li>Sağ kefe: ? · 3 = 24 → ? = 24 ÷ 3 = <strong>8</strong>.</li></ol>",
+      "explanation": "8 · 3 = 24 ve 96 ÷ 4 = 24 olduğu için terazi dengededir.",
+      "activity": {
+        "type": "numeric",
+        "title": "Dengeleyici Sayı",
+        "prompt": "96 ÷ 4 = ? · 3 eşitliğinde '?' yerine kaç gelmelidir?",
+        "answer": 8,
+        "unit": "",
+        "explanation": "24 ÷ 3 = 8."
+      }
+    },
+    {
+      "title": "Sınıflandırma: Bölüm Kaç Basamaklı?",
+      "funIntro": "İşlemi yapmadan sadece ilk rakama bakarak bölümün kaç basamaklı olduğunu tahmin et!",
+      "hint": "İlk rakam bölenden büyük/eşitse 3 basamaklı, küçükse 2 basamaklı olur (3 basamaklı bölünen için).",
+      "solutionSteps": "<ol><li>648 ÷ 6 → 6 ≥ 6 (3 basamaklı)</li><li>348 ÷ 6 → 3 < 6 (2 basamaklı)</li></ol>",
+      "explanation": "Yüzler basamağının bölene göre büyüklüğü bölümün basamak sayısını belirler.",
+      "activity": {
+        "type": "sortBuckets",
+        "title": "Bölümün Basamak Sayısı",
+        "prompt": "İşlemleri bölümün basamak sayısına göre doğru kutuya koy.",
+        "buckets": [
+          {
+            "id": "b2",
+            "label": "Bölüm 2 Basamaklı"
+          },
+          {
+            "id": "b3",
+            "label": "Bölüm 3 Basamaklı"
+          }
+        ],
+        "items": [
+          {
+            "id": "k1",
+            "label": "648 ÷ 6",
+            "bucketId": "b3",
+            "bucket": "b3"
+          },
+          {
+            "id": "k2",
+            "label": "348 ÷ 6",
+            "bucketId": "b2",
+            "bucket": "b2"
+          },
+          {
+            "id": "k3",
+            "label": "824 ÷ 4",
+            "bucketId": "b3",
+            "bucket": "b3"
+          },
+          {
+            "id": "k4",
+            "label": "425 ÷ 5",
+            "bucketId": "b2",
+            "bucket": "b2"
+          }
+        ],
+        "explanation": "648÷6=108 ve 824÷4=206 (3 basamaklı); 348÷6=58 ve 425÷5=85 (2 basamaklı)."
+      }
+    },
+    {
+      "title": "3 Adımlı Alıştırma: Tiyatro Biletleri",
+      "funIntro": "Okul tiyatrosu için satılan biletlerin gelirini 3 adımda hesaplayalım!",
+      "hint": "Toplam gelir = Bilet Sayısı · Bir Bilet Fiyatı.",
+      "solutionSteps": "<ol><li>Kural: Gelir = Bilet Sayısı · Fiyat</li><li>İşlem: 135 · 24</li><li>Sonuç: <strong>3 240 TL</strong>.</li></ol>",
+      "explanation": "135 · 24 = 3 240 TL gelir elde edilir.",
+      "activity": {
+        "type": "problem3line",
+        "title": "Tiyatro Geliri",
+        "prompt": "Okul tiyatrosunda tanesi 24 TL olan biletlerden 135 adet satıldı. Toplam kaç TL gelir elde edildi?",
+        "line1": [
+          {
+            "t": "text",
+            "v": "Gelir = Bilet Sayısı"
+          },
+          {
+            "t": "slot",
+            "id": "u3p_s1",
+            "options": [
+              "+",
+              "−",
+              "·"
+            ],
+            "answer": "·"
+          },
+          {
+            "t": "text",
+            "v": "Bilet Fiyatı"
+          }
+        ],
+        "line2": [
+          {
+            "t": "text",
+            "v": "Gelir ="
+          },
+          {
+            "t": "input",
+            "id": "u3p_i1",
+            "answer": 135
+          },
+          {
+            "t": "text",
+            "v": "·"
+          },
+          {
+            "t": "input",
+            "id": "u3p_i2",
+            "answer": 24
+          }
+        ],
+        "line3": {
+          "label": "Toplam Gelir =",
+          "answer": 3240,
+          "tolerance": 0.01,
+          "unit": "(TL)",
+          "unitOptions": [
+            "(TL)",
+            "(bilet)",
+            "(kişi)",
+            "(dakika)"
+          ]
+        },
+        "explanation": "135 · 24 = 3 240 TL."
+      }
+    },
+    {
+      "title": "El İşi: Çarpma Çarkı ve Kalanlı Bölme",
+      "funIntro": "Bir bölme işleminde kalanın alabileceği en büyük değeri hatırla!",
+      "hint": "Kalan her zaman bölenden en az 1 küçüktür.",
+      "solutionSteps": "<ol><li>Bölen = 9 ise en büyük kalan = 9 − 1 = 8.</li><li>Bölünen = (9 · 12) + 8 = 108 + 8 = <strong>116</strong>.</li></ol>",
+      "explanation": "En büyük kalan 8 olduğu için en büyük bölünen 116'dır.",
+      "activity": {
+        "type": "numeric",
+        "title": "En Büyük Bölünen",
+        "prompt": "Böleni 9, bölümü 12 olan bir kalanlı bölme işleminde bölünen EN ÇOK kaç olabilir?",
+        "answer": 116,
+        "unit": "",
+        "explanation": "Kalan en çok 8 olabilir: 9 · 12 + 8 = 116."
+      }
+    },
+    {
+      "title": "Zihinden Bölme Ritmi",
+      "funIntro": "Sıfırları silerek ritmik biçimde bölme yapalım!",
+      "hint": "72 000'i 1 000'e bölerken 3 sıfır silinir.",
+      "solutionSteps": "<ol><li>72 000 ÷ 1 000 = 72.</li><li>72 + 18 = <strong>90</strong>.</li></ol>",
+      "explanation": "72 + 18 = 90.",
+      "activity": {
+        "type": "numeric",
+        "title": "Sıfır Silme ve Toplama",
+        "prompt": "(72 000 ÷ 1 000) + 18 işleminin sonucu kaçtır?",
+        "answer": 90,
+        "unit": "",
+        "explanation": "72 000 ÷ 1 000 = 72; 72 + 18 = 90."
+      }
+    },
+    {
+      "title": "Ünite Sonu Tekrarı: Yanlış İfadeyi Bul!",
+      "funIntro": "Dört ifadeden biri hatalı! Çarpma-bölme kurallarıyla yakala.",
+      "hint": "Her seçeneği dikkatle hesapla.",
+      "solutionSteps": "<ol><li>A: 36 · 25 = 900 (Doğru)</li><li>B: 4 500 ÷ 100 = 45 (Doğru)</li><li>C: Kalan bölenden büyük olabilir (YANLIŞ! Kalan daima bölenden küçüktür)</li><li>D: 8 · 5 = 32 + 8 (Doğru, ikisi de 40)</li></ol>",
+      "explanation": "Bir bölme işleminde kalan hiçbir zaman bölene eşit veya bölenden büyük olamaz.",
+      "activity": {
+        "type": "mcq",
+        "title": "Yanlış İfadeyi Bul",
+        "prompt": "Aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+        "options": [
+          "36 · 25 işleminin kısa yoldan sonucu 900'dür.",
+          "4 500 ÷ 100 işleminin zihinden sonucu 45'tir.",
+          "Bir bölme işleminde kalan, bölenden büyük olabilir.",
+          "8 · 5 = 32 + 8 eşitliği doğrudur."
+        ],
+        "answerIndex": 2,
+        "explanation": "Kalan daima bölenden küçük olmalıdır; C yanlıştır."
+      }
+    },
+    {
+      "title": "Performans Görevi ve Öz Değerlendirme",
+      "funIntro": "Kendi eşitlik terazini çiz (sola bir çarpma, sağa bir toplama yaz) ve kendini 1–5 yıldızla değerlendir!",
+      "image": "assets/img/g4_mat_u3_scene.webp",
+      "hint": "Örneğin 7 · 8 = 40 + 16 gibi her iki tarafı 56 olan bir eşitlik kur.",
+      "solutionSteps": "<ol><li>Sol kefe: 7 · 8 = 56.</li><li>Sağ kefe: 40 + 16 = 56.</li><li>İki taraf eşit olduğu için 7 · 8 = 40 + 16 yazılır.</li></ol>",
+      "explanation": "Çarpma, bölme ve eşitlik becerilerini ustalıkla tamamladın!",
+      "activity": {
+        "type": "tf",
+        "title": "Kavram Kartı Kontrolü",
+        "prompt": "Bir doğal sayıyı 5 ile kısa yoldan çarpmak için önce 10 ile çarpıp sonra 2'ye bölebiliriz.",
+        "answer": true,
+        "explanation": "Doğru! Çünkü 10 ÷ 2 = 5'tir."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 1: 3·2 Basamaklı Çarpma",
+      "funIntro": "Önce birler, sonra onlar basamağıyla çarp!",
+      "hint": "125 · 4 = 500; 125 · 10 = 1 250.",
+      "solutionSteps": "<ol><li>500 + 1 250 = <strong>1 750</strong></li></ol>",
+      "explanation": "125 · 14 = 1 750.",
+      "activity": {
+        "type": "numeric",
+        "title": "Çarpım",
+        "prompt": "125 · 14 işleminin sonucu kaçtır?",
+        "answer": 1750,
+        "unit": "",
+        "explanation": "1 750."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 2: 3·2 Basamaklı Çarpma (2)",
+      "funIntro": "Basamak kaydırmayı unutma.",
+      "hint": "216 · 2 = 432; 216 · 30 = 6 480.",
+      "solutionSteps": "<ol><li>432 + 6 480 = <strong>6 912</strong></li></ol>",
+      "explanation": "216 · 32 = 6 912.",
+      "activity": {
+        "type": "numeric",
+        "title": "Çarpım",
+        "prompt": "216 · 32 işleminin sonucu kaçtır?",
+        "answer": 6912,
+        "unit": "",
+        "explanation": "6 912."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 3: 3·2 Basamaklı Çarpma (3)",
+      "funIntro": "Alt alta düzenli yaz.",
+      "hint": "304 · 25 → 304 · 100 = 30 400; ÷4 = ?",
+      "solutionSteps": "<ol><li>30 400 ÷ 4 = <strong>7 600</strong></li></ol>",
+      "explanation": "304 · 25 = 7 600.",
+      "activity": {
+        "type": "numeric",
+        "title": "Kısa Yolla 3·2",
+        "prompt": "304 · 25 işleminin sonucu kaçtır?",
+        "answer": 7600,
+        "unit": "",
+        "explanation": "7 600."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 4: 5 ile Kısa Yoldan Çarpma",
+      "funIntro": "10 ile çarp, 2'ye böl!",
+      "hint": "48 · 10 = 480.",
+      "solutionSteps": "<ol><li>480 ÷ 2 = <strong>240</strong></li></ol>",
+      "explanation": "48 · 5 = 240.",
+      "activity": {
+        "type": "numeric",
+        "title": "5 ile Çarp",
+        "prompt": "48 · 5 işleminin kısa yoldan sonucu kaçtır?",
+        "answer": 240,
+        "unit": "",
+        "explanation": "240."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 5: 25 ile Kısa Yoldan Çarpma",
+      "funIntro": "100 ile çarp, 4'e böl!",
+      "hint": "32 · 100 = 3 200.",
+      "solutionSteps": "<ol><li>3 200 ÷ 4 = <strong>800</strong></li></ol>",
+      "explanation": "32 · 25 = 800.",
+      "activity": {
+        "type": "numeric",
+        "title": "25 ile Çarp",
+        "prompt": "32 · 25 işleminin kısa yoldan sonucu kaçtır?",
+        "answer": 800,
+        "unit": "",
+        "explanation": "800."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 6: 50 ile Kısa Yoldan Çarpma",
+      "funIntro": "100 ile çarp, 2'ye böl!",
+      "hint": "46 · 100 = 4 600.",
+      "solutionSteps": "<ol><li>4 600 ÷ 2 = <strong>2 300</strong></li></ol>",
+      "explanation": "46 · 50 = 2 300.",
+      "activity": {
+        "type": "numeric",
+        "title": "50 ile Çarp",
+        "prompt": "46 · 50 işleminin kısa yoldan sonucu kaçtır?",
+        "answer": 2300,
+        "unit": "",
+        "explanation": "2 300."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 7: 10'un Katıyla Zihinden Çarpma",
+      "funIntro": "Sıfırları kenara al, sonra ekle!",
+      "hint": "14 · 3 = 42, sağına iki sıfır ekle.",
+      "solutionSteps": "<ol><li><strong>4 200</strong></li></ol>",
+      "explanation": "14 · 300 = 4 200.",
+      "activity": {
+        "type": "numeric",
+        "title": "Zihinden Çarp",
+        "prompt": "14 · 300 işleminin zihinden sonucu kaçtır?",
+        "answer": 4200,
+        "unit": "",
+        "explanation": "4 200."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 8: 1 000 ile Çarpma",
+      "funIntro": "Sağına 3 sıfır ekle!",
+      "hint": "27 → 27 000.",
+      "solutionSteps": "<ol><li>27 · 1 000 = <strong>27 000</strong></li></ol>",
+      "explanation": "27 000.",
+      "activity": {
+        "type": "numeric",
+        "title": "1 000 ile Çarp",
+        "prompt": "27 · 1 000 işleminin sonucu kaçtır?",
+        "answer": 27000,
+        "unit": "",
+        "explanation": "27 000."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 9: Gruplama Özelliği",
+      "funIntro": "Çarpımı 10 olanları önce çarp!",
+      "hint": "5 · 2 = 10; 10 · 43 = ?",
+      "solutionSteps": "<ol><li><strong>430</strong></li></ol>",
+      "explanation": "430.",
+      "activity": {
+        "type": "numeric",
+        "title": "Gruplayarak Çarp",
+        "prompt": "5 · 43 · 2 işleminin sonucu kaçtır?",
+        "answer": 430,
+        "unit": "",
+        "explanation": "430."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 10: Çarpım Tahmini",
+      "funIntro": "Çarpanları en yakın onluğa yuvarla!",
+      "hint": "39 → 40, 21 → 20.",
+      "solutionSteps": "<ol><li>40 · 20 = <strong>800</strong></li></ol>",
+      "explanation": "Tahminî çarpım 800'dür.",
+      "activity": {
+        "type": "numeric",
+        "title": "Tahminî Çarpım",
+        "prompt": "39 · 21 işlemini çarpanları en yakın onluğa yuvarlayarak tahmin et.",
+        "answer": 800,
+        "unit": "",
+        "explanation": "800."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 11: Çarpım Tahmini (2)",
+      "funIntro": "72 → 70, 48 → 50.",
+      "hint": "70 · 50 = ?",
+      "solutionSteps": "<ol><li>7 · 5 = 35 → <strong>3 500</strong></li></ol>",
+      "explanation": "Tahminî çarpım 3 500'dür.",
+      "activity": {
+        "type": "numeric",
+        "title": "Tahminî Çarpım",
+        "prompt": "72 · 48 işlemini en yakın onluğa yuvarlayarak tahmin et.",
+        "answer": 3500,
+        "unit": "",
+        "explanation": "3 500."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 12: 4 Basamaklı ÷ 1 Basamaklı",
+      "funIntro": "Soldan sağa sırayla böl!",
+      "hint": "3 515 ÷ 5 → 35÷5=7, 1÷5=0, 15÷5=3.",
+      "solutionSteps": "<ol><li>Bölüm: <strong>703</strong></li></ol>",
+      "explanation": "Sıfır eklemeyi unutma: 703.",
+      "activity": {
+        "type": "numeric",
+        "title": "Bölme",
+        "prompt": "3 515 ÷ 5 işleminin bölümü kaçtır?",
+        "answer": 703,
+        "unit": "",
+        "explanation": "703."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 13: 3 Basamaklı ÷ 2 Basamaklı",
+      "funIntro": "Kaç kez olduğunu tahmin ederek böl.",
+      "hint": "648 ÷ 24.",
+      "solutionSteps": "<ol><li>64 içinde 24, 2 kez (48), kalan 16; 168 içinde 24, 7 kez → <strong>27</strong>.</li></ol>",
+      "explanation": "648 ÷ 24 = 27.",
+      "activity": {
+        "type": "numeric",
+        "title": "Bölme",
+        "prompt": "648 ÷ 24 işleminin bölümü kaçtır?",
+        "answer": 27,
+        "unit": "",
+        "explanation": "27."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 14: 3 Basamaklı ÷ 2 Basamaklı (2)",
+      "funIntro": "540 ÷ 15 = ?",
+      "hint": "54 içinde 15, 3 kez (45), kalan 9; 90 içinde 15, 6 kez.",
+      "solutionSteps": "<ol><li><strong>36</strong></li></ol>",
+      "explanation": "540 ÷ 15 = 36.",
+      "activity": {
+        "type": "numeric",
+        "title": "Bölme",
+        "prompt": "540 ÷ 15 işleminin bölümü kaçtır?",
+        "answer": 36,
+        "unit": "",
+        "explanation": "36."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 15: 10'a Zihinden Bölme",
+      "funIntro": "Sağdan 1 sıfır sil!",
+      "hint": "4 500 ÷ 10 = ?",
+      "solutionSteps": "<ol><li><strong>450</strong></li></ol>",
+      "explanation": "450.",
+      "activity": {
+        "type": "numeric",
+        "title": "10'a Böl",
+        "prompt": "4 500 ÷ 10 işleminin zihinden sonucu kaçtır?",
+        "answer": 450,
+        "unit": "",
+        "explanation": "450."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 16: 100'e Zihinden Bölme",
+      "funIntro": "Sağdan 2 sıfır sil!",
+      "hint": "92 000 ÷ 100 = ?",
+      "solutionSteps": "<ol><li><strong>920</strong></li></ol>",
+      "explanation": "920.",
+      "activity": {
+        "type": "numeric",
+        "title": "100'e Böl",
+        "prompt": "92 000 ÷ 100 işleminin zihinden sonucu kaçtır?",
+        "answer": 920,
+        "unit": "",
+        "explanation": "920."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 17: Bölüm Tahmini",
+      "funIntro": "Bölüneni bölene uygun sayıya yuvarla.",
+      "hint": "418 ÷ 6 → 420 ÷ 6.",
+      "solutionSteps": "<ol><li>420 ÷ 6 = <strong>70</strong></li></ol>",
+      "explanation": "Tahminî bölüm 70'tir.",
+      "activity": {
+        "type": "numeric",
+        "title": "Tahminî Bölüm",
+        "prompt": "418 ÷ 6 işlemini 418'i 6'ya tam bölünebilen en yakın sayıya yuvarlayarak tahmin et.",
+        "answer": 70,
+        "unit": "",
+        "explanation": "70."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 18: Bölme Sağlaması (Kalansız)",
+      "funIntro": "Bölen · Bölüm = Bölünen.",
+      "hint": "25 · 18 = ?",
+      "solutionSteps": "<ol><li><strong>450</strong></li></ol>",
+      "explanation": "Bölünen 450'dir.",
+      "activity": {
+        "type": "numeric",
+        "title": "Bölüneni Bul",
+        "prompt": "Kalansız bir bölme işleminde bölen 25, bölüm 18 ise bölünen kaçtır?",
+        "answer": 450,
+        "unit": "",
+        "explanation": "450."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 19: Kalanlı Bölmede En Küçük Kalan",
+      "funIntro": "Kalan sıfırdan büyükse en az kaç olur?",
+      "hint": "Kalanlı bölmede kalan ≥ 1.",
+      "solutionSteps": "<ol><li>Bölünen = (8 · 15) + 1 = <strong>121</strong>.</li></ol>",
+      "explanation": "En küçük bölünen 121'dir.",
+      "activity": {
+        "type": "numeric",
+        "title": "En Küçük Bölünen",
+        "prompt": "Böleni 8, bölümü 15 olan kalanlı bölme işleminde bölünen EN AZ kaç olabilir?",
+        "answer": 121,
+        "unit": "",
+        "explanation": "121."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 20: Eşitlikte Verilmeyen",
+      "funIntro": "Önce bilinen tarafı hesapla.",
+      "hint": "9 · 8 = 72.",
+      "solutionSteps": "<ol><li>72 − 45 = <strong>27</strong></li></ol>",
+      "explanation": "□ = 27.",
+      "activity": {
+        "type": "numeric",
+        "title": "Verilmeyeni Bul",
+        "prompt": "9 · 8 = 45 + □ eşitliğinde □ kaçtır?",
+        "answer": 27,
+        "unit": "",
+        "explanation": "27."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 21: Eşitlikte Verilmeyen (Çıkarma)",
+      "funIntro": "14 · 5 = 70.",
+      "hint": "90 − □ = 70 → □ = ?",
+      "solutionSteps": "<ol><li>90 − 70 = <strong>20</strong></li></ol>",
+      "explanation": "□ = 20.",
+      "activity": {
+        "type": "numeric",
+        "title": "Verilmeyeni Bul",
+        "prompt": "14 · 5 = 90 − □ eşitliğinde □ kaçtır?",
+        "answer": 20,
+        "unit": "",
+        "explanation": "20."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 22: Eşit Olmayan İfadeyi Eşitle",
+      "funIntro": "İki taraf arasındaki farkı bul.",
+      "hint": "Sol: 6 · 7 = 42. Sağ: 5 · 6 = 30.",
+      "solutionSteps": "<ol><li>42 − 30 = <strong>12</strong> eklenmeli.</li></ol>",
+      "explanation": "Sağ tarafa 12 eklenirse eşitlik sağlanır.",
+      "activity": {
+        "type": "numeric",
+        "title": "Dengeye Getir",
+        "prompt": "6 · 7 ≠ 5 · 6 ifadesini eşitlemek için sağ tarafa kaç eklemeliyiz?",
+        "answer": 12,
+        "unit": "",
+        "explanation": "12."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 23: Problem — Kitap Sayfaları",
+      "funIntro": "Günlük sayfa · gün sayısı.",
+      "hint": "18 · 35 = ?",
+      "solutionSteps": "<ol><li>18 · 35 = <strong>630 sayfa</strong></li></ol>",
+      "explanation": "Toplam 630 sayfa okur.",
+      "activity": {
+        "type": "numeric",
+        "title": "Toplam Sayfa",
+        "prompt": "Günde 35 sayfa okuyan Zeynep 18 günde kaç sayfa kitap okur?",
+        "answer": 630,
+        "unit": "sayfa",
+        "explanation": "630 sayfa."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 24: Problem — Otobüs Sayısı",
+      "funIntro": "Toplam yolcuyu otobüs kapasitesine böl.",
+      "hint": "360 ÷ 45 = ?",
+      "solutionSteps": "<ol><li><strong>8</strong> otobüs</li></ol>",
+      "explanation": "8 otobüs gerekir.",
+      "activity": {
+        "type": "numeric",
+        "title": "Kaç Otobüs?",
+        "prompt": "360 öğrenci 45'er kişilik otobüslerle geziye gidiyor. Kaç otobüs gerekir?",
+        "answer": 8,
+        "unit": "otobüs",
+        "explanation": "8 otobüs."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 25: Çarpma Dizisi Görseli",
+      "funIntro": "Satır ve sütunu çarp!",
+      "hint": "5 satır · 8 sütun.",
+      "solutionSteps": "<ol><li>5 · 8 = <strong>40</strong></li></ol>",
+      "explanation": "Toplam 40 kare vardır.",
+      "activity": {
+        "type": "numeric",
+        "title": "Dizi Alanı",
+        "prompt": "Yukarıdaki dizide toplam kaç turuncu kare vardır?",
+        "answer": 40,
+        "unit": "",
+        "explanation": "5 · 8 = 40."
+      },
+      "svgHtml": "<svg viewBox=\"0 0 540 220\" width=\"100%\" style=\"max-width:540px;background:#fffbeb;border-radius:12px;border:1px solid #fde68a;\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"270\" y=\"24\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#78350f\">5 · 8 Çarpma Dizisi (5 satır · 8 sütun)</text><rect x=\"142.0\" y=\"42.0\" width=\"28\" height=\"28\" rx=\"5\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"1.2\"/><rect x=\"174.0\" y=\"42.0\" width=\"28\" height=\"28\" rx=\"5\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"1.2\"/><rect x=\"206.0\" y=\"42.0\" width=\"28\" height=\"28\" rx=\"5\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"1.2\"/><rect x=\"238.0\" y=\"42.0\" width=\"28\" height=\"28\" rx=\"5\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"1.2\"/><rect x=\"270.0\" y=\"42.0\" width=\"28\" height=\"28\" rx=\"5\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"1.2\"/><rect x=\"302.0\" y=\"42.0\" width=\"28\" height=\"28\" rx=\"5\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"1.2\"/><rect x=\"334.0\" y=\"42.0\" width=\"28\" height=\"28\" rx=\"5\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"1.2\"/><rect x=\"366.0\" y=\"42.0\" width=\"28\" height=\"28\" rx=\"5\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"1.2\"/><rect x=\"142.0\" y=\"74.0\" width=\"28\" height=\"28\" rx=\"5\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"1.2\"/><rect x=\"174.0\" y=\"74.0\" width=\"28\" height=\"28\" rx=\"5\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"1.2\"/><rect x=\"206.0\" y=\"74.0\" width=\"28\" height=\"28\" rx=\"5\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"1.2\"/><rect x=\"238.0\" y=\"74.0\" width=\"28\" height=\"28\" rx=\"5\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"1.2\"/><rect x=\"270.0\" y=\"74.0\" width=\"28\" height=\"28\" rx=\"5\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"1.2\"/><rect x=\"302.0\" y=\"74.0\" width=\"28\" height=\"28\" rx=\"5\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"1.2\"/><rect x=\"334.0\" y=\"74.0\" width=\"28\" height=\"28\" rx=\"5\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"1.2\"/><rect x=\"366.0\" y=\"74.0\" width=\"28\" height=\"28\" rx=\"5\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"1.2\"/><rect x=\"142.0\" y=\"106.0\" width=\"28\" height=\"28\" rx=\"5\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"1.2\"/><rect x=\"174.0\" y=\"106.0\" width=\"28\" height=\"28\" rx=\"5\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"1.2\"/><rect x=\"206.0\" y=\"106.0\" width=\"28\" height=\"28\" rx=\"5\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"1.2\"/><rect x=\"238.0\" y=\"106.0\" width=\"28\" height=\"28\" rx=\"5\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"1.2\"/><rect x=\"270.0\" y=\"106.0\" width=\"28\" height=\"28\" rx=\"5\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"1.2\"/><rect x=\"302.0\" y=\"106.0\" width=\"28\" height=\"28\" rx=\"5\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"1.2\"/><rect x=\"334.0\" y=\"106.0\" width=\"28\" height=\"28\" rx=\"5\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"1.2\"/><rect x=\"366.0\" y=\"106.0\" width=\"28\" height=\"28\" rx=\"5\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"1.2\"/><rect x=\"142.0\" y=\"138.0\" width=\"28\" height=\"28\" rx=\"5\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"1.2\"/><rect x=\"174.0\" y=\"138.0\" width=\"28\" height=\"28\" rx=\"5\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"1.2\"/><rect x=\"206.0\" y=\"138.0\" width=\"28\" height=\"28\" rx=\"5\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"1.2\"/><rect x=\"238.0\" y=\"138.0\" width=\"28\" height=\"28\" rx=\"5\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"1.2\"/><rect x=\"270.0\" y=\"138.0\" width=\"28\" height=\"28\" rx=\"5\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"1.2\"/><rect x=\"302.0\" y=\"138.0\" width=\"28\" height=\"28\" rx=\"5\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"1.2\"/><rect x=\"334.0\" y=\"138.0\" width=\"28\" height=\"28\" rx=\"5\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"1.2\"/><rect x=\"366.0\" y=\"138.0\" width=\"28\" height=\"28\" rx=\"5\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"1.2\"/><rect x=\"142.0\" y=\"170.0\" width=\"28\" height=\"28\" rx=\"5\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"1.2\"/><rect x=\"174.0\" y=\"170.0\" width=\"28\" height=\"28\" rx=\"5\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"1.2\"/><rect x=\"206.0\" y=\"170.0\" width=\"28\" height=\"28\" rx=\"5\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"1.2\"/><rect x=\"238.0\" y=\"170.0\" width=\"28\" height=\"28\" rx=\"5\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"1.2\"/><rect x=\"270.0\" y=\"170.0\" width=\"28\" height=\"28\" rx=\"5\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"1.2\"/><rect x=\"302.0\" y=\"170.0\" width=\"28\" height=\"28\" rx=\"5\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"1.2\"/><rect x=\"334.0\" y=\"170.0\" width=\"28\" height=\"28\" rx=\"5\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"1.2\"/><rect x=\"366.0\" y=\"170.0\" width=\"28\" height=\"28\" rx=\"5\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"1.2\"/></svg>"
+    },
+    {
+      "id": "auto_stem_G4-MAT-U3_lab_mission",
+      "badge": "🧪 Uygulamalı Sanal Laboratuvar Görevi",
+      "title": "Sanal Terazi Görevi: Eşitlikte Verilmeyen □ Değerini Bul!",
+      "funIntro": "Laboratuvar önlüğünü giy! Bu kez deney düzeneğinde hedefi kendin tuttur ve kavram şifresini tanımdan çöz!",
+      "liveSim": {
+        "scene": "balance_scale",
+        "title": "Sanal Terazi Görevi: Eşitlikte Verilmeyen □ Değerini Bul!",
+        "leftLabel": "15 · 4",
+        "leftVal": 60,
+        "rightFixed": 24,
+        "mission": {
+          "target": "balance",
+          "prompt": "15 · 4 = 24 + □ eşitliğinde teraziyi tam dengeye getiren □ sayısını ayarla!"
+        }
+      },
+      "externalLabs": [
+        {
+          "provider": "PhET Interactive Simulations",
+          "title": "Alan Modeli Çarpma Laboratuvarı (Türkçe)",
+          "url": "https://phet.colorado.edu/tr/simulations/area-model-multiplication",
+          "embedUrl": "https://phet.colorado.edu/sims/html/area-model-multiplication/latest/area-model-multiplication_all.html?locale=tr",
+          "embeddable": true,
+          "prompt": "Çok basamaklı çarpma işlemlerini alan modeliyle görsel olarak keşfet!"
+        },
+        {
+          "provider": "Mathigon Polypad",
+          "title": "Mathigon Eşitlik Terazisi ve Çarpma",
+          "url": "https://mathigon.org/polypad",
+          "embeddable": false,
+          "prompt": "Denge terazisiyle kendi matematik eşitliklerini oluştur!"
+        }
+      ],
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "definition",
+        "title": "Tanımdan Şifre Çöz (Kavram Yapbozu)",
+        "prompt": "Bu bölümde kelime ipucu yok! Bilimsel tanımları oku, harfleri dizerek ünitenin gizli şifresini çöz:",
+        "items": [
+          {
+            "word": "ÇARPIM",
+            "icon": "✖️",
+            "clue": "Çarpma işleminde çarpanların çarpılmasıyla elde edilen sonuç.",
+            "keyIndex": 0
+          },
+          {
+            "word": "BÖLÜM",
+            "icon": "➗",
+            "clue": "Bölme işleminde bölünenin bölene bölünmesiyle bulunan ana sonuç.",
+            "keyIndex": 0
+          },
+          {
+            "word": "KALAN",
+            "icon": "📦",
+            "clue": "Bölme işleminde eşit paylaşımdan sonra artan ve bölenden küçük olan sayı.",
+            "keyIndex": 0
+          },
+          {
+            "word": "EŞİTLİK",
+            "icon": "⚖️",
+            "clue": "İki tarafındaki işlemlerin değerlerinin birbirine denk olduğunu gösteren denge.",
+            "keyIndex": 0
+          }
+        ],
+        "hint": "Her tanımın kaç harfli olduğuna bak ve emin olamadığında '💡 1 Harf' butonundan destek al!",
+        "solutionSteps": "<ol><li><strong>ÇARPIM</strong>: Çarpma işleminde çarpanların çarpılmasıyla elde edilen sonuç.</li><li><strong>BÖLÜM</strong>: Bölme işleminde bölünenin bölene bölünmesiyle bulunan ana sonuç.</li><li><strong>KALAN</strong>: Bölme işleminde eşit paylaşımdan sonra artan ve bölenden küçük olan sayı.</li><li><strong>EŞİTLİK</strong>: İki tarafındaki işlemlerin değerlerinin birbirine denk olduğunu gösteren denge.</li></ol>",
+        "explanation": "Muhteşem! Tanımlardan tüm bilimsel kavramları bularak gizli şifreyi kırdın!"
+      }
+    },
+    {
+      "id": "auto_stem_G4-MAT-U3_cw_def",
+      "badge": "🧠 2. Aşama: Kavram Avcısı Bulmacası",
+      "title": "Tanımdan Kavramı Bul: Çapraz Bulmaca",
+      "funIntro": "1. Bölümde keşfettiğin terimleri şimdi kelimeler gizliyken sadece bilimsel tanımlarından bulabilir misin?",
+      "activity": {
+        "type": "crossword",
+        "mode": "definition",
+        "title": "Kavram Avcısı Çapraz Bulmacası (Tanım Modu)",
+        "prompt": "Soldaki/aşağıdaki bilimsel tanımları oku ve doğru kavramı çapraz bulmacaya yaz (Kelime kutusu kapalıdır!):",
+        "entries": [
+          {
+            "num": 1,
+            "word": "ÇARPIM",
+            "icon": "✖️",
+            "clue": "Çarpma işleminde çarpanların çarpılmasıyla elde edilen sonuç."
+          },
+          {
+            "num": 2,
+            "word": "BÖLÜM",
+            "icon": "➗",
+            "clue": "Bölme işleminde bölünenin bölene bölünmesiyle bulunan ana sonuç."
+          },
+          {
+            "num": 3,
+            "word": "KALAN",
+            "icon": "📦",
+            "clue": "Bölme işleminde eşit paylaşımdan sonra artan ve bölenden küçük olan sayı."
+          },
+          {
+            "num": 4,
+            "word": "EŞİTLİK",
+            "icon": "⚖️",
+            "clue": "İki tarafındaki işlemlerin değerlerinin birbirine denk olduğunu gösteren denge."
+          }
+        ],
+        "hint": "Kesişen harfler sana en büyük ipucunu verir! Zorlandığın kelimede '💡 1 Harf İpucu Aç' butonunu kullanabilirsin.",
+        "solutionSteps": "<ul><li><strong>1. ÇARPIM</strong> — Çarpma işleminde çarpanların çarpılmasıyla elde edilen sonuç.</li><li><strong>2. BÖLÜM</strong> — Bölme işleminde bölünenin bölene bölünmesiyle bulunan ana sonuç.</li><li><strong>3. KALAN</strong> — Bölme işleminde eşit paylaşımdan sonra artan ve bölenden küçük olan sayı.</li><li><strong>4. EŞİTLİK</strong> — İki tarafındaki işlemlerin değerlerinin birbirine denk olduğunu gösteren denge.</li></ul>",
+        "explanation": "Bravo! Artık bu ünitenin tüm bilimsel terimlerini tanımlarından anında tanıyorsun!"
+      }
+    }
+  ]
+}

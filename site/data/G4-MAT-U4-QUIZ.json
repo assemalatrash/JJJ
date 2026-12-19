@@ -1,0 +1,234 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Matematik",
+    "subjectId": "MAT",
+    "unit": 4,
+    "lang": "tr",
+    "coverImage": "assets/img/g4_mat_u4_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-MAT-U4-QUIZ",
+    "title": "4. Ünite: Kesirler, Zaman Ölçme, Veri ve Olasılık — Değerlendirme Sınavı",
+    "subtitle": "Kesir Çeşitleri • Kesir İşlemleri • Zaman Ölçme • Sütun Grafiği • Olasılık (100 Puan)",
+    "maxAttempts": 4
+  },
+  "sections": [
+    {
+      "title": "Bölüm 1: Kavram ve İşlem Becerileri",
+      "questions": [
+        {
+          "id": "u4q1",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Aşağıdaki kesirlerden hangisi BASİT KESİRDİR?",
+          "options": [
+            "7/7",
+            "9/5",
+            "4/9",
+            "11/8"
+          ],
+          "answerIndex": 2,
+          "explanation": "4 < 9 olduğu için 4/9 basit kesirdir."
+        },
+        {
+          "id": "u4q2",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "1/4, 1/7, 1/2 birim kesirlerinin küçükten büyüğe sıralanışı hangisidir?",
+          "options": [
+            "1/2 < 1/4 < 1/7",
+            "1/7 < 1/4 < 1/2",
+            "1/4 < 1/7 < 1/2",
+            "1/7 < 1/2 < 1/4"
+          ],
+          "answerIndex": 1,
+          "explanation": "Paydası en büyük olan 1/7 en küçüktür: 1/7 < 1/4 < 1/2."
+        },
+        {
+          "id": "u4q3",
+          "type": "numeric",
+          "points": 8,
+          "prompt": "72 cevizin 5/8'ini yiyen Kerem kaç ceviz yemiştir?",
+          "answer": 45,
+          "unit": "ceviz",
+          "explanation": "72 ÷ 8 = 9; 9 · 5 = 45 ceviz."
+        },
+        {
+          "id": "u4q4",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "9/10 − 4/10 işleminin sonucu kaçtır?",
+          "options": [
+            "5/10",
+            "5/0",
+            "13/10",
+            "4/10"
+          ],
+          "answerIndex": 0,
+          "explanation": "Paylar çıkarılır (9 − 4 = 5), payda aynen kalır: 5/10."
+        },
+        {
+          "id": "u4q5",
+          "type": "tf",
+          "points": 6,
+          "prompt": "2/6 kesri ile 1/3 kesri birbirine denktir.",
+          "answer": true,
+          "explanation": "1/3 kesrinin pay ve paydası 2 ile genişletilirse 2/6 elde edilir."
+        },
+        {
+          "id": "u4q6",
+          "type": "numeric",
+          "points": 7,
+          "prompt": "3 saat 40 dakika toplam kaç dakikadır?",
+          "answer": 220,
+          "unit": "dakika",
+          "explanation": "3 · 60 = 180; 180 + 40 = 220 dakika."
+        },
+        {
+          "id": "u4q7",
+          "type": "numeric",
+          "points": 7,
+          "prompt": "5 dakika 15 saniye toplam kaç saniyedir?",
+          "answer": 315,
+          "unit": "saniye",
+          "explanation": "5 · 60 = 300; 300 + 15 = 315 saniye."
+        }
+      ]
+    },
+    {
+      "title": "Bölüm 2: Uygulama ve Problem Çözme",
+      "questions": [
+        {
+          "id": "u4q8",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Saat 10.50'de başlayan bir gezi 2 saat 30 dakika sürdü. Gezi saat kaçta bitmiştir?",
+          "options": [
+            "12.20",
+            "13.10",
+            "13.20",
+            "13.30"
+          ],
+          "answerIndex": 2,
+          "explanation": "10.50 + 2 saat = 12.50; +30 dk = 13.20."
+        },
+        {
+          "id": "u4q9",
+          "type": "numeric",
+          "points": 7,
+          "prompt": "8 hafta 5 gün toplam kaç gündür?",
+          "answer": 61,
+          "unit": "gün",
+          "explanation": "8 · 7 = 56; 56 + 5 = 61 gün."
+        },
+        {
+          "id": "u4q10",
+          "type": "mcq",
+          "points": 7,
+          "svgHtml": "<svg viewBox=\"0 0 560 215\" width=\"100%\" style=\"max-width:560px;background:#ffffff;border-radius:12px;border:1px solid #cbd5e1;\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"280\" y=\"24\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#0f172a\">Soru 10: Kulüp Öğrenci Sayıları</text><line x1=\"65\" y1=\"45\" x2=\"65\" y2=\"175\" stroke=\"#334155\" stroke-width=\"2\"/><line x1=\"65\" y1=\"175\" x2=\"525\" y2=\"175\" stroke=\"#334155\" stroke-width=\"2\"/><line x1=\"65\" y1=\"175\" x2=\"520\" y2=\"175\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"56\" y=\"179\" text-anchor=\"end\" font-size=\"11\" fill=\"#475569\">0</text><line x1=\"65\" y1=\"145\" x2=\"520\" y2=\"145\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"56\" y=\"149\" text-anchor=\"end\" font-size=\"11\" fill=\"#475569\">5</text><line x1=\"65\" y1=\"115\" x2=\"520\" y2=\"115\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"56\" y=\"119\" text-anchor=\"end\" font-size=\"11\" fill=\"#475569\">10</text><line x1=\"65\" y1=\"85\" x2=\"520\" y2=\"85\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"56\" y=\"89\" text-anchor=\"end\" font-size=\"11\" fill=\"#475569\">15</text><line x1=\"65\" y1=\"55\" x2=\"520\" y2=\"55\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"56\" y=\"59\" text-anchor=\"end\" font-size=\"11\" fill=\"#475569\">20</text><rect x=\"90\" y=\"103.0\" width=\"65\" height=\"72.0\" rx=\"5\" fill=\"#3b82f6\"/><text x=\"122.5\" y=\"97.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#0f172a\">12</text><text x=\"122.5\" y=\"196\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#334155\">Müzik</text><rect x=\"183\" y=\"79.0\" width=\"65\" height=\"96.0\" rx=\"5\" fill=\"#f59e0b\"/><text x=\"215.5\" y=\"73.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#0f172a\">16</text><text x=\"215.5\" y=\"196\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#334155\">Resim</text><rect x=\"276\" y=\"115.0\" width=\"65\" height=\"60.0\" rx=\"5\" fill=\"#10b981\"/><text x=\"308.5\" y=\"109.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#0f172a\">10</text><text x=\"308.5\" y=\"196\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#334155\">Satranç</text><rect x=\"369\" y=\"67.0\" width=\"65\" height=\"108.0\" rx=\"5\" fill=\"#ec4899\"/><text x=\"401.5\" y=\"61.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#0f172a\">18</text><text x=\"401.5\" y=\"196\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#334155\">Robotik</text></svg>",
+          "prompt": "Yukarıdaki sütun grafiğine göre Robotik kulübündeki öğrenci sayısı Satranç kulübünden kaç fazladır?",
+          "options": [
+            "6",
+            "7",
+            "8",
+            "10"
+          ],
+          "answerIndex": 2,
+          "explanation": "Robotik: 18, Satranç: 10. Fark: 18 − 10 = 8."
+        },
+        {
+          "id": "u4q11",
+          "type": "numeric",
+          "points": 7,
+          "prompt": "Soru 10'daki sütun grafiğinde dört kulüpte toplam kaç öğrenci vardır?",
+          "answer": 56,
+          "unit": "öğrenci",
+          "explanation": "12 + 16 + 10 + 18 = 56 öğrenci."
+        },
+        {
+          "id": "u4q12",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "İçinde sadece 10 mavi kalem bulunan bir kutudan rastgele çekilen kalemin mavi olması nasıl bir olaydır?",
+          "options": [
+            "İmkânsız",
+            "Olabilir",
+            "Az olası",
+            "Kesin"
+          ],
+          "answerIndex": 3,
+          "explanation": "Tüm kalemler mavi olduğu için mavi gelmesi kesin bir olaydır."
+        },
+        {
+          "id": "u4q13",
+          "type": "tf",
+          "points": 6,
+          "prompt": "Artık bir yılda toplam 366 gün vardır.",
+          "answer": true,
+          "explanation": "Doğru! Artık yıllarda Şubat 29 gün çektiği için yıl 366 gün olur."
+        },
+        {
+          "id": "u4q14",
+          "type": "problem3line",
+          "points": 10,
+          "image": "assets/img/g4_mat_u4_cover.webp",
+          "imageCaption": "Kesir problemi",
+          "prompt": "96 sayfalık bir kitabın 3/8'ünü okuyan Ayşe kaç sayfa okumuştur?",
+          "line1": [
+            {
+              "t": "text",
+              "v": "Okunan = (96 ÷ 8)"
+            },
+            {
+              "t": "slot",
+              "id": "u4q_s1",
+              "options": [
+                "+",
+                "−",
+                "·"
+              ],
+              "answer": "·"
+            },
+            {
+              "t": "text",
+              "v": "Pay"
+            }
+          ],
+          "line2": [
+            {
+              "t": "text",
+              "v": "Okunan ="
+            },
+            {
+              "t": "input",
+              "id": "u4q_i1",
+              "answer": 12
+            },
+            {
+              "t": "text",
+              "v": "·"
+            },
+            {
+              "t": "input",
+              "id": "u4q_i2",
+              "answer": 3
+            }
+          ],
+          "line3": {
+            "label": "Okunan =",
+            "answer": 36,
+            "tolerance": 0.01,
+            "unit": "(sayfa)",
+            "unitOptions": [
+              "(sayfa)",
+              "(dakika)",
+              "(TL)",
+              "(dilim)"
+            ]
+          },
+          "explanation": "96 ÷ 8 = 12; 12 · 3 = 36 sayfa."
+        }
+      ]
+    }
+  ]
+}

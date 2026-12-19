@@ -1,0 +1,411 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Fen Bilimleri",
+    "subjectId": "FEN",
+    "unit": 1,
+    "lang": "tr",
+    "coverImage": "assets/img/g4_fen_u1_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-FEN-U1-LESSON",
+    "title": "1. Ünite: Bilime Yolculuk",
+    "subtitle": "Bilimin Doğası • Bilimsel Yöntem ve Mühendislik Tasarımı • Laboratuvar Güvenliği • Güvenilir Bilgi Kaynakları"
+  },
+  "cheatSheetHtml": "<div class=\"cheat-sheet\">\n      <h3>🔬 1. Ünite Hızlı Özet — Bilime Yolculuk</h3>\n      <ul>\n        <li><strong>Bilimin Özellikleri:</strong> Kanıta dayalıdır, güvenilirdir, yeni bulgularla değişip gelişebilir, merak ve yaratıcılık gerektirir.</li>\n        <li><strong>Bilimsel Yöntem:</strong> Soru sorma → Araştırma → Tahmin → Deney/Gözlem → Sonuç çıkarma → Paylaşma.</li>\n        <li><strong>Mühendislik Tasarımı:</strong> Problem belirleme → Çözüm üretme → Planlama → Prototip yapma → Test etme ve geliştirme.</li>\n        <li><strong>Güvenlik:</strong> Önlük, gözlük ve eldiven kullan; öğretmen izni olmadan hiçbir maddeye dokunma, tatma veya koklama.</li>\n        <li><strong>Güvenilir Kaynak:</strong> <code>.gov.tr</code> ve <code>.edu.tr</code> uzantılı siteler, bilimsel kitaplar ve alan uzmanları; başkasının eserini izinsiz kopyalamamak fikrî mülkiyettir.</li>\n      </ul>\n    </div>",
+  "slides": [
+    {
+      "stage": "A",
+      "title": "Bilim İnsanı Gibi Merak Etmek",
+      "curiosityHook": "Gökyüzünün neden mavi göründüğünü ya da bir yaprağın neden sonbaharda sarardığını hiç merak ettin mi?",
+      "image": "assets/img/g4_fen_u1_cover.webp",
+      "imageCaption": "Bilimsel keşif her zaman iyi bir soruyla başlar.",
+      "bodyHtml": "<p>Çevremizdeki olayları anlamaya çalışırken sorduğumuz <strong>\"Neden?\"</strong> ve <strong>\"Nasıl?\"</strong> soruları bilime atılan ilk adımdır. Bilim insanları gözlem yapar, veri toplar ve tahminlerini deneylerle sınar.</p>",
+      "activity": {
+        "type": "tf",
+        "prompt": "Bilimsel bir araştırmanın başlangıç noktası genellikle merak etmek ve soru sormaktır.",
+        "answer": true,
+        "explanation": "Doğru! Merak ve gözlem, bilimsel soruların doğmasını sağlar."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Gözlem mi, Tahmin mi?",
+      "curiosityHook": "Pencereden baktığında sokakların ıslak olduğunu gördün. Yağmur yağdığını mı gördün, yoksa bunu tahmin mi ettin?",
+      "bodyHtml": "<p>Beş duyu organımızla veya ölçüm araçlarıyla doğrudan fark ettiğimiz bilgiler <strong>gözlemdir</strong>. Gözlemlere dayanarak ileri sürdüğümüz olası açıklamalar ise <strong>tahmindir</strong>.</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Aşağıdakilerden hangisi doğrudan bir gözlemdir?",
+        "options": [
+          "Saksıdaki toprağın nemli ve koyu renkli olması",
+          "Bitkinin yarın iki kat uzayacağını düşünmek",
+          "Dün gece kesin fırtına çıktığını varsaymak",
+          "Suyun gelecek hafta biteceğini tahmin etmek"
+        ],
+        "answerIndex": 0,
+        "explanation": "Toprağın nemli ve koyu renkli olması duyu organlarıyla doğrudan gözlemlenir."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Deney Yaparken Neden Dikkatli Oluruz?",
+      "curiosityHook": "Mutfakta sıcak tencereyi tutarken bez kullanırız; peki fen laboratuvarında bizi hangi kurallar korur?",
+      "svgHtml": "<svg viewBox=\"0 0 640 210\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:12px;background:#fffbeb;\">\n  <text x=\"320\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#92400e\">Laboratuvar Güvenlik Sembolleri</text>\n  <g font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\">\n    <rect x=\"20\" y=\"46\" width=\"140\" height=\"68\" rx=\"10\" fill=\"#fef3c7\" stroke=\"#f59e0b\" stroke-width=\"2\"/>\n    <text x=\"90\" y=\"74\" font-size=\"22\">🥽</text><text x=\"90\" y=\"98\" font-weight=\"bold\" fill=\"#78350f\">Göz Güvenliği</text>\n    <rect x=\"174\" y=\"46\" width=\"140\" height=\"68\" rx=\"10\" fill=\"#fef3c7\" stroke=\"#f59e0b\" stroke-width=\"2\"/>\n    <text x=\"244\" y=\"74\" font-size=\"22\">🧤</text><text x=\"244\" y=\"98\" font-weight=\"bold\" fill=\"#78350f\">El Güvenliği</text>\n    <rect x=\"328\" y=\"46\" width=\"140\" height=\"68\" rx=\"10\" fill=\"#fee2e2\" stroke=\"#ef4444\" stroke-width=\"2\"/>\n    <text x=\"398\" y=\"74\" font-size=\"22\">⚡</text><text x=\"398\" y=\"98\" font-weight=\"bold\" fill=\"#991b1b\">Elektrik Tehlikesi</text>\n    <rect x=\"482\" y=\"46\" width=\"138\" height=\"68\" rx=\"10\" fill=\"#fee2e2\" stroke=\"#ef4444\" stroke-width=\"2\"/>\n    <text x=\"551\" y=\"74\" font-size=\"22\">🔥</text><text x=\"551\" y=\"98\" font-weight=\"bold\" fill=\"#991b1b\">Isı / Yanıcı Madde</text>\n\n    <rect x=\"20\" y=\"126\" width=\"140\" height=\"68\" rx=\"10\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"2\"/>\n    <text x=\"90\" y=\"154\" font-size=\"22\">🥼</text><text x=\"90\" y=\"178\" font-weight=\"bold\" fill=\"#075985\">Önlük / Giysi</text>\n    <rect x=\"174\" y=\"126\" width=\"140\" height=\"68\" rx=\"10\" fill=\"#fce7f3\" stroke=\"#db2777\" stroke-width=\"2\"/>\n    <text x=\"244\" y=\"154\" font-size=\"22\">🧪</text><text x=\"244\" y=\"178\" font-weight=\"bold\" fill=\"#831843\">Kırılabilir Cam</text>\n    <rect x=\"328\" y=\"126\" width=\"140\" height=\"68\" rx=\"10\" fill=\"#ffedd5\" stroke=\"#ea580c\" stroke-width=\"2\"/>\n    <text x=\"398\" y=\"154\" font-size=\"22\">✂️</text><text x=\"398\" y=\"178\" font-weight=\"bold\" fill=\"#9a3412\">Kesici / Delici</text>\n    <rect x=\"482\" y=\"126\" width=\"138\" height=\"68\" rx=\"10\" fill=\"#f3e8ff\" stroke=\"#9333ea\" stroke-width=\"2\"/>\n    <text x=\"551\" y=\"154\" font-size=\"22\">☠️</text><text x=\"551\" y=\"178\" font-weight=\"bold\" fill=\"#581c87\">Zehirli Madde</text>\n  </g>\n</svg>",
+      "bodyHtml": "<p>Fen etkinliklerinde cam malzemeler kırılabilir, sıcak nesneler el yakabilir veya bazı sıvılar cilde zarar verebilir. Bu nedenle deney öncesinde <strong>güvenlik sembollerini</strong> tanımak çok önemlidir.</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Deney sırasında gözümüze sıvı sıçramasını önlemek için hangisini takmalıyız?",
+        "options": [
+          "Güneş şemsiyesi",
+          "Koruyucu gözlük",
+          "Kulaklık",
+          "Yün şapka"
+        ],
+        "answerIndex": 1,
+        "explanation": "Koruyucu gözlük, sıvı sıçramalarına ve küçük parçalara karşı gözlerimizi korur."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Mühendisler Ne İş Yapar?",
+      "curiosityHook": "Yağmurda ıslanmayan bir okul çantası tasarlamak istesen ilk olarak neyi düşünürdün?",
+      "bodyHtml": "<p>Bilim insanları doğayı anlamaya çalışır; <strong>mühendisler</strong> ise bilimsel bilgileri kullanarak günlük yaşamdaki sorunlara pratik ürünler ve çözümler tasarlar.</p>",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "Günlük yaşamdaki bir sorunu çözmek için yeni bir araç veya model tasarlayan uzmanlara ___ denir.",
+        "wordBank": [
+          "mühendis",
+          "ressam",
+          "hakem",
+          "şoför"
+        ],
+        "answer": "mühendis",
+        "explanation": "Mühendisler bilimsel bilgileri kullanarak sorunlara yönelik tasarımlar geliştirir."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Her Duyduğumuz Bilgi Doğru mu?",
+      "curiosityHook": "İnternette gördüğün her başlık doğru olabilir mi? Bir bilginin doğruluğunu nasıl anlarsın?",
+      "bodyHtml": "<p>Günümüzde bilgiye ulaşmak çok kolaydır ancak her kaynak güvenilir değildir. Bir bilgiyi paylaşmadan önce <strong>resmî, bilimsel ve güncel</strong> kaynaklardan kontrol etmeliyiz.</p>",
+      "activity": {
+        "type": "tf",
+        "prompt": "İnternette en çok beğenilen paylaşım her zaman en doğru bilimsel bilgidir.",
+        "answer": false,
+        "explanation": "Yanlış! Beğeni sayısı bilimsel doğruluğu göstermez; güvenilir kaynaklar kontrol edilmelidir."
+      }
+    },
+    {
+      "id": "auto_stem_G4-FEN-U1_cw_disc",
+      "stage": "A",
+      "badge": "🧩 1. Aşama: Keşif Bulmacası",
+      "title": "Yeni Kavramları Keşfet: Çapraz Bulmaca",
+      "curiosityHook": "Bu ünitede karşılaşacağın temel bilimsel kavramları eğlenceli bulmacayla önceden tanı!",
+      "bodyHtml": "<p>Aşağıdaki <strong>Yeni Kavramlar Kutusundan</strong> terimleri incele ve bulmacadaki yerlerine yerleştir. Bu aşamada amacımız yeni kelimeleri tanımak; 2. Bölümde aynı kavramları sadece <em>tanımlarından</em> kendin bulacaksın!</p>",
+      "activity": {
+        "type": "crossword",
+        "mode": "discovery",
+        "title": "Keşif Çapraz Bulmacası (Kelime Kutusu Açık)",
+        "prompt": "Önce bir ipucu satırına tıkla, sonra yukarıdaki kavram kutusundan uygun kelimeyi seç veya harfleri yaz!",
+        "entries": [
+          {
+            "num": 1,
+            "word": "GÖZLEM",
+            "icon": "👀",
+            "clue": "Duyu organları veya araçlarla çevremizdeki olayları dikkatle inceleme."
+          },
+          {
+            "num": 2,
+            "word": "DENEY",
+            "icon": "🧪",
+            "clue": "Bir tahmini test etmek için kontrollü şartlarda yapılan bilimsel uygulama."
+          },
+          {
+            "num": 3,
+            "word": "HİPOTEZ",
+            "icon": "💡",
+            "clue": "Bir bilimsel soruya verilen, test edilmeye hazır geçici çözüm önerisi."
+          },
+          {
+            "num": 4,
+            "word": "ÖNLÜK",
+            "icon": "🥼",
+            "clue": "Laboratuvarda çalışırken giysilerimizi ve cildimizi koruyan güvenlik giysisi."
+          }
+        ],
+        "explanation": "Harika! Ünitenin 4 temel kavramını başarıyla keşfettin ve zihnine yerleştirdin!"
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Bilimsel Bilginin Temel Özellikleri",
+      "bodyHtml": "<div class='info-card'><p>Bilimsel bilgi rastgele ortaya çıkmaz; şu temel özelliklere sahiptir:</p><ul><li><strong>Kanıta dayalıdır:</strong> Deney ve gözlem sonuçlarıyla desteklenir.</li><li><strong>Güvenilirdir:</strong> Farklı bilim insanları aynı deneyi tekrarladığında benzer sonuçlara ulaşır.</li><li><strong>Değişebilir:</strong> Yeni teknolojiler ve yeni kanıtlar ortaya çıktıkça güncellenebilir.</li><li><strong>Merak ve yaratıcılık içerir:</strong> Yeni sorular üretmek hayal gücü gerektirir.</li></ul></div>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Bilimsel bilginin zamanla yeni kanıtlar ışığında güncellenebilmesi onun hangi özelliğini gösterir?",
+        "options": [
+          "Kesinlikle değişmez olmasını",
+          "Kanıtsız olmasını",
+          "Değişebilir olmasını",
+          "Tahmine kapalı olmasını"
+        ],
+        "answerIndex": 2,
+        "explanation": "Yeni bulgular elde edildiğinde bilimsel açıklamalar geliştirilebilir veya değişebilir."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Bilimsel Yöntem Basamakları",
+      "svgHtml": "<svg viewBox=\"0 0 640 200\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:12px;background:#f0f9ff;\">\n  <text x=\"320\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#0369a1\">Bilimsel Yöntem Basamakları</text>\n  <g font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\">\n    <rect x=\"16\" y=\"54\" width=\"90\" height=\"64\" rx=\"10\" fill=\"#0284c7\"/><text x=\"61\" y=\"82\" fill=\"#fff\">1. Soru</text><text x=\"61\" y=\"99\" fill=\"#e0f2fe\">Sorma</text>\n    <path d=\"M108 86 L122 86\" stroke=\"#0369a1\" stroke-width=\"3\" marker-end=\"url(#arr)\"/>\n    <rect x=\"124\" y=\"54\" width=\"90\" height=\"64\" rx=\"10\" fill=\"#0d9488\"/><text x=\"169\" y=\"82\" fill=\"#fff\">2. Araştırma</text><text x=\"169\" y=\"99\" fill=\"#ccfbf1\">Yapma</text>\n    <path d=\"M216 86 L230 86\" stroke=\"#0369a1\" stroke-width=\"3\"/>\n    <rect x=\"232\" y=\"54\" width=\"90\" height=\"64\" rx=\"10\" fill=\"#2563eb\"/><text x=\"277\" y=\"82\" fill=\"#fff\">3. Tahmin</text><text x=\"277\" y=\"99\" fill=\"#dbeafe\">Etme</text>\n    <path d=\"M324 86 L338 86\" stroke=\"#0369a1\" stroke-width=\"3\"/>\n    <rect x=\"340\" y=\"54\" width=\"90\" height=\"64\" rx=\"10\" fill=\"#7c3aed\"/><text x=\"385\" y=\"82\" fill=\"#fff\">4. Deney</text><text x=\"385\" y=\"99\" fill=\"#ede9fe\">Yapma</text>\n    <path d=\"M432 86 L446 86\" stroke=\"#0369a1\" stroke-width=\"3\"/>\n    <rect x=\"448\" y=\"54\" width=\"84\" height=\"64\" rx=\"10\" fill=\"#ea580c\"/><text x=\"490\" y=\"82\" fill=\"#fff\">5. Sonuç</text><text x=\"490\" y=\"99\" fill=\"#ffedd5\">Çıkarma</text>\n    <path d=\"M534 86 L546 86\" stroke=\"#0369a1\" stroke-width=\"3\"/>\n    <rect x=\"548\" y=\"54\" width=\"78\" height=\"64\" rx=\"10\" fill=\"#16a34a\"/><text x=\"587\" y=\"82\" fill=\"#fff\">6. Paylaşma</text><text x=\"587\" y=\"99\" fill=\"#dcfce7\">ve Sunum</text>\n  </g>\n  <rect x=\"60\" y=\"138\" width=\"520\" height=\"42\" rx=\"10\" fill=\"#e0f2fe\" stroke=\"#38bdf8\" stroke-width=\"1.5\"/>\n  <text x=\"320\" y=\"164\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#0c4a6e\">Bilimsel bilgi kanıta dayalıdır, güvenilirdir ve yeni kanıtlarla gelişip değişebilir.</text>\n</svg>",
+      "bodyHtml": "<p>Bir problemi bilimsel olarak araştırırken düzenli bir yol izleriz: <strong>1) Soru sorma, 2) Araştırma yapma, 3) Tahmin (hipotez) oluşturma, 4) Deney ve gözlem yapma, 5) Verileri değerlendirip sonuç çıkarma, 6) Sonuçları paylaşma.</strong></p>",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Bilimsel yöntem basamaklarını açıklamalarıyla eşleştir.",
+        "pairs": [
+          {
+            "id": "p1",
+            "left": "Soru sorma",
+            "right": "Merak edilen problemi belirleme"
+          },
+          {
+            "id": "p2",
+            "left": "Tahmin etme",
+            "right": "Deney öncesi olası sonucu öngörme"
+          },
+          {
+            "id": "p3",
+            "left": "Deney yapma",
+            "right": "Tahmini kontrollü olarak test etme"
+          },
+          {
+            "id": "p4",
+            "left": "Sonuç paylaşma",
+            "right": "Bulguları grafik ve raporla sunma"
+          }
+        ],
+        "explanation": "Her basamak bilimsel araştırmanın güvenilirliğini artırır."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Kontrollü Deneyde Değişkenler",
+      "bodyHtml": "<p>Adil bir deney yapmak için yalnızca test ettiğimiz <strong>tek bir özelliği değiştirir</strong>, diğer tüm koşulları aynı tutarız. Örneğin, güneş ışığının bitki büyümesine etkisini ölçerken iki saksıya da <em>aynı miktar su ve aynı toprak</em> koyar, sadece ışık durumunu farklı yaparız.</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Sıcaklığın şekerin suda çözünme hızına etkisini test eden bir öğrenci hangisini farklı tutmalıdır?",
+        "options": [
+          "Bardaktaki su miktarını",
+          "Kullanılan şeker miktarını",
+          "Bardakların boyutunu",
+          "Suyun sıcaklığını"
+        ],
+        "answerIndex": 3,
+        "explanation": "Araştırılan etken sıcaklık olduğu için yalnızca suyun sıcaklığı değiştirilmelidir."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Mühendislik Tasarım Süreci",
+      "bodyHtml": "<p>Mühendislik tasarım döngüsü 5 temel adımdan oluşur:</p><ol><li><strong>Problemi Tanımla:</strong> İhtiyacı ve sınırları belirle.</li><li><strong>Çözüm Üret:</strong> Birden fazla fikir çiz ve karşılaştır.</li><li><strong>Planla:</strong> Malzeme listesini ve aşamaları yaz.</li><li><strong>Tasarla (Prototip):</strong> İlk örneği oluştur.</li><li><strong>Test Et ve Geliştir:</strong> Eksikleri gör ve tasarımı iyileştir.</li></ol>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Bir köprü maketini yaptıktan sonra üzerine ağırlık koyup dayanıklılığını ölçmek tasarım sürecinin hangi aşamasıdır?",
+        "options": [
+          "Test etme ve geliştirme",
+          "Problemi tanımlama",
+          "Malzeme listesi yazma",
+          "Fikir toplama"
+        ],
+        "answerIndex": 0,
+        "explanation": "Prototipi deneyip eksiklerini görmek test etme ve geliştirme aşamasıdır."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Bilim ve Mühendislik Farkı",
+      "bodyHtml": "<p><strong>Bilim</strong> \"Doğada bu olay neden gerçekleşiyor?\" sorusuna yanıt arar. <strong>Mühendislik</strong> ise \"Bu bilgiyi kullanarak hayatı kolaylaştıran nasıl bir araç yapabilirim?\" sorusuna odaklanır. İkisi birbirini destekler.</p>",
+      "activity": {
+        "type": "sortBuckets",
+        "prompt": "Örnekleri Bilimsel Araştırma ve Mühendislik Tasarımı olarak sınıflandır.",
+        "buckets": [
+          {
+            "id": "bilim",
+            "label": "Bilimsel Araştırma"
+          },
+          {
+            "id": "muh",
+            "label": "Mühendislik Tasarımı"
+          }
+        ],
+        "items": [
+          {
+            "id": "i1",
+            "label": "Kuşların göç yollarını gözlemlemek",
+            "bucketId": "bilim",
+            "bucket": "bilim"
+          },
+          {
+            "id": "i2",
+            "label": "Ses geçirmeyen kulaklık tasarlamak",
+            "bucketId": "muh",
+            "bucket": "muh"
+          },
+          {
+            "id": "i3",
+            "label": "Buzun erime sıcaklığını ölçmek",
+            "bucketId": "bilim",
+            "bucket": "bilim"
+          },
+          {
+            "id": "i4",
+            "label": "Yağmur suyunu toplayan oluk yapmak",
+            "bucketId": "muh",
+            "bucket": "muh"
+          }
+        ],
+        "explanation": "Doğayı keşfetmek bilim, ihtiyaca yönelik araç üretmek mühendisliktir."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Laboratuvar Güvenlik Kuralları",
+      "svgHtml": "<svg viewBox=\"0 0 640 210\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:12px;background:#fffbeb;\">\n  <text x=\"320\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#92400e\">Laboratuvar Güvenlik Sembolleri</text>\n  <g font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\">\n    <rect x=\"20\" y=\"46\" width=\"140\" height=\"68\" rx=\"10\" fill=\"#fef3c7\" stroke=\"#f59e0b\" stroke-width=\"2\"/>\n    <text x=\"90\" y=\"74\" font-size=\"22\">🥽</text><text x=\"90\" y=\"98\" font-weight=\"bold\" fill=\"#78350f\">Göz Güvenliği</text>\n    <rect x=\"174\" y=\"46\" width=\"140\" height=\"68\" rx=\"10\" fill=\"#fef3c7\" stroke=\"#f59e0b\" stroke-width=\"2\"/>\n    <text x=\"244\" y=\"74\" font-size=\"22\">🧤</text><text x=\"244\" y=\"98\" font-weight=\"bold\" fill=\"#78350f\">El Güvenliği</text>\n    <rect x=\"328\" y=\"46\" width=\"140\" height=\"68\" rx=\"10\" fill=\"#fee2e2\" stroke=\"#ef4444\" stroke-width=\"2\"/>\n    <text x=\"398\" y=\"74\" font-size=\"22\">⚡</text><text x=\"398\" y=\"98\" font-weight=\"bold\" fill=\"#991b1b\">Elektrik Tehlikesi</text>\n    <rect x=\"482\" y=\"46\" width=\"138\" height=\"68\" rx=\"10\" fill=\"#fee2e2\" stroke=\"#ef4444\" stroke-width=\"2\"/>\n    <text x=\"551\" y=\"74\" font-size=\"22\">🔥</text><text x=\"551\" y=\"98\" font-weight=\"bold\" fill=\"#991b1b\">Isı / Yanıcı Madde</text>\n\n    <rect x=\"20\" y=\"126\" width=\"140\" height=\"68\" rx=\"10\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"2\"/>\n    <text x=\"90\" y=\"154\" font-size=\"22\">🥼</text><text x=\"90\" y=\"178\" font-weight=\"bold\" fill=\"#075985\">Önlük / Giysi</text>\n    <rect x=\"174\" y=\"126\" width=\"140\" height=\"68\" rx=\"10\" fill=\"#fce7f3\" stroke=\"#db2777\" stroke-width=\"2\"/>\n    <text x=\"244\" y=\"154\" font-size=\"22\">🧪</text><text x=\"244\" y=\"178\" font-weight=\"bold\" fill=\"#831843\">Kırılabilir Cam</text>\n    <rect x=\"328\" y=\"126\" width=\"140\" height=\"68\" rx=\"10\" fill=\"#ffedd5\" stroke=\"#ea580c\" stroke-width=\"2\"/>\n    <text x=\"398\" y=\"154\" font-size=\"22\">✂️</text><text x=\"398\" y=\"178\" font-weight=\"bold\" fill=\"#9a3412\">Kesici / Delici</text>\n    <rect x=\"482\" y=\"126\" width=\"138\" height=\"68\" rx=\"10\" fill=\"#f3e8ff\" stroke=\"#9333ea\" stroke-width=\"2\"/>\n    <text x=\"551\" y=\"154\" font-size=\"22\">☠️</text><text x=\"551\" y=\"178\" font-weight=\"bold\" fill=\"#581c87\">Zehirli Madde</text>\n  </g>\n</svg>",
+      "bodyHtml": "<p>Laboratuvarda çalışırken: <ul><li>Önlük, gözlük ve gerektiğinde eldiven giyeriz.</li><li>Hiçbir deney maddesini <strong>tatmayız ve doğrudan koklamayız</strong>.</li><li>Kırılan camlara çıplak elle dokunmayız, hemen öğretmenimize haber veririz.</li><li>Deney bitiminde masayı temizler ve ellerimizi sabunla yıkarız.</li></ul></p>",
+      "activity": {
+        "type": "tf",
+        "prompt": "Laboratuvarda tanımadığımız bir sıvının ne olduğunu anlamak için azıcık tadına bakabiliriz.",
+        "answer": false,
+        "explanation": "Asla! Bilinmeyen maddeler zehirli veya yakıcı olabilir; tadına bakılmaz ve koklanmaz."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Güvenlik Sembollerini Tanıma",
+      "bodyHtml": "<p>Deney föylerinde yer alan semboller bizi olası tehlikelere karşı uyarır: <strong>Kırılabilir cam</strong> (dikkatli tut), <strong>Isı güvenliği</strong> (eldiven/maşa kullan), <strong>Elektrik güvenliği</strong> (ıslak elle dokunma), <strong>Kesici cisim</strong> (makası uçtan tutma), <strong>Zehirli madde</strong> (soluma/yutma).</p>",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Güvenlik uyarısını alınacak önlemle eşleştir.",
+        "pairs": [
+          {
+            "id": "g1",
+            "left": "Elektrik güvenliği",
+            "right": "Islak ellerle prize veya kabloya dokunmamak"
+          },
+          {
+            "id": "g2",
+            "left": "Isı güvenliği",
+            "right": "Sıcak kapları maşa veya ısı eldiveniyle tutmak"
+          },
+          {
+            "id": "g3",
+            "left": "Kırılabilir cam",
+            "right": "Beher ve tüpleri masanın kenarına koymamak"
+          },
+          {
+            "id": "g4",
+            "left": "Kesici cisim",
+            "right": "Makası arkadaşımıza sapından uzatmak"
+          }
+        ],
+        "explanation": "Her güvenlik sembolü kazaları önlemek için somut bir davranış hatırlatır."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Güvenilir Bilgi Kaynakları",
+      "bodyHtml": "<p>Araştırma yaparken güvenilir kaynakları seçmeliyiz: <strong><code>.gov.tr</code></strong> (resmî devlet kurumları), <strong><code>.edu.tr</code></strong> (üniversiteler), bilimsel ansiklopediler, ders kitapları ve alan uzmanları güvenilirdir. Kaynağı belirsiz sosyal medya paylaşımları tek başına güvenilir kabul edilmez.</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Hava kirliliği hakkında ödev hazırlayan bir öğrenci için en güvenilir internet adresi uzantısı hangisidir?",
+        "options": [
+          "Reklam ağırlıklı dedikodu bloğu",
+          ".gov.tr veya .edu.tr",
+          "Kaynağı belirsiz zincir mesaj",
+          "Yazar adı olmayan forum sitesi"
+        ],
+        "answerIndex": 1,
+        "explanation": "Resmî kurum (.gov.tr) ve üniversite (.edu.tr) siteleri denetlenen güvenilir kaynaklardır."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Fikrî Mülkiyet ve Kaynak Gösterme",
+      "bodyHtml": "<p>Bir yazarın, bilim insanının ya da tasarımcının ürettiği eser, buluş ve metinler üzerindeki yasal haklarına <strong>fikrî mülkiyet hakkı</strong> denir. Başkasının yazısını veya fotoğrafını kendi çalışmamızda kullanırken mutlaka <strong>kaynak göstermeli</strong> ve izinsiz kopyalamamalıyız.</p>",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "Bir araştırmada yararlandığımız kitabın veya internet sitesinin adını çalışmamızın sonuna yazmaya ___ gösterme denir.",
+        "wordBank": [
+          "kaynak",
+          "reklam",
+          "tahmin",
+          "deney"
+        ],
+        "answer": "kaynak",
+        "explanation": "Kaynak göstermek, emeğe saygı göstermenin ve bilimsel dürüstlüğün gereğidir."
+      }
+    },
+    {
+      "id": "auto_stem_G4-FEN-U1_lab_explore",
+      "stage": "B",
+      "badge": "🧪 Sanal Laboratuvar (Keşif)",
+      "title": "Kontrollü Bitki Deneyi ve Bilimsel Yöntem Laboratuvarı",
+      "curiosityHook": "Bilim ve matematik deneyerek öğrenilir! Aşağıdaki sanal laboratuvarda değişkenlerle oyna ve sonucu kendi gözlerinle gör.",
+      "liveSim": {
+        "scene": "science_method",
+        "title": "Kontrollü Bitki Deneyi ve Bilimsel Yöntem Laboratuvarı"
+      },
+      "externalLabs": [
+        {
+          "provider": "JavaLab",
+          "title": "JavaLab Biyoloji ve Bilim Simülasyonları",
+          "url": "https://javalab.org/en/category/biology_en/",
+          "embeddable": false,
+          "prompt": "Canlılar ve bilimsel deney simülasyonlarını yeni sekmede keşfet!"
+        }
+      ],
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "discovery",
+        "title": "Kavram Keşif Yapbozu",
+        "prompt": "Laboratuvarda gözlemlediğin kavramların harf taşlarını birleştirerek ünitenin altın şifresini aç!",
+        "items": [
+          {
+            "word": "GÖZLEM",
+            "icon": "👀",
+            "clue": "Duyu organları veya araçlarla çevremizdeki olayları dikkatle inceleme.",
+            "keyIndex": 0
+          },
+          {
+            "word": "DENEY",
+            "icon": "🧪",
+            "clue": "Bir tahmini test etmek için kontrollü şartlarda yapılan bilimsel uygulama.",
+            "keyIndex": 0
+          },
+          {
+            "word": "HİPOTEZ",
+            "icon": "💡",
+            "clue": "Bir bilimsel soruya verilen, test edilmeye hazır geçici çözüm önerisi.",
+            "keyIndex": 0
+          },
+          {
+            "word": "ÖNLÜK",
+            "icon": "🥼",
+            "clue": "Laboratuvarda çalışırken giysilerimizi ve cildimizi koruyan güvenlik giysisi.",
+            "keyIndex": 0
+          }
+        ],
+        "explanation": "Süper! Hem sanal laboratuvarda deney yaptın hem de kavram yapbozunu tamamladın!"
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Verileri Tablo ve Grafikle Sunmak",
+      "bodyHtml": "<p>Bilim insanları deneyden elde ettikleri ölçümleri herkesin kolayca anlayabilmesi için <strong>tablo ve grafik</strong> hâline getirir. Düzenli tutulan veriler sayesinde sonuçlar karşılaştırılır ve yeni sorulara zemin hazırlanır.</p>",
+      "activity": {
+        "type": "tf",
+        "prompt": "Deney sonuçlarını tabloya kaydetmek, verileri karşılaştırmayı ve yorumlamayı kolaylaştırır.",
+        "answer": true,
+        "explanation": "Doğru! Tablo ve grafikler karmaşık verileri anlaşılır kılar."
+      }
+    }
+  ]
+}

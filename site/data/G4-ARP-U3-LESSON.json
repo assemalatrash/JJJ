@@ -1,0 +1,401 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Arapça",
+    "subjectId": "ARP",
+    "unit": 3,
+    "lang": "ar",
+    "coverImage": "assets/img/g4_arp_u3_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-ARP-U3-LESSON",
+    "title": "3. Ünite: الهِواياتُ (Hobiler)",
+    "subtitle": "Harfler: د، ذ، ر، ز • Hobiler Sözlüğü • ما هِوايَتُكَ؟ • أُحِبُّ / لا أُحِبُّ"
+  },
+  "cheatSheetHtml": "<div class=\"cheat-sheet\">\n      <h3>🎨 3. Ünite Hızlı Özet — الهِواياتُ</h3>\n      <ul>\n        <li><strong>Harfler (Kendisinden Sonraya Birleşmeyen 4 Harf!):</strong> د (Dal), ذ (Zel — üstte nokta), ر (Ra), ز (Ze — üstte nokta). Hiçbiri solundaki harfe birleşmez!</li>\n        <li><strong>Hobiler:</strong> قِراءَةُ الكُتُب (kitap okuma), اِسْتِماعٌ إِلى الموسيقى (müzik dinleme), رُكوبُ الدَّرّاجَة (bisiklet sürme), الرَّسْم (resim), الشَّطْرَنْج (satranç), السِّباحَة (yüzme), الرِّياضَة (spor), تَرْبِيَةُ الحَيَوانات (hayvan besleme).</li>\n        <li><strong>Kalıplar:</strong> ما هِوايَتُكَ / هِوايَتُكِ؟ (Hobin nedir?) → هِوايَتي ... (Hobim ...) | أَنا أُحِبُّ ... (Seviyorum) / أَنا لا أُحِبُّ ... (Sevmiyorum).</li>\n      </ul>\n    </div>",
+  "slides": [
+    {
+      "stage": "A",
+      "title": "Boş Zamanlarında Ne Yapmayı Seversin?",
+      "curiosityHook": "Resim çizmek, kitap okumak, satranç oynamak ya da bisiklet sürmek... Kendi hobini Arapça söylemeye ne dersin?",
+      "image": "assets/img/g4_arp_u3_cover.webp",
+      "imageCaption": "Herkesin sevdiği farklı hobiler (هِوايات) vardır.",
+      "tts": {
+        "text": "ما هِوايَتُكَ؟ هِوايَتي الرَّسْمُ وَقِراءَةُ الكُتُب.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      },
+      "bodyHtml": "<p>3. ünitede solundaki harfe birleşmeyen 4 önemli harfi (<strong>د، ذ، ر، ز</strong>) ve hobilerimizi Arapça anlatmayı öğreneceğiz.</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "'الهِوايات' kelimesinin Türkçe karşılığı nedir?",
+        "options": [
+          "Hobiler",
+          "Kıyafetler",
+          "Sayılar",
+          "Denizler"
+        ],
+        "answerIndex": 0,
+        "explanation": "هِوايَة = hobi, هِوايات = hobiler."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Dört Özgür Harf: د، ذ، ر، ز",
+      "curiosityHook": "1. ünitede Elif'in (أ) kendisinden sonraki harfe birleşmediğini öğrenmiştik. Şimdi onun 4 yeni arkadaşıyla tanışıyoruz!",
+      "svgHtml": "<svg viewBox=\"0 0 640 232\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:12px;background:#f0f9ff;\">\n  <text x=\"320\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#0369a1\">حُروفُ الوَحْدَةِ الثّالِثَة — 3. Ünite Harfleri (د، ذ، ر، ز — Sonrasına Birleşmez)</text>\n  <g font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#fff\">\n    <rect x=\"20\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#0284c7\"/><text x=\"75\" y=\"54\">آخر الكلمة (Sonda)</text>\n    <rect x=\"140\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#0d9488\"/><text x=\"195\" y=\"54\">وسط الكلمة (Ortada)</text>\n    <rect x=\"260\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#2563eb\"/><text x=\"315\" y=\"54\">أول الكلمة (Başta)</text>\n    <rect x=\"380\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#7c3aed\"/><text x=\"435\" y=\"54\">منفصل (Tek)</text>\n    <rect x=\"500\" y=\"36\" width=\"120\" height=\"28\" rx=\"6\" fill=\"#0f172a\"/><text x=\"560\" y=\"54\">اسم الحرف</text>\n  </g>\n  <rect x=\"20\" y=\"70\" width=\"600\" height=\"34\" rx=\"6\" fill=\"#ffffff\" stroke=\"#bae6fd\"/>\n  <g font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">\n    <text x=\"75\" y=\"93\">ـد</text>\n    <text x=\"195\" y=\"93\">ـد</text>\n    <text x=\"315\" y=\"93\">د</text>\n    <text x=\"435\" y=\"93\">د</text>\n    <text x=\"560\" y=\"92\" font-size=\"14\" fill=\"#0369a1\">دال (Dal)</text>\n  </g>\n  <rect x=\"20\" y=\"110\" width=\"600\" height=\"34\" rx=\"6\" fill=\"#e0f2fe\" stroke=\"#bae6fd\"/>\n  <g font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">\n    <text x=\"75\" y=\"133\">ـذ</text>\n    <text x=\"195\" y=\"133\">ـذ</text>\n    <text x=\"315\" y=\"133\">ذ</text>\n    <text x=\"435\" y=\"133\">ذ</text>\n    <text x=\"560\" y=\"132\" font-size=\"14\" fill=\"#0369a1\">ذال (Zel)</text>\n  </g>\n  <rect x=\"20\" y=\"150\" width=\"600\" height=\"34\" rx=\"6\" fill=\"#ffffff\" stroke=\"#bae6fd\"/>\n  <g font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">\n    <text x=\"75\" y=\"173\">ـر</text>\n    <text x=\"195\" y=\"173\">ـر</text>\n    <text x=\"315\" y=\"173\">ر</text>\n    <text x=\"435\" y=\"173\">ر</text>\n    <text x=\"560\" y=\"172\" font-size=\"14\" fill=\"#0369a1\">راء (Ra)</text>\n  </g>\n  <rect x=\"20\" y=\"190\" width=\"600\" height=\"34\" rx=\"6\" fill=\"#e0f2fe\" stroke=\"#bae6fd\"/>\n  <g font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">\n    <text x=\"75\" y=\"213\">ـز</text>\n    <text x=\"195\" y=\"213\">ـز</text>\n    <text x=\"315\" y=\"213\">ز</text>\n    <text x=\"435\" y=\"213\">ز</text>\n    <text x=\"560\" y=\"212\" font-size=\"14\" fill=\"#0369a1\">زاي (Ze)</text>\n  </g>\n</svg>",
+      "tts": {
+        "text": "دال، ذال، راء، زاي.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      },
+      "bodyHtml": "<p><strong>د، ذ، ر، ز</strong> harflerinin ortak özelliği: Sağındaki (önceki) harfe birleşirler (<strong>ـد، ـذ، ـر، ـز</strong>), ama solundaki (sonraki) harfe <strong>asla birleşmezler</strong>!</p>",
+      "activity": {
+        "type": "tf",
+        "prompt": "د، ذ، ر، ز harflerinin dördü de kendilerinden sonraki harfe birleşmez.",
+        "answer": true,
+        "explanation": "Doğru! Bu dört harf (ve أ ile و) kendisinden sonraya birleşmez."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Hobini Sor ve Cevapla!",
+      "curiosityHook": "Arkadaşına 'Hobin nedir?' diye sormak için tek bir kısa soru kalıbı yeterli!",
+      "tts": {
+        "text": "ما هِوايَتُكَ؟ هِوايَتي السِّباحَة.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      },
+      "bodyHtml": "<p>Soru: <strong>ما هِوايَتُكَ؟</strong> (erkek) / <strong>ما هِوايَتُكِ؟</strong> (kız) = Hobin nedir?<br/>Cevap: <strong>هِوايَتي ...</strong> = Hobim ...</p>",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "'Hobim yüzme' demek için '___ السِّباحَة' deriz.",
+        "wordBank": [
+          "هِوايَتي",
+          "اِسْمي",
+          "صَباحُ",
+          "مَساءُ"
+        ],
+        "answer": "هِوايَتي",
+        "explanation": "هِوايَتي 'benim hobim' demektir."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Seviyorum (أُحِبُّ) / Sevmiyorum (لا أُحِبُّ)",
+      "curiosityHook": "Bir cümleyi olumludan olumsuza çevirmek için sadece iki harflik bir kelime eklemek yeter: 'لا'!",
+      "tts": {
+        "text": "أَنا أُحِبُّ الرِّياضَة. أَنا لا أُحِبُّ مُشاهَدَةَ التِّلْفاز.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      },
+      "bodyHtml": "<p><strong>أَنا أُحِبُّ ...</strong> (Ben ... seviyorum) ve <strong>أَنا لا أُحِبُّ ...</strong> (Ben ... sevmiyorum). Örneğin: <strong>أُحِبُّ الرَّسْم</strong> (Resmi seviyorum).</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "'أَنا لا أُحِبُّ الأَلْعابَ الحاسوبِيَّة' cümlesinde konuşan kişi ne söylüyor?",
+        "options": [
+          "Bisiklet sürmeyi seviyorum.",
+          "Bilgisayar oyunlarını sevmiyorum.",
+          "Bilgisayar oyunlarını çok seviyorum.",
+          "Kitap okumayı seviyorum."
+        ],
+        "answerIndex": 1,
+        "explanation": "لا أُحِبُّ = sevmiyorum."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Türkçeyle Ortak Hobi Kelimeleri",
+      "curiosityHook": "الرَّسْم (resim), الشَّطْرَنْج (satranç), الموسيقى (müzik)... Arapçada bunları tanımak ne kadar kolay değil mi?",
+      "bodyHtml": "<p>Pek çok hobi kelimesi Türkçedeki okunuşuna çok benzer: <strong>رَسْم</strong> (resim), <strong>شَطْرَنْج</strong> (satranç), <strong>موسيقى</strong> (müzik), <strong>كُتُب</strong> (kitaplar).</p>",
+      "activity": {
+        "type": "tf",
+        "prompt": "'الشَّطْرَنْج' kelimesi Türkçedeki 'satranç' oyunu anlamına gelir.",
+        "answer": true,
+        "explanation": "Doğru! الشَّطْرَنْج = satranç."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Dal (د) ve Peltek Zel (ذ) Harfleri",
+      "svgHtml": "<svg viewBox=\"0 0 640 232\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:12px;background:#f0f9ff;\">\n  <text x=\"320\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#0369a1\">حُروفُ الوَحْدَةِ الثّالِثَة — 3. Ünite Harfleri (د، ذ، ر، ز — Sonrasına Birleşmez)</text>\n  <g font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#fff\">\n    <rect x=\"20\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#0284c7\"/><text x=\"75\" y=\"54\">آخر الكلمة (Sonda)</text>\n    <rect x=\"140\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#0d9488\"/><text x=\"195\" y=\"54\">وسط الكلمة (Ortada)</text>\n    <rect x=\"260\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#2563eb\"/><text x=\"315\" y=\"54\">أول الكلمة (Başta)</text>\n    <rect x=\"380\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#7c3aed\"/><text x=\"435\" y=\"54\">منفصل (Tek)</text>\n    <rect x=\"500\" y=\"36\" width=\"120\" height=\"28\" rx=\"6\" fill=\"#0f172a\"/><text x=\"560\" y=\"54\">اسم الحرف</text>\n  </g>\n  <rect x=\"20\" y=\"70\" width=\"600\" height=\"34\" rx=\"6\" fill=\"#ffffff\" stroke=\"#bae6fd\"/>\n  <g font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">\n    <text x=\"75\" y=\"93\">ـد</text>\n    <text x=\"195\" y=\"93\">ـد</text>\n    <text x=\"315\" y=\"93\">د</text>\n    <text x=\"435\" y=\"93\">د</text>\n    <text x=\"560\" y=\"92\" font-size=\"14\" fill=\"#0369a1\">دال (Dal)</text>\n  </g>\n  <rect x=\"20\" y=\"110\" width=\"600\" height=\"34\" rx=\"6\" fill=\"#e0f2fe\" stroke=\"#bae6fd\"/>\n  <g font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">\n    <text x=\"75\" y=\"133\">ـذ</text>\n    <text x=\"195\" y=\"133\">ـذ</text>\n    <text x=\"315\" y=\"133\">ذ</text>\n    <text x=\"435\" y=\"133\">ذ</text>\n    <text x=\"560\" y=\"132\" font-size=\"14\" fill=\"#0369a1\">ذال (Zel)</text>\n  </g>\n  <rect x=\"20\" y=\"150\" width=\"600\" height=\"34\" rx=\"6\" fill=\"#ffffff\" stroke=\"#bae6fd\"/>\n  <g font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">\n    <text x=\"75\" y=\"173\">ـر</text>\n    <text x=\"195\" y=\"173\">ـر</text>\n    <text x=\"315\" y=\"173\">ر</text>\n    <text x=\"435\" y=\"173\">ر</text>\n    <text x=\"560\" y=\"172\" font-size=\"14\" fill=\"#0369a1\">راء (Ra)</text>\n  </g>\n  <rect x=\"20\" y=\"190\" width=\"600\" height=\"34\" rx=\"6\" fill=\"#e0f2fe\" stroke=\"#bae6fd\"/>\n  <g font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">\n    <text x=\"75\" y=\"213\">ـز</text>\n    <text x=\"195\" y=\"213\">ـز</text>\n    <text x=\"315\" y=\"213\">ز</text>\n    <text x=\"435\" y=\"213\">ز</text>\n    <text x=\"560\" y=\"212\" font-size=\"14\" fill=\"#0369a1\">زاي (Ze)</text>\n  </g>\n</svg>",
+      "tts": {
+        "text": "دَ دَجاجَة، دُ دُبّ، دِ ديك. ذَ ذَهَب، ذُ ذُرَة، ذِ ذِئْب.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      },
+      "bodyHtml": "<p><strong>د (Dal)</strong> noktasızdır: <strong>ديك</strong> (horoz), <strong>دُبّ</strong> (ayı), <strong>دَجاجَة</strong> (tavuk), <strong>حَديقَة</strong> (bahçe).<br/><strong>ذ (Zel)</strong> üstünde 1 nokta vardır ve peltek okunur: <strong>ذَهَب</strong> (altın), <strong>ذُرَة</strong> (mısır), <strong>ذِئْب</strong> (kurt), <strong>تِلْميذ</strong> (öğrenci).</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "'ذُرَة' (mısır) kelimesinin ilk harfi ve harekesi nedir?",
+        "options": [
+          "ذِ (Kesra)",
+          "دُ (Dal)",
+          "ذُ (Damme)",
+          "ذَ (Fetha)"
+        ],
+        "answerIndex": 2,
+        "explanation": "ذُرَة kelimesi dammeli Zel (ذُ) ile başlar."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Ra (ر) ve Ze (ز) Harfleri",
+      "tts": {
+        "text": "رَ رَأْس، رُ رُمّان، رِ ريشَة. زَ زَرافَة، زُ زُجاجَة، زِ زِرّ.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      },
+      "bodyHtml": "<p><strong>ر (Ra)</strong> noktasızdır ve satır altına hafifçe iner: <strong>رَأْس</strong> (baş), <strong>رُمّان</strong> (nar), <strong>ريشَة</strong> (tüy), <strong>كُرَة</strong> (top).<br/><strong>ز (Ze)</strong> üstünde 1 nokta taşır: <strong>زَرافَة</strong> (zürafa), <strong>زُجاجَة</strong> (şişe), <strong>زَيْتون</strong> (zeytin), <strong>مَوْز</strong> (muz).</p>",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Kelimeleri Türkçe anlamlarıyla eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "رُمّان",
+            "right": "Nar"
+          },
+          {
+            "id": "2",
+            "left": "زَرافَة",
+            "right": "Zürafa"
+          },
+          {
+            "id": "3",
+            "left": "ديك",
+            "right": "Horoz"
+          },
+          {
+            "id": "4",
+            "left": "ذَهَب",
+            "right": "Altın"
+          }
+        ],
+        "explanation": "د، ذ، ر، ز harflerinin farklarını kelimelerle pekiştirdin."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "د، ذ، ر، ز Harflerini Ayırt Etme",
+      "bodyHtml": "<p>Dikkat: <strong>د ve ذ</strong> daha dik ve köşelidir; <strong>ر ve ز</strong> ise kaydırak gibi eğimli ve satır altına uzanır. İki çiftte de noktalı olanlar <strong>ذ</strong> ve <strong>ز</strong> harfleridir.</p>",
+      "activity": {
+        "type": "sortBuckets",
+        "prompt": "Kelimeleri baş harfine göre grupla.",
+        "buckets": [
+          {
+            "id": "d",
+            "label": "د / ذ"
+          },
+          {
+            "id": "r",
+            "label": "ر / ز"
+          }
+        ],
+        "items": [
+          {
+            "id": "1",
+            "label": "دَفْتَر",
+            "bucketId": "d",
+            "bucket": "d"
+          },
+          {
+            "id": "2",
+            "label": "زُبْدَة",
+            "bucketId": "r",
+            "bucket": "r"
+          },
+          {
+            "id": "3",
+            "label": "ذِراع",
+            "bucketId": "d",
+            "bucket": "d"
+          },
+          {
+            "id": "4",
+            "label": "رِسالَة",
+            "bucketId": "r",
+            "bucket": "r"
+          }
+        ],
+        "explanation": "دَفْتَر ve ذِراع ilk grupta; زُبْدَة ve رِسالَة ikinci gruptadır."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Altı Temel Hobi Sözlüğü",
+      "tts": {
+        "text": "قِراءَةُ الكُتُب، اِسْتِماعٌ إِلى الموسيقى، رُكوبُ الدَّرّاجَة، الرَّسْم، الشَّطْرَنْج، السِّباحَة.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      },
+      "bodyHtml": "<ul><li><strong>قِراءَةُ الكُتُب:</strong> Kitap okuma</li><li><strong>اِسْتِماعٌ إِلى الموسيقى:</strong> Müzik dinleme</li><li><strong>رُكوبُ الدَّرّاجَة:</strong> Bisiklet sürme</li><li><strong>الرَّسْم:</strong> Resim yapma</li><li><strong>الشَّطْرَنْج:</strong> Satranç</li><li><strong>السِّباحَة:</strong> Yüzme</li></ul>",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Arapça hobileri Türkçe karşılıklarıyla eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "قِراءَةُ الكُتُب",
+            "right": "Kitap okuma"
+          },
+          {
+            "id": "2",
+            "left": "رُكوبُ الدَّرّاجَة",
+            "right": "Bisiklet sürme"
+          },
+          {
+            "id": "3",
+            "left": "السِّباحَة",
+            "right": "Yüzme"
+          },
+          {
+            "id": "4",
+            "left": "اِسْتِماعٌ إِلى الموسيقى",
+            "right": "Müzik dinleme"
+          }
+        ],
+        "explanation": "Hobileri hem okuyup hem dinleyerek kolayca ezberleyebilirsin."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Spor ve Hayvan Sevgisi",
+      "tts": {
+        "text": "أُحِبُّ الرِّياضَة. أُحِبُّ تَرْبِيَةَ الحَيَوانات.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      },
+      "bodyHtml": "<p>Diğer güzel hobilerimiz: <strong>الرِّياضَة</strong> (spor), <strong>تَرْبِيَةُ الحَيَوانات</strong> (evcil hayvan besleme), <strong>مُشاهَدَةُ التِّلْفاز</strong> (televizyon izleme), <strong>الأَلْعابُ الحاسوبِيَّة</strong> (bilgisayar oyunları).</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "'أُحِبُّ تَرْبِيَةَ الحَيَوانات' cümlesinin anlamı nedir?",
+        "options": [
+          "Televizyon izlemeyi sevmiyorum.",
+          "Satranç oynamayı seviyorum.",
+          "Müzik dinlemeyi seviyorum.",
+          "Hayvan beslemeyi seviyorum."
+        ],
+        "answerIndex": 3,
+        "explanation": "تَرْبِيَةُ الحَيَوانات = hayvan besleme/yetiştirme."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Hobi Diyaloğu Kurma",
+      "tts": {
+        "text": "ما هِوايَتُكِ يا مَرْيَم؟ هِوايَتي قِراءَةُ الكُتُب. وَأَنْتَ يا عُمَر؟ هِوايَتي رُكوبُ الدَّرّاجَة.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      },
+      "bodyHtml": "<div class='info-card'><p><strong>Ömer:</strong> ما هِوايَتُكِ يا مَرْيَم؟ (Hobin nedir Meryem?)<br/><strong>Meryem:</strong> هِوايَتي قِراءَةُ الكُتُب. (Hobim kitap okuma.)<br/><strong>Ömer:</strong> هِوايَتي رُكوبُ الدَّرّاجَة. (Benim hobim bisiklet sürme.)</p></div>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Diyaloğa göre Meryem'in hobisi nedir?",
+        "options": [
+          "Kitap okumak (قِراءَةُ الكُتُب)",
+          "Bisiklet sürmek",
+          "Yüzmek",
+          "Satranç oynamak"
+        ],
+        "answerIndex": 0,
+        "explanation": "Meryem 'هِوايَتي قِراءَةُ الكُتُب' demiştir."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Olumlu ve Olumsuz Tercihler",
+      "bodyHtml": "<p>Sevdiğimiz ve sevmediğimiz etkinlikleri aynı cümlede anlatabiliriz: <strong>أَنا أُحِبُّ السِّباحَةَ، وَلا أُحِبُّ مُشاهَدَةَ التِّلْفاز.</strong> (Yüzmeyi seviyorum, televizyon izlemeyi sevmiyorum.)</p>",
+      "activity": {
+        "type": "sortBuckets",
+        "prompt": "Cümleleri Olumlu (Seviyor) ve Olumsuz (Sevmiyor) olarak grupla.",
+        "buckets": [
+          {
+            "id": "pos",
+            "label": "Seviyor (أُحِبُّ)"
+          },
+          {
+            "id": "neg",
+            "label": "Sevmiyor (لا أُحِبُّ)"
+          }
+        ],
+        "items": [
+          {
+            "id": "1",
+            "label": "أَنا أُحِبُّ الرَّسْم.",
+            "bucketId": "pos",
+            "bucket": "pos"
+          },
+          {
+            "id": "2",
+            "label": "أَنا لا أُحِبُّ الأَلْعابَ الحاسوبِيَّة.",
+            "bucketId": "neg",
+            "bucket": "neg"
+          },
+          {
+            "id": "3",
+            "label": "أَنا أُحِبُّ الرِّياضَة.",
+            "bucketId": "pos",
+            "bucket": "pos"
+          },
+          {
+            "id": "4",
+            "label": "أَنا لا أُحِبُّ مُشاهَدَةَ التِّلْفاز.",
+            "bucketId": "neg",
+            "bucket": "neg"
+          }
+        ],
+        "explanation": "'لا' eki fiili olumsuz yapar."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Eksik Harf Tamamlama (د، ذ، ر، ز)",
+      "bodyHtml": "<p>Şu kelimelerde eksik harfleri sesine göre tamamlayalım: <strong>حِـذاء</strong> (ayakkabı), <strong>دَرّاجَة</strong> (bisiklet), <strong>زَرافَة</strong> (zürafa), <strong>جَريدَة</strong> (gazete), <strong>ذِئْب</strong> (kurt).</p>",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "'___رّاجَة' (bisiklet) kelimesinin başındaki eksik harf hangisidir?",
+        "wordBank": [
+          "دَ",
+          "زَ",
+          "رَ",
+          "ذَ"
+        ],
+        "answer": "دَ",
+        "explanation": "دَرّاجَة kelimesi fethalı Dal (دَ) ile başlar."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Harekeli Okuma Kontrolü",
+      "tts": {
+        "text": "دَ دُ دِ، ذَ ذُ ذِ، رَ رُ رِ، زَ زُ زِ.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      },
+      "bodyHtml": "<p>Harekeleri karıştırma: <strong>دَواء</strong> (ilaç — دَ), <strong>ذِراع</strong> (kol — ذِ), <strong>رُمّان</strong> (nar — رُ), <strong>زُبْدَة</strong> (tereyağı — زُ).</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "'رُمّان' (nar) kelimesinde ر harfi hangi harekeyi almıştır?",
+        "options": [
+          "Fetha (رَ)",
+          "Damme (رُ)",
+          "Kesra (رِ)",
+          "Hareketsiz"
+        ],
+        "answerIndex": 1,
+        "explanation": "رُمّان dammeli Ra (رُ) ile okunur."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "3. Ünite Özet Kontrolü",
+      "bodyHtml": "<p>Artık 11 Arapça harfi (أ، ب، ت، ث، ج، ح، خ، د، ذ، ر، ز) biliyor ve hobilerinden rahatça söz edebiliyorsun!</p>",
+      "activity": {
+        "type": "tf",
+        "prompt": "'رُكوبُ الدَّرّاجَة' ifadesi 'bisiklet sürme' anlamına gelir.",
+        "answer": true,
+        "explanation": "Doğru! الدَّرّاجَة = bisiklet."
+      }
+    }
+  ]
+}

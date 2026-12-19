@@ -1,0 +1,250 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Türkçe",
+    "subjectId": "TUR",
+    "unit": 1,
+    "lang": "tr",
+    "coverImage": "assets/img/g4_tur_u1_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-TUR-U1-QUIZ",
+    "title": "1. Tema: Çocuk Dünyası — Değerlendirme Sınavı",
+    "subtitle": "Sözlük Sırası • Eş ve Zıt Anlam • Metin Türleri • Konu, Ana Fikir ve Ana Duygu • Noktalama İşaretleri",
+    "maxAttempts": 4
+  },
+  "sections": [
+    {
+      "title": "1. Bölüm: Sözcükte Anlam ve Metin Kavrama",
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "'masal, masa, maske, martı' kelimeleri sözlük sırasına dizilirse hangisi EN BAŞTA yer alır?",
+          "options": [
+            "martı",
+            "masa",
+            "masal",
+            "maske"
+          ],
+          "answerIndex": 0,
+          "explanation": "İlk iki harf 'ma' aynıdır; üçüncü harflerde 'r' harfi 's' harfinden önce geldiği için 'martı' ilk sıradadır."
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "'Büyük dedem bize eski bir öykü anlattı.' cümlesindeki 'öykü' kelimesinin eş anlamlısı hangisidir?",
+          "options": [
+            "Şiir",
+            "Hikâye",
+            "Bilmece",
+            "Fıkra"
+          ],
+          "answerIndex": 1,
+          "explanation": "'Öykü' ve 'hikâye' eş anlamlı kelimelerdir."
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Aşağıdaki kelime çiftlerinden hangisi ZIT ANLAMLI değildir?",
+          "options": [
+            "Taze – Bayat",
+            "Ucuz – Pahalı",
+            "Gülmek – Gülmemek",
+            "Doğru – Yanlış"
+          ],
+          "answerIndex": 2,
+          "explanation": "'Gülmemek' olumsuzdur; 'gülmek' fiilinin zıt anlamlısı 'ağlamak'tır."
+        },
+        {
+          "id": "q4",
+          "type": "tf",
+          "points": 7,
+          "prompt": "Şiirde okura hissettirilmek istenen temel duyguya 'ana duygu' denir.",
+          "answer": true,
+          "explanation": "Düz yazılarda ana fikir, şiirlerde ise ana duygu aranır."
+        },
+        {
+          "id": "q5",
+          "type": "fillBlank",
+          "points": 7,
+          "prompt": "Hikâye edici metinler serim, düğüm ve ____ bölümlerinden oluşur.",
+          "wordBank": [
+            "çözüm",
+            "dörtlük",
+            "kıta",
+            "dize"
+          ],
+          "answer": "çözüm",
+          "explanation": "Hikâye edici metinlerin üç bölümü serim, düğüm ve çözümdür."
+        },
+        {
+          "id": "q6",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Okuma parçası: 'Selin, sokak kedisine her sabah su ve mama koyuyordu. Komşuları da onu görünce kapılarının önüne su kapları bıraktılar.' Bu metnin ana fikri nedir?",
+          "options": [
+            "Kediler sadece sabah beslenir.",
+            "Sokaklarda çok kedi vardır.",
+            "Su kapları plastik olmalıdır.",
+            "İyi davranışlar başkalarına da örnek olur."
+          ],
+          "answerIndex": 3,
+          "explanation": "Selin'in iyiliği komşularına ilham vermiştir; ana fikir iyi davranışların örnek olduğudur."
+        },
+        {
+          "id": "q7",
+          "type": "matchPairs",
+          "points": 8,
+          "prompt": "Kelimeleri eş anlamlılarıyla eşleştir.",
+          "pairs": [
+            {
+              "id": "p1",
+              "left": "okul",
+              "right": "mektep"
+            },
+            {
+              "id": "p2",
+              "left": "misafir",
+              "right": "konuk"
+            },
+            {
+              "id": "p3",
+              "left": "hediye",
+              "right": "armağan"
+            },
+            {
+              "id": "p4",
+              "left": "vatan",
+              "right": "yurt"
+            }
+          ],
+          "explanation": "Tüm çiftler aynı anlamı taşıyan eş anlamlı sözcüklerdir."
+        }
+      ]
+    },
+    {
+      "title": "2. Bölüm: Metin Türleri ve Noktalama İşaretleri",
+      "questions": [
+        {
+          "id": "q8",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "'Canlıların su olmadan yaşayamayacağını ve suyun doğadaki döngüsünü' anlatan bir metin hangi türdedir?",
+          "options": [
+            "Bilgilendirici metin",
+            "Hikâye edici metin",
+            "Şiir",
+            "Masal"
+          ],
+          "answerIndex": 0,
+          "explanation": "Gerçek ve öğretici bilgiler sunan metinler bilgilendirici metinlerdir."
+        },
+        {
+          "id": "q9",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "'Yaşasın( ) Okul bahçesinde fidan dikeceğiz( )' cümlesinde parantezlere sırasıyla hangi işaretler konmalıdır?",
+          "options": [
+            "(,) ve (.)",
+            "(!) ve (.)",
+            "(.) ve (!)",
+            "(:) ve (...)"
+          ],
+          "answerIndex": 1,
+          "explanation": "Sevinç ünleminden sonra (!) ve tamamlanmış cümle sonuna (.) konur."
+        },
+        {
+          "id": "q10",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "'Çantamda defter, kalem, silgi, boya( )' tamamlanmamış cümlesinin sonuna hangisi konmalıdır?",
+          "options": [
+            "Nokta (.)",
+            "İki nokta (:)",
+            "Üç nokta (...)",
+            "Ünlem (!)"
+          ],
+          "answerIndex": 2,
+          "explanation": "Örneklerin devam ettiğini göstermek için üç nokta (...) kullanılır."
+        },
+        {
+          "id": "q11",
+          "type": "tf",
+          "points": 7,
+          "prompt": "Satır başında kahramanların konuşmalarını göstermek için konuşma çizgisi (—) kullanılır.",
+          "answer": true,
+          "explanation": "Konuşma çizgisi (uzun çizgi) diyalogların başında yer alır."
+        },
+        {
+          "id": "q12",
+          "type": "fillBlank",
+          "points": 7,
+          "prompt": "Açıklama yapılacak veya örnek verilecek cümlenin sonuna ____ konur.",
+          "wordBank": [
+            "iki nokta",
+            "ünlem",
+            "virgül",
+            "üç nokta"
+          ],
+          "answer": "iki nokta",
+          "explanation": "İki nokta (:) açıklama ve örneklerden önce kullanılır."
+        },
+        {
+          "id": "q13",
+          "type": "sortBuckets",
+          "points": 8,
+          "prompt": "Cümleleri sonuna gelmesi gereken noktalama işaretine göre ayır.",
+          "buckets": [
+            {
+              "id": "n",
+              "label": "Nokta (.)"
+            },
+            {
+              "id": "u",
+              "label": "Ünlem (!)"
+            }
+          ],
+          "items": [
+            {
+              "id": "i1",
+              "label": "Bugün kütüphaneden yeni bir kitap aldım",
+              "bucketId": "n",
+              "bucket": "n"
+            },
+            {
+              "id": "i2",
+              "label": "Dikkat et, bardak düşecek",
+              "bucketId": "u",
+              "bucket": "u"
+            },
+            {
+              "id": "i3",
+              "label": "Tören saat 09.00'da başladı",
+              "bucketId": "n",
+              "bucket": "n"
+            },
+            {
+              "id": "i4",
+              "label": "Ne kadar güzel bir gökkuşağı",
+              "bucketId": "u",
+              "bucket": "u"
+            }
+          ],
+          "explanation": "Düz bildirim cümleleri nokta ile, uyarı ve hayranlık cümleleri ünlem ile biter."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "points": 7,
+          "prompt": "'Çocuklar parkta neşeyle oynadı.' cümlesinde toplam kaç kelime vardır?",
+          "answer": 4,
+          "unit": "kelime",
+          "explanation": "Çocuklar (1), parkta (2), neşeyle (3), oynadı (4) — toplam 4 kelime."
+        }
+      ]
+    }
+  ]
+}

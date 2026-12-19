@@ -1,0 +1,711 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Türkçe",
+    "subjectId": "TUR",
+    "unit": 5,
+    "lang": "tr",
+    "coverImage": "assets/img/g4_tur_u5_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-TUR-U5-PRACTICE",
+    "title": "5. Tema: Doğa ve Evren — Kapsamlı Alıştırmalar",
+    "subtitle": "Gerçek ve Hayalî Ögeler • Metni Özetleme • Sonuç Çıkarma • Terim Anlam • Geri Dönüşüm ve Harita Okuma • Karakter Karşılaştırma"
+  },
+  "slides": [
+    {
+      "title": "Alıştırma 1: Doğada Gerçek mi, Hayalî mi?",
+      "funIntro": "Doğa cümlelerini inceleyelim!",
+      "hint": "Hayvanların insanlar gibi toplantı yapması gerçekte olur mu?",
+      "solutionSteps": "<ol><li>'Sincaplar kış için meşe palamudu biriktirir.' doğada gerçekleşen bilimsel bir olaydır.</li></ol>",
+      "explanation": "Doğada yaşanabilen olaylar gerçek, masalsı olaylar hayalîdir.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Aşağıdaki cümlelerden hangisi GERÇEK bir ögedir?",
+        "options": [
+          "Sincaplar kış için meşe palamudu biriktirir.",
+          "Kelebek, çiçeğe mektup yazdı.",
+          "Güneş gözlük takıp bulutlara el salladı.",
+          "Nehir şarkı söyleyerek dağa tırmandı."
+        ],
+        "answerIndex": 0
+      },
+      "image": "assets/img/g4_tur_u5_cover.webp"
+    },
+    {
+      "title": "Alıştırma 2: Hayalî Ögeyi Bul",
+      "funIntro": "Masal dünyasından gelen cümleyi yakala!",
+      "hint": "Cansız bir varlığın insan gibi konuştuğu cümleyi seç.",
+      "solutionSteps": "<ol><li>'Çam ağacı rüzgâra: Biraz yavaş es! dedi.' hayalî ögedir.</li></ol>",
+      "explanation": "Konuşan ağaçlar veya bulutlar hayalî ögelerdir.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Hangi cümlede HAYALÎ bir öge vardır?",
+        "options": [
+          "Sonbaharda yapraklar sararıp dökülür.",
+          "Çam ağacı rüzgâra: 'Biraz yavaş es!' dedi.",
+          "Deniz suyu tuzludur.",
+          "Arılar çiçeklerden polen toplar."
+        ],
+        "answerIndex": 1
+      }
+    },
+    {
+      "title": "Alıştırma 3: Dinleme — Ormanın Küçük Bekçileri",
+      "funIntro": "Özgün doğa metnini dinle ve soruyu yanıtla!",
+      "hint": "Çocuklar ormanda hangi tehlikeyi fark ettiler?",
+      "solutionSteps": "<ol><li>Piknik alanında bırakılan cam şişelerin yangına yol açabileceğini fark ettiler.</li></ol>",
+      "explanation": "Cam şişeler güneş ışığını mercek gibi odaklayarak orman yangını çıkarabilir.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Dinlediğin metinde çocuklar ormanda neyi toplayarak büyük bir tehlikeyi önlediler?",
+        "options": [
+          "Çam kozalaklarını",
+          "Kuru yaprakları",
+          "Bırakılmış cam şişeleri",
+          "Küçük taşları"
+        ],
+        "answerIndex": 2
+      },
+      "tts": {
+        "text": "Hafta sonu ailesiyle orman yürüyüşüne çıkan Bilge, güneşin altında parlayan birkaç cam şişe gördü. Babası ona, 'Kırık veya boş cam şişeler güneş ışığını toplayıp kuru otları tutuşturabilir.' dedi. Bilge ve babası hemen eldiven takıp tüm cam şişeleri toplayarak çıkışta cam geri dönüşüm kutusuna attılar.",
+        "lang": "tr-TR",
+        "label": "Metni Dinle"
+      }
+    },
+    {
+      "title": "Alıştırma 4: Gerçek / Hayalî Kutulama",
+      "funIntro": "Cümleleri doğru kutulara ayır!",
+      "hint": "Bilimsel gerçekler → Gerçek, kişileştirmeler → Hayalî.",
+      "solutionSteps": "<ol><li>Buzul erimesi ve göç eden kuşlar gerçek; dans eden dalgalar ve ağlayan bulut hayalîdir.</li></ol>",
+      "explanation": "Gerçek ve hayalî ögeleri ayırt etmek okuma becerisini geliştirir.",
+      "activity": {
+        "type": "sortBuckets",
+        "title": "Grupla",
+        "prompt": "Cümleleri ayır.",
+        "buckets": [
+          {
+            "id": "g",
+            "label": "Gerçek Öge"
+          },
+          {
+            "id": "h",
+            "label": "Hayalî Öge"
+          }
+        ],
+        "items": [
+          {
+            "id": "i1",
+            "label": "Leylekler ilkbaharda sıcak bölgelerden döner.",
+            "bucketId": "g",
+            "bucket": "g"
+          },
+          {
+            "id": "i2",
+            "label": "Dalgalar kumsalda el ele tutup dans etti.",
+            "bucketId": "h",
+            "bucket": "h"
+          },
+          {
+            "id": "i3",
+            "label": "Güneş ışığı bitkilerin büyümesini sağlar.",
+            "bucketId": "g",
+            "bucket": "g"
+          },
+          {
+            "id": "i4",
+            "label": "Bulut, güneşe küsüp sırtını döndü.",
+            "bucketId": "h",
+            "bucket": "h"
+          }
+        ]
+      }
+    },
+    {
+      "title": "Alıştırma 5: Hayalî Öge Kontrolü",
+      "funIntro": "Doğru mu, yanlış mı?",
+      "hint": "'Kardan adam şapkasını düzeltip okula koştu.' gerçek olabilir mi?",
+      "solutionSteps": "<ol><li>Hayır, kardan adam hareket edemez; bu hayalî bir ögedir.</li></ol>",
+      "explanation": "Olağanüstü olaylar hayalî ögedir.",
+      "activity": {
+        "type": "tf",
+        "title": "Doğru mu, Yanlış mı?",
+        "prompt": "'Kardan adam şapkasını düzeltip okula koştu.' cümlesi hayalî bir ögedir.",
+        "answer": true
+      }
+    },
+    {
+      "title": "Alıştırma 6: Metni Özetleme — İlk Kural",
+      "funIntro": "Özet nasıl yazılır?",
+      "hint": "Özet metinden kısa olmalı ve ana olayları içermelidir.",
+      "solutionSteps": "<ol><li>Ayrıntıları çıkarıp ana fikir ve temel olayları kendi cümlelerimizle yazarız.</li></ol>",
+      "explanation": "Özetleme, metni özüne indirgeme becerisidir.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Bir metni özetlerken aşağıdakilerden hangisi DOĞRUDUR?",
+        "options": [
+          "Metindeki tüm konuşmaları uzun uzun yazmak",
+          "Olay sırasını tamamen karıştırmak",
+          "Metnin sonunu değiştirip yeni son uydurmak",
+          "Ana olayları kendi cümlelerimizle kısaca aktarmak"
+        ],
+        "answerIndex": 3
+      }
+    },
+    {
+      "title": "Alıştırma 7: En İyi Özeti Seç",
+      "funIntro": "Kısa parçanın en doğru özetini bul!",
+      "hint": "Parça: 'Deniz kirliliği balıkların yaşamını zorlaştırır. Atıkların suya atılmaması ve kıyıların temizlenmesi deniz canlılarını korur.'",
+      "solutionSteps": "<ol><li>Ana mesaj: Denizleri temiz tutmak balıkların ve deniz canlılarının yaşamını korur.</li></ol>",
+      "explanation": "İyi özet tek cümlede bile ana mesajı eksiksiz verebilir.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Yukarıdaki iki cümlelik metnin en uygun özeti hangisidir?",
+        "options": [
+          "Denizleri kirlilikten korumak su canlılarının yaşamı için gereklidir.",
+          "Balıklar sadece derin denizde yaşar.",
+          "Yazın denize girmek çok eğlencelidir.",
+          "Kıyılarda çok kum vardır."
+        ],
+        "answerIndex": 0
+      }
+    },
+    {
+      "title": "Alıştırma 8: Özetleme Boşluk Doldurma",
+      "funIntro": "Özet kurallarını tamamla!",
+      "hint": "Özet yazarken olayların ____ sırasını bozmamalıyız.",
+      "solutionSteps": "<ol><li>Olayların 'oluş' sırası korunmalıdır.</li></ol>",
+      "explanation": "Oluş sırasını korumak özetin anlaşılır olmasını sağlar.",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Boşluğu Tamamla",
+        "prompt": "Bir hikâyeyi özetlerken olayların ____ sırasına dikkat etmeliyiz.",
+        "wordBank": [
+          "oluş",
+          "alfabetik",
+          "renk",
+          "sayfa"
+        ],
+        "answer": "oluş"
+      }
+    },
+    {
+      "title": "Alıştırma 9: Sonuç Çıkarma (1)",
+      "funIntro": "Verilen bilgiden mantıklı sonucu çıkar!",
+      "hint": "Bilgi: 'Ağaç kökleri toprağı sıkıca tutar. Ağaçsız yamaçlarda yağmur suları verimli toprağı hızla sürükler.'",
+      "solutionSteps": "<ol><li>Ağaç dikmek (ağaçlandırma) toprak kaybını ve erozyonu önler.</li></ol>",
+      "explanation": "Sonuç çıkarma, ipuçlarını birleştirip yargıya ulaşmaktır.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Yukarıdaki bilgiden hangi SONUÇ çıkarılabilir?",
+        "options": [
+          "Yağmur sadece yamaçlara yağar.",
+          "Ağaçlandırma yapmak toprağı erozyondan korur.",
+          "Ağaçların kökü yoktur.",
+          "Toprak hiç hareket etmez."
+        ],
+        "answerIndex": 1
+      }
+    },
+    {
+      "title": "Alıştırma 10: Sonuç Çıkarma (2)",
+      "funIntro": "İkinci bir çıkarım bulmacası!",
+      "hint": "Bilgi: 'Kutup ayılarının kalın yağ tabakası ve beyaz kürkü onları dondurucu soğuktan korur.'",
+      "solutionSteps": "<ol><li>Kutup ayıları soğuk kutup iklimine uyum sağlamıştır.</li></ol>",
+      "explanation": "Canlıların özellikleri yaşadıkları iklim hakkında ipucu verir.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Bu bilgiden hangi sonuca ulaşabiliriz?",
+        "options": [
+          "Kutup ayıları sıcak çöllerde yaşar.",
+          "Kutup ayıları kışın yüzmez.",
+          "Kutup ayıları soğuk iklim şartlarına uyumludur.",
+          "Tüm ayılar beyaz renklidir."
+        ],
+        "answerIndex": 2
+      }
+    },
+    {
+      "title": "Alıştırma 11: Sonuç Çıkarma — Tasarruf",
+      "funIntro": "Musluk damlatırsa ne olur?",
+      "hint": "Bilgi: 'Damlayan tek bir musluk bir ayda yüzlerce litre temiz suyun boşa akmasına neden olur.'",
+      "solutionSteps": "<ol><li>Bozuk muslukları hemen tamir ettirmek büyük su tasarrufu sağlar.</li></ol>",
+      "explanation": "Küçük önlemler büyük kaynakları korur.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Yukarıdaki veriden çıkarılacak en doğru sonuç hangisidir?",
+        "options": [
+          "Günde bir bardak su yeterlidir.",
+          "Su kaynakları sınırsızdır.",
+          "Musluklar sadece kışın damlar.",
+          "Damlayan muslukları hemen onarmalıyız."
+        ],
+        "answerIndex": 3
+      }
+    },
+    {
+      "title": "Alıştırma 12: Özetleme Doğru/Yanlış",
+      "funIntro": "Özet metinden uzun olabilir mi?",
+      "hint": "Özet her zaman asıl metinden daha KISA olur!",
+      "solutionSteps": "<ol><li>Özetin amacı metni kısaltıp ana hatlarını sunmaktır.</li></ol>",
+      "explanation": "Özet asla asıl metinden uzun olmaz.",
+      "activity": {
+        "type": "tf",
+        "title": "Doğru mu, Yanlış mı?",
+        "prompt": "Bir metnin özeti, asıl metinden daha uzun yazılmalıdır.",
+        "answer": false
+      }
+    },
+    {
+      "title": "Alıştırma 13: Doğa Terimlerini Eşleştir",
+      "funIntro": "Bilgilendirici doğa metinlerindeki terimleri tanı!",
+      "hint": "Atmosfer, fotosentez, iklim, ekosistem.",
+      "solutionSteps": "<ol><li>Her terimi kendi bilimsel tanımıyla birleştir.</li></ol>",
+      "explanation": "Terimleri bilmek fen ve Türkçe metinlerini kolayca anlamanı sağlar.",
+      "activity": {
+        "type": "matchPairs",
+        "title": "Eşleştir",
+        "prompt": "Terimleri anlamlarıyla eşleştir.",
+        "pairs": [
+          {
+            "id": "p1",
+            "left": "Fotosentez",
+            "right": "Bitkilerin ışıkla besin üretmesi"
+          },
+          {
+            "id": "p2",
+            "left": "Atmosfer",
+            "right": "Dünya'yı saran hava katmanı"
+          },
+          {
+            "id": "p3",
+            "left": "Ekosistem",
+            "right": "Canlı ve cansız çevrenin bütünü"
+          },
+          {
+            "id": "p4",
+            "left": "Erozyon",
+            "right": "Toprağın su/rüzgârla taşınması"
+          }
+        ]
+      }
+    },
+    {
+      "title": "Alıştırma 14: Terim Anlamlı Cümleyi Bul",
+      "funIntro": "Hangi cümlede uzay/doğa terimi var?",
+      "hint": "'Gezegen, uydu, yörünge' gök bilimi terimleridir.",
+      "solutionSteps": "<ol><li>'Ay, Dünya'nın doğal uydusudur.' cümlesinde 'uydu' terim anlamlıdır.</li></ol>",
+      "explanation": "Bilim alanına özel sözcükler terim anlamlıdır.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Aşağıdaki cümlelerden hangisinde TERİM ANLAMLI kelime kullanılmıştır?",
+        "options": [
+          "Ay, Dünya'nın doğal uydusudur.",
+          "Sabah yürüyüşe çıktık.",
+          "Annem kek pişirdi.",
+          "Bahçede top oynadık."
+        ],
+        "answerIndex": 0
+      }
+    },
+    {
+      "title": "Alıştırma 15: Terim Boşluk Doldurma",
+      "funIntro": "Güneş sistemindeki kavramı tamamla!",
+      "hint": "Gezegenlerin Güneş etrafında döndüğü yolun adı nedir?",
+      "solutionSteps": "<ol><li>Bu yola 'yörünge' denir.</li></ol>",
+      "explanation": "Yörünge, gök bilimi terimidir.",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Boşluğu Tamamla",
+        "prompt": "Dünya, Güneş etrafındaki ____ üzerinde 365 gün 6 saatte bir tur atar.",
+        "wordBank": [
+          "yörüngesi",
+          "kaldırımı",
+          "köprüsü",
+          "haritası"
+        ],
+        "answer": "yörüngesi"
+      }
+    },
+    {
+      "title": "Alıştırma 16: 'Kök' Kelimesi",
+      "funIntro": "Bitkinin kökü gerçek/terim anlamda mı?",
+      "hint": "'Bitkinin kökü toprağa tutunur.' → botanik/gerçek anlam.",
+      "solutionSteps": "<ol><li>'Kök' burada bitkinin toprak altındaki bölümüdür.</li></ol>",
+      "explanation": "Bağlama göre kelimelerin anlamını belirleriz.",
+      "activity": {
+        "type": "tf",
+        "title": "Doğru mu, Yanlış mı?",
+        "prompt": "'Ağaç kökleri toprağı tutarak erozyonu engeller.' cümlesi bilgilendirici bir cümledir.",
+        "answer": true
+      }
+    },
+    {
+      "title": "Alıştırma 17: Terim mi, Günlük Kelime mi?",
+      "funIntro": "Kutulara ayır!",
+      "hint": "Bilim terimlerini 'Terim' kutusuna yerleştir.",
+      "solutionSteps": "<ol><li>fotosentez ve atmosfer terim; çanta ve yastık günlük sözcüktür.</li></ol>",
+      "explanation": "Terimler belirli bir bilim dalına özgüdür.",
+      "activity": {
+        "type": "sortBuckets",
+        "title": "Grupla",
+        "prompt": "Kelimeleri ayır.",
+        "buckets": [
+          {
+            "id": "t",
+            "label": "Bilim Terimi"
+          },
+          {
+            "id": "g",
+            "label": "Günlük Kelime"
+          }
+        ],
+        "items": [
+          {
+            "id": "i1",
+            "label": "fotosentez",
+            "bucketId": "t",
+            "bucket": "t"
+          },
+          {
+            "id": "i2",
+            "label": "atmosfer",
+            "bucketId": "t",
+            "bucket": "t"
+          },
+          {
+            "id": "i3",
+            "label": "çanta",
+            "bucketId": "g",
+            "bucket": "g"
+          },
+          {
+            "id": "i4",
+            "label": "yastık",
+            "bucketId": "g",
+            "bucket": "g"
+          }
+        ]
+      }
+    },
+    {
+      "title": "Alıştırma 18: İklim ve Hava Durumu",
+      "funIntro": "Hangisi uzun yılların ortalamasıdır?",
+      "hint": "Bugün yağmur yağması hava durumu; Akdeniz'in yazları sıcak geçmesi iklimdir.",
+      "solutionSteps": "<ol><li>Uzun yıllar boyunca gözlemlenen ortalama hava koşullarına 'iklim' denir.</li></ol>",
+      "explanation": "İklim geniş bir bölgede uzun süreli ortalama koşulları ifade eder.",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Boşluğu Tamamla",
+        "prompt": "Bir bölgede uzun yıllar boyunca görülen ortalama hava şartlarına ____ denir.",
+        "wordBank": [
+          "iklim",
+          "ölçek",
+          "kıta",
+          "dize"
+        ],
+        "answer": "iklim"
+      }
+    },
+    {
+      "title": "Alıştırma 19: Möbius Döngüsü (Geri Dönüşüm İşareti)",
+      "funIntro": "Üç okun birbirini takip ettiği simge ne anlatır?",
+      "hint": "Bu sembol ürünün geri dönüştürülebilir olduğunu gösterir.",
+      "solutionSteps": "<ol><li>Üçgen oluşturan 3 ok geri dönüşümü simgeler.</li></ol>",
+      "explanation": "Ambalajlarda geri dönüşüm sembolüne bakmak bilinçli tüketiciliktir.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Birbirini takip eden üç oktan oluşan yeşil üçgen sembolü neyi ifade eder?",
+        "options": [
+          "Yüksek ses",
+          "Geri dönüştürülebilir ürün",
+          "Hız sınırı",
+          "Otopark"
+        ],
+        "answerIndex": 1
+      },
+      "svgHtml": "<svg viewBox=\"0 0 680 155\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:680px;height:auto;border-radius:14px;background:#f0fdf4;border:1px solid #bbf7d0;\"><text x=\"340\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#065f46\">Geri Dönüşüm Kutuları ve Atık Türleri</text><rect x=\"24\" y=\"46\" width=\"112\" height=\"88\" rx=\"12\" fill=\"#3b82f6\" fill-opacity=\"0.14\" stroke=\"#3b82f6\" stroke-width=\"2\"/><rect x=\"46\" y=\"58\" width=\"68\" height=\"22\" rx=\"6\" fill=\"#3b82f6\"/><text x=\"80\" y=\"73\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#ffffff\">Kâğıt</text><text x=\"80\" y=\"110\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e293b\">Defter, gazete</text><rect x=\"152\" y=\"46\" width=\"112\" height=\"88\" rx=\"12\" fill=\"#10b981\" fill-opacity=\"0.14\" stroke=\"#10b981\" stroke-width=\"2\"/><rect x=\"174\" y=\"58\" width=\"68\" height=\"22\" rx=\"6\" fill=\"#10b981\"/><text x=\"208\" y=\"73\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#ffffff\">Cam</text><text x=\"208\" y=\"110\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e293b\">Şişe, kavanoz</text><rect x=\"280\" y=\"46\" width=\"112\" height=\"88\" rx=\"12\" fill=\"#eab308\" fill-opacity=\"0.14\" stroke=\"#eab308\" stroke-width=\"2\"/><rect x=\"302\" y=\"58\" width=\"68\" height=\"22\" rx=\"6\" fill=\"#eab308\"/><text x=\"336\" y=\"73\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#ffffff\">Plastik</text><text x=\"336\" y=\"110\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e293b\">Kapak, şişe</text><rect x=\"408\" y=\"46\" width=\"112\" height=\"88\" rx=\"12\" fill=\"#64748b\" fill-opacity=\"0.14\" stroke=\"#64748b\" stroke-width=\"2\"/><rect x=\"430\" y=\"58\" width=\"68\" height=\"22\" rx=\"6\" fill=\"#64748b\"/><text x=\"464\" y=\"73\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#ffffff\">Metal</text><text x=\"464\" y=\"110\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e293b\">Kutu, teneke</text><rect x=\"536\" y=\"46\" width=\"112\" height=\"88\" rx=\"12\" fill=\"#ef4444\" fill-opacity=\"0.14\" stroke=\"#ef4444\" stroke-width=\"2\"/><rect x=\"558\" y=\"58\" width=\"68\" height=\"22\" rx=\"6\" fill=\"#ef4444\"/><text x=\"592\" y=\"73\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#ffffff\">E-Atık</text><text x=\"592\" y=\"110\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e293b\">Pil, kablo</text></svg>"
+    },
+    {
+      "title": "Alıştırma 20: Atık Pil ve E-Atık",
+      "funIntro": "Bitmiş pilleri normal çöpe atarsak ne olur?",
+      "hint": "Pillerdeki ağır metaller toprağı ve yer altı sularını kirletir.",
+      "solutionSteps": "<ol><li>Bitmiş piller mutlaka özel 'Atık Pil Kutusu'na atılmalıdır.</li></ol>",
+      "explanation": "E-atıklar ve piller ayrı toplanarak doğa korunur.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Kullanım ömrü biten piller nereye atılmalıdır?",
+        "options": [
+          "Denize",
+          "Kâğıt kutusuna",
+          "Atık pil toplama kutusuna",
+          "Mutfak çöpüne"
+        ],
+        "answerIndex": 2
+      }
+    },
+    {
+      "title": "Alıştırma 21: Geri Dönüşüm Kutulama",
+      "funIntro": "Atıkları doğru kutulara bırak!",
+      "hint": "Cam, plastik, kâğıt ve metal kutularını ayırt et.",
+      "solutionSteps": "<ol><li>Defter → Kâğıt, Cam şişe → Cam, Pet şişe → Plastik, Teneke kutu → Metal.</li></ol>",
+      "explanation": "Kaynağında ayrıştırma geri dönüşümü hızlandırır.",
+      "activity": {
+        "type": "sortBuckets",
+        "title": "Grupla",
+        "prompt": "Atıkları doğru geri dönüşüm kutusuna ayır.",
+        "buckets": [
+          {
+            "id": "k",
+            "label": "Kâğıt"
+          },
+          {
+            "id": "c",
+            "label": "Cam"
+          },
+          {
+            "id": "p",
+            "label": "Plastik"
+          }
+        ],
+        "items": [
+          {
+            "id": "i1",
+            "label": "Eski dergi",
+            "bucketId": "k",
+            "bucket": "k"
+          },
+          {
+            "id": "i2",
+            "label": "Boş zeytinyağı şişesi (cam)",
+            "bucketId": "c",
+            "bucket": "c"
+          },
+          {
+            "id": "i3",
+            "label": "Plastik su şişesi",
+            "bucketId": "p",
+            "bucket": "p"
+          },
+          {
+            "id": "i4",
+            "label": "Karton koli",
+            "bucketId": "k",
+            "bucket": "k"
+          }
+        ]
+      }
+    },
+    {
+      "title": "Alıştırma 22: Alüminyum ve Çelik",
+      "funIntro": "Metal içecek kutuları hangi gruba girer?",
+      "hint": "Alüminyum ve çelik birer metaldir.",
+      "solutionSteps": "<ol><li>Metal kutular eritilerek yeniden kullanılabilir.</li></ol>",
+      "explanation": "Metallerin geri dönüşümü büyük enerji tasarrufu sağlar.",
+      "activity": {
+        "type": "tf",
+        "title": "Doğru mu, Yanlış mı?",
+        "prompt": "Alüminyum ve çelik kutular metal geri dönüşüm kutusuna atılır.",
+        "answer": true
+      }
+    },
+    {
+      "title": "Alıştırma 23: Sıfır Atık Bilinci",
+      "funIntro": "Kâğıdın iki yüzünü de kullanmak ne sağlar?",
+      "hint": "Daha az ağaç kesilmesini ve daha az su harcanmasını sağlar.",
+      "solutionSteps": "<ol><li>Kâğıt tasarrufu ormanlarımızı korur.</li></ol>",
+      "explanation": "Tasarruf, geri dönüşümden de önce gelen ilk adımdır.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Okulda defter sayfalarının her iki yüzünü de kullanmak neye katkı sağlar?",
+        "options": [
+          "Trafiğin hızlanmasına",
+          "Sadece çantanın ağırlaşmasına",
+          "Havanın soğumasına",
+          "Ormanların ve su kaynaklarının korunmasına"
+        ],
+        "answerIndex": 3
+      }
+    },
+    {
+      "title": "Alıştırma 24: Geri Dönüşüm Matematiği",
+      "funIntro": "Okul geri dönüşüm kampanyası!",
+      "hint": "3 sınıfın topladığı şişeleri topla.",
+      "solutionSteps": "<ol><li>4/A: 15 şişe, 4/B: 20 şişe, 4/C: 15 şişe → 15 + 20 + 15 = 50 şişe.</li></ol>",
+      "explanation": "Birlikte hareket ettiğimizde çok büyük miktarlarda atığı geri kazanabiliriz.",
+      "activity": {
+        "type": "numeric",
+        "title": "Sayısal Yanıt",
+        "prompt": "4/A sınıfı 15, 4/B sınıfı 20, 4/C sınıfı 15 plastik şişe topladı. Toplam kaç şişe toplandı?",
+        "answer": 50,
+        "unit": "şişe"
+      }
+    },
+    {
+      "title": "Alıştırma 25: Harita Anahtarı (Lejant)",
+      "funIntro": "Haritadaki yıldız, mavi çizgi ve uçak simgesi ne demek?",
+      "hint": "Bu işaretlerin açıklaması haritanın köşesindeki kutucuktadır.",
+      "solutionSteps": "<ol><li>Haritadaki sembolleri açıklayan bölüme 'harita anahtarı (lejant)' denir.</li></ol>",
+      "explanation": "Lejant olmadan haritadaki sembolleri doğru okuyamayız.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Haritadaki renk ve sembollerin anlamını açıklayan bölüme ne ad verilir?",
+        "options": [
+          "Lejant (Harita anahtarı)",
+          "Kaynakça",
+          "Dörtlük",
+          "Zarf"
+        ],
+        "answerIndex": 0
+      }
+    },
+    {
+      "title": "Alıştırma 26: Harita Ölçeği",
+      "funIntro": "Türkiye'yi tek bir sayfaya nasıl sığdırıyoruz?",
+      "hint": "Gerçek uzunlukları belirli bir oranda küçülterek!",
+      "solutionSteps": "<ol><li>Haritadaki küçültme oranına 'ölçek' denir.</li></ol>",
+      "explanation": "Ölçek sayesinde haritadaki iki şehir arasındaki gerçek mesafeyi hesaplayabiliriz.",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Boşluğu Tamamla",
+        "prompt": "Haritada gerçek mesafelerin kaç kat küçültüldüğünü gösteren orana ____ denir.",
+        "wordBank": [
+          "ölçek",
+          "başlık",
+          "satır",
+          "deyim"
+        ],
+        "answer": "ölçek"
+      }
+    },
+    {
+      "title": "Alıştırma 27: Harita Sembollerini Eşleştir",
+      "funIntro": "Haritada sık kullanılan dört sembolü eşleştir!",
+      "hint": "Mavi çizgi, yeşil alan, yıldız, uçak.",
+      "solutionSteps": "<ol><li>Yıldız → Başkent, Mavi çizgi → Akarsu/Nehir, Yeşil alan → Orman/Ova, Uçak → Havalimanı.</li></ol>",
+      "explanation": "Harita sembolleri evrensel görsel ipuçları sunar.",
+      "activity": {
+        "type": "matchPairs",
+        "title": "Eşleştir",
+        "prompt": "Harita sembollerini anlamlarıyla eşleştir.",
+        "pairs": [
+          {
+            "id": "p1",
+            "left": "Yıldız / Büyük Nokta",
+            "right": "Başkent"
+          },
+          {
+            "id": "p2",
+            "left": "Mavi ince çizgi",
+            "right": "Akarsu / Nehir"
+          },
+          {
+            "id": "p3",
+            "left": "Uçak simgesi",
+            "right": "Havalimanı"
+          },
+          {
+            "id": "p4",
+            "left": "Çapa simgesi",
+            "right": "Liman"
+          }
+        ]
+      }
+    },
+    {
+      "title": "Alıştırma 28: Karakter Karşılaştırma (1)",
+      "funIntro": "İki doğa dostu arkadaşı kıyasla!",
+      "hint": "Defne her sabah kuşlara yem verir ve çok sabırlıdır. Emir ise ağaç dikmeyi sever ve çok enerjiktir.",
+      "solutionSteps": "<ol><li>İkisi de doğayı ve canlıları koruyan duyarlı çocuklardır (benzer yön).</li></ol>",
+      "explanation": "Karakterleri karşılaştırırken hem benzer hem farklı özelliklerine bakarız.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Defne (sabırlı, kuşları besler) ile Emir'in (enerjik, ağaç diker) ORTAK özelliği nedir?",
+        "options": [
+          "İkisi de çok yavaştır.",
+          "İkisi de doğaya karşı duyarlıdır.",
+          "İkisi de sadece kışın dışarı çıkar.",
+          "Ortak yönleri yoktur."
+        ],
+        "answerIndex": 1
+      }
+    },
+    {
+      "title": "Alıştırma 29: Karakter Karşılaştırma (2)",
+      "funIntro": "Aynı iki karakterin FARKLI yönü nedir?",
+      "hint": "Biri sabırlı, diğeri enerjik.",
+      "solutionSteps": "<ol><li>Defne sakin ve sabırlı, Emir ise çok enerjik ve hareketlidir.</li></ol>",
+      "explanation": "Farklı özellikler bir takımı daha güçlü kılar.",
+      "activity": {
+        "type": "tf",
+        "title": "Doğru mu, Yanlış mı?",
+        "prompt": "İki karakterin hem ortak yönleri hem de birbirinden farklı özellikleri olabilir.",
+        "answer": true
+      }
+    },
+    {
+      "title": "Alıştırma 30: Yanlış İfadeyi Bul!",
+      "funIntro": "5. Tema bilgilerinden biri hatalı — yakala!",
+      "hint": "Pilleri hangi kutuya atıyorduk?",
+      "solutionSteps": "<ol><li>'Bitmiş piller kâğıt geri dönüşüm kutusuna atılır.' ifadesi yanlıştır; atık pil kutusuna atılır.</li></ol>",
+      "explanation": "Piller e-atık/pil kutusuna atılmalıdır.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Aşağıdaki bilgilerden hangisi YANLIŞTIR?",
+        "options": [
+          "Özet, asıl metinden daha kısa olmalıdır.",
+          "Haritadaki semboller lejantta açıklanır.",
+          "Bitmiş piller kâğıt geri dönüşüm kutusuna atılır.",
+          "Erozyon, toprağın aşınıp taşınmasıdır."
+        ],
+        "answerIndex": 2
+      }
+    },
+    {
+      "title": "Alıştırma 31: Yön Bulma",
+      "funIntro": "Haritalarda üst kenar genellikle hangi yönü gösterir?",
+      "hint": "Haritaların üstü Kuzey, altı Güney, sağı Doğu, solu Batı'dır.",
+      "solutionSteps": "<ol><li>Standart haritalarda üst kısım her zaman Kuzey'i gösterir.</li></ol>",
+      "explanation": "Yön oku (Kuzey oku) haritayı doğru tutmamızı sağlar.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Standart bir haritada üst taraf hangi ana yönü gösterir?",
+        "options": [
+          "Batı",
+          "Güney",
+          "Doğu",
+          "Kuzey"
+        ],
+        "answerIndex": 3
+      }
+    },
+    {
+      "title": "Alıştırma 32: 5. Tema Öz Değerlendirme",
+      "funIntro": "Harika! 5. Temayı doğa dostu bir bilinçle tamamladın!",
+      "hint": "Özetleme, sonuç çıkarma, geri dönüşüm ve harita okuma becerilerin artık çok güçlü.",
+      "solutionSteps": "<ol><li>Dünyamızı korumak için hepimizin küçük ama etkili adımları vardır.</li></ol>",
+      "explanation": "5. Tema: Doğa ve Evren alıştırmalarını başarıyla bitirdin!",
+      "activity": {
+        "type": "tf",
+        "title": "Doğru mu, Yanlış mı?",
+        "prompt": "Metindeki ipuçlarını birleştirerek mantıklı yeni bir yargıya ulaşmaya 'sonuç çıkarma' denir.",
+        "answer": true
+      }
+    }
+  ]
+}

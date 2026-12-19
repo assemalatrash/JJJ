@@ -1,0 +1,396 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Fen Bilimleri",
+    "subjectId": "FEN",
+    "unit": 8,
+    "lang": "tr",
+    "coverImage": "assets/img/g4_fen_u8_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-FEN-U8-LESSON",
+    "title": "8. Ünite: Sürdürülebilir Yaşam Alanları",
+    "subtitle": "Bilinçli Tüketici • Su, Besin ve Elektrik Tasarrufu • Yeniden Kullanım ve Geri Dönüşüm • Sürdürülebilir Şehirler"
+  },
+  "cheatSheetHtml": "<div class=\"cheat-sheet\">\n      <h3>🌱 8. Ünite Hızlı Özet — Sürdürülebilir Yaşam Alanları</h3>\n      <ul>\n        <li><strong>Bilinçli Tüketici:</strong> İhtiyaç listesi yapar, bütçesini korur, çevre dostu ürün seçer, <strong>Enerji Verimliliği Etiketinde A sınıfını</strong> (en tasarruflu) tercih eder.</li>\n        <li><strong>Kaynak Tasarrufu:</strong> Damlatan musluğu onar, diş fırçalarken suyu kapat, bulaşık makinesini tam dolu çalıştır, LED kullan, gıda israfını önle.</li>\n        <li><strong>Yeniden Kullanım vs. Geri Dönüşüm:</strong> Cam kavanozu kalemlik yapmak <strong>yeniden kullanım</strong>; kâğıt, plastik, cam ve metali fabrikada işleyip yeni ham maddeye çevirmek <strong>geri dönüşümdür</strong>.</li>\n        <li><strong>Geri Dönüşüm Renkleri:</strong> Mavi (Kâğıt), Sarı (Plastik), Gri (Metal), Yeşil (Cam), Kahverengi (Organik). Atık yağ ve piller ayrı toplanır.</li>\n        <li><strong>Sürdürülebilir Yaşam Alanı:</strong> Temiz enerji (güneş/rüzgâr), yağmur suyu hasadı, yeşil çatı, dikey bahçe, bisiklet yolları ve sıfır atık ilkelerini birleştirir.</li>\n      </ul>\n    </div>",
+  "slides": [
+    {
+      "stage": "A",
+      "title": "Dünya'nın Kaynakları Sonsuz mu?",
+      "curiosityHook": "Musluğu açtığımızda su hemen akıyor, düğmeye bastığımızda ışık yanıyor. Peki bu kaynaklar hiç bitmeyecek mi?",
+      "image": "assets/img/g4_fen_u8_cover.webp",
+      "imageCaption": "Sürdürülebilir yaşam, doğal kaynakları gelecek nesiller için korumaktır.",
+      "bodyHtml": "<p>Temiz su, ormanlar, verimli toprak ve enerji kaynakları sınırlıdır. Bugünkü ihtiyaçlarımızı karşılarken <strong>gelecek nesillerin hakkını da korumaya</strong> <strong>sürdürülebilir yaşam</strong> denir.</p>",
+      "activity": {
+        "type": "tf",
+        "prompt": "Sürdürülebilir yaşam, yalnızca bugünü düşünerek kaynakları hızla tüketmek demektir.",
+        "answer": false,
+        "explanation": "Yanlış! Sürdürülebilirlik kaynakları gelecek nesillere de yetecek şekilde koruyarak kullanmaktır."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Bilinçli Tüketici Kimdir?",
+      "curiosityHook": "Alışverişe çıktığında gerçekten ihtiyacın olanı mı alırsın, yoksa sadece reklamda görüp beğendiğini mi?",
+      "bodyHtml": "<p><strong>Bilinçli tüketici</strong>; alışveriş öncesi liste yapar, istek ile ihtiyacı ayırt eder, son tüketim tarihine, TSE damgasına ve <strong>enerji tasarruf etiketine</strong> dikkat eder, fiş/fatura alır.</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Aşağıdakilerden hangisi bilinçli bir tüketicinin davranışıdır?",
+        "options": [
+          "Gerekmediği hâlde indirimdeki her şeyi almak",
+          "Ürün etiketini ve garanti belgesini okumamak",
+          "Ambalajı yırtık gıdaları almak",
+          "Alışverişe ihtiyaç listesiyle çıkıp enerji tasarruflu ürün seçmek"
+        ],
+        "answerIndex": 3,
+        "explanation": "Planlı ve çevre dostu alışveriş bilinçli tüketiciliğin temelidir."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Bir Damla Su Ne Kadar Önemli?",
+      "curiosityHook": "Saniyede bir damla akıtan bozuk bir musluğun bir ayda yüzlerce litre temiz suyu boşa harcadığını biliyor muydun?",
+      "bodyHtml": "<p>Dünya'daki suların çok büyük bölümü tuzlu deniz suyudur; içilebilir tatlı su oranı çok azdır. Bu yüzden evde, okulda ve tarımda <strong>su tasarrufu</strong> hayati önem taşır.</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Evde su tasarrufu sağlamak için hangisini yapmalıyız?",
+        "options": [
+          "Diş fırçalarken ve elleri sabunlarken musluğu kapatmak",
+          "Bulaşıkları tek tek akan musluk altında yıkamak",
+          "Bahçeyi öğle sıcağında hortumla sulamak",
+          "Damlatan musluğu tamir ettirmemek"
+        ],
+        "answerIndex": 0,
+        "explanation": "Diş fırçalarken musluğu kapatmak her gün onlarca litre su kazandırır."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Çöp mü, Yoksa Yeni Bir Kaynak mı?",
+      "curiosityHook": "Okuduğun eski bir defterin ya da boş bir cam şişenin aslında yeniden kullanılabilecek değerli bir ham madde olduğunu fark ettin mi?",
+      "svgHtml": "<svg viewBox=\"0 0 640 205\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:12px;background:#f0fdf4;\">\n  <text x=\"320\" y=\"25\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#14532d\">Geri Dönüşüm Kutuları ve Enerji Verimliliği</text>\n  <g font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\">\n    <rect x=\"24\" y=\"46\" width=\"108\" height=\"82\" rx=\"10\" fill=\"#2563eb\"/><text x=\"78\" y=\"84\" fill=\"#fff\">KÂĞIT</text><text x=\"78\" y=\"106\" fill=\"#dbeafe\" font-size=\"11\">Mavi Kutu</text>\n    <rect x=\"144\" y=\"46\" width=\"108\" height=\"82\" rx=\"10\" fill=\"#eab308\"/><text x=\"198\" y=\"84\" fill=\"#fff\">PLASTİK</text><text x=\"198\" y=\"106\" fill=\"#fef9c3\" font-size=\"11\">Sarı Kutu</text>\n    <rect x=\"264\" y=\"46\" width=\"108\" height=\"82\" rx=\"10\" fill=\"#64748b\"/><text x=\"318\" y=\"84\" fill=\"#fff\">METAL</text><text x=\"318\" y=\"106\" fill=\"#f1f5f9\" font-size=\"11\">Gri Kutu</text>\n    <rect x=\"384\" y=\"46\" width=\"108\" height=\"82\" rx=\"10\" fill=\"#16a34a\"/><text x=\"438\" y=\"84\" fill=\"#fff\">CAM</text><text x=\"438\" y=\"106\" fill=\"#dcfce7\" font-size=\"11\">Yeşil Kutu</text>\n    <rect x=\"504\" y=\"46\" width=\"112\" height=\"82\" rx=\"10\" fill=\"#92400e\"/><text x=\"560\" y=\"84\" fill=\"#fff\">ORGANİK</text><text x=\"560\" y=\"106\" fill=\"#fef3c7\" font-size=\"11\">Kahverengi</text>\n  </g>\n  <rect x=\"44\" y=\"144\" width=\"552\" height=\"44\" rx=\"10\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"1.5\"/>\n  <text x=\"320\" y=\"171\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#166534\">Enerji Etiketi: A Sınıfı (En Tasarruflu) ◀━━━━━▶ G Sınıfı (En Çok Enerji Tüketen)</text>\n</svg>",
+      "bodyHtml": "<p>Kâğıt, cam, plastik ve metal atıklar çöp değildir! Ayrı toplandıklarında <strong>geri dönüşüm</strong> tesislerinde işlenerek yeniden defter, şişe veya bisiklet parçası hâline gelebilirler.</p>",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "Kullanılmış kâğıt, cam, plastik ve metallerin işlenerek yeniden üretim sürecine katılmasına ___ dönüşüm denir.",
+        "wordBank": [
+          "geri",
+          "ters",
+          "sabit",
+          "hızlı"
+        ],
+        "answer": "geri",
+        "explanation": "Geri dönüşüm hem doğal kaynakları hem enerjiyi korur."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Hayalindeki Çevre Dostu Mahalle",
+      "curiosityHook": "Güneş panelli çatılar, bisiklet yolları, yağmur suyu depoları ve bol ağaçlı parkların olduğu bir şehirde yaşamak nasıl olurdu?",
+      "bodyHtml": "<p><strong>Sürdürülebilir yaşam alanları</strong>; temiz enerji kullanan, suyu ve atıkları verimli yöneten, gıdaya sağlıklı erişim sunan ve doğayla uyumlu tasarlanan yerleşimlerdir.</p>",
+      "activity": {
+        "type": "tf",
+        "prompt": "Bisiklet yolları ve toplu taşıma kullanımı şehirlerde hava kirliliğini azaltır.",
+        "answer": true,
+        "explanation": "Doğru! Daha az fosil yakıtlı araç kullanımı havayı temiz tutar."
+      }
+    },
+    {
+      "id": "auto_stem_G4-FEN-U8_cw_disc",
+      "stage": "A",
+      "badge": "🧩 1. Aşama: Keşif Bulmacası",
+      "title": "Yeni Kavramları Keşfet: Çapraz Bulmaca",
+      "curiosityHook": "Bu ünitede karşılaşacağın temel bilimsel kavramları eğlenceli bulmacayla önceden tanı!",
+      "bodyHtml": "<p>Aşağıdaki <strong>Yeni Kavramlar Kutusundan</strong> terimleri incele ve bulmacadaki yerlerine yerleştir. Bu aşamada amacımız yeni kelimeleri tanımak; 2. Bölümde aynı kavramları sadece <em>tanımlarından</em> kendin bulacaksın!</p>",
+      "activity": {
+        "type": "crossword",
+        "mode": "discovery",
+        "title": "Keşif Çapraz Bulmacası (Kelime Kutusu Açık)",
+        "prompt": "Önce bir ipucu satırına tıkla, sonra yukarıdaki kavram kutusundan uygun kelimeyi seç veya harfleri yaz!",
+        "entries": [
+          {
+            "num": 1,
+            "word": "TASARRUF",
+            "icon": "💧",
+            "clue": "Su, elektrik ve besin kaynaklarını israf etmeden bilinçli kullanma."
+          },
+          {
+            "num": 2,
+            "word": "DÖNÜŞÜM",
+            "icon": "♻️",
+            "clue": "Kâğıt, cam, plastik ve metal atıkların yeniden ham maddeye kazandırılması."
+          },
+          {
+            "num": 3,
+            "word": "İSRAF",
+            "icon": "⚠️",
+            "clue": "Kaynakları gereksiz ve ölçüsüz biçimde tüketip boşa harcama davranışı."
+          },
+          {
+            "num": 4,
+            "word": "BİLİNÇLİ",
+            "icon": "🛒",
+            "clue": "İhtiyaç ve istek ayrımı yapan, son kullanma tarihine bakan tüketici özelliği."
+          }
+        ],
+        "explanation": "Harika! Ünitenin 4 temel kavramını başarıyla keşfettin ve zihnine yerleştirdin!"
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Enerji Verimliliği Etiketi (A–G)",
+      "svgHtml": "<svg viewBox=\"0 0 640 205\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:12px;background:#f0fdf4;\">\n  <text x=\"320\" y=\"25\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#14532d\">Geri Dönüşüm Kutuları ve Enerji Verimliliği</text>\n  <g font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\">\n    <rect x=\"24\" y=\"46\" width=\"108\" height=\"82\" rx=\"10\" fill=\"#2563eb\"/><text x=\"78\" y=\"84\" fill=\"#fff\">KÂĞIT</text><text x=\"78\" y=\"106\" fill=\"#dbeafe\" font-size=\"11\">Mavi Kutu</text>\n    <rect x=\"144\" y=\"46\" width=\"108\" height=\"82\" rx=\"10\" fill=\"#eab308\"/><text x=\"198\" y=\"84\" fill=\"#fff\">PLASTİK</text><text x=\"198\" y=\"106\" fill=\"#fef9c3\" font-size=\"11\">Sarı Kutu</text>\n    <rect x=\"264\" y=\"46\" width=\"108\" height=\"82\" rx=\"10\" fill=\"#64748b\"/><text x=\"318\" y=\"84\" fill=\"#fff\">METAL</text><text x=\"318\" y=\"106\" fill=\"#f1f5f9\" font-size=\"11\">Gri Kutu</text>\n    <rect x=\"384\" y=\"46\" width=\"108\" height=\"82\" rx=\"10\" fill=\"#16a34a\"/><text x=\"438\" y=\"84\" fill=\"#fff\">CAM</text><text x=\"438\" y=\"106\" fill=\"#dcfce7\" font-size=\"11\">Yeşil Kutu</text>\n    <rect x=\"504\" y=\"46\" width=\"112\" height=\"82\" rx=\"10\" fill=\"#92400e\"/><text x=\"560\" y=\"84\" fill=\"#fff\">ORGANİK</text><text x=\"560\" y=\"106\" fill=\"#fef3c7\" font-size=\"11\">Kahverengi</text>\n  </g>\n  <rect x=\"44\" y=\"144\" width=\"552\" height=\"44\" rx=\"10\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"1.5\"/>\n  <text x=\"320\" y=\"171\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#166534\">Enerji Etiketi: A Sınıfı (En Tasarruflu) ◀━━━━━▶ G Sınıfı (En Çok Enerji Tüketen)</text>\n</svg>",
+      "bodyHtml": "<p>Buzdolabı, çamaşır makinesi ve ampul gibi elektrikli ürünlerde <strong>A'dan G'ye</strong> enerji sınıfları bulunur. <strong>A sınıfı (yeşil)</strong> en az elektrik harcayan ve en verimli sınıftır; <strong>G sınıfı (kırmızı)</strong> ise en çok enerji tüketir.</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Yeni bir buzdolabı alacak aile, elektrik tasarrufu için hangi enerji sınıfını tercih etmelidir?",
+        "options": [
+          "G sınıfı",
+          "A sınıfı",
+          "Etiketsiz ürün",
+          "F sınıfı"
+        ],
+        "answerIndex": 1,
+        "explanation": "A sınıfı cihazlar en yüksek enerji verimliliğine sahiptir."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Su Ayak İzi ve Yağmur Suyu Hasadı",
+      "bodyHtml": "<p>Yalnızca içtiğimiz su değil; giydiğimiz tişörtün veya yediğimiz meyvenin üretimi için harcanan toplam su miktarı <strong>su ayak izimizi</strong> oluşturur. Tarımda <strong>damla sulama</strong>, binalarda <strong>yağmur suyu hasadı</strong> (çatıdan toplanan suyla bahçe sulama) suyu korur.</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Tarımda su israfını en aza indiren modern sulama yöntemi hangisidir?",
+        "options": [
+          "Suyu boşa akıtma",
+          "Tarlayı tamamen suyla doldurma (salma sulama)",
+          "Damla sulama",
+          "Öğle güneşinde hortumla püskürtme"
+        ],
+        "answerIndex": 2,
+        "explanation": "Damla sulama suyu doğrudan bitkinin köküne vererek büyük tasarruf sağlar."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Besin Tasarrufu ve Kompost",
+      "bodyHtml": "<p>Besin tasarrufu için buzdolabını düzenli tutmalı, son tüketim tarihi yaklaşanları öne koymalı ve artan yemekleri değerlendirmeliyiz. Yenmeyen meyve-sebze kabukları ise toprağa karıştırılarak doğal gübreye (<strong>kompost</strong>) dönüştürülebilir.</p>",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "Meyve ve sebze kabukları gibi organik atıkların doğal gübreye dönüştürülmesine ___ denir.",
+        "wordBank": [
+          "kompost",
+          "fosil",
+          "dara",
+          "nikotin"
+        ],
+        "answer": "kompost",
+        "explanation": "Kompost organik atıkları toprağı besleyen doğal gübreye çevirir."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Yeniden Kullanım ile Geri Dönüşüm Farkı",
+      "bodyHtml": "<p><strong>Yeniden kullanım:</strong> Bir eşyayı fabrikada işlemeden doğrudan başka bir amaçla kullanmaktır (cam kavanozu kalemlik yapmak, bez çanta kullanmak, küçük gelen kıyafetleri bağışlamak). <strong>Geri dönüşüm:</strong> Atığın toplanıp fabrikada işlenerek yeni ham maddeye dönüştürülmesidir.</p>",
+      "activity": {
+        "type": "sortBuckets",
+        "prompt": "Örnekleri Yeniden Kullanım ve Geri Dönüşüm olarak sınıflandır.",
+        "buckets": [
+          {
+            "id": "yeniden",
+            "label": "Yeniden Kullanım"
+          },
+          {
+            "id": "geri",
+            "label": "Geri Dönüşüm"
+          }
+        ],
+        "items": [
+          {
+            "id": "r1",
+            "label": "Boş reçel kavanozunu baharatlık yapmak",
+            "bucketId": "yeniden",
+            "bucket": "yeniden"
+          },
+          {
+            "id": "r2",
+            "label": "Eski gazeteleri fabrikada hamura çevirip kâğıt üretmek",
+            "bucketId": "geri",
+            "bucket": "geri"
+          },
+          {
+            "id": "r3",
+            "label": "Alışverişte bez çantayı tekrar kullanmak",
+            "bucketId": "yeniden",
+            "bucket": "yeniden"
+          },
+          {
+            "id": "r4",
+            "label": "Toplanan pet şişelerden elyaf üretmek",
+            "bucketId": "geri",
+            "bucket": "geri"
+          }
+        ],
+        "explanation": "Yeniden kullanım doğrudan evde yapılır; geri dönüşüm fabrika işlemi içerir."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Geri Dönüşüm Kutularının Renkleri",
+      "svgHtml": "<svg viewBox=\"0 0 640 205\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:12px;background:#f0fdf4;\">\n  <text x=\"320\" y=\"25\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#14532d\">Geri Dönüşüm Kutuları ve Enerji Verimliliği</text>\n  <g font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\">\n    <rect x=\"24\" y=\"46\" width=\"108\" height=\"82\" rx=\"10\" fill=\"#2563eb\"/><text x=\"78\" y=\"84\" fill=\"#fff\">KÂĞIT</text><text x=\"78\" y=\"106\" fill=\"#dbeafe\" font-size=\"11\">Mavi Kutu</text>\n    <rect x=\"144\" y=\"46\" width=\"108\" height=\"82\" rx=\"10\" fill=\"#eab308\"/><text x=\"198\" y=\"84\" fill=\"#fff\">PLASTİK</text><text x=\"198\" y=\"106\" fill=\"#fef9c3\" font-size=\"11\">Sarı Kutu</text>\n    <rect x=\"264\" y=\"46\" width=\"108\" height=\"82\" rx=\"10\" fill=\"#64748b\"/><text x=\"318\" y=\"84\" fill=\"#fff\">METAL</text><text x=\"318\" y=\"106\" fill=\"#f1f5f9\" font-size=\"11\">Gri Kutu</text>\n    <rect x=\"384\" y=\"46\" width=\"108\" height=\"82\" rx=\"10\" fill=\"#16a34a\"/><text x=\"438\" y=\"84\" fill=\"#fff\">CAM</text><text x=\"438\" y=\"106\" fill=\"#dcfce7\" font-size=\"11\">Yeşil Kutu</text>\n    <rect x=\"504\" y=\"46\" width=\"112\" height=\"82\" rx=\"10\" fill=\"#92400e\"/><text x=\"560\" y=\"84\" fill=\"#fff\">ORGANİK</text><text x=\"560\" y=\"106\" fill=\"#fef3c7\" font-size=\"11\">Kahverengi</text>\n  </g>\n  <rect x=\"44\" y=\"144\" width=\"552\" height=\"44\" rx=\"10\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"1.5\"/>\n  <text x=\"320\" y=\"171\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#166534\">Enerji Etiketi: A Sınıfı (En Tasarruflu) ◀━━━━━▶ G Sınıfı (En Çok Enerji Tüketen)</text>\n</svg>",
+      "bodyHtml": "<p>Sıfır Atık sisteminde atıklar türlerine göre ayrı kutulara atılır: <strong>Mavi</strong> (Kâğıt/Karton), <strong>Sarı</strong> (Plastik), <strong>Gri</strong> (Metal), <strong>Yeşil</strong> (Cam), <strong>Kahverengi</strong> (Organik). <strong>Atık bitkisel yağlar</strong> asla lavaboya dökülmemeli, şişede biriktirilip toplama noktasına verilmelidir (1 litre atık yağ 1 milyon litre suyu kirletebilir!).</p>",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Atık türlerini doğru geri dönüşüm kutusu rengiyle eşleştir.",
+        "pairs": [
+          {
+            "id": "b1",
+            "left": "Kâğıt ve karton",
+            "right": "Mavi kutu"
+          },
+          {
+            "id": "b2",
+            "left": "Plastik şişe",
+            "right": "Sarı kutu"
+          },
+          {
+            "id": "b3",
+            "left": "Cam kavanoz",
+            "right": "Yeşil kutu"
+          },
+          {
+            "id": "b4",
+            "left": "Metal içecek kutusu",
+            "right": "Gri kutu"
+          }
+        ],
+        "explanation": "Atıkları kaynağında doğru ayırmak geri dönüşüm verimini artırır."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Kâğıt Tasarrufu ve Ormanlarımız",
+      "bodyHtml": "<p>Kâğıt ağaçlardan elde edilir. Defterlerin iki yüzünü de kullanmak, gereksiz çıktı almamak ve kâğıtları mavi geri dönüşüm kutusuna atmak her yıl milyonlarca ağacın kesilmesini önler. Ormanlar havamızı temizler, oksijen üretir ve erozyonu engeller.</p>",
+      "activity": {
+        "type": "tf",
+        "prompt": "Kâğıtların geri dönüştürülmesi ormanların korunmasına doğrudan katkı sağlar.",
+        "answer": true,
+        "explanation": "Doğru! Geri dönüştürülen her ton kâğıt onlarca ağacın kurtulmasını sağlar."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Evde Isı ve Elektrik Verimliliği",
+      "bodyHtml": "<p>Kışın pencerelerde <strong>çift cam</strong> ve duvarlarda <strong>ısı yalıtımı</strong> kullanmak yakıt tüketimini yarıya yakın azaltabilir. Radyatörlerin önünü koltukla kapatmamak, güneşli günlerde perdeleri açmak ve bulaşık/çamaşır makinelerini tam dolu çalıştırmak büyük enerji tasarrufu sağlar.</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Kışın ısınma enerjisinden tasarruf etmek için hangisi yapılmalıdır?",
+        "options": [
+          "Kalorifer yanarken pencereleri saatlerce açık bırakmak",
+          "Perdeleri gündüz güneş varken kapalı tutmak",
+          "Eski tek camlı kırık pencereleri onarmamak",
+          "Binalarda ısı yalıtımı yapmak ve kalorifer önünü açık tutmak"
+        ],
+        "answerIndex": 3,
+        "explanation": "Isı yalıtımı ısının dışarı kaçmasını önleyerek yakıt tasarrufu sağlar."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Sürdürülebilir Yaşam Alanı Unsurları",
+      "bodyHtml": "<p>Sürdürülebilir bir yaşam alanında şu 4 temel denge gözetilir: <ul><li><strong>Temiz Enerji:</strong> Çatılarda güneş panelleri, rüzgâr türbinleri.</li><li><strong>Su Verimliliği:</strong> Yağmur suyu depoları, geçirgen zeminler, damla sulama.</li><li><strong>Gıdaya Erişim:</strong> Mahalle bostanları, dikey bahçeler, yerel tarım.</li><li><strong>Yeşil Ulaşım ve Atık Yönetimi:</strong> Bisiklet yolları, elektrikli toplu taşıma, sıfır atık istasyonları.</li></ul></p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Aşağıdakilerden hangisi sürdürülebilir bir şehir tasarımının özelliklerinden biridir?",
+        "options": [
+          "Güneş panelli binalar, yeşil çatılar ve yaygın bisiklet yolları",
+          "Tüm parkların beton otoparka çevrilmesi",
+          "Atık suların arıtılmadan nehre bırakılması",
+          "Kömür dumanı yayan filtrelemesiz bacalar"
+        ],
+        "answerIndex": 0,
+        "explanation": "Temiz enerji, yeşil alanlar ve çevreci ulaşım sürdürülebilir şehirlerin temelidir."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Dikey Bahçeler ve Yeşil Çatılar",
+      "bodyHtml": "<p>Şehirlerde yeşil alan azaldığında binaların duvarlarına kurulan <strong>dikey bahçeler</strong> ve çatı bahçeleri (<strong>yeşil çatılar</strong>) hem havayı temizler hem de yazın binaları serin tutarak klima elektrik tüketimini azaltır.</p>",
+      "activity": {
+        "type": "tf",
+        "prompt": "Binalarda yeşil çatı kullanmak yaz aylarında yapının aşırı ısınmasını azaltarak enerji tasarrufu sağlar.",
+        "answer": true,
+        "explanation": "Doğru! Bitki örtüsü doğal bir ısı yalıtımı görevi görür."
+      }
+    },
+    {
+      "id": "auto_stem_G4-FEN-U8_lab_explore",
+      "stage": "B",
+      "badge": "🧪 Sanal Laboratuvar (Keşif)",
+      "title": "Sürdürülebilir Yaşam ve Tasarruf Simülatörü",
+      "curiosityHook": "Bilim ve matematik deneyerek öğrenilir! Aşağıdaki sanal laboratuvarda değişkenlerle oyna ve sonucu kendi gözlerinle gör.",
+      "liveSim": {
+        "scene": "eco_city",
+        "title": "Sürdürülebilir Yaşam ve Tasarruf Simülatörü"
+      },
+      "externalLabs": [
+        {
+          "provider": "JavaLab",
+          "title": "JavaLab Çevre ve Yenilenebilir Enerji",
+          "url": "https://javalab.org/en/category/earth_science_en/",
+          "embeddable": false,
+          "prompt": "Temiz enerji ve doğa döngüsü simülasyonlarını keşfet!"
+        }
+      ],
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "discovery",
+        "title": "Kavram Keşif Yapbozu",
+        "prompt": "Laboratuvarda gözlemlediğin kavramların harf taşlarını birleştirerek ünitenin altın şifresini aç!",
+        "items": [
+          {
+            "word": "TASARRUF",
+            "icon": "💧",
+            "clue": "Su, elektrik ve besin kaynaklarını israf etmeden bilinçli kullanma.",
+            "keyIndex": 0
+          },
+          {
+            "word": "DÖNÜŞÜM",
+            "icon": "♻️",
+            "clue": "Kâğıt, cam, plastik ve metal atıkların yeniden ham maddeye kazandırılması.",
+            "keyIndex": 0
+          },
+          {
+            "word": "İSRAF",
+            "icon": "⚠️",
+            "clue": "Kaynakları gereksiz ve ölçüsüz biçimde tüketip boşa harcama davranışı.",
+            "keyIndex": 0
+          },
+          {
+            "word": "BİLİNÇLİ",
+            "icon": "🛒",
+            "clue": "İhtiyaç ve istek ayrımı yapan, son kullanma tarihine bakan tüketici özelliği.",
+            "keyIndex": 0
+          }
+        ],
+        "explanation": "Süper! Hem sanal laboratuvarda deney yaptın hem de kavram yapbozunu tamamladın!"
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Senin Sürdürülebilirlik Projen!",
+      "bodyHtml": "<p>Mühendislik tasarım sürecini kullanarak kendi <strong>sürdürülebilir yaşam alanı maketini</strong> tasarlayabilirsin: Karton kutulardan güneş panelli bir ev, yağmur suyu toplama tankı, beş renkli geri dönüşüm noktası ve bisiklet yolu ekleyerek doğa dostu bir gelecek modeli oluştur!</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Sürdürülebilir ev maketine eklenen yağmur suyu deposu en çok hangi kaynağın verimli kullanımını sağlar?",
+        "options": [
+          "Ses dalgalarının",
+          "Su kaynaklarının",
+          "Mıknatısların",
+          "Kömür madenlerinin"
+        ],
+        "answerIndex": 1,
+        "explanation": "Yağmur suyu hasadı temiz su kaynaklarının korunmasını sağlar."
+      }
+    }
+  ]
+}

@@ -1,0 +1,728 @@
+{
+  "meta": {
+    "id": "G4-ING-U4-PRACTICE",
+    "title": "Unit 4: Free Time — Kapsamlı Alıştırmalar ve Etkinlikler",
+    "subtitle": "10 Kategoride Hobi Zarı, Bulmaca, Şarkı, Dinleme ve Pekiştirme",
+    "grade": 4,
+    "subject": "İngilizce",
+    "subjectId": "ING",
+    "unit": 4,
+    "lang": "en",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır."
+  },
+  "slides": [
+    {
+      "id": "u4-p-01",
+      "badge": "1 • Görsel Kelime Isınması",
+      "title": "Match the Free-Time Hobbies",
+      "funIntro": "🎨 Hafta sonu kulüp panosundaki kartlar karışmış! Doğru eşleştirmeleri yapalım.",
+      "image": "assets/img/g4_ing_u4_indoor_hobbies.webp",
+      "activity": {
+        "type": "matchPairs",
+        "title": "Hobileri Eşleştir",
+        "prompt": "İngilizce hobiyi Türkçesiyle eşleştir:",
+        "pairs": [
+          {
+            "id": "p1",
+            "left": "planting trees",
+            "right": "ağaç dikmek",
+            "tts": "planting trees"
+          },
+          {
+            "id": "p2",
+            "left": "flying a kite",
+            "right": "uçurtma uçurmak",
+            "tts": "flying a kite"
+          },
+          {
+            "id": "p3",
+            "left": "reading comics",
+            "right": "çizgi roman okumak",
+            "tts": "reading comics"
+          },
+          {
+            "id": "p4",
+            "left": "playing table tennis",
+            "right": "masa tenisi oynamak",
+            "tts": "playing table tennis"
+          }
+        ],
+        "hint": "Ses düğmelerine dokunup telaffuzları dinle!",
+        "solutionSteps": "<ul><li><b>planting trees</b> = ağaç dikmek</li><li><b>flying a kite</b> = uçurtma uçurmak</li><li><b>reading comics</b> = çizgi roman okumak</li><li><b>playing table tennis</b> = masa tenisi oynamak</li></ul>",
+        "explanation": "Harika! Kulüp panosu tertemiz oldu!"
+      }
+    },
+    {
+      "id": "u4-p-02",
+      "badge": "2 • Dinleme Etkinliği (Listen & Choose)",
+      "title": "Weekend Plans!",
+      "funIntro": "🎧 İki arkadaş hafta sonu planı yapıyor. Dinle ve Ece'nin neyi sevdiğini bul!",
+      "image": "assets/img/g4_ing_u4_outdoor_hobbies.webp",
+      "activity": {
+        "type": "listeningMcq",
+        "title": "Dinle ve Seç",
+        "tts": {
+          "text": "A: Do you like playing chess, Ece? B: No, I don't. I like riding a bike!",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "prompt": "Ece hangisini seviyor?",
+        "options": [
+          "Riding a bike",
+          "Playing chess",
+          "Watching TV",
+          "Coloring"
+        ],
+        "answerIndex": 0,
+        "speakOptions": true,
+        "showTranscriptOnSuccess": true,
+        "hint": "Ece'nin son cümlesine dikkat et: <i>'I like...'</i>",
+        "solutionSteps": "<ol><li>Satranç için <i>No, I don't</i> dedi.</li><li>Sonra <i>I like riding a bike!</i> dedi.</li></ol>",
+        "explanation": "Süper! Ece bisiklet sürmeyi seviyor!"
+      }
+    },
+    {
+      "id": "u4-p-03",
+      "badge": "3 • İkili Diyalog (Ask & Answer)",
+      "title": "Pardon Me? Slowly, Please!",
+      "funIntro": "🗣️ Parkta rüzgar çok esiyor, arkadaşının söylediğini tam duyamadın! En kibar cevabı seç.",
+      "activity": {
+        "type": "mcq",
+        "title": "Diyalogu Tamamla",
+        "prompt": "Kaan: (çok hızlı) Ilikeplayingtabletennis!\nLina: ______\nKaan: I like playing table tennis.",
+        "options": [
+          "Pardon me? Slowly, please!",
+          "Yes, I do!",
+          "I am from Türkiye.",
+          "Close the window!"
+        ],
+        "answerIndex": 0,
+        "speakOptions": true,
+        "hint": "Daha yavaş tekrar etmesini isteyen kibar ifade hangisi?",
+        "solutionSteps": "<ol><li><b>Pardon me? Slowly, please!</b> = Efendim? Yavaşça, lütfen!</li></ol>",
+        "explanation": "Harika! Çok kibar ve net bir iletişim!"
+      }
+    },
+    {
+      "id": "u4-p-04",
+      "badge": "4 • Masa Oyunu (Hobby Board Game)",
+      "title": "🎲 Roll the Dice: Survey Sprint!",
+      "funIntro": "🎲 Zar 3 geldi! Anket karesindeki soruyu çöz ve parkta 3 adım ilerle!",
+      "svgHtml": "<svg viewBox=\"0 0 600 220\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:600px;border-radius:14px;background:#f0fdf4;border:2px solid #86efac;\">\n  <text x=\"300\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#166534\">4-A Class Free-Time Survey (Students)</text>\n  <g font-family=\"sans-serif\" font-size=\"13\" fill=\"#14532d\">\n    <text x=\"25\" y=\"72\" font-weight=\"bold\">Drawing</text><rect x=\"155\" y=\"54\" width=\"240\" height=\"24\" rx=\"6\" fill=\"#22c55e\"/><text x=\"408\" y=\"72\" font-weight=\"bold\">12</text>\n    <text x=\"25\" y=\"112\" font-weight=\"bold\">Playing chess</text><rect x=\"155\" y=\"94\" width=\"160\" height=\"24\" rx=\"6\" fill=\"#10b981\"/><text x=\"328\" y=\"112\" font-weight=\"bold\">8</text>\n    <text x=\"25\" y=\"152\" font-weight=\"bold\">Riding a bike</text><rect x=\"155\" y=\"134\" width=\"300\" height=\"24\" rx=\"6\" fill=\"#059669\"/><text x=\"468\" y=\"152\" font-weight=\"bold\">15</text>\n    <text x=\"25\" y=\"192\" font-weight=\"bold\">Flying a kite</text><rect x=\"155\" y=\"174\" width=\"100\" height=\"24\" rx=\"6\" fill=\"#34d399\"/><text x=\"268\" y=\"192\" font-weight=\"bold\">5</text>\n  </g>\n</svg>",
+      "activity": {
+        "type": "numeric",
+        "title": "Anket Karesi Görevi",
+        "prompt": "Yukarıdaki 4-A anketinde kaç öğrenci 'Flying a kite' seviyor? Rakamla yaz:",
+        "answer": 5,
+        "tolerance": 0,
+        "hint": "En alttaki 'Flying a kite' çubuğunun sağındaki sayıya bak!",
+        "solutionSteps": "<ol><li>Grafikte 'Flying a kite' = <b>5</b> öğrenci.</li></ol>",
+        "explanation": "🎉 Zarı kazandın! 5 öğrenci uçurtma uçurmayı seviyor!"
+      }
+    },
+    {
+      "id": "u4-p-05",
+      "badge": "5 • Bulmaca (Crossword Clue)",
+      "title": "🧩 Hobby Crossword!",
+      "funIntro": "🧩 Hobi bulmacamızda 5 harfli çok eğlenceli bir zeka oyunu eksik! Bulabilir misin?",
+      "tableHtml": "<table class='jjj-table' style='text-align:center;font-weight:bold;'><tbody><tr><td>1→</td><td>D</td><td>R</td><td>A</td><td>W</td><td>I</td><td>N</td><td>G</td></tr><tr><td>2→</td><td style='background:#dcfce7;'>?</td><td style='background:#dcfce7;'>?</td><td style='background:#dcfce7;'>?</td><td style='background:#dcfce7;'>?</td><td style='background:#dcfce7;'>?</td><td></td><td></td></tr></tbody></table>",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Bulmacayı Tamamla",
+        "prompt": "2→ İpucu (5 harf): 'Siyah beyaz taşlarla oynanan zeka oyunu' → ___",
+        "wordBank": [
+          "chess",
+          "piano",
+          "comic",
+          "trees"
+        ],
+        "answer": "chess",
+        "tts": {
+          "text": "chess",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "Satranç İngilizcede 5 harflidir: <b>C-H-E-S-S</b>.",
+        "solutionSteps": "<ol><li>Satranç = <b>CHESS</b> (5 harf).</li></ol>",
+        "explanation": "🧩 Bulmaca tamamlandı! <b>C-H-E-S-S</b>!"
+      }
+    },
+    {
+      "id": "u4-p-06",
+      "badge": "6 • Sanat ve El İşi (Craft Time)",
+      "title": "🎲 Make a Free-Time Activity Dice!",
+      "funIntro": "✂️ Kendi hobi zarımızı yapıp arkadaşlarımızla 'Do you like...?' oynayacağız! Adımları sıraya koy.",
+      "svgHtml": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:600px;border-radius:14px;background:#eff6ff;border:2px solid #60a5fa;\">\n  <text x=\"300\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#1e40af\">Make a Free-Time Activity Dice!</text>\n  <g font-family=\"sans-serif\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1e3a8a\">\n    <rect x=\"25\" y=\"50\" width=\"120\" height=\"100\" rx=\"12\" fill=\"#fff\" stroke=\"#3b82f6\" stroke-width=\"2\"/>\n    <text x=\"85\" y=\"82\" font-size=\"24\">🎨</text><text x=\"85\" y=\"112\" font-weight=\"bold\">Step 1</text><text x=\"85\" y=\"132\">Draw 6 hobbies</text>\n    <text x=\"163\" y=\"104\" font-size=\"20\" fill=\"#3b82f6\">➔</text>\n    <rect x=\"180\" y=\"50\" width=\"120\" height=\"100\" rx=\"12\" fill=\"#fff\" stroke=\"#3b82f6\" stroke-width=\"2\"/>\n    <text x=\"240\" y=\"82\" font-size=\"24\">✂️</text><text x=\"240\" y=\"112\" font-weight=\"bold\">Step 2</text><text x=\"240\" y=\"132\">Cut the cube</text>\n    <text x=\"318\" y=\"104\" font-size=\"20\" fill=\"#3b82f6\">➔</text>\n    <rect x=\"335\" y=\"50\" width=\"120\" height=\"100\" rx=\"12\" fill=\"#fff\" stroke=\"#3b82f6\" stroke-width=\"2\"/>\n    <text x=\"395\" y=\"82\" font-size=\"24\">🧴</text><text x=\"395\" y=\"112\" font-weight=\"bold\">Step 3</text><text x=\"395\" y=\"132\">Fold and glue</text>\n    <text x=\"473\" y=\"104\" font-size=\"20\" fill=\"#3b82f6\">➔</text>\n    <rect x=\"490\" y=\"50\" width=\"90\" height=\"100\" rx=\"12\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n    <text x=\"535\" y=\"82\" font-size=\"24\">🎲</text><text x=\"535\" y=\"112\" font-weight=\"bold\">Step 4</text><text x=\"535\" y=\"132\">Roll &amp; talk!</text>\n  </g>\n</svg>",
+      "activity": {
+        "type": "wordOrder",
+        "title": "Hobi Zarı Adımlarını Sırala",
+        "prompt": "Hobi zarı yapım adımlarını baştan sona sıraya diz:",
+        "words": [
+          "Draw six hobbies",
+          "Cut the cube",
+          "Fold and glue",
+          "Roll and talk"
+        ],
+        "hint": "Yukarıdaki şemada Step 1 → Step 4 sırasını izle!",
+        "solutionSteps": "<ol><li><b>Draw six hobbies</b></li><li><b>Cut the cube</b></li><li><b>Fold and glue</b></li><li><b>Roll and talk</b></li></ol>",
+        "explanation": "🎲 Hobi zarın oynamaya hazır!",
+        "answer": "Draw six hobbies Cut the cube Fold and glue Roll and talk"
+      }
+    },
+    {
+      "id": "u4-p-07",
+      "badge": "7 • Şarkı ve Ritim (Song Time)",
+      "title": "🎵 Chant: Sunny Free Time!",
+      "funIntro": "🎶 Güneşli hafta sonu şarkımızı dinle ve eksik kelimeyi tamamla!",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Şarkıyı Tamamla",
+        "prompt": "🎵 Drawing, coloring, reading a book! / Planting trees, come take a look! / I like flying my colorful ___, / Under the sun so warm and bright!",
+        "wordBank": [
+          "kite",
+          "chess",
+          "ruler",
+          "south"
+        ],
+        "answer": "kite",
+        "tts": {
+          "text": "Drawing, coloring, reading a book! Planting trees, come take a look! I like flying my colorful kite, under the sun so warm and bright!",
+          "lang": "en-US",
+          "label": "Şarkıyı Dinle"
+        },
+        "hint": "'bright' ile kafiyeli ve gökyüzünde uçurulan şey: <b>kite</b>!",
+        "solutionSteps": "<ol><li><b>flying a kite</b> = uçurtma uçurmak.</li><li><b>kite</b> ve <b>bright</b> uyaklıdır!</li></ol>",
+        "explanation": "🎶 Harika söyledin! <b>flying my colorful kite!</b>"
+      }
+    },
+    {
+      "id": "u4-p-08",
+      "badge": "8 • Pekiştirme Testi (Practice Time)",
+      "title": "Find the WRONG Response!",
+      "funIntro": "🕵️ Aşağıdaki cevaplardan biri 'Do you like drawing?' sorusuna uymuyor. Hangisi?",
+      "activity": {
+        "type": "mcq",
+        "title": "Yanlış Cevabı Bul",
+        "prompt": "A: Do you like drawing pictures?\nAşağıdaki cevaplardan hangisi YANLIŞTIR?",
+        "options": [
+          "Yes, I am Turkish.",
+          "Yes, I do.",
+          "No, I don't.",
+          "Yes, I love drawing!"
+        ],
+        "answerIndex": 0,
+        "speakOptions": true,
+        "hint": "Hobi sorusuna milliyetle cevap verilmez!",
+        "solutionSteps": "<ol><li><b>Do you like...?</b> sorusuna <b>Yes, I do / No, I don't</b> ile cevap verilir.</li><li><b>Yes, I am Turkish</b> sorunun cevabı değildir.</li></ol>",
+        "explanation": "🕵️ Süper yakaladın!"
+      }
+    },
+    {
+      "id": "u4-p-09",
+      "badge": "8 • Pekiştirme Testi (Doğru / Yanlış)",
+      "title": "Hobby Meaning Check",
+      "funIntro": "🌿 Doğa dostu bir ifade kontrol edelim!",
+      "activity": {
+        "type": "tf",
+        "title": "Doğru mu, Yanlış mı?",
+        "prompt": "'I don't like planting trees.' cümlesi 'Ağaç dikmeyi çok severim.' anlamına gelir.",
+        "answer": false,
+        "hint": "<b>don't like</b> = sevmemek!",
+        "solutionSteps": "<ol><li><b>I don't like</b> = sevmem.</li><li>'Severim' demek için <b>I like planting trees</b> denmelidir.</li></ol>",
+        "explanation": "Doğru! <b>don't like</b> olumsuz anlam taşır."
+      }
+    },
+    {
+      "id": "u4-p-10",
+      "badge": "9 • Performans Görevi ve Öz Değerlendirme",
+      "title": "⭐ My Weekend Plan & Self-Check",
+      "funIntro": "🗓️ Kendi 'My Free Time Poster' (Hafta Sonu Planı) sayfanı yap ve kendini değerlendir!",
+      "bodyHtml": "<p><strong>Mikro Görev:</strong> Defterine sevdiğin 2 hobiyi (<i>I like...</i>) ve sevmediğin 1 hobiyi (<i>I dislike...</i>) küçük çizimlerle yaz.</p><p><strong>Öz Değerlendirme:</strong> Bu ünitenin sonunda boş zaman etkinliklerini söyleyebiliyor, sevdiğim/sevmediğim hobileri anlatabiliyor ve anlamadığımda kibarca tekrar isteyebiliyorum!</p>",
+      "activity": {
+        "type": "mcq",
+        "title": "Öz Değerlendirme",
+        "prompt": "Unit 4 kazanımlarında kendine kaç yıldız veriyorsun?",
+        "options": [
+          "⭐⭐⭐⭐⭐ (5/5) Hepsini süper yapabiliyorum!",
+          "⭐⭐⭐⭐ (4/5) Çoğunu biliyorum!",
+          "⭐⭐⭐ (3/5) Biraz daha hobi kelimesi tekrar edeceğim.",
+          "⭐⭐ (2/5) Dersi bir kez daha gözden geçireceğim."
+        ],
+        "answerIndex": 0,
+        "hint": "Dürüstçe seç!",
+        "solutionSteps": "<p>Sonraki Flashcard slaytı ile son sesli tekrarını yapıp sınava geçebilirsin!</p>",
+        "explanation": "🌟 Harika öz değerlendirme!"
+      }
+    },
+    {
+      "id": "u4-p-11",
+      "badge": "10 • Kelime Kartları (Flashcards)",
+      "title": "🔊 Final Flashcard Review",
+      "funIntro": "🃏 Sınav öncesi ünitenin altın kalıplarını sesli kartlarla eşleştir!",
+      "activity": {
+        "type": "matchPairs",
+        "title": "Altın Kalıpları Eşleştir",
+        "prompt": "Sesli kartları Türkçe karşılıklarıyla eşleştir:",
+        "pairs": [
+          {
+            "id": "f1",
+            "left": "Do you like swimming?",
+            "right": "Yüzmeyi sever misin?",
+            "tts": "Do you like swimming?"
+          },
+          {
+            "id": "f2",
+            "left": "I dislike watching TV.",
+            "right": "TV izlemeyi sevmem.",
+            "tts": "I dislike watching TV."
+          },
+          {
+            "id": "f3",
+            "left": "Pardon me?",
+            "right": "Efendim? / Anlayamadım?",
+            "tts": "Pardon me?"
+          },
+          {
+            "id": "f4",
+            "left": "Slowly, please!",
+            "right": "Yavaşça, lütfen!",
+            "tts": "Slowly, please!"
+          }
+        ],
+        "hint": "Sesleri dinleyip yüksek sesle tekrar et!",
+        "solutionSteps": "<p>Tüm hobi ve kibar iletişim kalıpları pekiştirildi!</p>",
+        "explanation": "🏆 Unit 4 alıştırmaları tamamlandı! Şimdi 100 puanlık sınava hazırsın!"
+      }
+    },
+    {
+      "id": "u4-p-ex01",
+      "badge": "Ek Alıştırma • Sevdiklerimiz",
+      "title": "I Like... / I Dislike...",
+      "funIntro": "🎨 Boş zamanında resim yapmayı seviyorsun! Cümleyi tamamla.",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Boşluğu Doldur",
+        "prompt": "I ___ drawing pictures in my free time.",
+        "wordBank": [
+          "like",
+          "can",
+          "am",
+          "where"
+        ],
+        "answer": "like",
+        "tts": {
+          "text": "I like drawing pictures in my free time.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "Sevmek = like (+ fiil-ing).",
+        "solutionSteps": "<ol><li><b>I like drawing</b> = Resim çizmeyi severim.</li></ol>",
+        "explanation": "Harika! <b>like</b>."
+      }
+    },
+    {
+      "id": "u4-p-ex02",
+      "badge": "Ek Alıştırma • Sevmediklerimiz",
+      "title": "I Don't Like...",
+      "funIntro": "🙅 Sevmediğimiz bir etkinliği nasıl söyleriz?",
+      "activity": {
+        "type": "mcq",
+        "title": "Olumsuz İfade",
+        "prompt": "Which sentence means 'Satranç oynamayı sevmem'?",
+        "options": [
+          "I like playing chess.",
+          "I don't like playing chess.",
+          "I can play chess.",
+          "Play chess, please."
+        ],
+        "answerIndex": 1,
+        "tts": {
+          "text": "I don't like playing chess.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "Olumsuz için 'don't like' veya 'dislike' kullanılır.",
+        "solutionSteps": "<ol><li><b>I don't like playing chess.</b></li></ol>",
+        "explanation": "Doğru!"
+      }
+    },
+    {
+      "id": "u4-p-ex03",
+      "badge": "Ek Alıştırma • Eşleştirme",
+      "title": "Free Time Activities",
+      "funIntro": "🧩 Boş zaman etkinliklerini anlamlarıyla eşleştir!",
+      "activity": {
+        "type": "matchPairs",
+        "title": "Etkinlikleri Eşleştir",
+        "prompt": "İngilizce ifadeleri Türkçeleriyle eşleştir:",
+        "pairs": [
+          {
+            "id": "m1",
+            "left": "reading comics",
+            "right": "çizgi roman okumak",
+            "tts": "reading comics"
+          },
+          {
+            "id": "m2",
+            "left": "flying a kite",
+            "right": "uçurtma uçurmak",
+            "tts": "flying a kite"
+          },
+          {
+            "id": "m3",
+            "left": "planting trees",
+            "right": "ağaç dikmek",
+            "tts": "planting trees"
+          },
+          {
+            "id": "m4",
+            "left": "watching cartoons",
+            "right": "çizgi film izlemek",
+            "tts": "watching cartoons"
+          }
+        ],
+        "hint": "Her etkinliği sesli dinleyebilirsin.",
+        "solutionSteps": "<ul><li>reading comics = çizgi roman okumak</li><li>flying a kite = uçurtma uçurmak</li><li>planting trees = ağaç dikmek</li><li>watching cartoons = çizgi film izlemek</li></ul>",
+        "explanation": "Süper!"
+      }
+    },
+    {
+      "id": "u4-p-ex04",
+      "badge": "Ek Alıştırma • Kibar Tekrar İsteme",
+      "title": "Pardon Me?",
+      "funIntro": "👂 Arkadaşının dediğini duyamadın! Kibarca tekrar etmesini iste.",
+      "activity": {
+        "type": "mcq",
+        "title": "Tekrar İsteme",
+        "prompt": "You didn't hear your friend. What do you say?",
+        "options": [
+          "Say that again, please.",
+          "Here you are.",
+          "I am Turkish.",
+          "Stand up!"
+        ],
+        "answerIndex": 0,
+        "tts": {
+          "text": "Say that again, please.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "'Pardon me?' veya 'Say that again, please.' kullanılır.",
+        "solutionSteps": "<ol><li><b>Say that again, please.</b> = Lütfen tekrar söyle.</li></ol>",
+        "explanation": "Harika!"
+      }
+    },
+    {
+      "id": "u4-p-ex05",
+      "badge": "Ek Alıştırma • Soru Sorma",
+      "title": "Do You Like...?",
+      "funIntro": "❓ Arkadaşına yüzmeyi sevip sevmediğini sor!",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Soruyu Tamamla",
+        "prompt": "___ you like swimming?",
+        "wordBank": [
+          "Do",
+          "Are",
+          "Is",
+          "May"
+        ],
+        "answer": "Do",
+        "tts": {
+          "text": "Do you like swimming?",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "Geniş zamanda 'like' sorusu 'Do you like...?' ile sorulur.",
+        "solutionSteps": "<ol><li><b>Do you like swimming?</b></li></ol>",
+        "explanation": "Doğru! <b>Do</b>."
+      }
+    },
+    {
+      "id": "u4-p-ex06",
+      "badge": "Ek Alıştırma • Sınıflandırma",
+      "title": "Indoor vs. Outdoor Hobbies",
+      "funIntro": "🏡 Ev içi ve açık hava hobilerini ayır!",
+      "activity": {
+        "type": "sortBuckets",
+        "title": "Hobileri Sınıflandır",
+        "prompt": "Etkinlikleri uygun mekâna göre sınıflandır:",
+        "buckets": [
+          {
+            "id": "in",
+            "label": "Indoor (Ev İçi)"
+          },
+          {
+            "id": "out",
+            "label": "Outdoor (Açık Hava)"
+          }
+        ],
+        "items": [
+          {
+            "id": "s1",
+            "label": "watching cartoons",
+            "bucketId": "in",
+            "bucket": "in"
+          },
+          {
+            "id": "s2",
+            "label": "flying a kite",
+            "bucketId": "out",
+            "bucket": "out"
+          },
+          {
+            "id": "s3",
+            "label": "reading books",
+            "bucketId": "in",
+            "bucket": "in"
+          },
+          {
+            "id": "s4",
+            "label": "riding a scooter",
+            "bucketId": "out",
+            "bucket": "out"
+          }
+        ],
+        "hint": "Uçurtma ve scooter dışarıda yapılır!",
+        "solutionSteps": "<ol><li>Indoor: watching cartoons, reading books</li><li>Outdoor: flying a kite, riding a scooter</li></ol>",
+        "explanation": "Mükemmel!"
+      }
+    },
+    {
+      "id": "u4-p-ex07",
+      "badge": "Ek Alıştırma • Kısa Cevap",
+      "title": "Do You Like Dancing?",
+      "funIntro": "💃 Soruya doğru kısa cevabı seç!",
+      "activity": {
+        "type": "mcq",
+        "title": "Kısa Cevap",
+        "prompt": "A: Do you like riding a bike? / B: Yes, ___.",
+        "options": [
+          "I do",
+          "I am",
+          "I can",
+          "he does"
+        ],
+        "answerIndex": 0,
+        "tts": {
+          "text": "Do you like riding a bike? Yes, I do.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "'Do you...?' sorusuna 'Yes, I do.' / 'No, I don't.' ile cevap verilir.",
+        "solutionSteps": "<ol><li>Yes, <b>I do</b>.</li></ol>",
+        "explanation": "Harika! <b>I do</b>."
+      }
+    },
+    {
+      "id": "u4-p-ex08",
+      "badge": "Ek Alıştırma • Doğru / Yanlış",
+      "title": "Check the -ing Rule",
+      "funIntro": "🔎 'I like' sonrasında fiile -ing gelir!",
+      "activity": {
+        "type": "tf",
+        "title": "Dil Bilgisi",
+        "prompt": "'I like playing table tennis' is a correct sentence.",
+        "answer": true,
+        "tts": {
+          "text": "I like playing table tennis.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "like + V-ing → playing!",
+        "solutionSteps": "<ol><li><b>like + playing</b> doğrudur!</li></ol>",
+        "explanation": "Evet, doğru!"
+      }
+    },
+    {
+      "id": "u4-p-ex09",
+      "badge": "Ek Alıştırma • Kelime Tamamlama",
+      "title": "Coloring Books",
+      "funIntro": "🖍️ Boyama yapmayı seviyorum!",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Boşluğu Doldur",
+        "prompt": "I like ___ books with my crayons.",
+        "wordBank": [
+          "coloring",
+          "riding",
+          "flying",
+          "swimming"
+        ],
+        "answer": "coloring",
+        "tts": {
+          "text": "I like coloring books with my crayons.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "Boyama yapmak = coloring.",
+        "solutionSteps": "<ol><li><b>coloring books</b> = boyama kitapları boyamak.</li></ol>",
+        "explanation": "Doğru! <b>coloring</b>."
+      }
+    },
+    {
+      "id": "u4-p-ex10",
+      "badge": "Ek Alıştırma • Okuma",
+      "title": "Read About Kerem's Hobbies",
+      "funIntro": "📖 Kerem'in hobilerini oku ve soruyu yanıtla.",
+      "activity": {
+        "type": "mcq",
+        "title": "Okuma Sorusu",
+        "prompt": "I am Kerem. I like playing chess and swimming, but I dislike singing. What does Kerem DISLIKE?",
+        "options": [
+          "Playing chess",
+          "Swimming",
+          "Singing",
+          "Drawing"
+        ],
+        "answerIndex": 2,
+        "tts": {
+          "text": "I like playing chess and swimming, but I dislike singing.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "'dislike' = sevmemek.",
+        "solutionSteps": "<ol><li>Kerem şarkı söylemeyi sevmez → <b>Singing</b>.</li></ol>",
+        "explanation": "Süper! <b>Singing</b>."
+      }
+    },
+    {
+      "id": "u4-p-ex11",
+      "badge": "Ek Alıştırma • Eşleştirme",
+      "title": "More Hobbies Match",
+      "funIntro": "🎲 Yeni hobi ifadelerini eşleştir!",
+      "activity": {
+        "type": "matchPairs",
+        "title": "Hobi Eşleştir",
+        "prompt": "İngilizce hobileri Türkçeleriyle eşleştir:",
+        "pairs": [
+          {
+            "id": "m1",
+            "left": "playing chess",
+            "right": "satranç oynamak",
+            "tts": "playing chess"
+          },
+          {
+            "id": "m2",
+            "left": "skating",
+            "right": "paten kaymak",
+            "tts": "skating"
+          },
+          {
+            "id": "m3",
+            "left": "singing",
+            "right": "şarkı söylemek",
+            "tts": "singing"
+          },
+          {
+            "id": "m4",
+            "left": "learning English",
+            "right": "İngilizce öğrenmek",
+            "tts": "learning English"
+          }
+        ],
+        "hint": "Ses düğmesine basarak dinleyebilirsin.",
+        "solutionSteps": "<ul><li>playing chess = satranç oynamak</li><li>skating = paten kaymak</li><li>singing = şarkı söylemek</li><li>learning English = İngilizce öğrenmek</li></ul>",
+        "explanation": "Harika!"
+      }
+    },
+    {
+      "id": "u4-p-ex12",
+      "badge": "Ek Alıştırma • Diyalog",
+      "title": "Slowly, Please!",
+      "funIntro": "🐢 Biri çok hızlı konuştuğunda ne dersin?",
+      "activity": {
+        "type": "mcq",
+        "title": "Kibar İstek",
+        "prompt": "Your friend speaks too fast. What do you say?",
+        "options": [
+          "Slowly, please.",
+          "Sit down, please.",
+          "Give me the map.",
+          "It is ten o'clock."
+        ],
+        "answerIndex": 0,
+        "tts": {
+          "text": "Slowly, please.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "slowly = yavaşça.",
+        "solutionSteps": "<ol><li><b>Slowly, please.</b> = Lütfen yavaşça.</li></ol>",
+        "explanation": "Doğru! <b>Slowly, please.</b>"
+      }
+    },
+    {
+      "id": "u4-p-ex13",
+      "badge": "Ek Alıştırma • Doğru / Yanlış",
+      "title": "Dislike Meaning",
+      "funIntro": "✅ 'dislike' kelimesinin anlamını kontrol et!",
+      "activity": {
+        "type": "tf",
+        "title": "Kelime Kontrolü",
+        "prompt": "'I dislike skating' means 'I love skating.'",
+        "answer": false,
+        "tts": {
+          "text": "I dislike skating.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "dislike = sevmemek (don't like), love = çok sevmek.",
+        "solutionSteps": "<ol><li>Anlamları zıttır → Yanlış!</li></ol>",
+        "explanation": "Harika! <b>dislike</b> sevmemek demektir."
+      }
+    },
+    {
+      "id": "u4-p-ex14",
+      "badge": "Ek Alıştırma • Boşluk Doldurma",
+      "title": "Playing with Marbles",
+      "funIntro": "🔮 Misket oynamayı sever misin?",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Boşluğu Doldur",
+        "prompt": "Do you like playing with ___?",
+        "wordBank": [
+          "marbles",
+          "windows",
+          "rulers",
+          "north"
+        ],
+        "answer": "marbles",
+        "tts": {
+          "text": "Do you like playing with marbles?",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "marbles = misketler.",
+        "solutionSteps": "<ol><li><b>playing with marbles</b> = misket oynamak.</li></ol>",
+        "explanation": "Doğru! <b>marbles</b>."
+      }
+    },
+    {
+      "id": "u4-p-ex15",
+      "badge": "Ek Alıştırma • Farklı Olanı Bul",
+      "title": "Odd One Out",
+      "funIntro": "🕵️ Dört ifadeden biri boş zaman etkinliği değil!",
+      "activity": {
+        "type": "mcq",
+        "title": "Farklı Olanı Bul",
+        "prompt": "Which one is NOT a free time activity?",
+        "options": [
+          "swimming",
+          "drawing",
+          "dancing",
+          "eraser"
+        ],
+        "answerIndex": 3,
+        "tts": {
+          "text": "swimming, drawing, dancing, eraser.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "eraser bir sınıf eşyasıdır.",
+        "solutionSteps": "<ol><li><b>eraser</b> (silgi) hobi değildir.</li></ol>",
+        "explanation": "Doğru! <b>eraser</b>."
+      }
+    }
+  ]
+}

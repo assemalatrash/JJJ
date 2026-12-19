@@ -1,0 +1,777 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Fen Bilimleri",
+    "subjectId": "FEN",
+    "unit": 5,
+    "lang": "tr",
+    "coverImage": "assets/img/g4_fen_u5_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-FEN-U5-PRACTICE",
+    "title": "5. Ünite: Mıknatısı Keşfediyorum — Uygulama ve Alıştırmalar",
+    "subtitle": "32 Paralel Etkinlik: Kuvvetin Etkileri • Esnek Cisimler • Mıknatıs Kutupları • Kullanım Alanları ve Güvenlik"
+  },
+  "slides": [
+    {
+      "title": "İtme mi, Çekme mi?",
+      "funIntro": "Günlük işlerde hangi kuvveti kullanırız?",
+      "hint": "Kendine yaklaştırmak çekme, uzaklaştırmak itmedir.",
+      "solutionSteps": "<ol><li>Prizden fişi çıkarmak çekme; kapıyı kapatmak itmedir.</li></ol>",
+      "explanation": "Kuvvet cisimleri iter veya çeker.",
+      "activity": {
+        "type": "sortBuckets",
+        "prompt": "Eylemleri İtme Kuvveti ve Çekme Kuvveti olarak grupla.",
+        "buckets": [
+          {
+            "id": "it",
+            "label": "İtme Kuvveti"
+          },
+          {
+            "id": "cek",
+            "label": "Çekme Kuvveti"
+          }
+        ],
+        "items": [
+          {
+            "id": "1",
+            "label": "Bebek arabasını ileri sürmek",
+            "bucketId": "it",
+            "bucket": "it"
+          },
+          {
+            "id": "2",
+            "label": "Kuyudan kova çıkarmak",
+            "bucketId": "cek",
+            "bucket": "cek"
+          },
+          {
+            "id": "3",
+            "label": "Klavye tuşuna basmak",
+            "bucketId": "it",
+            "bucket": "it"
+          },
+          {
+            "id": "4",
+            "label": "Çekmeceyi açmak",
+            "bucketId": "cek",
+            "bucket": "cek"
+          }
+        ],
+        "explanation": "Uzaklaştıran kuvvet itme, yaklaştıran kuvvet çekmedir."
+      },
+      "image": "assets/img/g4_fen_u5_cover.webp"
+    },
+    {
+      "title": "Hızlandırma Etkisi",
+      "funIntro": "Salıncaktaki arkadaşını nasıl hızlandırırsın?",
+      "hint": "Hareket yönünde itme uygularsın!",
+      "solutionSteps": "<ol><li>Hareketli cisme aynı yönde kuvvet uygulanırsa cisim hızlanır.</li></ol>",
+      "explanation": "Aynı yönlü kuvvet hızı artırır.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Önünde giden oyuncak kamyona hareket yönünde hafifçe vurursak kamyonun hareketi nasıl değişir?",
+        "options": [
+          "Hızlanır",
+          "Hemen geri döner",
+          "Durur",
+          "Şekli erir"
+        ],
+        "answerIndex": 0,
+        "explanation": "Hareket yönündeki kuvvet hızlandırma etkisi yapar."
+      }
+    },
+    {
+      "title": "Yavaşlatma ve Durdurma",
+      "funIntro": "Frene basınca bisiklet neden durur?",
+      "hint": "Hareket yönüne zıt kuvvet etki eder!",
+      "solutionSteps": "<ol><li>Harekete zıt yönde uygulanan kuvvet cismi yavaşlatır ve durdurur.</li></ol>",
+      "explanation": "Fren kuvveti hareketi azaltır.",
+      "activity": {
+        "type": "tf",
+        "prompt": "Hareket eden bir cisme hareket yönüne zıt yönde kuvvet uygulanırsa cisim yavaşlar veya durur.",
+        "answer": true,
+        "explanation": "Doğru! Zıt yönlü kuvvet yavaşlatma/durdurma etkisi oluşturur."
+      }
+    },
+    {
+      "title": "Yön Değiştirme Ustası",
+      "funIntro": "Tenis raketi topa ne yapar?",
+      "hint": "Gelen topu başka yöne gönderir!",
+      "solutionSteps": "<ol><li>Raket topa kuvvet uygulayarak hareket yönünü değiştirir.</li></ol>",
+      "explanation": "Kuvvet hareketli cismin doğrultusunu değiştirebilir.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Aşağıdaki olaylardan hangisi kuvvetin 'yön değiştirme' etkisine örnektir?",
+        "options": [
+          "Duran sandalyeyi yerinde bırakmak",
+          "Masa tenisi topuna raketle vurup karşı tarafa göndermek",
+          "Buzu güneşte eritmek",
+          "Hamuru oklavayla açmak"
+        ],
+        "answerIndex": 1,
+        "explanation": "Topun gidiş yönü raketin uyguladığı kuvvetle değişir."
+      }
+    },
+    {
+      "title": "Şekil Değiştirme",
+      "funIntro": "Kuvvet hangi cismin şeklini kalıcı değiştirir?",
+      "hint": "Sünger eski hâline döner, bakır tel bükülü kalır!",
+      "solutionSteps": "<ol><li>Esnek olmayan cisimler kuvvet kalkınca yeni şekillerinde kalır.</li></ol>",
+      "explanation": "Esnek ve esnek olmayan cisimler farklı tepki verir.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Kuvvet ortadan kalktığında eski şekline DÖNMEYEN cisim aşağıdakilerden hangisidir?",
+        "options": [
+          "Sarmal yay",
+          "Bulaşık süngeri",
+          "Oyun hamuru",
+          "Paket lastiği"
+        ],
+        "answerIndex": 2,
+        "explanation": "Oyun hamuru esnek değildir; bastırıldığı şekilde kalır."
+      }
+    },
+    {
+      "title": "Esnek Cisim Dedektifi",
+      "funIntro": "Kuvvet bitince eski hâline dönenleri seç!",
+      "hint": "Yay, lastik, sünger, balon!",
+      "solutionSteps": "<ol><li>Esnek cisimler geçici şekil değişikliği gösterir.</li></ol>",
+      "explanation": "Trambolin ve yatak yayları esneklikten yararlanır.",
+      "activity": {
+        "type": "tf",
+        "prompt": "Sıkılıp bırakıldığında eski şekline dönen sünger ve lastik bant esnek cisimlerdir.",
+        "answer": true,
+        "explanation": "Doğru! Kuvvet kalkınca eski hâline dönen maddeler esnektir."
+      }
+    },
+    {
+      "title": "Kuvvetin 5 Etkisini Eşleştir",
+      "funIntro": "Olayları doğru etkiyle birleştir!",
+      "hint": "Hızlanma, durma, yön, döndürme, şekil.",
+      "solutionSteps": "<ol><li>Direksiyon = döndürme, fren = durdurma, hamur = şekil değiştirme, rüzgâr = hızlandırma.</li></ol>",
+      "explanation": "Kuvvetin etkilerini günlük hayatta her an görürüz.",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Örnekleri kuvvetin etkisiyle eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "Rüzgârgülünün dönmesi",
+            "right": "Döndürme etkisi"
+          },
+          {
+            "id": "2",
+            "left": "Kağıdı buruşturmak",
+            "right": "Şekil değiştirme"
+          },
+          {
+            "id": "3",
+            "left": "Yuvarlanan topu ayakla durdurmak",
+            "right": "Durdurma etkisi"
+          },
+          {
+            "id": "4",
+            "left": "Yelkenliyi arkadan iten rüzgâr",
+            "right": "Hızlandırma etkisi"
+          }
+        ],
+        "explanation": "Kuvvet farklı şekillerde gözlemlenir."
+      }
+    },
+    {
+      "title": "Mıknatısın İki Kutbu",
+      "funIntro": "N ve S harfleri ne anlama gelir?",
+      "hint": "North (Kuzey) ve South (Güney)!",
+      "solutionSteps": "<ol><li>Her mıknatısın Kuzey (N) ve Güney (S) olmak üzere iki kutbu vardır.</li></ol>",
+      "explanation": "Mıknatısın çekim gücü kutuplarda en fazladır.",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "Bir mıknatısta N harfi Kuzey kutbunu, S harfi ise ___ kutbunu gösterir.",
+        "wordBank": [
+          "Güney",
+          "Doğu",
+          "Batı",
+          "Merkez"
+        ],
+        "answer": "Güney",
+        "explanation": "N = Kuzey (North), S = Güney (South)."
+      },
+      "svgHtml": "<svg viewBox=\"0 0 640 200\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:12px;background:#fef2f2;\">\n  <text x=\"320\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#991b1b\">Mıknatıs Kutuplarının Birbirine Etkisi</text>\n  <g font-family=\"sans-serif\" font-weight=\"bold\" text-anchor=\"middle\">\n    <!-- Attract -->\n    <rect x=\"44\" y=\"54\" width=\"60\" height=\"36\" fill=\"#dc2626\"/><text x=\"74\" y=\"77\" fill=\"#fff\">N</text>\n    <rect x=\"104\" y=\"54\" width=\"60\" height=\"36\" fill=\"#2563eb\"/><text x=\"134\" y=\"77\" fill=\"#fff\">S</text>\n    <text x=\"194\" y=\"77\" font-size=\"16\" fill=\"#16a34a\">→ ←</text>\n    <rect x=\"224\" y=\"54\" width=\"60\" height=\"36\" fill=\"#dc2626\"/><text x=\"254\" y=\"77\" fill=\"#fff\">N</text>\n    <rect x=\"284\" y=\"54\" width=\"60\" height=\"36\" fill=\"#2563eb\"/><text x=\"314\" y=\"77\" fill=\"#fff\">S</text>\n    <text x=\"490\" y=\"77\" font-size=\"14\" fill=\"#166534\">Zıt Kutuplar (S–N) ÇEKER</text>\n\n    <!-- Repel -->\n    <rect x=\"44\" y=\"114\" width=\"60\" height=\"36\" fill=\"#2563eb\"/><text x=\"74\" y=\"137\" fill=\"#fff\">S</text>\n    <rect x=\"104\" y=\"114\" width=\"60\" height=\"36\" fill=\"#dc2626\"/><text x=\"134\" y=\"137\" fill=\"#fff\">N</text>\n    <text x=\"194\" y=\"137\" font-size=\"16\" fill=\"#dc2626\">← →</text>\n    <rect x=\"224\" y=\"114\" width=\"60\" height=\"36\" fill=\"#dc2626\"/><text x=\"254\" y=\"137\" fill=\"#fff\">N</text>\n    <rect x=\"284\" y=\"114\" width=\"60\" height=\"36\" fill=\"#2563eb\"/><text x=\"314\" y=\"137\" fill=\"#fff\">S</text>\n    <text x=\"490\" y=\"137\" font-size=\"14\" fill=\"#991b1b\">Aynı Kutuplar (N–N / S–S) İTER</text>\n  </g>\n  <text x=\"320\" y=\"182\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#475569\">Bir mıknatıs ikiye bölünse bile her parçada yeniden N (Kuzey) ve S (Güney) kutbu oluşur.</text>\n</svg>"
+    },
+    {
+      "title": "Zıt Kutuplar Ne Yapar?",
+      "funIntro": "N kutbunu S kutbuna yaklaştırdık!",
+      "hint": "Farklı kutuplar birbirini çeker!",
+      "solutionSteps": "<ol><li>N ile S yaklaşınca güçlü bir çekme kuvveti oluşur.</li></ol>",
+      "explanation": "Zıt kutuplar çeker, aynı kutuplar iter.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Bir çubuk mıknatısın N kutbu, başka bir mıknatısın S kutbuna yaklaştırıldığında ne olur?",
+        "options": [
+          "Birbirlerini iterler.",
+          "Hiç etkileşmezler.",
+          "Kutupları yok olur.",
+          "Birbirlerini çekerler."
+        ],
+        "answerIndex": 3,
+        "explanation": "Zıt kutuplar (N–S) her zaman birbirini çeker."
+      }
+    },
+    {
+      "title": "Aynı Kutuplar Ne Yapar?",
+      "funIntro": "İki S kutbunu karşı karşıya getirdik!",
+      "hint": "Aynı kutuplar birbirini iter!",
+      "solutionSteps": "<ol><li>S–S ve N–N kutupları birbirinden uzaklaşır.</li></ol>",
+      "explanation": "İtme kuvveti temas etmeden de gerçekleşebilir.",
+      "activity": {
+        "type": "tf",
+        "prompt": "İki mıknatısın S kutupları birbirine yaklaştırıldığında birbirlerini iterler.",
+        "answer": true,
+        "explanation": "Doğru! Aynı kutuplar (S–S ve N–N) birbirini iter."
+      }
+    },
+    {
+      "title": "Kutup Bulmacası 1",
+      "funIntro": "A, B ve C mıknatısları sırayla diziliyor!",
+      "hint": "Adım adım kutupları bul.",
+      "solutionSteps": "<ol><li>1. mıknatıs [N | S], 2. mıknatısı çekiyorsa 2.'nin sol ucu N, sağ ucu S olur.</li></ol>",
+      "explanation": "Çekme varsa zıt, itme varsa aynı kutup karşı karşıyadır.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Soldan sağa [N — S] duran 1. mıknatıs, yanındaki 2. mıknatısı ÇEKİYOR. Buna göre 2. mıknatısın sol ucu hangi kutuptur?",
+        "options": [
+          "N kutbu",
+          "S kutbu",
+          "Kutupsuz",
+          "Demir"
+        ],
+        "answerIndex": 0,
+        "explanation": "1.'nin sağ ucu S olduğu için onu çeken 2.'nin sol ucu zıt kutup yani N olmalıdır."
+      }
+    },
+    {
+      "title": "Kutup Bulmacası 2",
+      "funIntro": "Bu kez itme kuvvetiyle çözelim!",
+      "hint": "İtme varsa karşı uçlar AYNI kutuptur.",
+      "solutionSteps": "<ol><li>1.'nin sağ ucu N ve 2.'yi itiyorsa, 2.'nin sol ucu N, sağ ucu S olur.</li></ol>",
+      "explanation": "Bir mıknatısın bir ucunu bilince diğer ucu kesinlikle zıttıdır.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "1. mıknatısın sağ ucu N'dir ve yanındaki 2. mıknatısı İTMEKTEDİR. 2. mıknatısın SAĞ ucu hangi kutuptur?",
+        "options": [
+          "Her iki ucu N",
+          "S kutbu",
+          "Kutupsuz",
+          "N kutbu"
+        ],
+        "answerIndex": 1,
+        "explanation": "2.'nin sol ucu N (ittiği için), dolayısıyla sağ ucu S kutbudur."
+      }
+    },
+    {
+      "title": "Kırılan Mıknatıs Sırrı",
+      "funIntro": "Mıknatıs yere düşüp 4 parçaya bölündü!",
+      "hint": "Kaç tane yeni mıknatıs oluşur?",
+      "solutionSteps": "<ol><li>Her parça kendi N ve S kutbuna sahip tam bir mıknatıs olur.</li><li>Toplam 4 yeni mıknatıs elde edilir.</li></ol>",
+      "explanation": "Tek kutuplu mıknatıs doğada bulunmaz.",
+      "activity": {
+        "type": "numeric",
+        "prompt": "Bir çubuk mıknatıs 4 parçaya bölündüğünde, toplam kaç tane N (Kuzey) kutbu oluşur?",
+        "answer": 4,
+        "unit": "adet",
+        "explanation": "Her bir parçada 1 N ve 1 S kutbu oluştuğu için 4 parçada 4 tane N kutbu vardır."
+      }
+    },
+    {
+      "title": "Mıknatısın Çektiği Metaller",
+      "funIntro": "4 temel dostu unutma!",
+      "hint": "Demir, nikel, kobalt ve çelik!",
+      "solutionSteps": "<ol><li>Bakır, altın, gümüş ve alüminyum mıknatıs tarafından çekilmez.</li></ol>",
+      "explanation": "Her metal mıknatısla çekilmez!",
+      "activity": {
+        "type": "sortBuckets",
+        "prompt": "Eşyaları Mıknatıs Çeker / Çekmez şeklinde ayır.",
+        "buckets": [
+          {
+            "id": "c",
+            "label": "Çeker"
+          },
+          {
+            "id": "y",
+            "label": "Çekmez"
+          }
+        ],
+        "items": [
+          {
+            "id": "1",
+            "label": "Çelik makas",
+            "bucketId": "c",
+            "bucket": "c"
+          },
+          {
+            "id": "2",
+            "label": "Gümüş kolye",
+            "bucketId": "y",
+            "bucket": "y"
+          },
+          {
+            "id": "3",
+            "label": "Demir vida",
+            "bucketId": "c",
+            "bucket": "c"
+          },
+          {
+            "id": "4",
+            "label": "Plastik tarak",
+            "bucketId": "y",
+            "bucket": "y"
+          }
+        ],
+        "explanation": "Çelik ve demir çekilir; gümüş ve plastik çekilmez."
+      }
+    },
+    {
+      "title": "Altın ve Bakır Testi",
+      "funIntro": "Kuyumcu altının gerçekliğini anlamada mıknatıstan yararlanır mı?",
+      "hint": "Saf altın mıknatısa yapışmaz!",
+      "solutionSteps": "<ol><li>Altın, gümüş ve bakır manyetik değildir; mıknatıs bunları çekmez.</li></ol>",
+      "explanation": "Mıknatıs her parlak metali çekmez.",
+      "activity": {
+        "type": "tf",
+        "prompt": "Altın, gümüş ve bakır birer metal oldukları için mıknatıs tarafından çekilirler.",
+        "answer": false,
+        "explanation": "Yanlış! Mıknatıs yalnızca demir, nikel, kobalt ve bunları içeren çeliği çeker."
+      }
+    },
+    {
+      "title": "Temas Gerektirmeyen Kuvvet",
+      "funIntro": "Cam bardağın dışından içindeki ataşı çıkarabilir misin?",
+      "hint": "Mıknatıs camın arkasından da çeker!",
+      "solutionSteps": "<ol><li>Manyetik kuvvet ince cam, kâğıt, su ve plastik üzerinden etki edebilir.</li></ol>",
+      "explanation": "Bu sayede elini ıslatmadan su içindeki demir anahtarı alabilirsin.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "İçi su dolu cam bardağın dibine düşen demir ataşı elini ıslatmadan çıkarmak için ne kullanabilirsin?",
+        "options": [
+          "Tahta cetveli dışarıdan tutmak",
+          "Bardağa güneş ışığı tutmak",
+          "Bardağın dışından bir mıknatıs gezdirerek yukarı çekmek",
+          "Bardağa seslenmek"
+        ],
+        "answerIndex": 2,
+        "explanation": "Mıknatıs cam ve su içinden etki ederek demir ataşı yukarı taşır."
+      }
+    },
+    {
+      "title": "Mıknatıs Çeşitleri",
+      "funIntro": "Şekline göre mıknatısları tanı!",
+      "hint": "Çubuk, U, at nalı, halka, şerit!",
+      "solutionSteps": "<ol><li>Hangi şekilde olursa olsun her mıknatısın N ve S kutupları vardır.</li></ol>",
+      "explanation": "Kullanım yerine göre uygun şekil seçilir.",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Mıknatıs çeşitlerini özellikleriyle eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "Şerit mıknatıs",
+            "right": "Buzdolabı kapak fitillerinde kullanılır"
+          },
+          {
+            "id": "2",
+            "left": "Halka mıknatıs",
+            "right": "Hoparlörlerin içinde sıkça bulunur"
+          },
+          {
+            "id": "3",
+            "left": "Çubuk mıknatıs",
+            "right": "Okul deneylerinde kutup incelemede kullanılır"
+          },
+          {
+            "id": "4",
+            "left": "U / At nalı mıknatıs",
+            "right": "İki kutbu aynı yöne bakan güçlü tasarım"
+          }
+        ],
+        "explanation": "Farklı şekiller farklı teknolojik ihtiyaçlara cevap verir."
+      }
+    },
+    {
+      "title": "Pusula Neden Kuzeyi Gösterir?",
+      "funIntro": "Dünya'nın manyetik alanını düşün!",
+      "hint": "Pusula ibresi serbest dönen ince bir mıknatıstır.",
+      "solutionSteps": "<ol><li>Dünya dev bir mıknatıs gibi davranır ve pusulanın renkli ucunu Kuzey'e yönlendirir.</li></ol>",
+      "explanation": "Pusula yön bulmada en güvenilir araçlardan biridir.",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "İçinde serbestçe dönebilen bir mıknatıs ibresi bulunan ve yön bulmaya yarayan araca ___ denir.",
+        "wordBank": [
+          "pusula",
+          "termometre",
+          "stetoskop",
+          "teleskop"
+        ],
+        "answer": "pusula",
+        "explanation": "Pusula manyetik kuvvet sayesinde yön gösterir."
+      }
+    },
+    {
+      "title": "Pusula Sapma Deneyi",
+      "funIntro": "Pusulanın yanına demir anahtar veya mıknatıs koyduk!",
+      "hint": "İbre ne yapar?",
+      "solutionSteps": "<ol><li>Yakındaki mıknatıs veya demir ibreyi çekerek sapmasına neden olur.</li></ol>",
+      "explanation": "Pusula kullanırken metal eşyalardan uzak tutmalıyız.",
+      "activity": {
+        "type": "tf",
+        "prompt": "Pusula ile doğru yön bulmak için pusulayı güçlü mıknatıslardan ve büyük demir kütlelerinden uzak tutmalıyız.",
+        "answer": true,
+        "explanation": "Doğru! Yakındaki manyetik cisimler pusula ibresini saptırır."
+      }
+    },
+    {
+      "title": "Maglev Trenlerinin Sırrı",
+      "funIntro": "Raylara dokunmadan saatte 500 km hızla giden tren!",
+      "hint": "Aynı kutupların itme gücü!",
+      "solutionSteps": "<ol><li>Güçlü elektromıknatıslar treni raydan birkaç santimetre havada tutarak sürtünmeyi azaltır.</li></ol>",
+      "explanation": "Manyetik itme modern ulaşımda devrim yaratmıştır.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Yüksek hızlı Maglev trenlerinin raylara değmeden havada süzülerek ilerlemesi mıknatısların hangi özelliğine dayanır?",
+        "options": [
+          "Mıknatısın erimesi",
+          "Rayların tahtadan yapılması",
+          "Trenin rüzgârla uçması",
+          "Aynı kutupların birbirini itmesi (manyetik kaldırma)"
+        ],
+        "answerIndex": 3,
+        "explanation": "Güçlü manyetik itme treni havada tutar ve sürtünmeyi ortadan kaldırır."
+      }
+    },
+    {
+      "title": "MR Cihazı ve Sağlık",
+      "funIntro": "Hastanelerde mıknatıs nerede kullanılır?",
+      "hint": "Manyetik Rezonans (MR)!",
+      "solutionSteps": "<ol><li>MR cihazları güçlü mıknatıslarla vücut içinin ayrıntılı görüntüsünü alır.</li></ol>",
+      "explanation": "Bu yüzden MR odasına metal eşyayla girilmez.",
+      "activity": {
+        "type": "tf",
+        "prompt": "MR odasına girerken saat, anahtar ve bozuk para gibi metal eşyaların çıkarılmasının nedeni cihazda çok güçlü mıknatıslar bulunmasıdır.",
+        "answer": true,
+        "explanation": "Doğru! Güçlü manyetik alan metal eşyaları hızla çekebilir."
+      }
+    },
+    {
+      "title": "Hurdalık Vinçleri",
+      "funIntro": "Tonlarca çöpün içinden demir parçalar nasıl ayrılır?",
+      "hint": "Dev elektromıknatıs!",
+      "solutionSteps": "<ol><li>Elektrik verildiğinde mıknatıslanan vinç demirleri kaldırır; elektrik kesilince bırakır.</li></ol>",
+      "explanation": "Mıknatıslar geri dönüşümde büyük kolaylık sağlar.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Geri dönüşüm tesislerindeki dev mıknatıslı vinçler karışık atıklar arasından hangisini kolayca ayırır?",
+        "options": [
+          "Demir ve çelik parçaları",
+          "Plastik şişeleri",
+          "Cam kavanozları",
+          "Karton kutuları"
+        ],
+        "answerIndex": 0,
+        "explanation": "Mıknatıs yalnızca manyetik metalleri (demir, çelik) çeker."
+      }
+    },
+    {
+      "title": "Elektronik Cihaz Güvenliği",
+      "funIntro": "Telefonun kılıfına çok güçlü mıknatıs koymalı mıyız?",
+      "hint": "Mıknatıs veri ve ekranları bozabilir!",
+      "solutionSteps": "<ol><li>Banka kartları, bilgisayarlar, hoparlörler ve telefonlar güçlü mıknatıslardan uzak tutulmalıdır.</li></ol>",
+      "explanation": "Bilinçli kullanım cihazlarımızı korur.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Aşağıdakilerden hangisi güçlü bir mıknatıstan olumsuz ETKİLENMEZ?",
+        "options": [
+          "Klasik sabit diskli bilgisayar",
+          "Tahta satranç takımı",
+          "Pusula",
+          "Manyetik şeritli banka kartı"
+        ],
+        "answerIndex": 1,
+        "explanation": "Tahta manyetik değildir ve mıknatıstan etkilenmez."
+      }
+    },
+    {
+      "title": "Çekim Gücü Nerede En Fazla?",
+      "funIntro": "Çubuk mıknatısı toplu iğne dolu kaba batırdık!",
+      "hint": "İğneler en çok neresine yapışır?",
+      "solutionSteps": "<ol><li>İğnelerin büyük çoğunluğu mıknatısın iki ucunda (kutuplarında) toplanır, ortada çok azdır.</li></ol>",
+      "explanation": "Manyetik etki kutup uçlarında zirvededir.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Demir tozlarının üzerine bırakılan bir çubuk mıknatısta demir tozları en yoğun nerede toplanır?",
+        "options": [
+          "Sadece N ucunda, S ucunda hiç olmaz",
+          "Yalnızca tam orta çizgisinde",
+          "Mıknatısın N ve S uçlarında (kutuplarda)",
+          "Hiçbir yerine yapışmaz"
+        ],
+        "answerIndex": 2,
+        "explanation": "Her iki kutup ucu da eşit ve en yüksek çekim gücüne sahiptir."
+      }
+    },
+    {
+      "title": "Hangi Karışım Ayrılır?",
+      "funIntro": "4. Ünite bilgini 5. Üniteyle birleştir!",
+      "hint": "Biri demir/nikel, diğeri çekilmeyen madde olmalı.",
+      "solutionSteps": "<ol><li>Demir tozu + kükürt veya toplu iğne + kum mıknatısla ayrılır.</li></ol>",
+      "explanation": "Mıknatıs hem fiziksel kuvvet hem ayırma aracıdır.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Aşağıdaki karışımlardan hangisi mıknatıs yardımıyla AYIRILAMAZ?",
+        "options": [
+          "Demir tozu ve kum",
+          "Çelik ataş ve pirinç",
+          "Nikel parçaları ve un",
+          "Bakır talaşı ve plastik parçaları"
+        ],
+        "answerIndex": 3,
+        "explanation": "Mıknatıs ne bakırı ne de plastiği çeker; ikisini ayıramaz."
+      }
+    },
+    {
+      "title": "Kapı Tutucu Tasarımı",
+      "funIntro": "Rüzgârda çarpan kapıyı mıknatısla nasıl sabitlersin?",
+      "hint": "Zıt kutuplar veya mıknatıs + demir levha!",
+      "solutionSteps": "<ol><li>Duvara mıknatıs, kapıya demir parça takılarak kapı güvenle tutulur.</li></ol>",
+      "explanation": "Evlerimizde pek çok gizli mıknatıs vardır.",
+      "activity": {
+        "type": "tf",
+        "prompt": "Mutfak dolaplarının ve buzdolabı kapaklarının kendiliğinden sıkıca kapanmasında mıknatısların çekme gücünden yararlanılır.",
+        "answer": true,
+        "explanation": "Doğru! Mıknatıslar günlük eşyalarda pratik çözümler sunar."
+      }
+    },
+    {
+      "title": "Oyuncak Araba Yarışı",
+      "funIntro": "İki oyuncak arabanın arkasına mıknatıs yapıştırdık!",
+      "hint": "Dokunmadan arabayı ileri nasıl itersin?",
+      "solutionSteps": "<ol><li>Arabadaki mıknatısın kutbuyla AYNI kutbu elindeki mıknatısta yaklaştırırsan araba itilerek ilerler.</li></ol>",
+      "explanation": "Aynı kutuplar temassız itme sağlar.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Oyuncak arabanın arkasına S kutbu dışa bakacak şekilde mıknatıs takıldı. Arabayı dokunmadan ileri itmek için elimizdeki mıknatısın hangi kutbunu yaklaştırmalıyız?",
+        "options": [
+          "S kutbunu",
+          "N kutbunu",
+          "Tahta ucunu",
+          "Plastik kapağı"
+        ],
+        "answerIndex": 0,
+        "explanation": "S–S aynı kutuplar birbirini iterek arabayı ileri hareket ettirir."
+      }
+    },
+    {
+      "title": "Mıknatısın Mesafe Etkisi",
+      "funIntro": "Mıknatısı ataştan uzaklaştırırsak çekim gücü ne olur?",
+      "hint": "Yaklaştıkça artar, uzaklaştıkça azalır!",
+      "solutionSteps": "<ol><li>Manyetik kuvvet mesafe arttıkça zayıflar.</li></ol>",
+      "explanation": "Yakın mesafede çekim çok daha güçlüdür.",
+      "activity": {
+        "type": "tf",
+        "prompt": "Bir mıknatıs demir çividen uzaklaştırıldıkça çiviye uyguladığı çekme kuvveti azalır.",
+        "answer": true,
+        "explanation": "Doğru! Mesafe arttıkça manyetik çekim gücü düşer."
+      }
+    },
+    {
+      "title": "Ataş Zinciri Deneyi",
+      "funIntro": "Mıknatısa yapışan ataş, başka bir ataşı çekebilir mi?",
+      "hint": "Geçici mıknatıslanma!",
+      "solutionSteps": "<ol><li>Mıknatısa temas eden demir ataş geçici olarak mıknatıs özelliği kazanıp alttaki ataşı tutabilir.</li></ol>",
+      "explanation": "Demir cisimler mıknatıs etkisiyle geçici mıknatıslanır.",
+      "activity": {
+        "type": "tf",
+        "prompt": "Güçlü bir mıknatısa tutunan demir bir çivi, ucuna yaklaştırılan başka bir küçük ataşı da geçici olarak çekebilir.",
+        "answer": true,
+        "explanation": "Doğru! Temas hâlindeki demir geçici manyetik özellik kazanır."
+      }
+    },
+    {
+      "title": "Fabrika Bacası Filtresi",
+      "funIntro": "Mıknatıs çevreyi temiz tutar mı?",
+      "hint": "Havadaki ince metal tozlarını yakala!",
+      "solutionSteps": "<ol><li>Manyetik filtreler demir-çelik fabrikalarının bacalarındaki metal tozlarını tutar.</li></ol>",
+      "explanation": "Teknoloji çevre koruma için kullanılır.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Metal işleyen fabrikaların bacalarına mıknatıslı filtreler yerleştirilmesinin temel amacı nedir?",
+        "options": [
+          "Sesi yükseltmek",
+          "Zararlı metal tozlarının havaya karışmasını engellemek",
+          "Işık üretmek",
+          "Bacayı daha hızlı ısıtmak"
+        ],
+        "answerIndex": 1,
+        "explanation": "Manyetik filtreler metal parçacıklarını tutarak hava kirliliğini azaltır."
+      }
+    },
+    {
+      "title": "Yanlış İfadeyi Bul! (Ünite 5)",
+      "funIntro": "4 ifadeden biri hatalı!",
+      "hint": "Kutup ve madde kurallarını dikkatle incele.",
+      "solutionSteps": "<ol><li>Kırılan mıknatıs özelliğini kaybetmez; her parçada N ve S kutbu yeniden oluşur.</li></ol>",
+      "explanation": "Mıknatıs bölünse de mıknatıs kalır.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Mıknatıslarla ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+        "options": [
+          "Mıknatıslar demir, nikel ve kobaltı çeker.",
+          "Aynı kutuplar birbirini iter, zıt kutuplar çeker.",
+          "Bir mıknatıs ikiye bölünürse çekme özelliğini tamamen kaybeder.",
+          "Pusula ibresi Dünya'nın manyetik alanıyla yön gösterir."
+        ],
+        "answerIndex": 2,
+        "explanation": "Bölünen mıknatısın her parçası yeni bir N–S mıknatısı olur."
+      }
+    },
+    {
+      "title": "5. Ünite Büyük Tekrar!",
+      "funIntro": "Mıknatıs ve kuvvet kâşifi oldun!",
+      "hint": "Son kez anahtar kavramları eşleştir.",
+      "solutionSteps": "<ol><li>Esnek cisim, N–S kutup, pusula, Maglev.</li></ol>",
+      "explanation": "5. Ünitede harika bir iş çıkardın!",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Kavramları doğru açıklamalarıyla eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "Esnek cisim",
+            "right": "Kuvvet kalkınca eski şekline döner"
+          },
+          {
+            "id": "2",
+            "left": "Zıt kutuplar (N–S)",
+            "right": "Birbirini çeker"
+          },
+          {
+            "id": "3",
+            "left": "Temas gerektirmeyen kuvvet",
+            "right": "Mıknatısın uzaktan çekme/itme etkisi"
+          },
+          {
+            "id": "4",
+            "left": "MR ve Maglev",
+            "right": "Güçlü mıknatısların teknolojik kullanım alanları"
+          }
+        ],
+        "explanation": "Kuvvet ve mıknatıs ilkelerinin tamamını pekiştirdin."
+      }
+    },
+    {
+      "id": "auto_stem_G4-FEN-U5_lab_mission",
+      "badge": "🧪 Uygulamalı Sanal Laboratuvar Görevi",
+      "title": "Sanal Fizik Görevi: Aynı Kutuplarla İtme Kuvveti Oluştur!",
+      "funIntro": "Laboratuvar önlüğünü giy! Bu kez deney düzeneğinde hedefi kendin tuttur ve kavram şifresini tanımdan çöz!",
+      "liveSim": {
+        "scene": "magnet_lab",
+        "title": "Sanal Fizik Görevi: Aynı Kutuplarla İtme Kuvveti Oluştur!",
+        "mission": {
+          "target": "repel",
+          "prompt": "2. Mıknatıs seçiliyken sağ mıknatısı çevirerek aynı kutupları (S-S) karşı karşıya getir!"
+        }
+      },
+      "externalLabs": [
+        {
+          "provider": "PhET Interactive Simulations",
+          "title": "Kuvvet ve Hareket: Temel (Türkçe)",
+          "url": "https://phet.colorado.edu/tr/simulations/forces-and-motion-basics",
+          "embedUrl": "https://phet.colorado.edu/sims/html/forces-and-motion-basics/latest/forces-and-motion-basics_all.html?locale=tr",
+          "embeddable": true,
+          "prompt": "İtme ve çekme kuvvetlerinin cisimlerin hareketine etkisini test et!"
+        },
+        {
+          "provider": "JavaLab",
+          "title": "JavaLab Çubuk Mıknatıs ve Manyetik Alan",
+          "url": "https://javalab.org/en/magnetic_field_around_a_bar_magnet_en/",
+          "embeddable": false,
+          "prompt": "Mıknatıs etrafındaki manyetik alan çizgilerini etkileşimli olarak gör!"
+        }
+      ],
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "definition",
+        "title": "Tanımdan Şifre Çöz (Kavram Yapbozu)",
+        "prompt": "Bu bölümde kelime ipucu yok! Bilimsel tanımları oku, harfleri dizerek ünitenin gizli şifresini çöz:",
+        "items": [
+          {
+            "word": "KUVVET",
+            "icon": "🚀",
+            "clue": "Cisimleri hareket ettiren, durduran, yönünü veya şeklini değiştiren itme-çekme etkisi.",
+            "keyIndex": 0
+          },
+          {
+            "word": "KUTUP",
+            "icon": "🧲",
+            "clue": "Mıknatısın çekim gücünün en yoğun olduğu Kuzey (N) ve Güney (S) uçları.",
+            "keyIndex": 0
+          },
+          {
+            "word": "ESNEK",
+            "icon": "🌀",
+            "clue": "Kuvvet ortadan kalktığında eski şekline geri dönebilen (yay, sünger gibi) madde.",
+            "keyIndex": 0
+          },
+          {
+            "word": "DEMİR",
+            "icon": "🔩",
+            "clue": "Nikel ve kobalt ile birlikte mıknatıs tarafından çekilen temel metal.",
+            "keyIndex": 0
+          }
+        ],
+        "hint": "Her tanımın kaç harfli olduğuna bak ve emin olamadığında '💡 1 Harf' butonundan destek al!",
+        "solutionSteps": "<ol><li><strong>KUVVET</strong>: Cisimleri hareket ettiren, durduran, yönünü veya şeklini değiştiren itme-çekme etkisi.</li><li><strong>KUTUP</strong>: Mıknatısın çekim gücünün en yoğun olduğu Kuzey (N) ve Güney (S) uçları.</li><li><strong>ESNEK</strong>: Kuvvet ortadan kalktığında eski şekline geri dönebilen (yay, sünger gibi) madde.</li><li><strong>DEMİR</strong>: Nikel ve kobalt ile birlikte mıknatıs tarafından çekilen temel metal.</li></ol>",
+        "explanation": "Muhteşem! Tanımlardan tüm bilimsel kavramları bularak gizli şifreyi kırdın!"
+      }
+    },
+    {
+      "id": "auto_stem_G4-FEN-U5_cw_def",
+      "badge": "🧠 2. Aşama: Kavram Avcısı Bulmacası",
+      "title": "Tanımdan Kavramı Bul: Çapraz Bulmaca",
+      "funIntro": "1. Bölümde keşfettiğin terimleri şimdi kelimeler gizliyken sadece bilimsel tanımlarından bulabilir misin?",
+      "activity": {
+        "type": "crossword",
+        "mode": "definition",
+        "title": "Kavram Avcısı Çapraz Bulmacası (Tanım Modu)",
+        "prompt": "Soldaki/aşağıdaki bilimsel tanımları oku ve doğru kavramı çapraz bulmacaya yaz (Kelime kutusu kapalıdır!):",
+        "entries": [
+          {
+            "num": 1,
+            "word": "KUVVET",
+            "icon": "🚀",
+            "clue": "Cisimleri hareket ettiren, durduran, yönünü veya şeklini değiştiren itme-çekme etkisi."
+          },
+          {
+            "num": 2,
+            "word": "KUTUP",
+            "icon": "🧲",
+            "clue": "Mıknatısın çekim gücünün en yoğun olduğu Kuzey (N) ve Güney (S) uçları."
+          },
+          {
+            "num": 3,
+            "word": "ESNEK",
+            "icon": "🌀",
+            "clue": "Kuvvet ortadan kalktığında eski şekline geri dönebilen (yay, sünger gibi) madde."
+          },
+          {
+            "num": 4,
+            "word": "DEMİR",
+            "icon": "🔩",
+            "clue": "Nikel ve kobalt ile birlikte mıknatıs tarafından çekilen temel metal."
+          }
+        ],
+        "hint": "Kesişen harfler sana en büyük ipucunu verir! Zorlandığın kelimede '💡 1 Harf İpucu Aç' butonunu kullanabilirsin.",
+        "solutionSteps": "<ul><li><strong>1. KUVVET</strong> — Cisimleri hareket ettiren, durduran, yönünü veya şeklini değiştiren itme-çekme etkisi.</li><li><strong>2. KUTUP</strong> — Mıknatısın çekim gücünün en yoğun olduğu Kuzey (N) ve Güney (S) uçları.</li><li><strong>3. ESNEK</strong> — Kuvvet ortadan kalktığında eski şekline geri dönebilen (yay, sünger gibi) madde.</li><li><strong>4. DEMİR</strong> — Nikel ve kobalt ile birlikte mıknatıs tarafından çekilen temel metal.</li></ul>",
+        "explanation": "Bravo! Artık bu ünitenin tüm bilimsel terimlerini tanımlarından anında tanıyorsun!"
+      }
+    }
+  ]
+}

@@ -1,0 +1,428 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Matematik",
+    "subjectId": "MAT",
+    "unit": 6,
+    "lang": "tr",
+    "coverImage": "assets/img/g4_mat_u6_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-MAT-U6-LESSON",
+    "title": "6. Ünite: Çevre, Alan, Tartma ve Sıvı Ölçme — Hazırlık ve Etkileşimli Ders",
+    "subtitle": "Kare ve Dikdörtgende Çevre & Alan • t–kg–g–mg Tartma • L–mL Sıvı Ölçme"
+  },
+  "cheatSheetHtml": "\n    <div style=\"display:grid;gap:10px;\">\n      <div style=\"padding:10px;border-radius:10px;background:#eff6ff;border-left:4px solid #2563eb;\">\n        <strong>1. Çevre Formülleri:</strong> <strong>Karenin çevresi</strong> = <code>4 · a</code>. <strong>Dikdörtgenin çevresi</strong> = <code>2 · (uzun + kısa)</code>.\n      </div>\n      <div style=\"padding:10px;border-radius:10px;background:#fef3c7;border-left:4px solid #d97706;\">\n        <strong>2. Alan Formülleri (Birim Kare):</strong> <strong>Karenin alanı</strong> = <code>a · a</code>. <strong>Dikdörtgenin alanı</strong> = <code>uzun kenar · kısa kenar</code>.\n      </div>\n      <div style=\"padding:10px;border-radius:10px;background:#ecfdf5;border-left:4px solid #10b981;\">\n        <strong>3. Tartma (Kütle):</strong> <code>1 t = 1 000 kg</code> • <code>1 kg = 1 000 g</code> • <code>Yarım kg = 500 g</code> • <code>Çeyrek kg = 250 g</code> • <code>1 g = 1 000 mg</code>.\n      </div>\n      <div style=\"padding:10px;border-radius:10px;background:#fdf2f8;border-left:4px solid #db2777;\">\n        <strong>4. Sıvı Ölçme:</strong> <code>1 L = 1 000 mL</code> • <code>Yarım L = 500 mL</code> • <code>Çeyrek L = 250 mL</code>.\n      </div>\n    </div>\n    ",
+  "slides": [
+    {
+      "stage": "A",
+      "title": "Bahçenin Çiti mi, Taşları mı?",
+      "curiosityHook": "Bir sebze bahçesinin etrafına çit çekmek 'çevre' midir, yoksa içini kare taşlarla kaplamak mı 'çevre'dir?",
+      "image": "assets/img/g4_mat_u6_cover.webp",
+      "imageCaption": "Etrafındaki çit çevreyi, içindeki kare taşlar alanı temsil eder.",
+      "bodyHtml": "<p>Bir şeklin <strong>kenarlarının toplam uzunluğuna ÇEVRE</strong>, içindeki <strong>kapladığı yüzeye ise ALAN</strong> denir!</p>",
+      "activity": {
+        "type": "mcq",
+        "title": "Çevre mi, Alan mı?",
+        "prompt": "Bir bahçenin etrafına kaç metre tel örgü çekileceğini bulmak için hangisini hesaplarız?",
+        "options": [
+          "Çevresini",
+          "Alanını",
+          "Kütlesini",
+          "Hacmini"
+        ],
+        "answerIndex": 0,
+        "explanation": "Etrafına çekilen tel örgü kenar uzunluklarının toplamı, yani çevredir."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Mutfaktaki Sürahiler",
+      "curiosityHook": "1 litrelik bir sürahi portakal suyu ile her biri 250 mL alan kaç bardak doldurabilirsin?",
+      "image": "assets/img/g4_mat_u6_scene.webp",
+      "imageCaption": "Sıvıları litre (L) ve mililitre (mL) ile ölçeriz.",
+      "bodyHtml": "<p><code>1 L = 1 000 mL</code>'dir. 1 000'in içinde 250 tam <strong>4 kez</strong> olduğu için 4 çeyrek bardak dolar!</p>",
+      "activity": {
+        "type": "numeric",
+        "title": "Portakal Suyu Bardakları",
+        "prompt": "1 L (1 000 mL) meyve suyu 250 mL'lik kaç bardağa tam olarak dolar?",
+        "answer": 4,
+        "unit": "bardak",
+        "explanation": "1 000 ÷ 250 = 4 bardak."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Yarım ve Çeyrek Kilogram",
+      "curiosityHook": "Pazardan yarım kilogram çilek aldığında terazi kaç gram gösterir?",
+      "bodyHtml": "<p><code>1 kg = 1 000 g</code> olduğuna göre <strong>yarım kg = 500 g</strong>, <strong>çeyrek kg = 250 g</strong> eder!</p>",
+      "activity": {
+        "type": "numeric",
+        "title": "Yarım Kilogram",
+        "prompt": "Yarım kilogram kaç gramdır?",
+        "answer": 500,
+        "unit": "g",
+        "explanation": "1 000 ÷ 2 = 500 g."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Birim Kareleri Sayarak Alan Keşfi",
+      "curiosityHook": "5 satır ve 4 sütundan oluşan kareli bir panoda kaç birim kare vardır?",
+      "svgHtml": "<svg viewBox=\"0 0 520 216\" width=\"100%\" style=\"max-width:520px;background:#f8fafc;border-radius:12px;border:1px solid #e2e8f0;\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"260\" y=\"24\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#0f172a\">5 · 4 = 20 Birim Kare</text><rect x=\"180.0\" y=\"42.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"212.0\" y=\"42.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"244.0\" y=\"42.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"276.0\" y=\"42.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"308.0\" y=\"42.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"180.0\" y=\"74.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"212.0\" y=\"74.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"244.0\" y=\"74.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"276.0\" y=\"74.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"308.0\" y=\"74.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"180.0\" y=\"106.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"212.0\" y=\"106.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"244.0\" y=\"106.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"276.0\" y=\"106.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"308.0\" y=\"106.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"180.0\" y=\"138.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"212.0\" y=\"138.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"244.0\" y=\"138.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"276.0\" y=\"138.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"308.0\" y=\"138.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"180.0\" y=\"42.0\" width=\"160.0\" height=\"128.0\" fill=\"none\" stroke=\"#1e3a8a\" stroke-width=\"3\"/><text x=\"260\" y=\"196.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e3a8a\">Uzun kenar: 5 br • Kısa kenar: 4 br</text></svg>",
+      "bodyHtml": "<p>Kareleri tek tek saymak yerine satır ve sütun sayısını çarparız: <code>5 · 4 = 20 birim kare</code>!</p>",
+      "activity": {
+        "type": "numeric",
+        "title": "Birim Kare Sayısı",
+        "prompt": "Uzun kenarı 6 birim, kısa kenarı 3 birim olan dikdörtgenin alanı kaç birim karedir?",
+        "answer": 18,
+        "unit": "birim kare",
+        "explanation": "6 · 3 = 18 birim kare."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Kamyon mu, İlaç Tableti mi?",
+      "curiosityHook": "Bir kamyonun yükü ile bir vitamin tabletinin kütlesini aynı birimle mi ölçeriz?",
+      "bodyHtml": "<p>Çok ağır yükler için <strong>ton (t)</strong>, çok hafif maddeler için <strong>miligram (mg)</strong> kullanılır!</p>",
+      "activity": {
+        "type": "tf",
+        "title": "Ton ve Miligram",
+        "prompt": "Bir kömür kamyonunun taşıdığı yükü ölçmek için 'ton (t)' birimi kullanılır.",
+        "answer": true,
+        "explanation": "Doğru! 1 t = 1 000 kg'dır ve çok ağır kütleler için kullanılır."
+      }
+    },
+    {
+      "id": "auto_stem_G4-MAT-U6_cw_disc",
+      "stage": "A",
+      "badge": "🧩 1. Aşama: Keşif Bulmacası",
+      "title": "Yeni Kavramları Keşfet: Çapraz Bulmaca",
+      "curiosityHook": "Bu ünitede karşılaşacağın temel bilimsel kavramları eğlenceli bulmacayla önceden tanı!",
+      "bodyHtml": "<p>Aşağıdaki <strong>Yeni Kavramlar Kutusundan</strong> terimleri incele ve bulmacadaki yerlerine yerleştir. Bu aşamada amacımız yeni kelimeleri tanımak; 2. Bölümde aynı kavramları sadece <em>tanımlarından</em> kendin bulacaksın!</p>",
+      "activity": {
+        "type": "crossword",
+        "mode": "discovery",
+        "title": "Keşif Çapraz Bulmacası (Kelime Kutusu Açık)",
+        "prompt": "Önce bir ipucu satırına tıkla, sonra yukarıdaki kavram kutusundan uygun kelimeyi seç veya harfleri yaz!",
+        "entries": [
+          {
+            "num": 1,
+            "word": "ÇEVRE",
+            "icon": "📏",
+            "clue": "Bir geometrik şeklin tüm kenar uzunluklarının toplamı."
+          },
+          {
+            "num": 2,
+            "word": "ALAN",
+            "icon": "🟩",
+            "clue": "Bir şeklin düzlemde kapladığı toplam birim kare sayısı."
+          },
+          {
+            "num": 3,
+            "word": "KÜTLE",
+            "icon": "⚖️",
+            "clue": "Ton, kilogram, gram ve miligram birimleriyle tartılan madde miktarı."
+          },
+          {
+            "num": 4,
+            "word": "LİTRE",
+            "icon": "🧴",
+            "clue": "Sıvıların miktarını ölçmek için kullanılan ve 1000 mL'ye eşit olan temel birim."
+          }
+        ],
+        "explanation": "Harika! Ünitenin 4 temel kavramını başarıyla keşfettin ve zihnine yerleştirdin!"
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Karenin Çevresi ve Kenar İlişkisi",
+      "formulaBoxHtml": "<strong>Kare Çevresi:</strong> Ç = 4 · a &nbsp;|&nbsp; <strong>Bir Kenar:</strong> a = Ç ÷ 4",
+      "bodyHtml": "<p>Karenin 4 kenarı da eşit olduğu için çevreyi bulmak için bir kenarı 4 ile çarpar, çevresi verilince bir kenarı bulmak için 4'e böleriz.</p>",
+      "activity": {
+        "type": "numeric",
+        "title": "Karenin Bir Kenarı",
+        "prompt": "Çevresi 64 cm olan karenin bir kenar uzunluğu kaç cm'dir?",
+        "answer": 16,
+        "unit": "cm",
+        "explanation": "64 ÷ 4 = 16 cm."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Dikdörtgenin Çevresi ve Aynı Çevreli Farklı Şekiller",
+      "svgHtml": "<svg viewBox=\"0 0 520 184\" width=\"100%\" style=\"max-width:520px;background:#f8fafc;border-radius:12px;border:1px solid #e2e8f0;\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"260\" y=\"24\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#0f172a\">Çevresi 20 cm Olan Dikdörtgen</text><rect x=\"148.0\" y=\"42.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"180.0\" y=\"42.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"212.0\" y=\"42.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"244.0\" y=\"42.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"276.0\" y=\"42.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"308.0\" y=\"42.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"340.0\" y=\"42.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"148.0\" y=\"74.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"180.0\" y=\"74.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"212.0\" y=\"74.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"244.0\" y=\"74.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"276.0\" y=\"74.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"308.0\" y=\"74.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"340.0\" y=\"74.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"148.0\" y=\"106.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"180.0\" y=\"106.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"212.0\" y=\"106.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"244.0\" y=\"106.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"276.0\" y=\"106.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"308.0\" y=\"106.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"340.0\" y=\"106.0\" width=\"32\" height=\"32\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><rect x=\"148.0\" y=\"42.0\" width=\"224.0\" height=\"96.0\" fill=\"none\" stroke=\"#1e3a8a\" stroke-width=\"3\"/><text x=\"260\" y=\"164.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1e3a8a\">Uzun kenar: 7 cm • Kısa kenar: 3 cm</text></svg>",
+      "formulaBoxHtml": "<strong>Dikdörtgen Çevresi:</strong> Ç = 2 · (uzun + kısa)",
+      "bodyHtml": "<p>Aynı çevreye sahip farklı dikdörtgenler çizebiliriz! Örneğin çevresi 20 cm olan dikdörtgenlerin uzun+kısa toplamı 10 cm'dir: <code>(9,1), (8,2), (7,3), (6,4)</code> veya kare <code>(5,5)</code>.</p>",
+      "activity": {
+        "type": "numeric",
+        "title": "Dikdörtgen Çevresi",
+        "prompt": "Uzun kenarı 14 cm, kısa kenarı 8 cm olan dikdörtgenin çevresi kaç cm'dir?",
+        "answer": 44,
+        "unit": "cm",
+        "explanation": "2 · (14 + 8) = 2 · 22 = 44 cm."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Kare ve Dikdörtgenin Alanı (Çarpma İlişkisi)",
+      "liveSim": {
+        "scene": "math_array",
+        "title": "Alan ve Birim Kare Laboratuvarı"
+      },
+      "formulaBoxHtml": "<strong>Alan:</strong> Kare = a · a &nbsp;|&nbsp; Dikdörtgen = uzun kenar · kısa kenar",
+      "bodyHtml": "<p>Bir dikdörtgenin içindeki birim kare sayısını, <strong>uzun kenardaki birim sayısı ile kısa kenardaki birim sayısını çarparak</strong> buluruz.</p>",
+      "activity": {
+        "type": "numeric",
+        "title": "Karenin Alanı",
+        "prompt": "Bir kenarı 9 birim olan karenin alanı kaç birim karedir?",
+        "answer": 81,
+        "unit": "birim kare",
+        "explanation": "9 · 9 = 81 birim kare."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Ton, Kilogram, Gram ve Miligram Dönüşümleri",
+      "formulaBoxHtml": "<code>1 t = 1 000 kg</code> &nbsp;|&nbsp; <code>1 kg = 1 000 g</code> &nbsp;|&nbsp; <code>1 g = 1 000 mg</code>",
+      "bodyHtml": "<p>Kütle birimlerinin hepsi <strong>1 000</strong> kat ilişkisiyle birbirine bağlıdır! Örneğin <code>3 kg 450 g = 3 450 g</code>, <code>2 t 600 kg = 2 600 kg</code>.</p>",
+      "activity": {
+        "type": "sortBuckets",
+        "title": "Uygun Kütle Birimini Seç",
+        "prompt": "Verilen varlıkları ölçmek için en uygun kütle birimine yerleştir.",
+        "buckets": [
+          {
+            "id": "ton",
+            "label": "Ton (t)"
+          },
+          {
+            "id": "mg",
+            "label": "Miligram (mg)"
+          }
+        ],
+        "items": [
+          {
+            "id": "w1",
+            "label": "Yetişkin bir filin kütlesi",
+            "bucketId": "ton",
+            "bucket": "ton"
+          },
+          {
+            "id": "w2",
+            "label": "Bir vitamin tableti",
+            "bucketId": "mg",
+            "bucket": "mg"
+          },
+          {
+            "id": "w3",
+            "label": "Yüklü bir gemi konteyneri",
+            "bucketId": "ton",
+            "bucket": "ton"
+          },
+          {
+            "id": "w4",
+            "label": "Bir kar tanesi veya tüy",
+            "bucketId": "mg",
+            "bucket": "mg"
+          }
+        ],
+        "explanation": "Fil ve konteyner ton (t); vitamin tableti ve tüy miligram (mg) ile ölçülür."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Kilogram ve Gram Dönüşümleri",
+      "bodyHtml": "<p><code>4 kg 250 g = 4 250 g</code>. Ayrıca <strong>2 yarım kg = 1 kg</strong> ve <strong>4 çeyrek kg = 1 kg</strong> eder.</p>",
+      "activity": {
+        "type": "numeric",
+        "title": "kg ve g → g",
+        "prompt": "5 kg 750 g elma toplam kaç gramdır?",
+        "answer": 5750,
+        "unit": "g",
+        "explanation": "5 · 1 000 + 750 = 5 750 g."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Kütle (Tartma) Problemleri",
+      "bodyHtml": "<p>Tartma problemlerinde tüm kütleleri <strong>aynı birime</strong> (örneğin hepsini grama) çevirerek işlem yapmak hatayı önler.</p>",
+      "activity": {
+        "type": "numeric",
+        "title": "Fındık Paketleri",
+        "prompt": "3 kg fındık 250 g'lık paketlere doldurulursa kaç paket elde edilir?",
+        "answer": 12,
+        "unit": "paket",
+        "explanation": "3 kg = 3 000 g. 3 000 ÷ 250 = 12 paket."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Litre (L) ve Mililitre (mL) Dönüşümleri",
+      "svgHtml": "<svg viewBox=\"0 0 460 185\" width=\"100%\" style=\"max-width:460px;background:#f8fafc;border-radius:12px;border:1px solid #e2e8f0;\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"230\" y=\"24\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#0f172a\">Dereceli Kap (750 mL)</text><rect x=\"170\" y=\"73\" width=\"110\" height=\"82\" fill=\"#38bdf8\" opacity=\"0.7\"/><path d=\"M 165 42 L 170 155 L 280 155 L 285 42\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><line x1=\"210\" y1=\"128\" x2=\"230\" y2=\"128\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"236\" y=\"132\" font-size=\"11\" font-weight=\"700\" fill=\"#334155\">250 mL</text><line x1=\"210\" y1=\"100\" x2=\"230\" y2=\"100\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"236\" y=\"104\" font-size=\"11\" font-weight=\"700\" fill=\"#334155\">500 mL</text><line x1=\"210\" y1=\"73\" x2=\"230\" y2=\"73\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"236\" y=\"77\" font-size=\"11\" font-weight=\"700\" fill=\"#334155\">750 mL</text><line x1=\"210\" y1=\"45\" x2=\"230\" y2=\"45\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"236\" y=\"49\" font-size=\"11\" font-weight=\"700\" fill=\"#334155\">1000 mL</text></svg>",
+      "formulaBoxHtml": "<code>1 L = 1 000 mL</code> &nbsp;|&nbsp; <code>Yarım L = 500 mL</code> &nbsp;|&nbsp; <code>Çeyrek L = 250 mL</code>",
+      "bodyHtml": "<p>Büyük sıvı miktarları <strong>litre (L)</strong>, ilaç şurubu veya bardak gibi küçük miktarlar <strong>mililitre (mL)</strong> ile ölçülür.</p>",
+      "activity": {
+        "type": "numeric",
+        "title": "L ve mL → mL",
+        "prompt": "3 L 400 mL su toplam kaç mililitredir (mL)?",
+        "answer": 3400,
+        "unit": "mL",
+        "explanation": "3 · 1 000 + 400 = 3 400 mL."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Sıvı Miktarını Tahmin Etme",
+      "bodyHtml": "<p>Bir su bardağı yaklaşık <strong>200–250 mL</strong>, bir yemek kaşığı yaklaşık <strong>15 mL</strong>, bir damacana ise <strong>19 L</strong> sıvı alır.</p>",
+      "activity": {
+        "type": "mcq",
+        "title": "Sıvı Tahmini",
+        "prompt": "Bir çay fincanının alabileceği sıvı miktarı aşağıdakilerden hangisine en yakındır?",
+        "options": [
+          "2 mL",
+          "150 mL",
+          "5 L",
+          "25 L"
+        ],
+        "answerIndex": 1,
+        "explanation": "Bir çay fincanı yaklaşık 150 mL sıvı alır."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Sıvı Ölçme Problemleri",
+      "bodyHtml": "<p>Litre ve mililitreyi birlikte içeren problemlerde önce litreleri mililitreye çevirip işlemi tamamlayabilirsin.</p>",
+      "activity": {
+        "type": "numeric",
+        "title": "Kalan Süt",
+        "prompt": "2 L sütün 650 mL'si kek yapımında kullanıldı. Geriye kaç mL süt kaldı?",
+        "answer": 1350,
+        "unit": "mL",
+        "explanation": "2 L = 2 000 mL; 2 000 − 650 = 1 350 mL."
+      }
+    },
+    {
+      "id": "auto_stem_G4-MAT-U6_lab_explore",
+      "stage": "B",
+      "badge": "🧪 Sanal Laboratuvar (Keşif)",
+      "title": "Çevre ve Alan Birim Kare Laboratuvarı",
+      "curiosityHook": "Bilim ve matematik deneyerek öğrenilir! Aşağıdaki sanal laboratuvarda değişkenlerle oyna ve sonucu kendi gözlerinle gör.",
+      "liveSim": {
+        "scene": "perimeter_area",
+        "title": "Çevre ve Alan Birim Kare Laboratuvarı"
+      },
+      "externalLabs": [
+        {
+          "provider": "PhET Interactive Simulations",
+          "title": "Alan Oluşturucu Laboratuvarı (Türkçe)",
+          "url": "https://phet.colorado.edu/tr/simulations/area-builder",
+          "embedUrl": "https://phet.colorado.edu/sims/html/area-builder/latest/area-builder_all.html?locale=tr",
+          "embeddable": true,
+          "prompt": "Birim kareler ekleyerek farklı çevre ve alan ilişkilerini keşfet!"
+        },
+        {
+          "provider": "Mathigon Polypad",
+          "title": "Mathigon Birim Kareler ve Ölçme",
+          "url": "https://mathigon.org/polypad",
+          "embeddable": false,
+          "prompt": "Alan, çevre ve kütle dengesi etkinliklerini yeni sekmede dene!"
+        }
+      ],
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "discovery",
+        "title": "Kavram Keşif Yapbozu",
+        "prompt": "Laboratuvarda gözlemlediğin kavramların harf taşlarını birleştirerek ünitenin altın şifresini aç!",
+        "items": [
+          {
+            "word": "ÇEVRE",
+            "icon": "📏",
+            "clue": "Bir geometrik şeklin tüm kenar uzunluklarının toplamı.",
+            "keyIndex": 0
+          },
+          {
+            "word": "ALAN",
+            "icon": "🟩",
+            "clue": "Bir şeklin düzlemde kapladığı toplam birim kare sayısı.",
+            "keyIndex": 0
+          },
+          {
+            "word": "KÜTLE",
+            "icon": "⚖️",
+            "clue": "Ton, kilogram, gram ve miligram birimleriyle tartılan madde miktarı.",
+            "keyIndex": 0
+          },
+          {
+            "word": "LİTRE",
+            "icon": "🧴",
+            "clue": "Sıvıların miktarını ölçmek için kullanılan ve 1000 mL'ye eşit olan temel birim.",
+            "keyIndex": 0
+          }
+        ],
+        "explanation": "Süper! Hem sanal laboratuvarda deney yaptın hem de kavram yapbozunu tamamladın!"
+      }
+    },
+    {
+      "stage": "B",
+      "title": "3 Adımlı Çevre ve Tel Örgü Problemi",
+      "bodyHtml": "<p>Sebze bahçesinin etrafına çekilecek çitin uzunluğunu 3 adımda hesaplayalım!</p>",
+      "activity": {
+        "type": "problem3line",
+        "title": "Bahçe Çiti Hesabı",
+        "prompt": "Uzun kenarı 18 m, kısa kenarı 12 m olan dikdörtgen bahçenin etrafına 2 sıra tel çekilecektir. Toplam kaç metre tel gerekir?",
+        "line1": [
+          {
+            "t": "text",
+            "v": "Toplam Tel = Çevre"
+          },
+          {
+            "t": "slot",
+            "id": "u6l_s1",
+            "options": [
+              "+",
+              "−",
+              "·"
+            ],
+            "answer": "·"
+          },
+          {
+            "t": "text",
+            "v": "Sıra Sayısı"
+          }
+        ],
+        "line2": [
+          {
+            "t": "text",
+            "v": "Toplam Tel ="
+          },
+          {
+            "t": "input",
+            "id": "u6l_i1",
+            "answer": 60
+          },
+          {
+            "t": "text",
+            "v": "·"
+          },
+          {
+            "t": "input",
+            "id": "u6l_i2",
+            "answer": 2
+          }
+        ],
+        "line3": {
+          "label": "Toplam Tel =",
+          "answer": 120,
+          "tolerance": 0.01,
+          "unit": "(m)",
+          "unitOptions": [
+            "(m)",
+            "(cm)",
+            "(L)",
+            "(kg)"
+          ]
+        },
+        "explanation": "Çevre = 2 · (18 + 12) = 60 m. 2 sıra tel: 60 · 2 = 120 m."
+      }
+    }
+  ]
+}

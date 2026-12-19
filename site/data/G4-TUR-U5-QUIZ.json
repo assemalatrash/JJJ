@@ -1,0 +1,250 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Türkçe",
+    "subjectId": "TUR",
+    "unit": 5,
+    "lang": "tr",
+    "coverImage": "assets/img/g4_tur_u5_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-TUR-U5-QUIZ",
+    "title": "5. Tema: Doğa ve Evren — Değerlendirme Sınavı",
+    "subtitle": "Gerçek ve Hayalî Ögeler • Metni Özetleme • Sonuç Çıkarma • Terim Anlam • Geri Dönüşüm ve Harita Okuma • Karakter Karşılaştırma",
+    "maxAttempts": 4
+  },
+  "sections": [
+    {
+      "title": "1. Bölüm: Özetleme, Sonuç Çıkarma ve Terimler",
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Bir metni özetlerken aşağıdakilerden hangisini yapmalıyız?",
+          "options": [
+            "Ana olayları kendi cümlelerimizle kısaca yazmalıyız.",
+            "Metni olduğu gibi uzun uzun kopyalamalıyız.",
+            "Olayların sırasını karıştırmalıyız.",
+            "Metinde olmayan yeni kahramanlar eklemeliyiz."
+          ],
+          "answerIndex": 0,
+          "explanation": "Özet, metnin ana hatlarını kendi cümlelerimizle ve sırasını bozmadan kısaca aktarmaktır."
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "'Orman yangınlarının büyük çoğunluğu piknik sonrası söndürülmeyen ateşlerden ve kırık cam şişelerden kaynaklanmaktadır.' metninden hangi sonuç çıkar?",
+          "options": [
+            "Ormanlarda hiç ağaç yoktur.",
+            "İnsanların dikkatsizliği orman yangınlarına yol açabilir.",
+            "Cam şişeler sadece kışın tehlikelidir.",
+            "Yangınlar yalnızca yağmurda çıkar."
+          ],
+          "answerIndex": 1,
+          "explanation": "Metindeki veriler insan dikkatsizliğinin temel neden olduğunu göstermektedir."
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Aşağıdaki kelimelerden hangisi doğa ve uzay bilimleriyle ilgili bir TERİM değildir?",
+          "options": [
+            "Atmosfer",
+            "Fotosentez",
+            "Sandalye",
+            "Ekosistem"
+          ],
+          "answerIndex": 2,
+          "explanation": "'Sandalye' günlük bir eşya adıdır, bilim terimi değildir."
+        },
+        {
+          "id": "q4",
+          "type": "tf",
+          "points": 7,
+          "prompt": "'Rüzgâr, yapraklara fısıldayarak onları dansa davet etti.' cümlesi hayalî bir öge içerir.",
+          "answer": true,
+          "explanation": "Rüzgârın fısıldaması ve dansa davet etmesi kişileştirme/hayalî ögedir."
+        },
+        {
+          "id": "q5",
+          "type": "fillBlank",
+          "points": 7,
+          "prompt": "Gezegenlerin Güneş etrafında izlediği yola ____ denir.",
+          "wordBank": [
+            "yörünge",
+            "harita",
+            "ölçek",
+            "lejant"
+          ],
+          "answer": "yörünge",
+          "explanation": "Gök cisimlerinin izlediği yola yörünge adı verilir."
+        },
+        {
+          "id": "q6",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Ali sakin ve sabırlı, Can ise aceleci ama çok yardımseverdir; ikisi de doğa yürüyüşünü sever. Bu iki arkadaşın ortak yönü nedir?",
+          "options": [
+            "İkisi de acelecidir.",
+            "Ortak yönleri yoktur.",
+            "İkisi de sakindir.",
+            "İkisi de doğa yürüyüşünü sever."
+          ],
+          "answerIndex": 3,
+          "explanation": "Metne göre ikisinin ortak özelliği doğa yürüyüşünü sevmeleridir."
+        },
+        {
+          "id": "q7",
+          "type": "sortBuckets",
+          "points": 8,
+          "prompt": "Cümleleri 'Gerçek Öge' veya 'Hayalî Öge' olarak sınıflandır.",
+          "buckets": [
+            {
+              "id": "g",
+              "label": "Gerçek Öge"
+            },
+            {
+              "id": "h",
+              "label": "Hayalî Öge"
+            }
+          ],
+          "items": [
+            {
+              "id": "i1",
+              "label": "Kuşlar sonbaharda sıcak ülkelere göç eder.",
+              "bucketId": "g",
+              "bucket": "g"
+            },
+            {
+              "id": "i2",
+              "label": "Bulutlar kendi aralarında yarışma düzenledi.",
+              "bucketId": "h",
+              "bucket": "h"
+            },
+            {
+              "id": "i3",
+              "label": "Su 0 derecede donar.",
+              "bucketId": "g",
+              "bucket": "g"
+            },
+            {
+              "id": "i4",
+              "label": "Deniz dalgası bana şarkı söyledi.",
+              "bucketId": "h",
+              "bucket": "h"
+            }
+          ],
+          "explanation": "Bilimsel/günlük gerçekler gerçek öge; masalsı olaylar hayalî ögedir."
+        }
+      ]
+    },
+    {
+      "title": "2. Bölüm: Geri Dönüşüm ve Harita Okuma",
+      "questions": [
+        {
+          "id": "q8",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Bitmiş kalem pilleri nereye atmalıyız?",
+          "options": [
+            "Atık pil / e-atık toplama kutusuna",
+            "Kâğıt kutusuna",
+            "Cam kutusuna",
+            "Organik çöpe"
+          ],
+          "answerIndex": 0,
+          "explanation": "Piller zararlı maddeler içerdiği için özel atık pil kutularına atılmalıdır."
+        },
+        {
+          "id": "q9",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Haritadaki sembol ve renklerin ne anlama geldiğini gösteren bölüme ne ad verilir?",
+          "options": [
+            "İçindekiler",
+            "Harita anahtarı (Lejant)",
+            "Ön söz",
+            "Sözlük"
+          ],
+          "answerIndex": 1,
+          "explanation": "Lejant (harita anahtarı) haritadaki işaretleri açıklar."
+        },
+        {
+          "id": "q10",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Haritada gerçek uzunlukların kaç kez küçültüldüğünü gösteren orana ne denir?",
+          "options": [
+            "Başlık",
+            "Kıta",
+            "Ölçek",
+            "Paragraf"
+          ],
+          "answerIndex": 2,
+          "explanation": "Haritalardaki küçültme oranına ölçek denir."
+        },
+        {
+          "id": "q11",
+          "type": "tf",
+          "points": 7,
+          "prompt": "Cam kavanozlar geri dönüştürülerek yeniden cam ürünlere çevrilebilir.",
+          "answer": true,
+          "explanation": "Cam, kalitesini kaybetmeden tekrar tekrar geri dönüştürülebilir."
+        },
+        {
+          "id": "q12",
+          "type": "fillBlank",
+          "points": 7,
+          "prompt": "Toprağın rüzgâr ve yağmur sularıyla aşınıp taşınmasına ____ denir.",
+          "wordBank": [
+            "erozyon",
+            "fotosentez",
+            "yörünge",
+            "iklim"
+          ],
+          "answer": "erozyon",
+          "explanation": "Ağaçlandırma erozyonu önlemenin en etkili yollarından biridir."
+        },
+        {
+          "id": "q13",
+          "type": "matchPairs",
+          "points": 8,
+          "prompt": "Atıkları doğru geri dönüşüm grubuyla eşleştir.",
+          "pairs": [
+            {
+              "id": "p1",
+              "left": "Karton kutu",
+              "right": "Kâğıt"
+            },
+            {
+              "id": "p2",
+              "left": "Soda şişesi",
+              "right": "Cam"
+            },
+            {
+              "id": "p3",
+              "left": "Su şişesi kapağı",
+              "right": "Plastik"
+            },
+            {
+              "id": "p4",
+              "left": "Teneke içecek kutusu",
+              "right": "Metal"
+            }
+          ],
+          "explanation": "Her atık kendi ham maddesine göre ayrıştırılır."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "points": 7,
+          "prompt": "Bir okulda Pazartesi 12 kg, Salı 18 kg atık kâğıt toplandı. İki günde toplam kaç kg kâğıt toplandı?",
+          "answer": 30,
+          "unit": "kg",
+          "explanation": "12 + 18 = 30 kg kâğıt geri dönüşüme kazandırılmıştır."
+        }
+      ]
+    }
+  ]
+}

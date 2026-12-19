@@ -1,0 +1,250 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Türkçe",
+    "subjectId": "TUR",
+    "unit": 7,
+    "lang": "tr",
+    "coverImage": "assets/img/g4_tur_u7_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-TUR-U7-QUIZ",
+    "title": "7. Tema: Birey ve Toplum — Değerlendirme Sınavı",
+    "subtitle": "Metinleri Karşılaştırma • Tebrik Mesajı ve Duyuru • Olayları Sıralama • Neden-Sonuç • Hikâye Tamamlama • İletişim ve Tatlı Dil",
+    "maxAttempts": 4
+  },
+  "sections": [
+    {
+      "title": "1. Bölüm: Neden-Sonuç, Oluş Sırası ve Metin Karşılaştırma",
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Aşağıdaki cümlelerin hangisinde NEDEN–SONUÇ ilişkisi vardır?",
+          "options": [
+            "Parkta salıncakta sallandım.",
+            "Mavi bisikletimi çok seviyorum.",
+            "Dişlerimi düzenli fırçaladığım için hiç çürüğüm yok.",
+            "Yarın teyzemlere gideceğiz."
+          ],
+          "answerIndex": 2,
+          "explanation": "Çürüğü olmamasının nedeni dişlerini düzenli fırçalamasıdır."
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "'Hava karardığı için eve döndük.' cümlesinde SONUÇ hangisidir?",
+          "options": [
+            "Havanın kararması",
+            "Yağmur yağması",
+            "Güneşin doğması",
+            "Eve dönmemiz"
+          ],
+          "answerIndex": 3,
+          "explanation": "Neden: Hava kararması; Sonuç: Eve dönmemiz."
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "1) Çantasını hazırladı. 2) Okul servisine bindi. 3) Sabah erken uyandı. Olayların doğru oluş sırası hangisidir?",
+          "options": [
+            "3 – 1 – 2",
+            "1 – 2 – 3",
+            "2 – 3 – 1",
+            "3 – 2 – 1"
+          ],
+          "answerIndex": 0,
+          "explanation": "Önce uyanır (3), sonra çantasını hazırlar (1), ardından servise biner (2)."
+        },
+        {
+          "id": "q4",
+          "type": "tf",
+          "points": 7,
+          "prompt": "Bir hikâyeyi tamamlarken kahramanları ve olayların mantıksal akışını korumalıyız.",
+          "answer": true,
+          "explanation": "Tutarlılık, hikâye tamamlamanın temel kuralıdır."
+        },
+        {
+          "id": "q5",
+          "type": "fillBlank",
+          "points": 7,
+          "prompt": "Kendimizi karşımızdaki kişinin yerine koyarak onu anlamaya çalışmaya ____ denir.",
+          "wordBank": [
+            "empati",
+            "özet",
+            "afiş",
+            "ölçek"
+          ],
+          "answer": "empati",
+          "explanation": "Empati, başkalarının duygu ve düşüncelerini anlamaya çalışmaktır."
+        },
+        {
+          "id": "q6",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "'Kapının kolu kırıldı.' cümlesindeki 'kol' kelimesi hangi anlamda kullanılmıştır?",
+          "options": [
+            "Gerçek anlam",
+            "Yan anlam",
+            "Terim anlam",
+            "Zıt anlam"
+          ],
+          "answerIndex": 1,
+          "explanation": "İnsan koluna şekil ve görev benzerliği nedeniyle 'yan anlam'dır."
+        },
+        {
+          "id": "q7",
+          "type": "sortBuckets",
+          "points": 8,
+          "prompt": "Cümleleri 'Neden-Sonuç Var' veya 'Neden-Sonuç Yok' olarak ayır.",
+          "buckets": [
+            {
+              "id": "v",
+              "label": "Neden-Sonuç Var"
+            },
+            {
+              "id": "y",
+              "label": "Neden-Sonuç Yok"
+            }
+          ],
+          "items": [
+            {
+              "id": "i1",
+              "label": "Geç yattığı için sabah uyanamadı.",
+              "bucketId": "v",
+              "bucket": "v"
+            },
+            {
+              "id": "i2",
+              "label": "Çok çalıştığından yarışmayı kazandı.",
+              "bucketId": "v",
+              "bucket": "v"
+            },
+            {
+              "id": "i3",
+              "label": "Kütüphanede sessizce kitap okudum.",
+              "bucketId": "y",
+              "bucket": "y"
+            },
+            {
+              "id": "i4",
+              "label": "Pazardan taze elma aldık.",
+              "bucketId": "y",
+              "bucket": "y"
+            }
+          ],
+          "explanation": "Gerekçe bildiren cümleler neden-sonuç ilişkisi taşır."
+        }
+      ]
+    },
+    {
+      "title": "2. Bölüm: Tebrik, Duyuru ve Toplumsal İletişim",
+      "questions": [
+        {
+          "id": "q8",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Okul satranç turnuvası için yazılan bir DUYURUDA hangisi mutlaka yer almalıdır?",
+          "options": [
+            "Uzun bir masal",
+            "Yazarın en sevdiği yemek",
+            "Turnuvanın tarihi, saati ve yeri",
+            "Rastgele çizimler"
+          ],
+          "answerIndex": 2,
+          "explanation": "Duyurular açık, kısa ve tarih-saat-yer bilgilerini eksiksiz içermelidir."
+        },
+        {
+          "id": "q9",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Aşağıdakilerden hangisi bir tebrik mesajı örneğidir?",
+          "options": [
+            "Kütüphane pazartesi kapalıdır.",
+            "Yarın saat 10.00'da toplantı vardır.",
+            "Lütfen kapıyı kapatınız.",
+            "Sevgili Dedeciğim, yeni yaşın sağlık ve mutluluk getirsin!"
+          ],
+          "answerIndex": 3,
+          "explanation": "İyi dilek ve kutlama içeren ilk cümle tebrik mesajıdır."
+        },
+        {
+          "id": "q10",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "İletişimde sorunları barışçıl çözmenin en etkili yolu hangisidir?",
+          "options": [
+            "Karşımızdakini dinleyip nazikçe düşüncemizi söylemek",
+            "Sürekli bağırmak",
+            "Konuşmayı reddetmek",
+            "Alay etmek"
+          ],
+          "answerIndex": 0,
+          "explanation": "Dinleme ve nezaket sağlıklı iletişimin temelidir."
+        },
+        {
+          "id": "q11",
+          "type": "tf",
+          "points": 7,
+          "prompt": "İki farklı metin, konuları ve kahramanlarının davranışları bakımından karşılaştırılabilir.",
+          "answer": true,
+          "explanation": "Metin karşılaştırmada benzer ve farklı yönler incelenir."
+        },
+        {
+          "id": "q12",
+          "type": "fillBlank",
+          "points": 7,
+          "prompt": "Başarı veya özel günlerde sevdiklerimize yazdığımız kutlama yazılarına ____ denir.",
+          "wordBank": [
+            "tebrik mesajı",
+            "kullanım kılavuzu",
+            "harita",
+            "sözlükçe"
+          ],
+          "answer": "tebrik mesajı",
+          "explanation": "Tebrik mesajları sevinç ve kutlama paylaşmak için yazılır."
+        },
+        {
+          "id": "q13",
+          "type": "matchPairs",
+          "points": 8,
+          "prompt": "Durumları uygun nezaket ifadesiyle eşleştir.",
+          "pairs": [
+            {
+              "id": "p1",
+              "left": "Biri sana yardım ettiğinde",
+              "right": "Teşekkür ederim"
+            },
+            {
+              "id": "p2",
+              "left": "İstemeden hata yaptığında",
+              "right": "Özür dilerim"
+            },
+            {
+              "id": "p3",
+              "left": "Bir şey rica ettiğinde",
+              "right": "Lütfen"
+            },
+            {
+              "id": "p4",
+              "left": "Çalışan birini gördüğünde",
+              "right": "Kolay gelsin"
+            }
+          ],
+          "explanation": "Her duruma uygun nezaket sözcüğü toplumsal saygıyı güçlendirir."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "points": 7,
+          "prompt": "'Önce, sonra, ardından, sonunda' gibi oluş sırası belirteçlerinden burada kaç tane sayılmıştır?",
+          "answer": 4,
+          "unit": "tane",
+          "explanation": "Toplam 4 adet oluş sırası belirteci vardır."
+        }
+      ]
+    }
+  ]
+}

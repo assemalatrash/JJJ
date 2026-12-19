@@ -1,0 +1,338 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Din Kültürü ve Ahlak Bilgisi",
+    "subjectId": "DIN",
+    "unit": 1,
+    "lang": "tr",
+    "coverImage": "assets/img/g4_din_u1_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-DIN-U1-LESSON",
+    "title": "1. Ünite: Günlük Hayattaki Dinî İfadeler",
+    "subtitle": "Günlük Konuşmalarda Dinî İfadeler • Dilek ve Dualar • Sübhaneke Duası ve Anlamı"
+  },
+  "cheatSheetHtml": "<div class=\"cheat-sheet\">\n      <h3>🌙 1. Ünite Hızlı Özet — Günlük Hayattaki Dinî İfadeler</h3>\n      <ul>\n        <li><strong>Euzübesmele:</strong> Güzel bir işe başlarken Allah'a sığınmak ve O'nun adıyla başlamak için <em>Eûzü billâhi mineşşeytânirracîm, Bismillahirrahmanirrahîm</em> deriz.</li>\n        <li><strong>Selamlaşma:</strong> <em>Selamünaleyküm</em> (Allah'ın selamı üzerinize olsun) → <em>Aleykümselam</em>. Genç yaşlıya, yürüyen oturana, az olan çoğa selam verir.</li>\n        <li><strong>Hamt, Şükür, Tekbir, Salavat:</strong> Nimetlere teşekkür <em>Elhamdülillah</em>; yüceltme <em>Allahüekber</em>; Peygamberimize dua <em>Allâhümme salli alâ Muhammed</em>.</li>\n        <li><strong>İstiğfar ve Tespih:</strong> Hata sonrası bağışlanma dileği <em>Estağfirullah</em>; Allah'ı eksiklikten uzak anma <em>Sübhanallah</em>.</li>\n        <li><strong>Sevap, Günah, Helal, Haram:</strong> İyi davranışların ödülü sevap, yasaklanan davranışların sorumluluğu günah; dinen izin verilenler helal, yasaklananlar haramdır.</li>\n        <li><strong>Sübhaneke Duası:</strong> Her namazın başında okunur; <em>\"Ve celle senâük\"</em> bölümü yalnızca cenaze namazında eklenir.</li>\n      </ul>\n    </div>",
+  "slides": [
+    {
+      "stage": "A",
+      "title": "Günlük Sözlerimizdeki Güzel Dilekler",
+      "curiosityHook": "Sabah evden çıkarken büyüklerin sana hangi güzel sözleri söyler? Bu sözlerin kaynağını hiç düşündün mü?",
+      "image": "assets/img/g4_din_u1_cover.webp",
+      "imageCaption": "Günlük konuşmalarımız sevgi ve dua dolu dinî ifadelerle zenginleşir.",
+      "bodyHtml": "<p>Türkçemizde her gün kullandığımız <strong>\"Selamünaleyküm\"</strong>, <strong>\"İnşallah\"</strong>, <strong>\"Maşallah\"</strong> ve <strong>\"Elhamdülillah\"</strong> gibi pek çok ifade İslam kültüründen gelir. Bu sözler insanlar arasında sevgi, güven ve saygı bağı kurar.</p>",
+      "activity": {
+        "type": "tf",
+        "prompt": "Günlük hayatta kullandığımız 'Allah kolaylık versin' ve 'İnşallah' gibi sözler kültürümüzdeki dinî ifadelerdendir.",
+        "answer": true,
+        "explanation": "Doğru! Bu ifadeler iyi dilek ve dua anlamı taşır."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Bir İşe Başlarken Neden Besmele Çekeriz?",
+      "curiosityHook": "Yemek yemeye, kitap okumaya veya yolculuğa çıkarken ilk olarak hangi sözü söylemek bizi huzurlu kılar?",
+      "bodyHtml": "<p>Güzel ve hayırlı bir işe başlarken <strong>\"Bismillahirrahmanirrahîm\"</strong> demek, o işi Allah'ın adıyla, bereket ve yardım dileyerek başlatmaktır.</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Sofraya oturup yemeğe başlarken aşağıdaki ifadelerden hangisini söylemek en uygundur?",
+        "options": [
+          "Bismillahirrahmanirrahîm",
+          "Allah rahmet eylesin",
+          "Allah sabır versin",
+          "Estağfirullah"
+        ],
+        "answerIndex": 0,
+        "explanation": "Yemeğe ve tüm hayırlı işlere besmele ile başlanır."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Selamlaşmanın Sıcaklığı",
+      "curiosityHook": "Sokağında karşılaştığın komşuna gülümseyerek selam verdiğinde yüzündeki ifade nasıl değişir?",
+      "bodyHtml": "<p>Selam vermek karşımızdaki kişiye <strong>\"Benden sana zarar gelmez, barış ve esenlik içinde ol!\"</strong> mesajını iletmektir. Selamlaşma toplumda dostluğu güçlendirir.</p>",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "Bize 'Selamünaleyküm' diyen bir arkadaşımıza ___ diyerek karşılık veririz.",
+        "wordBank": [
+          "Aleykümselam",
+          "Maşallah",
+          "İnşallah",
+          "Sübhanallah"
+        ],
+        "answer": "Aleykümselam",
+        "explanation": "'Selamünaleyküm' selamına 'Aleykümselam' şeklinde karşılık verilir."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Teşekkür ve Şükür Bilinci",
+      "curiosityHook": "Sağlıklı nefes alabildiğimiz, temiz su içebildiğimiz ve ailemizle birlikte olduğumuz için kime teşekkür ederiz?",
+      "bodyHtml": "<p>İnsanlar bize iyilik yaptığında teşekkür ederiz; tüm nimetleri yaratan Allah'a karşı minnetimizi ise <strong>\"Elhamdülillah\"</strong> ve <strong>\"Çok şükür\"</strong> sözleriyle gösteririz.</p>",
+      "activity": {
+        "type": "tf",
+        "prompt": "Yemeğimizi bitirdikten sonra 'Elhamdülillah' demek Allah'a şükretmenin güzel bir yoludur.",
+        "answer": true,
+        "explanation": "Doğru! Elhamdülillah, tüm övgü ve şükür Allah'adır anlamına gelir."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Sevdiklerimiz İçin Güzel Dualar",
+      "curiosityHook": "Hasta olan bir arkadaşını ziyarete gittiğinde ona hangi güzel dilekte bulunursun?",
+      "bodyHtml": "<p>İyi günde de zor günde de birbirimize dua ederiz. Hasta olana <strong>\"Allah şifa versin\"</strong>, çalışan birine <strong>\"Allah kolaylık versin\"</strong> demek kalpleri ısıtır.</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Rahatsızlanan komşumuza geçmiş olsun derken hangi duayı söyleriz?",
+        "options": [
+          "Allah kabul etsin",
+          "Allah şifa versin",
+          "Hayırlı yolculuklar",
+          "Allah rahmet eylesin"
+        ],
+        "answerIndex": 1,
+        "explanation": "Hastalara iyileşmeleri için 'Allah şifa versin' duası edilir."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Din, Allah ve Peygamber Kavramları",
+      "bodyHtml": "<div class='info-card'><p><strong>Din:</strong> Allah tarafından peygamberler aracılığıyla insanlara gönderilen, onları dünyada ve ahirette mutluluğa ulaştıran kurallar bütünüdür. Bizim dinimiz <strong>İslam</strong>, bu dine inanan kişi <strong>Müslüman</strong>dır.</p><p><strong>Allah (cc):</strong> Evreni yaratan, tek olan, her şeyi bilen, gören, işiten ve affedici olandır. <em>cc (Cellecelalüh)</em> 'Şanı yüce olan' demektir.</p><p><strong>Peygamber:</strong> Allah'ın mesajlarını insanlara ulaştıran elçidir. İlk insan ve ilk peygamber <strong>Hz. Âdem (as)</strong>, son peygamber <strong>Hz. Muhammed (sav)</strong>'dir. Kur'an'da 25 peygamberin adı geçer.</p></div>",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Kavramları doğru açıklamalarıyla eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "Cellecelalüh (cc)",
+            "right": "Allah'ın şanının yüceliğini ifade eder"
+          },
+          {
+            "id": "2",
+            "left": "Hz. Âdem (as)",
+            "right": "İlk insan ve ilk peygamber"
+          },
+          {
+            "id": "3",
+            "left": "Hz. Muhammed (sav)",
+            "right": "Son peygamber"
+          },
+          {
+            "id": "4",
+            "left": "Müslüman",
+            "right": "İslam dinine inanan kişi"
+          }
+        ],
+        "explanation": "Temel dinî kavramları bilmek inanç dünyamızı netleştirir."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Euzübesmele'nin Anlamı ve Kullanımı",
+      "svgHtml": "<svg viewBox=\"0 0 680 310\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:680px;height:auto;border-radius:14px;background:#f5f3ff;\">\n  <rect x=\"0\" y=\"0\" width=\"680\" height=\"310\" rx=\"14\" fill=\"#f5f3ff\"/>\n  <text x=\"340\" y=\"34\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"18\" font-weight=\"800\" fill=\"#4c1d95\">Günlük Hayattaki Temel Dinî İfadeler</text>\n  <rect x=\"24\" y=\"54\" width=\"200\" height=\"106\" rx=\"12\" fill=\"#ede9fe\" stroke=\"#8b5cf6\" stroke-width=\"2\"/>\n  <text x=\"124\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#5b21b6\">Euzübesmele</text>\n  <text x=\"124\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#374151\">İşe başlarken Allah'a</text>\n  <text x=\"124\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#374151\">sığınmak ve adıyla başlamak</text>\n  <text x=\"124\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#6d28d9\">Bismillahirrahmanirrahim</text>\n\n  <rect x=\"240\" y=\"54\" width=\"200\" height=\"106\" rx=\"12\" fill=\"#ecfdf5\" stroke=\"#10b981\" stroke-width=\"2\"/>\n  <text x=\"340\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#065f46\">Selamlaşma</text>\n  <text x=\"340\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#374151\">Barış ve esenlik dileği:</text>\n  <text x=\"340\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#374151\">Selamünaleyküm →</text>\n  <text x=\"340\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#047857\">Aleykümselam</text>\n\n  <rect x=\"456\" y=\"54\" width=\"200\" height=\"106\" rx=\"12\" fill=\"#fffbeb\" stroke=\"#f59e0b\" stroke-width=\"2\"/>\n  <text x=\"556\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#92400e\">Hamt ve Şükür</text>\n  <text x=\"556\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#374151\">Nimetler için Allah'a</text>\n  <text x=\"556\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#374151\">teşekkür ve övgü</text>\n  <text x=\"556\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#b45309\">Elhamdülillah / Çok şükür</text>\n\n  <rect x=\"24\" y=\"178\" width=\"200\" height=\"106\" rx=\"12\" fill=\"#eff6ff\" stroke=\"#3b82f6\" stroke-width=\"2\"/>\n  <text x=\"124\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e40af\">Tekbir ve Salavat</text>\n  <text x=\"124\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#374151\">Allahüekber (En yüce)</text>\n  <text x=\"124\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#374151\">Peygamberimize dua:</text>\n  <text x=\"124\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1d4ed8\">Allâhümme salli alâ Muhammed</text>\n\n  <rect x=\"240\" y=\"178\" width=\"200\" height=\"106\" rx=\"12\" fill=\"#fdf2f8\" stroke=\"#ec4899\" stroke-width=\"2\"/>\n  <text x=\"340\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#9d174d\">İstiğfar ve Tespih</text>\n  <text x=\"340\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#374151\">Estağfirullah (Bağışlanma)</text>\n  <text x=\"340\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#374151\">Sübhanallah (Eksiklikten uzak)</text>\n  <text x=\"340\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#be185d\">33 Sübhanallah • 33 Elhamdülillah</text>\n\n  <rect x=\"456\" y=\"178\" width=\"200\" height=\"106\" rx=\"12\" fill=\"#f0fdfa\" stroke=\"#14b8a6\" stroke-width=\"2\"/>\n  <text x=\"556\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#115e59\">Dilek ve Dualar</text>\n  <text x=\"556\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#374151\">İnşallah • Maşallah</text>\n  <text x=\"556\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#374151\">Allah şifa / kolaylık versin</text>\n  <text x=\"556\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0f766e\">Allah razı olsun</text>\n</svg>",
+      "bodyHtml": "<p><strong>Euzü:</strong> <em>Eûzü billâhi mineşşeytânirracîm</em> → \"Kovulmuş şeytandan Allah'a sığınırım.\" anlamına gelir.</p><p><strong>Besmele:</strong> <em>Bismillahirrahmanirrahîm</em> → \"Rahman (dünyada tüm canlılara merhamet eden) ve Rahîm (ahirette inananları bağışlayan) olan Allah'ın adıyla.\" demektir. Kur'an okumaya, yemeğe ve hayırlı işlere başlarken söylenir.</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "'Eûzü billâhi mineşşeytânirracîm' ifadesinin anlamı aşağıdakilerden hangisidir?",
+        "options": [
+          "Allah'ın selamı üzerinize olsun.",
+          "Allah en büyüktür.",
+          "Kovulmuş şeytandan Allah'a sığınırım.",
+          "Allah'tan bağışlanma dilerim."
+        ],
+        "answerIndex": 2,
+        "explanation": "Euzü, şeytanın kötülüklerinden Allah'a sığınmak demektir."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Selamlaşma Adabı",
+      "bodyHtml": "<p>Selamlaşma yalnızca bir nezaket kuralı değil, aynı zamanda güzel bir duadır. Peygamberimizin (sav) öğrettiği <strong>selamlaşma adabı</strong> şöyledir:</p><ul><li>Genç olan yaşlıya,</li><li>Binekte olan yürüyene,</li><li>Yürüyen oturana,</li><li>Arkadan gelen önden gidene,</li><li>Sayıca az olan kalabalık gruba önce selam verir.</li></ul>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Selamlaşma adabına göre aşağıdaki durumların hangisinde ilk selamı vermesi gereken kişi doğru belirtilmiştir?",
+        "options": [
+          "Kalabalık sınıf, odaya tek başına giren öğretmene selam vermez.",
+          "Yaşlı dede mutlaka küçük çocuğun selam vermesini bekler.",
+          "Otobüsteki yolcular hiç kimseye selam vermez.",
+          "Parkta yürüyen çocuk, bankta oturan komşusuna selam verir."
+        ],
+        "answerIndex": 3,
+        "explanation": "Adaba göre yürüyen oturana, genç yaşlıya önce selam verir."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Hamt, Şükür ve Tekbir",
+      "bodyHtml": "<p><strong>Hamt ve Şükür:</strong> Tüm güzellik ve nimetlerin Allah'tan geldiğini bilip <em>Elhamdülillah</em>, <em>Hamdolsun</em>, <em>Çok şükür</em> diyerek minnetimizi dile getiririz.</p><p><strong>Tekbir (Allahüekber):</strong> \"Allah en büyüktür, yücedir.\" anlamındadır. Ezan ve kamette <strong>6 kez</strong>, namaz sonrası tespihlerde <strong>33 kez</strong> ve Kurban Bayramı'nda <em>Teşrik tekbirlerinde</em> söylenir.</p>",
+      "activity": {
+        "type": "numeric",
+        "prompt": "Namaz sonrasında çekilen tespihlerde 'Sübhanallah', 'Elhamdülillah' ve 'Allahüekber' ifadelerinin her biri kaçar kez söylenir?",
+        "answer": 33,
+        "unit": "kez",
+        "explanation": "Namaz sonrası tespihlerde her ifade 33 kez tekrarlanır."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Salavat ve Ehlibeyt Sevgisi",
+      "bodyHtml": "<p>Peygamberimiz Hz. Muhammed'in (sav) adı anıldığında ona sevgi ve saygımızı göstermek için <strong>salavat</strong> getiririz: <em>\"Allâhümme salli alâ Muhammed\"</em> veya <em>\"Sallallahu aleyhi vesellem (sav)\"</em>.</p><p>Dualarda sıkça anılan <strong>Ehlibeyt</strong> kavramı ise Peygamberimizin ev halkını ve yakın ailesini (özellikle Hz. Fatıma, Hz. Ali, Hz. Hasan ve Hz. Hüseyin'i) ifade eder.</p>",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "Peygamberimizin adı anıldığında ona dua etmek amacıyla söylediğimiz 'Sallallahu aleyhi vesellem' ifadesine ___ getirmek denir.",
+        "wordBank": [
+          "salavat",
+          "tekbir",
+          "istiğfar",
+          "besmele"
+        ],
+        "answer": "salavat",
+        "explanation": "Peygamberimize rahmet ve esenlik dilemek salavat getirmektir."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Estağfirullah (İstiğfar) ve Sübhanallah (Tespih)",
+      "bodyHtml": "<p><strong>Estağfirullah:</strong> \"Allah'tan bağışlanma dilerim.\" demektir. Bir hata yaptığımızda pişmanlık duyup bir daha tekrarlamamaya söz vermeye <strong>tövbe ve istiğfar</strong> denir.</p><p><strong>Sübhanallah:</strong> \"Allah her türlü eksiklikten ve kusurdan uzaktır.\" anlamındadır. Doğadaki eşsiz bir güzelliği gördüğümüzde hayranlıkla <em>Sübhanallah</em> deriz.</p>",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "İfadeleri doğru durumlarla eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "Estağfirullah",
+            "right": "Hata yapınca bağışlanma dilemek"
+          },
+          {
+            "id": "2",
+            "left": "Sübhanallah",
+            "right": "Doğanın güzelliğine hayran kalınca"
+          },
+          {
+            "id": "3",
+            "left": "Allahüekber",
+            "right": "Allah'ın yüceliğini anarken"
+          },
+          {
+            "id": "4",
+            "left": "Elhamdülillah",
+            "right": "Yemek sonrası şükrederken"
+          }
+        ],
+        "explanation": "Her dinî ifade gönlümüzdeki farklı bir duyguyu dile getirir."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Sevap, Günah, Helal ve Haram",
+      "bodyHtml": "<p><strong>Sevap:</strong> Allah'ın hoşnut olduğu iyi ve faydalı davranışların karşılığıdır (örneğin doğru sözlü olmak, yardım etmek). <strong>Günah:</strong> Allah'ın yasakladığı kötü söz ve davranışların sorumluluğudur (yalan söylemek, kalp kırmak).</p><p><strong>Helal:</strong> Dinen izin verilen, temiz ve faydalı şeyler. <strong>Haram:</strong> Dinen kesin olarak yasaklanan, bireye ve topluma zararlı davranış ve maddelerdir. Helal, temiz ve sağlıklı beslenmeli; <strong>israftan kaçınmalıyız</strong>.</p>",
+      "activity": {
+        "type": "sortBuckets",
+        "prompt": "Davranışları Sevap (Helal/İyi) ve Günah (Haram/Kötü) kutularına ayır.",
+        "buckets": [
+          {
+            "id": "s",
+            "label": "Sevap / Güzel Davranış"
+          },
+          {
+            "id": "g",
+            "label": "Günah / Kaçınılması Gereken"
+          }
+        ],
+        "items": [
+          {
+            "id": "1",
+            "label": "İhtiyaç sahibine yardım etmek",
+            "bucketId": "s",
+            "bucket": "s"
+          },
+          {
+            "id": "2",
+            "label": "Arkadaşı hakkında yalan söylemek",
+            "bucketId": "g",
+            "bucket": "g"
+          },
+          {
+            "id": "3",
+            "label": "Yemeği israf etmeden tüketmek",
+            "bucketId": "s",
+            "bucket": "s"
+          },
+          {
+            "id": "4",
+            "label": "Başkasının eşyasını izinsiz almak",
+            "bucketId": "g",
+            "bucket": "g"
+          }
+        ],
+        "explanation": "Faydalı ve dürüst davranışlar sevap kazandırır; zararlı davranışlar günahtır."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Dilek ve Dualarda Geçen Dinî İfadeler",
+      "bodyHtml": "<p><strong>Dua</strong>, insanın Allah ile gönülden konuşmasıdır ve ibadetin özüdür. Günlük hayatımızdaki başlıca dilek ve dualar:</p><ul><li><strong>İnşallah:</strong> Allah dilerse, izin verirse (geleceğe dair planlarda).</li><li><strong>Maşallah:</strong> Allah'ın dilediği olur (beğenilen bir şey için, nazardan saklasın anlamında).</li><li><strong>Allah razı olsun:</strong> İyilik yapan kişiye en güzel teşekkür duası.</li><li><strong>Allah rahmet eylesin / Allah sabır versin:</strong> Vefat edenler ve yakınları için.</li><li><strong>Allah'a emanet ol:</strong> Vedalaşırken güvenlik dileği.</li></ul>",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Durumları uygun dua ifadesiyle eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "Yarın pikniğe gitmeyi planlarken",
+            "right": "İnşallah"
+          },
+          {
+            "id": "2",
+            "left": "Çok güzel resim çizen arkadaşını överken",
+            "right": "Maşallah"
+          },
+          {
+            "id": "3",
+            "left": "Sana yardım eden komşuna teşekkür ederken",
+            "right": "Allah razı olsun"
+          },
+          {
+            "id": "4",
+            "left": "Yolculuğa çıkan yakınını uğurlarken",
+            "right": "Allah'a emanet ol"
+          }
+        ],
+        "explanation": "Yerinde kullanılan dualar iletişimi güzelleştirir."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Sübhaneke Duası ve Okunuşu",
+      "svgHtml": "<svg viewBox=\"0 0 680 260\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:680px;height:auto;border-radius:14px;background:#faf5ff;\">\n  <rect x=\"0\" y=\"0\" width=\"680\" height=\"260\" rx=\"14\" fill=\"#faf5ff\"/>\n  <rect x=\"18\" y=\"16\" width=\"644\" height=\"228\" rx=\"12\" fill=\"#ffffff\" stroke=\"#8b5cf6\" stroke-width=\"2.5\"/>\n  <text x=\"340\" y=\"48\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"18\" font-weight=\"800\" fill=\"#5b21b6\">Sübhaneke Duası ve Anlamı</text>\n  <text x=\"340\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#1f2937\">Sübhâneke Allâhümme ve bihamdik, ve tebârekesmük, ve teâlâ ceddük</text>\n  <text x=\"340\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#7c3aed\">(ve celle senâük*) ve lâ ilâhe ğayruk.</text>\n  <line x1=\"60\" y1=\"126\" x2=\"620\" y2=\"126\" stroke=\"#ddd6fe\" stroke-width=\"2\"/>\n  <text x=\"340\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#374151\">Allah'ım! Sen eksik sıfatlardan uzaksın; seni daima hamd ile anarım.</text>\n  <text x=\"340\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#374151\">Senin adın mübarektir, şanın çok yücedir (övgün yücedir) ve senden başka ilah yoktur.</text>\n  <rect x=\"110\" y=\"196\" width=\"460\" height=\"32\" rx=\"8\" fill=\"#ede9fe\"/>\n  <text x=\"340\" y=\"217\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#5b21b6\">* \"Ve celle senâük\" bölümü yalnızca cenaze namazında okunur.</text>\n</svg>",
+      "bodyHtml": "<p><strong>Sübhaneke duası</strong>, her namazın ilk rekâtında başlangıç tekbirinden hemen sonra okunur. Kısa ama anlamı çok derin bir övgü duasıdır.</p><p><strong>Önemli Kural:</strong> <em>\"Ve celle senâük\"</em> (Övgün yücedir) cümlesi normal vakit namazlarında okunmaz; <strong>yalnızca cenaze namazında</strong> okunur.</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Sübhaneke duasındaki 'Ve celle senâük' bölümü hangi namazda okunur?",
+        "options": [
+          "Yalnızca cenaze namazında",
+          "Sadece sabah namazında",
+          "Sadece bayram namazında",
+          "Her namazın tüm rekâtlarında"
+        ],
+        "answerIndex": 0,
+        "explanation": "'Ve celle senâük' cümlesi yalnızca cenaze namazında eklenir."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Sübhaneke Duasının Anlamı",
+      "bodyHtml": "<p>Sübhaneke duasının her cümlesi Allah'ın yüceliğini anlatır:</p><ul><li><strong>Sübhâneke Allâhümme ve bihamdik:</strong> Allah'ım! Sen eksik sıfatlardan uzaksın; seni daima hamd ile anarım.</li><li><strong>Ve tebârekesmük:</strong> Senin adın mübarektir.</li><li><strong>Ve teâlâ ceddük:</strong> Senin şanın çok yücedir.</li><li><strong>Ve lâ ilâhe ğayruk:</strong> Senden başka hiçbir ilah yoktur.</li></ul>",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "Sübhaneke duasının son cümlesi olan 'Ve lâ ilâhe ğayruk', 'Senden başka ___ yoktur.' anlamına gelir.",
+        "wordBank": [
+          "ilah",
+          "kitap",
+          "melek",
+          "şehir"
+        ],
+        "answer": "ilah",
+        "explanation": "'Ve lâ ilâhe ğayruk' ifadesi Allah'ın birliğini ve O'ndan başka ilah olmadığını vurgular."
+      }
+    }
+  ]
+}

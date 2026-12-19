@@ -1,0 +1,349 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Türkçe",
+    "subjectId": "TUR",
+    "unit": 2,
+    "lang": "tr",
+    "coverImage": "assets/img/g4_tur_u2_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-TUR-U2-LESSON",
+    "title": "2. Tema: Millî Mücadele ve Atatürk",
+    "subtitle": "Eş Sesli Kelimeler • Gerçek, Mecaz ve Terim Anlam • Gerçek/Hayalî Ögeler • Soru, Tırnak ve Kesme İşareti • Güvenilir Kaynaklar"
+  },
+  "cheatSheetHtml": "<h3>2. Tema Hızlı Özet — Millî Mücadele ve Atatürk</h3><ul><li><strong>Eş Sesli (Sesteş) Kelimeler:</strong> Yazılışı ve okunuşu aynı, anlamı tamamen farklı kelimeler (ör. <em>yüz, yaz, gül, kaz, çay, bin</em>).</li><li><strong>Gerçek – Mecaz – Terim Anlam:</strong> Gerçek anlam sözlükteki ilk anlamdır; mecaz anlam kelimenin gerçek anlamdan uzaklaşıp yeni bir anlam kazanmasıdır; terim anlam ise bilim, sanat veya spor alanına özel anlamdır (ör. <em>nota, üçgen, perde</em>).</li><li><strong>Gerçek ve Hayalî Ögeler:</strong> Gerçek hayatta olabilecek olaylar gerçek, masalsı ve olağanüstü olaylar hayalîdir.</li><li><strong>Noktalama:</strong> Soru işareti (?), tırnak işareti (\" \"), kesme işareti (').</li><li><strong>Güvenilir Kaynaklar:</strong> <code>.gov.tr</code> (resmî kurum) ve <code>.edu.tr</code> (üniversite) uzantıları güvenilir bilgi kaynaklarıdır.</li></ul>",
+  "slides": [
+    {
+      "stage": "A",
+      "title": "Hazırlık 1: Millî Bayramlarımız ve Bağımsızlık",
+      "curiosityHook": "23 Nisan ve 29 Ekim sabahlarında sokaklar neden bayraklarla donatılır, hiç düşündün mü?",
+      "image": "assets/img/g4_tur_u2_cover.webp",
+      "imageCaption": "Bayram coşkusu, geçmişe saygı ve geleceğe umut demektir.",
+      "bodyHtml": "<p>Bu temada Millî Mücadele ruhunu, Cumhuriyetimizin kurucusu Mustafa Kemal Atatürk'ün eğitime ve çocuklara verdiği değeri öğrenirken Türkçemizin ince anlam katmanlarını keşfedeceğiz.</p>",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Türkiye Büyük Millet Meclisi'nin açıldığı ve çocuklara armağan edilen bayram hangisidir?",
+        "options": [
+          "23 Nisan",
+          "19 Mayıs",
+          "30 Ağustos",
+          "29 Ekim"
+        ],
+        "answerIndex": 0
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Hazırlık 2: Aynı Yazılan Ama Farklı Anlamlı Kelimeler",
+      "curiosityHook": "'Yüz' kelimesi bir cümlede sayı, bir cümlede surat, bir başka cümlede ise denizde hareket etmek anlamına nasıl gelebiliyor?",
+      "bodyHtml": "<p>Türkçemizde yazılışı aynı olsa da cümleye göre bambaşka anlamlar taşıyan pek çok kelime vardır. Bu kelimeleri cümledeki anlamına bakarak kolayca ayırt ederiz.</p>",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "'Bahçedeki kırmızı gül çok güzel kokuyor.' cümlesindeki 'gül' hangi anlamdadır?",
+        "options": [
+          "Kahkaha atmak",
+          "Bir çiçek türü",
+          "Güneş ışığı",
+          "Bir mevsim"
+        ],
+        "answerIndex": 1
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Hazırlık 3: Gerçek mi, Hayal mi?",
+      "curiosityHook": "Bir bulutun çocukla konuşması mı gerçek, yoksa bir çocuğun yağmuru izlemesi mi?",
+      "bodyHtml": "<p>Okuduğumuz metinlerde bazen günlük hayatta yaşanabilecek <strong>gerçek ögeler</strong>, bazen de sadece hayal dünyasında olabilecek <strong>hayalî ögeler</strong> bulunur.</p>",
+      "activity": {
+        "type": "tf",
+        "title": "Doğru mu, Yanlış mı?",
+        "prompt": "'Konuşan ağaç bize yolu tarif etti.' cümlesi hayalî bir öge içerir.",
+        "answer": true
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Hazırlık 4: Bir Kitabı Nasıl İnceleriz?",
+      "curiosityHook": "Kalın bir bilgi kitabında aradığın konunun hangi sayfada olduğunu tüm sayfaları tek tek çevirmeden nasıl bulursun?",
+      "bodyHtml": "<p>Kitapların başında <strong>İçindekiler</strong> bölümü, sonunda ise yararlanılan eserleri gösteren <strong>Kaynakça</strong> ve bazen <strong>Sözlükçe</strong> yer alır.</p>",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Boşluğu Tamamla",
+        "prompt": "Kitaptaki konu başlıklarını ve sayfa numaralarını gösteren bölüme ____ denir.",
+        "wordBank": [
+          "İçindekiler",
+          "Kaynakça",
+          "Kapak",
+          "Ön Söz"
+        ],
+        "answer": "İçindekiler"
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Hazırlık 5: Bilgiyi Nereden Doğrularız?",
+      "curiosityHook": "Genel ağda (internette) okuduğun her bilgi doğru mudur? Doğrusunu nasıl anlarsın?",
+      "bodyHtml": "<p>Araştırma yaparken güvenilir resmî sitelerden, ansiklopedilerden ve kütüphane kitaplarından yararlanmak bizi yanlış bilgilerden korur.</p>",
+      "activity": {
+        "type": "tf",
+        "title": "Doğru mu, Yanlış mı?",
+        "prompt": "Genel ağda karşımıza çıkan her bilgiyi kontrol etmeden doğru kabul etmeliyiz.",
+        "answer": false
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Bölüm 1: Eş Sesli (Sesteş) Kelimeler",
+      "svgHtml": "<svg viewBox=\"0 0 680 155\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:680px;height:auto;border-radius:14px;background:#fdf2f8;border:1px solid #f1f5f9;\"><text x=\"340.0\" y=\"29\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1e293b\">Eş Sesli Kelime Örnekleri</text><rect x=\"20\" y=\"48\" width=\"149\" height=\"86\" rx=\"12\" fill=\"#ffffff\" stroke=\"#ec4899\" stroke-width=\"2\"/><text x=\"94.5\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#ec4899\">yaz</text><text x=\"94.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Mevsim / Yazmak</text><rect x=\"183\" y=\"48\" width=\"149\" height=\"86\" rx=\"12\" fill=\"#ffffff\" stroke=\"#ec4899\" stroke-width=\"2\"/><text x=\"257.5\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#ec4899\">çay</text><text x=\"257.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">İçecek / Akarsu</text><rect x=\"346\" y=\"48\" width=\"149\" height=\"86\" rx=\"12\" fill=\"#ffffff\" stroke=\"#ec4899\" stroke-width=\"2\"/><text x=\"420.5\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#ec4899\">kaz</text><text x=\"420.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Kuş / Kazmak</text><rect x=\"509\" y=\"48\" width=\"149\" height=\"86\" rx=\"12\" fill=\"#ffffff\" stroke=\"#ec4899\" stroke-width=\"2\"/><text x=\"583.5\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#ec4899\">bin</text><text x=\"583.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Sayı / Binmek</text></svg>",
+      "bodyHtml": "<p>Yazılışları ve okunuşları aynı, anlamları birbirinden tamamen farklı olan kelimelere <strong>eş sesli (sesteş) kelimeler</strong> denir.</p><p><em>Örnek:</em> 'Bu <strong>yaz</strong> köye gideceğiz.' (mevsim) — 'Defterine özenle <strong>yaz</strong>.' (yazmak eylemi).</p>",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Aşağıdaki kelimelerden hangisi eş sesli (sesteş) DEĞİLDİR?",
+        "options": [
+          "yüz",
+          "gül",
+          "kitap",
+          "kaz"
+        ],
+        "answerIndex": 2
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Bölüm 2: Okuma ve Dinleme — Cumhuriyet Sabahı",
+      "tts": {
+        "text": "29 Ekim sabahı okul bahçesi kıpkırmızı bayraklarla süslenmişti. Dördüncü sınıf öğrencisi Emre, elindeki şiiri heyecandan titreyerek tekrar ediyordu. Öğretmeni omzuna dokunup gülümsedi: 'Atatürk bu güzel ülkeyi siz çalışkan çocuklara emanet etti.' Emre derin bir nefes aldı ve kürsüye gururla yürüdü.",
+        "lang": "tr-TR",
+        "label": "Metni Dinle"
+      },
+      "bodyHtml": "<div class='reading-box'><strong>Cumhuriyet Sabahı (Özgün Metin)</strong><br>29 Ekim sabahı okul bahçesi kıpkırmızı bayraklarla süslenmişti. Dördüncü sınıf öğrencisi Emre, elindeki şiiri heyecandan titreyerek tekrar ediyordu. Öğretmeni omzuna dokunup gülümsedi: \"Atatürk bu güzel ülkeyi siz çalışkan çocuklara emanet etti.\" Emre derin bir nefes aldı ve kürsüye gururla yürüdü.</div><p>Metni okurken <strong>soru sorarak ve tahmin ederek</strong> ilerlemek anlamayı güçlendirir: Emre kürsüye çıkınca ne hissetmiş olabilir?</p>",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Metne göre Emre'yi rahatlatan ve ona cesaret veren kişi kimdir?",
+        "options": [
+          "Kardeşi",
+          "Arkadaşı",
+          "Komşusu",
+          "Öğretmeni"
+        ],
+        "answerIndex": 3
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Bölüm 3: Gerçek, Mecaz ve Terim Anlam",
+      "svgHtml": "<svg viewBox=\"0 0 680 155\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:680px;height:auto;border-radius:14px;background:#eef2ff;border:1px solid #f1f5f9;\"><text x=\"340.0\" y=\"29\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1e293b\">Kelimede Üç Anlam Katmanı</text><rect x=\"20\" y=\"48\" width=\"204\" height=\"86\" rx=\"12\" fill=\"#ffffff\" stroke=\"#6366f1\" stroke-width=\"2\"/><text x=\"122.0\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#6366f1\">Gerçek Anlam</text><text x=\"122.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">İlk akla gelen anlam</text><rect x=\"238\" y=\"48\" width=\"204\" height=\"86\" rx=\"12\" fill=\"#ffffff\" stroke=\"#6366f1\" stroke-width=\"2\"/><text x=\"340.0\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#6366f1\">Mecaz Anlam</text><text x=\"340.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Benzetmeli/yeni anlam</text><rect x=\"456\" y=\"48\" width=\"204\" height=\"86\" rx=\"12\" fill=\"#ffffff\" stroke=\"#6366f1\" stroke-width=\"2\"/><text x=\"558.0\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#6366f1\">Terim Anlam</text><text x=\"558.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Bilim/sanat/spor terimi</text></svg>",
+      "bodyHtml": "<p><strong>Gerçek anlam:</strong> 'Soba odayı çok <em>sıcak</em> yaptı.'<br><strong>Mecaz anlam:</strong> 'Öğretmenimiz bizi çok <em>sıcak</em> karşıladı.' (samimi, içten)<br><strong>Terim anlam:</strong> 'Tiyatronun ikinci <em>perdesi</em> birazdan başlayacak.' (tiyatro terimi)</p>",
+      "activity": {
+        "type": "sortBuckets",
+        "title": "Grupla",
+        "prompt": "Cümlelerdeki koyu kelimeleri anlam türüne göre grupla.",
+        "buckets": [
+          {
+            "id": "gercek",
+            "label": "Gerçek Anlam"
+          },
+          {
+            "id": "mecaz",
+            "label": "Mecaz Anlam"
+          },
+          {
+            "id": "terim",
+            "label": "Terim Anlam"
+          }
+        ],
+        "items": [
+          {
+            "id": "i1",
+            "label": "Kuşun KANADI yaralanmış.",
+            "bucketId": "gercek",
+            "bucket": "gercek"
+          },
+          {
+            "id": "i2",
+            "label": "Bu sözlerin beni çok KIRDI.",
+            "bucketId": "mecaz",
+            "bucket": "mecaz"
+          },
+          {
+            "id": "i3",
+            "label": "Müzik dersinde NOTA okuduk.",
+            "bucketId": "terim",
+            "bucket": "terim"
+          },
+          {
+            "id": "i4",
+            "label": "Ağır çantayı zor taşıdım.",
+            "bucketId": "gercek",
+            "bucket": "gercek"
+          }
+        ]
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Bölüm 4: Gerçek ve Hayalî Ögeleri Ayırt Etme",
+      "bodyHtml": "<p>Bir metinde doğa yasalarına uygun, günlük hayatta yaşanabilecek olaylar <strong>gerçek öge</strong>; hayvanların konuşması, uçan halılar veya güneşin şarkı söylemesi gibi olaylar <strong>hayalî öge</strong>dir.</p>",
+      "activity": {
+        "type": "sortBuckets",
+        "title": "Grupla",
+        "prompt": "Cümleleri 'Gerçek Öge' veya 'Hayalî Öge' kutusuna yerleştir.",
+        "buckets": [
+          {
+            "id": "g",
+            "label": "Gerçek Öge"
+          },
+          {
+            "id": "h",
+            "label": "Hayalî Öge"
+          }
+        ],
+        "items": [
+          {
+            "id": "i1",
+            "label": "Öğrenciler kütüphanede araştırma yaptı.",
+            "bucketId": "g",
+            "bucket": "g"
+          },
+          {
+            "id": "i2",
+            "label": "Bulutlar rüzgârla fısıldaşarak oyun oynadı.",
+            "bucketId": "h",
+            "bucket": "h"
+          },
+          {
+            "id": "i3",
+            "label": "Güneş sabah doğudan yükseldi.",
+            "bucketId": "g",
+            "bucket": "g"
+          },
+          {
+            "id": "i4",
+            "label": "Kalemim bana ödevini bitir diye seslendi.",
+            "bucketId": "h",
+            "bucket": "h"
+          }
+        ]
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Bölüm 5: Metnin Bölümleri (Giriş – Gelişme – Sonuç)",
+      "svgHtml": "<svg viewBox=\"0 0 680 155\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:680px;height:auto;border-radius:14px;background:#f0f9ff;border:1px solid #f1f5f9;\"><text x=\"340.0\" y=\"29\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1e293b\">Bilgilendirici Metin Yapısı</text><rect x=\"20\" y=\"48\" width=\"204\" height=\"86\" rx=\"12\" fill=\"#ffffff\" stroke=\"#0ea5e9\" stroke-width=\"2\"/><text x=\"122.0\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0ea5e9\">Giriş</text><text x=\"122.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Konuyu tanıtır</text><rect x=\"238\" y=\"48\" width=\"204\" height=\"86\" rx=\"12\" fill=\"#ffffff\" stroke=\"#0ea5e9\" stroke-width=\"2\"/><text x=\"340.0\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0ea5e9\">Gelişme</text><text x=\"340.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Örnek ve bilgi verir</text><rect x=\"456\" y=\"48\" width=\"204\" height=\"86\" rx=\"12\" fill=\"#ffffff\" stroke=\"#0ea5e9\" stroke-width=\"2\"/><text x=\"558.0\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0ea5e9\">Sonuç</text><text x=\"558.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Özetler ve bağlar</text></svg>",
+      "bodyHtml": "<p><strong>Giriş</strong> bölümünde konu tanıtılır. <strong>Gelişme</strong> bölümünde konu örnekler ve açıklamalarla detaylandırılır. <strong>Sonuç</strong> bölümünde ise anlatılanlar özetlenerek ana düşünce vurgulanır.</p>",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "'Sonuç olarak düzenli kitap okumak hem kelime dağarcığımızı hem hayal gücümüzü geliştirir.' cümlesi metnin hangi bölümünde yer alır?",
+        "options": [
+          "Sonuç",
+          "Gelişme",
+          "Giriş",
+          "Başlık"
+        ],
+        "answerIndex": 0
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Bölüm 6: Soru İşareti (?) ve Soru Eki 'mı / mi'",
+      "svgHtml": "<svg viewBox=\"0 0 680 126\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:680px;height:auto;border-radius:14px;background:#ffffff;border:1.5px solid #f9a8d4;\"><text x=\"340.0\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#9d174d\">Soru İşareti ve Tırnak İşareti</text><rect x=\"18\" y=\"44\" width=\"44\" height=\"28\" rx=\"7\" fill=\"#ec4899\"/><text x=\"40\" y=\"63\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"800\" fill=\"#ffffff\">?</text><text x=\"74\" y=\"63\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">Soru İşareti:</text><text x=\"215\" y=\"63\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Soru bildiren cümlelerin sonuna konur. 'mı/mi' ayrı yazılır!</text><rect x=\"18\" y=\"78\" width=\"44\" height=\"28\" rx=\"7\" fill=\"#ec4899\"/><text x=\"40\" y=\"97\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"800\" fill=\"#ffffff\">\" \"</text><text x=\"74\" y=\"97\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">Tırnak İşareti:</text><text x=\"215\" y=\"97\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Başkasından aktarılan sözleri ve vurgulanan eser adlarını gösterir</text></svg>",
+      "bodyHtml": "<p>Soru bildiren cümlelerin sonuna <strong>soru işareti (?)</strong> konur. Soru eki <strong>mı, mi, mu, mü</strong> kendinden önceki kelimeden daima <u>ayrı</u> yazılır: <em>Geliyor musun? Okudun mu?</em></p>",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Aşağıdaki cümlelerden hangisinde yazım ve noktalama DOĞRUDUR?",
+        "options": [
+          "Ödevini bitirdinmi?",
+          "Ödevini bitirdin mi?",
+          "Ödevini bitirdin mi.",
+          "Ödevini bitirdinmi!"
+        ],
+        "answerIndex": 1
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Bölüm 7: Tırnak İşareti (\" \") Kullanımı",
+      "bodyHtml": "<p>Bir başkasının sözünü olduğu gibi aktarırken <strong>tırnak işareti (\" \")</strong> kullanırız. Ayrıca cümle içinde özellikle belirtmek istediğimiz kitap, şiir veya makale adlarını da tırnak içine alabiliriz.<br><em>Örnek:</em> Atatürk, \"Yurtta sulh, cihanda sulh.\" demiştir.</p>",
+      "activity": {
+        "type": "tf",
+        "title": "Doğru mu, Yanlış mı?",
+        "prompt": "Tırnak içine alınan cümlenin kendi noktalama işareti tırnağın içinde kalır.",
+        "answer": true
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Bölüm 8: Kesme İşareti (') Kullanımı",
+      "svgHtml": "<svg viewBox=\"0 0 680 126\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:680px;height:auto;border-radius:14px;background:#ffffff;border:1.5px solid #f9a8d4;\"><text x=\"340.0\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#9d174d\">Kesme İşareti (') Nerede Kullanılır?</text><rect x=\"18\" y=\"44\" width=\"44\" height=\"28\" rx=\"7\" fill=\"#ec4899\"/><text x=\"40\" y=\"63\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"800\" fill=\"#ffffff\">'</text><text x=\"74\" y=\"63\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">Özel Adlara Gelen Ekler:</text><text x=\"215\" y=\"63\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Ankara'da, Atatürk'ün, Türkiye'miz, 29 Ekim'de</text><rect x=\"18\" y=\"78\" width=\"44\" height=\"28\" rx=\"7\" fill=\"#ec4899\"/><text x=\"40\" y=\"97\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"800\" fill=\"#ffffff\">'</text><text x=\"74\" y=\"97\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">Sayı ve Kısaltmalar:</text><text x=\"215\" y=\"97\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">1923'te, 4'üncü, TBMM'nin (Dikkat: yapım ekleri ayrılmaz: Türkçe)</text></svg>",
+      "bodyHtml": "<p>Özel adlara, sayılara ve belirli tarihlere gelen çekim ekleri <strong>kesme işareti (')</strong> ile ayrılır: <em>İzmir'den, 1923'te</em>.<br><strong>Dikkat:</strong> Özel adlara gelen yapım ekleri ve <em>-ler/-lar</em> eki kesme işaretiyle <u>ayrılmaz</u>: <em>Türkçe, Ankaralı, Atatürkler</em>.</p>",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Aşağıdakilerin hangisinde kesme işareti YANLIŞ kullanılmıştır?",
+        "options": [
+          "Ankara'ya",
+          "1923'te",
+          "Türk'çe",
+          "23 Nisan'da"
+        ],
+        "answerIndex": 2
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Bölüm 9: Güvenilir Genel Ağ Kaynakları ve Kamu Spotu",
+      "svgHtml": "<svg viewBox=\"0 0 680 155\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:680px;height:auto;border-radius:14px;background:#ecfdf5;border:1px solid #f1f5f9;\"><text x=\"340.0\" y=\"29\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1e293b\">Güvenilir Uzantılar</text><rect x=\"20\" y=\"48\" width=\"204\" height=\"86\" rx=\"12\" fill=\"#ffffff\" stroke=\"#10b981\" stroke-width=\"2\"/><text x=\"122.0\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#10b981\">.gov.tr</text><text x=\"122.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Resmî Devlet Kurumları</text><rect x=\"238\" y=\"48\" width=\"204\" height=\"86\" rx=\"12\" fill=\"#ffffff\" stroke=\"#10b981\" stroke-width=\"2\"/><text x=\"340.0\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#10b981\">.edu.tr</text><text x=\"340.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Üniversiteler</text><rect x=\"456\" y=\"48\" width=\"204\" height=\"86\" rx=\"12\" fill=\"#ffffff\" stroke=\"#10b981\" stroke-width=\"2\"/><text x=\"558.0\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#10b981\">.org.tr</text><text x=\"558.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Resmî Vakıf/Dernekler</text></svg>",
+      "bodyHtml": "<p>İnternette araştırma yaparken <strong>.gov.tr</strong> ve <strong>.edu.tr</strong> uzantılı adresler güvenilir kaynaklardır. Ayrıca toplumu bilgilendirmek ve faydalı alışkanlıklar kazandırmak için hazırlanan kısa bilgilendirici yayınlara <strong>kamu spotu</strong> denir.</p>",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Bir okul ödevi için Türkiye tarihi hakkında en güvenilir bilgiyi hangi uzantılı siteden alırsın?",
+        "options": [
+          "Oyun indirme sitesi",
+          "Rastgele reklam sayfası",
+          "Anonim yorum forumu",
+          ".gov.tr veya .edu.tr"
+        ],
+        "answerIndex": 3
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Bölüm 10: Kitabın Bölümleri ve Tema Tekrarı",
+      "bodyHtml": "<p>Bir kitapta; <strong>İçindekiler</strong> konuları ve sayfaları, <strong>Kaynakça</strong> yazarın yararlandığı eserleri, <strong>Sözlükçe</strong> ise kitapta geçen özel kelimelerin anlamlarını gösterir. 2. Temayı başarıyla tamamladın!</p>",
+      "activity": {
+        "type": "matchPairs",
+        "title": "Eşleştir",
+        "prompt": "Kitabın bölümlerini görevleriyle eşleştir.",
+        "pairs": [
+          {
+            "id": "p1",
+            "left": "İçindekiler",
+            "right": "Konu ve sayfa numaralarını gösterir"
+          },
+          {
+            "id": "p2",
+            "left": "Kaynakça",
+            "right": "Yararlanılan kitapları listeler"
+          },
+          {
+            "id": "p3",
+            "left": "Sözlükçe",
+            "right": "Kitaptaki zor kelimeleri açıklar"
+          },
+          {
+            "id": "p4",
+            "left": "Ön Söz",
+            "right": "Yazarın kitabı tanıttığı giriş yazısıdır"
+          }
+        ]
+      }
+    }
+  ]
+}

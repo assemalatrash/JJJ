@@ -1,0 +1,229 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Matematik",
+    "subjectId": "MAT",
+    "unit": 3,
+    "lang": "tr",
+    "coverImage": "assets/img/g4_mat_u3_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-MAT-U3-QUIZ",
+    "title": "3. Ünite: Doğal Sayılarla Çarpma, Bölme ve Eşitlik — Değerlendirme Sınavı",
+    "subtitle": "3·2 Basamaklı Çarpma • Kısa Yoldan Çarpma • 4÷1 ve 3÷2 Bölme • Eşitlik Terazisi (100 Puan)",
+    "maxAttempts": 4
+  },
+  "sections": [
+    {
+      "title": "Bölüm 1: Kavram ve İşlem Becerileri",
+      "questions": [
+        {
+          "id": "u3q1",
+          "type": "numeric",
+          "points": 8,
+          "prompt": "215 · 16 işleminin sonucu kaçtır?",
+          "answer": 3440,
+          "unit": "",
+          "explanation": "215 · 6 = 1 290; 215 · 10 = 2 150; toplam 3 440."
+        },
+        {
+          "id": "u3q2",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "5 · 37 · 2 işleminin en kolay zihinden sonucu kaçtır?",
+          "options": [
+            "370",
+            "350",
+            "270",
+            "390"
+          ],
+          "answerIndex": 0,
+          "explanation": "(5 · 2) · 37 = 10 · 37 = 370."
+        },
+        {
+          "id": "u3q3",
+          "type": "numeric",
+          "points": 7,
+          "prompt": "44 · 25 işleminin kısa yoldan sonucu kaçtır?",
+          "answer": 1100,
+          "unit": "",
+          "explanation": "44 · 100 = 4 400; 4 400 ÷ 4 = 1 100."
+        },
+        {
+          "id": "u3q4",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "48 · 32 işleminin çarpanları en yakın onluğa yuvarlandığında tahminî çarpım kaç olur?",
+          "options": [
+            "1 200",
+            "1 500",
+            "1 600",
+            "1 800"
+          ],
+          "answerIndex": 1,
+          "explanation": "48 → 50, 32 → 30. 50 · 30 = 1 500."
+        },
+        {
+          "id": "u3q5",
+          "type": "numeric",
+          "points": 7,
+          "prompt": "756 ÷ 18 işleminin sonucu kaçtır?",
+          "answer": 42,
+          "unit": "",
+          "explanation": "75 ÷ 18 = 4 (kalan 3); 36 ÷ 18 = 2 → 42."
+        },
+        {
+          "id": "u3q6",
+          "type": "numeric",
+          "points": 7,
+          "prompt": "2 436 ÷ 6 işleminin sonucu kaçtır?",
+          "answer": 406,
+          "unit": "",
+          "explanation": "24 ÷ 6 = 4, 3 ÷ 6 = 0, 36 ÷ 6 = 6 → 406."
+        },
+        {
+          "id": "u3q7",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Aşağıdaki bölme işlemlerinden hangisinin bölümü 3 basamaklıdır?",
+          "options": [
+            "284 ÷ 4",
+            "512 ÷ 8",
+            "639 ÷ 3",
+            "455 ÷ 7"
+          ],
+          "answerIndex": 2,
+          "explanation": "639 ÷ 3 işleminde 6 ≥ 3 olduğu için bölüm 3 basamaklıdır (213)."
+        }
+      ]
+    },
+    {
+      "title": "Bölüm 2: Uygulama ve Problem Çözme",
+      "questions": [
+        {
+          "id": "u3q8",
+          "type": "tf",
+          "points": 6,
+          "prompt": "64 000 ÷ 100 işleminin zihinden sonucu 640'tır.",
+          "answer": true,
+          "explanation": "İki sıfır silindiğinde 640 kalır."
+        },
+        {
+          "id": "u3q9",
+          "type": "numeric",
+          "points": 7,
+          "prompt": "Bir bölme işleminde bölen 14, bölüm 16 ve kalan 5 ise bölünen sayı kaçtır?",
+          "answer": 229,
+          "unit": "",
+          "explanation": "14 · 16 = 224; 224 + 5 = 229."
+        },
+        {
+          "id": "u3q10",
+          "type": "mcq",
+          "points": 7,
+          "svgHtml": "<svg viewBox=\"0 0 560 190\" width=\"100%\" style=\"max-width:560px;background:#f8fafc;border-radius:12px;border:1px solid #e2e8f0;\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"280\" y=\"24\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#0f172a\">Soru 10: Eşitlik Terazisi</text><polygon points=\"280,68 258,165 302,165\" fill=\"#64748b\"/><rect x=\"220\" y=\"165\" width=\"120\" height=\"14\" rx=\"6\" fill=\"#334155\"/><g transform=\"rotate(0 280 68)\"><line x1=\"115\" y1=\"68\" x2=\"445\" y2=\"68\" stroke=\"#0f172a\" stroke-width=\"6\" stroke-linecap=\"round\"/><line x1=\"115\" y1=\"68\" x2=\"90\" y2=\"115\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"115\" y1=\"68\" x2=\"140\" y2=\"115\" stroke=\"#94a3b8\" stroke-width=\"2\"/><rect x=\"55\" y=\"115\" width=\"120\" height=\"34\" rx=\"10\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"115\" y=\"137\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"800\" fill=\"#1e3a8a\">18 · 4</text><line x1=\"445\" y1=\"68\" x2=\"420\" y2=\"115\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"445\" y1=\"68\" x2=\"470\" y2=\"115\" stroke=\"#94a3b8\" stroke-width=\"2\"/><rect x=\"385\" y=\"115\" width=\"120\" height=\"34\" rx=\"10\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"445\" y=\"137\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"800\" fill=\"#92400e\">50 + ?</text></g><circle cx=\"280\" cy=\"68\" r=\"16\" fill=\"#16a34a\"/><text x=\"280\" y=\"74\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"900\" fill=\"#ffffff\">=</text></svg>",
+          "prompt": "Yukarıdaki terazinin dengede kalması için '?' yerine hangi sayı yazılmalıdır?",
+          "options": [
+            "18",
+            "20",
+            "22",
+            "24"
+          ],
+          "answerIndex": 2,
+          "explanation": "18 · 4 = 72; 72 − 50 = 22."
+        },
+        {
+          "id": "u3q11",
+          "type": "tf",
+          "points": 6,
+          "prompt": "12 · 6 = 80 − 8 eşitliği doğrudur.",
+          "answer": true,
+          "explanation": "12 · 6 = 72 ve 80 − 8 = 72."
+        },
+        {
+          "id": "u3q12",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "26 · 50 işleminin sonucu aşağıdakilerden hangisidir?",
+          "options": [
+            "1 100",
+            "1 200",
+            "1 250",
+            "1 300"
+          ],
+          "answerIndex": 3,
+          "explanation": "26 · 100 = 2 600; 2 600 ÷ 2 = 1 300."
+        },
+        {
+          "id": "u3q13",
+          "type": "numeric",
+          "points": 7,
+          "prompt": "Bir çiftlikte 480 yumurta 12'lik kolilere yerleştiriliyor. Kaç koli gerekir?",
+          "answer": 40,
+          "unit": "koli",
+          "explanation": "480 ÷ 12 = 40 koli."
+        },
+        {
+          "id": "u3q14",
+          "type": "problem3line",
+          "points": 10,
+          "image": "assets/img/g4_mat_u3_cover.webp",
+          "imageCaption": "Meyve bahçesinde kutulama",
+          "prompt": "Bir bahçede 16 kasa elma toplandı. Her kasada 25 kg elma olduğuna göre toplam elmalar 8 araca eşit yüklenirse her araca kaç kg elma düşer?",
+          "line1": [
+            {
+              "t": "text",
+              "v": "Araç Başı = Toplam Elma"
+            },
+            {
+              "t": "slot",
+              "id": "u3q_s1",
+              "options": [
+                "+",
+                "−",
+                "÷"
+              ],
+              "answer": "÷"
+            },
+            {
+              "t": "text",
+              "v": "Araç Sayısı"
+            }
+          ],
+          "line2": [
+            {
+              "t": "text",
+              "v": "Araç Başı ="
+            },
+            {
+              "t": "input",
+              "id": "u3q_i1",
+              "answer": 400
+            },
+            {
+              "t": "text",
+              "v": "÷"
+            },
+            {
+              "t": "input",
+              "id": "u3q_i2",
+              "answer": 8
+            }
+          ],
+          "line3": {
+            "label": "Sonuç =",
+            "answer": 50,
+            "tolerance": 0.01,
+            "unit": "(kg)",
+            "unitOptions": [
+              "(kg)",
+              "(TL)",
+              "(kasa)",
+              "(adet)"
+            ]
+          },
+          "explanation": "Toplam: 16 · 25 = 400 kg. Araç başına: 400 ÷ 8 = 50 kg."
+        }
+      ]
+    }
+  ]
+}

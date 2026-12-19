@@ -1,0 +1,2081 @@
+/**
+ * JJJ — Etkileşimli Öğrenme Platformu
+ * Ortak Çekirdek Motoru (engine-core.js)
+ * - Web Audio API Ses Efektleri (SFX)
+ * - Öğrenci Profili, Avatar, XP, Altın ve Ödül Mağazası (localStorage + Google Sheets)
+ * - Unicode Güvenli Matematik/Fizik Biçimlendirici & Türkçe Sayı Normalleştirici
+ * - Google Apps Script (Code.gs) Otomatik Senkronizasyon (CORS-Safe text/plain POST)
+ * - WhatsApp Uyumlu PNG Sertifika & HMAC-SHA256 Doğrulama Kodu
+ * © 2026 Assem Alatrassh. Tüm hakları saklıdır.
+ */
+window.AssemEngine = (function () {
+  const STORAGE_KEY = "jjj_platform_profile_v1";
+
+  // 1. Web Audio API SFX Engine (Zero external audio files needed)
+  let audioCtx = null;
+  let sfxEnabled = true;
+
+  function ensureAudio() {
+    if (!sfxEnabled) return null;
+    try {
+      if (!audioCtx) {
+        const AC = window.AudioContext || window.webkitAudioContext;
+        if (AC) audioCtx = new AC();
+      }
+      if (audioCtx && audioCtx.state === "suspended") audioCtx.resume();
+      return audioCtx;
+    } catch (e) { return null; }
+  }
+
+  function playTone(freq, dur, type = "sine", vol = 0.12, delay = 0) {
+    const ctx = ensureAudio();
+    if (!ctx) return;
+    const now = ctx.currentTime + delay;
+    const osc = ctx.createOscillator();
+    const gain = ctx.createGain();
+    osc.type = type;
+    osc.frequency.setValueAtTime(freq, now);
+    gain.gain.setValueAtTime(0.0001, now);
+    gain.gain.exponentialRampToValueAtTime(vol, now + 0.015);
+    gain.gain.exponentialRampToValueAtTime(0.0001, now + dur);
+    osc.connect(gain);
+    gain.connect(ctx.destination);
+    osc.start(now);
+    osc.stop(now + dur + 0.02);
+  }
+
+  const sfx = {
+    click: () => playTone(540, 0.06, "triangle", 0.08),
+    correct: () => {
+      playTone(523.25, 0.11, "triangle", 0.13, 0);
+      playTone(659.25, 0.12, "triangle", 0.13, 0.09);
+      playTone(783.99, 0.18, "triangle", 0.14, 0.18);
+    },
+    wrong: () => {
+      playTone(230, 0.14, "sawtooth", 0.08, 0);
+      playTone(185, 0.18, "sawtooth", 0.08, 0.12);
+    },
+    coin: () => {
+      playTone(987.77, 0.08, "sine", 0.12, 0);
+      playTone(1318.51, 0.16, "sine", 0.12, 0.07);
+    },
+    fanfare: () => {
+      [523.25, 659.25, 783.99, 1046.5].forEach((f, i) => playTone(f, 0.22, "triangle", 0.14, i * 0.11));
+    },
+    toggle: () => { sfxEnabled = !sfxEnabled; return sfxEnabled; },
+    isEnabled: () => sfxEnabled
+  };
+
+  // 2. Confetti Celebration (Lightweight Canvas Overlay)
+  function fireConfetti(count = 75) {
+    const canvas = document.createElement("canvas");
+    canvas.style.cssText = "position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:9999;";
+    document.body.appendChild(canvas);
+    const ctx = canvas.getContext("2d");
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+    const colors = ["#2563eb", "#10b981", "#f59e0b", "#ec4899", "#06b6d4", "#8b5cf6"];
+    const parts = Array.from({ length: count }, () => ({
+      x: Math.random() * canvas.width,
+      y: -20 - Math.random() * 140,
+      r: 5 + Math.random() * 6,
+      vx: (Math.random() - 0.5) * 4,
+      vy: 3 + Math.random() * 5,
+      rot: Math.random() * 360,
+      vrot: (Math.random() - 0.5) * 10,
+      c: colors[Math.floor(Math.random() * colors.length)]
+    }));
+    let frames = 0;
+    function step() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      parts.forEach(p => {
+        p.x += p.vx; p.y += p.vy; p.rot += p.vrot;
+        ctx.save();
+        ctx.translate(p.x, p.y);
+        ctx.rotate(p.rot * Math.PI / 180);
+        ctx.fillStyle = p.c;
+        ctx.fillRect(-p.r / 2, -p.r / 2, p.r, p.r * 0.65);
+        ctx.restore();
+      });
+      frames++;
+      if (frames < 120) requestAnimationFrame(step);
+      else canvas.remove();
+    }
+    requestAnimationFrame(step);
+  }
+
+
+  // 2b. Celebratory Fireworks Canvas Overlay (Multi-burst, smooth & joyful)
+  function fireFireworks(bursts = 5) {
+    const canvas = document.createElement("canvas");
+    canvas.style.cssText = "position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:9999;";
+    document.body.appendChild(canvas);
+    const ctx = canvas.getContext("2d");
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+    const palette = ["#f59e0b", "#38bdf8", "#10b981", "#ec4899", "#a855f7", "#fde047"];
+    const sparks = [];
+
+    function spawnBurst(delayMs) {
+      setTimeout(() => {
+        const cx = canvas.width * (0.18 + Math.random() * 0.64);
+        const cy = canvas.height * (0.16 + Math.random() * 0.42);
+        const color = palette[Math.floor(Math.random() * palette.length)];
+        for (let i = 0; i < 36; i++) {
+          const ang = (Math.PI * 2 * i) / 36 + (Math.random() - 0.5) * 0.15;
+          const spd = 2.2 + Math.random() * 4.5;
+          sparks.push({
+            x: cx, y: cy,
+            vx: Math.cos(ang) * spd,
+            vy: Math.sin(ang) * spd,
+            alpha: 1,
+            r: 2.5 + Math.random() * 2.5,
+            c: color
+          });
+        }
+      }, delayMs);
+    }
+
+    for (let b = 0; b < bursts; b++) spawnBurst(b * 260);
+
+    let frames = 0;
+    function tick() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      for (let i = sparks.length - 1; i >= 0; i--) {
+        const s = sparks[i];
+        s.x += s.vx;
+        s.y += s.vy;
+        s.vy += 0.06; // gravity
+        s.alpha -= 0.017;
+        if (s.alpha <= 0) { sparks.splice(i, 1); continue; }
+        ctx.globalAlpha = s.alpha;
+        ctx.fillStyle = s.c;
+        ctx.beginPath();
+        ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+        ctx.fill();
+      }
+      ctx.globalAlpha = 1;
+      frames++;
+      if (frames < 170 || sparks.length > 0) requestAnimationFrame(tick);
+      else canvas.remove();
+    }
+    requestAnimationFrame(tick);
+  }
+
+  // Mini non-distracting celebration on each correct step
+  function celebrateStep() {
+    sfx.correct();
+    fireConfetti(28);
+  }
+
+  // Big celebration on stage completion
+  function celebrateStage() {
+    sfx.fanfare();
+    fireConfetti(85);
+    fireFireworks(6);
+  }
+
+  // Helper to render External Interactive Lab(s) (PhET, JavaLab, Mathigon, oPhysics, GeoGebra)
+  function renderExternalLabHtml(labOrList) {
+    if (!labOrList) return "";
+    const list = Array.isArray(labOrList) ? labOrList : [labOrList];
+    return list.filter(lab => lab && lab.url).map(lab => {
+      const iframeHtml = lab.embeddable === true ? `
+        <div style="border-radius:14px;overflow:hidden;border:2px solid var(--border);background:#0f172a;margin-top:10px;">
+          <iframe src="${escapeHtml(lab.embedUrl || lab.url)}" title="${escapeHtml(lab.title || "Etkileşimli Laboratuvar")}"
+            style="width:100%;height:420px;border:none;display:block;" allowfullscreen loading="lazy"></iframe>
+        </div>` : "";
+      return `
+        <div class="card" style="background:linear-gradient(135deg,rgba(6,182,212,0.08),rgba(37,99,235,0.08));border:2px solid #38bdf8;margin:14px 0;padding:16px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+            <div>
+              <span class="tag">${escapeHtml(lab.provider || "Sanal Laboratuvar")}</span>
+              <strong style="margin-left:8px;font-size:1.05rem;">🔬 ${escapeHtml(lab.title || "Etkileşimli Simülasyon")}</strong>
+            </div>
+            <a href="${escapeHtml(lab.url)}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">↗️ ${lab.embeddable === true ? "Tam Ekran Aç" : "Sanal Laboratuvarı Aç"}</a>
+          </div>
+          ${lab.prompt ? `<p style="margin:8px 0 4px;font-size:0.93rem;color:var(--text-muted);">${formatMathHtml(lab.prompt)}</p>` : ""}
+          ${iframeHtml}
+        </div>
+      `;
+    }).join("");
+  }
+
+
+  // 2c. Built-in TTS & Listening Engine (Web Speech API + optional audioSrc)
+  const tts = (function () {
+    let activeAudio = null;
+    let cachedVoices = [];
+
+    function refreshVoices() {
+      try {
+        if (window.speechSynthesis) {
+          cachedVoices = window.speechSynthesis.getVoices() || [];
+        }
+      } catch (e) {}
+    }
+    if (typeof window !== "undefined" && window.speechSynthesis) {
+      refreshVoices();
+      if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = refreshVoices;
+      }
+    }
+
+    function pickVoice(lang) {
+      if (!cachedVoices.length) refreshVoices();
+      if (!cachedVoices.length) return null;
+      const target = String(lang || "en-US").toLowerCase();
+      const base = target.split("-")[0];
+      const exact = cachedVoices.filter(v => String(v.lang || "").toLowerCase() === target);
+      const family = cachedVoices.filter(v => String(v.lang || "").toLowerCase().startsWith(base));
+      const pool = exact.length ? exact : family;
+      if (!pool.length) return null;
+      const preferred = pool.find(v => /google|natural|samantha|aria|jenny|zira/i.test(v.name || ""));
+      return preferred || pool[0];
+    }
+
+    function stop() {
+      try {
+        if (window.speechSynthesis) window.speechSynthesis.cancel();
+      } catch (e) {}
+      if (activeAudio) {
+        try { activeAudio.pause(); activeAudio.currentTime = 0; } catch (e) {}
+        activeAudio = null;
+      }
+    }
+
+    function speak(text, lang = "en-US", rate = 0.92, audioSrc = "") {
+      stop();
+      if (audioSrc) {
+        try {
+          activeAudio = new Audio(audioSrc);
+          activeAudio.playbackRate = Number(rate) || 0.92;
+          activeAudio.play().catch(() => {
+            if (text) speakSpeechOnly(text, lang, rate);
+          });
+          return;
+        } catch (e) {}
+      }
+      if (text) speakSpeechOnly(text, lang, rate);
+    }
+
+    function speakSpeechOnly(text, lang, rate) {
+      try {
+        if (!window.speechSynthesis) return;
+        const utt = new SpeechSynthesisUtterance(String(text));
+        utt.lang = lang || "en-US";
+        utt.rate = Number(rate) || 0.92;
+        const v = pickVoice(utt.lang);
+        if (v) utt.voice = v;
+        window.speechSynthesis.speak(utt);
+      } catch (e) {}
+    }
+
+    function normalizeCfg(ttsCfg) {
+      if (!ttsCfg) return null;
+      if (typeof ttsCfg === "string") {
+        return { text: ttsCfg, lang: "en-US", label: "Dinle / Listen", audioSrc: "" };
+      }
+      return {
+        text: ttsCfg.text || "",
+        lang: ttsCfg.lang || "en-US",
+        label: ttsCfg.label || "Dinle / Listen",
+        audioSrc: ttsCfg.audioSrc || ""
+      };
+    }
+
+    function renderAudioBar(ttsCfg) {
+      const cfg = normalizeCfg(ttsCfg);
+      if (!cfg || (!cfg.text && !cfg.audioSrc)) return "";
+      const payload = escapeHtml(JSON.stringify(cfg));
+      return `
+        <div class="audio-bar" data-tts-cfg="${payload}">
+          <span class="audio-bar-label">🎧 ${escapeHtml(cfg.label)}</span>
+          <div class="audio-bar-btns">
+            <button type="button" class="btn btn-primary btn-sm" data-tts-rate="0.92">🔊 Listen / Dinle</button>
+            <button type="button" class="btn btn-outline btn-sm" data-tts-rate="0.65">🐢 Slow / Yavaş</button>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderInlineSpeakBtn(ttsCfg, title = "Dinle / Listen") {
+      const cfg = normalizeCfg(ttsCfg);
+      if (!cfg || (!cfg.text && !cfg.audioSrc)) return "";
+      const payload = escapeHtml(JSON.stringify(cfg));
+      return `<button type="button" class="btn-speak-mini" data-tts-inline="${payload}" title="${escapeHtml(title)}" aria-label="${escapeHtml(title)}">🔊</button>`;
+    }
+
+    function bindAudioBars(rootEl) {
+      const root = rootEl || document;
+      root.querySelectorAll(".audio-bar[data-tts-cfg]").forEach(bar => {
+        if (bar.dataset.ttsBound === "1") return;
+        bar.dataset.ttsBound = "1";
+        let cfg = null;
+        try { cfg = JSON.parse(bar.dataset.ttsCfg); } catch (e) {}
+        if (!cfg) return;
+        bar.querySelectorAll("button[data-tts-rate]").forEach(btn => {
+          btn.onclick = (ev) => {
+            ev.stopPropagation();
+            speak(cfg.text, cfg.lang, Number(btn.dataset.ttsRate || 0.92), cfg.audioSrc);
+          };
+        });
+      });
+      root.querySelectorAll("button[data-tts-inline]").forEach(btn => {
+        if (btn.dataset.ttsBound === "1") return;
+        btn.dataset.ttsBound = "1";
+        let cfg = null;
+        try { cfg = JSON.parse(btn.dataset.ttsInline); } catch (e) {}
+        if (!cfg) return;
+        btn.onclick = (ev) => {
+          ev.stopPropagation();
+          ev.preventDefault();
+          speak(cfg.text, cfg.lang, 0.92, cfg.audioSrc);
+        };
+      });
+    }
+
+    return { speak, stop, renderAudioBar, renderInlineSpeakBtn, bindAudioBars, normalizeCfg };
+  })();
+
+  // Helper: trigger micro-animation cleanly
+  function pulseEl(el, cls) {
+    if (!el) return;
+    el.classList.remove("anim-pop", "anim-shake");
+    void el.offsetWidth;
+    el.classList.add(cls);
+  }
+
+  // Helper: shuffle copy of array
+  function shuffleArray(arr) {
+    const a = arr.slice();
+    for (let i = a.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [a[i], a[j]] = [a[j], a[i]];
+    }
+    return a;
+  }
+
+  // Shared Renderer for the 4 New Language/Interactive Activity Types:
+  // listeningMcq, matchPairs, wordOrder, fillBlank
+  function mountExtraActivity(el, act, opts = {}) {
+    if (!el || !act) return false;
+    const rewardLabel = opts.rewardLabel || "+25 XP • +15 🪙";
+    const onCorrect = opts.onCorrect || (() => celebrateStep());
+    const onWrong = opts.onWrong || (() => sfx.wrong());
+    const okPrefix = opts.okPrefix || "✅ Harika!";
+    const afterRender = opts.afterRender || null;
+
+    if (act.type === "listeningMcq") {
+      const ttsCfg = tts.normalizeCfg(act.tts);
+      el.innerHTML = `
+        <div class="activity-box">
+          <div class="activity-header">
+            <div class="activity-title">🎧 ${escapeHtml(act.title || "Dinleme ve Anlama")}</div>
+            <span class="tag green">${escapeHtml(rewardLabel)}</span>
+          </div>
+          ${tts.renderAudioBar(act.tts)}
+          <p style="margin:0 0 10px;font-weight:700;">${formatMathHtml(act.prompt || "")}</p>
+          <div id="optsWrap"></div>
+          <div class="feedback-banner" id="fbBox"></div>
+        </div>
+      `;
+      const box = el.querySelector(".activity-box");
+      const wrap = el.querySelector("#optsWrap");
+      const fb = el.querySelector("#fbBox");
+      (act.options || []).forEach((opt, i) => {
+        const row = document.createElement("div");
+        row.className = "option-row";
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "option-btn";
+        btn.innerHTML = `<span class="tag">${String.fromCharCode(65 + i)}</span> <span>${formatMathHtml(opt)}</span>`;
+        btn.onclick = () => {
+          wrap.querySelectorAll(".option-btn").forEach(b => b.classList.remove("selected", "wrong", "correct"));
+          if (i === act.answerIndex) {
+            btn.classList.add("correct");
+            pulseEl(btn, "anim-pop");
+            const transcriptHtml = (act.showTranscriptOnSuccess && ttsCfg && ttsCfg.text)
+              ? `<div style="margin-top:6px;padding:6px 10px;border-radius:8px;background:rgba(255,255,255,0.65);color:#0f172a;">📝 <strong>Metin / Transcript:</strong> "${escapeHtml(ttsCfg.text)}"</div>`
+              : "";
+            fb.className = "feedback-banner show ok";
+            fb.innerHTML = `${okPrefix} ${formatMathHtml(act.explanation || "")}${transcriptHtml}`;
+            onCorrect();
+          } else {
+            btn.classList.add("wrong");
+            pulseEl(btn, "anim-shake");
+            fb.className = "feedback-banner show err";
+            fb.innerHTML = `💡 Tekrar dinleyip dene! ${formatMathHtml(act.hint || "")}`;
+            onWrong();
+          }
+        };
+        row.appendChild(btn);
+        if (act.speakOptions) {
+          const spWrap = document.createElement("span");
+          spWrap.innerHTML = tts.renderInlineSpeakBtn({ text: opt, lang: (ttsCfg && ttsCfg.lang) || "en-US" });
+          if (spWrap.firstElementChild) row.appendChild(spWrap.firstElementChild);
+        }
+        wrap.appendChild(row);
+      });
+      tts.bindAudioBars(el);
+      if (afterRender) afterRender(box, act);
+      return true;
+    }
+
+    if (act.type === "matchPairs") {
+      const pairs = act.pairs || [];
+      const rightShuffled = shuffleArray(pairs);
+      el.innerHTML = `
+        <div class="activity-box">
+          <div class="activity-header">
+            <div class="activity-title">🔗 ${escapeHtml(act.title || "Eşleştirme Oyunu")}</div>
+            <span class="tag green">${escapeHtml(rewardLabel)}</span>
+          </div>
+          ${act.tts ? tts.renderAudioBar(act.tts) : ""}
+          <p style="margin:0 0 8px;font-weight:700;">${formatMathHtml(act.prompt || "Soldaki kartı seç, sonra sağdaki eşine tıkla:")}</p>
+          <div class="match-grid">
+            <div class="match-col" id="matchLeft"></div>
+            <div class="match-col" id="matchRight"></div>
+          </div>
+          <div class="feedback-banner" id="fbBox"></div>
+        </div>
+      `;
+      const box = el.querySelector(".activity-box");
+      const leftCol = el.querySelector("#matchLeft");
+      const rightCol = el.querySelector("#matchRight");
+      const fb = el.querySelector("#fbBox");
+      let selectedLeft = null;
+      let matchedCount = 0;
+
+      pairs.forEach(p => {
+        const card = document.createElement("button");
+        card.type = "button";
+        card.className = "match-card";
+        card.dataset.pid = p.id;
+        card.innerHTML = `<span>${formatMathHtml(p.left)}</span>${p.tts ? tts.renderInlineSpeakBtn(p.tts) : ""}`;
+        card.onclick = () => {
+          if (card.disabled) return;
+          leftCol.querySelectorAll(".match-card").forEach(c => c.classList.remove("selected"));
+          card.classList.add("selected");
+          selectedLeft = card;
+          sfx.click();
+        };
+        leftCol.appendChild(card);
+      });
+
+      rightShuffled.forEach(p => {
+        const card = document.createElement("button");
+        card.type = "button";
+        card.className = "match-card";
+        card.dataset.pid = p.id;
+        card.innerHTML = `<span>${formatMathHtml(p.right)}</span>`;
+        card.onclick = () => {
+          if (card.disabled || !selectedLeft) return;
+          if (selectedLeft.dataset.pid === card.dataset.pid) {
+            selectedLeft.classList.remove("selected");
+            selectedLeft.classList.add("matched");
+            selectedLeft.disabled = true;
+            card.classList.add("matched");
+            card.disabled = true;
+            pulseEl(selectedLeft, "anim-pop");
+            pulseEl(card, "anim-pop");
+            selectedLeft = null;
+            matchedCount++;
+            sfx.correct();
+            if (matchedCount === pairs.length) {
+              fb.className = "feedback-banner show ok";
+              fb.innerHTML = `${okPrefix} ${formatMathHtml(act.explanation || "Tüm eşleştirmeleri doğru yaptın!")}`;
+              onCorrect();
+            }
+          } else {
+            pulseEl(card, "anim-shake");
+            pulseEl(selectedLeft, "anim-shake");
+            fb.className = "feedback-banner show err";
+            fb.textContent = "💡 Bu iki kart eşleşmiyor, tekrar dene!";
+            onWrong();
+          }
+        };
+        rightCol.appendChild(card);
+      });
+
+      tts.bindAudioBars(el);
+      if (afterRender) afterRender(box, act);
+      return true;
+    }
+
+    if (act.type === "wordOrder") {
+      const origWords = act.words || [];
+      let poolItems = shuffleArray(origWords.map((w, i) => ({ id: "w_" + i, text: w })));
+      // Ensure shuffled order differs when possible
+      if (origWords.length > 1 && poolItems.map(x => x.text).join(" ") === origWords.join(" ")) {
+        poolItems.reverse();
+      }
+      let trayIds = [];
+
+      el.innerHTML = `
+        <div class="activity-box">
+          <div class="activity-header">
+            <div class="activity-title">🧩 ${escapeHtml(act.title || "Cümle Kurma / Kelime Sıralama")}</div>
+            <span class="tag green">${escapeHtml(rewardLabel)}</span>
+          </div>
+          ${act.tts ? tts.renderAudioBar(act.tts) : ""}
+          <p style="margin:0 0 8px;font-weight:700;">${formatMathHtml(act.prompt || "Kelimelere sırayla tıklayarak doğru cümleyi oluştur:")}</p>
+          <div class="word-tray" id="wordTray"><span style="color:var(--text-muted);font-size:0.9rem;">Cümlen burada oluşacak...</span></div>
+          <div class="word-pool" id="wordPool"></div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button type="button" class="btn btn-primary btn-sm" id="btnCheckOrder">Kontrol Et</button>
+            <button type="button" class="btn btn-outline btn-sm" id="btnClearOrder">Temizle</button>
+          </div>
+          <div class="feedback-banner" id="fbBox"></div>
+        </div>
+      `;
+      const box = el.querySelector(".activity-box");
+      const tray = el.querySelector("#wordTray");
+      const pool = el.querySelector("#wordPool");
+      const fb = el.querySelector("#fbBox");
+
+      function renderOrderUI() {
+        if (!trayIds.length) {
+          tray.innerHTML = `<span style="color:var(--text-muted);font-size:0.9rem;">Cümlen burada oluşacak...</span>`;
+        } else {
+          tray.innerHTML = "";
+          trayIds.forEach(wid => {
+            const item = poolItems.find(x => x.id === wid);
+            if (!item) return;
+            const b = document.createElement("button");
+            b.type = "button";
+            b.className = "word-chip in-tray";
+            b.textContent = item.text;
+            b.onclick = () => {
+              trayIds = trayIds.filter(id => id !== wid);
+              sfx.click();
+              renderOrderUI();
+            };
+            tray.appendChild(b);
+          });
+        }
+        pool.innerHTML = "";
+        poolItems.forEach(item => {
+          const used = trayIds.includes(item.id);
+          const b = document.createElement("button");
+          b.type = "button";
+          b.className = "word-chip";
+          b.textContent = item.text;
+          b.disabled = used;
+          b.onclick = () => {
+            trayIds.push(item.id);
+            sfx.click();
+            renderOrderUI();
+          };
+          pool.appendChild(b);
+        });
+      }
+
+      const normSentence = s => String(s || "").trim().replace(/\s+/g, " ").toLocaleLowerCase("tr-TR");
+      el.querySelector("#btnClearOrder").onclick = () => {
+        trayIds = [];
+        fb.className = "feedback-banner";
+        sfx.click();
+        renderOrderUI();
+      };
+      el.querySelector("#btnCheckOrder").onclick = () => {
+        const built = normSentence(trayIds.map(id => (poolItems.find(x => x.id === id) || {}).text).join(" "));
+        const targetRaw = String(act.answer || origWords.join(" ")).trim();
+        const target = normSentence(targetRaw);
+        if (built && target && built === target) {
+          pulseEl(tray, "anim-pop");
+          fb.className = "feedback-banner show ok";
+          fb.innerHTML = `${okPrefix} <strong>${formatMathHtml(escapeHtml(targetRaw))}</strong><br>${formatMathHtml(act.explanation || "")}`;
+          onCorrect();
+          const sp = act.tts ? tts.normalizeCfg(act.tts) : null;
+          if (sp && (sp.text || sp.audioSrc)) {
+            setTimeout(() => tts.speak(sp.text, sp.lang, 0.92, sp.audioSrc), 280);
+          }
+        } else {
+          pulseEl(tray, "anim-shake");
+          fb.className = "feedback-banner show err";
+          fb.innerHTML = `💡 Sıralamayı tekrar kontrol et! ${formatMathHtml(act.hint || "")}`;
+          onWrong();
+        }
+      };
+
+      renderOrderUI();
+      tts.bindAudioBars(el);
+      if (afterRender) afterRender(box, act);
+      return true;
+    }
+
+    if (act.type === "fillBlank") {
+      const promptHtml = formatMathHtml(act.prompt || "").replace(/___+/g, '<span class="blank-highlight" data-blank-preview="1">___</span>');
+      el.innerHTML = `
+        <div class="activity-box">
+          <div class="activity-header">
+            <div class="activity-title">✏️ ${escapeHtml(act.title || "Boşluk Doldurma")}</div>
+            <span class="tag green">${escapeHtml(rewardLabel)}</span>
+          </div>
+          ${act.tts ? tts.renderAudioBar(act.tts) : ""}
+          <p style="margin:0 0 10px;font-weight:700;font-size:1.05rem;">${promptHtml}</p>
+          ${(act.wordBank && act.wordBank.length) ? `<div class="word-pool" id="bankWrap"></div>` : ""}
+          <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
+            <input type="text" class="text-input" id="blankInp" placeholder="Kelimeyi yaz veya yukarıdan seç..." style="min-width:210px;" />
+            <button type="button" class="btn btn-primary" id="btnCheckBlank">Kontrol Et</button>
+          </div>
+          <div class="feedback-banner" id="fbBox"></div>
+        </div>
+      `;
+      const box = el.querySelector(".activity-box");
+      const inp = el.querySelector("#blankInp");
+      const previews = el.querySelectorAll("[data-blank-preview]");
+      const fb = el.querySelector("#fbBox");
+
+      function syncPreview() {
+        const txt = inp.value.trim() || "___";
+        previews.forEach(pr => { pr.textContent = txt; });
+      }
+      inp.oninput = syncPreview;
+
+      const bankWrap = el.querySelector("#bankWrap");
+      if (bankWrap && act.wordBank) {
+        act.wordBank.forEach(word => {
+          const b = document.createElement("button");
+          b.type = "button";
+          b.className = "word-chip";
+          b.innerHTML = formatMathHtml(escapeHtml(word));
+          b.onclick = () => {
+            inp.value = word;
+            syncPreview();
+            sfx.click();
+          };
+          bankWrap.appendChild(b);
+        });
+      }
+
+      el.querySelector("#btnCheckBlank").onclick = () => {
+        if (checkFillBlankAnswer(inp.value, act)) {
+          pulseEl(inp, "anim-pop");
+          fb.className = "feedback-banner show ok";
+          fb.innerHTML = `${okPrefix} ${formatMathHtml(act.explanation || "")}`;
+          onCorrect();
+          if (act.tts) {
+            const sp = tts.normalizeCfg(act.tts);
+            if (sp && (sp.text || sp.audioSrc)) {
+              setTimeout(() => tts.speak(sp.text, sp.lang, 0.92, sp.audioSrc), 280);
+            }
+          }
+        } else {
+          pulseEl(inp, "anim-shake");
+          fb.className = "feedback-banner show err";
+          fb.innerHTML = `💡 Tekrar dene! ${formatMathHtml(act.hint || "")}`;
+          onWrong();
+        }
+      };
+
+      tts.bindAudioBars(el);
+      if (afterRender) afterRender(box, act);
+      return true;
+    }
+
+    // ------------------------------------------------------------------------
+    // 5. Interactive Two-Stage Crossword (mode: "discovery" | "definition")
+    // ------------------------------------------------------------------------
+    if (act.type === "crossword") {
+      const mode = act.mode === "discovery" ? "discovery" : "definition";
+      const rawEntries = Array.isArray(act.entries) ? act.entries : [];
+      if (!rawEntries.length) return false;
+
+      const toUpperTr = s => String(s || "").trim().toLocaleUpperCase("tr-TR").replace(/\s+/g, "");
+      const entries = rawEntries.map((e, idx) => ({
+        num: e.num || (idx + 1),
+        word: toUpperTr(e.word),
+        rawWord: String(e.word || ""),
+        dir: e.dir === "down" ? "down" : (e.dir === "across" ? "across" : null),
+        row: typeof e.row === "number" ? e.row : null,
+        col: typeof e.col === "number" ? e.col : null,
+        icon: e.icon || "🔎",
+        clue: e.clue || "",
+        tts: e.tts || null
+      })).filter(e => e.word.length >= 2);
+
+      // Deterministic auto-placer if row/col not provided
+      const needsLayout = entries.some(e => e.row === null || e.col === null || !e.dir);
+      if (needsLayout) {
+        const occupied = {};
+        const keyOf = (r, c) => `${r},${c}`;
+        const canPlace = (word, r, c, dir) => {
+          for (let i = 0; i < word.length; i++) {
+            const rr = dir === "across" ? r : r + i;
+            const cc = dir === "across" ? c + i : c;
+            const ch = occupied[keyOf(rr, cc)];
+            if (ch && ch !== word[i]) return false;
+            if (!ch) {
+              // Avoid parallel touching letters
+              const adj1 = dir === "across" ? occupied[keyOf(rr - 1, cc)] : occupied[keyOf(rr, cc - 1)];
+              const adj2 = dir === "across" ? occupied[keyOf(rr + 1, cc)] : occupied[keyOf(rr, cc + 1)];
+              if (adj1 || adj2) return false;
+            }
+          }
+          const beforeR = dir === "across" ? r : r - 1;
+          const beforeC = dir === "across" ? c - 1 : c;
+          const afterR = dir === "across" ? r : r + word.length;
+          const afterC = dir === "across" ? c + word.length : c;
+          if (occupied[keyOf(beforeR, beforeC)] || occupied[keyOf(afterR, afterC)]) return false;
+          return true;
+        };
+        const placeWord = (e, r, c, dir) => {
+          e.row = r; e.col = c; e.dir = dir;
+          for (let i = 0; i < e.word.length; i++) {
+            const rr = dir === "across" ? r : r + i;
+            const cc = dir === "across" ? c + i : c;
+            occupied[keyOf(rr, cc)] = e.word[i];
+          }
+        };
+        // Place first word horizontally at (0,0)
+        placeWord(entries[0], 0, 0, "across");
+        for (let idx = 1; idx < entries.length; idx++) {
+          const e = entries[idx];
+          let placed = false;
+          outer:
+          for (let prevIdx = 0; prevIdx < idx; prevIdx++) {
+            const p = entries[prevIdx];
+            const tryDir = p.dir === "across" ? "down" : "across";
+            for (let pi = 0; pi < p.word.length; pi++) {
+              for (let ei = 0; ei < e.word.length; ei++) {
+                if (p.word[pi] === e.word[ei]) {
+                  const pr = p.dir === "across" ? p.row : p.row + pi;
+                  const pc = p.dir === "across" ? p.col + pi : p.col;
+                  const sr = tryDir === "across" ? pr : pr - ei;
+                  const sc = tryDir === "across" ? pc - ei : pc;
+                  if (canPlace(e.word, sr, sc, tryDir)) {
+                    placeWord(e, sr, sc, tryDir);
+                    placed = true;
+                    break outer;
+                  }
+                }
+              }
+            }
+          }
+          if (!placed) {
+            const maxR = Math.max(...entries.slice(0, idx).map(x => x.dir === "down" ? x.row + x.word.length : x.row + 1));
+            placeWord(e, maxR + 1, 0, "across");
+          }
+        }
+      }
+
+      // Normalize coordinates to 0-based
+      let minR = Infinity, minC = Infinity, maxR = -Infinity, maxC = -Infinity;
+      entries.forEach(e => {
+        for (let i = 0; i < e.word.length; i++) {
+          const rr = e.dir === "across" ? e.row : e.row + i;
+          const cc = e.dir === "across" ? e.col + i : e.col;
+          minR = Math.min(minR, rr); minC = Math.min(minC, cc);
+          maxR = Math.max(maxR, rr); maxC = Math.max(maxC, cc);
+        }
+      });
+      entries.forEach(e => { e.row -= minR; e.col -= minC; });
+      const rowsCount = maxR - minR + 1;
+      const colsCount = maxC - minC + 1;
+
+      const cellMap = {};
+      entries.forEach((e, eIdx) => {
+        for (let i = 0; i < e.word.length; i++) {
+          const r = e.dir === "across" ? e.row : e.row + i;
+          const c = e.dir === "across" ? e.col + i : e.col;
+          const k = `${r},${c}`;
+          if (!cellMap[k]) cellMap[k] = { r, c, ch: e.word[i], nums: [], owners: [] };
+          if (i === 0 && !cellMap[k].nums.includes(e.num)) cellMap[k].nums.push(e.num);
+          cellMap[k].owners.push({ eIdx, pos: i, dir: e.dir });
+        }
+      });
+
+      const modeBadge = mode === "discovery"
+        ? `<span class="tag amber">✨ 1. Aşama: Keşif Bulmacası (Kelime Kutusu Açık)</span>`
+        : `<span class="tag purple">🧠 2. Aşama: Kavram Avcısı (Tanımdan Bul!)</span>`;
+
+      const wordBankHtml = mode === "discovery" ? `
+        <div class="cw-wordbank">
+          <div style="width:100%;font-size:0.84rem;font-weight:800;color:var(--primary);">📚 Yeni Kavramlar Kutusu (Seç ve bulmacaya yerleştir):</div>
+          ${shuffleArray(entries).map(e => `<button type="button" class="word-chip" data-cw-bank="${escapeHtml(e.word)}">${e.icon} ${escapeHtml(e.rawWord)}</button>`).join("")}
+        </div>` : "";
+
+      let gridCellsHtml = "";
+      for (let r = 0; r < rowsCount; r++) {
+        for (let c = 0; c < colsCount; c++) {
+          const info = cellMap[`${r},${c}`];
+          if (!info) {
+            gridCellsHtml += `<div class="cw-cell"></div>`;
+          } else {
+            const numTag = info.nums.length ? `<span class="cw-cell-num">${info.nums.join("/")}</span>` : "";
+            const isFirstDiscovery = mode === "discovery" && info.owners.some(o => o.pos === 0);
+            const preVal = isFirstDiscovery ? info.ch : "";
+            gridCellsHtml += `
+              <div class="cw-cell active-cell" data-r="${r}" data-c="${c}">
+                ${numTag}
+                <input type="text" maxlength="1" class="cw-input" data-r="${r}" data-c="${c}" value="${escapeHtml(preVal)}" aria-label="Satır ${r + 1} Sütun ${c + 1}" />
+              </div>`;
+          }
+        }
+      }
+
+      const cluesHtml = entries.map((e, eIdx) => {
+        const dirIcon = e.dir === "across" ? "➡️ Yatay" : "⬇️ Dikey";
+        return `
+          <button type="button" class="cw-clue-item" data-cw-clue="${eIdx}">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;margin-bottom:2px;">
+              <strong>${e.num}. ${dirIcon} (${e.word.length} harf)</strong>
+              <span>${e.icon}</span>
+            </div>
+            <div style="font-size:0.86rem;color:var(--text-muted);">${formatMathHtml(e.clue)}</div>
+          </button>`;
+      }).join("");
+
+      el.innerHTML = `
+        <div class="activity-box">
+          <div class="activity-header">
+            <div class="activity-title">🧩 ${escapeHtml(act.title || "Etkileşimli Kavram Bulmacası")}</div>
+            <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">${modeBadge}<span class="tag green">${escapeHtml(rewardLabel)}</span></div>
+          </div>
+          <p style="margin:0 0 10px;font-weight:700;">${formatMathHtml(act.prompt || (mode === "discovery" ? "Yeni kavramları keşfet ve bulmacaya yerleştir!" : "Tanımları oku ve doğru bilimsel kavramı bulmacaya yaz!"))}</p>
+          ${wordBankHtml}
+          <div class="cw-layout">
+            <div class="cw-grid-wrap">
+              <div class="cw-grid" style="grid-template-columns:repeat(${colsCount}, 38px);">${gridCellsHtml}</div>
+            </div>
+            <div class="cw-clues-box">${cluesHtml}</div>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;">
+            <button type="button" class="btn btn-primary btn-sm" id="btnCheckCw">✅ Bulmacayı Kontrol Et</button>
+            <button type="button" class="btn btn-outline btn-sm" id="btnHintCw">💡 1 Harf İpucu Aç</button>
+          </div>
+          <div class="feedback-banner" id="fbBox"></div>
+        </div>
+      `;
+
+      const box = el.querySelector(".activity-box");
+      const fb = el.querySelector("#fbBox");
+      let activeEntryIdx = 0;
+
+      function focusEntry(eIdx, focusFirstEmpty = true) {
+        activeEntryIdx = eIdx;
+        const e = entries[eIdx];
+        el.querySelectorAll(".cw-cell.active-cell").forEach(c => c.classList.remove("focused-word"));
+        el.querySelectorAll(".cw-clue-item").forEach(b => b.classList.toggle("selected", Number(b.dataset.cwClue) === eIdx));
+        let targetInp = null;
+        for (let i = 0; i < e.word.length; i++) {
+          const r = e.dir === "across" ? e.row : e.row + i;
+          const c = e.dir === "across" ? e.col + i : e.col;
+          const cell = el.querySelector(`.cw-cell[data-r="${r}"][data-c="${c}"]`);
+          const inp = el.querySelector(`.cw-input[data-r="${r}"][data-c="${c}"]`);
+          if (cell) cell.classList.add("focused-word");
+          if (inp && !targetInp && (!focusFirstEmpty || !inp.value.trim())) targetInp = inp;
+        }
+        if (!targetInp) {
+          targetInp = el.querySelector(`.cw-input[data-r="${e.row}"][data-c="${e.col}"]`);
+        }
+        if (targetInp) targetInp.focus();
+      }
+
+      el.querySelectorAll(".cw-clue-item").forEach(btn => {
+        btn.onclick = () => { sfx.click(); focusEntry(Number(btn.dataset.cwClue), true); };
+      });
+
+      // Discovery word-bank quick fill helper (fills the selected clue if length matches, or highlights matching length!)
+      el.querySelectorAll("[data-cw-bank]").forEach(btn => {
+        btn.onclick = () => {
+          const w = btn.dataset.cwBank;
+          const e = entries[activeEntryIdx];
+          if (e && e.word.length === w.length) {
+            for (let i = 0; i < w.length; i++) {
+              const r = e.dir === "across" ? e.row : e.row + i;
+              const c = e.dir === "across" ? e.col + i : e.col;
+              const inp = el.querySelector(`.cw-input[data-r="${r}"][data-c="${c}"]`);
+              if (inp) inp.value = w[i];
+            }
+            sfx.click();
+          } else {
+            fb.className = "feedback-banner show err";
+            fb.textContent = `💡 "${btn.textContent.trim()}" kelimesi ${w.length} harfli; önce ${w.length} harfli bir ipucu satırı seç!`;
+            sfx.click();
+          }
+        };
+      });
+
+      el.querySelectorAll(".cw-input").forEach(inp => {
+        inp.onfocus = () => {
+          const r = Number(inp.dataset.r), c = Number(inp.dataset.c);
+          const info = cellMap[`${r},${c}`];
+          if (info && info.owners.length && !info.owners.some(o => o.eIdx === activeEntryIdx)) {
+            focusEntry(info.owners[0].eIdx, false);
+          }
+        };
+        inp.oninput = () => {
+          const val = toUpperTr(inp.value).slice(-1);
+          inp.value = val;
+          const e = entries[activeEntryIdx];
+          if (val && e) {
+            const r = Number(inp.dataset.r), c = Number(inp.dataset.c);
+            const nr = e.dir === "across" ? r : r + 1;
+            const nc = e.dir === "across" ? c + 1 : c;
+            const nextInp = el.querySelector(`.cw-input[data-r="${nr}"][data-c="${nc}"]`);
+            if (nextInp) nextInp.focus();
+          }
+        };
+        inp.onkeydown = (ev) => {
+          if (ev.key === "Backspace" && !inp.value) {
+            const e = entries[activeEntryIdx];
+            if (e) {
+              const r = Number(inp.dataset.r), c = Number(inp.dataset.c);
+              const pr = e.dir === "across" ? r : r - 1;
+              const pc = e.dir === "across" ? c - 1 : c;
+              const prevInp = el.querySelector(`.cw-input[data-r="${pr}"][data-c="${pc}"]`);
+              if (prevInp) { prevInp.focus(); prevInp.value = ""; }
+            }
+          }
+        };
+      });
+
+      el.querySelector("#btnHintCw").onclick = () => {
+        const e = entries[activeEntryIdx];
+        if (!e) return;
+        for (let i = 0; i < e.word.length; i++) {
+          const r = e.dir === "across" ? e.row : e.row + i;
+          const c = e.dir === "across" ? e.col + i : e.col;
+          const inp = el.querySelector(`.cw-input[data-r="${r}"][data-c="${c}"]`);
+          if (inp && toUpperTr(inp.value) !== e.word[i]) {
+            inp.value = e.word[i];
+            const cell = el.querySelector(`.cw-cell[data-r="${r}"][data-c="${c}"]`);
+            if (cell) pulseEl(cell, "anim-pop");
+            sfx.click();
+            return;
+          }
+        }
+      };
+
+      el.querySelector("#btnCheckCw").onclick = () => {
+        let totalCells = 0, correctCells = 0;
+        Object.keys(cellMap).forEach(k => {
+          const info = cellMap[k];
+          totalCells++;
+          const cell = el.querySelector(`.cw-cell[data-r="${info.r}"][data-c="${info.c}"]`);
+          const inp = el.querySelector(`.cw-input[data-r="${info.r}"][data-c="${info.c}"]`);
+          cell.classList.remove("ok-cell", "err-cell");
+          if (inp && toUpperTr(inp.value) === info.ch) {
+            correctCells++;
+            cell.classList.add("ok-cell");
+          } else {
+            cell.classList.add("err-cell");
+          }
+        });
+        entries.forEach((e, eIdx) => {
+          let wordOk = true;
+          for (let i = 0; i < e.word.length; i++) {
+            const r = e.dir === "across" ? e.row : e.row + i;
+            const c = e.dir === "across" ? e.col + i : e.col;
+            const inp = el.querySelector(`.cw-input[data-r="${r}"][data-c="${c}"]`);
+            if (!inp || toUpperTr(inp.value) !== e.word[i]) wordOk = false;
+          }
+          const clueBtn = el.querySelector(`.cw-clue-item[data-cw-clue="${eIdx}"]`);
+          if (clueBtn) clueBtn.classList.toggle("solved", wordOk);
+        });
+
+        if (correctCells === totalCells) {
+          fb.className = "feedback-banner show ok";
+          fb.innerHTML = `${okPrefix} ${formatMathHtml(act.explanation || "Tüm kavramları çapraz bulmacada kusursuz çözdün!")}`;
+          onCorrect();
+        } else {
+          fb.className = "feedback-banner show err";
+          fb.innerHTML = `💡 ${correctCells}/${totalCells} harf doğru! Kırmızı kutucukları gözden geçir veya "1 Harf İpucu Aç" butonunu kullan.`;
+          onWrong();
+        }
+      };
+
+      focusEntry(0, false);
+      tts.bindAudioBars(el);
+      if (afterRender) afterRender(box, act);
+      return true;
+    }
+
+    // ------------------------------------------------------------------------
+    // 6. Two-Stage Concept Puzzle & Secret Password (mode: "discovery" | "definition")
+    // ------------------------------------------------------------------------
+    if (act.type === "conceptPuzzle") {
+      const mode = act.mode === "discovery" ? "discovery" : "definition";
+      const items = Array.isArray(act.items) ? act.items : [];
+      if (!items.length) return false;
+      const toUpperTr = s => String(s || "").trim().toLocaleUpperCase("tr-TR").replace(/\s+/g, "");
+      const parsedItems = items.map((it, idx) => {
+        const w = toUpperTr(it.word);
+        const keyIdx = Math.max(0, Math.min(w.length - 1, Number(it.keyIndex || 0)));
+        return { idx, word: w, rawWord: String(it.word || ""), icon: it.icon || "🧩", clue: it.clue || "", keyIdx };
+      });
+      const secretLetters = parsedItems.map(it => it.word[it.keyIdx]);
+      const solvedSet = new Set();
+
+      const modeBadge = mode === "discovery"
+        ? `<span class="tag amber">✨ 1. Aşama: Kavram Keşif Yapbozu</span>`
+        : `<span class="tag purple">🔐 2. Aşama: Tanımdan Şifre Çöz!</span>`;
+
+      el.innerHTML = `
+        <div class="activity-box">
+          <div class="activity-header">
+            <div class="activity-title">🎲 ${escapeHtml(act.title || "Kavram Yapbozu ve Gizli Şifre")}</div>
+            <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">${modeBadge}<span class="tag green">${escapeHtml(rewardLabel)}</span></div>
+          </div>
+          <p style="margin:0 0 12px;font-weight:700;">${formatMathHtml(act.prompt || (mode === "discovery" ? "Harf taşlarına tıklayarak yeni kavramları birleştir!" : "Her bilimsel tanımı oku, harfleri doğru dizerek ünitenin gizli şifresini aç!"))}</p>
+          <div id="cpList"></div>
+          <div class="cp-secret-banner">
+            <div>🔐 Ünitenin Altın Kavram Şifresi (${parsedItems.length} Parça):</div>
+            <div class="cp-secret-letters" id="cpSecretWrap">
+              ${secretLetters.map((_, i) => `<span class="cp-secret-box" data-sec="${i}">?</span>`).join("")}
+            </div>
+          </div>
+          <div class="feedback-banner" id="fbBox"></div>
+        </div>
+      `;
+
+      const box = el.querySelector(".activity-box");
+      const listEl = el.querySelector("#cpList");
+      const fb = el.querySelector("#fbBox");
+
+      parsedItems.forEach(item => {
+        const card = document.createElement("div");
+        card.className = "cp-card";
+        const tiles = shuffleArray(item.word.split("").map((ch, ti) => ({ id: `t_${item.idx}_${ti}`, ch })));
+        if (tiles.map(t => t.ch).join("") === item.word && tiles.length > 1) tiles.reverse();
+        let chosen = [];
+
+        const scaffoldHtml = mode === "discovery"
+          ? `<span class="tag" style="margin-left:6px;">İlk Harf: <strong>${escapeHtml(item.word[0])}</strong> • ${item.word.length} Harf</span>`
+          : `<span class="tag purple" style="margin-left:6px;">${item.word.length} Harf</span>`;
+
+        card.innerHTML = `
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;">
+            <div><strong>${item.icon} Kavram ${item.idx + 1}:</strong> ${formatMathHtml(item.clue)}${scaffoldHtml}</div>
+            ${mode === "discovery" ? `<button type="button" class="btn btn-outline btn-sm" data-peek="1">👁️ Terimi Gör</button>` : `<button type="button" class="btn btn-outline btn-sm" data-hint="1">💡 1 Harf</button>`}
+          </div>
+          <div class="cp-slots" data-slots="1"></div>
+          <div class="word-pool" data-pool="1" style="margin-bottom:4px;"></div>
+          <div class="feedback-banner" data-localfb="1"></div>
+        `;
+        listEl.appendChild(card);
+
+        const slotsEl = card.querySelector("[data-slots]");
+        const poolEl = card.querySelector("[data-pool]");
+        const lfb = card.querySelector("[data-localfb]");
+
+        function redraw() {
+          slotsEl.innerHTML = "";
+          for (let s = 0; s < item.word.length; s++) {
+            const tile = chosen[s];
+            const sb = document.createElement("button");
+            sb.type = "button";
+            sb.className = "cp-slot" + (tile ? " filled" : "") + (s === item.keyIdx ? " key-letter" : "");
+            sb.textContent = tile ? tile.ch : (s === item.keyIdx ? "★" : "_");
+            sb.disabled = solvedSet.has(item.idx) || !tile;
+            sb.onclick = () => {
+              chosen = chosen.filter(x => x.id !== tile.id);
+              sfx.click();
+              redraw();
+            };
+            slotsEl.appendChild(sb);
+          }
+
+          poolEl.innerHTML = "";
+          tiles.forEach(t => {
+            const used = chosen.some(x => x.id === t.id);
+            const pb = document.createElement("button");
+            pb.type = "button";
+            pb.className = "word-chip";
+            pb.textContent = t.ch;
+            pb.disabled = solvedSet.has(item.idx) || used;
+            pb.onclick = () => {
+              chosen.push(t);
+              sfx.click();
+              redraw();
+              if (chosen.length === item.word.length) {
+                const built = chosen.map(x => x.ch).join("");
+                if (built === item.word) {
+                  solvedSet.add(item.idx);
+                  card.classList.add("solved");
+                  pulseEl(card, "anim-pop");
+                  lfb.className = "feedback-banner show ok";
+                  lfb.innerHTML = `✅ <strong>${escapeHtml(item.rawWord)}</strong> açıldı! (★ Şifre Harfi: <strong>${escapeHtml(item.word[item.keyIdx])}</strong>)`;
+                  const secBox = el.querySelector(`[data-sec="${item.idx}"]`);
+                  if (secBox) {
+                    secBox.textContent = item.word[item.keyIdx];
+                    secBox.classList.add("unlocked");
+                    pulseEl(secBox, "anim-pop");
+                  }
+                  redraw();
+                  if (solvedSet.size === parsedItems.length) {
+                    fb.className = "feedback-banner show ok";
+                    fb.innerHTML = `${okPrefix} 🔐 Şifre çözüldü: <strong>${escapeHtml(secretLetters.join(""))}</strong> — ${formatMathHtml(act.explanation || "Tüm kavram yapbozlarını tamamladın!")}`;
+                    onCorrect();
+                  } else {
+                    sfx.correct();
+                  }
+                } else {
+                  pulseEl(slotsEl, "anim-shake");
+                  lfb.className = "feedback-banner show err";
+                  lfb.textContent = "💡 Harflerin sırası tam olmadı, tekrar dene!";
+                  onWrong();
+                  setTimeout(() => { chosen = []; redraw(); }, 650);
+                }
+              }
+            };
+            poolEl.appendChild(pb);
+          });
+        }
+
+        const peekBtn = card.querySelector("[data-peek]");
+        if (peekBtn) {
+          peekBtn.onclick = () => {
+            lfb.className = "feedback-banner show ok";
+            lfb.innerHTML = `🔎 Yeni Terim: <strong>${escapeHtml(item.rawWord)}</strong> — Şimdi harflerini diz!`;
+            sfx.click();
+          };
+        }
+        const hintBtn = card.querySelector("[data-hint]");
+        if (hintBtn) {
+          hintBtn.onclick = () => {
+            if (solvedSet.has(item.idx)) return;
+            const nextPos = chosen.length;
+            if (nextPos < item.word.length) {
+              const neededCh = item.word[nextPos];
+              const matchTile = tiles.find(t => t.ch === neededCh && !chosen.some(c => c.id === t.id));
+              if (matchTile) {
+                chosen.push(matchTile);
+                sfx.click();
+                redraw();
+              }
+            }
+          };
+        }
+        redraw();
+      });
+
+      tts.bindAudioBars(el);
+      if (afterRender) afterRender(box, act);
+      return true;
+    }
+
+    return false;
+  }
+
+  // 3. Turkish-Safe, Arabic-Aware Name, Text & Numeric Normalizers
+  function isSafeName(name) {
+    if (!name || typeof name !== "string") return false;
+    const trimmed = name.trim();
+    if (trimmed.length < 2 || trimmed.length > 60) return false;
+    return /^[A-Za-z0-9ÇçĞğİıÖöŞşÜü\s'._-]+$/.test(trimmed);
+  }
+
+  function stripArabicDiacritics(s) {
+    return String(s || "").replace(/[\u064B-\u0652\u0670\u0640]/g, "");
+  }
+
+  function checkFillBlankAnswer(userRaw, act) {
+    const normTr = s => String(s || "").trim().replace(/[’‘`]/g, "'").replace(/\s+/g, " ").toLocaleLowerCase("tr-TR");
+    const userVal = normTr(userRaw);
+    if (!userVal) return false;
+    const rawAns = Array.isArray(act.answer) ? act.answer : [act.answer];
+    const accepted = rawAns.filter(x => x !== null && x !== undefined).map(normTr);
+    if (accepted.includes(userVal)) return true;
+
+    // Arapça kelime sorularında (hareke ayırt etme sorusu değilse) harekesiz klavye girişini de kabul et
+    const hasArabic = accepted.some(a => /[\u0600-\u06FF]/.test(a));
+    if (hasArabic) {
+      const bank = Array.isArray(act.wordBank) ? act.wordBank : [];
+      const bankStripped = bank.map(w => stripArabicDiacritics(normTr(w)));
+      const isHarakatDiscrimination = bank.length > 1 && new Set(bankStripped).size < bank.length;
+      if (!isHarakatDiscrimination) {
+        const userStripped = stripArabicDiacritics(userVal);
+        if (userStripped && accepted.some(a => stripArabicDiacritics(a) === userStripped)) {
+          return true;
+        }
+      }
+    }
+    return false;
+  }
+
+  function normalizeNumericText(val) {
+    if (val === null || val === undefined) return "";
+    let s = String(val).trim();
+    // Arabic-Indic & Persian digits -> ASCII
+    const map = { "٠":"0","١":"1","٢":"2","٣":"3","٤":"4","٥":"5","٦":"6","٧":"7","٨":"8","٩":"9",
+                  "۰":"0","۱":"1","۲":"2","۳":"3","۴":"4","۵":"5","۶":"6","۷":"7","۸":"8","۹":"9" };
+    s = s.replace(/[٠-٩۰-۹]/g, ch => map[ch] || ch);
+    s = s.replace(/[−–—]/g, "-");
+    s = s.replace(/\s+/g, "");
+    // Hem nokta (binlik) hem virgül (ondalık) varsa: 12.450,75 -> 12450.75
+    if (s.includes(".") && s.includes(",")) {
+      s = s.replace(/\./g, "").replace(/,/g, ".");
+    } else if (s.includes(",")) {
+      // Türkçe ondalık virgül -> nokta
+      s = s.replace(/,/g, ".");
+    } else if (/^-?\d{1,3}(\.\d{3})+$/.test(s)) {
+      // Türkçe binlik nokta ayracı: 12.450 -> 12450
+      s = s.replace(/\./g, "");
+    }
+    return s;
+  }
+
+  function parseNumericAnswer(val) {
+    const s = normalizeNumericText(val);
+    if (!s) return NaN;
+    if (s.includes("/")) {
+      const [a, b] = s.split("/").map(Number);
+      return (b && !isNaN(a) && !isNaN(b)) ? a / b : NaN;
+    }
+    return Number(s);
+  }
+
+  function isNumericMatch(rawVal, targetAns, tolerance = 0.01) {
+    const target = Number(targetAns);
+    const tol = Number(tolerance) || 0.01;
+    const parsed = parseNumericAnswer(rawVal);
+    if (!isNaN(parsed) && Math.abs(parsed - target) <= tol) return true;
+    // Ek güvenlik: ondalık noktayla 3 basamak yazılmışsa (ör. 1.250 = 1.25) hedef gerçekten küçük ondalıksa eşleştir
+    if (Math.abs(target) < 100 && rawVal !== null && rawVal !== undefined) {
+      const directFloat = Number(String(rawVal).trim().replace(/\s+/g, ""));
+      if (!isNaN(directFloat) && Math.abs(directFloat - target) <= tol) return true;
+    }
+    return false;
+  }
+
+  // Unicode-safe Math/Physics & Arabic BiDi Formatter
+  function formatMathHtml(raw) {
+    if (!raw) return "";
+    let s = String(raw);
+    // Inline markdown backticks -> <code>
+    s = s.replace(/`([^`<]+)`/g, "<code>$1</code>");
+    // Replace simple fractions like [1/2] with stacked fraction
+    s = s.replace(/\[(\d+)\/(\d+)\]/g, '<span class="math-frac"><span>$1</span><span>$2</span></span>');
+    // Subscripts like F_net, v_0, ω_0 safely without \b before Greek
+    s = s.replace(/(^|[^A-Za-z0-9_ωθαμΔτ])([A-Za-zωθαμΔτ])_([A-Za-z0-9]+)/g, "$1$2<sub>$3</sub>");
+    // Superscripts like m^2, s^2
+    s = s.replace(/([A-Za-z0-9\)])\^([A-Za-z0-9\-]+)/g, "$1<sup>$2</sup>");
+    // Wrap inline Arabic runs (outside HTML tags and SVGs) in <bdi dir="rtl" class="ar-rtl"> so harakat & ___ blanks render in proper RTL
+    const parts = s.split(/(<svg[\s\S]*?<\/svg>|<bdi[\s\S]*?<\/bdi>|<[^>]+>)/gi);
+    s = parts.map(part => {
+      if (!part || part.startsWith("<")) return part;
+      return part.replace(/(?:___+\s*)?[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF](?:[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\u064B-\u0652\u0670\u0640\s،؛؟ـ]|___+)*(?:\s*___+)?/g, m => {
+        const leadSpace = m.match(/^\s*/)[0];
+        const trailSpace = m.match(/\s*$/)[0];
+        const core = m.trim();
+        return `${leadSpace}<bdi dir="rtl" class="ar-rtl" lang="ar">${core}</bdi>${trailSpace}`;
+      });
+    }).join("");
+    return s;
+  }
+
+  // 4. Student Profile, Avatar, XP, Coins, Parent PIN & Virtual Shop
+  function generateRandomPin() {
+    return String(Math.floor(1000 + Math.random() * 9000));
+  }
+
+  function defaultProfile() {
+    return {
+      studentId: "STD-" + Math.random().toString(36).slice(2, 8).toUpperCase(),
+      pin: generateRandomPin(),
+      pinCustom: false,
+      name: "",
+      grade: "4",
+      avatarId: "av_astronaut",
+      xp: 0,
+      coins: 50, // Hoş geldin hediyesi 50 Altın!
+      streak: 1,
+      ownedItems: [],
+      equipped: { frame: null, title: null, companion: null, theme: "default" },
+      progress: {} // { "G4-ING-U1": { LESSON: {...}, PRACTICE: {...}, QUIZ: {...} } }
+    };
+  }
+
+  function loadProfile() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      if (!raw) {
+        const fresh = defaultProfile();
+        try { localStorage.setItem(STORAGE_KEY, JSON.stringify(fresh)); } catch (e) {}
+        return fresh;
+      }
+      const parsed = JSON.parse(raw);
+      const merged = Object.assign(defaultProfile(), parsed);
+      if (!/^\d{4}$/.test(String(merged.pin || ""))) {
+        merged.pin = generateRandomPin();
+      }
+      if (!raw.includes('"pin"')) {
+        try { localStorage.setItem(STORAGE_KEY, JSON.stringify(merged)); } catch (e) {}
+      }
+      return merged;
+    } catch (e) {
+      return defaultProfile();
+    }
+  }
+
+  function saveProfile(p) {
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(p)); } catch (e) {}
+    applyTheme(p);
+    return p;
+  }
+
+  const THEME_STORAGE_KEY = "jjj_color_theme";
+
+  function getDarkMode() {
+    try { return localStorage.getItem(THEME_STORAGE_KEY) === "dark"; } catch (e) { return false; }
+  }
+
+  function setDarkMode(isDark) {
+    try { localStorage.setItem(THEME_STORAGE_KEY, isDark ? "dark" : "light"); } catch (e) {}
+    applyTheme();
+  }
+
+  function toggleDarkMode() {
+    setDarkMode(!getDarkMode());
+    return getDarkMode();
+  }
+
+  function updateThemeButtons() {
+    const isDark = getDarkMode();
+    document.querySelectorAll("[data-jjj-theme-toggle]").forEach(btn => {
+      btn.textContent = isDark ? "☀️ Açık" : "🌙 Koyu";
+      btn.title = isDark ? "Açık temaya geç" : "Koyu temaya geç";
+    });
+  }
+
+  function applyTheme(p) {
+    const prof = p || loadProfile();
+    const isDark = getDarkMode();
+    document.documentElement.setAttribute("data-theme", isDark ? "dark" : "light");
+    document.body.classList.toggle("theme-dark", isDark);
+    if (!isDark && prof.equipped && prof.equipped.theme === "space") {
+      document.body.classList.add("theme-space");
+    } else {
+      document.body.classList.remove("theme-space");
+    }
+    updateThemeButtons();
+  }
+
+  function addRewards(xpGain, coinGain) {
+    const p = loadProfile();
+    p.xp = (p.xp || 0) + (xpGain || 0);
+    p.coins = (p.coins || 0) + (coinGain || 0);
+    saveProfile(p);
+    if (coinGain > 0) sfx.coin();
+    renderTopbarHUD();
+    return p;
+  }
+
+  function getAvatarObj(avatarId) {
+    const list = (window.PLATFORM_CONFIG && window.PLATFORM_CONFIG.AVATARS) || [];
+    return list.find(a => a.id === avatarId) || list[0] || { emoji: "🧑‍🚀", name: "Kâşif", bg: "#2563eb" };
+  }
+
+  function getEquippedFrameStyle(p) {
+    const items = (window.PLATFORM_CONFIG && window.PLATFORM_CONFIG.SHOP_ITEMS) || [];
+    const it = items.find(i => i.id === (p.equipped && p.equipped.frame));
+    return it ? (it.style || it.value || "") : "";
+  }
+
+  function getEquippedTitle(p) {
+    const items = (window.PLATFORM_CONFIG && window.PLATFORM_CONFIG.SHOP_ITEMS) || [];
+    const it = items.find(i => i.id === (p.equipped && p.equipped.title));
+    return it ? (it.titleText || it.value || "") : "";
+  }
+
+  function getEquippedCompanion(p) {
+    const items = (window.PLATFORM_CONFIG && window.PLATFORM_CONFIG.SHOP_ITEMS) || [];
+    const it = items.find(i => i.id === (p.equipped && p.equipped.companion));
+    return it ? it.badgeIcon : "";
+  }
+
+  function renderTopbarHUD(containerId = "hudMount") {
+    const el = document.getElementById(containerId);
+    if (!el) return;
+    const p = loadProfile();
+    const av = getAvatarObj(p.avatarId);
+    const frameStyle = getEquippedFrameStyle(p);
+    const title = getEquippedTitle(p);
+    const comp = getEquippedCompanion(p);
+    el.innerHTML = `
+      <span class="hud-pill" title="Öğrenci Profili">
+        <span class="avatar-mini" style="background:${av.bg};${frameStyle}">${av.emoji}</span>
+        <span>${p.name ? escapeHtml(p.name) : "Misafir Öğrenci"}${title ? ` <small style="color:var(--accent)">(${escapeHtml(title)})</small>` : ""} ${comp}</span>
+      </span>
+      <span class="hud-pill" title="Günlük Çalışma Serisi" style="border-color:#f97316;color:#ea580c;">🔥 ${p.streakDays || 1} Gün</span>
+      <span class="hud-pill xp" title="Deneyim Puanı">⚡ ${p.xp || 0} XP</span>
+      <span class="hud-pill coins" title="Ödül Altını">🪙 ${p.coins || 0}</span>
+      <button class="theme-toggle-btn" id="btnToggleTheme" data-jjj-theme-toggle="1" type="button">${getDarkMode() ? "☀️ Açık" : "🌙 Koyu"}</button>
+      <button class="btn btn-outline btn-sm" id="btnToggleSfx" title="Ses Efektleri">${sfxEnabled ? "🔊 Ses Açık" : "🔇 Sessiz"}</button>
+    `;
+    const tBtn = document.getElementById("btnToggleTheme");
+    if (tBtn) tBtn.onclick = () => { toggleDarkMode(); sfx.click(); };
+    const btn = document.getElementById("btnToggleSfx");
+    if (btn) btn.onclick = () => { sfx.toggle(); renderTopbarHUD(containerId); };
+  }
+
+  function escapeHtml(s) {
+    return String(s || "").replace(/[&<>"']/g, m => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[m]));
+  }
+
+  // 5. Google Apps Script Backend Sync (CORS-safe text/plain POST)
+  async function syncToBackend(action, payload) {
+    const cfg = window.PLATFORM_CONFIG || {};
+    if (!cfg.API_URL || !cfg.API_URL.startsWith("http")) {
+      return { ok: true, mode: "local_only", message: "Yerel tarayıcı belleğine kaydedildi." };
+    }
+    try {
+      const res = await fetch(cfg.API_URL, {
+        method: "POST",
+        headers: { "Content-Type": "text/plain;charset=utf-8" },
+        body: JSON.stringify({ action, ...payload })
+      });
+      const data = await res.json();
+      return data;
+    } catch (err) {
+      return { ok: false, mode: "offline_fallback", error: String(err) };
+    }
+  }
+
+  async function saveSectionProgress(unitKey, sectionType, scorePct, details = {}) {
+    const p = loadProfile();
+    if (!p.progress[unitKey]) p.progress[unitKey] = {};
+    const prev = p.progress[unitKey][sectionType] || { bestScore: 0, attempts: 0 };
+    const attempts = (prev.attempts || 0) + 1;
+    const bestScore = Math.max(prev.bestScore || 0, Math.round(scorePct));
+    const record = {
+      score: Math.round(scorePct),
+      bestScore,
+      attempts,
+      completedAt: new Date().toISOString(),
+      ...details
+    };
+    p.progress[unitKey][sectionType] = record;
+    saveProfile(p);
+
+    // Sync to Google Sheets automatically (includes Parent PIN for KVKK-protected Parent Portal lookup)
+    const syncRes = await syncToBackend("submitSelfLearning", {
+      studentId: p.studentId,
+      pin: p.pin,
+      studentName: p.name || "Misafir Öğrenci",
+      grade: p.grade || "4",
+      avatarId: p.avatarId,
+      unitKey,
+      sectionType, // "LESSON" | "PRACTICE" | "QUIZ"
+      scorePct: Math.round(scorePct),
+      attempts,
+      xp: p.xp,
+      coins: p.coins,
+      details
+    });
+    return { record, syncRes };
+  }
+
+  // 6. Local Verification Code (LCL- prefix when offline; Backend returns AA- HMAC-SHA256)
+  async function generateVerificationCode(studentName, unitKey, scorePct) {
+    const raw = `${studentName}|${unitKey}|${scorePct}|ASSEM-ALATRASSH-2026`;
+    try {
+      const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(raw));
+      const hex = Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, "0")).join("").toUpperCase();
+      return "LCL-" + hex.slice(0, 10);
+    } catch (e) {
+      return "LCL-" + Math.abs(raw.split("").reduce((a, c) => ((a << 5) - a) + c.charCodeAt(0), 0)).toString(16).toUpperCase().slice(0, 8);
+    }
+  }
+
+  // 7. WhatsApp-Ready Uneditable PNG Certificate Generator
+  function generateCertificateDataUrl({ studentName, grade, subjectName, unitTitle, scorePct, verificationCode, avatarEmoji }) {
+    const canvas = document.createElement("canvas");
+    canvas.width = 1200;
+    canvas.height = 820;
+    const ctx = canvas.getContext("2d");
+
+    // Rich Background
+    const grad = ctx.createLinearGradient(0, 0, 1200, 820);
+    grad.addColorStop(0, "#0f172a");
+    grad.addColorStop(0.5, "#1e3a8a");
+    grad.addColorStop(1, "#0e7490");
+    ctx.fillStyle = grad;
+    ctx.fillRect(0, 0, 1200, 820);
+
+    // Inner Parchment Card
+    ctx.fillStyle = "#ffffff";
+    ctx.beginPath();
+    ctx.roundRect(48, 48, 1104, 724, 28);
+    ctx.fill();
+
+    // Gold Border
+    ctx.strokeStyle = "#f59e0b";
+    ctx.lineWidth = 8;
+    ctx.beginPath();
+    ctx.roundRect(68, 68, 1064, 684, 20);
+    ctx.stroke();
+
+    // Header Ribbon
+    ctx.fillStyle = "#1e3a8a";
+    ctx.font = "800 28px system-ui, Arial, sans-serif";
+    ctx.textAlign = "center";
+    ctx.fillText("JJJ — ETKİLEŞİMLİ ÖĞRENME PLATFORMU", 600, 138);
+
+    ctx.fillStyle = "#d97706";
+    ctx.font = "900 54px system-ui, Arial, sans-serif";
+    ctx.fillText("BAŞARI VE ÜSTÜN GAYRET SERTİFİKASI", 600, 212);
+
+    // Avatar Badge
+    ctx.font = "68px system-ui, Arial, sans-serif";
+    ctx.fillText(avatarEmoji || "🏆", 600, 298);
+
+    // Student Name
+    ctx.fillStyle = "#0f172a";
+    ctx.font = "800 46px system-ui, Arial, sans-serif";
+    ctx.fillText(studentName || "Değerli Öğrenci", 600, 376);
+
+    // Line
+    ctx.strokeStyle = "#cbd5e1";
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    ctx.moveTo(260, 398);
+    ctx.lineTo(940, 398);
+    ctx.stroke();
+
+    // Body
+    ctx.fillStyle = "#334155";
+    ctx.font = "600 26px system-ui, Arial, sans-serif";
+    ctx.fillText(`${grade}. Sınıf • ${subjectName}`, 600, 448);
+    ctx.font = "800 30px system-ui, Arial, sans-serif";
+    ctx.fillStyle = "#1d4ed8";
+    ctx.fillText(unitTitle, 600, 495);
+
+    ctx.fillStyle = "#475569";
+    ctx.font = "500 23px system-ui, Arial, sans-serif";
+    ctx.fillText("Değerlendirme Sınavını kendi kendine öğrenme azmiyle tamamlamıştır.", 600, 545);
+
+    // Score Pill
+    ctx.fillStyle = scorePct >= 80 ? "#10b981" : "#f59e0b";
+    ctx.beginPath();
+    ctx.roundRect(420, 578, 360, 70, 35);
+    ctx.fill();
+    ctx.fillStyle = "#ffffff";
+    ctx.font = "900 34px system-ui, Arial, sans-serif";
+    ctx.fillText(`PUAN: ${scorePct} / 100`, 600, 625);
+
+    // Footer Metadata
+    const dateStr = new Date().toLocaleDateString("tr-TR", { year: "numeric", month: "long", day: "numeric" });
+    ctx.fillStyle = "#64748b";
+    ctx.font = "600 18px system-ui, Arial, sans-serif";
+    ctx.textAlign = "left";
+    ctx.fillText(`Tarih: ${dateStr}`, 104, 718);
+    ctx.textAlign = "center";
+    ctx.fillText("© 2026 Assem Alatrassh. Tüm hakları saklıdır.", 600, 718);
+    ctx.textAlign = "right";
+    ctx.fillText(`Doğrulama Kodu: ${verificationCode}`, 1096, 718);
+
+    return canvas.toDataURL("image/png");
+  }
+
+  // 8. Load JSON with strict filename validation & HTTP ETag caching
+  async function loadLessonJson(filename) {
+    const safeName = String(filename || "").trim();
+    if (!/^[A-Za-z0-9._-]+$/.test(safeName)) {
+      throw new Error("Geçersiz veri dosyası adı.");
+    }
+    const cfg = window.PLATFORM_CONFIG || {};
+    const localUrl = (cfg.DATA_BASE_PATH || "data/") + safeName;
+    const res = await fetch(localUrl, { cache: "no-cache" });
+    if (!res.ok) throw new Error(`Veri dosyası yüklenemedi: ${safeName}`);
+    return await res.json();
+  }
+
+
+  // 9. Auto-Resume Progress (localStorage — zero PII)
+  function resumeKey(unitKey, section) {
+    return `jjj_resume_${unitKey}_${section}`;
+  }
+  function saveResumeState(unitKey, section, state) {
+    try {
+      localStorage.setItem(resumeKey(unitKey, section), JSON.stringify({
+        slideIdx: Number(state.slideIdx || 0),
+        doneSlides: Array.isArray(state.doneSlides) ? state.doneSlides : [],
+        totalSlides: Number(state.totalSlides || 0),
+        savedAt: new Date().toISOString()
+      }));
+    } catch (e) {}
+  }
+  function loadResumeState(unitKey, section) {
+    try {
+      const raw = localStorage.getItem(resumeKey(unitKey, section));
+      return raw ? JSON.parse(raw) : null;
+    } catch (e) { return null; }
+  }
+  function clearResumeState(unitKey, section) {
+    try { localStorage.removeItem(resumeKey(unitKey, section)); } catch (e) {}
+  }
+
+  // 10. Turkish Yearly Curriculum Plan Helper (Yıllık Plan Haftası: 1..36)
+  function getCurrentSchoolWeek(refDate) {
+    const cfg = window.PLATFORM_CONFIG || {};
+    const startStr = cfg.ACADEMIC_YEAR_START || "2026-09-07";
+    const start = new Date(startStr + "T00:00:00");
+    const now = refDate ? new Date(refDate) : new Date();
+    const diffDays = Math.floor((now - start) / 86400000);
+    if (isNaN(diffDays) || diffDays < 0) return 1;
+    const wk = Math.floor(diffDays / 7) + 1;
+    return Math.max(1, Math.min(36, wk));
+  }
+  function isCurrentWeekUnit(unitObj, currentWeek) {
+    if (!unitObj || !Array.isArray(unitObj.weeks) || unitObj.weeks.length < 2) return false;
+    const w = currentWeek || getCurrentSchoolWeek();
+    return w >= Number(unitObj.weeks[0]) && w <= Number(unitObj.weeks[1]);
+  }
+
+  // 11. Parental Gate (KVKK & Çocuk Güvenliği: Yetişkin Doğrulama Kapısı)
+  function parentalGate(onPass, opts = {}) {
+    const a = Math.floor(Math.random() * 5) + 6;
+    const b = Math.floor(Math.random() * 5) + 5;
+    const expected = a * b;
+    const title = opts.title || "👨‍👩‍👧 Veli / Öğretmen Doğrulaması";
+    const desc = opts.desc || "Çocuk gizliliği (KVKK) gereği bu işlem için yetişkin onayı gerekir. Devam etmek için aşağıdaki çarpma işlemini çözün:";
+
+    const backdrop = document.createElement("div");
+    backdrop.className = "modal-backdrop open";
+    backdrop.style.zIndex = "9999";
+    backdrop.innerHTML = `
+      <div class="modal-box" style="max-width:440px;">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+          <h3 style="margin:0;">${escapeHtml(title)}</h3>
+          <button type="button" class="btn btn-outline btn-sm" id="pgClose">✕</button>
+        </div>
+        <p style="margin:0 0 12px;color:var(--text-muted);font-size:0.93rem;">${escapeHtml(desc)}</p>
+        <div style="text-align:center;font-size:1.55rem;font-weight:900;padding:12px;border-radius:12px;background:var(--surface-2);border:1.5px solid var(--border);margin-bottom:12px;">
+          ${a} × ${b} = ?
+        </div>
+        <div style="display:flex;gap:8px;">
+          <input type="number" id="pgInput" class="text-input" placeholder="Sonucu yazın..." style="flex:1;" />
+          <button type="button" class="btn btn-primary" id="pgSubmit">Doğrula</button>
+        </div>
+        <div class="feedback-banner" id="pgErr" style="margin-top:10px;"></div>
+      </div>
+    `;
+    document.body.appendChild(backdrop);
+    const inp = backdrop.querySelector("#pgInput");
+    const err = backdrop.querySelector("#pgErr");
+    const close = () => { backdrop.remove(); if (opts.onCancel) opts.onCancel(); };
+    backdrop.querySelector("#pgClose").onclick = close;
+    backdrop.onclick = (e) => { if (e.target === backdrop) close(); };
+
+    const check = () => {
+      if (Number(inp.value) === expected) {
+        backdrop.remove();
+        sfx.correct();
+        if (onPass) onPass();
+      } else {
+        err.className = "feedback-banner show err";
+        err.textContent = "Yanlış cevap, lütfen tekrar deneyin.";
+        sfx.wrong();
+      }
+    };
+    backdrop.querySelector("#pgSubmit").onclick = check;
+    inp.onkeydown = (e) => { if (e.key === "Enter") check(); };
+    setTimeout(() => inp.focus(), 60);
+  }
+
+  // 12. Shareable Result Card Generator (1080x1080 PNG — Nickname ONLY, KVKK-Safe)
+  function generateShareCardDataUrl(opts = {}) {
+    const p = loadProfile();
+    const av = getAvatarObj(p.avatarId);
+    const nickname = opts.nickname || p.name || "Süper Kâşif";
+    const unitTitle = opts.unitTitle || "JJJ Öğrenme Macerası";
+    const scoreText = opts.scoreText || "%100";
+    const badgeText = opts.badgeText || "GÖREV TAMAMLANDI!";
+    const siteUrl = (window.location && window.location.origin && window.location.origin !== "null")
+      ? window.location.origin
+      : "JJJ Platformu";
+
+    const canvas = document.createElement("canvas");
+    canvas.width = 1080;
+    canvas.height = 1080;
+    const ctx = canvas.getContext("2d");
+
+    const grad = ctx.createLinearGradient(0, 0, 1080, 1080);
+    grad.addColorStop(0, "#1d4ed8");
+    grad.addColorStop(0.55, "#7c3aed");
+    grad.addColorStop(1, "#0f172a");
+    ctx.fillStyle = grad;
+    ctx.fillRect(0, 0, 1080, 1080);
+
+    ctx.fillStyle = "rgba(255,255,255,0.08)";
+    ctx.beginPath(); ctx.arc(160, 160, 210, 0, Math.PI * 2); ctx.fill();
+    ctx.beginPath(); ctx.arc(940, 900, 240, 0, Math.PI * 2); ctx.fill();
+
+    ctx.fillStyle = "rgba(255,255,255,0.96)";
+    ctx.beginPath();
+    ctx.roundRect(75, 85, 930, 910, 42);
+    ctx.fill();
+
+    ctx.fillStyle = "#f59e0b";
+    ctx.beginPath();
+    ctx.roundRect(290, 130, 500, 64, 32);
+    ctx.fill();
+    ctx.fillStyle = "#ffffff";
+    ctx.font = "900 30px system-ui, Arial, sans-serif";
+    ctx.textAlign = "center";
+    ctx.fillText(badgeText, 540, 173);
+
+    ctx.font = "130px system-ui, Arial, sans-serif";
+    ctx.fillText(av.emoji || "🚀", 540, 345);
+
+    ctx.fillStyle = "#0f172a";
+    ctx.font = "900 54px system-ui, Arial, sans-serif";
+    ctx.fillText(nickname, 540, 438);
+
+    ctx.fillStyle = "#475569";
+    ctx.font = "700 28px system-ui, Arial, sans-serif";
+    ctx.fillText(`${p.grade || "4"}. Sınıf Kahramanı`, 540, 488);
+
+    ctx.fillStyle = "#10b981";
+    ctx.beginPath();
+    ctx.roundRect(270, 530, 540, 130, 30);
+    ctx.fill();
+    ctx.fillStyle = "#ffffff";
+    ctx.font = "900 66px system-ui, Arial, sans-serif";
+    ctx.fillText(scoreText, 540, 618);
+
+    ctx.fillStyle = "#1e293b";
+    ctx.font = "800 32px system-ui, Arial, sans-serif";
+    ctx.fillText(String(unitTitle).slice(0, 52), 540, 735);
+
+    ctx.font = "48px system-ui, Arial, sans-serif";
+    ctx.fillText("⭐ ⭐ ⭐ ⭐ ⭐", 540, 810);
+
+    ctx.fillStyle = "#64748b";
+    ctx.font = "700 24px system-ui, Arial, sans-serif";
+    ctx.fillText(`Sen de katıl: ${siteUrl}`, 540, 895);
+    ctx.font = "600 20px system-ui, Arial, sans-serif";
+    ctx.fillText("JJJ Platformu • © 2026 Assem Alatrassh. Tüm hakları saklıdır.", 540, 945);
+
+    return canvas.toDataURL("image/png");
+  }
+
+  function openShareModal(opts = {}) {
+    parentalGate(() => {
+      const dataUrl = generateShareCardDataUrl(opts);
+      const shareUrl = opts.shareUrl || window.location.href;
+      const p = loadProfile();
+      const nick = opts.nickname || p.name || "Süper Kâşif";
+      const shareText = opts.shareText || `🚀 JJJ Platformunda "${opts.unitTitle || "Ünite"}" görevini ${opts.scoreText || "%100"} başarıyla tamamladım! (${nick}) Sen de dene: ${shareUrl}`;
+
+      const backdrop = document.createElement("div");
+      backdrop.className = "modal-backdrop open";
+      backdrop.style.zIndex = "9999";
+      backdrop.innerHTML = `
+        <div class="modal-box" style="max-width:500px;text-align:center;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+            <h3 style="margin:0;">📤 Sonuç Kartını Paylaş</h3>
+            <button type="button" class="btn btn-outline btn-sm" id="shClose">✕</button>
+          </div>
+          <p style="margin:0 0 10px;font-size:0.86rem;color:var(--text-muted);">🛡️ KVKK Güvenliği: Kartta yalnızca <strong>takma ad</strong> ve <strong>avatar</strong> yer alır.</p>
+          <img src="${dataUrl}" alt="Sonuç Kartı" style="width:100%;max-width:320px;border-radius:16px;border:2px solid var(--border);margin-bottom:14px;" />
+          <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center;">
+            <a class="btn btn-success btn-sm" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(shareText)}">💬 WhatsApp</a>
+            <button type="button" class="btn btn-purple btn-sm" id="btnNativeShare">📸 Instagram / Paylaş</button>
+            <a class="btn btn-primary btn-sm" download="JJJ-Basari-Karti.png" href="${dataUrl}">⬇️ Kartı İndir (PNG)</a>
+          </div>
+          <div class="feedback-banner" id="shNote" style="margin-top:10px;"></div>
+        </div>
+      `;
+      document.body.appendChild(backdrop);
+      backdrop.querySelector("#shClose").onclick = () => backdrop.remove();
+      backdrop.onclick = (e) => { if (e.target === backdrop) backdrop.remove(); };
+      backdrop.querySelector("#btnNativeShare").onclick = async () => {
+        const note = backdrop.querySelector("#shNote");
+        try {
+          const blob = await (await fetch(dataUrl)).blob();
+          const file = new File([blob], "JJJ-Basari-Karti.png", { type: "image/png" });
+          if (navigator.canShare && navigator.canShare({ files: [file] })) {
+            await navigator.share({ title: "JJJ Başarı Kartı", text: shareText, files: [file] });
+            return;
+          }
+          if (navigator.share) {
+            await navigator.share({ title: "JJJ Başarı Kartı", text: shareText, url: shareUrl });
+            return;
+          }
+        } catch (e) {}
+        note.className = "feedback-banner show ok";
+        note.textContent = "Instagram Hikayeler için 'Kartı İndir (PNG)' butonuna tıklayıp görseli doğrudan paylaşabilirsiniz!";
+      };
+    }, {
+      title: "👨‍👩‍👧 Veli Onayı ile Paylaş",
+      desc: "Sonuç kartını WhatsApp veya Instagram üzerinden paylaşmak için yetişkin doğrulamasını tamamlayın:"
+    });
+  }
+
+
+  // 13. KVKK Public Nickname Sanitizer & Daily Streak + Weekly Quests
+  function sanitizePublicNickname(raw) {
+    let s = String(raw || "").trim().slice(0, 26);
+    // Remove phone numbers, emails, URLs
+    s = s.replace(/\b[\w.+-]+@[\w-]+\.[\w.-]+\b/gi, "");
+    s = s.replace(/https?:\/\/\S+|www\.\S+/gi, "");
+    s = s.replace(/\d{6,}/g, "");
+    s = s.replace(/\s+/g, " ").trim();
+    return s || "Süper Kâşif";
+  }
+
+  function getIsoWeekKey(d) {
+    const dt = d ? new Date(d) : new Date();
+    const t = new Date(Date.UTC(dt.getFullYear(), dt.getMonth(), dt.getDate()));
+    const dayNum = t.getUTCDay() || 7;
+    t.setUTCDate(t.getUTCDate() + 4 - dayNum);
+    const yearStart = new Date(Date.UTC(t.getUTCFullYear(), 0, 1));
+    const weekNo = Math.ceil((((t - yearStart) / 86400000) + 1) / 7);
+    return `${t.getUTCFullYear()}-W${String(weekNo).padStart(2, "0")}`;
+  }
+
+  function updateDailyStreak() {
+    const p = loadProfile();
+    const today = new Date().toISOString().slice(0, 10);
+    if (p.lastVisitDate !== today) {
+      if (p.lastVisitDate) {
+        const prev = new Date(p.lastVisitDate + "T00:00:00");
+        const cur = new Date(today + "T00:00:00");
+        const diff = Math.round((cur - prev) / 86400000);
+        p.streakDays = diff === 1 ? (Number(p.streakDays || 1) + 1) : 1;
+      } else {
+        p.streakDays = 1;
+      }
+      p.lastVisitDate = today;
+      if (p.showOnHonorBoard === undefined) p.showOnHonorBoard = true;
+      saveProfile(p);
+    }
+    if ((p.streakDays || 1) >= 3) {
+      markQuestDone("q_streak3");
+    }
+    return p.streakDays || 1;
+  }
+
+  function getWeeklyQuestState() {
+    const p = loadProfile();
+    const wk = getIsoWeekKey();
+    if (!p.weeklyQuests || p.weeklyQuests.weekKey !== wk) {
+      p.weeklyQuests = { weekKey: wk, done: {}, claimed: {} };
+      saveProfile(p);
+    }
+    return p.weeklyQuests;
+  }
+
+  function markQuestDone(questId) {
+    const p = loadProfile();
+    const wk = getIsoWeekKey();
+    if (!p.weeklyQuests || p.weeklyQuests.weekKey !== wk) {
+      p.weeklyQuests = { weekKey: wk, done: {}, claimed: {} };
+    }
+    if (!p.weeklyQuests.done[questId]) {
+      p.weeklyQuests.done[questId] = true;
+      saveProfile(p);
+    }
+  }
+
+  function claimQuestReward(questId) {
+    const cfg = window.PLATFORM_CONFIG || {};
+    const q = (cfg.WEEKLY_QUESTS || []).find(x => x.id === questId);
+    if (!q) return false;
+    const p = loadProfile();
+    const wk = getIsoWeekKey();
+    if (!p.weeklyQuests || p.weeklyQuests.weekKey !== wk) return false;
+    if (!p.weeklyQuests.done[questId] || p.weeklyQuests.claimed[questId]) return false;
+    p.weeklyQuests.claimed[questId] = true;
+    saveProfile(p);
+    addRewards(q.rewardXp || 50, q.rewardCoins || 50);
+    celebrateStep();
+    return true;
+  }
+
+  // 14. Quick-Challenge Deep Link Helper
+  function getQuickChallengeUrl(unitKey, section) {
+    return `challenge.html?unit=${encodeURIComponent(unitKey || "")}&section=${encodeURIComponent(section || "QUIZ")}&quick=1`;
+  }
+
+  // 15. Dual-Backend Global Honor Board (Local + Google Sheets + Firebase Realtime DB)
+  const HONOR_LOCAL_KEY = "jjj_honor_board_local_v1";
+
+  function getHighestLegendaryOwned(p) {
+    const cfg = window.PLATFORM_CONFIG || {};
+    const owned = (p && p.ownedItems) || [];
+    const leg = (cfg.SHOP_ITEMS || []).filter(i => i.tier === "legendary" && owned.includes(i.id));
+    if (!leg.length) return "";
+    leg.sort((a, b) => (b.price || 0) - (a.price || 0));
+    return `${leg[0].icon} ${leg[0].name}`;
+  }
+
+  async function submitHonorEntry(entry = {}) {
+    const p = loadProfile();
+    if (p.showOnHonorBoard === false) return { skipped: true };
+    const cfg = window.PLATFORM_CONFIG || {};
+    const av = getAvatarObj(p.avatarId);
+    const rec = {
+      ts: Date.now(),
+      grade: String(entry.grade || p.grade || "4"),
+      unitKey: String(entry.unitKey || ""),
+      section: String(entry.section || "LESSON"),
+      nickname: sanitizePublicNickname(entry.nickname || p.name),
+      avatar: av.emoji || "🚀",
+      score: Number(entry.score || 0),
+      doneCount: Number(entry.doneCount || 1),
+      elapsedSec: Math.max(1, Number(entry.elapsedSec || 60)),
+      legendaryItem: entry.legendaryItem || getHighestLegendaryOwned(p),
+      kind: entry.kind || "SECTION" // "SECTION" | "LEGENDARY"
+    };
+
+    // 1) Local board (instant offline support)
+    let list = [];
+    try { list = JSON.parse(localStorage.getItem(HONOR_LOCAL_KEY) || "[]"); } catch (e) {}
+    list.unshift(rec);
+    try { localStorage.setItem(HONOR_LOCAL_KEY, JSON.stringify(list.slice(0, 200))); } catch (e) {}
+
+    // 2) Firebase Realtime DB (if configured & loaded)
+    try {
+      const f = cfg.FIREBASE_CONFIG || {};
+      if (f.databaseURL && window.firebase && window.firebase.apps && window.firebase.apps.length) {
+        await window.firebase.database().ref("jjj_honor_board").push(rec);
+      }
+    } catch (e) {}
+
+    // 3) Google Sheets (if API_URL configured)
+    if (cfg.API_URL) {
+      try {
+        await fetch(cfg.API_URL, {
+          method: "POST",
+          headers: { "Content-Type": "text/plain;charset=utf-8" },
+          body: JSON.stringify({ action: "saveHonorEntry", ...rec })
+        });
+      } catch (e) {}
+    }
+    return { ok: true, rec };
+  }
+
+  async function fetchHonorBoard(filters = {}) {
+    const cfg = window.PLATFORM_CONFIG || {};
+    const grade = String(filters.grade || "");
+    const unitKey = String(filters.unitKey || "");
+    const section = String(filters.section || "");
+    const timeframe = filters.timeframe || "week"; // "week" | "all"
+    const weekCutoff = Date.now() - 7 * 86400000;
+
+    let rows = [];
+    // Try Firebase first if ready
+    try {
+      const f = cfg.FIREBASE_CONFIG || {};
+      if (f.databaseURL && window.firebase && window.firebase.apps && window.firebase.apps.length) {
+        const snap = await window.firebase.database().ref("jjj_honor_board").limitToLast(250).once("value");
+        const val = snap.val() || {};
+        rows = Object.values(val);
+      }
+    } catch (e) {}
+
+    // Fallback to Google Sheets API
+    if (!rows.length && cfg.API_URL) {
+      try {
+        const qs = new URLSearchParams({ action: "getHonorBoard", grade, unitKey, section, timeframe });
+        const r = await fetch(`${cfg.API_URL}?${qs.toString()}`);
+        const d = await r.json();
+        if (d.ok && Array.isArray(d.entries)) rows = d.entries;
+      } catch (e) {}
+    }
+
+    // Fallback to Local Storage
+    if (!rows.length) {
+      try { rows = JSON.parse(localStorage.getItem(HONOR_LOCAL_KEY) || "[]"); } catch (e) { rows = []; }
+    }
+
+    return rows.filter(r => {
+      if (timeframe === "week" && Number(r.ts || 0) < weekCutoff) return false;
+      if (grade && String(r.grade) !== grade) return false;
+      if (unitKey && String(r.unitKey) !== unitKey) return false;
+      if (section && String(r.section) !== section) return false;
+      return true;
+    });
+  }
+
+  function injectFooter() {
+    const el = document.getElementById("siteFooter");
+    if (el && window.PLATFORM_CONFIG) {
+      el.innerHTML = `
+        <div><strong>${window.PLATFORM_CONFIG.COPYRIGHT_TEXT}</strong> • Türkiye Müfredatına Uyumlu Kendi Kendine Öğrenme Platformu</div>
+        <div class="footer-links">
+          <a href="kvkk.html">KVKK Aydınlatma Metni</a>
+          <a href="gizlilik.html">Gizlilik ve Çerez Politikası</a>
+          <a href="kullanim-kosullari.html">Kullanım Koşulları</a>
+          <a href="hakkimizda.html">Hakkımızda & İletişim</a>
+        </div>
+      `;
+    }
+    const hud = document.querySelector(".topbar .hud-group");
+    if (hud && !hud.querySelector("[data-jjj-theme-toggle]")) {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "theme-toggle-btn";
+      btn.setAttribute("data-jjj-theme-toggle", "1");
+      btn.textContent = getDarkMode() ? "☀️ Açık" : "🌙 Koyu";
+      btn.onclick = () => { toggleDarkMode(); sfx.click(); };
+      hud.prepend(btn);
+    }
+  }
+
+  document.addEventListener("DOMContentLoaded", () => {
+    updateDailyStreak();
+    applyTheme();
+    injectFooter();
+  });
+
+  return {
+    sfx,
+    fireConfetti,
+    fireFireworks,
+    celebrateStep,
+    celebrateStage,
+    renderExternalLabHtml,
+    tts,
+    pulseEl,
+    mountExtraActivity,
+    isSafeName,
+    checkFillBlankAnswer,
+    normalizeNumericText,
+    parseNumericAnswer,
+    isNumericMatch,
+    formatMathHtml,
+    loadProfile,
+    saveProfile,
+    applyTheme,
+    addRewards,
+    getAvatarObj,
+    getEquippedFrameStyle,
+    getEquippedTitle,
+    getEquippedCompanion,
+    renderTopbarHUD,
+    escapeHtml,
+    syncToBackend,
+    saveSectionProgress,
+    generateVerificationCode,
+    generateCertificateDataUrl,
+    loadLessonJson,
+    getDarkMode,
+    setDarkMode,
+    toggleDarkMode,
+    saveResumeState,
+    loadResumeState,
+    clearResumeState,
+    getCurrentSchoolWeek,
+    isCurrentWeekUnit,
+    parentalGate,
+    generateShareCardDataUrl,
+    openShareModal,
+    sanitizePublicNickname,
+    updateDailyStreak,
+    getWeeklyQuestState,
+    markQuestDone,
+    claimQuestReward,
+    getQuickChallengeUrl,
+    getHighestLegendaryOwned,
+    submitHonorEntry,
+    fetchHonorBoard
+  };
+})();

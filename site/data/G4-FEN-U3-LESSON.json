@@ -1,0 +1,414 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Fen Bilimleri",
+    "subjectId": "FEN",
+    "unit": 3,
+    "lang": "tr",
+    "coverImage": "assets/img/g4_fen_u3_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-FEN-U3-LESSON",
+    "title": "3. Ünite: Dünyamızı Keşfedelim",
+    "subtitle": "Dünya'nın Katmanları • Kayaçlar, Madenler ve Fosiller • Dünya'nın Dönme ve Dolanma Hareketleri"
+  },
+  "cheatSheetHtml": "<div class=\"cheat-sheet\">\n      <h3>🌍 3. Ünite Hızlı Özet — Dünyamızı Keşfedelim</h3>\n      <ul>\n        <li><strong>Dünya'nın Katmanları:</strong> Hava küre (atmosfer), su küre, canlı küre, taş küre (yer kabuğu), manto (magma), dış çekirdek ve iç çekirdek.</li>\n        <li><strong>Yer Kabuğu:</strong> Kayaçlar ufalanarak <strong>Kayaç → Kaya → Taş → Çakıl → Kum</strong> dönüşümünü yaşar.</li>\n        <li><strong>Madenler:</strong> Ekonomik değeri olan kayaç/minerallerdir (bor, demir, bakır, altın, gümüş, mermer, taş kömürü, linyit). Dünya bor rezervlerinin yaklaşık 3/4'ü Türkiye'dedir.</li>\n        <li><strong>Fosiller:</strong> Milyonlarca yıl önce yaşamış canlıların kayaçlar içindeki taşlaşmış kalıntılarıdır. Fosilleri inceleyen bilim <strong>paleontoloji</strong>, uzman <strong>paleontolog</strong>dur.</li>\n        <li><strong>Dönme Hareketi:</strong> Kendi ekseni etrafında batıdan doğuya <strong>24 saat (1 gün)</strong> → Gece ve gündüz oluşur.</li>\n        <li><strong>Dolanma Hareketi:</strong> Güneş etrafında batıdan doğuya <strong>365 gün 6 saat (1 yıl)</strong> → Mevsimler oluşur.</li>\n      </ul>\n    </div>",
+  "slides": [
+    {
+      "stage": "A",
+      "title": "Dünya'mızın Şekli ve Katmanları",
+      "curiosityHook": "Uzaydan çekilen fotoğraflarda Dünya'mız dev bir mavi bilyeye benzer; peki bu bilyenin içi nasıl bir yapıya sahiptir?",
+      "image": "assets/img/g4_fen_u3_cover.webp",
+      "imageCaption": "Dünya'nın dışından merkezine doğru sıcaklık artar.",
+      "bodyHtml": "<p>Dünya'mız alttan ve üstten hafifçe basık bir <strong>küre</strong> şeklindedir. Bir şeftaliyi ortadan kestiğimizde nasıl kabuğu, etli kısmı ve çekirdeği varsa Dünya'mız da iç içe geçmiş <strong>katmanlardan</strong> oluşur.</p>",
+      "activity": {
+        "type": "tf",
+        "prompt": "Dünya'nın küre şeklinde olduğuna kanıt olarak uzaydan çekilen fotoğraflar ve limana yaklaşan geminin önce direğinin görünmesi gösterilebilir.",
+        "answer": true,
+        "explanation": "Doğru! Ufuktan yaklaşan geminin önce üst kısmının görünmesi Dünya'nın küresel şeklinin kanıtıdır."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Ayaklarımızın Altındaki Kayaçlar",
+      "curiosityHook": "Sahildeki incecik kum tanelerinin aslında binlerce yıl önce kocaman bir dağın parçası olduğunu biliyor muydun?",
+      "bodyHtml": "<p>Üzerinde yaşadığımız <strong>yer kabuğu</strong> büyük kayaçlardan oluşur. Rüzgâr, yağmur, akarsular ve gece-gündüz sıcaklık farkları bu kayaçları zamanla parçalayarak küçültür.</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Kayaçların zamanla parçalanıp kuma dönüşmesinde hangisinin etkisi vardır?",
+        "options": [
+          "Yalnızca elektrik kabloları",
+          "Rüzgâr, yağmur ve sıcaklık farkları",
+          "Evlerdeki lambalar",
+          "Sadece ay ışığı"
+        ],
+        "answerIndex": 1,
+        "explanation": "Doğal dış kuvvetler (rüzgâr, su, sıcaklık farkı) kayaçları aşındırıp ufalar."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Geçmişten Kalan Taşlaşmış İzler",
+      "curiosityHook": "Bilim insanları milyonlarca yıl önce yaşamış dinozorların boyunu ve ne yediğini nasıl bilebiliyor?",
+      "bodyHtml": "<p>Milyonlarca yıl önce yaşamış canlıların toprak, buz veya reçine altında havayla teması kesilerek günümüze ulaşan taşlaşmış izlerine <strong>fosil</strong> denir.</p>",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "Milyonlarca yıl önce yaşamış canlıların kayaçlar içinde taşlaşmış kalıntılarına ___ denir.",
+        "wordBank": [
+          "fosil",
+          "mıknatıs",
+          "vitamin",
+          "ampul"
+        ],
+        "answer": "fosil",
+        "explanation": "Fosiller geçmiş çağlardaki canlılar ve iklim hakkında kanıt sunar."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Güneş Neden Hareket Ediyormuş Gibi Görünür?",
+      "curiosityHook": "Sabah doğudan doğan Güneş öğlen tepemizde, akşam batıda görünür. Gerçekten hareket eden Güneş mi, yoksa Dünya mı?",
+      "svgHtml": "<svg viewBox=\"0 0 640 200\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:12px;background:#0f172a;\">\n  <text x=\"320\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#fde047\">Dünya'nın İki Hareketi</text>\n  <ellipse cx=\"320\" cy=\"116\" rx=\"220\" ry=\"58\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"2\" stroke-dasharray=\"6,6\"/>\n  <circle cx=\"320\" cy=\"116\" r=\"34\" fill=\"#facc15\"/>\n  <text x=\"320\" y=\"121\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#713f12\">GÜNEŞ</text>\n  <circle cx=\"110\" cy=\"116\" r=\"20\" fill=\"#2563eb\" stroke=\"#93c5fd\" stroke-width=\"2\"/>\n  <path d=\"M110 96 A20 20 0 0 0 110 136 Z\" fill=\"#1e293b\"/>\n  <text x=\"110\" y=\"154\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#e0f2fe\">Dönme: 24 Saat</text>\n  <text x=\"110\" y=\"168\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#93c5fd\">(Gece - Gündüz)</text>\n  <circle cx=\"530\" cy=\"116\" r=\"20\" fill=\"#2563eb\" stroke=\"#93c5fd\" stroke-width=\"2\"/>\n  <text x=\"530\" y=\"154\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#fef08a\">Dolanma: 365 Gün 6 Saat</text>\n  <text x=\"530\" y=\"168\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#fde047\">(1 Yıl ve Mevsimler)</text>\n  <text x=\"320\" y=\"190\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#cbd5e1\">Her iki hareket de Batıdan Doğuya (saat yönünün tersine) gerçekleşir.</text>\n</svg>",
+      "bodyHtml": "<p>Hareket eden bir trenden dışarı baktığımızda ağaçlar geriye gidiyormuş gibi görünür. Benzer şekilde <strong>Dünya kendi ekseni etrafında batıdan doğuya döndüğü için</strong> Güneş doğudan doğup batıdan batıyormuş gibi görünür.</p>",
+      "activity": {
+        "type": "tf",
+        "prompt": "Güneş'in gün içinde gökyüzünde yer değiştiriyormuş gibi görünmesinin nedeni Dünya'nın kendi ekseni etrafında dönmesidir.",
+        "answer": true,
+        "explanation": "Doğru! Dünya batıdan doğuya doğru döndüğü için Güneş'i farklı konumlarda görürüz."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Bir Yıl Neden 365 Gün 6 Saattir?",
+      "curiosityHook": "Her 4 yılda bir Şubat ayının neden 29 gün çektiğini hiç düşündün mü?",
+      "bodyHtml": "<p>Dünya'nın Güneş etrafındaki bir tam dolanımı <strong>365 gün 6 saat</strong> sürer. Artan 6 saatler 4 yılda bir toplanarak <strong>4 · 6 = 24 saat</strong> (1 tam gün) eder ve Şubat ayına eklenir (Artık Yıl).</p>",
+      "activity": {
+        "type": "numeric",
+        "prompt": "Dünya'nın Güneş etrafında dolanmasından artan 6 saat, 4 yılda toplam kaç saat (1 gün) eder?",
+        "answer": 24,
+        "unit": "saat",
+        "explanation": "4 × 6 = 24 saat, yani 1 tam gün eder."
+      }
+    },
+    {
+      "id": "auto_stem_G4-FEN-U3_cw_disc",
+      "stage": "A",
+      "badge": "🧩 1. Aşama: Keşif Bulmacası",
+      "title": "Yeni Kavramları Keşfet: Çapraz Bulmaca",
+      "curiosityHook": "Bu ünitede karşılaşacağın temel bilimsel kavramları eğlenceli bulmacayla önceden tanı!",
+      "bodyHtml": "<p>Aşağıdaki <strong>Yeni Kavramlar Kutusundan</strong> terimleri incele ve bulmacadaki yerlerine yerleştir. Bu aşamada amacımız yeni kelimeleri tanımak; 2. Bölümde aynı kavramları sadece <em>tanımlarından</em> kendin bulacaksın!</p>",
+      "activity": {
+        "type": "crossword",
+        "mode": "discovery",
+        "title": "Keşif Çapraz Bulmacası (Kelime Kutusu Açık)",
+        "prompt": "Önce bir ipucu satırına tıkla, sonra yukarıdaki kavram kutusundan uygun kelimeyi seç veya harfleri yaz!",
+        "entries": [
+          {
+            "num": 1,
+            "word": "FOSİL",
+            "icon": "🦴",
+            "clue": "Milyonlarca yıl önce yaşamış canlıların kayaçlar içindeki taşlaşmış kalıntısı."
+          },
+          {
+            "num": 2,
+            "word": "MANTO",
+            "icon": "🌋",
+            "clue": "Yer kabuğunun altında bulunan, çok sıcak erimiş magma katmanı."
+          },
+          {
+            "num": 3,
+            "word": "MADEN",
+            "icon": "⛏️",
+            "clue": "Sanayide ham madde olarak kullanılan, ekonomik değeri olan kayaç veya mineral."
+          },
+          {
+            "num": 4,
+            "word": "DÖNME",
+            "icon": "🌍",
+            "clue": "Dünya'nın kendi ekseni etrafında 24 saatte yaptığı ve gece-gündüzü oluşturan hareket."
+          }
+        ],
+        "explanation": "Harika! Ünitenin 4 temel kavramını başarıyla keşfettin ve zihnine yerleştirdin!"
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Dünya'nın Katmanları (Dıştan İçe)",
+      "svgHtml": "<svg viewBox=\"0 0 640 220\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:12px;background:#eef2ff;\">\n  <text x=\"320\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#1e3a8a\">Dünya'nın Katmanları ve Yer Kabuğu</text>\n  <circle cx=\"170\" cy=\"126\" r=\"84\" fill=\"#38bdf8\" opacity=\"0.35\"/>\n  <circle cx=\"170\" cy=\"126\" r=\"74\" fill=\"#854d0e\"/>\n  <circle cx=\"170\" cy=\"126\" r=\"64\" fill=\"#ea580c\"/>\n  <circle cx=\"170\" cy=\"126\" r=\"42\" fill=\"#f59e0b\"/>\n  <circle cx=\"170\" cy=\"126\" r=\"22\" fill=\"#fef08a\"/>\n  <g font-family=\"sans-serif\" font-size=\"12\" fill=\"#1e293b\">\n    <line x1=\"250\" y1=\"62\" x2=\"310\" y2=\"54\" stroke=\"#0284c7\" stroke-width=\"2\"/>\n    <text x=\"318\" y=\"58\" font-weight=\"bold\" fill=\"#0369a1\">Hava Küre (Atmosfer)</text>\n    <line x1=\"242\" y1=\"90\" x2=\"310\" y2=\"86\" stroke=\"#854d0e\" stroke-width=\"2\"/>\n    <text x=\"318\" y=\"90\" font-weight=\"bold\" fill=\"#713f12\">Su & Taş Küre (Okyanuslar ve Yer Kabuğu)</text>\n    <line x1=\"226\" y1=\"120\" x2=\"310\" y2=\"120\" stroke=\"#ea580c\" stroke-width=\"2\"/>\n    <text x=\"318\" y=\"124\" font-weight=\"bold\" fill=\"#c2410c\">Manto (Sıcak Magma Katmanı)</text>\n    <line x1=\"208\" y1=\"146\" x2=\"310\" y2=\"152\" stroke=\"#d97706\" stroke-width=\"2\"/>\n    <text x=\"318\" y=\"156\" font-weight=\"bold\" fill=\"#b45309\">Dış Çekirdek (Sıvı ve Çok Sıcak)</text>\n    <line x1=\"186\" y1=\"132\" x2=\"310\" y2=\"184\" stroke=\"#ca8a04\" stroke-width=\"2\"/>\n    <text x=\"318\" y=\"188\" font-weight=\"bold\" fill=\"#854d0e\">İç Çekirdek (En Sıcak, Katı Merkez)</text>\n  </g>\n</svg>",
+      "bodyHtml": "<p>Dünya dıştan içe doğru şu katmanlardan oluşur: <strong>Hava Küre (Atmosfer)</strong>, <strong>Su Küre</strong>, <strong>Taş Küre (Yer Kabuğu)</strong>, <strong>Manto (sıcak magma)</strong>, <strong>Dış Çekirdek</strong> ve en sıcak katman olan <strong>İç Çekirdek</strong>. Canlıların yaşadığı alan ise <strong>Canlı Küre</strong>dir.</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Dünya'nın en sıcak katmanı aşağıdakilerden hangisidir?",
+        "options": [
+          "Su küre",
+          "Taş küre",
+          "İç çekirdek",
+          "Hava küre"
+        ],
+        "answerIndex": 2,
+        "explanation": "Dünya'nın merkezine doğru inildikçe sıcaklık artar; en sıcak katman iç çekirdektir."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Kayaçtan Kuma Yolculuk",
+      "bodyHtml": "<p>Yer kabuğunu oluşturan büyük kütlelere <strong>kayaç</strong> denir. Kayaçların rengini ve sertliğini içindeki <strong>mineraller</strong> belirler. Dış etkilerle parçalanma sırası büyükten küçüğe şöyledir: <strong>Kayaç → Kaya → Taş → Çakıl → Kum</strong>.</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Yer kabuğu parçalarının büyükten küçüğe doğru sıralaması hangisidir?",
+        "options": [
+          "Kum → Çakıl → Taş → Kaya → Kayaç",
+          "Taş → Kayaç → Kum → Çakıl → Kaya",
+          "Kaya → Kayaç → Çakıl → Kum → Taş",
+          "Kayaç → Kaya → Taş → Çakıl → Kum"
+        ],
+        "answerIndex": 3,
+        "explanation": "Kayaç en büyük, kum ise en küçük parçadır."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Ekonomik Değeri Olan Kayaçlar: Madenler",
+      "bodyHtml": "<p>Ekonomik değeri olan ve sanayide ham madde olarak kullanılan kayaç ve minerallere <strong>maden</strong> denir. <strong>Bor</strong> (cam, temizlik, roket yakıtı — dünya rezervinin yaklaşık 3/4'ü Türkiye'dedir), <strong>demir</strong> (inşaat/otomotiv), <strong>bakır</strong> (elektrik kabloları), <strong>altın/gümüş</strong> (kuyumculuk/elektronik), <strong>mermer</strong> (yapı), <strong>taş kömürü ve linyit</strong> (ısınma/enerji) başlıca madenlerimizdir.</p>",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Madenleri yaygın kullanım alanlarıyla eşleştir.",
+        "pairs": [
+          {
+            "id": "m1",
+            "left": "Bakır",
+            "right": "Elektrik kabloları ve iletken teller"
+          },
+          {
+            "id": "m2",
+            "left": "Bor",
+            "right": "Isıya dayanıklı cam, temizlik ve uzay teknolojisi"
+          },
+          {
+            "id": "m3",
+            "left": "Demir",
+            "right": "Köprü, bina iskeleti ve tren rayları"
+          },
+          {
+            "id": "m4",
+            "left": "Mermer",
+            "right": "Zemin kaplama, heykel ve mimari yapılar"
+          }
+        ],
+        "explanation": "Her maden fiziksel özelliklerine göre farklı sanayi kollarında kullanılır."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Fosiller Nasıl Oluşur?",
+      "bodyHtml": "<p>Bir canlının fosilleşebilmesi için öldükten sonra üzerinin <strong>çamur, kum, buz veya ağaç reçinesi (kehribar)</strong> ile hızla örtülmesi ve <strong>havayla temasının kesilmesi</strong> gerekir. Bu süreç birkaç günde değil, <strong>milyonlarca yılda</strong> gerçekleşir.</p>",
+      "activity": {
+        "type": "tf",
+        "prompt": "Fosillerin oluşması için ölen canlının havayla temasının kesilmesi ve milyonlarca yıl geçmesi gerekir.",
+        "answer": true,
+        "explanation": "Doğru! Hava ile temas kesildiğinde çürüme yavaşlar ve taşlaşma gerçekleşir."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Paleontoloji ve Jeoloji",
+      "bodyHtml": "<p>Fosilleri inceleyen bilim dalına <strong>paleontoloji</strong>, bu alanda çalışan bilim insanlarına <strong>paleontolog</strong> denir. Yer kabuğunu, kayaçları ve Dünya'nın yapısını inceleyen bilim dalı ise <strong>jeoloji</strong>, uzmanı <strong>jeolog</strong>dur. Kömür, petrol ve doğal gaz da canlı kalıntılarından oluşan <strong>fosil yakıtlardır</strong>.</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Fosilleri kazılarda çıkarıp inceleyen bilim insanlarına ne ad verilir?",
+        "options": [
+          "Paleontolog",
+          "Astronom",
+          "Diyetisyen",
+          "Kaptan"
+        ],
+        "answerIndex": 0,
+        "explanation": "Paleontologlar fosilleri inceleyerek geçmiş dönem canlıları hakkında bilgi toplar."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Dünya'nın Dönme Hareketi (1 Gün)",
+      "svgHtml": "<svg viewBox=\"0 0 640 200\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:12px;background:#0f172a;\">\n  <text x=\"320\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#fde047\">Dünya'nın İki Hareketi</text>\n  <ellipse cx=\"320\" cy=\"116\" rx=\"220\" ry=\"58\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"2\" stroke-dasharray=\"6,6\"/>\n  <circle cx=\"320\" cy=\"116\" r=\"34\" fill=\"#facc15\"/>\n  <text x=\"320\" y=\"121\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#713f12\">GÜNEŞ</text>\n  <circle cx=\"110\" cy=\"116\" r=\"20\" fill=\"#2563eb\" stroke=\"#93c5fd\" stroke-width=\"2\"/>\n  <path d=\"M110 96 A20 20 0 0 0 110 136 Z\" fill=\"#1e293b\"/>\n  <text x=\"110\" y=\"154\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#e0f2fe\">Dönme: 24 Saat</text>\n  <text x=\"110\" y=\"168\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#93c5fd\">(Gece - Gündüz)</text>\n  <circle cx=\"530\" cy=\"116\" r=\"20\" fill=\"#2563eb\" stroke=\"#93c5fd\" stroke-width=\"2\"/>\n  <text x=\"530\" y=\"154\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#fef08a\">Dolanma: 365 Gün 6 Saat</text>\n  <text x=\"530\" y=\"168\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#fde047\">(1 Yıl ve Mevsimler)</text>\n  <text x=\"320\" y=\"190\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#cbd5e1\">Her iki hareket de Batıdan Doğuya (saat yönünün tersine) gerçekleşir.</text>\n</svg>",
+      "bodyHtml": "<p>Dünya kendi ekseni etrafında <strong>batıdan doğuya</strong> (saat yönünün tersine) döner. Bir tam dönüşü <strong>24 saat (1 gün)</strong> sürer. Bu hareket sonucunda <strong>gece ve gündüz</strong> art arda oluşur ve gün içi sıcaklık farkları ortaya çıkar.</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Dünya kendi ekseni etrafındaki bir tam dönüşünü ne kadar sürede tamamlar ve bunun sonucunda ne oluşur?",
+        "options": [
+          "12 ay — Gelgit",
+          "24 saat — Gece ve gündüz",
+          "1 saat — Deprem",
+          "365 gün — Mevsimler"
+        ],
+        "answerIndex": 1,
+        "explanation": "Kendi ekseni etrafında 24 saatlik dönüş gece ve gündüzü oluşturur."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Dünya'nın Dolanma Hareketi (1 Yıl)",
+      "bodyHtml": "<p>Dünya kendi ekseni etrafında dönerken aynı zamanda Güneş etrafında elips biçimli yörüngede <strong>batıdan doğuya</strong> dolanır. Bu hareket <strong>365 gün 6 saat (1 yıl)</strong> sürer ve Dünya'nın eksen eğikliğiyle birlikte <strong>mevsimlerin</strong> (ilkbahar, yaz, sonbahar, kış) oluşmasını sağlar.</p>",
+      "activity": {
+        "type": "sortBuckets",
+        "prompt": "Özellikleri Dönme ve Dolanma hareketlerine göre sınıflandır.",
+        "buckets": [
+          {
+            "id": "donme",
+            "label": "Dönme Hareketi"
+          },
+          {
+            "id": "dolanma",
+            "label": "Dolanma Hareketi"
+          }
+        ],
+        "items": [
+          {
+            "id": "d1",
+            "label": "24 saat (1 gün) sürer",
+            "bucketId": "donme",
+            "bucket": "donme"
+          },
+          {
+            "id": "d2",
+            "label": "365 gün 6 saat (1 yıl) sürer",
+            "bucketId": "dolanma",
+            "bucket": "dolanma"
+          },
+          {
+            "id": "d3",
+            "label": "Gece ve gündüz oluşur",
+            "bucketId": "donme",
+            "bucket": "donme"
+          },
+          {
+            "id": "d4",
+            "label": "Mevsimler oluşur",
+            "bucketId": "dolanma",
+            "bucket": "dolanma"
+          }
+        ],
+        "explanation": "Dönme günlük döngüyü, dolanma ise yıllık mevsim döngüsünü belirler."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Güneş'in Gün İçindeki Görünür Konumu",
+      "bodyHtml": "<p>Sabah saatlerinde Güneş <strong>doğuda</strong> görünür ve gölgeler batıya uzanır. Öğle vaktinde Güneş en yüksek konumdadır ve gölgeler en kısa hâlini alır. Akşamüstü Güneş <strong>batıda</strong> görünür. Unutma: Doğudaki şehirlerde Güneş daha erken doğar ve daha erken batar.</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Türkiye'de aynı gün içinde Güneş'in en erken doğduğu şehir aşağıdakilerden hangisidir?",
+        "options": [
+          "Sadece güneydeki şehirler",
+          "En batıdaki şehir (ör. İzmir / Çanakkale)",
+          "En doğudaki şehir (ör. Kars / Van)",
+          "Tüm şehirlerde tam aynı saniyede"
+        ],
+        "answerIndex": 2,
+        "explanation": "Dünya batıdan doğuya döndüğü için doğudaki yerler Güneş ışığını daha erken alır."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Dünya ve Uzayı Keşfeden Bilim İnsanları",
+      "bodyHtml": "<p>Tarih boyunca pek çok bilim insanı Dünya'yı ve gökyüzünü anlamamıza katkı sundu: <strong>Biruni</strong> Dünya'nın çevresini hesapladı; <strong>Ali Kuşçu</strong> ve <strong>Uluğ Bey</strong> gök cisimlerini gözlemledi; <strong>Piri Reis</strong> ünlü dünya haritasını çizdi; <strong>Macellan</strong>'ın yolculuğu Dünya'nın küre şeklini kanıtladı; <strong>Kopernik</strong> ve <strong>Galileo</strong> Dünya'nın Güneş etrafında dolandığını savundu.</p>",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Bilim insanlarını katkılarıyla eşleştir.",
+        "pairs": [
+          {
+            "id": "b1",
+            "left": "Biruni",
+            "right": "Dünya'nın yarıçapı ve çevresini hesapladı"
+          },
+          {
+            "id": "b2",
+            "left": "Galileo",
+            "right": "Teleskopla gökyüzünü inceledi"
+          },
+          {
+            "id": "b3",
+            "left": "Piri Reis",
+            "right": "Ayrıntılı dünya haritası çizdi"
+          },
+          {
+            "id": "b4",
+            "left": "Macellan",
+            "right": "Deniz yolculuğuyla Dünya'nın yuvarlaklığını kanıtladı"
+          }
+        ],
+        "explanation": "Bilim, farklı dönemlerde ve kültürlerde yaşayan insanların ortak mirasıdır."
+      }
+    },
+    {
+      "id": "auto_stem_G4-FEN-U3_lab_explore",
+      "stage": "B",
+      "badge": "🧪 Sanal Laboratuvar (Keşif)",
+      "title": "Dünya'nın Dönme, Dolanma ve Gölge Laboratuvarı",
+      "curiosityHook": "Bilim ve matematik deneyerek öğrenilir! Aşağıdaki sanal laboratuvarda değişkenlerle oyna ve sonucu kendi gözlerinle gör.",
+      "liveSim": {
+        "scene": "earth_orbit",
+        "title": "Dünya'nın Dönme, Dolanma ve Gölge Laboratuvarı"
+      },
+      "externalLabs": [
+        {
+          "provider": "PhET Interactive Simulations",
+          "title": "Kütle Çekimi ve Yörüngeler (Türkçe)",
+          "url": "https://phet.colorado.edu/tr/simulations/gravity-and-orbits",
+          "embedUrl": "https://phet.colorado.edu/sims/html/gravity-and-orbits/latest/gravity-and-orbits_all.html?locale=tr",
+          "embeddable": true,
+          "prompt": "Dünya'nın Güneş etrafındaki dolanma yörüngesini canlı olarak gözlemle!"
+        },
+        {
+          "provider": "JavaLab",
+          "title": "JavaLab Yer Bilimleri ve Astronomi",
+          "url": "https://javalab.org/en/category/earth_science_en/",
+          "embeddable": false,
+          "prompt": "Dünya'nın hareketleri ve gök olaylarını etkileşimli modellerle keşfet!"
+        }
+      ],
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "discovery",
+        "title": "Kavram Keşif Yapbozu",
+        "prompt": "Laboratuvarda gözlemlediğin kavramların harf taşlarını birleştirerek ünitenin altın şifresini aç!",
+        "items": [
+          {
+            "word": "FOSİL",
+            "icon": "🦴",
+            "clue": "Milyonlarca yıl önce yaşamış canlıların kayaçlar içindeki taşlaşmış kalıntısı.",
+            "keyIndex": 0
+          },
+          {
+            "word": "MANTO",
+            "icon": "🌋",
+            "clue": "Yer kabuğunun altında bulunan, çok sıcak erimiş magma katmanı.",
+            "keyIndex": 0
+          },
+          {
+            "word": "MADEN",
+            "icon": "⛏️",
+            "clue": "Sanayide ham madde olarak kullanılan, ekonomik değeri olan kayaç veya mineral.",
+            "keyIndex": 0
+          },
+          {
+            "word": "DÖNME",
+            "icon": "🌍",
+            "clue": "Dünya'nın kendi ekseni etrafında 24 saatte yaptığı ve gece-gündüzü oluşturan hareket.",
+            "keyIndex": 0
+          }
+        ],
+        "explanation": "Süper! Hem sanal laboratuvarda deney yaptın hem de kavram yapbozunu tamamladın!"
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Doğal Kaynakları ve Fosil Mirasını Korumak",
+      "bodyHtml": "<p>Madenler ve fosil yakıtlar milyonlarca yılda oluşur; bu nedenle <strong>tükenebilir</strong> kaynaklardır. Madenleri verimli kullanmak, metalleri geri dönüştürmek ve doğada bulunan fosil alanlarını korumak gelecek nesillere karşı sorumluluğumuzdur.</p>",
+      "activity": {
+        "type": "tf",
+        "prompt": "Madenler çok kısa sürede kendiliğinden yenilendiği için sınırsızca tüketilebilir.",
+        "answer": false,
+        "explanation": "Yanlış! Madenler milyonlarca yılda oluşur ve sınırlı kaynaklardır."
+      }
+    }
+  ]
+}

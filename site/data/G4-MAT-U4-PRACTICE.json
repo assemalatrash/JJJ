@@ -1,0 +1,868 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Matematik",
+    "subjectId": "MAT",
+    "unit": 4,
+    "lang": "tr",
+    "coverImage": "assets/img/g4_mat_u4_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-MAT-U4-PRACTICE",
+    "title": "4. Ünite: Kesirler, Zaman Ölçme, Veri ve Olasılık — Kapsamlı Alıştırmalar ve Etkinlikler",
+    "subtitle": "Kesir Çeşitleri • Kesir İşlemleri • Zaman Ölçme • Sütun Grafiği • Olasılık"
+  },
+  "slides": [
+    {
+      "title": "Görsel Isınma: Kesir Şeridi",
+      "funIntro": "Boyalı şeride bakarak kesri ve kalan kısmını hızlıca bul!",
+      "svgHtml": "<svg viewBox=\"0 0 560 118\" width=\"100%\" style=\"max-width:560px;background:#f8fafc;border-radius:12px;border:1px solid #e2e8f0;\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"280\" y=\"26\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#0f172a\">Boyalı Şerit: 5/8</text><rect x=\"40.0\" y=\"44\" width=\"60.0\" height=\"46\" fill=\"#10b981\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"100.0\" y=\"44\" width=\"60.0\" height=\"46\" fill=\"#10b981\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"160.0\" y=\"44\" width=\"60.0\" height=\"46\" fill=\"#10b981\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"220.0\" y=\"44\" width=\"60.0\" height=\"46\" fill=\"#10b981\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"280.0\" y=\"44\" width=\"60.0\" height=\"46\" fill=\"#10b981\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"340.0\" y=\"44\" width=\"60.0\" height=\"46\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"400.0\" y=\"44\" width=\"60.0\" height=\"46\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"460.0\" y=\"44\" width=\"60.0\" height=\"46\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"280\" y=\"109\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#475569\">Bütün 8 eş parçaya bölündü, 5 parçası boyandı.</text></svg>",
+      "hint": "Bütün 8 eş parçaya bölünmüş, 5'i boyalı. Boyasız kaç parça var?",
+      "solutionSteps": "<ol><li>Bütün = 8/8.</li><li>Boyalı = 5/8.</li><li>Boyasız = 8/8 − 5/8 = <strong>3/8</strong>.</li></ol>",
+      "explanation": "Boyasız kısım 3/8 kesrini gösterir.",
+      "activity": {
+        "type": "mcq",
+        "title": "Boyasız Kısım",
+        "prompt": "Yukarıdaki kesir modelinde boyasız kısmı gösteren kesir hangisidir?",
+        "options": [
+          "2/8",
+          "3/8",
+          "4/8",
+          "5/8"
+        ],
+        "answerIndex": 1,
+        "explanation": "8 parçadan 3'ü boyasızdır → 3/8."
+      }
+    },
+    {
+      "title": "Birim Kesirleri Sıralama",
+      "funIntro": "Payı 1 olan kesirlerde payda küçüldükçe dilim büyür!",
+      "hint": "En küçük payda en büyük dilimi verir.",
+      "solutionSteps": "<ol><li>Paydalar: 3, 5, 9.</li><li>Sıralama: <strong>1/3 &gt; 1/5 &gt; 1/9</strong>.</li></ol>",
+      "explanation": "1/3 en büyük, 1/9 en küçük birim kesirdir.",
+      "activity": {
+        "type": "mcq",
+        "title": "Büyükten Küçüğe Birim Kesirler",
+        "prompt": "1/5, 1/9, 1/3 birim kesirlerinin büyükten küçüğe doğru sıralanışı hangisidir?",
+        "options": [
+          "1/9 > 1/5 > 1/3",
+          "1/3 > 1/5 > 1/9",
+          "1/5 > 1/3 > 1/9",
+          "1/3 > 1/9 > 1/5"
+        ],
+        "answerIndex": 1,
+        "explanation": "Paydası en küçük olan 1/3 en büyüktür: 1/3 > 1/5 > 1/9."
+      }
+    },
+    {
+      "title": "Çokluğun Kesri Alıştırması",
+      "funIntro": "80 TL harçlığın bir kısmıyla kitap alıyoruz; geriye ne kadar kalır?",
+      "hint": "Önce 80'in 3/8'ini bul (80 ÷ 8 = 10, 10 · 3 = 30), sonra 80'den çıkar!",
+      "solutionSteps": "<ol><li>Harcanan: (80 ÷ 8) · 3 = 30 TL.</li><li>Kalan: 80 − 30 = <strong>50 TL</strong>.</li></ol>",
+      "explanation": "30 TL harcandığı için 50 TL kalır.",
+      "activity": {
+        "type": "numeric",
+        "title": "Kalan Harçlık",
+        "prompt": "80 TL'sinin 3/8'ü ile kitap alan Ece'nin geriye kaç TL'si kalır?",
+        "answer": 50,
+        "unit": "TL",
+        "explanation": "80 ÷ 8 = 10; 10 · 3 = 30 TL harcandı; 80 − 30 = 50 TL kaldı."
+      }
+    },
+    {
+      "title": "Zaman Yolculuğu Masa Oyunu",
+      "funIntro": "Tren saat 09.40'ta kalkıyor! Varış saatini hesaplayarak istasyona ulaş.",
+      "hint": "09.40'a önce 2 saat ekle (11.40), sonra 35 dakika ekle!",
+      "solutionSteps": "<ol><li>09.40 + 2 saat = 11.40.</li><li>40 dk + 35 dk = 75 dk = 1 saat 15 dk.</li><li>11.00 + 1 saat 15 dk = <strong>12.15</strong>.</li></ol>",
+      "explanation": "Tren saat 12.15'te varır.",
+      "activity": {
+        "type": "mcq",
+        "title": "Tren Varış Saati",
+        "prompt": "Saat 09.40'ta hareket eden bir tren 2 saat 35 dakika sonra varıyor. Varış saati kaçtır?",
+        "options": [
+          "11.75",
+          "12.05",
+          "12.15",
+          "12.25"
+        ],
+        "answerIndex": 2,
+        "explanation": "09.40 + 2 saat 35 dakika = 12.15."
+      }
+    },
+    {
+      "title": "Takvim Bulmacası: Yıl, Ay ve Gün",
+      "funIntro": "3 ay 15 gün süren bir doğa gözlemi kaç gün sürer? (1 ay = 30 gün)",
+      "hint": "3 · 30 = 90 gün; üzerine 15 gün ekle.",
+      "solutionSteps": "<ol><li>3 ay = 3 · 30 = 90 gün.</li><li>90 + 15 = <strong>105 gün</strong>.</li></ol>",
+      "explanation": "3 ay 15 gün = 105 gün.",
+      "activity": {
+        "type": "numeric",
+        "title": "Toplam Gün",
+        "prompt": "1 ay 30 gün kabul edildiğinde 3 ay 15 gün toplam kaç gün eder?",
+        "answer": 105,
+        "unit": "gün",
+        "explanation": "90 + 15 = 105 gün."
+      }
+    },
+    {
+      "title": "Sütun Grafiği Dedektifi",
+      "funIntro": "Okul kütüphanesinde haftalık ödünç alınan kitap grafiğini inceleyelim!",
+      "svgHtml": "<svg viewBox=\"0 0 560 215\" width=\"100%\" style=\"max-width:560px;background:#ffffff;border-radius:12px;border:1px solid #cbd5e1;\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"280\" y=\"24\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#0f172a\">Haftalık Okunan Kitap Sayısı</text><line x1=\"65\" y1=\"45\" x2=\"65\" y2=\"175\" stroke=\"#334155\" stroke-width=\"2\"/><line x1=\"65\" y1=\"175\" x2=\"525\" y2=\"175\" stroke=\"#334155\" stroke-width=\"2\"/><line x1=\"65\" y1=\"175\" x2=\"520\" y2=\"175\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"56\" y=\"179\" text-anchor=\"end\" font-size=\"11\" fill=\"#475569\">0</text><line x1=\"65\" y1=\"145\" x2=\"520\" y2=\"145\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"56\" y=\"149\" text-anchor=\"end\" font-size=\"11\" fill=\"#475569\">6</text><line x1=\"65\" y1=\"115\" x2=\"520\" y2=\"115\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"56\" y=\"119\" text-anchor=\"end\" font-size=\"11\" fill=\"#475569\">12</text><line x1=\"65\" y1=\"85\" x2=\"520\" y2=\"85\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"56\" y=\"89\" text-anchor=\"end\" font-size=\"11\" fill=\"#475569\">18</text><line x1=\"65\" y1=\"55\" x2=\"520\" y2=\"55\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"56\" y=\"59\" text-anchor=\"end\" font-size=\"11\" fill=\"#475569\">24</text><rect x=\"90\" y=\"95.0\" width=\"65\" height=\"80.0\" rx=\"5\" fill=\"#3b82f6\"/><text x=\"122.5\" y=\"89.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#0f172a\">16</text><text x=\"122.5\" y=\"196\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#334155\">Pzt</text><rect x=\"183\" y=\"115.0\" width=\"65\" height=\"60.0\" rx=\"5\" fill=\"#f59e0b\"/><text x=\"215.5\" y=\"109.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#0f172a\">12</text><text x=\"215.5\" y=\"196\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#334155\">Sal</text><rect x=\"276\" y=\"75.0\" width=\"65\" height=\"100.0\" rx=\"5\" fill=\"#10b981\"/><text x=\"308.5\" y=\"69.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#0f172a\">20</text><text x=\"308.5\" y=\"196\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#334155\">Çar</text><rect x=\"369\" y=\"105.0\" width=\"65\" height=\"70.0\" rx=\"5\" fill=\"#ec4899\"/><text x=\"401.5\" y=\"99.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#0f172a\">14</text><text x=\"401.5\" y=\"196\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#334155\">Per</text></svg>",
+      "hint": "En yüksek sütun Çarşamba (20), en düşük sütun Salı (12).",
+      "solutionSteps": "<ol><li>En çok okunan gün: Çarşamba (20).</li><li>En az okunan gün: Salı (12).</li><li>Fark: 20 − 12 = <strong>8</strong> kitap.</li></ol>",
+      "explanation": "En çok ile en az arasındaki fark 8 kitaptır.",
+      "activity": {
+        "type": "numeric",
+        "title": "En Çok ile En Azın Farkı",
+        "prompt": "Grafiğe göre en çok kitap okunan gün ile en az kitap okunan gün arasındaki fark kaçtır?",
+        "answer": 8,
+        "unit": "kitap",
+        "explanation": "20 − 12 = 8."
+      }
+    },
+    {
+      "title": "3 Adımlı Alıştırma: Zaman Dönüşümü",
+      "funIntro": "Bir basketbol maçının toplam süresini saniye cinsinden değil, dakika cinsinden 3 adımda bulalım!",
+      "hint": "3 saat = 3 · 60 dakika; üzerine 25 dakika ekle.",
+      "solutionSteps": "<ol><li>Kural: Dakika = (Saat · 60) + Dakika</li><li>İşlem: 180 + 25</li><li>Sonuç: <strong>205 dakika</strong>.</li></ol>",
+      "explanation": "3 saat 25 dakika = 205 dakikadır.",
+      "activity": {
+        "type": "problem3line",
+        "title": "Turnuva Süresi",
+        "prompt": "Okul spor turnuvası 3 saat 25 dakika sürdü. Turnuva toplam kaç dakika sürmüştür?",
+        "line1": [
+          {
+            "t": "text",
+            "v": "Toplam = (Saat · 60)"
+          },
+          {
+            "t": "slot",
+            "id": "u4p_s1",
+            "options": [
+              "+",
+              "−",
+              "÷"
+            ],
+            "answer": "+"
+          },
+          {
+            "t": "text",
+            "v": "Kalan Dakika"
+          }
+        ],
+        "line2": [
+          {
+            "t": "text",
+            "v": "Toplam ="
+          },
+          {
+            "t": "input",
+            "id": "u4p_i1",
+            "answer": 180
+          },
+          {
+            "t": "text",
+            "v": "+"
+          },
+          {
+            "t": "input",
+            "id": "u4p_i2",
+            "answer": 25
+          }
+        ],
+        "line3": {
+          "label": "Süre =",
+          "answer": 205,
+          "tolerance": 0.01,
+          "unit": "(dakika)",
+          "unitOptions": [
+            "(dakika)",
+            "(saniye)",
+            "(saat)",
+            "(gün)"
+          ]
+        },
+        "explanation": "3 · 60 = 180; 180 + 25 = 205 dakika."
+      }
+    },
+    {
+      "title": "El İşi: Kâğıt Katlayarak Denk Kesir Keşfi",
+      "funIntro": "Bir A4 kâğıdını ikiye katlayıp yarısını boya; sonra tekrar katla! Boyalı kısım artık 2/4 ama büyüklüğü aynı!",
+      "image": "assets/img/g4_mat_u4_cover.webp",
+      "hint": "Bir pizzanın 4/8'i tam olarak 1/2'sine (yarısına) eşittir.",
+      "solutionSteps": "<ol><li>4/8 = 2/4 = <strong>1/2</strong>.</li></ol>",
+      "explanation": "4/8 kesri 1/2 kesrine denktir.",
+      "activity": {
+        "type": "tf",
+        "title": "Denk Kesir Kontrolü",
+        "prompt": "4/8 kesri ile 1/2 kesri aynı büyüklüğü gösterir (denk kesirlerdir).",
+        "answer": true,
+        "explanation": "Doğru! 8 dilimin 4'ü bütünün tam yarısıdır."
+      }
+    },
+    {
+      "title": "Olasılık Torbası Oyunu",
+      "funIntro": "Torbada 4 sarı ve 4 mavi bilye var. Gözlerin kapalıyken bir bilye çekiyorsun!",
+      "hint": "Torbada yeşil bilye yok; sarı ve mavi bilye var.",
+      "solutionSteps": "<ol><li>Sarı gelmesi: Olabilir.</li><li>Mavi gelmesi: Olabilir.</li><li>Yeşil gelmesi: İmkânsız.</li></ol>",
+      "explanation": "Torbada sarı ve mavi bilyeler olduğu için sarı bilye çekmek 'olabilir' bir olaydır.",
+      "activity": {
+        "type": "mcq",
+        "title": "Bilye Çekme Olasılığı",
+        "prompt": "4 sarı ve 4 mavi bilye bulunan torbadan sarı bilye çekmek nasıl bir olaydır?",
+        "options": [
+          "İmkânsız",
+          "Olabilir",
+          "Kesin",
+          "Sıfır"
+        ],
+        "answerIndex": 1,
+        "explanation": "Sarı bilye de mavi bilye de gelebileceği için bu olay 'olabilir'dir."
+      }
+    },
+    {
+      "title": "Ünite Sonu Tekrarı: Yanlış İfadeyi Bul!",
+      "funIntro": "Kesirler, zaman ve grafiklerle ilgili 4 ifadeden hatalı olanı yakala!",
+      "hint": "Kesirlerde toplama yaparken paydalar toplanır mı?",
+      "solutionSteps": "<ol><li>A: 3/7 + 2/7 = 5/7 (Doğru)</li><li>B: 1 saat 15 dk = 75 dk (Doğru)</li><li>C: 2/5 + 1/5 = 3/10 (YANLIŞ! Payda toplanmaz, 3/5 olmalı)</li><li>D: Artık yıllarda Şubat 29 gündür (Doğru)</li></ol>",
+      "explanation": "Paydaları eşit kesirleri toplarken payda aynen kalır: 2/5 + 1/5 = 3/5.",
+      "activity": {
+        "type": "mcq",
+        "title": "Yanlış İfadeyi Bul",
+        "prompt": "Aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+        "options": [
+          "3/7 + 2/7 = 5/7'dir.",
+          "1 saat 15 dakika, 75 dakikaya eşittir.",
+          "2/5 + 1/5 işleminin sonucu 3/10'dur.",
+          "Artık yıllarda Şubat ayı 29 gün sürer."
+        ],
+        "answerIndex": 2,
+        "explanation": "Payda toplanmaz; 2/5 + 1/5 = 3/5 olmalıdır."
+      }
+    },
+    {
+      "title": "Performans Görevi ve Öz Değerlendirme",
+      "funIntro": "Ailenin sevdiği meyveleri sorup mini bir sütun grafiği çiz ve kendini 1–5 yıldızla değerlendir!",
+      "hint": "Grafiğine mutlaka başlık, eksen adları ve eşit aralıklar koy.",
+      "solutionSteps": "<ol><li>Veri topla (ör. Elma 3, Muz 2, Çilek 4).</li><li>Dikey ekseni 1'er veya 2'şer ölçekle.</li><li>Sütunları eşit genişlikte çiz.</li></ol>",
+      "explanation": "Kesirler, zaman, veri ve olasılık konularını başarıyla pekiştirdin!",
+      "activity": {
+        "type": "tf",
+        "title": "Kavram Kartı Kontrolü",
+        "prompt": "Payı paydasından büyük veya paydasına eşit olan kesirlere bileşik kesir denir.",
+        "answer": true,
+        "explanation": "Doğru! 5/5 veya 9/4 bileşik kesirdir."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 1: Basit/Bileşik/Tam Sayılı Sınıflandır",
+      "funIntro": "Pay ve paydayı karşılaştır!",
+      "hint": "Pay < Payda basit; Pay ≥ Payda bileşik.",
+      "solutionSteps": "<ol><li>2/9, 5/6 → Basit</li><li>8/3, 6/6 → Bileşik</li></ol>",
+      "explanation": "Pay ve payda ilişkisine göre sınıflandırılır.",
+      "activity": {
+        "type": "sortBuckets",
+        "title": "Kesir Türleri",
+        "prompt": "Kesirleri doğru kutuya yerleştir.",
+        "buckets": [
+          {
+            "id": "b",
+            "label": "Basit Kesir"
+          },
+          {
+            "id": "bl",
+            "label": "Bileşik Kesir"
+          }
+        ],
+        "items": [
+          {
+            "id": "x1",
+            "label": "2/9",
+            "bucketId": "b",
+            "bucket": "b"
+          },
+          {
+            "id": "x2",
+            "label": "8/3",
+            "bucketId": "bl",
+            "bucket": "bl"
+          },
+          {
+            "id": "x3",
+            "label": "5/6",
+            "bucketId": "b",
+            "bucket": "b"
+          },
+          {
+            "id": "x4",
+            "label": "6/6",
+            "bucketId": "bl",
+            "bucket": "bl"
+          }
+        ],
+        "explanation": "2/9 ve 5/6 basit; 8/3 ve 6/6 bileşik kesirdir."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 2: Tam Sayılıdan Bileşiğe",
+      "funIntro": "Tam kısım · payda + pay!",
+      "hint": "2 tam 1/3 → (2 · 3) + 1 = 7.",
+      "solutionSteps": "<ol><li>Sonuç: <strong>7/3</strong></li></ol>",
+      "explanation": "Pay 7, payda 3 → 7/3.",
+      "activity": {
+        "type": "mcq",
+        "title": "Bileşik Hâli",
+        "prompt": "2 tam 1/3 kesrinin bileşik kesir olarak yazılışı hangisidir?",
+        "options": [
+          "5/3",
+          "6/3",
+          "7/3",
+          "8/3"
+        ],
+        "answerIndex": 2,
+        "explanation": "2 · 3 + 1 = 7 → 7/3."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 3: Denk Kesir",
+      "funIntro": "Pay ve paydayı aynı sayıyla çarp.",
+      "hint": "2/5 kesrini 2 ile genişlet.",
+      "solutionSteps": "<ol><li>2·2=4, 5·2=10 → <strong>4/10</strong></li></ol>",
+      "explanation": "2/5 = 4/10.",
+      "activity": {
+        "type": "mcq",
+        "title": "Hangisi Denk?",
+        "prompt": "Aşağıdakilerden hangisi 2/5 kesrine DENKTİR?",
+        "options": [
+          "3/10",
+          "4/10",
+          "5/10",
+          "6/10"
+        ],
+        "answerIndex": 1,
+        "explanation": "4/10 = 2/5."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 4: Çokluğun Birim Kesri",
+      "funIntro": "Sadece paydaya böl!",
+      "hint": "54 ÷ 6 = ?",
+      "solutionSteps": "<ol><li><strong>9</strong></li></ol>",
+      "explanation": "54'ün 1/6'sı 9'dur.",
+      "activity": {
+        "type": "numeric",
+        "title": "1/6'sı Kaç?",
+        "prompt": "54 elmanın 1/6'sı kaç elmadır?",
+        "answer": 9,
+        "unit": "elma",
+        "explanation": "9 elma."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 5: Çokluğun Kesri (2)",
+      "funIntro": "Paydaya böl, pay ile çarp!",
+      "hint": "64 ÷ 8 = 8; 8 · 3 = ?",
+      "solutionSteps": "<ol><li><strong>24</strong></li></ol>",
+      "explanation": "64'ün 3/8'i 24'tür.",
+      "activity": {
+        "type": "numeric",
+        "title": "3/8'i Kaç?",
+        "prompt": "64 bilyenin 3/8'i kaç bilyedir?",
+        "answer": 24,
+        "unit": "bilye",
+        "explanation": "24 bilye."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 6: Kesirden Bütüne (Kalan)",
+      "funIntro": "Önce 3/5'ünü bul, sonra çıkar.",
+      "hint": "50 ÷ 5 = 10; 10 · 3 = 30.",
+      "solutionSteps": "<ol><li>50 − 30 = <strong>20</strong></li></ol>",
+      "explanation": "Geriye 20 TL kalır.",
+      "activity": {
+        "type": "numeric",
+        "title": "Kalan Para",
+        "prompt": "50 TL'sinin 3/5'ünü harcayan Can'ın kaç TL'si kalır?",
+        "answer": 20,
+        "unit": "TL",
+        "explanation": "20 TL."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 7: Paydaları Eşit Toplama",
+      "funIntro": "Payları topla, payda aynı kalsın.",
+      "hint": "4 + 3 = 7.",
+      "solutionSteps": "<ol><li>4/9 + 3/9 = <strong>7/9</strong></li></ol>",
+      "explanation": "7/9.",
+      "activity": {
+        "type": "mcq",
+        "title": "Toplama",
+        "prompt": "4/9 + 3/9 işleminin sonucu hangisidir?",
+        "options": [
+          "7/18",
+          "7/9",
+          "1/9",
+          "8/9"
+        ],
+        "answerIndex": 1,
+        "explanation": "7/9."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 8: Paydaları Eşit Çıkarma",
+      "funIntro": "Payları çıkar, payda aynı kalsın.",
+      "hint": "11 − 5 = 6.",
+      "solutionSteps": "<ol><li>11/12 − 5/12 = <strong>6/12</strong></li></ol>",
+      "explanation": "6/12 (yani 1/2).",
+      "activity": {
+        "type": "mcq",
+        "title": "Çıkarma",
+        "prompt": "11/12 − 5/12 işleminin sonucu hangisidir?",
+        "options": [
+          "6/12",
+          "6/0",
+          "5/12",
+          "7/12"
+        ],
+        "answerIndex": 0,
+        "explanation": "6/12."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 9: Bütünden Kesir Çıkarma",
+      "funIntro": "1 tamı 8/8 olarak yaz.",
+      "hint": "8/8 − 3/8 = ?",
+      "solutionSteps": "<ol><li><strong>5/8</strong></li></ol>",
+      "explanation": "1 − 3/8 = 5/8.",
+      "activity": {
+        "type": "mcq",
+        "title": "1 Tam − Kesir",
+        "prompt": "1 − 3/8 işleminin sonucu hangisidir?",
+        "options": [
+          "3/8",
+          "4/8",
+          "5/8",
+          "6/8"
+        ],
+        "answerIndex": 2,
+        "explanation": "8/8 − 3/8 = 5/8."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 10: Birim Kesir Sıralaması",
+      "funIntro": "Payda büyüdükçe dilim küçülür!",
+      "hint": "En küçük birim kesri seç.",
+      "solutionSteps": "<ol><li>1/10 < 1/6 < 1/4</li></ol>",
+      "explanation": "En küçüğü 1/10'dur.",
+      "activity": {
+        "type": "mcq",
+        "title": "En Küçük Kesir",
+        "prompt": "Aşağıdaki birim kesirlerden hangisi EN KÜÇÜKTÜR?",
+        "options": [
+          "1/2",
+          "1/4",
+          "1/6",
+          "1/10"
+        ],
+        "answerIndex": 3,
+        "explanation": "Paydası en büyük olan 1/10 en küçüktür."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 11: Saat → Dakika",
+      "funIntro": "1 saat = 60 dk.",
+      "hint": "4 · 60 + 10 = ?",
+      "solutionSteps": "<ol><li>240 + 10 = <strong>250 dakika</strong></li></ol>",
+      "explanation": "250 dakika.",
+      "activity": {
+        "type": "numeric",
+        "title": "Dakikaya Çevir",
+        "prompt": "4 saat 10 dakika toplam kaç dakikadır?",
+        "answer": 250,
+        "unit": "dakika",
+        "explanation": "250 dk."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 12: Dakika → Saat ve Dakika",
+      "funIntro": "195 içinde kaç 60 var?",
+      "hint": "3 · 60 = 180; 195 − 180 = 15.",
+      "solutionSteps": "<ol><li><strong>3 saat 15 dakika</strong></li></ol>",
+      "explanation": "3 saat 15 dakika.",
+      "activity": {
+        "type": "mcq",
+        "title": "Saate Çevir",
+        "prompt": "195 dakika aşağıdakilerden hangisine eşittir?",
+        "options": [
+          "2 saat 55 dk",
+          "3 saat 15 dk",
+          "3 saat 25 dk",
+          "3 saat 5 dk"
+        ],
+        "answerIndex": 1,
+        "explanation": "3 saat 15 dakika."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 13: Dakika → Saniye",
+      "funIntro": "1 dk = 60 sn.",
+      "hint": "6 · 60 + 20 = ?",
+      "solutionSteps": "<ol><li>360 + 20 = <strong>380 sn</strong></li></ol>",
+      "explanation": "380 saniye.",
+      "activity": {
+        "type": "numeric",
+        "title": "Saniyeye Çevir",
+        "prompt": "6 dakika 20 saniye toplam kaç saniyedir?",
+        "answer": 380,
+        "unit": "saniye",
+        "explanation": "380 sn."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 14: Gün → Saat",
+      "funIntro": "1 gün = 24 saat.",
+      "hint": "2 · 24 + 8 = ?",
+      "solutionSteps": "<ol><li>48 + 8 = <strong>56 saat</strong></li></ol>",
+      "explanation": "56 saat.",
+      "activity": {
+        "type": "numeric",
+        "title": "Saate Çevir",
+        "prompt": "2 gün 8 saat toplam kaç saattir?",
+        "answer": 56,
+        "unit": "saat",
+        "explanation": "56 saat."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 15: Yıl ve Ay → Ay",
+      "funIntro": "1 yıl = 12 ay.",
+      "hint": "3 · 12 + 7 = ?",
+      "solutionSteps": "<ol><li>36 + 7 = <strong>43 ay</strong></li></ol>",
+      "explanation": "43 ay.",
+      "activity": {
+        "type": "numeric",
+        "title": "Aya Çevir",
+        "prompt": "3 yıl 7 ay toplam kaç aydır?",
+        "answer": 43,
+        "unit": "ay",
+        "explanation": "43 ay."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 16: Geçen Süreyi Bul",
+      "funIntro": "Bitiş saatinden başlangıcı çıkar.",
+      "hint": "16.45 − 13.20.",
+      "solutionSteps": "<ol><li>16−13 = 3 saat, 45−20 = 25 dk → 205 dk.</li></ol>",
+      "explanation": "3 saat 25 dakika (205 dk).",
+      "activity": {
+        "type": "numeric",
+        "title": "Kaç Dakika Sürdü?",
+        "prompt": "13.20'de başlayıp 16.45'te biten bir etkinlik kaç dakika sürmüştür?",
+        "answer": 205,
+        "unit": "dakika",
+        "explanation": "3 · 60 + 25 = 205 dk."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 17: Artık Yıl Kontrolü",
+      "funIntro": "4'e tam bölünen yıllar (2024, 2028) artık yıldır.",
+      "hint": "2024 ÷ 4 = 506 (kalansız).",
+      "solutionSteps": "<ol><li>2024 artık yıldır → <strong>366 gün</strong>.</li></ol>",
+      "explanation": "2024 yılı artık yıldır.",
+      "activity": {
+        "type": "tf",
+        "title": "Artık Yıl",
+        "prompt": "2024 yılı artık yıl olduğu için Şubat ayı 29 gün sürmüştür.",
+        "answer": true,
+        "explanation": "Doğru!"
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 18: Sütun Grafiği Yorumu (En Az)",
+      "funIntro": "En kısa sütuna bak!",
+      "hint": "Grafikte Pzt:8, Sal:14, Çar:6, Per:12.",
+      "solutionSteps": "<ol><li>En kısa sütun <strong>Çarşamba (6)</strong>.</li></ol>",
+      "explanation": "Çarşamba en az satış yapılan gündür.",
+      "activity": {
+        "type": "mcq",
+        "title": "En Az Satış",
+        "prompt": "Grafiğe göre en az satış hangi gün yapılmıştır?",
+        "options": [
+          "Pazartesi",
+          "Salı",
+          "Çarşamba",
+          "Perşembe"
+        ],
+        "answerIndex": 2,
+        "explanation": "Çarşamba 6 ile en azdır."
+      },
+      "svgHtml": "<svg viewBox=\"0 0 560 215\" width=\"100%\" style=\"max-width:560px;background:#ffffff;border-radius:12px;border:1px solid #cbd5e1;\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"280\" y=\"24\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#0f172a\">Kantin Satışları</text><line x1=\"65\" y1=\"45\" x2=\"65\" y2=\"175\" stroke=\"#334155\" stroke-width=\"2\"/><line x1=\"65\" y1=\"175\" x2=\"525\" y2=\"175\" stroke=\"#334155\" stroke-width=\"2\"/><line x1=\"65\" y1=\"175\" x2=\"520\" y2=\"175\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"56\" y=\"179\" text-anchor=\"end\" font-size=\"11\" fill=\"#475569\">0</text><line x1=\"65\" y1=\"145\" x2=\"520\" y2=\"145\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"56\" y=\"149\" text-anchor=\"end\" font-size=\"11\" fill=\"#475569\">4</text><line x1=\"65\" y1=\"115\" x2=\"520\" y2=\"115\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"56\" y=\"119\" text-anchor=\"end\" font-size=\"11\" fill=\"#475569\">8</text><line x1=\"65\" y1=\"85\" x2=\"520\" y2=\"85\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"56\" y=\"89\" text-anchor=\"end\" font-size=\"11\" fill=\"#475569\">12</text><line x1=\"65\" y1=\"55\" x2=\"520\" y2=\"55\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"56\" y=\"59\" text-anchor=\"end\" font-size=\"11\" fill=\"#475569\">16</text><rect x=\"90\" y=\"115.0\" width=\"65\" height=\"60.0\" rx=\"5\" fill=\"#3b82f6\"/><text x=\"122.5\" y=\"109.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#0f172a\">8</text><text x=\"122.5\" y=\"196\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#334155\">Pzt</text><rect x=\"183\" y=\"70.0\" width=\"65\" height=\"105.0\" rx=\"5\" fill=\"#f59e0b\"/><text x=\"215.5\" y=\"64.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#0f172a\">14</text><text x=\"215.5\" y=\"196\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#334155\">Sal</text><rect x=\"276\" y=\"130.0\" width=\"65\" height=\"45.0\" rx=\"5\" fill=\"#10b981\"/><text x=\"308.5\" y=\"124.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#0f172a\">6</text><text x=\"308.5\" y=\"196\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#334155\">Çar</text><rect x=\"369\" y=\"85.0\" width=\"65\" height=\"90.0\" rx=\"5\" fill=\"#ec4899\"/><text x=\"401.5\" y=\"79.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#0f172a\">12</text><text x=\"401.5\" y=\"196\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#334155\">Per</text></svg>"
+    },
+    {
+      "title": "Paralel Alıştırma 19: Sütun Grafiği Toplamı",
+      "funIntro": "Dört günün sütunlarını topla.",
+      "hint": "8 + 14 + 6 + 12 = ?",
+      "solutionSteps": "<ol><li><strong>40</strong></li></ol>",
+      "explanation": "Toplam 40 adet.",
+      "activity": {
+        "type": "numeric",
+        "title": "Toplam Satış",
+        "prompt": "Aynı grafiğe göre 4 günde toplam kaç satış yapılmıştır?",
+        "answer": 40,
+        "unit": "",
+        "explanation": "8+14+6+12=40."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 20: Olasılık — Haftanın Günleri",
+      "funIntro": "Salı gününden sonra hangi gün gelir?",
+      "hint": "Her zaman Çarşamba gelir.",
+      "solutionSteps": "<ol><li>Bu olay <strong>kesin</strong>dir.</li></ol>",
+      "explanation": "Kesin olay.",
+      "activity": {
+        "type": "mcq",
+        "title": "Olay Türü",
+        "prompt": "Salı gününden hemen sonraki günün Çarşamba olması nasıl bir olaydır?",
+        "options": [
+          "İmkânsız",
+          "Olabilir",
+          "Kesin",
+          "Rastgele"
+        ],
+        "answerIndex": 2,
+        "explanation": "Kesin olaydır."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 21: Olasılık — Zar",
+      "funIntro": "Normal zarda 1–6 arası sayılar vardır.",
+      "hint": "Zar atıldığında 9 gelebilir mi?",
+      "solutionSteps": "<ol><li>Hayır, <strong>imkânsız</strong>.</li></ol>",
+      "explanation": "İmkânsız olay.",
+      "activity": {
+        "type": "mcq",
+        "title": "Zar Olasılığı",
+        "prompt": "Bir zar atıldığında üst yüze 9 gelmesi nasıl bir olaydır?",
+        "options": [
+          "İmkânsız",
+          "Olabilir",
+          "Kesin",
+          "Çok olası"
+        ],
+        "answerIndex": 0,
+        "explanation": "İmkânsız."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 22: Olasılık — Hava Durumu",
+      "funIntro": "Mevsim bahar; yağmur yağabilir de güneş açabilir de.",
+      "hint": "Kesin de değil, imkânsız da değil.",
+      "solutionSteps": "<ol><li><strong>Olabilir</strong></li></ol>",
+      "explanation": "Olabilir.",
+      "activity": {
+        "type": "tf",
+        "title": "Olasılık",
+        "prompt": "Yarın havanın güneşli olması 'olabilir' bir olaydır.",
+        "answer": true,
+        "explanation": "Doğru!"
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 23: Kesir Modeli Okuma",
+      "funIntro": "Boyalı parçayı say, toplam parçaya böl.",
+      "hint": "6 parçadan 2'si boyalı.",
+      "solutionSteps": "<ol><li><strong>2/6</strong></li></ol>",
+      "explanation": "2/6 kesri modellenmiştir.",
+      "activity": {
+        "type": "mcq",
+        "title": "Modeli Oku",
+        "prompt": "Yukarıdaki modelin gösterdiği kesir hangisidir?",
+        "options": [
+          "1/6",
+          "2/6",
+          "3/6",
+          "4/6"
+        ],
+        "answerIndex": 1,
+        "explanation": "2/6."
+      },
+      "svgHtml": "<svg viewBox=\"0 0 560 118\" width=\"100%\" style=\"max-width:560px;background:#f8fafc;border-radius:12px;border:1px solid #e2e8f0;\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"280\" y=\"26\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#0f172a\">Boyalı Kesir: 2/6</text><rect x=\"40.0\" y=\"44\" width=\"80.0\" height=\"46\" fill=\"#ec4899\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"120.0\" y=\"44\" width=\"80.0\" height=\"46\" fill=\"#ec4899\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"200.0\" y=\"44\" width=\"80.0\" height=\"46\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"280.0\" y=\"44\" width=\"80.0\" height=\"46\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"360.0\" y=\"44\" width=\"80.0\" height=\"46\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"440.0\" y=\"44\" width=\"80.0\" height=\"46\" fill=\"#f1f5f9\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"280\" y=\"109\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#475569\">Bütün 6 eş parçaya bölündü, 2 parçası boyandı.</text></svg>"
+    },
+    {
+      "title": "Paralel Alıştırma 24: Problem — İki Kesir Toplamı",
+      "funIntro": "İki günde okunan toplam kesri bul.",
+      "hint": "2/9 + 4/9 = 6/9.",
+      "solutionSteps": "<ol><li>9/9 − 6/9 = <strong>3/9</strong> kalır.</li></ol>",
+      "explanation": "Geriye 3/9 kalır.",
+      "activity": {
+        "type": "mcq",
+        "title": "Kalan Kesir",
+        "prompt": "Kitabının ilk gün 2/9'unu, ikinci gün 4/9'unu okuyan Efe'nin okuyacağı kaçta kaçı kaldı?",
+        "options": [
+          "2/9",
+          "3/9",
+          "4/9",
+          "6/9"
+        ],
+        "answerIndex": 1,
+        "explanation": "3/9."
+      }
+    },
+    {
+      "title": "Paralel Alıştırma 25: Sınıflandırma — Zaman Birimleri",
+      "funIntro": "Kısa ve uzun zaman birimlerini ayır.",
+      "hint": "Saniye ve dakika kısa; ay ve yıl uzun.",
+      "solutionSteps": "<ol><li>Kısa: sn, dk. Uzun: ay, yıl.</li></ol>",
+      "explanation": "Zaman birimleri ölçeğe göre ayrılır.",
+      "activity": {
+        "type": "sortBuckets",
+        "title": "Zaman Birimleri",
+        "prompt": "Birimleri doğru kutuya yerleştir.",
+        "buckets": [
+          {
+            "id": "k",
+            "label": "1 Saatten Kısa Birimler"
+          },
+          {
+            "id": "u",
+            "label": "1 Günden Uzun Birimler"
+          }
+        ],
+        "items": [
+          {
+            "id": "z1",
+            "label": "Saniye (sn)",
+            "bucketId": "k",
+            "bucket": "k"
+          },
+          {
+            "id": "z2",
+            "label": "Yıl",
+            "bucketId": "u",
+            "bucket": "u"
+          },
+          {
+            "id": "z3",
+            "label": "Dakika (dk)",
+            "bucketId": "k",
+            "bucket": "k"
+          },
+          {
+            "id": "z4",
+            "label": "Hafta",
+            "bucketId": "u",
+            "bucket": "u"
+          }
+        ],
+        "explanation": "sn ve dk 1 saatten kısa; hafta ve yıl 1 günden uzundur."
+      }
+    },
+    {
+      "id": "auto_stem_G4-MAT-U4_lab_mission",
+      "badge": "🧪 Uygulamalı Sanal Laboratuvar Görevi",
+      "title": "Sanal Kesir Görevi: 1/2 Kesrine Denk Kesir Kur!",
+      "funIntro": "Laboratuvar önlüğünü giy! Bu kez deney düzeneğinde hedefi kendin tuttur ve kavram şifresini tanımdan çöz!",
+      "liveSim": {
+        "scene": "fraction_lab",
+        "title": "Sanal Kesir Görevi: 1/2 Kesrine Denk Kesir Kur!",
+        "mission": {
+          "targetNum": 1,
+          "targetDen": 2,
+          "prompt": "Pay ve payda sürgülerini ayarlayarak 1/2 kesrine DENK farklı bir kesir (ör. 3/6 veya 4/8) oluştur!"
+        }
+      },
+      "externalLabs": [
+        {
+          "provider": "PhET Interactive Simulations",
+          "title": "Kesirler: Eşitlik Laboratuvarı (Türkçe)",
+          "url": "https://phet.colorado.edu/tr/simulations/fractions-equality",
+          "embedUrl": "https://phet.colorado.edu/sims/html/fractions-equality/latest/fractions-equality_all.html?locale=tr",
+          "embeddable": true,
+          "prompt": "Farklı kesir modellerinin denkliğini görsel olarak test et!"
+        },
+        {
+          "provider": "Mathigon Polypad",
+          "title": "Mathigon Kesir Şeritleri ve Olasılık Çarkı",
+          "url": "https://mathigon.org/polypad",
+          "embeddable": false,
+          "prompt": "Kesir çubukları, saatler ve olasılık çarklarıyla deney yap!"
+        }
+      ],
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "definition",
+        "title": "Tanımdan Şifre Çöz (Kavram Yapbozu)",
+        "prompt": "Bu bölümde kelime ipucu yok! Bilimsel tanımları oku, harfleri dizerek ünitenin gizli şifresini çöz:",
+        "items": [
+          {
+            "word": "PAYDA",
+            "icon": "🍕",
+            "clue": "Bir bütünün kaç eş parçaya bölündüğünü gösteren, kesir çizgisinin altındaki sayı.",
+            "keyIndex": 0
+          },
+          {
+            "word": "BİRİM",
+            "icon": "1️⃣",
+            "clue": "Payı her zaman 1 olan ve bütünün tek bir eş parçasını gösteren kesir türü.",
+            "keyIndex": 0
+          },
+          {
+            "word": "GRAFİK",
+            "icon": "📊",
+            "clue": "Verileri sütunlar hâlinde karşılaştırarak tek bakışta görmeyi sağlayan çizim.",
+            "keyIndex": 0
+          },
+          {
+            "word": "KESİN",
+            "icon": "🎯",
+            "clue": "Her durumda mutlaka gerçekleşecek olaylar için kullanılan olasılık kavramı.",
+            "keyIndex": 0
+          }
+        ],
+        "hint": "Her tanımın kaç harfli olduğuna bak ve emin olamadığında '💡 1 Harf' butonundan destek al!",
+        "solutionSteps": "<ol><li><strong>PAYDA</strong>: Bir bütünün kaç eş parçaya bölündüğünü gösteren, kesir çizgisinin altındaki sayı.</li><li><strong>BİRİM</strong>: Payı her zaman 1 olan ve bütünün tek bir eş parçasını gösteren kesir türü.</li><li><strong>GRAFİK</strong>: Verileri sütunlar hâlinde karşılaştırarak tek bakışta görmeyi sağlayan çizim.</li><li><strong>KESİN</strong>: Her durumda mutlaka gerçekleşecek olaylar için kullanılan olasılık kavramı.</li></ol>",
+        "explanation": "Muhteşem! Tanımlardan tüm bilimsel kavramları bularak gizli şifreyi kırdın!"
+      }
+    },
+    {
+      "id": "auto_stem_G4-MAT-U4_cw_def",
+      "badge": "🧠 2. Aşama: Kavram Avcısı Bulmacası",
+      "title": "Tanımdan Kavramı Bul: Çapraz Bulmaca",
+      "funIntro": "1. Bölümde keşfettiğin terimleri şimdi kelimeler gizliyken sadece bilimsel tanımlarından bulabilir misin?",
+      "activity": {
+        "type": "crossword",
+        "mode": "definition",
+        "title": "Kavram Avcısı Çapraz Bulmacası (Tanım Modu)",
+        "prompt": "Soldaki/aşağıdaki bilimsel tanımları oku ve doğru kavramı çapraz bulmacaya yaz (Kelime kutusu kapalıdır!):",
+        "entries": [
+          {
+            "num": 1,
+            "word": "PAYDA",
+            "icon": "🍕",
+            "clue": "Bir bütünün kaç eş parçaya bölündüğünü gösteren, kesir çizgisinin altındaki sayı."
+          },
+          {
+            "num": 2,
+            "word": "BİRİM",
+            "icon": "1️⃣",
+            "clue": "Payı her zaman 1 olan ve bütünün tek bir eş parçasını gösteren kesir türü."
+          },
+          {
+            "num": 3,
+            "word": "GRAFİK",
+            "icon": "📊",
+            "clue": "Verileri sütunlar hâlinde karşılaştırarak tek bakışta görmeyi sağlayan çizim."
+          },
+          {
+            "num": 4,
+            "word": "KESİN",
+            "icon": "🎯",
+            "clue": "Her durumda mutlaka gerçekleşecek olaylar için kullanılan olasılık kavramı."
+          }
+        ],
+        "hint": "Kesişen harfler sana en büyük ipucunu verir! Zorlandığın kelimede '💡 1 Harf İpucu Aç' butonunu kullanabilirsin.",
+        "solutionSteps": "<ul><li><strong>1. PAYDA</strong> — Bir bütünün kaç eş parçaya bölündüğünü gösteren, kesir çizgisinin altındaki sayı.</li><li><strong>2. BİRİM</strong> — Payı her zaman 1 olan ve bütünün tek bir eş parçasını gösteren kesir türü.</li><li><strong>3. GRAFİK</strong> — Verileri sütunlar hâlinde karşılaştırarak tek bakışta görmeyi sağlayan çizim.</li><li><strong>4. KESİN</strong> — Her durumda mutlaka gerçekleşecek olaylar için kullanılan olasılık kavramı.</li></ul>",
+        "explanation": "Bravo! Artık bu ünitenin tüm bilimsel terimlerini tanımlarından anında tanıyorsun!"
+      }
+    }
+  ]
+}

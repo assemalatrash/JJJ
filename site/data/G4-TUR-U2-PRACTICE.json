@@ -1,0 +1,768 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Türkçe",
+    "subjectId": "TUR",
+    "unit": 2,
+    "lang": "tr",
+    "coverImage": "assets/img/g4_tur_u2_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-TUR-U2-PRACTICE",
+    "title": "2. Tema: Millî Mücadele ve Atatürk — Kapsamlı Alıştırmalar",
+    "subtitle": "Eş Sesli Kelimeler • Gerçek, Mecaz ve Terim Anlam • Gerçek/Hayalî Ögeler • Soru, Tırnak ve Kesme İşareti • Güvenilir Kaynaklar"
+  },
+  "slides": [
+    {
+      "title": "Alıştırma 1: Eş Sesli Kelimeyi Yakala",
+      "funIntro": "Aynı yazılan ama bambaşka anlamlı kelimeleri bulalım!",
+      "hint": "'Yüz' kelimesinin kaç farklı anlamı var düşün.",
+      "solutionSteps": "<ol><li>Yüz: 1) 100 sayısı, 2) Surat, 3) Denizde yüzmek eylemi.</li></ol>",
+      "explanation": "Yazılışı aynı, anlamı farklı kelimeler eş seslidir.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Aşağıdaki kelimelerden hangisi eş sesli (sesteş) bir kelimedir?",
+        "options": [
+          "yüz",
+          "kalem",
+          "defter",
+          "silgi"
+        ],
+        "answerIndex": 0
+      },
+      "image": "assets/img/g4_tur_u2_cover.webp"
+    },
+    {
+      "title": "Alıştırma 2: 'Çay' Kelimesinin İki Anlamı",
+      "funIntro": "Hangi cümlede 'çay' akarsu anlamındadır?",
+      "hint": "İçecek olan çay ile dereden büyük akarsu olan çayı ayırt et.",
+      "solutionSteps": "<ol><li>'Köyün kenarındaki çaydan serin su akıyor.' cümlesinde akarsu anlamındadır.</li></ol>",
+      "explanation": "Eş sesli kelimenin anlamını cümledeki kullanımından anlarız.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "'Çay' kelimesi hangi cümlede 'akarsu' anlamında kullanılmıştır?",
+        "options": [
+          "Kahvaltıda sıcak çay içtik.",
+          "Köyün kenarındaki çaydan serin su akıyor.",
+          "Misafirlere çay ikram ettik.",
+          "Çay bardağı masada kaldı."
+        ],
+        "answerIndex": 1
+      }
+    },
+    {
+      "title": "Alıştırma 3: 'Yaz' Kelimesi",
+      "funIntro": "Mevsim mi, yoksa eylem mi?",
+      "hint": "Cümlede zaman mı belirtiyor yoksa kalemle yapılan bir iş mi?",
+      "solutionSteps": "<ol><li>'Defterine güzelce yaz.' cümlesinde yazmak eylemidir.</li></ol>",
+      "explanation": "'Yaz' hem mevsim hem de yazmak eylemidir.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "'Tahtadaki şiiri defterine özenle yaz.' cümlesindeki 'yaz' hangi anlamdadır?",
+        "options": [
+          "Sıcak mevsim",
+          "Renk adı",
+          "Yazmak eylemi",
+          "Bir oyun"
+        ],
+        "answerIndex": 2
+      }
+    },
+    {
+      "title": "Alıştırma 4: Eş Sesli Eşleştirme",
+      "funIntro": "Her eş sesli kelimenin iki anlamını eşleştir!",
+      "hint": "gül, bin, at, kır kelimelerinin anlamlarını düşün.",
+      "solutionSteps": "<ol><li>gül → çiçek/gülmek, bin → sayı/binmek, at → hayvan/atmak, kır → doğa/kırmak.</li></ol>",
+      "explanation": "Türkçede pek çok günlük kelime eş seslidir.",
+      "activity": {
+        "type": "matchPairs",
+        "title": "Eşleştir",
+        "prompt": "Eş sesli kelimeleri iki anlamıyla eşleştir.",
+        "pairs": [
+          {
+            "id": "p1",
+            "left": "gül",
+            "right": "Çiçek / Gülmek"
+          },
+          {
+            "id": "p2",
+            "left": "bin",
+            "right": "Sayı / Binmek"
+          },
+          {
+            "id": "p3",
+            "left": "at",
+            "right": "Hayvan / Atmak"
+          },
+          {
+            "id": "p4",
+            "left": "kır",
+            "right": "Yeşil alan / Kırmak"
+          }
+        ]
+      }
+    },
+    {
+      "title": "Alıştırma 5: Eş Sesli mi, Değil mi?",
+      "funIntro": "Kutulara doğru yerleştir!",
+      "hint": "Sadece tek anlamı olan kelimeler eş sesli değildir.",
+      "solutionSteps": "<ol><li>kaz ve el eş seslidir; masa ve pencere tek anlamlıdır.</li></ol>",
+      "explanation": "Eş sesli olmak için en az iki farklı anlam gerekir.",
+      "activity": {
+        "type": "sortBuckets",
+        "title": "Grupla",
+        "prompt": "Kelimeleri doğru kutuya ayır.",
+        "buckets": [
+          {
+            "id": "es",
+            "label": "Eş Sesli"
+          },
+          {
+            "id": "degil",
+            "label": "Eş Sesli Değil"
+          }
+        ],
+        "items": [
+          {
+            "id": "i1",
+            "label": "kaz",
+            "bucketId": "es",
+            "bucket": "es"
+          },
+          {
+            "id": "i2",
+            "label": "el",
+            "bucketId": "es",
+            "bucket": "es"
+          },
+          {
+            "id": "i3",
+            "label": "pencere",
+            "bucketId": "degil",
+            "bucket": "degil"
+          },
+          {
+            "id": "i4",
+            "label": "sandalye",
+            "bucketId": "degil",
+            "bucket": "degil"
+          }
+        ]
+      }
+    },
+    {
+      "title": "Alıştırma 6: 'Dolu' Kelimesi",
+      "funIntro": "Hava olayı mı, yoksa boşun zıddı mı?",
+      "hint": "Gökyüzünden yağan buz taneleri de 'dolu'dur!",
+      "solutionSteps": "<ol><li>'Bahçeye ceviz büyüklüğünde dolu yağdı.' cümlesinde yağış türüdür.</li></ol>",
+      "explanation": "Dolu kelimesi hem yağış türü hem 'boş olmayan' anlamında eş seslidir.",
+      "activity": {
+        "type": "tf",
+        "title": "Doğru mu, Yanlış mı?",
+        "prompt": "'Dolu' kelimesi hem bir yağış türü hem de 'boş olmayan' anlamıyla eş seslidir.",
+        "answer": true
+      }
+    },
+    {
+      "title": "Alıştırma 7: Gerçek Anlam mı, Mecaz Anlam mı?",
+      "funIntro": "Kelimenin ilk akla gelen anlamı mı, yoksa benzetmeli anlamı mı?",
+      "hint": "'Kalbi kırılmak' fiziksel kırılma mıdır, üzülmek midir?",
+      "solutionSteps": "<ol><li>'Bu sözler beni çok kırdı.' cümlesinde üzülmek anlamında mecazdır.</li></ol>",
+      "explanation": "Mecaz anlam, kelimenin gerçek anlamından uzaklaşarak kazandığı yeni anlamdır.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "'Söylediği kırıcı sözler arkadaşını çok üzdü.' cümlesinde 'kırıcı' hangi anlamdadır?",
+        "options": [
+          "Gerçek anlam",
+          "Eş sesli",
+          "Terim anlam",
+          "Mecaz anlam"
+        ],
+        "answerIndex": 3
+      },
+      "svgHtml": "<svg viewBox=\"0 0 680 155\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:680px;height:auto;border-radius:14px;background:#eef2ff;border:1px solid #f1f5f9;\"><text x=\"340.0\" y=\"29\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1e293b\">Gerçek – Mecaz – Terim</text><rect x=\"20\" y=\"48\" width=\"204\" height=\"86\" rx=\"12\" fill=\"#ffffff\" stroke=\"#6366f1\" stroke-width=\"2\"/><text x=\"122.0\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#6366f1\">Gerçek</text><text x=\"122.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Bardak yere düşüp KIRILDI.</text><rect x=\"238\" y=\"48\" width=\"204\" height=\"86\" rx=\"12\" fill=\"#ffffff\" stroke=\"#6366f1\" stroke-width=\"2\"/><text x=\"340.0\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#6366f1\">Mecaz</text><text x=\"340.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Bu sözüne çok KIRILDIM.</text><rect x=\"456\" y=\"48\" width=\"204\" height=\"86\" rx=\"12\" fill=\"#ffffff\" stroke=\"#6366f1\" stroke-width=\"2\"/><text x=\"558.0\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#6366f1\">Terim</text><text x=\"558.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Işık suda KIRILIR. (Fen)</text></svg>"
+    },
+    {
+      "title": "Alıştırma 8: 'Tatlı' Kelimesi",
+      "funIntro": "Şeker tadı mı, yoksa hoş ve nazik olmak mı?",
+      "hint": "'Tatlı bir sohbet' yenilen bir şey değildir.",
+      "solutionSteps": "<ol><li>'Tatlı sohbet' hoş ve keyifli anlamında mecazdır.</li></ol>",
+      "explanation": "Tatlı kelimesi mecaz anlamda 'hoş, sevimli' demektir.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Hangi cümlede 'tatlı' kelimesi GERÇEK anlamda kullanılmıştır?",
+        "options": [
+          "Annem çok tatlı bir çilek reçeli yaptı.",
+          "Dedemin tatlı bir gülüşü vardır.",
+          "Tatlı dil yılanı deliğinden çıkarır.",
+          "Çok tatlı bir bebek gördük."
+        ],
+        "answerIndex": 0
+      }
+    },
+    {
+      "title": "Alıştırma 9: Terim Anlamı Yakala",
+      "funIntro": "Bilim, sanat veya spor alanına özel kelimeyi bul!",
+      "hint": "'Nota, perde, açı, kafiye, gol' birer terimdir.",
+      "solutionSteps": "<ol><li>'Kafiye' edebiyat/şiir terimidir.</li></ol>",
+      "explanation": "Belirli bir bilim, sanat veya spor dalına ait özel kavramlara terim denir.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Aşağıdaki cümlelerin hangisinde TERİM ANLAMLI sözcük vardır?",
+        "options": [
+          "Akşam erken uyuduk.",
+          "Şiirdeki kafiye uyumu kulağa çok hoş geliyor.",
+          "Çantamı masaya bıraktım.",
+          "Pazardan üzüm aldık."
+        ],
+        "answerIndex": 1
+      }
+    },
+    {
+      "title": "Alıştırma 10: 'Perde' Kelimesinin Üç Hâli",
+      "funIntro": "Pencere perdesi mi, tiyatro perdesi mi?",
+      "hint": "Tiyatroda oyunun bölümlerine 'perde' denir.",
+      "solutionSteps": "<ol><li>'Oyunun birinci perdesi alkışlarla bitti.' cümlesinde tiyatro terimidir.</li></ol>",
+      "explanation": "Aynı kelime farklı cümlelerde gerçek veya terim anlam kazanabilir.",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Boşluğu Tamamla",
+        "prompt": "'Tiyatro oyununun ikinci perdesi başladı.' cümlesindeki 'perde' ____ anlamlıdır.",
+        "wordBank": [
+          "terim",
+          "mecaz",
+          "zıt",
+          "eş sesli"
+        ],
+        "answer": "terim"
+      }
+    },
+    {
+      "title": "Alıştırma 11: Üçlü Anlam Kutulama",
+      "funIntro": "Cümleleri Gerçek, Mecaz ve Terim kutularına ayır!",
+      "hint": "Fiziksel anlam → Gerçek, soyut/benzetmeli → Mecaz, alan kavramı → Terim.",
+      "solutionSteps": "<ol><li>Sıcak çorba (Gerçek), sıcak bakış (Mecaz), üçgenin açısı (Terim), nota (Terim).</li></ol>",
+      "explanation": "Cümlenin bütününe bakarak anlam türünü kolayca belirleriz.",
+      "activity": {
+        "type": "sortBuckets",
+        "title": "Grupla",
+        "prompt": "Cümleleri koyu kelimenin anlam türüne göre grupla.",
+        "buckets": [
+          {
+            "id": "g",
+            "label": "Gerçek"
+          },
+          {
+            "id": "m",
+            "label": "Mecaz"
+          },
+          {
+            "id": "t",
+            "label": "Terim"
+          }
+        ],
+        "items": [
+          {
+            "id": "i1",
+            "label": "Kışın kalın PALTO giyeriz.",
+            "bucketId": "g",
+            "bucket": "g"
+          },
+          {
+            "id": "i2",
+            "label": "Boş sözlere karnım TOK.",
+            "bucketId": "m",
+            "bucket": "m"
+          },
+          {
+            "id": "i3",
+            "label": "Üçgenin iç AÇILARI önemlidir.",
+            "bucketId": "t",
+            "bucket": "t"
+          },
+          {
+            "id": "i4",
+            "label": "Gitarla yeni bir NOTA öğrendim.",
+            "bucketId": "t",
+            "bucket": "t"
+          }
+        ]
+      }
+    },
+    {
+      "title": "Alıştırma 12: 'Boş' Kelimesi Mecazda",
+      "funIntro": "Boş kutu mu, boş vakit mi?",
+      "hint": "'Boş söz' anlamsız söz demektir.",
+      "solutionSteps": "<ol><li>'Boş konuşmalar zaman kaybettirir.' cümlesinde mecaz anlamlıdır.</li></ol>",
+      "explanation": "Boş kelimesi 'anlamsız, gereksiz' anlamında mecaz olur.",
+      "activity": {
+        "type": "tf",
+        "title": "Doğru mu, Yanlış mı?",
+        "prompt": "'Boş sözlerle zaman kaybetmeyelim.' cümlesinde 'boş' mecaz anlamlıdır.",
+        "answer": true
+      }
+    },
+    {
+      "title": "Alıştırma 13: Terim – Alan Eşleştirme",
+      "funIntro": "Hangi terim hangi alana ait?",
+      "hint": "Spor, müzik, matematik ve coğrafya terimlerini eşleştir.",
+      "solutionSteps": "<ol><li>ofsayt → spor, sol anahtarı → müzik, paralelkenar → matematik, harita ölçeği → coğrafya.</li></ol>",
+      "explanation": "Her bilim ve sanat dalının kendine özgü terimleri vardır.",
+      "activity": {
+        "type": "matchPairs",
+        "title": "Eşleştir",
+        "prompt": "Terimleri ait oldukları alanlarla eşleştir.",
+        "pairs": [
+          {
+            "id": "p1",
+            "left": "Sol anahtarı",
+            "right": "Müzik"
+          },
+          {
+            "id": "p2",
+            "left": "Paralelkenar",
+            "right": "Matematik"
+          },
+          {
+            "id": "p3",
+            "left": "Penaltı",
+            "right": "Spor"
+          },
+          {
+            "id": "p4",
+            "left": "Tiyatro perdesi",
+            "right": "Sanat"
+          }
+        ]
+      }
+    },
+    {
+      "title": "Alıştırma 14: Dinleme ve Tahmin — Kütüphane Sevgisi",
+      "funIntro": "Atatürk'ün okuma sevgisini anlatan özgün metni dinle!",
+      "hint": "Metindeki olayın mesajına odaklan.",
+      "solutionSteps": "<ol><li>Atatürk hayatı boyunca binlerce kitap okuyup notlar almıştır.</li><li>Çocuklara da çok okumayı ve araştırmayı öğütlemiştir.</li></ol>",
+      "explanation": "Dinlerken ana fikre ve önemli ayrıntılara dikkat ederiz.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Dinlediğin metne göre Atatürk'ün en güçlü alışkanlıklarından biri nedir?",
+        "options": [
+          "Sadece spor yapmak",
+          "Hiç seyahat etmemek",
+          "Düzenli kitap okumak ve not almak",
+          "Az uyumak"
+        ],
+        "answerIndex": 2
+      },
+      "tts": {
+        "text": "Mustafa Kemal Atatürk, en yoğun günlerinde bile kitap okumaya mutlaka zaman ayırırdı. Okuduğu kitapların kenarlarına düşüncelerini yazar, önemli bulduğu cümlelerin altını çizerdi. Çocuklara sık sık 'Çok okuyun, merak edin ve araştırın' diye öğüt verirdi.",
+        "lang": "tr-TR",
+        "label": "Metni Dinle"
+      }
+    },
+    {
+      "title": "Alıştırma 15: Gerçek mi, Hayalî mi? (1)",
+      "funIntro": "Günlük yaşamda olabilir mi?",
+      "hint": "Ay'ın gülümseyip şarkı söylemesi hayalîdir.",
+      "solutionSteps": "<ol><li>'Dolunay gökyüzünde parlak görünüyordu.' gerçektir.</li></ol>",
+      "explanation": "Doğa kurallarına uygun ifadeler gerçektir.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Aşağıdaki cümlelerden hangisi GERÇEK bir ögedir?",
+        "options": [
+          "Yıldızlar kol kola girip halay çekti.",
+          "Masa canlanıp koridorda koştu.",
+          "Kuş bana matematik ödevimi çözdü.",
+          "Dolunay gökyüzünde parlak görünüyordu."
+        ],
+        "answerIndex": 3
+      }
+    },
+    {
+      "title": "Alıştırma 16: Gerçek mi, Hayalî mi? (2)",
+      "funIntro": "Masal dünyasından bir cümle seç!",
+      "hint": "Konuşan veya düşünen cansız varlıklar hayalîdir.",
+      "solutionSteps": "<ol><li>'Bulutlar güneşe küstüğü için ağladı.' hayalîdir.</li></ol>",
+      "explanation": "İnsana ait duyguların doğaya verilmesi hayalî ögedir.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Aşağıdakilerden hangisi HAYALÎ bir öge içerir?",
+        "options": [
+          "Bulutlar güneşe küstüğü için ağladı.",
+          "Öğrenciler bayram için şiir hazırladı.",
+          "Baharda ağaçlar çiçek açtı.",
+          "Kar yağınca okullar bir gün tatil oldu."
+        ],
+        "answerIndex": 0
+      }
+    },
+    {
+      "title": "Alıştırma 17: Metnin Giriş Cümlesini Bul",
+      "funIntro": "Bir bilgilendirici metin hangi cümleyle başlayabilir?",
+      "hint": "Giriş cümlesi kendinden önce başka bir cümle varmış gibi ('bu yüzden', 'kısacası') başlamaz!",
+      "solutionSteps": "<ol><li>'Kitap okumak zihnimizi geliştirmenin en güzel yoludur.' bağımsız ve konuyu tanıtan bir giriş cümlesidir.</li></ol>",
+      "explanation": "Giriş cümlesi konuyu doğrudan tanıtır.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Aşağıdaki cümlelerden hangisi bir metnin GİRİŞ cümlesi olabilir?",
+        "options": [
+          "Bu yüzden her gün yarım saat okumalıyız.",
+          "Kitap okumak zihnimizi geliştirmenin en güzel yoludur.",
+          "Sonuç olarak kitaplar en iyi dostumuzdur.",
+          "Ayrıca resimli kitaplar da ilgimizi çeker."
+        ],
+        "answerIndex": 1
+      }
+    },
+    {
+      "title": "Alıştırma 18: Metnin Sonuç Cümlesi",
+      "funIntro": "Özetleyici ifadeyi yakala!",
+      "hint": "'Kısacası, özetle, sonuç olarak' ifadeleri sonuç bölümünde yer alır.",
+      "solutionSteps": "<ol><li>'Özetle, bağımsızlık hepimizin ortak değeridir.' bir sonuç cümlesidir.</li></ol>",
+      "explanation": "Sonuç bölümü anlatılanları toparlar.",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Boşluğu Tamamla",
+        "prompt": "Metinde anlatılanları toparlayıp ana fikri vurgulayan son bölüme ____ denir.",
+        "wordBank": [
+          "sonuç",
+          "giriş",
+          "başlık",
+          "içindekiler"
+        ],
+        "answer": "sonuç"
+      }
+    },
+    {
+      "title": "Alıştırma 19: Soru Sorarak Okuma",
+      "funIntro": "Metni daha iyi anlamak için hangi soruları sorarız?",
+      "hint": "5N1K sorularını (Ne, Nerede, Ne zaman, Nasıl, Niçin, Kim) hatırla.",
+      "solutionSteps": "<ol><li>5N1K soruları metnin her ayrıntısını kavramamızı sağlar.</li></ol>",
+      "explanation": "Okurken soru sormak aktif okumadır.",
+      "activity": {
+        "type": "tf",
+        "title": "Doğru mu, Yanlış mı?",
+        "prompt": "Bir metni okurken 'Kim, ne, nerede, ne zaman, niçin, nasıl?' sorularını sormak anlamayı güçlendirir.",
+        "answer": true
+      }
+    },
+    {
+      "title": "Alıştırma 20: Gerçek / Hayalî Kutulama",
+      "funIntro": "Dört cümleyi doğru kutuya yerleştir!",
+      "hint": "Gerçek yaşamda yaşanabilir olanları 'Gerçek' kutusuna koy.",
+      "solutionSteps": "<ol><li>Bayrak asmak ve müze gezmek gerçek; uçan silgi ve konuşan baykuş hayalîdir.</li></ol>",
+      "explanation": "Gerçek ve hayalî ayrımı okuduğumuzu eleştirel değerlendirmemizi sağlar.",
+      "activity": {
+        "type": "sortBuckets",
+        "title": "Grupla",
+        "prompt": "Cümleleri ayır.",
+        "buckets": [
+          {
+            "id": "g",
+            "label": "Gerçek Öge"
+          },
+          {
+            "id": "h",
+            "label": "Hayalî Öge"
+          }
+        ],
+        "items": [
+          {
+            "id": "i1",
+            "label": "Sınıfımızı 29 Ekim için süsledik.",
+            "bucketId": "g",
+            "bucket": "g"
+          },
+          {
+            "id": "i2",
+            "label": "Uçan silgi tahtadaki yazıları sildi.",
+            "bucketId": "h",
+            "bucket": "h"
+          },
+          {
+            "id": "i3",
+            "label": "Anıtkabir'i öğretmenimizle gezdik.",
+            "bucketId": "g",
+            "bucket": "g"
+          },
+          {
+            "id": "i4",
+            "label": "Baykuş bize eski masallar anlattı.",
+            "bucketId": "h",
+            "bucket": "h"
+          }
+        ]
+      }
+    },
+    {
+      "title": "Alıştırma 21: Soru Eki 'mı / mi' Yazımı",
+      "funIntro": "Soru eki bitişik mi, ayrı mı yazılır?",
+      "hint": "Soru eki daima AYRI yazılır!",
+      "solutionSteps": "<ol><li>'Okula gittin mi?' doğrudur; 'gittinmi' yanlıştır.</li></ol>",
+      "explanation": "mı, mi, mu, mü soru ekleri her zaman kendinden önceki sözcükten ayrı yazılır.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Aşağıdaki cümlelerden hangisi DOĞRU yazılmıştır?",
+        "options": [
+          "Bayram şiirini ezberledinmi?",
+          "Bayram şiirini ezberledin mi.",
+          "Bayram şiirini ezberledin mi?",
+          "Bayram şiirini ezber ledin mi?"
+        ],
+        "answerIndex": 2
+      },
+      "svgHtml": "<svg viewBox=\"0 0 680 160\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:680px;height:auto;border-radius:14px;background:#ffffff;border:1.5px solid #f9a8d4;\"><text x=\"340.0\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#9d174d\">2. Tema Noktalama İşaretleri</text><rect x=\"18\" y=\"44\" width=\"44\" height=\"28\" rx=\"7\" fill=\"#ec4899\"/><text x=\"40\" y=\"63\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"800\" fill=\"#ffffff\">?</text><text x=\"74\" y=\"63\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">Soru İşareti:</text><text x=\"215\" y=\"63\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Soru cümlesi sonu (mı/mi ayrı yazılır)</text><rect x=\"18\" y=\"78\" width=\"44\" height=\"28\" rx=\"7\" fill=\"#ec4899\"/><text x=\"40\" y=\"97\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"800\" fill=\"#ffffff\">\" \"</text><text x=\"74\" y=\"97\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">Tırnak İşareti:</text><text x=\"215\" y=\"97\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Alıntı sözler ve vurgulanan eser adları</text><rect x=\"18\" y=\"112\" width=\"44\" height=\"28\" rx=\"7\" fill=\"#ec4899\"/><text x=\"40\" y=\"131\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"800\" fill=\"#ffffff\">'</text><text x=\"74\" y=\"131\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">Kesme İşareti:</text><text x=\"215\" y=\"131\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Özel ada, sayıya, tarihe gelen çekim eki</text></svg>"
+    },
+    {
+      "title": "Alıştırma 22: Tırnak İşareti (\" \") Nerede?",
+      "funIntro": "Başkasının sözünü aktarırken ne kullanırız?",
+      "hint": "Doğrudan aktarılan söz tırnak içine alınır.",
+      "solutionSteps": "<ol><li>Öğretmenimiz, \"Çalışmak başarının anahtarıdır.\" dedi.</li></ol>",
+      "explanation": "Alıntı sözler tırnak işareti içinde gösterilir.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Aşağıdaki cümlelerin hangisinde tırnak işareti doğru kullanılmıştır?",
+        "options": [
+          "\"Dedem\" dürüstlük dedi.",
+          "Dedem, \"Dürüstlük\" en büyük zenginliktir dedi.",
+          "Dedem, Dürüstlük en büyük zenginliktir. dedi.",
+          "Dedem, \"Dürüstlük en büyük zenginliktir.\" dedi."
+        ],
+        "answerIndex": 3
+      }
+    },
+    {
+      "title": "Alıştırma 23: Kesme İşareti (') — Özel Adlar",
+      "funIntro": "Şehir adlarına gelen ekler nasıl yazılır?",
+      "hint": "Özel adlara gelen çekim ekleri kesme işaretiyle ayrılır.",
+      "solutionSteps": "<ol><li>'Samsun'a' yazımı doğrudur.</li></ol>",
+      "explanation": "Yer adlarına gelen durum ekleri kesme işaretiyle ayrılır.",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Boşluğu Tamamla",
+        "prompt": "Atatürk 19 Mayıs 1919'da ____ çıktı.",
+        "wordBank": [
+          "Samsun'a",
+          "Samsuna",
+          "samsun'a",
+          "Samsun,a"
+        ],
+        "answer": "Samsun'a"
+      }
+    },
+    {
+      "title": "Alıştırma 24: Kesme İşareti Tuzağı — Yapım Ekleri!",
+      "funIntro": "Dikkat! '-lı/-li, -çe/-ça, -ler/-lar' ayrılmaz!",
+      "hint": "'Türkçe', 'İzmirli', 'Konyalı' kelimelerinde kesme işareti kullanılmaz.",
+      "solutionSteps": "<ol><li>'Türkçe' kelimesinde '-çe' yapım ekidir, kesme işareti konmaz.</li></ol>",
+      "explanation": "Özel adlara gelen yapım ekleri ve çoğul eki kesme işaretiyle ayrılmaz.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Aşağıdaki yazımlardan hangisi DOĞRUDUR?",
+        "options": [
+          "İzmir'den",
+          "Ankara'lı",
+          "Türk'çe",
+          "Atatürk'ler"
+        ],
+        "answerIndex": 0
+      }
+    },
+    {
+      "title": "Alıştırma 25: Tarihlerde Kesme İşareti",
+      "funIntro": "Belirli bir tarihe gelen ek nasıl ayrılır?",
+      "hint": "23 Nisan'da, 1923'te örneklerine bak.",
+      "solutionSteps": "<ol><li>'23 Nisan'da' ve '1920'de' kesme işaretiyle ayrılır.</li></ol>",
+      "explanation": "Sayılar ve belirli tarihler kesme işaretiyle ek alır.",
+      "activity": {
+        "type": "tf",
+        "title": "Doğru mu, Yanlış mı?",
+        "prompt": "'TBMM 23 Nisan 1920'de açıldı.' cümlesinde kesme işareti doğru kullanılmıştır.",
+        "answer": true
+      }
+    },
+    {
+      "title": "Alıştırma 26: Noktalama Kutulama (2. Tema)",
+      "funIntro": "Cümleleri eksik noktalama işaretine göre ayır!",
+      "hint": "Soru mu soruyor, özel ada ek mi geliyor?",
+      "solutionSteps": "<ol><li>Soru cümlesi → (?), özel ada gelen çekim eki → (').</li></ol>",
+      "explanation": "İşaretleri görevlerine göre seçeriz.",
+      "activity": {
+        "type": "sortBuckets",
+        "title": "Grupla",
+        "prompt": "Örnekleri ilgili işarete ayır.",
+        "buckets": [
+          {
+            "id": "s",
+            "label": "Soru İşareti (?)"
+          },
+          {
+            "id": "k",
+            "label": "Kesme İşareti (')"
+          }
+        ],
+        "items": [
+          {
+            "id": "i1",
+            "label": "Yarın müzeye gidecek misin",
+            "bucketId": "s",
+            "bucket": "s"
+          },
+          {
+            "id": "i2",
+            "label": "Ankara ya trenle gittik",
+            "bucketId": "k",
+            "bucket": "k"
+          },
+          {
+            "id": "i3",
+            "label": "Bu kitabı kim yazdı",
+            "bucketId": "s",
+            "bucket": "s"
+          },
+          {
+            "id": "i4",
+            "label": "29 Ekim de bayrak astık",
+            "bucketId": "k",
+            "bucket": "k"
+          }
+        ]
+      }
+    },
+    {
+      "title": "Alıştırma 27: Kesme İşareti Olmayanı Bul",
+      "funIntro": "Hangi kelimede kesme işareti KULLANILMAZ?",
+      "hint": "Çoğul eki '-ler' özel adtan kesmeyle ayrılmaz.",
+      "solutionSteps": "<ol><li>'Ali'ler' değil, 'Aliler' yazılır.</li></ol>",
+      "explanation": "Özel adlara gelen '-ler/-lar' eki kesme işaretiyle ayrılmaz.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Aşağıdakilerin hangisinde kesme işareti KULLANILMAMALIDIR?",
+        "options": [
+          "Türkiye'nin",
+          "Aliler",
+          "19 Mayıs'ta",
+          "Eskişehir'e"
+        ],
+        "answerIndex": 1
+      }
+    },
+    {
+      "title": "Alıştırma 28: Güvenilir Genel Ağ Kaynakları",
+      "funIntro": "Ödev araştırmasında hangi siteye güvenirsin?",
+      "hint": "Devlet kurumları (.gov.tr) ve üniversiteler (.edu.tr) güvenilirdir.",
+      "solutionSteps": "<ol><li>.gov.tr ve .edu.tr uzantılı siteler denetimli ve güvenilirdir.</li></ol>",
+      "explanation": "Güvenilir uzantılar doğru bilgiye ulaşmamızı sağlar.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Millî Mücadele hakkında araştırma yaparken en güvenilir site uzantısı hangisidir?",
+        "options": [
+          ".shop",
+          ".game",
+          ".gov.tr",
+          ".fun"
+        ],
+        "answerIndex": 2
+      }
+    },
+    {
+      "title": "Alıştırma 29: Kitabın Bölümleri",
+      "funIntro": "Aradığın konuyu hızlıca nereden bulursun?",
+      "hint": "Sayfa numaraları kitabın başındaki 'İçindekiler' bölümündedir.",
+      "solutionSteps": "<ol><li>İçindekiler → konu ve sayfa, Kaynakça → yararlanılan kitaplar.</li></ol>",
+      "explanation": "Kitabın bölümlerini tanımak araştırmayı hızlandırır.",
+      "activity": {
+        "type": "matchPairs",
+        "title": "Eşleştir",
+        "prompt": "Kitap bölümlerini görevleriyle eşleştir.",
+        "pairs": [
+          {
+            "id": "p1",
+            "left": "İçindekiler",
+            "right": "Bölüm ve sayfa listesi"
+          },
+          {
+            "id": "p2",
+            "left": "Kaynakça",
+            "right": "Yararlanılan eserler"
+          },
+          {
+            "id": "p3",
+            "left": "Sözlükçe",
+            "right": "Terim ve zor kelimeler"
+          },
+          {
+            "id": "p4",
+            "left": "Kapak",
+            "right": "Kitap adı ve yazar"
+          }
+        ]
+      }
+    },
+    {
+      "title": "Alıştırma 30: Kamu Spotu Nedir?",
+      "funIntro": "Televizyonda 'Suyumuzu Koruyalım' kısa filmini gördün mü?",
+      "hint": "Toplumu bilinçlendiren kısa bilgilendirici yayınlara ne denir?",
+      "solutionSteps": "<ol><li>Toplumsal fayda amaçlayan kısa bilgilendirme yayınları kamu spotudur.</li></ol>",
+      "explanation": "Kamu spotları toplumsal farkındalık oluşturur.",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Boşluğu Tamamla",
+        "prompt": "Toplumu trafik, sağlık veya tasarruf gibi konularda bilinçlendiren kısa yayınlara ____ denir.",
+        "wordBank": [
+          "kamu spotu",
+          "masal",
+          "bilmece",
+          "tiyatro"
+        ],
+        "answer": "kamu spotu"
+      }
+    },
+    {
+      "title": "Alıştırma 31: Yanlış İfadeyi Bul!",
+      "funIntro": "Dört bilgiden biri hatalı — hemen bul!",
+      "hint": "Kesme işareti ve soru eki kurallarını kontrol et.",
+      "solutionSteps": "<ol><li>'Soru eki mı/mi kelimeye bitişik yazılır.' ifadesi yanlıştır; daima ayrı yazılır.</li></ol>",
+      "explanation": "Soru eki 'mı, mi, mu, mü' daima ayrı yazılır.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Aşağıdaki bilgilerden hangisi YANLIŞTIR?",
+        "options": [
+          "Eş sesli kelimelerin yazılışı aynı, anlamı farklıdır.",
+          "Başkasının sözü aktarılırken tırnak işareti kullanılır.",
+          ".edu.tr üniversitelerin resmî uzantısıdır.",
+          "Soru eki 'mı/mi' kendinden önceki kelimeye bitişik yazılır."
+        ],
+        "answerIndex": 3
+      }
+    },
+    {
+      "title": "Alıştırma 32: 2. Tema Sayısal Hatırlatma",
+      "funIntro": "TBMM'nin açılış yılını yazalım!",
+      "hint": "23 Nisan tarihinde açıldı — hangi yıl?",
+      "solutionSteps": "<ol><li>Türkiye Büyük Millet Meclisi 23 Nisan 1920'de açılmıştır.</li></ol>",
+      "explanation": "2. Tema: Millî Mücadele ve Atatürk alıştırmalarını başarıyla tamamladın!",
+      "activity": {
+        "type": "numeric",
+        "title": "Sayısal Yanıt",
+        "prompt": "Türkiye Büyük Millet Meclisi (TBMM) hangi yılda açılmıştır?",
+        "answer": 1920,
+        "unit": "yılı"
+      }
+    }
+  ]
+}

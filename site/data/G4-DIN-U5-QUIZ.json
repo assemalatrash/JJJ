@@ -1,0 +1,208 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Din Kültürü ve Ahlak Bilgisi",
+    "subjectId": "DIN",
+    "unit": 5,
+    "lang": "tr",
+    "coverImage": "assets/img/g4_din_u5_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-DIN-U5-QUIZ",
+    "title": "5. Ünite: Din ve Temizlik — Değerlendirme Sınavı",
+    "subtitle": "Maddi ve Manevi Temizlik • Beden ve Giysi Temizliği • Ev ve Okul Temizliği • Çevre Bilinci",
+    "maxAttempts": 4
+  },
+  "sections": [
+    {
+      "title": "Bölüm 1: Maddi-Manevi Temizlik, Abdest ve Kişisel Bakım",
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "points": 7,
+          "svgHtml": "<svg viewBox=\"0 0 680 250\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:680px;height:auto;border-radius:14px;background:#f0fdfa;\">\n  <rect x=\"0\" y=\"0\" width=\"680\" height=\"250\" rx=\"14\" fill=\"#f0fdfa\"/>\n  <text x=\"340\" y=\"34\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"18\" font-weight=\"800\" fill=\"#115e59\">İslam'da Temizliğin İki Boyutu (Taharet)</text>\n  <g font-family=\"system-ui,sans-serif\">\n    <rect x=\"28\" y=\"56\" width=\"300\" height=\"170\" rx=\"14\" fill=\"#ffffff\" stroke=\"#0d9488\" stroke-width=\"2.5\"/>\n    <text x=\"178\" y=\"88\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"800\" fill=\"#0f766e\">Maddi (Dış) Temizlik</text>\n    <text x=\"50\" y=\"118\" font-size=\"12.5\" fill=\"#334155\">• Beden temizliği (el, diş, banyo, abdest)</text>\n    <text x=\"50\" y=\"144\" font-size=\"12.5\" fill=\"#334155\">• Giysi ve ayakkabı temizliği</text>\n    <text x=\"50\" y=\"170\" font-size=\"12.5\" fill=\"#334155\">• Ev, oda ve okul temizliği</text>\n    <text x=\"50\" y=\"196\" font-size=\"12.5\" fill=\"#334155\">• Sokak, park ve doğayı koruma</text>\n\n    <rect x=\"352\" y=\"56\" width=\"300\" height=\"170\" rx=\"14\" fill=\"#ffffff\" stroke=\"#8b5cf6\" stroke-width=\"2.5\"/>\n    <text x=\"502\" y=\"88\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"800\" fill=\"#6d28d9\">Manevi (İç / Kalp) Temizlik</text>\n    <text x=\"374\" y=\"118\" font-size=\"12.5\" fill=\"#334155\">• Yalan, gıybet ve iftiradan kaçınmak</text>\n    <text x=\"374\" y=\"144\" font-size=\"12.5\" fill=\"#334155\">• Kin, kıskançlık ve öfkeden arınmak</text>\n    <text x=\"374\" y=\"170\" font-size=\"12.5\" fill=\"#334155\">• Dürüst, merhametli ve adil olmak</text>\n    <text x=\"374\" y=\"196\" font-size=\"12.5\" fill=\"#334155\">• Kul hakkına ve mahremiyete saygı</text>\n  </g>\n</svg>",
+          "prompt": "Kalbi kin, yalan, kıskançlık ve gıybet gibi kötü duygulardan arındırmaya ne ad verilir?",
+          "options": [
+            "Maddi temizlik",
+            "Çevre temizliği",
+            "Giysi temizliği",
+            "Manevi (iç) temizlik"
+          ],
+          "answerIndex": 3,
+          "explanation": "İç dünyamızı kötülüklerden arındırmak manevi temizliktir."
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Dinî kaynaklarda temizlik anlamında kullanılan temel kavram hangisidir?",
+          "options": [
+            "Taharet",
+            "Hicret",
+            "Kıraat",
+            "İhram"
+          ],
+          "answerIndex": 0,
+          "explanation": "Taharet, temizlik ve arınma demektir."
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "points": 7,
+          "svgHtml": "<svg viewBox=\"0 0 680 265\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:680px;height:auto;border-radius:14px;background:#eff6ff;\">\n  <rect x=\"0\" y=\"0\" width=\"680\" height=\"265\" rx=\"14\" fill=\"#eff6ff\"/>\n  <text x=\"340\" y=\"34\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"18\" font-weight=\"800\" fill=\"#1e3a8a\">Abdestin Adım Adım Alınışı</text>\n  <g font-family=\"system-ui,sans-serif\" text-anchor=\"middle\">\n    <rect x=\"20\" y=\"54\" width=\"148\" height=\"82\" rx=\"10\" fill=\"#ffffff\" stroke=\"#3b82f6\" stroke-width=\"2\"/>\n    <text x=\"94\" y=\"78\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">1. Niyet ve Besmele</text>\n    <text x=\"94\" y=\"100\" font-size=\"11\" fill=\"#334155\">Eller bileklere kadar</text>\n    <text x=\"94\" y=\"116\" font-size=\"11\" fill=\"#334155\">3 kez yıkanır</text>\n\n    <rect x=\"184\" y=\"54\" width=\"148\" height=\"82\" rx=\"10\" fill=\"#ffffff\" stroke=\"#3b82f6\" stroke-width=\"2\"/>\n    <text x=\"258\" y=\"78\" font-size=\"12\" font-weight=\"800\" fill=\"#1d4ed8\">2. Ağız ve Burun</text>\n    <text x=\"258\" y=\"100\" font-size=\"11\" fill=\"#334155\">3 kez ağza, 3 kez</text>\n    <text x=\"258\" y=\"116\" font-size=\"11\" fill=\"#334155\">burna su verilir</text>\n\n    <rect x=\"348\" y=\"54\" width=\"148\" height=\"82\" rx=\"10\" fill=\"#ffffff\" stroke=\"#0284c7\" stroke-width=\"2.5\"/>\n    <text x=\"422\" y=\"78\" font-size=\"12\" font-weight=\"800\" fill=\"#0369a1\">3. Yüz (Farz)</text>\n    <text x=\"422\" y=\"100\" font-size=\"11\" fill=\"#334155\">Alından çene altına</text>\n    <text x=\"422\" y=\"116\" font-size=\"11\" fill=\"#334155\">3 kez yıkanır</text>\n\n    <rect x=\"512\" y=\"54\" width=\"148\" height=\"82\" rx=\"10\" fill=\"#ffffff\" stroke=\"#0284c7\" stroke-width=\"2.5\"/>\n    <text x=\"586\" y=\"78\" font-size=\"12\" font-weight=\"800\" fill=\"#0369a1\">4. Kollar (Farz)</text>\n    <text x=\"586\" y=\"100\" font-size=\"11\" fill=\"#334155\">Önce sağ, sonra sol kol</text>\n    <text x=\"586\" y=\"116\" font-size=\"11\" fill=\"#334155\">dirseklerle 3 kez</text>\n\n    <rect x=\"102\" y=\"156\" width=\"220\" height=\"84\" rx=\"10\" fill=\"#ffffff\" stroke=\"#0284c7\" stroke-width=\"2.5\"/>\n    <text x=\"212\" y=\"182\" font-size=\"12\" font-weight=\"800\" fill=\"#0369a1\">5. Baş Mesh (Farz) + Kulak/Boyun</text>\n    <text x=\"212\" y=\"204\" font-size=\"11\" fill=\"#334155\">Islak elle başın 1/4'ü mesh edilir,</text>\n    <text x=\"212\" y=\"220\" font-size=\"11\" fill=\"#334155\">ardından kulaklar ve boyun mesh edilir</text>\n\n    <rect x=\"358\" y=\"156\" width=\"220\" height=\"84\" rx=\"10\" fill=\"#ffffff\" stroke=\"#0284c7\" stroke-width=\"2.5\"/>\n    <text x=\"468\" y=\"182\" font-size=\"12\" font-weight=\"800\" fill=\"#0369a1\">6. Ayaklar (Farz)</text>\n    <text x=\"468\" y=\"204\" font-size=\"11\" fill=\"#334155\">Önce sağ, sonra sol ayak</text>\n    <text x=\"468\" y=\"220\" font-size=\"11\" fill=\"#334155\">topuklarla birlikte 3 kez yıkanır</text>\n  </g>\n</svg>",
+          "prompt": "Abdest alınırken aşağıdaki organlardan hangisinin yıkanması veya mesh edilmesi abdestin 4 farzından biri DEĞİLDİR?",
+          "options": [
+            "Kolları dirseklerle yıkamak",
+            "Boynu mesh etmek",
+            "Ayakları topuklarla yıkamak",
+            "Yüzü yıkamak"
+          ],
+          "answerIndex": 1,
+          "explanation": "Boynu mesh etmek sünnettir; yüz, kollar, baş mesh ve ayaklar abdestin 4 farzıdır."
+        },
+        {
+          "id": "q4",
+          "type": "tf",
+          "points": 7,
+          "prompt": "Dişlerimizi günde en az 2 kez 2 dakika fırçalamalı ve diş fırçamızı yaklaşık 3 ayda bir değiştirmeliyiz.",
+          "answer": true,
+          "explanation": "Doğru!"
+        },
+        {
+          "id": "q5",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Peygamberimizin (sav) ağız ve diş temizliği için kullanmayı tavsiye ettiği doğal fırça hangisidir?",
+          "options": [
+            "Havlu",
+            "Tarak",
+            "Misvak",
+            "Sabun"
+          ],
+          "answerIndex": 2,
+          "explanation": "Misvak, diş temizliği için kullanılan doğal bir daldır."
+        },
+        {
+          "id": "q6",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "'Elbiseni tertemiz tut.' (Müddessir 4) ayeti doğrudan hangi temizlik alanını vurgular?",
+          "options": [
+            "Yalnızca çevre temizliğini",
+            "Sadece el yıkamayı",
+            "Yalnızca okul temizliğini",
+            "Giysi temizliğini"
+          ],
+          "answerIndex": 3,
+          "explanation": "Ayet giysilerimizi temiz ve düzenli tutmamızı öğütler."
+        },
+        {
+          "id": "q7",
+          "type": "tf",
+          "points": 7,
+          "prompt": "'Temizlik imanın yarısıdır.' hadisi İslam dininin temizliğe verdiği büyük önemi gösterir.",
+          "answer": true,
+          "explanation": "Doğru!"
+        }
+      ]
+    },
+    {
+      "title": "Bölüm 2: Ev, Okul ve Çevre Temizliği",
+      "questions": [
+        {
+          "id": "q8",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Okul sıralarını çizmemek ve koridorlara çöp atmamak aşağıdaki bilinçlerden hangisiyle doğrudan ilgilidir?",
+          "options": [
+            "Kul hakkı ve ortak yaşam sorumluluğu",
+            "Sadece sınav notu yükseltmek",
+            "Tatil günlerini belirlemek",
+            "Bireysel rekabet"
+          ],
+          "answerIndex": 0,
+          "explanation": "Okul eşyaları herkesin ortak hakkıdır."
+        },
+        {
+          "id": "q9",
+          "type": "mcq",
+          "points": 7,
+          "svgHtml": "<svg viewBox=\"0 0 680 275\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:680px;height:auto;border-radius:14px;background:#f0fdf4;\">\n  <rect x=\"0\" y=\"0\" width=\"680\" height=\"275\" rx=\"14\" fill=\"#f0fdf4\"/>\n  <text x=\"340\" y=\"32\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"17\" font-weight=\"800\" fill=\"#166534\">Atıkların Doğada Yok Oluş Süreleri (Geri Dönüşüm Şart!)</text>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"12\">\n    <text x=\"155\" y=\"68\" text-anchor=\"end\" font-weight=\"700\" fill=\"#334155\">Kâğıt</text>\n    <rect x=\"165\" y=\"54\" width=\"38\" height=\"20\" rx=\"5\" fill=\"#22c55e\"/>\n    <text x=\"212\" y=\"68\" font-weight=\"700\" fill=\"#166534\">3 ay</text>\n\n    <text x=\"155\" y=\"98\" text-anchor=\"end\" font-weight=\"700\" fill=\"#334155\">Ciklet</text>\n    <rect x=\"165\" y=\"84\" width=\"75\" height=\"20\" rx=\"5\" fill=\"#84cc16\"/>\n    <text x=\"249\" y=\"98\" font-weight=\"700\" fill=\"#3f6212\">5 yıl</text>\n\n    <text x=\"155\" y=\"128\" text-anchor=\"end\" font-weight=\"700\" fill=\"#334155\">Alüminyum Kutu</text>\n    <rect x=\"165\" y=\"114\" width=\"170\" height=\"20\" rx=\"5\" fill=\"#eab308\"/>\n    <text x=\"344\" y=\"128\" font-weight=\"700\" fill=\"#854d0e\">100 yıl</text>\n\n    <text x=\"155\" y=\"158\" text-anchor=\"end\" font-weight=\"700\" fill=\"#334155\">Pet Şişe</text>\n    <rect x=\"165\" y=\"144\" width=\"260\" height=\"20\" rx=\"5\" fill=\"#f97316\"/>\n    <text x=\"434\" y=\"158\" font-weight=\"700\" fill=\"#9a3412\">400 yıl</text>\n\n    <text x=\"155\" y=\"188\" text-anchor=\"end\" font-weight=\"700\" fill=\"#334155\">Plastik Kart</text>\n    <rect x=\"165\" y=\"174\" width=\"350\" height=\"20\" rx=\"5\" fill=\"#ef4444\"/>\n    <text x=\"524\" y=\"188\" font-weight=\"700\" fill=\"#991b1b\">1000 yıl</text>\n\n    <text x=\"155\" y=\"218\" text-anchor=\"end\" font-weight=\"700\" fill=\"#334155\">Cam Şişe</text>\n    <rect x=\"165\" y=\"204\" width=\"435\" height=\"20\" rx=\"5\" fill=\"#991b1b\"/>\n    <text x=\"610\" y=\"218\" font-weight=\"700\" fill=\"#7f1d1d\">4000 yıl</text>\n  </g>\n  <text x=\"340\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#15803d\">Çevre bize Allah'ın emanetidir; kâğıt, cam, plastik ve metali geri dönüşüme atalım!</text>\n</svg>",
+          "prompt": "Aşağıdaki atıklardan hangisi doğada en uzun sürede (yaklaşık 4000 yılda) yok olur?",
+          "options": [
+            "Ciklet",
+            "Cam şişe",
+            "Kutu kola",
+            "Kâğıt"
+          ],
+          "answerIndex": 1,
+          "explanation": "Cam şişe doğada yaklaşık 4000 yıl kalır."
+        },
+        {
+          "id": "q10",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Doğaya atılan bir pet şişe yaklaşık kaç yıl boyunca toprağa karışmadan kalır?",
+          "options": [
+            "10 yıl",
+            "3 ay",
+            "400 yıl",
+            "5 yıl"
+          ],
+          "answerIndex": 2,
+          "explanation": "Pet şişelerin doğada yok oluş süresi yaklaşık 400 yıldır."
+        },
+        {
+          "id": "q11",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Peygamberimizin (sav) 'sadaka' olarak nitelendirdiği çevre dostu davranış hangisidir?",
+          "options": [
+            "Çöpleri ağaç dibine bırakmak",
+            "Musluğu açık unutmak",
+            "Parktaki çiçekleri koparmak",
+            "Yoldan insanlara zarar veren bir şeyi kaldırmak"
+          ],
+          "answerIndex": 3,
+          "explanation": "Yoldan zararlı bir engeli kaldırmak sadakadır."
+        },
+        {
+          "id": "q12",
+          "type": "tf",
+          "points": 7,
+          "prompt": "Evimizin temizliği ve düzeni yalnızca anne-babamızın değil, tüm aile bireylerinin ortak sorumluluğudur.",
+          "answer": true,
+          "explanation": "Doğru!"
+        },
+        {
+          "id": "q13",
+          "type": "mcq",
+          "points": 8,
+          "prompt": "Aşağıdaki ifadelerden hangisi çevre temizliği ve tasarruf açısından YANLIŞTIR?",
+          "options": [
+            "Abdest alırken musluğu sonuna kadar açıp suyu bolca akıtmak sevaptır.",
+            "Kâğıt, cam, plastik ve metal atıkları ayrı geri dönüşüm kutularına atmalıyız.",
+            "Fidan dikmek hem doğayı korur hem de sadaka sevabı kazandırır.",
+            "Odamızı düzenli olarak havalandırmak sağlığımızı korur."
+          ],
+          "answerIndex": 0,
+          "explanation": "İbadet ederken bile suyu israf etmekten kaçınmalıyız."
+        },
+        {
+          "id": "q14",
+          "type": "mcq",
+          "points": 8,
+          "prompt": "Kur'an'da evrenin bir ölçü ve denge içinde yaratıldığının bildirilmesi bize hangi görevi yükler?",
+          "options": [
+            "Yalnızca kendi evimizi temiz tutup sokağı önemsememek",
+            "Doğal dengeyi korumak ve çevreyi kirletmemek",
+            "Geri dönüşüm kutularını kullanmamak",
+            "Doğal kaynakları sınırsızca tüketmek"
+          ],
+          "answerIndex": 1,
+          "explanation": "Evrendeki dengeyi korumak ve çevreyi emanet bilinciyle gözetmek görevimizdir."
+        }
+      ]
+    }
+  ]
+}

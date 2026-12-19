@@ -1,0 +1,739 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Arapça",
+    "subjectId": "ARP",
+    "unit": 2,
+    "lang": "ar",
+    "coverImage": "assets/img/g4_arp_u2_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-ARP-U2-PRACTICE",
+    "title": "2. Ünite: التَّعْريفُ بِالنَّفْسِ (Kendini Tanıtma) — Uygulama ve Alıştırmalar",
+    "subtitle": "32 Paralel Etkinlik: ج، ح، خ • Harf Birleştirme • Tanışma ve Memleket Sorma"
+  },
+  "slides": [
+    {
+      "title": "Üç Kardeşin Nokta Farkı",
+      "funIntro": "ج، ح، خ harflerini anında tanı!",
+      "hint": "Altta nokta = ج, noktasız = ح, üstte nokta = خ.",
+      "solutionSteps": "<ol><li>ج (Cim), ح (Ha), خ (Hı).</li></ol>",
+      "explanation": "Nokta yeri üç harfi kesin olarak ayırır.",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Harfleri nokta özellikleriyle eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "ج (Cim)",
+            "right": "Göbeğinde/altında 1 nokta"
+          },
+          {
+            "id": "2",
+            "left": "ح (Ha)",
+            "right": "Hiç noktası yoktur"
+          },
+          {
+            "id": "3",
+            "left": "خ (Hı)",
+            "right": "Üstünde 1 nokta"
+          },
+          {
+            "id": "4",
+            "left": "ت (Te)",
+            "right": "Üstünde 2 nokta"
+          }
+        ],
+        "explanation": "Nokta bilgisi okuma hatalarını sıfıra indirir."
+      },
+      "svgHtml": "<svg viewBox=\"0 0 640 192\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:12px;background:#f0f9ff;\">\n  <text x=\"320\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#0369a1\">حُروفُ الوَحْدَةِ الثّانِيَة — 2. Ünite Harfleri (ج، ح، خ)</text>\n  <g font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#fff\">\n    <rect x=\"20\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#0284c7\"/><text x=\"75\" y=\"54\">آخر الكلمة (Sonda)</text>\n    <rect x=\"140\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#0d9488\"/><text x=\"195\" y=\"54\">وسط الكلمة (Ortada)</text>\n    <rect x=\"260\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#2563eb\"/><text x=\"315\" y=\"54\">أول الكلمة (Başta)</text>\n    <rect x=\"380\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#7c3aed\"/><text x=\"435\" y=\"54\">منفصل (Tek)</text>\n    <rect x=\"500\" y=\"36\" width=\"120\" height=\"28\" rx=\"6\" fill=\"#0f172a\"/><text x=\"560\" y=\"54\">اسم الحرف</text>\n  </g>\n  <rect x=\"20\" y=\"70\" width=\"600\" height=\"34\" rx=\"6\" fill=\"#ffffff\" stroke=\"#bae6fd\"/>\n  <g font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">\n    <text x=\"75\" y=\"93\">ـج</text>\n    <text x=\"195\" y=\"93\">ـجـ</text>\n    <text x=\"315\" y=\"93\">جـ</text>\n    <text x=\"435\" y=\"93\">ج</text>\n    <text x=\"560\" y=\"92\" font-size=\"14\" fill=\"#0369a1\">جيم (Cim)</text>\n  </g>\n  <rect x=\"20\" y=\"110\" width=\"600\" height=\"34\" rx=\"6\" fill=\"#e0f2fe\" stroke=\"#bae6fd\"/>\n  <g font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">\n    <text x=\"75\" y=\"133\">ـح</text>\n    <text x=\"195\" y=\"133\">ـحـ</text>\n    <text x=\"315\" y=\"133\">حـ</text>\n    <text x=\"435\" y=\"133\">ح</text>\n    <text x=\"560\" y=\"132\" font-size=\"14\" fill=\"#0369a1\">حاء (Ha)</text>\n  </g>\n  <rect x=\"20\" y=\"150\" width=\"600\" height=\"34\" rx=\"6\" fill=\"#ffffff\" stroke=\"#bae6fd\"/>\n  <g font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">\n    <text x=\"75\" y=\"173\">ـخ</text>\n    <text x=\"195\" y=\"173\">ـخـ</text>\n    <text x=\"315\" y=\"173\">خـ</text>\n    <text x=\"435\" y=\"173\">خ</text>\n    <text x=\"560\" y=\"172\" font-size=\"14\" fill=\"#0369a1\">خاء (Hı)</text>\n  </g>\n</svg>",
+      "image": "assets/img/g4_arp_u2_cover.webp",
+      "tts": {
+        "text": "جيم، حاء، خاء.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      }
+    },
+    {
+      "title": "Cim Harfi Konum Avı",
+      "funIntro": "جـ başta, ـجـ ortada, ـج sonda!",
+      "hint": "ثَلْج kelimesinde ج nerede?",
+      "solutionSteps": "<ol><li>ثَلْج (kar) kelimesinde ج sondadır (ـج).</li></ol>",
+      "explanation": "Harflerin 3 konumunu tanımak okumayı hızlandırır.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "'ثَلْج' (kar) kelimesinde ج (Cim) harfi hangi konumdadır?",
+        "options": [
+          "Kelimenin ortasında (ـجـ)",
+          "Kelimenin sonunda (ـج)",
+          "Kelimede ج yoktur",
+          "Kelimenin başında (جـ)"
+        ],
+        "answerIndex": 1,
+        "explanation": "ثَلْج kelimesi ـج ile biter."
+      }
+    },
+    {
+      "title": "Cim Harfi Harekeleri",
+      "funIntro": "جَ، جُ، جِ seslerini ayırt et!",
+      "hint": "جَمَل، جُبْن، جِسْر!",
+      "solutionSteps": "<ol><li>جَمَل (جَ), جُبْن (جُ), جِسْر (جِ).</li></ol>",
+      "explanation": "Harekeli okunuşları dinleyip tekrar et.",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Kelimeleri ilk harfin harekesiyle eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "جَمَل (deve)",
+            "right": "جَ (Fetha)"
+          },
+          {
+            "id": "2",
+            "left": "جُبْن (peynir)",
+            "right": "جُ (Damme)"
+          },
+          {
+            "id": "3",
+            "left": "جِسْر (köprü)",
+            "right": "جِ (Kesra)"
+          },
+          {
+            "id": "4",
+            "left": "جَزَر (havuç)",
+            "right": "جَ (Fetha)"
+          }
+        ],
+        "explanation": "جَ، جُ، جِ sesleri tamam!"
+      },
+      "tts": {
+        "text": "جَمَل، جُبْن، جِسْر، جَزَر.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      }
+    },
+    {
+      "title": "Ha Harfini Yakala (ح)",
+      "funIntro": "Noktasız kardeşi kelimede bul!",
+      "hint": "حَجَر، بَحْر، فَتَحَ!",
+      "solutionSteps": "<ol><li>فَتَحَ (açtı) kelimesinde ح sonda tek başına yazılır çünkü öncesindeki ت birleşir: ـح!</li></ol>",
+      "explanation": "ح harfi her zaman noktasızdır.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Aşağıdaki kelimelerden hangisinde ح (Ha) harfi vardır?",
+        "options": [
+          "جَمَل (deve)",
+          "ثَوْب (elbise)",
+          "مَتْحَف (müze)",
+          "خُبْز (ekmek)"
+        ],
+        "answerIndex": 2,
+        "explanation": "مَتْحَف kelimesinin ortasında ح harfi bulunur."
+      }
+    },
+    {
+      "title": "Ha Harfi Harekeleri",
+      "funIntro": "حَ، حُ، حِ farkını seç!",
+      "hint": "حُكْم kelimesi nasıl başlar?",
+      "solutionSteps": "<ol><li>حُكْم (hüküm) dammeli Ha (حُ) ile başlar.</li></ol>",
+      "explanation": "Üç harekeyi net ayırt et.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "'حَجَر' (taş) kelimesinin ilk harfi hangi harekeyi almıştır?",
+        "options": [
+          "Hareketsiz",
+          "Damme (حُ)",
+          "Kesra (حِ)",
+          "Fetha (حَ)"
+        ],
+        "answerIndex": 3,
+        "explanation": "حَجَر fethalı حَ ile başlar."
+      }
+    },
+    {
+      "title": "Hı Harfini Yakala (خ)",
+      "funIntro": "Üstte tek nokta!",
+      "hint": "خَرَجَ، خُبْز، مَطْبَخ!",
+      "solutionSteps": "<ol><li>خَوْخ (şeftali) kelimesinde hem başta hem sonda خ vardır!</li></ol>",
+      "explanation": "خ harfi gırtlaktan hafif hırıltılı çıkar.",
+      "activity": {
+        "type": "numeric",
+        "prompt": "'خَوْخ' (şeftali) kelimesinde toplam kaç tane خ (Hı) harfi vardır?",
+        "answer": 2,
+        "unit": "adet",
+        "explanation": "Başta (خـ) ve sonda (خ) toplam 2 tane خ vardır."
+      }
+    },
+    {
+      "title": "Hı Harfi Harekeleri",
+      "funIntro": "خَ، خُ، خِ pratiği!",
+      "hint": "خُبْز hangi harekeyi alır?",
+      "solutionSteps": "<ol><li>خَبَر (خَ), خُبْز (خُ), خِيار (خِ).</li></ol>",
+      "explanation": "Doğru harekeyi seç!",
+      "activity": {
+        "type": "mcq",
+        "prompt": "'خُبْز' (ekmek) kelimesinin ilk harfi ve harekesi hangisidir?",
+        "options": [
+          "خُ (Damme)",
+          "خَ (Fetha)",
+          "خِ (Kesra)",
+          "حُ (Ha)"
+        ],
+        "answerIndex": 0,
+        "explanation": "خُبْز dammeli Hı (خُ) ile başlar."
+      }
+    },
+    {
+      "title": "Harf Sınıflandırma (ج، ح، خ)",
+      "funIntro": "Kelimeleri doğru kutuya at!",
+      "hint": "Noktaya bak, kutuyu seç!",
+      "solutionSteps": "<ol><li>شَجَرَة (ج), صُبْح (ح), فَخْر (خ), يَطْبُخُ (خ).</li></ol>",
+      "explanation": "Kelime içinde harf tarama becerin gelişiyor!",
+      "activity": {
+        "type": "sortBuckets",
+        "prompt": "Kelimeleri içerdikleri harfe göre sınıflandır.",
+        "buckets": [
+          {
+            "id": "c",
+            "label": "ج (Cim)"
+          },
+          {
+            "id": "h",
+            "label": "ح (Ha)"
+          },
+          {
+            "id": "x",
+            "label": "خ (Hı)"
+          }
+        ],
+        "items": [
+          {
+            "id": "1",
+            "label": "شَجَرَة",
+            "bucketId": "c",
+            "bucket": "c"
+          },
+          {
+            "id": "2",
+            "label": "صُبْح",
+            "bucketId": "h",
+            "bucket": "h"
+          },
+          {
+            "id": "3",
+            "label": "فَخْر",
+            "bucketId": "x",
+            "bucket": "x"
+          },
+          {
+            "id": "4",
+            "label": "بَحْر",
+            "bucketId": "h",
+            "bucket": "h"
+          }
+        ],
+        "explanation": "ج، ح، خ ayrımını ustaca yaptın."
+      }
+    },
+    {
+      "title": "Harf Birleştirme 1",
+      "funIntro": "ب + ح + ث = ?",
+      "hint": "Üçü de birleşebilen harfler!",
+      "solutionSteps": "<ol><li>بـ + ـحـ + ـث = بَحْث (araştırma).</li></ol>",
+      "explanation": "Sağdan sola sırayla birleştir.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "ب + ح + ث harflerinin birleşmiş doğru hâli hangisidir?",
+        "options": [
+          "بخت",
+          "بَحْث",
+          "ب ح ث",
+          "ثحب"
+        ],
+        "answerIndex": 1,
+        "explanation": "بَحْث = araştırma."
+      }
+    },
+    {
+      "title": "Harf Birleştirme 2",
+      "funIntro": "خ + ب + ز = ?",
+      "hint": "Ekmek kelimesini oluştur!",
+      "solutionSteps": "<ol><li>خـ + ـبـ + ـز = خُبْز (ekmek).</li></ol>",
+      "explanation": "Baştan sona doğru harf şekillerini kullan.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "خ + ب + ز harfleri birleştirildiğinde hangi kelime oluşur?",
+        "options": [
+          "جُبْز",
+          "خ ب ز",
+          "خُبْز",
+          "حُبْز"
+        ],
+        "answerIndex": 2,
+        "explanation": "خُبْز = ekmek."
+      }
+    },
+    {
+      "title": "Harf Birleştirme 3",
+      "funIntro": "ب + ج + ح = ?",
+      "hint": "Noktaya dikkat: Cim (ج)!",
+      "solutionSteps": "<ol><li>بـ + ـجـ + ـح = بَجَحَ.</li></ol>",
+      "explanation": "Ortada ـجـ altta 1 nokta, sonda ـح noktasız.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "ب + ج + ح harfleri doğru birleştirildiğinde hangisi elde edilir?",
+        "options": [
+          "بَحَجَ",
+          "بَخَجَ",
+          "تَجَحَ",
+          "بَجَحَ"
+        ],
+        "answerIndex": 3,
+        "explanation": "Sıra: بـ + ـجـ + ـح = بَجَحَ."
+      }
+    },
+    {
+      "title": "Eksik Harfi Tamamla 1",
+      "funIntro": "فَـ___ـص (muayene)!",
+      "hint": "Noktasız Ha (ح) harfini yerleştir!",
+      "solutionSteps": "<ol><li>فَحْص kelimesinin ortasında ـحـ vardır.</li></ol>",
+      "explanation": "Ortada iki yandan birleşik şekil kullanılır.",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "'فَـ___ـص' kelimesinin ortasındaki eksik harf hangisidir?",
+        "wordBank": [
+          "حْ",
+          "جْ",
+          "خْ",
+          "تْ"
+        ],
+        "answer": "حْ",
+        "explanation": "فَحْص = muayene / kontrol."
+      }
+    },
+    {
+      "title": "Eksik Harfi Tamamla 2",
+      "funIntro": "___سْر (köprü)!",
+      "hint": "Başta altta tek noktalı harf!",
+      "solutionSteps": "<ol><li>جِسْر kelimesi kesralı Cim (جِ) ile başlar.</li></ol>",
+      "explanation": "جِسْر = köprü.",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "'___سْر' (köprü) kelimesinin başındaki eksik harf hangisidir?",
+        "wordBank": [
+          "جِ",
+          "حِ",
+          "خِ",
+          "بِ"
+        ],
+        "answer": "جِ",
+        "explanation": "جِسْر = köprü."
+      }
+    },
+    {
+      "title": "Eksik Harfi Tamamla 3",
+      "funIntro": "مَسَـ___ (sildi)!",
+      "hint": "Sonda noktasız Ha (ـح)!",
+      "solutionSteps": "<ol><li>مَسَحَ kelimesi ح ile biter.</li></ol>",
+      "explanation": "Sondaki birleşik şekle dikkat et.",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "'مَسَـ___' (sildi) kelimesinin sonundaki eksik harf hangisidir?",
+        "wordBank": [
+          "حَ",
+          "جَ",
+          "خَ",
+          "ثَ"
+        ],
+        "answer": "حَ",
+        "explanation": "مَسَحَ = sildi."
+      }
+    },
+    {
+      "title": "Doğru Şekli Seç!",
+      "funIntro": "'بَـ___ـر' (deniz) kelimesinde ح nasıl yazılır?",
+      "hint": "ب sonrasına birleşir, ر öncesine birleşir!",
+      "solutionSteps": "<ol><li>İki yandan birleşik ortadaki şekil: ـحـ → بَحْر.</li></ol>",
+      "explanation": "Konum şekillerini bilmek yazmayı güzelleştirir.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "'بَحْر' (deniz) kelimesinde ح harfi hangi şekildedir?",
+        "options": [
+          "ـحـ (ortada iki yandan birleşik)",
+          "ح (tek başına)",
+          "حـ (yalnızca soldan birleşik)",
+          "ـح (yalnızca sağdan birleşik)"
+        ],
+        "answerIndex": 0,
+        "explanation": "ب ve ر ile iki yandan birleştiği için ـحـ şeklindedir."
+      }
+    },
+    {
+      "title": "Kendini Tanıtma Kalıbı",
+      "funIntro": "Adını söylerken ne dersin?",
+      "hint": "مَرْحَباً، اِسْمي ...!",
+      "solutionSteps": "<ol><li>اِسْمي = benim adım.</li></ol>",
+      "explanation": "Yeni arkadaşlarla tanışmanın ilk adımı!",
+      "activity": {
+        "type": "mcq",
+        "prompt": "'Merhaba, benim adım Yusuf' cümlesinin Arapçası hangisidir?",
+        "options": [
+          "مِنْ أَيْنَ أَنْتَ يا يوسُف؟",
+          "مَرْحَباً، اِسْمي يوسُف.",
+          "أَنا مِنْ يوسُف.",
+          "إِلى اللِّقاء يا يوسُف."
+        ],
+        "answerIndex": 1,
+        "explanation": "مَرْحَباً، اِسْمي يوسُف = Merhaba, adım Yusuf."
+      },
+      "tts": {
+        "text": "مَرْحَباً، اِسْمي يوسُف.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      }
+    },
+    {
+      "title": "Erkek için 'Nerelisin?'",
+      "funIntro": "أَنْتَ mi, أَنْتِ mi?",
+      "hint": "Erkek arkadaş için fethalı (أَنْتَ)!",
+      "solutionSteps": "<ol><li>مِنْ أَيْنَ أَنْتَ؟ (Erkek için: Nerelisin?)</li></ol>",
+      "explanation": "Son hareke cinsiyeti belirler.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Yeni tanıştığın erkek sınıf arkadaşına nereli olduğunu nasıl sorarsın?",
+        "options": [
+          "مِنْ أَيْنَ أَنْتِ؟",
+          "اِسْمي طارِق.",
+          "مِنْ أَيْنَ أَنْتَ؟",
+          "صَباحُ النُّور."
+        ],
+        "answerIndex": 2,
+        "explanation": "Erkek için أَنْتَ kullanılır."
+      }
+    },
+    {
+      "title": "Kız için 'Nerelisin?'",
+      "funIntro": "Bu kez kız arkadaşımıza soruyoruz!",
+      "hint": "Kız arkadaş için kesralı (أَنْتِ)!",
+      "solutionSteps": "<ol><li>مِنْ أَيْنَ أَنْتِ؟ (Kız için: Nerelisin?)</li></ol>",
+      "explanation": "أَنْتِ = sen (kız).",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Yeni tanıştığın kız sınıf arkadaşına nereli olduğunu nasıl sorarsın?",
+        "options": [
+          "أَنا مِنْ إِزْمير.",
+          "مَساءُ النُّور.",
+          "مِنْ أَيْنَ أَنْتَ؟",
+          "مِنْ أَيْنَ أَنْتِ؟"
+        ],
+        "answerIndex": 3,
+        "explanation": "Kız için kesralı أَنْتِ kullanılır."
+      }
+    },
+    {
+      "title": "Şehir Cevabı Verme",
+      "funIntro": "'Ben Ankaralıyım' nasıl denir?",
+      "hint": "أَنا مِنْ + Şehir!",
+      "solutionSteps": "<ol><li>أَنا مِنْ أَنْقَرَة.</li></ol>",
+      "explanation": "مِنْ '-den/-dan' anlamı verir.",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "'Ben Ankara'danım (Ankaralıyım)' demek için 'أَنا ___ أَنْقَرَة' deriz.",
+        "wordBank": [
+          "مِنْ",
+          "في",
+          "يا",
+          "لا"
+        ],
+        "answer": "مِنْ",
+        "explanation": "أَنا مِنْ أَنْقَرَة = Ben Ankaralıyım."
+      }
+    },
+    {
+      "title": "İzmirli Öğrenci",
+      "funIntro": "'أَنا مِنْ إِزْمير' ne demek?",
+      "hint": "Şehir adını kolayca okuyabilirsin!",
+      "solutionSteps": "<ol><li>إِزْمير = İzmir; أَنا مِنْ إِزْمير = Ben İzmirliyim.</li></ol>",
+      "explanation": "Türkçe şehir adları Arapçada da benzer okunur.",
+      "activity": {
+        "type": "tf",
+        "prompt": "'أَنا مِنْ إِزْمير' cümlesi 'Ben İzmirliyim' anlamına gelir.",
+        "answer": true,
+        "explanation": "Doğru!"
+      }
+    },
+    {
+      "title": "Okulunu Tanıt",
+      "funIntro": "المَدْرَسَةُ الابْتِدائِيَّة!",
+      "hint": "İlkokulun Arapçası!",
+      "solutionSteps": "<ol><li>مَدْرَسَة = okul, ابْتِدائِيَّة = ilkokul.</li></ol>",
+      "explanation": "4. sınıf ilkokul düzeyidir.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Aşağıdakilerden hangisi 'İlkokul' anlamına gelir?",
+        "options": [
+          "المَدْرَسَةُ الابْتِدائِيَّة",
+          "مَطْبَخ",
+          "جِسْر",
+          "بَحْر"
+        ],
+        "answerIndex": 0,
+        "explanation": "المَدْرَسَةُ الابْتِدائِيَّة = İlkokul."
+      }
+    },
+    {
+      "title": "Kimlik İfadesi",
+      "funIntro": "'أَنا مُسْلِم' cümlesini oku!",
+      "hint": "أَنا = Ben!",
+      "solutionSteps": "<ol><li>أَنا مُسْلِم = Ben Müslümanım.</li></ol>",
+      "explanation": "مُسْلِم kelimesi Türkçeyle ortaktır.",
+      "activity": {
+        "type": "tf",
+        "prompt": "'أَنا مُسْلِم' cümlesindeki 'أَنا' kelimesi 'Ben' anlamına gelir.",
+        "answer": true,
+        "explanation": "Doğru! أَنا = Ben."
+      }
+    },
+    {
+      "title": "Diyalog Sıralaması",
+      "funIntro": "Önce merhaba de, sonra sor, sonra cevap ver!",
+      "hint": "Tanışma diyaloğunu tamamla.",
+      "solutionSteps": "<ol><li>1) مَرْحَباً اِسْمي نَدى. 2) مِنْ أَيْنَ أَنْتِ؟ 3) أَنا مِنْ أَنْقَرَة.</li></ol>",
+      "explanation": "Doğal konuşma akışını kavradın!",
+      "activity": {
+        "type": "mcq",
+        "prompt": "A: 'مَرْحَباً اِسْمي كَريم. مِنْ أَيْنَ أَنْتَ؟' — B'nin en uygun cevabı hangisidir?",
+        "options": [
+          "خُبْز وَجُبْن.",
+          "مَرْحَباً اِسْمي عُمَر. أَنا مِنْ إِزْمير.",
+          "صَباحُ النُّور.",
+          "في أَمانِ الله."
+        ],
+        "answerIndex": 1,
+        "explanation": "Önce kendini tanıtıp sonra şehrini söylemek en doğal cevaptır."
+      },
+      "tts": {
+        "text": "مَرْحَباً اِسْمي عُمَر. أَنا مِنْ إِزْمير.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      }
+    },
+    {
+      "title": "أَنْتَ ve أَنْتِ Sınıflandırma",
+      "funIntro": "Hangi cümle erkeğe, hangisi kıza söylenmiş?",
+      "hint": "Son harekeye ve isme bak!",
+      "solutionSteps": "<ol><li>أَنْتَ (Tarık, Kerim), أَنْتِ (Selma, Meryem).</li></ol>",
+      "explanation": "Eril-dişil uyumu Arapçada çok önemlidir.",
+      "activity": {
+        "type": "sortBuckets",
+        "prompt": "Soruları kime sorulduğuna göre grupla.",
+        "buckets": [
+          {
+            "id": "e",
+            "label": "Erkek İçin (أَنْتَ)"
+          },
+          {
+            "id": "k",
+            "label": "Kız İçin (أَنْتِ)"
+          }
+        ],
+        "items": [
+          {
+            "id": "1",
+            "label": "مِنْ أَيْنَ أَنْتَ يا طارِق؟",
+            "bucketId": "e",
+            "bucket": "e"
+          },
+          {
+            "id": "2",
+            "label": "مِنْ أَيْنَ أَنْتِ يا سَلْمى؟",
+            "bucketId": "k",
+            "bucket": "k"
+          },
+          {
+            "id": "3",
+            "label": "مِنْ أَيْنَ أَنْتَ يا كَريم؟",
+            "bucketId": "e",
+            "bucket": "e"
+          },
+          {
+            "id": "4",
+            "label": "مِنْ أَيْنَ أَنْتِ يا مَرْيَم؟",
+            "bucketId": "k",
+            "bucket": "k"
+          }
+        ],
+        "explanation": "أَنْتَ erkek, أَنْتِ kız için kullanılır."
+      }
+    },
+    {
+      "title": "Kelime–Anlam Eşleştirme 2",
+      "funIntro": "2. Ünite kelimelerini pekiştir!",
+      "hint": "Deve, peynir, haber, taş!",
+      "solutionSteps": "<ol><li>جَمَل=deve, جُبْن=peynir, خَبَر=haber, حَجَر=taş.</li></ol>",
+      "explanation": "Türkçeyle ortak kelimeler (haber gibi) işini kolaylaştırır.",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Kelimeleri Türkçe anlamlarıyla eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "جُبْن",
+            "right": "Peynir"
+          },
+          {
+            "id": "2",
+            "left": "حَجَر",
+            "right": "Taş"
+          },
+          {
+            "id": "3",
+            "left": "خَبَر",
+            "right": "Haber"
+          },
+          {
+            "id": "4",
+            "left": "جِسْر",
+            "right": "Köprü"
+          }
+        ],
+        "explanation": "4 kelime de doğru!"
+      }
+    },
+    {
+      "title": "مَرْحَباً Kelimesindeki Harf",
+      "funIntro": "مَرْحَباً kelimesinde ج، ح، خ harflerinden hangisi var?",
+      "hint": "Noktasız olana dikkat!",
+      "solutionSteps": "<ol><li>مَرْحَباً kelimesinde noktasız ح (Ha) harfi vardır.</li></ol>",
+      "explanation": "Selam kelimesinin içinde 2. ünite harfi gizli!",
+      "activity": {
+        "type": "mcq",
+        "prompt": "'مَرْحَباً' kelimesinde aşağıdaki harflerden hangisi bulunur?",
+        "options": [
+          "خ (Hı)",
+          "ث (Se)",
+          "ح (Ha)",
+          "ج (Cim)"
+        ],
+        "answerIndex": 2,
+        "explanation": "مَرْحَباً kelimesinde ح harfi vardır."
+      }
+    },
+    {
+      "title": "أَنا Zamirini Kullan",
+      "funIntro": "Kendinden söz ederken ne dersin?",
+      "hint": "'Ben' = أَنا!",
+      "solutionSteps": "<ol><li>أَنا مِنْ أَنْقَرَة، أَنا مُسْلِم.</li></ol>",
+      "explanation": "أَنا hem kızlar hem erkekler için aynı kullanılır.",
+      "activity": {
+        "type": "tf",
+        "prompt": "'أَنا' (Ben) kelimesi hem kızlar hem erkekler tarafından aynı şekilde kullanılır.",
+        "answer": true,
+        "explanation": "Doğru! أَنا ortak zamirdir."
+      }
+    },
+    {
+      "title": "Şehir Adı Okuma",
+      "funIntro": "Arapça yazılmış şehir adlarını tanı!",
+      "hint": "أَنْقَرَة، إِزْمير، إِسْطَنْبول!",
+      "solutionSteps": "<ol><li>أَنْقَرَة = Ankara, إِزْمير = İzmir.</li></ol>",
+      "explanation": "Kendi şehrini de Arapça yazmayı dene!",
+      "activity": {
+        "type": "mcq",
+        "prompt": "'أَنْقَرَة' kelimesinin Türkçe okunuşu nedir?",
+        "options": [
+          "Konya",
+          "İzmir",
+          "Bursa",
+          "Ankara"
+        ],
+        "answerIndex": 3,
+        "explanation": "أَنْقَرَة = Ankara."
+      }
+    },
+    {
+      "title": "Bitişik Yazım Kontrolü",
+      "funIntro": "ج، ح، خ kendisinden sonraya birleşir mi?",
+      "hint": "Elif ile karıştırma!",
+      "solutionSteps": "<ol><li>ج، ح، خ kendilerinden sonraki harfe birleşir: جـ، حـ، خـ.</li></ol>",
+      "explanation": "Üçü de iki yandan birleşebilen harflerdir.",
+      "activity": {
+        "type": "tf",
+        "prompt": "ج، ح، خ harfleri kendilerinden sonraki harfe birleşmezler.",
+        "answer": false,
+        "explanation": "Yanlış! Üçü de kendisinden sonraki harfe birleşir."
+      }
+    },
+    {
+      "title": "Kelime Okuma: مَدْرَسَة",
+      "funIntro": "'مَدْرَسَة' kelimesi ne anlama gelir?",
+      "hint": "Her gün gittiğimiz yer!",
+      "solutionSteps": "<ol><li>مَدْرَسَة = okul.</li></ol>",
+      "explanation": "Okul kelimesini artık Arapça okuyabiliyorsun!",
+      "activity": {
+        "type": "mcq",
+        "prompt": "'مَدْرَسَة' kelimesinin Türkçe anlamı nedir?",
+        "options": [
+          "Okul",
+          "Ev",
+          "Deniz",
+          "Bahçe"
+        ],
+        "answerIndex": 0,
+        "explanation": "مَدْرَسَة = okul."
+      }
+    },
+    {
+      "title": "Yanlış İfadeyi Bul! (Ünite 2)",
+      "funIntro": "4 ifadeden biri hatalı!",
+      "hint": "Nokta ve zamir bilgilerini gözden geçir.",
+      "solutionSteps": "<ol><li>خ harfinin altında değil, üstünde 1 nokta vardır.</li></ol>",
+      "explanation": "ج altta, ح noktasız, خ üstte!",
+      "activity": {
+        "type": "mcq",
+        "prompt": "2. üniteyle ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+        "options": [
+          "اِسْمي 'benim adım' anlamına gelir.",
+          "خ (Hı) harfinin altında 1 nokta bulunur.",
+          "ح (Ha) harfi noktasızdır.",
+          "مِنْ أَيْنَ أَنْتَ؟ erkek için 'Nerelisin?' demektir."
+        ],
+        "answerIndex": 1,
+        "explanation": "خ harfinin noktası altta değil, üsttedir."
+      }
+    },
+    {
+      "title": "2. Ünite Büyük Tekrar!",
+      "funIntro": "Kendini tanıtma ustası oldun!",
+      "hint": "Son eşleştirmeyi tamamla.",
+      "solutionSteps": "<ol><li>Adını, okulunu ve şehrini Arapça söyleyebiliyorsun!</li></ol>",
+      "explanation": "Harika bir 2. ünite performansı!",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "2. Ünite kalıplarını anlamlarıyla eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "اِسْمي طارِق",
+            "right": "Adım Tarık"
+          },
+          {
+            "id": "2",
+            "left": "مِنْ أَيْنَ أَنْتَ؟",
+            "right": "Nerelisin? (erkek)"
+          },
+          {
+            "id": "3",
+            "left": "أَنا مِنْ إِزْمير",
+            "right": "Ben İzmirliyim"
+          },
+          {
+            "id": "4",
+            "left": "أَنا مُسْلِم",
+            "right": "Ben Müslümanım"
+          }
+        ],
+        "explanation": "2. ünitenin tamamı başarıyla pekişti!"
+      }
+    }
+  ]
+}

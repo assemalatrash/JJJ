@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Veli Takip Portalı — JJJ</title>
+  <link rel="stylesheet" href="css/theme.css" />
+</head>
+<body>
+  <header class="topbar no-print">
+    <div class="topbar-inner">
+      <div class="brand">
+        <a href="index.html" class="btn btn-outline btn-sm">← Öğrenci Ana Sayfası</a>
+        <span style="font-weight:800;">👨‍👩‍👧 Veli Takip Portalı</span>
+      </div>
+      <div class="hud-group">
+        <button class="btn btn-primary btn-sm" onclick="window.print()">🖨️ Raporu Yazdır / PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" id="parentMain" style="display:none;">
+    <section class="card card-hero">
+      <h1 style="margin:0 0 6px;font-size:1.65rem;">Veli Takip ve Gelişim Portalı</h1>
+      <p style="margin:0;">Öğrencinizin <strong>1. Hazırlık ve Ders</strong>, <strong>2. Alıştırmalar ve Etkinlikler</strong> ve <strong>3. Değerlendirme Sınavı</strong> (deneme sayılarıyla birlikte) performansını KVKK güvenli <strong>Öğrenci ID + Veli PIN</strong> korumasıyla izleyin ve başarı sertifikalarını doğrulayın.</p>
+    </section>
+
+    <!-- Local Device Summary (Rendered ONLY after Adult/PIN Unlock) -->
+    <section class="card">
+      <h2 style="margin:0 0 10px;">📊 Bu Cihazdaki Öğrenci Özeti</h2>
+      <div id="localSummary"></div>
+    </section>
+
+    <!-- Parent PIN Security Management -->
+    <section class="card no-print">
+      <h2 style="margin:0 0 8px;">🔐 KVKK Veli Erişim Anahtarı (StudentID + PIN)</h2>
+      <p style="margin:0 0 12px;color:var(--text-muted);font-size:0.92rem;">Başka bir cihazdan öğrencinizin bulut raporuna erişmek için aşağıdaki <strong>Öğrenci ID</strong> ve <strong>4 Haneli Veli PIN</strong> kodunu kullanabilirsiniz. Gerçek ad-soyad asla gerekmez.</p>
+      <div id="pinCredentialsBox" style="margin-bottom:12px;"></div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
+        <input type="password" inputmode="numeric" maxlength="4" id="inpNewPin" class="text-input" placeholder="Yeni 4 haneli PIN (Örn: 4829)" style="width:230px;" />
+        <button type="button" class="btn btn-outline btn-sm" id="btnUpdatePin">🔑 Veli PIN Kodunu Güncelle</button>
+      </div>
+      <div class="feedback-banner" id="pinStatus"></div>
+    </section>
+
+    <!-- Cloud Google Sheets Lookup (StudentID + PIN) -->
+    <section class="card no-print">
+      <h2 style="margin:0 0 8px;">☁️ Bulut Kayıt Sorgulama (Öğrenci ID + Veli PIN)</h2>
+      <p style="margin:0 0 12px;color:var(--text-muted);font-size:0.93rem;">KVKK çocuk gizliliği gereği isimle arama kapalıdır. Kayıtları yalnızca tam <strong>Öğrenci ID</strong> ve <strong>4 Haneli Veli PIN</strong> ile sorgulayabilirsiniz.</p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;">
+        <input type="text" id="inpSearchStudentId" class="text-input" style="flex:1;min-width:190px;" placeholder="Öğrenci ID (Örn: STD-8K4M2P)" />
+        <input type="password" inputmode="numeric" maxlength="4" id="inpSearchPin" class="text-input" style="width:180px;" placeholder="4 Haneli Veli PIN" />
+        <button class="btn btn-primary" id="btnCloudSearch">🔍 Kayıtları Getir</button>
+      </div>
+      <div id="cloudResult" style="margin-top:14px;"></div>
+    </section>
+
+    <!-- Certificate HMAC Verifier -->
+    <section class="card no-print">
+      <h2 style="margin:0 0 8px;">🛡️ Sertifika Doğrulama (HMAC-SHA256)</h2>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;">
+        <input type="text" id="inpCertCode" class="text-input" style="flex:1;min-width:220px;" placeholder="Doğrulama kodu (Örn: AA-4F91C2B810 veya LCL-...)" />
+        <button class="btn btn-success" id="btnVerifyCert">✅ Doğrula</button>
+      </div>
+      <div id="certResult" style="margin-top:12px;"></div>
+    </section>
+
+    <!-- Parent Feedback -->
+    <section class="card no-print">
+      <h2 style="margin:0 0 8px;">💬 Veli Görüş ve Öneri Formu</h2>
+      <p style="margin:0 0 10px;font-size:0.9rem;color:var(--text-muted);">Görüşlerinizi aşağıdaki formdan veya doğrudan <a href="mailto:assem.atrash.aa@gmail.com"><strong>assem.atrash.aa@gmail.com</strong></a> e-posta adresimizden iletebilirsiniz.</p>
+      <div style="display:grid;gap:10px;max-width:620px;">
+        <input type="text" id="fbName" class="text-input" placeholder="Veli / Öğretmen Rumuzu (İsteğe Bağlı)" />
+        <textarea id="fbMsg" class="text-input" rows="3" placeholder="Platform veya ders içerikleri hakkındaki görüşünüz..."></textarea>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;">
+          <button class="btn btn-accent" id="btnSendFb">📩 Görüşü Gönder</button>
+          <a class="btn btn-outline" id="btnMailFb" href="mailto:assem.atrash.aa@gmail.com?subject=JJJ%20Platformu%20Veli%20G%C3%B6r%C3%BC%C5%9F%C3%BC">✉️ E-posta ile Gönder</a>
+        </div>
+        <div class="feedback-banner" id="fbStatus"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="parentGateNotice" class="container" style="text-align:center;padding:60px 18px;">
+    <div class="card" style="max-width:480px;margin:0 auto;">
+      <div style="font-size:2.6rem;margin-bottom:8px;">👨‍👩‍👧</div>
+      <h2 style="margin:0 0 8px;">Veli / Öğretmen Giriş Doğrulaması</h2>
+      <p style="color:var(--text-muted);font-size:0.93rem;">Çocuk güvenliği (KVKK) gereği Veli Portalına giriş için yetişkin doğrulaması gereklidir.</p>
+      <button type="button" class="btn btn-primary" id="btnUnlockParent">🔓 Doğrulamayı Aç</button>
+    </div>
+  </div>
+  <footer class="site-footer" id="siteFooter"></footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/engine-core.js"></script>
+  <script>
+    (function () {
+      const cfg = window.PLATFORM_CONFIG;
+      let unlocked = false;
+
+      function renderUnlockedDashboard() {
+        const p = AssemEngine.loadProfile();
+        const av = AssemEngine.getAvatarObj(p.avatarId);
+        const progKeys = Object.keys(p.progress || {});
+
+        const fmtCell = (rec, isQuiz) => {
+          if (!rec) return "—";
+          const score = isQuiz ? `${rec.bestScore} / 100` : `%${rec.bestScore}`;
+          const att = rec.attempts || 1;
+          const note = att > 1
+            ? `<br><small style="color:var(--accent);font-weight:700;">(${att}. denemede — tekrar denedi)</small>`
+            : `<br><small style="color:var(--success);font-weight:700;">(1. denemede)</small>`;
+          return `<strong>${score}</strong>${note}`;
+        };
+
+        const rows = progKeys.map(k => {
+          const u = p.progress[k];
+          return `
+            <tr>
+              <td><strong>${AssemEngine.escapeHtml(k)}</strong></td>
+              <td>${fmtCell(u.LESSON, false)}</td>
+              <td>${fmtCell(u.PRACTICE, false)}</td>
+              <td>${fmtCell(u.QUIZ, true)}</td>
+            </tr>
+          `;
+        }).join("");
+
+        document.getElementById("localSummary").innerHTML = `
+          <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin-bottom:14px;">
+            <div class="avatar-mini" style="width:50px;height:50px;font-size:1.7rem;background:${av.bg};">${av.emoji}</div>
+            <div>
+              <div style="font-weight:900;font-size:1.15rem;">${AssemEngine.escapeHtml(p.name || "Misafir Öğrenci")}</div>
+              <div style="color:var(--text-muted);font-size:0.9rem;">Öğrenci ID: <code>${AssemEngine.escapeHtml(p.studentId)}</code> • ${AssemEngine.escapeHtml(p.grade)}. Sınıf • 📅 Yıllık Plan: ${AssemEngine.getCurrentSchoolWeek()}. Hafta • ⚡ ${p.xp} XP • 🪙 ${p.coins} Altın</div>
+            </div>
+          </div>
+          ${progKeys.length ? `
+            <table class="data-table">
+              <thead><tr><th>Ünite Kodu</th><th>1. Hazırlık ve Ders</th><th>2. Alıştırmalar ve Etkinlikler</th><th>3. Değerlendirme Sınavı</th></tr></thead>
+              <tbody>${rows}</tbody>
+            </table>
+          ` : `<p style="color:var(--text-muted);">Bu cihazda henüz tamamlanmış bir ünite bulunmuyor.</p>`}
+        `;
+
+        const credBox = document.getElementById("pinCredentialsBox");
+        credBox.innerHTML = `
+          <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;padding:12px 14px;border-radius:12px;background:var(--surface-2);border:1.5px solid var(--border);">
+            <span>🆔 <strong>Öğrenci ID:</strong> <code>${AssemEngine.escapeHtml(p.studentId)}</code></span>
+            <span>🔑 <strong>Veli PIN:</strong> <code id="pinMaskCode">${p.pinCustom ? "•••• (Özel PIN Aktif)" : AssemEngine.escapeHtml(p.pin)}</code></span>
+            <button type="button" class="btn btn-outline btn-sm" id="btnCopyCreds">📋 ID + PIN Kopyala</button>
+          </div>
+        `;
+        document.getElementById("btnCopyCreds").onclick = async () => {
+          const cur = AssemEngine.loadProfile();
+          try { await navigator.clipboard.writeText(`Öğrenci ID: ${cur.studentId} | Veli PIN: ${cur.pin}`); } catch (e) {}
+          const ps = document.getElementById("pinStatus");
+          ps.className = "feedback-banner show ok";
+          ps.textContent = "✅ Öğrenci ID ve Veli PIN panoya kopyalandı!";
+        };
+
+        const idInp = document.getElementById("inpSearchStudentId");
+        if (idInp && !idInp.value) idInp.value = p.studentId;
+      }
+
+      function unlockPortal() {
+        unlocked = true;
+        const pm = document.getElementById("parentMain");
+        const pn = document.getElementById("parentGateNotice");
+        if (pm) pm.style.display = "";
+        if (pn) pn.style.display = "none";
+        renderUnlockedDashboard();
+      }
+
+      function promptPinOrAdultGate() {
+        const p = AssemEngine.loadProfile();
+        if (p.pinCustom && /^\d{4}$/.test(String(p.pin || ""))) {
+          const backdrop = document.createElement("div");
+          backdrop.className = "modal-backdrop open";
+          backdrop.style.zIndex = "9999";
+          backdrop.innerHTML = `
+            <div class="modal-box" style="max-width:420px;">
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+                <h3 style="margin:0;">🔐 Veli PIN Doğrulaması</h3>
+                <button type="button" class="btn btn-outline btn-sm" id="pinGateClose">✕</button>
+              </div>
+              <p style="margin:0 0 12px;color:var(--text-muted);font-size:0.92rem;">Belirlediğiniz 4 haneli Veli PIN kodunu girin:</p>
+              <div style="display:flex;gap:8px;">
+                <input type="password" inputmode="numeric" maxlength="4" id="pinGateInp" class="text-input" placeholder="••••" style="flex:1;text-align:center;letter-spacing:6px;font-size:1.2rem;" />
+                <button type="button" class="btn btn-primary" id="pinGateBtn">Giriş</button>
+              </div>
+              <div class="feedback-banner" id="pinGateErr" style="margin-top:10px;"></div>
+            </div>
+          `;
+          document.body.appendChild(backdrop);
+          const inp = backdrop.querySelector("#pinGateInp");
+          const err = backdrop.querySelector("#pinGateErr");
+          backdrop.querySelector("#pinGateClose").onclick = () => backdrop.remove();
+          const check = () => {
+            if (inp.value.trim() === String(p.pin)) {
+              backdrop.remove();
+              AssemEngine.sfx.correct();
+              unlockPortal();
+            } else {
+              err.className = "feedback-banner show err";
+              err.textContent = "Hatalı Veli PIN kodu.";
+              AssemEngine.sfx.wrong();
+            }
+          };
+          backdrop.querySelector("#pinGateBtn").onclick = check;
+          inp.onkeydown = e => { if (e.key === "Enter") check(); };
+          setTimeout(() => inp.focus(), 60);
+          return;
+        }
+        AssemEngine.parentalGate(unlockPortal, {
+          title: "👨‍👩‍👧 Veli / Öğretmen Portalı",
+          desc: "Devam etmek için yetişkin doğrulamasını tamamlayın (giriş yaptıktan sonra özel 4 haneli Veli PIN belirleyebilirsiniz):"
+        });
+      }
+
+      const uBtn = document.getElementById("btnUnlockParent");
+      if (uBtn) uBtn.onclick = promptPinOrAdultGate;
+      setTimeout(promptPinOrAdultGate, 180);
+
+      document.getElementById("btnUpdatePin").onclick = async () => {
+        if (!unlocked) return;
+        const newPin = document.getElementById("inpNewPin").value.trim();
+        const st = document.getElementById("pinStatus");
+        if (!/^\d{4}$/.test(newPin)) {
+          st.className = "feedback-banner show err";
+          st.textContent = "Lütfen yalnızca 4 rakamdan oluşan bir PIN girin (Örn: 4829).";
+          return;
+        }
+        const p = AssemEngine.loadProfile();
+        const oldPin = p.pin;
+        p.pin = newPin;
+        p.pinCustom = true;
+        AssemEngine.saveProfile(p);
+        await AssemEngine.syncToBackend("updateParentPin", { studentId: p.studentId, oldPin, newPin });
+        document.getElementById("inpNewPin").value = "";
+        renderUnlockedDashboard();
+        st.className = "feedback-banner show ok";
+        st.textContent = "✅ Yeni 4 haneli Veli PIN kodunuz kaydedildi! Artık Veli Portalı bu PIN ile korunmaktadır.";
+      };
+
+      document.getElementById("btnCloudSearch").onclick = async () => {
+        if (!unlocked) return;
+        const sid = document.getElementById("inpSearchStudentId").value.trim().toUpperCase();
+        const pin = document.getElementById("inpSearchPin").value.trim();
+        const out = document.getElementById("cloudResult");
+        if (!/^STD-[A-Z0-9]{4,12}$/.test(sid) || !/^\d{4}$/.test(pin)) {
+          out.innerHTML = `<div class="feedback-banner show err">Lütfen geçerli bir <strong>Öğrenci ID</strong> (Örn: STD-8K4M2P) ve <strong>4 haneli Veli PIN</strong> girin.</div>`;
+          return;
+        }
+        if (!cfg.API_URL) {
+          out.innerHTML = `<div class="feedback-banner show err">Bulut senkronizasyonu henüz bağlı değil (<code>config.js</code> içindeki <code>API_URL</code> boş). Yerel cihaz özeti yukarıda gösterilmektedir.</div>`;
+          return;
+        }
+        out.innerHTML = "Yükleniyor...";
+        try {
+          const qs = new URLSearchParams({ action: "getStudentReport", studentId: sid, pin });
+          const r = await fetch(`${cfg.API_URL}?${qs.toString()}`);
+          const d = await r.json();
+          if (!d.ok) {
+            out.innerHTML = `<div class="feedback-banner show err">${AssemEngine.escapeHtml(d.error || "Sorgulama başarısız.")}</div>`;
+            return;
+          }
+          if (!d.progress || !d.progress.length) {
+            out.innerHTML = `<div class="feedback-banner show err">Bu Öğrenci ID için henüz buluta gönderilmiş ünite kaydı bulunamadı.</div>`;
+            return;
+          }
+          out.innerHTML = `
+            <table class="data-table">
+              <thead><tr><th>Kahraman Adı</th><th>Sınıf</th><th>Ünite</th><th>1. Hazırlık ve Ders</th><th>2. Alıştırmalar</th><th>3. Sınav</th></tr></thead>
+              <tbody>${d.progress.map(x => `<tr><td>${AssemEngine.escapeHtml(x.studentName)}</td><td>${AssemEngine.escapeHtml(x.grade)}</td><td>${AssemEngine.escapeHtml(x.unitKey)}</td><td>%${Number(x.lessonBestPct)||0} <small>(${Number(x.lessonAttempts)||0} deneme)</small></td><td>%${Number(x.practiceBestPct)||0} <small>(${Number(x.practiceAttempts)||0} deneme)</small></td><td>${Number(x.quizBestPct)||0}/100 <small>(${Number(x.quizAttempts)||0} deneme)</small></td></tr>`).join("")}</tbody>
+            </table>
+          `;
+        } catch (err) {
+          out.innerHTML = `<div class="feedback-banner show err">Bağlantı hatası: ${AssemEngine.escapeHtml(String(err))}</div>`;
+        }
+      };
+
+      document.getElementById("btnVerifyCert").onclick = async () => {
+        if (!unlocked) return;
+        const code = document.getElementById("inpCertCode").value.trim().toUpperCase();
+        const out = document.getElementById("certResult");
+        if (!code) return;
+
+        const isCloudFormat = /^AA-[0-9A-F]{8,10}$/.test(code);
+        const isLocalFormat = /^LCL-[0-9A-F]{8,10}$/.test(code);
+        if (!isCloudFormat && !isLocalFormat) {
+          out.innerHTML = `<div class="feedback-banner show err">❌ Geçersiz doğrulama kodu formatı. Sertifika kodları <code>AA-XXXXXXXXXX</code> veya <code>LCL-XXXXXXXXXX</code> biçimindedir.</div>`;
+          return;
+        }
+
+        if (isLocalFormat) {
+          const p = AssemEngine.loadProfile();
+          const stName = p.name || "Öğrenci";
+          for (const uk of Object.keys(p.progress || {})) {
+            const qRec = p.progress[uk] && p.progress[uk].QUIZ;
+            if (qRec) {
+              const cand1 = await AssemEngine.generateVerificationCode(stName, uk, qRec.score);
+              const cand2 = await AssemEngine.generateVerificationCode(stName, uk, qRec.bestScore);
+              if (code === cand1 || code === cand2) {
+                const matchedScore = code === cand1 ? qRec.score : qRec.bestScore;
+                out.innerHTML = `<div class="feedback-banner show ok">✅ BU CİHAZDA DOĞRULANDI (Çevrimdışı Sertifika) — ${AssemEngine.escapeHtml(stName)} (${AssemEngine.escapeHtml(uk)}) — Puan: ${matchedScore}/100</div>`;
+                return;
+              }
+            }
+          }
+          out.innerHTML = `<div class="feedback-banner show err">ℹ️ Bu çevrimdışı kod (<code>${AssemEngine.escapeHtml(code)}</code>) bu cihazdaki mevcut kayıtlarla eşleşmedi. Sertifika farklı bir cihazda üretilmiş olabilir.</div>`;
+          return;
+        }
+
+        if (!cfg.API_URL) {
+          out.innerHTML = `<div class="feedback-banner show err">ℹ️ Bulut imzalı kod formatı geçerli (<code>${AssemEngine.escapeHtml(code)}</code>), ancak çevrimiçi veritabanı doğrulaması için <code>config.js</code> içinde <code>API_URL</code> aktif edilmelidir.</div>`;
+          return;
+        }
+        try {
+          const r = await fetch(`${cfg.API_URL}?action=verifyCertificate&code=${encodeURIComponent(code)}`);
+          const d = await r.json();
+          if (d.valid) {
+            out.innerHTML = `<div class="feedback-banner show ok">✅ GEÇERLİ BULUT SERTİFİKASI — ${AssemEngine.escapeHtml(d.studentName)} (${AssemEngine.escapeHtml(d.grade)}. Sınıf • ${AssemEngine.escapeHtml(d.unitKey)}) — Puan: ${Number(d.scorePct)||0}/100</div>`;
+          } else {
+            out.innerHTML = `<div class="feedback-banner show err">❌ Bu kod sistem kayıtlarında bulunamadı.</div>`;
+          }
+        } catch (err) {
+          out.innerHTML = `<div class="feedback-banner show err">Doğrulama hatası: ${AssemEngine.escapeHtml(String(err))}</div>`;
+        }
+      };
+
+      document.getElementById("btnSendFb").onclick = async () => {
+        if (!unlocked) return;
+        const name = document.getElementById("fbName").value.trim();
+        const message = document.getElementById("fbMsg").value.trim();
+        const st = document.getElementById("fbStatus");
+        if (!message) return;
+        const p = AssemEngine.loadProfile();
+        const res = await AssemEngine.syncToBackend("submitFeedback", { name: name || "Veli", studentId: p.studentId, topic: "Veli Portalı", message });
+        if (res.mode === "local_only" || !res.ok) {
+          try {
+            const q = JSON.parse(localStorage.getItem("jjj_local_feedback_queue") || "[]");
+            q.push({ ts: new Date().toISOString(), name: name || "Veli", studentId: p.studentId, message });
+            localStorage.setItem("jjj_local_feedback_queue", JSON.stringify(q.slice(-30)));
+          } catch (e) {}
+          const mailHref = `mailto:assem.atrash.aa@gmail.com?subject=${encodeURIComponent("JJJ Veli Görüşü (" + p.studentId + ")")}&body=${encodeURIComponent((name ? "Gönderen: " + name + "\n\n" : "") + message)}`;
+          document.getElementById("btnMailFb").href = mailHref;
+          st.className = "feedback-banner show ok";
+          st.innerHTML = `📌 Görüşünüz bu cihaza kaydedildi. Bulut bağlantısı şu an kapalı olduğu için doğrudan iletmek üzere <strong>"✉️ E-posta ile Gönder"</strong> butonuna tıklayabilirsiniz (<a href="${mailHref}">assem.atrash.aa@gmail.com</a>).`;
+        } else {
+          st.className = "feedback-banner show ok";
+          st.textContent = "✅ Görüşünüz bulut sistemine kaydedildi, teşekkür ederiz!";
+          document.getElementById("fbMsg").value = "";
+        }
+      };
+    })();
+  </script>
+</body>
+</html>

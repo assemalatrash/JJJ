@@ -1,0 +1,251 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Türkçe",
+    "subjectId": "TUR",
+    "unit": 8,
+    "lang": "tr",
+    "coverImage": "assets/img/g4_tur_u8_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-TUR-U8-QUIZ",
+    "title": "8. Tema: Bilim ve Teknoloji — Değerlendirme Sınavı",
+    "subtitle": "Paragraf Yapısı • Başlık ve Görselden Tahmin • Akıllı İşaretler • Koyu Yazılan İfadeler • Kullanım Kılavuzu ve Broşür • Dijital Mahremiyet",
+    "maxAttempts": 4
+  },
+  "sections": [
+    {
+      "title": "1. Bölüm: Paragraf, Tahmin ve Akıllı İşaretler",
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "(1) Robotlar fabrikalarda ağır işleri kolaylaştırır. (2) Tıp alanında da hassas işlemler yaparlar. (3) Kışın kalın mont giyeriz. (4) Gelecekte günlük yaşamda daha çok yardımcı olacaklardır. Hangi cümle paragrafın akışını bozar?",
+          "options": [
+            "1. cümle",
+            "3. cümle",
+            "2. cümle",
+            "4. cümle"
+          ],
+          "answerIndex": 1,
+          "explanation": "3. cümle kışlık kıyafetlerle ilgilidir, robotlar konusunun akışını bozar."
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "'Karanlığı Aydınlatan İcat: Ampul' başlıklı metnin içeriği ne olabilir?",
+          "options": [
+            "Halk oyunları",
+            "Mevsim meyveleri",
+            "Ampulün icadı ve çalışma prensibi",
+            "Deniz taşımacılığı"
+          ],
+          "answerIndex": 2,
+          "explanation": "Başlık doğrudan ampulün icadına işaret etmektedir."
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "points": 7,
+          "svgHtml": "<svg viewBox=\"0 0 680 150\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:680px;height:auto;border-radius:14px;background:#ffffff;border:1px solid #e2e8f0;\"><text x=\"340\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0f172a\">Akıllı İşaretler Rehberi</text><circle cx=\"92\" cy=\"76\" r=\"28\" fill=\"#10b981\"/><text x=\"92\" y=\"83\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"20\" font-weight=\"800\" fill=\"#ffffff\">G</text><text x=\"92\" y=\"120\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">Genel İzleyici</text><text x=\"92\" y=\"137\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#64748b\">Her yaşa uygun</text><circle cx=\"257\" cy=\"76\" r=\"28\" fill=\"#3b82f6\"/><text x=\"257\" y=\"83\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"20\" font-weight=\"800\" fill=\"#ffffff\">7+</text><text x=\"257\" y=\"120\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">7 Yaş ve Üzeri</text><text x=\"257\" y=\"137\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#64748b\">7+ yaş grubu</text><circle cx=\"422\" cy=\"76\" r=\"28\" fill=\"#f59e0b\"/><text x=\"422\" y=\"83\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"20\" font-weight=\"800\" fill=\"#ffffff\">13+</text><text x=\"422\" y=\"120\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">13 Yaş ve Üzeri</text><text x=\"422\" y=\"137\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#64748b\">13+ yaş grubu</text><circle cx=\"587\" cy=\"76\" r=\"28\" fill=\"#ef4444\"/><text x=\"587\" y=\"83\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"20\" font-weight=\"800\" fill=\"#ffffff\">!</text><text x=\"587\" y=\"120\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">Olumsuz Örnek</text><text x=\"587\" y=\"137\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#64748b\">Dikkat gerektirir</text></svg>",
+          "prompt": "9 yaşındaki bir öğrenci, aşağıdakilerden hangisini taşıyan programı izlememelidir?",
+          "options": [
+            "Genel İzleyici",
+            "7+",
+            "Her yaşa uygun belgesel",
+            "13+"
+          ],
+          "answerIndex": 3,
+          "explanation": "13+ işareti 13 yaş ve üzeri izleyiciler içindir."
+        },
+        {
+          "id": "q4",
+          "type": "tf",
+          "points": 7,
+          "prompt": "Bir metinde koyu (kalın) yazılan sözcükler önemli kavramlara ve uyarılara dikkat çeker.",
+          "answer": true,
+          "explanation": "Koyu yazı tipi okuyucunun anahtar bilgileri hızla fark etmesini sağlar."
+        },
+        {
+          "id": "q5",
+          "type": "fillBlank",
+          "points": 7,
+          "prompt": "Tek bir ana düşünce etrafında birleşen cümleler topluluğuna ____ denir.",
+          "wordBank": [
+            "paragraf",
+            "dize",
+            "kısaltma",
+            "atasözü"
+          ],
+          "answer": "paragraf",
+          "explanation": "Paragraf, anlamca bütünlük oluşturan cümleler grubudur."
+        },
+        {
+          "id": "q6",
+          "type": "matchPairs",
+          "points": 8,
+          "prompt": "İcatları kullanım amaçlarıyla eşleştir.",
+          "pairs": [
+            {
+              "id": "p1",
+              "left": "Teleskop",
+              "right": "Uzayı gözlemlemek"
+            },
+            {
+              "id": "p2",
+              "left": "Mikroskop",
+              "right": "Çok küçük canlıları incelemek"
+            },
+            {
+              "id": "p3",
+              "left": "Pusula",
+              "right": "Yön bulmak"
+            },
+            {
+              "id": "p4",
+              "left": "Termometre",
+              "right": "Sıcaklık ölçmek"
+            }
+          ],
+          "explanation": "Her bilimsel araç farklı bir gözlem veya ölçüm ihtiyacını karşılar."
+        },
+        {
+          "id": "q7",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Paragrafta ana düşünceyi destekleyen ve örnekleyen diğer cümlelere ne ad verilir?",
+          "options": [
+            "Yardımcı düşünceler",
+            "Noktalama işaretleri",
+            "Kısaltmalar",
+            "Romen rakamları"
+          ],
+          "answerIndex": 0,
+          "explanation": "Yardımcı düşünceler ana düşünceyi açıklar ve destekler."
+        }
+      ]
+    },
+    {
+      "title": "2. Bölüm: Kullanım Kılavuzu, Broşür ve Dijital Bilinç",
+      "questions": [
+        {
+          "id": "q8",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Bir cihazın kurulumunu, güvenli kullanımını ve bakımını adım adım anlatan belge hangisidir?",
+          "options": [
+            "Tebrik kartı",
+            "Kullanım kılavuzu",
+            "Şiir kitabı",
+            "Fıkra"
+          ],
+          "answerIndex": 1,
+          "explanation": "Kullanım kılavuzu ürünün doğru ve güvenli kullanım rehberidir."
+        },
+        {
+          "id": "q9",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Bir bilim şenliğini tanıtmak için hazırlanan katlanabilir kısa tanıtım materyaline ne denir?",
+          "options": [
+            "Ansiklopedi",
+            "Sözlük",
+            "Broşür",
+            "Günlük"
+          ],
+          "answerIndex": 2,
+          "explanation": "Broşür kısa, görselli ve tanıtıcı yayındır."
+        },
+        {
+          "id": "q10",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Dijital mahremiyet açısından aşağıdakilerden hangisi DOĞRU bir davranıştır?",
+          "options": [
+            "Başkasının fotoğrafını izinsiz paylaşmak",
+            "Tanımadığın kişilerle özel bilgi paylaşmak",
+            "Her uygulamaya ev adresini yazmak",
+            "Kişisel şifre ve özel bilgileri gizli tutmak"
+          ],
+          "answerIndex": 3,
+          "explanation": "Özel bilgi ve şifrelerin gizli tutulması dijital mahremiyetin temelidir."
+        },
+        {
+          "id": "q11",
+          "type": "tf",
+          "points": 7,
+          "prompt": "Ekran süresini dengeli kullanmak göz sağlığımızı ve uyku düzenimizi korur.",
+          "answer": true,
+          "explanation": "Dengeli teknoloji kullanımı hem fiziksel hem zihinsel sağlığı destekler."
+        },
+        {
+          "id": "q12",
+          "type": "fillBlank",
+          "points": 7,
+          "prompt": "Bilgi doğruluğunu kontrol ederken üniversitelere ait ____ uzantılı siteler güvenilir kaynaklardır.",
+          "wordBank": [
+            ".edu.tr",
+            ".game",
+            ".fun",
+            ".xyz"
+          ],
+          "answer": ".edu.tr",
+          "explanation": ".edu.tr eğitim kurumlarının ve üniversitelerin resmî uzantısıdır."
+        },
+        {
+          "id": "q13",
+          "type": "sortBuckets",
+          "points": 8,
+          "prompt": "Alışkanlıkları 'Bilinçli Teknoloji Kullanımı' veya 'Bilinçsiz Kullanım' olarak ayır.",
+          "buckets": [
+            {
+              "id": "iyi",
+              "label": "Bilinçli Kullanım"
+            },
+            {
+              "id": "kotu",
+              "label": "Bilinçsiz Kullanım"
+            }
+          ],
+          "items": [
+            {
+              "id": "i1",
+              "label": "Ekran başında düzenli göz molası vermek",
+              "bucketId": "iyi",
+              "bucket": "iyi"
+            },
+            {
+              "id": "i2",
+              "label": "Uyumadan hemen önce saatlerce ekrana bakmak",
+              "bucketId": "kotu",
+              "bucket": "kotu"
+            },
+            {
+              "id": "i3",
+              "label": "Ödev araştırmasında kaynakları karşılaştırmak",
+              "bucketId": "iyi",
+              "bucket": "iyi"
+            },
+            {
+              "id": "i4",
+              "label": "Kişisel şifreyi herkese söylemek",
+              "bucketId": "kotu",
+              "bucket": "kotu"
+            }
+          ],
+          "explanation": "Sağlıklı ve güvenli alışkanlıklar bilinçli teknoloji kullanımıdır."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "points": 7,
+          "prompt": "Bir öğrenci günde 40 dakika tablet kullanarak 20 dakikalık iki bölüm izliyor. İkinci bölümün sonunda toplam kaç dakika ekran başında kalmış olur?",
+          "answer": 40,
+          "unit": "dakika",
+          "explanation": "20 + 20 = 40 dakika."
+        }
+      ]
+    }
+  ]
+}

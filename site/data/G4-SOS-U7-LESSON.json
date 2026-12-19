@@ -1,0 +1,297 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Sosyal Bilgiler",
+    "subjectId": "SOS",
+    "unit": 7,
+    "lang": "tr",
+    "coverImage": "assets/img/g4_sos_u7_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-SOS-U7-LESSON",
+    "title": "7. Ünite: Dünya Ailesi ve Farklı Kültürler",
+    "subtitle": "7 Kıta ve Dünya Ülkeleri • 8 Kara Komşumuz • 6 Türk Cumhuriyeti • Farklı Kültürlere Saygı"
+  },
+  "cheatSheetHtml": "<div class=\"cheat-sheet\">\n      <h3>🌍 7. Ünite Hızlı Özet — Dünya Ailesi ve Farklı Kültürler</h3>\n      <ul>\n        <li><strong>Dünyamız:</strong> <strong>7 kıta</strong> (Asya, Afrika, Avrupa, Kuzey Amerika, Güney Amerika, Avustralya, Antarktika), ~8 milyar insan, 200'den fazla devlet.</li>\n        <li><strong>Dünya Ülkeleri:</strong> <strong>Mısır</strong> (Afrika, Kahire, Nil, Piramitler), <strong>Hindistan</strong> (Asya, Yeni Delhi, Tac Mahal, Ganj, Himalayalar), <strong>Meksika</strong> (K. Amerika, Meksiko, Chichen Itza), <strong>Peru</strong> (G. Amerika, Lima, And Dağları, Amazon), <strong>Polonya</strong> (Avrupa, Varşova, Pierogi), <strong>Avustralya</strong> (Canberra, Sydney, kara sınırı yok).</li>\n        <li><strong>8 Kara Sınır Komşumuz:</strong> Batı: <strong>Bulgaristan</strong> (Sofya), <strong>Yunanistan</strong> (Atina) • Güney: <strong>Suriye</strong> (Şam — en uzun sınır), <strong>Irak</strong> (Bağdat) • Doğu: <strong>İran</strong> (Tahran), <strong>Nahçıvan/Azerbaycan</strong> (Bakü), <strong>Ermenistan</strong> (Erivan) • Kuzeydoğu: <strong>Gürcistan</strong> (Tiflis).</li>\n        <li><strong>6 Kardeş Bağımsız Türk Cumhuriyeti:</strong> <strong>Azerbaycan</strong> (Bakü), <strong>KKTC</strong> (Lefkoşa, 65 km, TL), <strong>Kazakistan</strong> (Astana, en büyük yüz ölçümü), <strong>Kırgızistan</strong> (Bişkek), <strong>Özbekistan</strong> (Taşkent), <strong>Türkmenistan</strong> (Aşkabat, doğal gaz).</li>\n        <li><strong>Kültürel Saygı:</strong> Farklı mutfaklar, kıyafetler ve oyunlar zenginliktir. <strong>Fatih Sultan Mehmet'in 1463 Bosna Ahitnamesi</strong>, Keloğlan'ın Türk dünyasındaki adları, kardeş şehirler ve küreselleşmede kendi kültürümüze sahip çıkmak önemlidir.</li>\n      </ul>\n    </div>",
+  "slides": [
+    {
+      "stage": "A",
+      "title": "7 Kıtalık Büyük Dünya Ailemiz",
+      "curiosityHook": "Dünyamızda 8 milyara yakın insan ve 200'den fazla devlet kaç büyük kara parçası (kıta) üzerinde yaşıyor?",
+      "image": "assets/img/g4_sos_u7_cover.webp",
+      "imageCaption": "Farklı diller, mutfaklar ve gelenekler dünyamızı renkli bir bahçeye dönüştürür.",
+      "bodyHtml": "<p>Yeryüzünde <strong>7 kıta</strong> bulunur: <strong>Asya, Afrika, Avrupa, Kuzey Amerika, Güney Amerika, Avustralya (Okyanusya) ve Antarktika</strong>. Türkiye, topraklarının büyük bölümü Asya'da (<strong>Anadolu</strong>), bir bölümü Avrupa'da (<strong>Trakya</strong>) yer alan eşsiz bir köprü ülkedir.</p>",
+      "activity": {
+        "type": "numeric",
+        "prompt": "Dünyamızda toplam kaç kıta bulunmaktadır?",
+        "answer": 7,
+        "unit": "kıta",
+        "explanation": "Asya, Afrika, Avrupa, Kuzey Amerika, Güney Amerika, Avustralya ve Antarktika olmak üzere 7 kıta vardır."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Komşularımızı Tanıyalım",
+      "curiosityHook": "Evimizin komşuları olduğu gibi ülkemizin de sınır komşuları vardır — Türkiye'nin kaç kara sınır komşusu olduğunu biliyor musun?",
+      "bodyHtml": "<p>Türkiye'nin toplam <strong>8 kara sınır komşusu</strong> vardır. Ülkemiz tüm komşularıyla <strong>barışçıl, akılcı ve insani</strong> ilişkiler kurmayı önemser.</p>",
+      "activity": {
+        "type": "numeric",
+        "prompt": "Türkiye'nin kaç tane kara sınır komşusu vardır?",
+        "answer": 8,
+        "unit": "ülke",
+        "explanation": "Bulgaristan, Yunanistan, Suriye, Irak, İran, Azerbaycan (Nahçıvan), Ermenistan ve Gürcistan olmak üzere 8 kara komşumuz vardır."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Gönül Coğrafyamız: Kardeş Türk Cumhuriyetleri",
+      "curiosityHook": "Ortak tarih, dil ve kültürel bağları paylaştığımız kardeş Türk Cumhuriyetlerinden hangilerinin adını duydun?",
+      "bodyHtml": "<p>Türkiye'nin yanında dil, tarih ve kültür kardeşliği paylaştığımız <strong>6 bağımsız Türk Cumhuriyeti</strong> vardır: Azerbaycan, KKTC, Kazakistan, Kırgızistan, Özbekistan ve Türkmenistan.</p>",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "Akdeniz'de ülkemize sadece 65 km uzaklıkta bulunan, başkenti Lefkoşa olan kardeş Türk cumhuriyeti ___'dir.",
+        "wordBank": [
+          "KKTC",
+          "Kazakistan",
+          "Özbekistan",
+          "Kırgızistan"
+        ],
+        "answer": "KKTC",
+        "explanation": "Kuzey Kıbrıs Türk Cumhuriyeti (KKTC) ülkemize 65 km mesafededir."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Farklı Kültürler, Ortak Değerler",
+      "curiosityHook": "Japonya'da oynanan bir çocuk oyunu ya da İtalya'da yapılan makarna ile bizim kültürümüz arasında ne gibi benzerlik ve farklar olabilir?",
+      "bodyHtml": "<p>Dünyanın dört bir yanında insanlar farklı kıyafetler giyer, farklı yemekler pişirir ve farklı diller konuşur. Ancak sevgi, dostluk, oyun ve <strong>misafirperverlik</strong> tüm insanlığın ortak değerleridir.</p>",
+      "activity": {
+        "type": "tf",
+        "prompt": "Başka ülkelerin kültürlerine saygı göstermek, kendi kültürümüzden vazgeçmek anlamına gelmez.",
+        "answer": true,
+        "explanation": "Doğru! Kendi kültürümüze sahip çıkarken diğer kültürlere de saygı duyarız."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Tarihimizden Hoşgörü Örneği",
+      "curiosityHook": "Yüzyıllar önce farklı inanç ve kültürlerden insanların özgürce yaşamasını fermanla güvence altına alan padişah kimdir?",
+      "bodyHtml": "<p><strong>Fatih Sultan Mehmet</strong>, <strong>1463</strong> yılında yayımladığı <strong>Bosna Ahitnamesi</strong> ile farklı inanç ve kültürden insanların can, mal ve ibadet özgürlüğünü güvence altına almıştır.</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Fatih Sultan Mehmet'in 1463 yılında yayımladığı ve farklı kültürlere hoşgörüyü simgeleyen tarihî belge hangisidir?",
+        "options": [
+          "İnsan Hakları Beyannamesi",
+          "Lozan Antlaşması",
+          "Bosna Ahitnamesi",
+          "Tekalif-i Millîye"
+        ],
+        "answerIndex": 2,
+        "explanation": "1463 Bosna Ahitnamesi kültürümüzdeki hoşgörünün tarihî kanıtıdır."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Dünya Ülkelerinden Örnekler — 1 (Afrika ve Asya)",
+      "bodyHtml": "<ul><li><strong>Mısır (Afrika):</strong> Başkenti <strong>Kahire</strong>, resmî dili Arapçadır. Dünyanın en uzun nehirlerinden <strong>Nil Nehri</strong> ve ünlü <strong>Piramitleri</strong> ile tanınır.</li><li><strong>Hindistan (Güney Asya):</strong> Başkenti <strong>Yeni Delhi</strong>'dir. Görkemli <strong>Tac Mahal</strong>, kutsal sayılan <strong>Ganj Nehri</strong> ve kuzeyindeki <strong>Himalaya Dağları</strong> ile bilinir.</li></ul>",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Ülkeleri başkentleri ve simgeleriyle eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "Mısır",
+            "right": "Kahire • Nil Nehri • Piramitler"
+          },
+          {
+            "id": "2",
+            "left": "Hindistan",
+            "right": "Yeni Delhi • Tac Mahal • Himalayalar"
+          },
+          {
+            "id": "3",
+            "left": "Meksika",
+            "right": "Meksiko • Chichen Itza"
+          },
+          {
+            "id": "4",
+            "left": "Peru",
+            "right": "Lima • And Dağları • Amazon"
+          }
+        ],
+        "explanation": "Farklı kıtalardaki ülkeleri simgeleriyle doğru eşleştirdin!"
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Dünya Ülkelerinden Örnekler — 2 (Amerika, Avrupa ve Avustralya)",
+      "bodyHtml": "<ul><li><strong>Meksika (Kuzey Amerika):</strong> Başkenti <strong>Meksiko</strong>, ünlü tarihî yapısı <strong>Chichen Itza</strong>'dır; baharatlı ve acılı mutfağıyla tanınır.</li><li><strong>Peru (Güney Amerika):</strong> Başkenti <strong>Lima</strong>, dili İspanyolcadır; <strong>And Dağları</strong> ve <strong>Amazon</strong> ormanlarına ev sahipliği yapar.</li><li><strong>Polonya (Avrupa):</strong> Başkenti <strong>Varşova</strong>, geleneksel yemeği <strong>Pierogi</strong>'dir.</li><li><strong>Avustralya (Avustralya Kıtası):</strong> Başkenti <strong>Canberra</strong>, en ünlü şehri <strong>Sydney</strong>'dir; bir kıta-ada ülkesi olduğu için <strong>kara sınır komşusu yoktur</strong>.</li></ul>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Başkenti Canberra olan, bir ada-kıta ülkesi olduğu için hiçbir ülkeyle kara sınırı bulunmayan ülke hangisidir?",
+        "options": [
+          "Polonya",
+          "Peru",
+          "Meksika",
+          "Avustralya"
+        ],
+        "answerIndex": 3,
+        "explanation": "Avustralya dört tarafı okyanuslarla çevrili bir kıta ülkesidir."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Türkiye'nin 8 Kara Sınır Komşusu",
+      "svgHtml": "<svg viewBox=\"0 0 650 235\" width=\"100%\" style=\"max-width:650px;display:block;margin:12px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"8\" y=\"8\" width=\"634\" height=\"219\" rx=\"14\" fill=\"#f0fdfa\" stroke=\"#14b8a6\" stroke-width=\"2\"/><text x=\"325\" y=\"32\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"14\" font-weight=\"bold\" font-family=\"sans-serif\">TÜRKİYE'NİN 8 KARA SINIR KOMŞUSU</text><rect x=\"225\" y=\"92\" width=\"200\" height=\"58\" rx=\"12\" fill=\"#dc2626\" stroke=\"#991b1b\" stroke-width=\"2\"/><text x=\"325\" y=\"126\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"15\" font-weight=\"bold\" font-family=\"sans-serif\">🇹🇷 TÜRKİYE</text><rect x=\"24\" y=\"56\" width=\"168\" height=\"44\" rx=\"8\" fill=\"#ffffff\" stroke=\"#0d9488\"/><text x=\"108\" y=\"74\" text-anchor=\"middle\" fill=\"#0f766e\" font-size=\"11\" font-weight=\"bold\" font-family=\"sans-serif\">KUZEYBATI &amp; BATI</text><text x=\"108\" y=\"91\" text-anchor=\"middle\" fill=\"#1f2937\" font-size=\"11\" font-family=\"sans-serif\">Bulgaristan • Yunanistan</text><rect x=\"458\" y=\"50\" width=\"168\" height=\"38\" rx=\"8\" fill=\"#ffffff\" stroke=\"#0d9488\"/><text x=\"542\" y=\"66\" text-anchor=\"middle\" fill=\"#0f766e\" font-size=\"10.5\" font-weight=\"bold\" font-family=\"sans-serif\">KUZEYDOĞU</text><text x=\"542\" y=\"81\" text-anchor=\"middle\" fill=\"#1f2937\" font-size=\"11\" font-family=\"sans-serif\">Gürcistan (Tiflis)</text><rect x=\"458\" y=\"98\" width=\"168\" height=\"60\" rx=\"8\" fill=\"#ffffff\" stroke=\"#0d9488\"/><text x=\"542\" y=\"114\" text-anchor=\"middle\" fill=\"#0f766e\" font-size=\"10.5\" font-weight=\"bold\" font-family=\"sans-serif\">DOĞU</text><text x=\"542\" y=\"131\" text-anchor=\"middle\" fill=\"#1f2937\" font-size=\"10.5\" font-family=\"sans-serif\">Ermenistan • Nahçıvan (AZ)</text><text x=\"542\" y=\"148\" text-anchor=\"middle\" fill=\"#1f2937\" font-size=\"10.5\" font-family=\"sans-serif\">İran (Tahran)</text><rect x=\"220\" y=\"168\" width=\"210\" height=\"44\" rx=\"8\" fill=\"#ffffff\" stroke=\"#0d9488\"/><text x=\"325\" y=\"185\" text-anchor=\"middle\" fill=\"#0f766e\" font-size=\"11\" font-weight=\"bold\" font-family=\"sans-serif\">GÜNEY</text><text x=\"325\" y=\"202\" text-anchor=\"middle\" fill=\"#1f2937\" font-size=\"11\" font-family=\"sans-serif\">Suriye (en uzun sınır) • Irak</text><line x1=\"192\" y1=\"88\" x2=\"225\" y2=\"112\" stroke=\"#0d9488\" stroke-width=\"2\"/><line x1=\"458\" y1=\"74\" x2=\"425\" y2=\"106\" stroke=\"#0d9488\" stroke-width=\"2\"/><line x1=\"458\" y1=\"126\" x2=\"425\" y2=\"126\" stroke=\"#0d9488\" stroke-width=\"2\"/><line x1=\"325\" y1=\"150\" x2=\"325\" y2=\"168\" stroke=\"#0d9488\" stroke-width=\"2\"/></svg>",
+      "bodyHtml": "<p>Ülkemizin yönlere göre 8 kara komşusu ve başkentleri:</p><ul><li><strong>Batı / Kuzeybatı (Trakya):</strong> Bulgaristan (Sofya), Yunanistan (Atina).</li><li><strong>Güney:</strong> Suriye (Şam — <strong>en uzun kara sınırımız</strong>), Irak (Bağdat).</li><li><strong>Doğu:</strong> İran (Tahran), Azerbaycan'a bağlı <strong>Nahçıvan Özerk Cumhuriyeti</strong> (Bakü), Ermenistan (Erivan).</li><li><strong>Kuzeydoğu:</strong> Gürcistan (Tiflis).</li></ul>",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Komşu ülkelerimizi başkentleriyle eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "Bulgaristan",
+            "right": "Sofya"
+          },
+          {
+            "id": "2",
+            "left": "Yunanistan",
+            "right": "Atina"
+          },
+          {
+            "id": "3",
+            "left": "Gürcistan",
+            "right": "Tiflis"
+          },
+          {
+            "id": "4",
+            "left": "İran",
+            "right": "Tahran"
+          }
+        ],
+        "explanation": "Komşularımızı ve başkentlerini doğru eşleştirdin!"
+      }
+    },
+    {
+      "stage": "B",
+      "title": "6 Bağımsız Kardeş Türk Cumhuriyeti",
+      "bodyHtml": "<ul><li><strong>Azerbaycan (Bakü):</strong> 'İki devlet, tek millet' kardeşliğiyle bağlandığımız komşumuz.</li><li><strong>KKTC (Lefkoşa):</strong> Ülkemize 65 km uzaklıkta, Türkçe konuşulan ve Türk Lirası kullanılan kardeş ülke.</li><li><strong>Kazakistan (Astana):</strong> Türk Cumhuriyetleri içinde <strong>yüz ölçümü en büyük</strong> olan ülkedir.</li><li><strong>Kırgızistan (Bişkek):</strong> Tanrı Dağları ve Manas Destanı ile tanınır.</li><li><strong>Özbekistan (Taşkent):</strong> Semerkant ve Buhara gibi kadim bilim şehirlerine sahiptir.</li><li><strong>Türkmenistan (Aşkabat):</strong> Zengin <strong>doğal gaz</strong> kaynakları ve halılarıyla ünlüdür.</li></ul>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Bağımsız Türk Cumhuriyetleri arasında yüz ölçümü EN BÜYÜK olan ve başkenti Astana olan kardeş ülke hangisidir?",
+        "options": [
+          "Kazakistan",
+          "Kırgızistan",
+          "Özbekistan",
+          "Türkmenistan"
+        ],
+        "answerIndex": 0,
+        "explanation": "Kazakistan geniş topraklarıyla Türk dünyasının yüz ölçümü en büyük ülkesidir."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Dünya Mutfakları ve Geleneksel Kıyafetler",
+      "bodyHtml": "<p>İklim, coğrafya ve tarih her ülkenin mutfağını ve kıyafetini şekillendirir:</p><ul><li><strong>Mutfak:</strong> Türkiye'de <em>yaprak sarması, içli köfte</em>; İtalya'da <em>makarna ve pizza</em>; İran'da <em>Abgoosht</em>; Güney Kore'de <em>Kimbap</em>; Polonya'da <em>Pierogi</em>; Meksika'da acılı ve baharatlı yemekler meşhurdur.</li><li><strong>Kıyafet:</strong> Kore'nin geleneksel kıyafeti, Suudi Arabistan'ın sıcak iklime uygun bol kıyafetleri ve Almanya'nın geleneksel kıyafetleri kültürel çeşitliliği yansıtır.</li></ul>",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Geleneksel yemekleri ait oldukları ülkelerle eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "Yaprak sarması ve içli köfte",
+            "right": "Türkiye"
+          },
+          {
+            "id": "2",
+            "left": "Kimbap",
+            "right": "Güney Kore"
+          },
+          {
+            "id": "3",
+            "left": "Pierogi",
+            "right": "Polonya"
+          },
+          {
+            "id": "4",
+            "left": "Abgoosht",
+            "right": "İran"
+          }
+        ],
+        "explanation": "Dünya mutfaklarından lezzetleri doğru eşleştirdin!"
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Dünya Çocuklarının Oyunları",
+      "bodyHtml": "<p>Farklı ülkelerde yaşasalar da tüm çocuklar oyun oynamayı sever! Dünyada <strong>Kasnak</strong>, <strong>Bayrağı Yakala</strong> ve Japonya'da oynanan <strong>Kagome Kagome</strong> gibi geleneksel çocuk oyunları, bizim körebe ve saklambaç oyunlarımıza çok benzer.</p>",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "Japonya'da çocukların çember oluşturup ortadaki ebenin arkasındaki kişiyi tahmin etmeye çalıştığı geleneksel oyun ___ oyunudur.",
+        "wordBank": [
+          "Kagome Kagome",
+          "Pierogi",
+          "Chichen Itza",
+          "Kimbap"
+        ],
+        "answer": "Kagome Kagome",
+        "explanation": "Kagome Kagome Japonya'nın bilinen geleneksel çocuk oyunlarından biridir."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Türk Dünyasında Ortak Kahraman: Keloğlan",
+      "bodyHtml": "<p>Ortak masal kahramanımız <strong>Keloğlan</strong>, Türk dünyasının farklı bölgelerinde <strong>Taşza Bala</strong> (Kazakistan) veya <strong>Keçel Memed</strong> (Azerbaycan) gibi benzer adlarla yaşatılır. Bu durum Türk dünyasının derin kültürel birliğini gösterir.</p>",
+      "activity": {
+        "type": "tf",
+        "prompt": "Keloğlan masallarının farklı Türk Cumhuriyetlerinde benzer adlarla anlatılması ortak kültürümüzün kanıtıdır.",
+        "answer": true,
+        "explanation": "Doğru! Ortak masallar ve destanlar Türk dünyasını birbirine bağlar."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Türk Misafirperverliği ve Kardeş Şehirler",
+      "bodyHtml": "<p>Kültürümüzde misafir çok değerlidir; <strong>Türk misafirperverliği</strong> tüm dünyada takdir edilir. Ayrıca ülkemizdeki belediyeler başka ülkelerdeki şehirlerle <strong>kardeş şehir</strong> protokolleri imzalayarak kültürel, sanatsal ve ekonomik dostluk köprüleri kurar.</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Farklı ülkelerdeki iki şehrin kültürel etkinlikler ve dostluk bağları geliştirmek için kurduğu iş birliğine ne ad verilir?",
+        "options": [
+          "Ekonomik engel",
+          "Kardeş şehir uygulaması",
+          "Geri dönüşüm",
+          "Sınır anlaşmazlığı"
+        ],
+        "answerIndex": 1,
+        "explanation": "Kardeş şehirler kültürler arası dostluğu ve paylaşımı artırır."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Küreselleşme ve Kendi Kültürümüze Sahip Çıkmak",
+      "bodyHtml": "<p>İletişim ve ulaşımın hızlanmasıyla dünya adeta küçülmüştür; bu sürece <strong>küreselleşme</strong> denir. Küreselleşme sayesinde farklı kültürleri hızla tanıyabiliriz; ancak bu süreçte <strong>dilimizi, geleneklerimizi ve millî değerlerimizi korumak</strong> en büyük sorumluluğumuzdur.</p>",
+      "activity": {
+        "type": "tf",
+        "prompt": "Küreselleşme sürecinde başka kültürleri tanırken kendi dilimizi ve geleneklerimizi unutmadan korumalıyız.",
+        "answer": true,
+        "explanation": "Doğru! Kendi kültürümüzü koruyarak dünyayla sağlıklı bağ kurarız."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Dünya Barışı ve Farklılıklara Saygı",
+      "bodyHtml": "<p>Atatürk'ün <em>\"Yurtta sulh, cihanda sulh\"</em> (Yurtta barış, dünyada barış) sözü ülkemizin barışçıl dış politikasının temelidir. Farklı dil, din ve kültürlerden insanlara ön yargısız yaklaşmak, dünyamızı daha yaşanabilir ve barış dolu kılar.</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Okulumuza başka bir ülkeden gelen yeni bir öğrenciye karşı en saygılı ve misafirperver davranış hangisidir?",
+        "options": [
+          "Sınıfta yalnız bırakmak",
+          "Farklı konuştuğu için onunla hiç iletişim kurmamak",
+          "Onu oyunlarımıza davet edip kültürünü merakla dinlemek ve uyum sağlamasına yardım etmek",
+          "Kendi gelenekleriyle alay etmek"
+        ],
+        "answerIndex": 2,
+        "explanation": "Farklı kültürlere saygı ve misafirperverlik bizi yüceltir."
+      }
+    }
+  ]
+}

@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JJJ — Etkileşimli Öğrenme ve Macera Platformu</title>
+  <link rel="stylesheet" href="css/theme.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-badge">🚀</div>
+        <div>
+          <div>JJJ</div>
+          <small style="color:var(--text-muted);font-weight:600;font-size:0.78rem;">Kendi Kendine Öğrenme Platformu</small>
+        </div>
+      </div>
+      <div class="hud-group" id="hudMount"></div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero Card -->
+    <section class="card card-hero">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;">
+        <div style="max-width:640px;">
+          <span class="tag" style="background:rgba(255,255,255,0.2);color:#fff;">✨ Açık ve Ücretsiz Erişim</span>
+          <h1 style="margin:10px 0 8px;font-size:1.85rem;line-height:1.2;">Oyunla Keşfet, Kendi Hızında Öğren, Şampiyon Ol!</h1>
+          <p style="margin:0 0 16px;">Okul müfredatına %100 uyumlu 3 aşamalı etkileşimli macera: <strong>1. Hazırlık ve Ders</strong>, <strong>2. Alıştırmalar ve Etkinlikler</strong> ve <strong>3. Değerlendirme Sınavı</strong>. Avatarını seç, puan ve altın topla, sertifikanı kazan!</p>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;">
+            <a class="btn btn-success" href="challenge.html">⚔️ Meydan Okuma Arenası</a>
+            <a class="btn btn-purple" href="honor-board.html">🏆 Onur Panosu</a>
+            <button class="btn btn-accent" id="btnOpenShop">🛍️ Ödül Mağazası</button>
+            <a class="btn btn-outline" href="parent-portal.html" style="background:rgba(255,255,255,0.14);color:#fff;border-color:rgba(255,255,255,0.35);">👨‍👩‍👧 Veli Takip Portalı</a>
+          </div>
+        </div>
+        <div id="heroAvatarPreview" style="text-align:center;background:rgba(255,255,255,0.12);padding:16px 22px;border-radius:18px;min-width:190px;"></div>
+      </div>
+    </section>
+
+    <!-- Step 1: Student Profile & Avatar Selection -->
+    <section class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+        <h2 style="margin:0;">1. Adım: Kâşif Profilini ve Avatarını Seç</h2>
+        <span class="tag green">Sonuçlar otomatik kaydedilir</span>
+      </div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 10px;align-items:flex-end;">
+        <div style="flex:1;min-width:230px;">
+          <label style="display:block;font-weight:700;margin-bottom:4px;">Kahraman Takma Adın (🛡️ KVKK Çocuk Gizliliği):</label>
+          <small style="display:block;color:var(--text-muted);margin-bottom:6px;">Gerçek adını ve soyadını yazma! Hazır bir kahraman adı seç veya eğlenceli bir takma ad yaz.</small>
+          <input type="text" id="inpStudentName" class="text-input" style="width:100%;" placeholder="Örn: Cesur Kartal veya Hızlı Roket" />
+        </div>
+        <button type="button" class="btn btn-outline" id="btnRandomNick">🎲 Rastgele Ad</button>
+        <button class="btn btn-primary" id="btnSaveProfile">💾 Profili Kaydet</button>
+      </div>
+      <div id="presetNickWrap" style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;"></div>
+      <label style="display:inline-flex;align-items:center;gap:8px;font-size:0.88rem;color:var(--text-muted);margin-bottom:14px;cursor:pointer;">
+        <input type="checkbox" id="chkHonorOptIn" checked />
+        <span>🏆 Takma adımı genel <strong>Onur Panosunda</strong> göster (KVKK uyumlu — gerçek ad asla paylaşılmaz)</span>
+      </label>
+      <div class="grid-4" id="avatarGrid"></div>
+    </section>
+
+    <!-- Weekly Quests & Daily Streak -->
+    <section class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+        <h2 style="margin:0;font-size:1.18rem;">🎯 Haftalık Görevler &amp; 🔥 Günlük Seri</h2>
+        <span class="tag amber" id="streakSummaryTag">🔥 1 Günlük Seri</span>
+      </div>
+      <div class="grid-3" id="questsGrid"></div>
+    </section>
+
+    <!-- Step 2: Grade & Subject Selection -->
+    <section class="card">
+      <h2 style="margin:0 0 12px;">2. Adım: Sınıfını ve Dersini Seç (Kendi Kendine Öğrenme)</h2>
+      <div class="grid-3" id="gradeGrid" style="margin-bottom:16px;"></div>
+      <div id="subjectWrap">
+        <h3 style="margin:12px 0 10px;font-size:1.05rem;color:var(--text-muted);">Dersler:</h3>
+        <div class="grid-4" id="subjectGrid"></div>
+      </div>
+    </section>
+
+    <!-- Step 3: Unit & 3-Section Adventure Launcher -->
+    <section class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:12px;">
+        <h2 style="margin:0;">3. Adım: Üniteni Seç ve 3 Aşamalı Maceraya Başla</h2>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;"><span class="week-badge" id="schoolWeekTag">📅 Eğitim Haftası</span><span class="tag purple" id="selectedFilterTag">4. Sınıf • Tüm Aktif Üniteler</span></div>
+      </div>
+      <div id="subjectSubmenu" style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px;"></div>
+      <div id="unitsContainer"></div>
+    </section>
+  </main>
+
+  <!-- Virtual Reward Shop Modal -->
+  <div class="modal-backdrop" id="shopModal">
+    <div class="modal-card">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+        <h2 style="margin:0;">🛍️ Fahri Ödül Mağazası</h2>
+        <button class="btn btn-outline btn-sm" id="btnCloseShop">✕ Kapat</button>
+      </div>
+      <p style="margin:0 0 14px;color:var(--text-muted);">Derslerde ve sınavlarda kazandığın <strong>Ödül Altınları (🪙)</strong> ile özel çerçeveler, unvanlar, dijital yol arkadaşları ve uzay temasını aç!</p>
+      <div class="grid-3" id="shopGrid"></div>
+    </div>
+  </div>
+
+  <footer class="site-footer" id="siteFooter"></footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/engine-core.js"></script>
+  <script>
+    (async function () {
+      const cfg = window.PLATFORM_CONFIG;
+      let profile = AssemEngine.loadProfile();
+      let selectedGrade = (cfg.GRADES.some(g => g.id === profile.grade) ? profile.grade : (cfg.GRADES[0] && cfg.GRADES[0].id)) || "4";
+      if (profile.grade !== selectedGrade) {
+        profile.grade = selectedGrade;
+        AssemEngine.saveProfile(profile);
+      }
+      let selectedSubject = "ALL";
+      let manifest = { units: [] };
+
+      try {
+        manifest = await AssemEngine.loadLessonJson("manifest.json");
+      } catch (e) {
+        console.warn("Manifest yüklenemedi:", e);
+      }
+      // Otomatik GitHub İçerik Keşfi: data/ klasörüne yeni ünite JSON dosyası eklendiğinde otomatik algılar
+      if (cfg.GITHUB_OWNER && cfg.GITHUB_OWNER !== "KULLANICI_ADINIZ" && cfg.GITHUB_REPO) {
+        try {
+          const apiRes = await fetch(`https://api.github.com/repos/${cfg.GITHUB_OWNER}/${cfg.GITHUB_REPO}/contents/data`);
+          if (apiRes.ok) {
+            const files = await apiRes.json();
+            const existingKeys = new Set((manifest.units || []).map(u => u.unitKey));
+            const discovered = new Set();
+            files.forEach(f => {
+              const m = String(f.name || "").match(/^(G\d+-[A-Z]+-U\d+)-(LESSON|PRACTICE|QUIZ)\.json$/);
+              if (m && !existingKeys.has(m[1])) discovered.add(m[1]);
+            });
+            discovered.forEach(uk => {
+              const [gPart, sPart, uPart] = uk.split("-");
+              const gNum = gPart.replace("G", "");
+              const subjObj = (cfg.SUBJECTS[gNum] || []).find(s => s.id === sPart);
+              manifest.units.push({
+                unitKey: uk,
+                grade: gNum,
+                subjectId: sPart,
+                subjectName: subjObj ? subjObj.name : sPart,
+                title: `${uPart.replace("U", "")}. Ünite (${uk})`,
+                description: "Otomatik keşfedilen etkileşimli ünite — 3 aşamalı öğrenme yolculuğu hazır!",
+                coverImage: ""
+              });
+            });
+          }
+        } catch (err) { console.warn("GitHub otomatik keşif atlandı:", err); }
+      }
+
+      const nameInp = document.getElementById("inpStudentName");
+      nameInp.value = profile.name || "";
+      const currentWeek = AssemEngine.getCurrentSchoolWeek();
+      const wkEl = document.getElementById("schoolWeekTag");
+      if (wkEl) wkEl.textContent = `📅 Yıllık Plan: ${currentWeek}. Hafta`;
+
+      const nickWrap = document.getElementById("presetNickWrap");
+      const nicks = cfg.PRESET_NICKNAMES || [];
+      if (nickWrap && nicks.length) {
+        nickWrap.innerHTML = nicks.slice(0, 8).map(n => `<button type="button" class="chip" data-nick="${AssemEngine.escapeHtml(n)}">✨ ${AssemEngine.escapeHtml(n)}</button>`).join("");
+        nickWrap.querySelectorAll("[data-nick]").forEach(b => {
+          b.onclick = () => {
+            nameInp.value = b.dataset.nick;
+            profile.name = b.dataset.nick;
+            AssemEngine.saveProfile(profile);
+            AssemEngine.renderTopbarHUD();
+            renderHeroAvatar();
+            AssemEngine.sfx.click();
+          };
+        });
+      }
+      const chkHonor = document.getElementById("chkHonorOptIn");
+      if (chkHonor) {
+        chkHonor.checked = profile.showOnHonorBoard !== false;
+        chkHonor.onchange = () => {
+          profile.showOnHonorBoard = chkHonor.checked;
+          AssemEngine.saveProfile(profile);
+          AssemEngine.sfx.click();
+        };
+      }
+
+      function renderQuests() {
+        const qGrid = document.getElementById("questsGrid");
+        const stTag = document.getElementById("streakSummaryTag");
+        const pNow = AssemEngine.loadProfile();
+        if (stTag) stTag.textContent = `🔥 ${pNow.streakDays || 1} Günlük Seri`;
+        if (!qGrid) return;
+        const qState = AssemEngine.getWeeklyQuestState();
+        qGrid.innerHTML = (cfg.WEEKLY_QUESTS || []).map(q => {
+          const isDone = !!qState.done[q.id];
+          const isClaimed = !!qState.claimed[q.id];
+          const btnHtml = isClaimed
+            ? `<span class="tag green">✅ Ödül Alındı</span>`
+            : (isDone
+              ? `<button type="button" class="btn btn-success btn-sm" data-claim="${q.id}">🎁 +${q.rewardCoins} 🪙 Ödülü Al</button>`
+              : `<span class="tag">Ödül: +${q.rewardCoins} 🪙 • +${q.rewardXp} XP</span>`);
+          return `
+            <div class="quest-card ${isDone ? "done" : ""}">
+              <div>
+                <div style="font-weight:800;">${q.icon} ${AssemEngine.escapeHtml(q.title)}</div>
+                <div style="font-size:0.84rem;color:var(--text-muted);margin-top:3px;">${AssemEngine.escapeHtml(q.desc)}</div>
+              </div>
+              <div>${btnHtml}</div>
+            </div>
+          `;
+        }).join("");
+        qGrid.querySelectorAll("[data-claim]").forEach(b => {
+          b.onclick = () => {
+            if (AssemEngine.claimQuestReward(b.dataset.claim)) renderQuests();
+          };
+        });
+      }
+      renderQuests();
+
+      const btnRand = document.getElementById("btnRandomNick");
+      if (btnRand && nicks.length) {
+        btnRand.onclick = () => {
+          const pick = nicks[Math.floor(Math.random() * nicks.length)] + "-" + (Math.floor(Math.random() * 89) + 10);
+          nameInp.value = pick;
+          profile.name = pick;
+          AssemEngine.saveProfile(profile);
+          AssemEngine.renderTopbarHUD();
+          renderHeroAvatar();
+          AssemEngine.sfx.click();
+        };
+      }
+
+      function renderHeroAvatar() {
+        const av = AssemEngine.getAvatarObj(profile.avatarId);
+        const frame = AssemEngine.getEquippedFrameStyle(profile);
+        const title = AssemEngine.getEquippedTitle(profile);
+        const comp = AssemEngine.getEquippedCompanion(profile);
+        document.getElementById("heroAvatarPreview").innerHTML = `
+          <div style="width:74px;height:74px;margin:0 auto 8px;border-radius:50%;display:grid;place-items:center;font-size:2.3rem;background:${av.bg};${frame}">${av.emoji}</div>
+          <div style="font-weight:800;font-size:1.05rem;">${AssemEngine.escapeHtml(profile.name || av.name)} ${comp}</div>
+          <div style="font-size:0.84rem;opacity:0.9;">${title || av.desc}</div>
+        `;
+      }
+
+      function renderAvatars() {
+        const grid = document.getElementById("avatarGrid");
+        grid.innerHTML = cfg.AVATARS.map(av => {
+          const active = profile.avatarId === av.id;
+          return `
+            <button class="card" data-av="${av.id}" style="margin:0;padding:14px;text-align:center;cursor:pointer;border:2.5px solid ${active ? "var(--primary)" : "var(--border)"};background:${active ? "rgba(37,99,235,0.08)" : "var(--surface)"};">
+              <div style="width:52px;height:52px;margin:0 auto 8px;border-radius:50%;display:grid;place-items:center;font-size:1.7rem;background:${av.bg};">${av.emoji}</div>
+              <div style="font-weight:800;font-size:0.95rem;color:var(--text);">${av.name}</div>
+              <div style="font-size:0.78rem;color:var(--text-muted);margin-top:3px;">${av.desc}</div>
+            </button>
+          `;
+        }).join("");
+        grid.querySelectorAll("button").forEach(btn => {
+          btn.onclick = () => {
+            profile.avatarId = btn.dataset.av;
+            AssemEngine.saveProfile(profile);
+            AssemEngine.sfx.click();
+            renderAvatars();
+            renderHeroAvatar();
+            AssemEngine.renderTopbarHUD();
+          };
+        });
+      }
+
+      function renderGrades() {
+        const grid = document.getElementById("gradeGrid");
+        grid.innerHTML = cfg.GRADES.map(g => {
+          const active = selectedGrade === g.id;
+          return `
+            <button class="card" data-g="${g.id}" style="margin:0;padding:16px;text-align:left;cursor:pointer;border:2.5px solid ${active ? "var(--primary)" : "var(--border)"};background:${active ? "rgba(37,99,235,0.08)" : "var(--surface)"};">
+              <div style="display:flex;justify-content:space-between;align-items:center;">
+                <span style="font-size:1.8rem;">${g.icon}</span>
+                <span class="tag ${g.id === "4" ? "green" : "amber"}">${g.badge}</span>
+              </div>
+              <div style="font-weight:900;font-size:1.15rem;margin-top:6px;color:var(--text);">${g.label}</div>
+              <div style="font-size:0.85rem;color:var(--text-muted);">${g.level}</div>
+            </button>
+          `;
+        }).join("");
+        grid.querySelectorAll("button").forEach(btn => {
+          btn.onclick = () => {
+            selectedGrade = btn.dataset.g;
+            selectedSubject = "ALL";
+            profile.grade = selectedGrade;
+            AssemEngine.saveProfile(profile);
+            AssemEngine.sfx.click();
+            renderGrades();
+            renderSubjects();
+            renderUnits();
+          };
+        });
+      }
+
+      function renderSubjects() {
+        const activeSubjectIds = new Set(
+          (manifest.units || [])
+            .filter(u => String(u.grade) === String(selectedGrade))
+            .map(u => u.subjectId)
+        );
+        const list = (cfg.SUBJECTS[selectedGrade] || []).filter(s => !activeSubjectIds.size || activeSubjectIds.has(s.id));
+        const grid = document.getElementById("subjectGrid");
+        const allBtn = `
+          <button class="btn ${selectedSubject === "ALL" ? "btn-primary" : "btn-outline"}" data-s="ALL" style="justify-content:flex-start;">
+            ✨ Tüm Dersler
+          </button>`;
+        grid.innerHTML = allBtn + list.map(s => `
+          <button class="btn ${selectedSubject === s.id ? "btn-primary" : "btn-outline"}" data-s="${s.id}" style="justify-content:flex-start;">
+            <span>${s.icon}</span> <span>${s.name}</span>
+          </button>
+        `).join("");
+        grid.querySelectorAll("button").forEach(btn => {
+          btn.onclick = () => {
+            selectedSubject = btn.dataset.s;
+            AssemEngine.sfx.click();
+            renderSubjects();
+            renderUnits();
+          };
+        });
+      }
+
+      function renderUnits() {
+        const container = document.getElementById("unitsContainer");
+        const tag = document.getElementById("selectedFilterTag");
+        tag.textContent = `${selectedGrade}. Sınıf • ${selectedSubject === "ALL" ? "Tüm Dersler" : selectedSubject}`;
+
+        const units = (manifest.units || []).filter(u =>
+          String(u.grade) === String(selectedGrade) &&
+          (selectedSubject === "ALL" || u.subjectId === selectedSubject)
+        );
+
+        if (!units.length) {
+          container.innerHTML = `
+            <div style="padding:26px;text-align:center;background:var(--surface-2);border-radius:14px;border:1.5px dashed var(--border);">
+              <div style="font-size:2.2rem;margin-bottom:8px;">🛠️</div>
+              <h3 style="margin:0 0 6px;">Bu filtre için henüz ünite bulunamadı.</h3>
+              <p style="margin:0;color:var(--text-muted);">Yukarıdan aktif bir ders seçerek 3 aşamalı etkileşimli ünitelere başlayabilirsin.</p>
+            </div>
+          `;
+          return;
+        }
+
+        // Ders seçildiğinde alt içerik menüsü (hızlı geçiş listesi)
+        const submenu = document.getElementById("subjectSubmenu");
+        if (submenu) {
+          submenu.innerHTML = units.length ? `
+            <span style="font-weight:800;font-size:0.9rem;color:var(--text-muted);align-self:center;">📑 Alt İçerikler:</span>
+            ${units.map(u => `<a href="#unit_${u.unitKey}" class="chip" style="text-decoration:none;">${u.subjectName} — ${AssemEngine.escapeHtml(u.title)}</a>`).join("")}
+          ` : "";
+        }
+
+        const fmtStat = (rec, isQuiz) => {
+          if (!rec) return "Başlanmadı";
+          const att = rec.attempts ? ` (${rec.attempts}. deneme)` : "";
+          return isQuiz ? `${rec.bestScore}/100${att}` : `%${rec.bestScore}${att}`;
+        };
+
+        container.innerHTML = units.map(u => {
+          const prog = (profile.progress && profile.progress[u.unitKey]) || {};
+          return `
+            <div class="card" id="unit_${u.unitKey}" style="background:var(--surface-2);margin-bottom:16px;">
+              <div style="display:flex;gap:18px;flex-wrap:wrap;align-items:center;">
+                ${u.coverImage ? `<img src="${u.coverImage}" alt="${AssemEngine.escapeHtml(u.title)}" style="width:220px;height:130px;object-fit:cover;border-radius:14px;border:2px solid var(--border);" />` : `<div style="width:220px;height:130px;border-radius:14px;border:2px solid var(--border);background:linear-gradient(135deg,#2563eb,#7c3aed);display:grid;place-items:center;font-size:2.6rem;color:#fff;">🚀</div>`}
+                <div style="flex:1;min-width:250px;">
+                  <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:6px;">
+                    <span class="tag">${u.grade}. Sınıf</span>
+                    <span class="tag amber">${u.subjectName}</span>
+                    <span class="tag green">3 Aşamalı Kendi Kendine Öğrenme</span>
+                    ${AssemEngine.isCurrentWeekUnit(u, currentWeek) ? `<span class="week-badge">📅 Bu Haftanın Ünitesi</span>` : (Array.isArray(u.weeks) && u.weeks.length >= 2 ? `<span class="tag">📅 ${u.weeks[0]}–${u.weeks[1]}. Hafta</span>` : "")}
+                  </div>
+                  <h3 style="margin:0 0 6px;font-size:1.25rem;">${u.title}</h3>
+                  <p style="margin:0 0 12px;color:var(--text-muted);font-size:0.93rem;">${u.description}</p>
+                  <div class="grid-3">
+                    <div class="stage-card-wrap">
+                      <a class="btn btn-primary" href="lesson.html?unit=${encodeURIComponent(u.unitKey)}" style="flex-direction:column;align-items:flex-start;gap:2px;padding:11px 13px;">
+                        <span>1. Hazırlık ve Ders</span>
+                        <small style="opacity:0.92;font-weight:600;">${fmtStat(prog.LESSON, false)}</small>
+                      </a>
+                      <a class="btn-challenge-mini" href="${AssemEngine.getQuickChallengeUrl(u.unitKey, "LESSON")}">⚔️ Bu Bölümü Arkadaşla Yarış (+25% 🪙)</a>
+                    </div>
+                    <div class="stage-card-wrap">
+                      <a class="btn btn-success" href="practice.html?unit=${encodeURIComponent(u.unitKey)}" style="flex-direction:column;align-items:flex-start;gap:2px;padding:11px 13px;">
+                        <span>2. Alıştırmalar ve Etkinlikler</span>
+                        <small style="opacity:0.92;font-weight:600;">${fmtStat(prog.PRACTICE, false)}</small>
+                      </a>
+                      <a class="btn-challenge-mini" href="${AssemEngine.getQuickChallengeUrl(u.unitKey, "PRACTICE")}">⚔️ Bu Bölümü Arkadaşla Yarış (+25% 🪙)</a>
+                    </div>
+                    <div class="stage-card-wrap">
+                      <a class="btn btn-purple" href="quiz.html?unit=${encodeURIComponent(u.unitKey)}" style="flex-direction:column;align-items:flex-start;gap:2px;padding:11px 13px;">
+                        <span>3. Değerlendirme Sınavı</span>
+                        <small style="opacity:0.92;font-weight:600;">${fmtStat(prog.QUIZ, true)}</small>
+                      </a>
+                      <a class="btn-challenge-mini" href="${AssemEngine.getQuickChallengeUrl(u.unitKey, "QUIZ")}">⚔️ Bu Bölümü Arkadaşla Yarış (+25% 🪙)</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          `;
+        }).join("");
+      }
+
+      // Shop Logic
+      function renderShop() {
+        profile = AssemEngine.loadProfile();
+        const grid = document.getElementById("shopGrid");
+        grid.innerHTML = cfg.SHOP_ITEMS.map(item => {
+          const owned = (profile.ownedItems || []).includes(item.id);
+          const equipped =
+            (item.type === "frame" && profile.equipped.frame === item.id) ||
+            (item.type === "title" && profile.equipped.title === item.id) ||
+            (item.type === "companion" && profile.equipped.companion === item.id) ||
+            (item.type === "theme" && profile.equipped.theme === item.themeKey);
+          let btnHtml = "";
+          if (equipped) {
+            btnHtml = `<button class="btn btn-success btn-sm" style="width:100%;" data-unequip="${item.id}">✅ Kullanımda (Çıkar)</button>`;
+          } else if (owned) {
+            btnHtml = `<button class="btn btn-primary btn-sm" style="width:100%;" data-equip="${item.id}">✨ Kuşan / Aktif Et</button>`;
+          } else {
+            const canBuy = (profile.coins || 0) >= item.price;
+            btnHtml = `<button class="btn btn-accent btn-sm" style="width:100%;" data-buy="${item.id}" ${canBuy ? "" : "disabled"}>🪙 ${item.price} Altına Al</button>`;
+          }
+          return `
+            <div class="card" style="margin:0;padding:14px;display:flex;flex-direction:column;justify-content:space-between;gap:10px;">
+              <div>
+                <div style="font-size:2rem;margin-bottom:6px;">${item.icon}</div>
+                <div style="font-weight:800;">${item.name} ${item.tier === "legendary" ? `<span class="legendary-badge">👑 EFSANEVİ</span>` : ""}</div>
+                <div style="font-size:0.83rem;color:var(--text-muted);margin-top:4px;">${item.desc}</div>
+              </div>
+              ${btnHtml}
+            </div>
+          `;
+        }).join("");
+
+        grid.querySelectorAll("[data-buy]").forEach(b => {
+          b.onclick = async () => {
+            const item = cfg.SHOP_ITEMS.find(i => i.id === b.dataset.buy);
+            if (!item || profile.coins < item.price) return;
+            profile.coins -= item.price;
+            profile.ownedItems.push(item.id);
+            equipItem(item);
+            AssemEngine.saveProfile(profile);
+            AssemEngine.sfx.fanfare();
+            AssemEngine.fireConfetti(45);
+            AssemEngine.syncToBackend("logShopPurchase", {
+              studentId: profile.studentId, studentName: profile.name || "Misafir",
+              itemId: item.id, itemName: item.name, price: item.price
+            });
+            if (item.tier === "legendary") {
+              AssemEngine.submitHonorEntry({
+                grade: profile.grade || "4",
+                section: "SHOP",
+                kind: "LEGENDARY",
+                score: 100,
+                doneCount: 1,
+                elapsedSec: 60,
+                legendaryItem: `${item.icon} ${item.name}`
+              });
+            }
+            renderShop(); renderHeroAvatar(); AssemEngine.renderTopbarHUD();
+          };
+        });
+        grid.querySelectorAll("[data-equip]").forEach(b => {
+          b.onclick = () => {
+            const item = cfg.SHOP_ITEMS.find(i => i.id === b.dataset.equip);
+            if (!item) return;
+            equipItem(item);
+            AssemEngine.saveProfile(profile);
+            AssemEngine.sfx.click();
+            renderShop(); renderHeroAvatar(); AssemEngine.renderTopbarHUD();
+          };
+        });
+        grid.querySelectorAll("[data-unequip]").forEach(b => {
+          b.onclick = () => {
+            const item = cfg.SHOP_ITEMS.find(i => i.id === b.dataset.unequip);
+            if (!item) return;
+            if (item.type === "theme") profile.equipped.theme = "default";
+            else profile.equipped[item.type] = null;
+            AssemEngine.saveProfile(profile);
+            AssemEngine.sfx.click();
+            renderShop(); renderHeroAvatar(); AssemEngine.renderTopbarHUD();
+          };
+        });
+      }
+
+      function equipItem(item) {
+        if (item.type === "theme") profile.equipped.theme = item.themeKey;
+        else profile.equipped[item.type] = item.id;
+      }
+
+      document.getElementById("btnSaveProfile").onclick = () => {
+        const val = nameInp.value.trim();
+        if (val && !AssemEngine.isSafeName(val)) {
+          alert("Lütfen yalnızca harf, rakam, boşluk ve tire (-) içeren güvenli bir kahraman takma adı girin (KVKK gereği gerçek ad-soyad yazmayın).");
+          return;
+        }
+        profile.name = val;
+        AssemEngine.saveProfile(profile);
+        AssemEngine.sfx.correct();
+        renderHeroAvatar();
+        AssemEngine.renderTopbarHUD();
+      };
+
+      const modal = document.getElementById("shopModal");
+      document.getElementById("btnOpenShop").onclick = () => { renderShop(); modal.classList.add("open"); AssemEngine.sfx.click(); };
+      document.getElementById("btnCloseShop").onclick = () => modal.classList.remove("open");
+      modal.onclick = e => { if (e.target === modal) modal.classList.remove("open"); };
+
+      AssemEngine.renderTopbarHUD();
+      renderHeroAvatar();
+      renderAvatars();
+      renderGrades();
+      renderSubjects();
+      renderUnits();
+    })();
+  </script>
+</body>
+</html>

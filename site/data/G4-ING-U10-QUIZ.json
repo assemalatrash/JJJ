@@ -1,0 +1,245 @@
+{
+  "meta": {
+    "id": "G4-ING-U10-QUIZ",
+    "title": "Unit 10: Food and Drinks — Değerlendirme Sınavı",
+    "subtitle": "Yiyecekler, İçecekler, Menü Yorumlama ve Kibar İkramlar (100 Puan)",
+    "grade": 4,
+    "subject": "İngilizce",
+    "subjectId": "ING",
+    "unit": 10,
+    "lang": "en",
+    "maxAttempts": 4,
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır."
+  },
+  "sections": [
+    {
+      "title": "Bölüm 1: Dinleme ve Anlama (Listening)",
+      "questions": [
+        {
+          "id": "u10-q-01",
+          "type": "mcq",
+          "points": 8,
+          "tts": {
+            "text": "I am hungry! Would you like some warm soup and bread? Yes, please!",
+            "lang": "en-US",
+            "label": "Listen / Dinle"
+          },
+          "prompt": "Listen! What does the speaker want to eat?",
+          "options": [
+            "Warm soup and bread",
+            "Grilled fish",
+            "Cupcakes",
+            "Olives and butter"
+          ],
+          "answerIndex": 0,
+          "speakOptions": true,
+          "explanation": "Kayıtta <b>warm soup and bread</b> (sıcak çorba ve ekmek) geçmektedir."
+        },
+        {
+          "id": "u10-q-02",
+          "type": "mcq",
+          "points": 8,
+          "tts": {
+            "text": "A: Do you want some milk? B: No, thanks. What about some orange juice?",
+            "lang": "en-US",
+            "label": "Listen / Dinle"
+          },
+          "prompt": "Listen! What drink does B prefer?",
+          "options": [
+            "Milk",
+            "Orange juice",
+            "Tea",
+            "Coffee"
+          ],
+          "answerIndex": 1,
+          "speakOptions": true,
+          "explanation": "B kişisi <b>orange juice</b> (portakal suyu) tercih etmektedir."
+        },
+        {
+          "id": "u10-q-03",
+          "type": "mcq",
+          "points": 7,
+          "tts": {
+            "text": "No, thank you! I am full. Maybe later!",
+            "lang": "en-US",
+            "label": "Listen / Dinle"
+          },
+          "prompt": "Listen! Why does the speaker say 'No, thank you'?",
+          "options": [
+            "Because they are hungry",
+            "Because they are thirsty",
+            "Because they are full",
+            "Because it is cold"
+          ],
+          "answerIndex": 2,
+          "explanation": "Konuşmacı <b>I am full</b> (Tokum) demektedir."
+        }
+      ]
+    },
+    {
+      "title": "Bölüm 2: Görsel ve Menü Yorumlama",
+      "questions": [
+        {
+          "id": "u10-q-04",
+          "type": "mcq",
+          "points": 7,
+          "svgHtml": "<svg viewBox=\"0 0 600 215\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:600px;border-radius:14px;background:#fffbeb;border:2px solid #fbbf24;\">\n  <text x=\"300\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#92400e\">Healthy Kids Café Menu (Sağlıklı Menü)</text>\n  <g font-family=\"sans-serif\" font-size=\"13\">\n    <rect x=\"25\" y=\"45\" width=\"260\" height=\"150\" rx=\"12\" fill=\"#fff\" stroke=\"#f59e0b\" stroke-width=\"2\"/>\n    <text x=\"155\" y=\"70\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#b45309\">🍽️ FOOD (Yiyecekler)</text>\n    <text x=\"45\" y=\"98\" fill=\"#1e293b\">🥣 Soup — 20 TL</text>\n    <text x=\"45\" y=\"122\" fill=\"#1e293b\">🥗 Fresh Salad — 15 TL</text>\n    <text x=\"45\" y=\"146\" fill=\"#1e293b\">🧀 Cheese &amp; Olives — 25 TL</text>\n    <text x=\"45\" y=\"170\" fill=\"#1e293b\">🐟 Grilled Fish — 40 TL</text>\n\n    <rect x=\"315\" y=\"45\" width=\"260\" height=\"150\" rx=\"12\" fill=\"#fff\" stroke=\"#f59e0b\" stroke-width=\"2\"/>\n    <text x=\"445\" y=\"70\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#b45309\">🥤 DRINKS (İçecekler)</text>\n    <text x=\"335\" y=\"98\" fill=\"#1e293b\">💧 Water — 5 TL</text>\n    <text x=\"335\" y=\"122\" fill=\"#1e293b\">🥛 Milk — 10 TL</text>\n    <text x=\"335\" y=\"146\" fill=\"#1e293b\">🍊 Orange Juice — 15 TL</text>\n    <text x=\"335\" y=\"170\" fill=\"#1e293b\">🍋 Lemonade — 12 TL</text>\n  </g>\n</svg>",
+          "prompt": "Look at the menu. Which item is the MOST EXPENSIVE (en pahalı)?",
+          "options": [
+            "Water (5 TL)",
+            "Milk (10 TL)",
+            "Soup (20 TL)",
+            "Grilled Fish (40 TL)"
+          ],
+          "answerIndex": 3,
+          "explanation": "Menüde 40 TL ile en pahalı yiyecek <b>Grilled Fish</b> tir."
+        },
+        {
+          "id": "u10-q-05",
+          "type": "mcq",
+          "points": 7,
+          "svgHtml": "<svg viewBox=\"0 0 600 215\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:600px;border-radius:14px;background:#fffbeb;border:2px solid #fbbf24;\">\n  <text x=\"300\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#92400e\">Healthy Kids Café Menu (Sağlıklı Menü)</text>\n  <g font-family=\"sans-serif\" font-size=\"13\">\n    <rect x=\"25\" y=\"45\" width=\"260\" height=\"150\" rx=\"12\" fill=\"#fff\" stroke=\"#f59e0b\" stroke-width=\"2\"/>\n    <text x=\"155\" y=\"70\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#b45309\">🍽️ FOOD (Yiyecekler)</text>\n    <text x=\"45\" y=\"98\" fill=\"#1e293b\">🥣 Soup — 20 TL</text>\n    <text x=\"45\" y=\"122\" fill=\"#1e293b\">🥗 Fresh Salad — 15 TL</text>\n    <text x=\"45\" y=\"146\" fill=\"#1e293b\">🧀 Cheese &amp; Olives — 25 TL</text>\n    <text x=\"45\" y=\"170\" fill=\"#1e293b\">🐟 Grilled Fish — 40 TL</text>\n\n    <rect x=\"315\" y=\"45\" width=\"260\" height=\"150\" rx=\"12\" fill=\"#fff\" stroke=\"#f59e0b\" stroke-width=\"2\"/>\n    <text x=\"445\" y=\"70\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#b45309\">🥤 DRINKS (İçecekler)</text>\n    <text x=\"335\" y=\"98\" fill=\"#1e293b\">💧 Water — 5 TL</text>\n    <text x=\"335\" y=\"122\" fill=\"#1e293b\">🥛 Milk — 10 TL</text>\n    <text x=\"335\" y=\"146\" fill=\"#1e293b\">🍊 Orange Juice — 15 TL</text>\n    <text x=\"335\" y=\"170\" fill=\"#1e293b\">🍋 Lemonade — 12 TL</text>\n  </g>\n</svg>",
+          "prompt": "Look at the menu. How much is 'Lemonade'?",
+          "options": [
+            "12 TL",
+            "10 TL",
+            "15 TL",
+            "5 TL"
+          ],
+          "answerIndex": 0,
+          "explanation": "Menüde Lemonade = <b>12 TL</b>."
+        },
+        {
+          "id": "u10-q-06",
+          "type": "mcq",
+          "points": 7,
+          "image": "assets/img/g4_ing_u10_breakfast.webp",
+          "prompt": "Look at the breakfast table. Which drink is in the tall white glasses?",
+          "options": [
+            "Tea",
+            "Milk",
+            "Coffee",
+            "Lemonade"
+          ],
+          "answerIndex": 1,
+          "speakOptions": true,
+          "explanation": "Beyaz içecek süttür (<b>Milk</b>)."
+        },
+        {
+          "id": "u10-q-07",
+          "type": "numeric",
+          "points": 7,
+          "svgHtml": "<svg viewBox=\"0 0 600 215\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:600px;border-radius:14px;background:#fffbeb;border:2px solid #fbbf24;\">\n  <text x=\"300\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#92400e\">Healthy Kids Café Menu (Sağlıklı Menü)</text>\n  <g font-family=\"sans-serif\" font-size=\"13\">\n    <rect x=\"25\" y=\"45\" width=\"260\" height=\"150\" rx=\"12\" fill=\"#fff\" stroke=\"#f59e0b\" stroke-width=\"2\"/>\n    <text x=\"155\" y=\"70\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#b45309\">🍽️ FOOD (Yiyecekler)</text>\n    <text x=\"45\" y=\"98\" fill=\"#1e293b\">🥣 Soup — 20 TL</text>\n    <text x=\"45\" y=\"122\" fill=\"#1e293b\">🥗 Fresh Salad — 15 TL</text>\n    <text x=\"45\" y=\"146\" fill=\"#1e293b\">🧀 Cheese &amp; Olives — 25 TL</text>\n    <text x=\"45\" y=\"170\" fill=\"#1e293b\">🐟 Grilled Fish — 40 TL</text>\n\n    <rect x=\"315\" y=\"45\" width=\"260\" height=\"150\" rx=\"12\" fill=\"#fff\" stroke=\"#f59e0b\" stroke-width=\"2\"/>\n    <text x=\"445\" y=\"70\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#b45309\">🥤 DRINKS (İçecekler)</text>\n    <text x=\"335\" y=\"98\" fill=\"#1e293b\">💧 Water — 5 TL</text>\n    <text x=\"335\" y=\"122\" fill=\"#1e293b\">🥛 Milk — 10 TL</text>\n    <text x=\"335\" y=\"146\" fill=\"#1e293b\">🍊 Orange Juice — 15 TL</text>\n    <text x=\"335\" y=\"170\" fill=\"#1e293b\">🍋 Lemonade — 12 TL</text>\n  </g>\n</svg>",
+          "prompt": "Look at the menu. How much do 1 Cheese & Olives (25 TL) and 1 Water (5 TL) cost in total?",
+          "answer": 30,
+          "tolerance": 0,
+          "explanation": "25 + 5 = <b>30 TL</b>."
+        }
+      ]
+    },
+    {
+      "title": "Bölüm 3: Diyalog ve Bağlam İçi Kullanım",
+      "questions": [
+        {
+          "id": "u10-q-08",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Ece: ______ you like some honey?\nMert: Yes, please! I love honey.",
+          "options": [
+            "Where",
+            "What time",
+            "Would",
+            "Has"
+          ],
+          "answerIndex": 2,
+          "speakOptions": true,
+          "explanation": "Kibar ikram kalıbı: <b>Would you like some...?</b>"
+        },
+        {
+          "id": "u10-q-09",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Ali: I am very ______!\nMom: Here is a cold glass of lemonade for you.",
+          "options": [
+            "tall",
+            "snowy",
+            "curly",
+            "thirsty"
+          ],
+          "answerIndex": 3,
+          "speakOptions": true,
+          "explanation": "Soğuk limonata susayan (<b>thirsty</b>) birine verilir."
+        },
+        {
+          "id": "u10-q-10",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Choose the WRONG item!\nWhich one is NOT a drink?",
+          "options": [
+            "Cheese",
+            "Water",
+            "Milk",
+            "Lemonade"
+          ],
+          "answerIndex": 0,
+          "speakOptions": true,
+          "explanation": "<b>Cheese</b> (peynir) bir yiyecektir, içecek değildir."
+        },
+        {
+          "id": "u10-q-11",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "A: Do you want some soup?\nB: ______, I am hungry!",
+          "options": [
+            "No, thanks",
+            "Yes, please",
+            "Maybe later",
+            "I am full"
+          ],
+          "answerIndex": 1,
+          "speakOptions": true,
+          "explanation": "Karnı aç olduğu için olumlu kabul: <b>Yes, please</b>."
+        },
+        {
+          "id": "u10-q-12",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "A: I don't like coffee.\nB: What ______ some milk?",
+          "options": [
+            "from",
+            "under",
+            "about",
+            "like"
+          ],
+          "answerIndex": 2,
+          "speakOptions": true,
+          "explanation": "Öneri kalıbı: <b>What about ...?</b>"
+        },
+        {
+          "id": "u10-q-13",
+          "type": "mcq",
+          "points": 7,
+          "image": "assets/img/g4_ing_u10_cafe_sharing.webp",
+          "prompt": "What do you say to your friend before they start eating?",
+          "options": [
+            "Be quiet!",
+            "Turn off the lights!",
+            "Put on your boots!",
+            "Enjoy your meal!"
+          ],
+          "answerIndex": 3,
+          "speakOptions": true,
+          "explanation": "Afiyet olsun = <b>Enjoy your meal!</b>"
+        },
+        {
+          "id": "u10-q-14",
+          "type": "tf",
+          "points": 7,
+          "prompt": "True or False: 'Hungry' means needing food, and 'thirsty' means needing a drink.",
+          "answer": true,
+          "explanation": "Doğru! <b>hungry</b> = aç, <b>thirsty</b> = susamış."
+        }
+      ]
+    }
+  ]
+}

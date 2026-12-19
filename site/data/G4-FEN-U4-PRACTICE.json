@@ -1,0 +1,784 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Fen Bilimleri",
+    "subjectId": "FEN",
+    "unit": 4,
+    "lang": "tr",
+    "coverImage": "assets/img/g4_fen_u4_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-FEN-U4-PRACTICE",
+    "title": "4. Ünite: Maddenin Değişimi — Uygulama ve Alıştırmalar",
+    "subtitle": "32 Paralel Etkinlik: Niteleyen Özellikler • Brüt/Dara/Net Kütle • Hacim Hesapları • Hâl Değişimleri • Karışımlar"
+  },
+  "slides": [
+    {
+      "title": "Madde mi, Değil mi?",
+      "funIntro": "Kütlesi ve hacmi olanları ayır!",
+      "hint": "Işık, ses, ısı ve gölge madde değildir.",
+      "solutionSteps": "<ol><li>Hava, su, taş, süt maddedir.</li><li>Işık, ısı, ses, gölge ve elektrik enerji veya olaydır; madde değildir.</li></ol>",
+      "explanation": "Madde olmak için kütle ve hacim şarttır.",
+      "activity": {
+        "type": "sortBuckets",
+        "prompt": "Kavramları Madde ve Madde Değil olarak grupla.",
+        "buckets": [
+          {
+            "id": "m",
+            "label": "Madde"
+          },
+          {
+            "id": "d",
+            "label": "Madde Değil"
+          }
+        ],
+        "items": [
+          {
+            "id": "1",
+            "label": "Hava",
+            "bucketId": "m",
+            "bucket": "m"
+          },
+          {
+            "id": "2",
+            "label": "Gölge",
+            "bucketId": "d",
+            "bucket": "d"
+          },
+          {
+            "id": "3",
+            "label": "Zeytinyağı",
+            "bucketId": "m",
+            "bucket": "m"
+          },
+          {
+            "id": "4",
+            "label": "Ses",
+            "bucketId": "d",
+            "bucket": "d"
+          }
+        ],
+        "explanation": "Hava ve zeytinyağı madde; gölge ve ses madde değildir."
+      },
+      "image": "assets/img/g4_fen_u4_cover.webp"
+    },
+    {
+      "title": "Yüzenler ve Batanlar",
+      "funIntro": "Su dolu leğene hangi cisimler batar?",
+      "hint": "Tahta ve plastik yüzer; taş ve demir batar.",
+      "solutionSteps": "<ol><li>Cisimlerin suda yüzmesi yapıldığı maddenin özelliğine bağlıdır.</li></ol>",
+      "explanation": "Cankurtaran simidi ve gemiler yüzme ilkesinden yararlanır.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Aşağıdaki cisimlerden hangisi su dolu bir kaba bırakıldığında dibe batar?",
+        "options": [
+          "Demir anahtar",
+          "Mantar tıpa",
+          "Kuru tahta parçası",
+          "Şişirilmiş plastik top"
+        ],
+        "answerIndex": 0,
+        "explanation": "Demir suda batar; mantar, tahta ve hava dolu top yüzer."
+      }
+    },
+    {
+      "title": "Suyu Emen ve Emmeyenler",
+      "funIntro": "Şemsiye hangi maddeden yapılmalıdır?",
+      "hint": "Yağmuru geçirmeyen maddeyi seç!",
+      "solutionSteps": "<ol><li>Su geçirmez kumaş ve plastik suyu emmez; pamuk ve sünger emer.</li></ol>",
+      "explanation": "Maddeleri özelliklerine göre doğru yerde kullanırız.",
+      "activity": {
+        "type": "sortBuckets",
+        "prompt": "Maddeleri Suyu Emer / Suyu Emmez şeklinde sınıflandır.",
+        "buckets": [
+          {
+            "id": "e",
+            "label": "Suyu Emer"
+          },
+          {
+            "id": "m",
+            "label": "Suyu Emmez"
+          }
+        ],
+        "items": [
+          {
+            "id": "1",
+            "label": "Banyo havlusu",
+            "bucketId": "e",
+            "bucket": "e"
+          },
+          {
+            "id": "2",
+            "label": "Cam bardak",
+            "bucketId": "m",
+            "bucket": "m"
+          },
+          {
+            "id": "3",
+            "label": "Kâğıt peçete",
+            "bucketId": "e",
+            "bucket": "e"
+          },
+          {
+            "id": "4",
+            "label": "Plastik yağmurluk",
+            "bucketId": "m",
+            "bucket": "m"
+          }
+        ],
+        "explanation": "Havlu ve peçete suyu emer; cam ve plastik emmez."
+      }
+    },
+    {
+      "title": "Net Kütle Hesabı 1",
+      "funIntro": "Kavanozdaki reçelin gerçek kütlesini bul!",
+      "hint": "Net Kütle = Brüt Kütle − Dara.",
+      "solutionSteps": "<ol><li>Brüt kütle = 850 g, Dara = 210 g.</li><li>850 − 210 = 640 g.</li></ol>",
+      "explanation": "Boş kabın kütlesi (dara) toplamdan çıkarılır.",
+      "activity": {
+        "type": "numeric",
+        "prompt": "Boş kavanozun kütlesi (dara) 210 g, reçelle birlikte brüt kütlesi 850 g'dır. Reçelin net kütlesi kaç gramdır?",
+        "answer": 640,
+        "unit": "g",
+        "explanation": "850 − 210 = 640 g."
+      },
+      "svgHtml": "<svg viewBox=\"0 0 640 210\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:12px;background:#f8fafc;\">\n  <text x=\"320\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#0f172a\">Kütle (Terazi) ve Hacim (Dereceli Silindir) Ölçümü</text>\n  <rect x=\"20\" y=\"42\" width=\"290\" height=\"152\" rx=\"12\" fill=\"#eff6ff\" stroke=\"#3b82f6\" stroke-width=\"2\"/>\n  <text x=\"165\" y=\"66\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1d4ed8\">Kütle Hesabı (g / kg)</text>\n  <text x=\"165\" y=\"94\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#1e3a8a\">1 kg = 1000 g</text>\n  <rect x=\"40\" y=\"108\" width=\"250\" height=\"34\" rx=\"8\" fill=\"#dbeafe\"/>\n  <text x=\"165\" y=\"130\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1e40af\">Net Kütle = Brüt Kütle − Dara</text>\n  <text x=\"165\" y=\"168\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">Dara = Boş kabın kütlesi | Brüt = Kap + Madde</text>\n\n  <rect x=\"330\" y=\"42\" width=\"290\" height=\"152\" rx=\"12\" fill=\"#ecfeff\" stroke=\"#06b6d4\" stroke-width=\"2\"/>\n  <text x=\"475\" y=\"66\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#0e7490\">Katı Hacmi (mL / L)</text>\n  <text x=\"475\" y=\"94\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#155e75\">1 L = 1000 mL</text>\n  <rect x=\"350\" y=\"108\" width=\"250\" height=\"34\" rx=\"8\" fill=\"#cffafe\"/>\n  <text x=\"475\" y=\"130\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#0e7490\">Taş Hacmi = Son Seviye − İlk Seviye</text>\n  <text x=\"475\" y=\"168\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">Örnek: 260 mL − 200 mL = 60 mL</text>\n</svg>"
+    },
+    {
+      "title": "Brüt Kütle Hesabı",
+      "funIntro": "Bu kez toplam kütleyi bulalım!",
+      "hint": "Brüt Kütle = Net Kütle + Dara.",
+      "solutionSteps": "<ol><li>Dara = 140 g, Zeytin (Net) = 560 g.</li><li>140 + 560 = 700 g.</li></ol>",
+      "explanation": "Kap ve içindeki madde birlikte brüt kütleyi verir.",
+      "activity": {
+        "type": "numeric",
+        "prompt": "Darası 140 g olan bir kaba 560 g zeytin konuluyor. Kabın zeytinle birlikte brüt kütlesi kaç gram olur?",
+        "answer": 700,
+        "unit": "g",
+        "explanation": "140 + 560 = 700 g."
+      }
+    },
+    {
+      "title": "Dara Bulma Problemi",
+      "funIntro": "Boş sepet kaç gram geliyor?",
+      "hint": "Dara = Brüt Kütle − Net Kütle.",
+      "solutionSteps": "<ol><li>Brüt = 1350 g, Elmalar (Net) = 1100 g.</li><li>1350 − 1100 = 250 g.</li></ol>",
+      "explanation": "Brüt kütleden net kütleyi çıkarınca dara bulunur.",
+      "activity": {
+        "type": "numeric",
+        "prompt": "İçinde 1100 g elma bulunan sepetin toplam (brüt) kütlesi 1350 g geliyor. Boş sepetin darası kaç gramdır?",
+        "answer": 250,
+        "unit": "g",
+        "explanation": "1350 − 1100 = 250 g."
+      }
+    },
+    {
+      "title": "Kilogram–Gram Dönüşümü",
+      "funIntro": "1 kg = 1000 g kuralını uygula!",
+      "hint": "2 kg'ı grama çevirip 350 g ekle.",
+      "solutionSteps": "<ol><li>2 kg = 2000 g.</li><li>2000 + 350 = 2350 g.</li></ol>",
+      "explanation": "Kütle birimlerini dönüştürmek karşılaştırmayı kolaylaştırır.",
+      "activity": {
+        "type": "numeric",
+        "prompt": "2 kg 350 g toplam kaç gram eder?",
+        "answer": 2350,
+        "unit": "g",
+        "explanation": "2 × 1000 + 350 = 2350 g."
+      }
+    },
+    {
+      "title": "Katı Hacmi Hesabı 1",
+      "funIntro": "Taşın hacmini dereceli silindirle ölç!",
+      "hint": "Taş Hacmi = Son Seviye − İlk Seviye.",
+      "solutionSteps": "<ol><li>İlk seviye = 300 mL, Son seviye = 385 mL.</li><li>385 − 300 = 85 mL.</li></ol>",
+      "explanation": "Suya bırakılan katı kendi hacmi kadar suyu yükseltir.",
+      "activity": {
+        "type": "numeric",
+        "prompt": "İçinde 300 mL su bulunan dereceli silindire bir taş bırakıldığında su seviyesi 385 mL'ye çıkıyor. Taşın hacmi kaç mL'dir?",
+        "answer": 85,
+        "unit": "mL",
+        "explanation": "385 − 300 = 85 mL."
+      }
+    },
+    {
+      "title": "İki Özdeş Bilyenin Hacmi",
+      "funIntro": "Önce toplam artışı bul, sonra 2'ye böl!",
+      "hint": "İki özdeş bilye eşit hacim kaplar.",
+      "solutionSteps": "<ol><li>Su seviyesi 150 mL'den 210 mL'ye çıktı → Toplam 60 mL.</li><li>Bir bilyenin hacmi = 60 ÷ 2 = 30 mL.</li></ol>",
+      "explanation": "Özdeş cisimlerde toplam hacim cisim sayısına bölünür.",
+      "activity": {
+        "type": "numeric",
+        "prompt": "150 mL su dolu dereceli silindire 2 özdeş cam bilye atıldığında su 210 mL'ye yükseliyor. Tek bir bilyenin hacmi kaç mL'dir?",
+        "answer": 30,
+        "unit": "mL",
+        "explanation": "(210 − 150) ÷ 2 = 30 mL."
+      }
+    },
+    {
+      "title": "Litre–Mililitre Dönüşümü",
+      "funIntro": "1 L = 1000 mL kuralını kullan!",
+      "hint": "1 L 750 mL kaç mL eder?",
+      "solutionSteps": "<ol><li>1 L = 1000 mL.</li><li>1000 + 750 = 1750 mL.</li></ol>",
+      "explanation": "Sıvı hacimlerinde L ve mL birimleri kullanılır.",
+      "activity": {
+        "type": "numeric",
+        "prompt": "Bir sürahide 1 L 750 mL ayran vardır. Bu ayran toplam kaç mL'dir?",
+        "answer": 1750,
+        "unit": "mL",
+        "explanation": "1000 + 750 = 1750 mL."
+      }
+    },
+    {
+      "title": "Taşma Kabı Mantığı",
+      "funIntro": "Ağzına kadar dolu kaba taş atarsak ne olur?",
+      "hint": "Taşan suyun hacmi neye eşittir?",
+      "solutionSteps": "<ol><li>Ağzına kadar dolu kaba bırakılan taş, kendi hacmi kadar suyu dışarı taşırır.</li></ol>",
+      "explanation": "Taşan su hacmi cismin hacmine eşittir.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Ağzına kadar su dolu bir kaba suda erimeyen bir taş yavaşça bırakılıyor ve dışarı 45 mL su taşıyor. Taşın hacmi nedir?",
+        "options": [
+          "0 mL",
+          "45 mL",
+          "100 mL",
+          "90 mL"
+        ],
+        "answerIndex": 1,
+        "explanation": "Cisim kendi hacmi kadar suyun yerini değiştirip taşırır."
+      }
+    },
+    {
+      "title": "Havanın Kütlesi ve Hacmi Var mı?",
+      "funIntro": "Şişirilmiş balon sönük balondan ağır mıdır?",
+      "hint": "Eşit kollu terazi deneyini düşün!",
+      "solutionSteps": "<ol><li>Şişirilmiş balonun olduğu kefe aşağı iner; bu da havanın kütlesi olduğunu kanıtlar.</li></ol>",
+      "explanation": "Gazlar da maddedir; kütleleri ve hacimleri vardır.",
+      "activity": {
+        "type": "tf",
+        "prompt": "Şişirilmiş bir futbol topunun sönük hâlinden daha ağır gelmesi, havanın kütlesi olduğunu kanıtlar.",
+        "answer": true,
+        "explanation": "Doğru! Gaz hâlindeki hava bir maddedir ve kütlesi vardır."
+      }
+    },
+    {
+      "title": "Küçük Taneli Katılar",
+      "funIntro": "Tuz, un ve mercimek neden sıvı değildir?",
+      "hint": "Her bir tanenin şeklini büyüteçle düşün!",
+      "solutionSteps": "<ol><li>Her bir tuz veya pirinç tanesinin kendine ait belirli bir şekli vardır.</li></ol>",
+      "explanation": "Dökülebilmek sıvı olmanın tek şartı değildir.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Aşağıdakilerden hangisi küçük taneli katı maddelere örnektir?",
+        "options": [
+          "Zeytinyağı ve bal",
+          "Süt ve sirke",
+          "Kırmızı mercimek ve toz şeker",
+          "Oksijen ve su buharı"
+        ],
+        "answerIndex": 2,
+        "explanation": "Mercimek ve toz şeker küçük taneli katılardır."
+      }
+    },
+    {
+      "title": "Maddenin 3 Hâlini Sınıflandır",
+      "funIntro": "Katı, sıvı ve gaz örneklerini doğru kutuya at!",
+      "hint": "Şekli sabit = katı, akışkan = sıvı, yayılan = gaz.",
+      "solutionSteps": "<ol><li>Buz=katı, meyve suyu=sıvı, balon içi hava=gaz.</li></ol>",
+      "explanation": "Çevremizdeki maddeler 3 temel hâlde bulunur.",
+      "activity": {
+        "type": "sortBuckets",
+        "prompt": "Maddeleri bulundukları hâle göre sınıflandır.",
+        "buckets": [
+          {
+            "id": "k",
+            "label": "Katı"
+          },
+          {
+            "id": "s",
+            "label": "Sıvı"
+          },
+          {
+            "id": "g",
+            "label": "Gaz"
+          }
+        ],
+        "items": [
+          {
+            "id": "1",
+            "label": "Tebeşir",
+            "bucketId": "k",
+            "bucket": "k"
+          },
+          {
+            "id": "2",
+            "label": "Limonata",
+            "bucketId": "s",
+            "bucket": "s"
+          },
+          {
+            "id": "3",
+            "label": "Su buharı",
+            "bucketId": "g",
+            "bucket": "g"
+          },
+          {
+            "id": "4",
+            "label": "Pirinç taneleri",
+            "bucketId": "k",
+            "bucket": "k"
+          }
+        ],
+        "explanation": "Pirinç küçük taneli katı, limonata sıvı, su buharı gazdır."
+      }
+    },
+    {
+      "title": "Isı Akış Yönü",
+      "funIntro": "Sıcaktan soğuğa mı, soğuktan sıcağa mı?",
+      "hint": "Elinde buz tuttuğunda neden elin üşür?",
+      "solutionSteps": "<ol><li>Elinden buza doğru ısı geçişi olur; elin ısı kaybettiği için soğur, buz ısı aldığı için erir.</li></ol>",
+      "explanation": "Isı her zaman yüksek sıcaklıktan düşük sıcaklığa akar.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Avucumuza bir parça buz aldığımızda elimizin üşüyüp buzun erimesinin nedeni nedir?",
+        "options": [
+          "Buzdan elimize doğru ısı akışı olması",
+          "İkisinin de aynı sıcaklıkta olması",
+          "Havanın tamamen donması",
+          "Elimizden buza doğru ısı akışı olması"
+        ],
+        "answerIndex": 3,
+        "explanation": "Sıcak elden soğuk buza ısı geçer."
+      }
+    },
+    {
+      "title": "Sıcaklık Eşitlenince Ne Olur?",
+      "funIntro": "Isı alışverişi sonsuza dek sürer mi?",
+      "hint": "İki maddenin sıcaklığı aynı olunca durur!",
+      "solutionSteps": "<ol><li>60 °C su ile 20 °C su karıştırılırsa ısı alışverişi sıcaklıkları eşitleninceye kadar sürer.</li></ol>",
+      "explanation": "Denge sıcaklığında ısı akışı durur.",
+      "activity": {
+        "type": "tf",
+        "prompt": "Farklı sıcaklıktaki iki madde temas ettiğinde ısı alışverişi, sıcaklıkları eşitleninceye kadar devam eder.",
+        "answer": true,
+        "explanation": "Doğru! Sıcaklıklar eşitlendiğinde ısı akışı biter."
+      }
+    },
+    {
+      "title": "Erime Örnekleri",
+      "funIntro": "Katıdan sıvıya geçişi bul!",
+      "hint": "Isı alarak yumuşayıp sıvılaşan olayları düşün.",
+      "solutionSteps": "<ol><li>Tereyağının tavada sıvılaşması ve kardan adamın güneşte suya dönüşmesi erimedir.</li></ol>",
+      "explanation": "Erime sırasında madde çevresinden ısı alır.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Aşağıdaki olaylardan hangisi erimeye örnektir?",
+        "options": [
+          "Sıcak tavaya konulan tereyağının sıvılaşması",
+          "Suyun buzlukta buz olması",
+          "Çaydanlıktan buhar çıkması",
+          "Soğuk camın buğulanması"
+        ],
+        "answerIndex": 0,
+        "explanation": "Katı tereyağı ısı alarak sıvı hâle geçer."
+      },
+      "svgHtml": "<svg viewBox=\"0 0 640 200\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:12px;background:#fdf4ff;\">\n  <text x=\"320\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#701a75\">Isı Etkisiyle Maddenin Hâl Değişimleri</text>\n  <g font-family=\"sans-serif\" text-anchor=\"middle\" font-weight=\"bold\">\n    <rect x=\"36\" y=\"74\" width=\"120\" height=\"58\" rx=\"12\" fill=\"#0284c7\"/><text x=\"96\" y=\"108\" font-size=\"16\" fill=\"#fff\">KATI (Buz)</text>\n    <rect x=\"260\" y=\"74\" width=\"120\" height=\"58\" rx=\"12\" fill=\"#0d9488\"/><text x=\"320\" y=\"108\" font-size=\"16\" fill=\"#fff\">SIVI (Su)</text>\n    <rect x=\"484\" y=\"74\" width=\"120\" height=\"58\" rx=\"12\" fill=\"#7c3aed\"/><text x=\"544\" y=\"108\" font-size=\"16\" fill=\"#fff\">GAZ (Buhar)</text>\n  </g>\n  <path d=\"M160 88 Q208 46 256 88\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\"/>\n  <text x=\"208\" y=\"58\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#dc2626\">ERİME (Isı Alır 🔥)</text>\n  <path d=\"M384 88 Q432 46 480 88\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\"/>\n  <text x=\"432\" y=\"58\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#dc2626\">BUHARLAŞMA (Isı Alır 🔥)</text>\n\n  <path d=\"M256 122 Q208 164 160 122\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/>\n  <text x=\"208\" y=\"170\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#2563eb\">DONMA (Isı Verir ❄️)</text>\n  <path d=\"M480 122 Q432 164 384 122\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/>\n  <text x=\"432\" y=\"170\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#2563eb\">YOĞUŞMA (Isı Verir ❄️)</text>\n</svg>"
+    },
+    {
+      "title": "Donma Örnekleri",
+      "funIntro": "Sıvıdan katıya geçişi tanı!",
+      "hint": "Isı vererek katılaşma!",
+      "solutionSteps": "<ol><li>Kışın yollardaki su birikintilerinin buz tutması donmadır.</li></ol>",
+      "explanation": "Donma sırasında madde çevresine ısı verir.",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "Sıvı bir maddenin çevresine ısı vererek katı hâle geçmesine ___ denir.",
+        "wordBank": [
+          "donma",
+          "erime",
+          "buharlaşma",
+          "süzme"
+        ],
+        "answer": "donma",
+        "explanation": "Sıvıdan katıya geçiş donmadır."
+      }
+    },
+    {
+      "title": "Buharlaşma Her Sıcaklıkta Olur mu?",
+      "funIntro": "Islak çamaşırlar 100 °C olmadan da kurur!",
+      "hint": "Buharlaşma sıvının yüzeyinde gerçekleşir.",
+      "solutionSteps": "<ol><li>Buharlaşma her sıcaklıkta gerçekleşir; sıcaklık arttıkça hızlanır.</li></ol>",
+      "explanation": "Güneşli ve rüzgârlı havada çamaşırlar daha çabuk kurur.",
+      "activity": {
+        "type": "tf",
+        "prompt": "Sıvıların buharlaşması için mutlaka 100 °C'ye kadar kaynamaları gerekir.",
+        "answer": false,
+        "explanation": "Yanlış! Buharlaşma her sıcaklıkta olur; kaynama ise belirli bir sıcaklıkta çok hızlı gerçekleşir."
+      }
+    },
+    {
+      "title": "Yoğuşma Dedektifi",
+      "funIntro": "Buhardan sıvıya dönüşen olayları yakala!",
+      "hint": "Gaz ısı verirse ne olur?",
+      "solutionSteps": "<ol><li>Tencere kapağının altında su damlaları birikmesi yoğuşmadır.</li></ol>",
+      "explanation": "Yağmur oluşumu da bulutlardaki su buharının yoğuşmasıyla gerçekleşir.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Kaynayan çorba tenceresinin kapağını kaldırdığımızda kapağın iç yüzeyinde su damlacıkları görmemiz hangi olaydır?",
+        "options": [
+          "Erime",
+          "Yoğuşma",
+          "Eleme",
+          "Donma"
+        ],
+        "answerIndex": 1,
+        "explanation": "Sıcak su buharı daha serin kapağa çarpıp ısı vererek yoğuşur."
+      }
+    },
+    {
+      "title": "4 Hâl Değişimini Eşleştir",
+      "funIntro": "Hâl değişimi ustası ol!",
+      "hint": "Başlangıç ve bitiş hâllerini eşleştir.",
+      "solutionSteps": "<ol><li>Katı→Sıvı: Erime, Sıvı→Katı: Donma, Sıvı→Gaz: Buharlaşma, Gaz→Sıvı: Yoğuşma.</li></ol>",
+      "explanation": "Hâl değişimleri ısıyla gerçekleşen fiziksel olaylardır.",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Hâl değişimlerini doğru geçiş yönüyle eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "Erime",
+            "right": "Katı → Sıvı (ısı alır)"
+          },
+          {
+            "id": "2",
+            "left": "Donma",
+            "right": "Sıvı → Katı (ısı verir)"
+          },
+          {
+            "id": "3",
+            "left": "Buharlaşma",
+            "right": "Sıvı → Gaz (ısı alır)"
+          },
+          {
+            "id": "4",
+            "left": "Yoğuşma",
+            "right": "Gaz → Sıvı (ısı verir)"
+          }
+        ],
+        "explanation": "Isı alma ve ısı verme yönlerini bilmek tüm soruları çözer."
+      }
+    },
+    {
+      "title": "Isınma Deneyi Değişkeni",
+      "funIntro": "Az su mu çabuk ısınır, çok su mu?",
+      "hint": "Özdeş ocaklarda 1 bardak ve 4 bardak suyu karşılaştır.",
+      "solutionSteps": "<ol><li>Aynı ısıyla 1 bardak su çok daha hızlı ısınır.</li></ol>",
+      "explanation": "Madde miktarı azaldıkça aynı ısıyla sıcaklık artışı büyür.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "İlk sıcaklıkları 20 °C olan 150 mL ve 450 mL su özdeş ısıtıcılarda 4 dakika ısıtılıyor. Hangisi daha yüksek sıcaklığa ulaşır?",
+        "options": [
+          "İkisi de donar",
+          "450 mL su",
+          "150 mL su",
+          "İkisi de 20 °C kalır"
+        ],
+        "answerIndex": 2,
+        "explanation": "Kütlesi küçük olan 150 mL su aynı ısıyla daha fazla ısınır."
+      }
+    },
+    {
+      "title": "Verilen Isı Miktarı Deneyi",
+      "funIntro": "Bu kez su miktarı eşit, ısıtıcı sayısı farklı!",
+      "hint": "2 mum mu daha çok ısı verir, 1 mum mu?",
+      "solutionSteps": "<ol><li>Eşit kütleli sulardan 2 ısıtıcıyla ısıtılan daha hızlı ısınır.</li></ol>",
+      "explanation": "Verilen ısı arttıkça sıcaklık artışı da artar.",
+      "activity": {
+        "type": "tf",
+        "prompt": "Eşit miktardaki iki sudan biri 1 özdeş ısıtıcıyla, diğeri 2 özdeş ısıtıcıyla aynı süre ısıtılırsa 2 ısıtıcılı kap daha çok ısınır.",
+        "answer": true,
+        "explanation": "Doğru! Daha fazla ısı alan suyun sıcaklığı daha fazla yükselir."
+      }
+    },
+    {
+      "title": "Saf Madde Avı",
+      "funIntro": "İçinde başka madde olmayanı bul!",
+      "hint": "Tek cins maddeden oluşanlar saf maddedir.",
+      "solutionSteps": "<ol><li>Saf su, altın, gümüş, bakır, demir, yemek tuzu saf maddedir.</li></ol>",
+      "explanation": "Saf maddeler her yerinde aynı özelliği gösterir.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Aşağıdakilerden hangisi bir saf maddedir?",
+        "options": [
+          "Meyve salatası",
+          "Sütlü kahve",
+          "Toprak",
+          "Saf su"
+        ],
+        "answerIndex": 3,
+        "explanation": "Saf su yalnızca su içerir; diğerleri birden fazla maddenin karışımıdır."
+      }
+    },
+    {
+      "title": "Karışımların Özelliği",
+      "funIntro": "Salatadaki domates tadını kaybeder mi?",
+      "hint": "Karışımlarda maddeler kendi özelliklerini korur!",
+      "solutionSteps": "<ol><li>Karışımı oluşturan maddeler kimliklerini kaybetmez ve fiziksel yollarla ayrılabilir.</li></ol>",
+      "explanation": "Bu sayede karışımları ayırabiliyoruz.",
+      "activity": {
+        "type": "tf",
+        "prompt": "Karışımı oluşturan maddeler kendi özelliklerini tamamen kaybeder ve bir daha asla ayrılamaz.",
+        "answer": false,
+        "explanation": "Yanlış! Karışımdaki maddeler özelliklerini korur ve uygun yöntemlerle ayrılabilir."
+      }
+    },
+    {
+      "title": "Eleme Yöntemi",
+      "funIntro": "Büyüklüğü farklı katılar nasıl ayrılır?",
+      "hint": "Un ile kepeği veya kum ile çakılı düşün!",
+      "solutionSteps": "<ol><li>Elekten küçük taneler geçer, büyük taneler üstte kalır.</li></ol>",
+      "explanation": "Eleme farklı tane büyüklüğündeki katı-katı karışımlar içindir.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Aşağıdaki karışımlardan hangisini ayırmak için eleme yöntemi en uygundur?",
+        "options": [
+          "Un ve nohut",
+          "Tuz ve su",
+          "Demir tozu ve un",
+          "Zeytinyağı ve su"
+        ],
+        "answerIndex": 0,
+        "explanation": "Un elekten geçer, büyük taneli nohut elekte kalır."
+      }
+    },
+    {
+      "title": "Süzme Yöntemi",
+      "funIntro": "Suda erimeyen katı ile sıvıyı ayıralım!",
+      "hint": "Çay süzgecini veya makarna kevgirini hatırla!",
+      "solutionSteps": "<ol><li>Sıvı süzgeçten geçer, katı parçalar süzgeçte kalır.</li></ol>",
+      "explanation": "Süzme, katı-sıvı heterojen karışımları ayırır.",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "Çamurlu sudaki kum tanelerini sudan ayırmak için süzgeç kâğıdı kullanılarak ___ yöntemi uygulanır.",
+        "wordBank": [
+          "süzme",
+          "eleme",
+          "donma",
+          "erime"
+        ],
+        "answer": "süzme",
+        "explanation": "Süzgeç kâğıdı kum tanelerini tutar, su geçer."
+      }
+    },
+    {
+      "title": "Mıknatısla Ayırma",
+      "funIntro": "Talaşın içine düşen demir vidaları nasıl kurtarırız?",
+      "hint": "Biri mıknatısla çekiliyor, diğeri çekilmiyor!",
+      "solutionSteps": "<ol><li>Mıknatıs demir vidaları çeker, tahta talaşı geride kalır.</li></ol>",
+      "explanation": "Mıknatısla ayırma hızlı ve pratiktir.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Aşağıdaki karışımlardan hangisi mıknatıs kullanılarak ayrılabilir?",
+        "options": [
+          "Su ve kum",
+          "Nikel tozu ve kum",
+          "Pirinç ve mercimek",
+          "Tuz ve şeker"
+        ],
+        "answerIndex": 1,
+        "explanation": "Mıknatıs nikel tozunu çeker, kumu çekmez."
+      }
+    },
+    {
+      "title": "İki Aşamalı Ayırma Bulmacası!",
+      "funIntro": "Kum + Demir Tozu + Su karışımını nasıl ayırırsın?",
+      "hint": "Önce süz, sonra mıknatıs kullan!",
+      "solutionSteps": "<ol><li>1. Adım: Süzme ile suyu ayır (kum + demir tozu kalır).</li><li>2. Adım: Mıknatısla demir tozunu kumdan ayır.</li></ol>",
+      "explanation": "Karmaşık karışımlar birden fazla yöntemle ayrılır.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Su, kum ve demir tozundan oluşan bir karışımı tamamen ayırmak için sırasıyla hangi iki yöntem kullanılabilir?",
+        "options": [
+          "Sadece eleme",
+          "Sadece dondurma",
+          "Süzme ve mıknatısla ayırma",
+          "Sadece eritme"
+        ],
+        "answerIndex": 2,
+        "explanation": "Önce süzme ile su ayrılır, ardından kuruyan karışımdan mıknatısla demir tozu alınır."
+      }
+    },
+    {
+      "title": "Şekerli Su Süzülür mü?",
+      "funIntro": "Çayda çözünen şekeri süzgeçle ayırabilir misin?",
+      "hint": "Çözünen şeker sıvıyla birlikte süzgeçten geçer!",
+      "solutionSteps": "<ol><li>Süzme yalnızca suda çözünmeyen katılar için işe yarar.</li></ol>",
+      "explanation": "Şekerli su süzgeçten ayrılmaz (buharlaştırma gerekir).",
+      "activity": {
+        "type": "tf",
+        "prompt": "Suda tamamen çözünen tuzu, basit bir çay süzgeciyle süzerek sudan ayırabiliriz.",
+        "answer": false,
+        "explanation": "Yanlış! Çözünen tuz suyla birlikte süzgeçten geçer."
+      }
+    },
+    {
+      "title": "Yanlış İfadeyi Bul! (Ünite 4)",
+      "funIntro": "4 ifadeden hangisi hatalı?",
+      "hint": "Kütle, hacim ve hâl değişimi bilgilerini kontrol et.",
+      "solutionSteps": "<ol><li>Sıvıların hacmi teraziyle değil, dereceli silindirle ölçülür.</li></ol>",
+      "explanation": "Kütle teraziyle, hacim dereceli silindirle ölçülür.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Madde konusuyla ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+        "options": [
+          "1 kilogram 1000 grama eşittir.",
+          "Buz ısı alarak erir ve suya dönüşür.",
+          "Ayran bir karışımdır.",
+          "Sıvıların hacmi eşit kollu terazi ile ölçülür."
+        ],
+        "answerIndex": 3,
+        "explanation": "Terazi kütleyi ölçer; sıvı hacmi dereceli silindirle ölçülür."
+      }
+    },
+    {
+      "title": "4. Ünite Büyük Tekrar!",
+      "funIntro": "Madde ve değişim uzmanı oldun!",
+      "hint": "Ölçüm ve ayırma kavramlarını son kez eşleştir.",
+      "solutionSteps": "<ol><li>Dara, hacim, yoğuşma ve süzme kavramlarını pekiştir.</li></ol>",
+      "explanation": "4. Ünitenin tüm kazanımlarını başarıyla tamamladın!",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Ünite kavramlarını tanımlarıyla eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "Dara",
+            "right": "Boş kabın kütlesi"
+          },
+          {
+            "id": "2",
+            "left": "Hacim",
+            "right": "Maddenin uzayda kapladığı yer"
+          },
+          {
+            "id": "3",
+            "left": "Yoğuşma",
+            "right": "Gazın ısı vererek sıvıya dönüşmesi"
+          },
+          {
+            "id": "4",
+            "left": "Saf madde",
+            "right": "İçinde başka madde bulunmayan tek tür madde"
+          }
+        ],
+        "explanation": "Tüm temel kavramlar yerli yerinde!"
+      }
+    },
+    {
+      "id": "auto_stem_G4-FEN-U4_lab_mission",
+      "badge": "🧪 Uygulamalı Sanal Laboratuvar Görevi",
+      "title": "Sanal Kimya Görevi: Suyu Buharlaştır ve Taşın Hacmini Ölç!",
+      "funIntro": "Laboratuvar önlüğünü giy! Bu kez deney düzeneğinde hedefi kendin tuttur ve kavram şifresini tanımdan çöz!",
+      "liveSim": {
+        "scene": "matter_lab",
+        "title": "Sanal Kimya Görevi: Suyu Buharlaştır ve Taşın Hacmini Ölç!",
+        "mission": {
+          "target": "boil_and_measure",
+          "prompt": "Sıcaklığı 100°C ve üzerine çıkarıp suyu gaz hâline getir, ardından taşı silindire bırak!"
+        }
+      },
+      "externalLabs": [
+        {
+          "provider": "PhET Interactive Simulations",
+          "title": "Maddenin Hâlleri: Temel (Türkçe)",
+          "url": "https://phet.colorado.edu/tr/simulations/states-of-matter-basics",
+          "embedUrl": "https://phet.colorado.edu/sims/html/states-of-matter-basics/latest/states-of-matter-basics_all.html?locale=tr",
+          "embeddable": true,
+          "prompt": "Suyu ısıtıp soğutarak katı, sıvı ve gaz taneciklerinin hareketini gözlemle!"
+        },
+        {
+          "provider": "JavaLab",
+          "title": "JavaLab Madde ve Kimya Laboratuvarı",
+          "url": "https://javalab.org/en/category/chemistry_en/",
+          "embeddable": false,
+          "prompt": "Hâl değişimi ve karışım simülasyonlarını yeni sekmede incele!"
+        }
+      ],
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "definition",
+        "title": "Tanımdan Şifre Çöz (Kavram Yapbozu)",
+        "prompt": "Bu bölümde kelime ipucu yok! Bilimsel tanımları oku, harfleri dizerek ünitenin gizli şifresini çöz:",
+        "items": [
+          {
+            "word": "KÜTLE",
+            "icon": "⚖️",
+            "clue": "Eşit kollu terazi ile ölçülen, birimi gram veya kilogram olan madde miktarı.",
+            "keyIndex": 0
+          },
+          {
+            "word": "HACİM",
+            "icon": "🧪",
+            "clue": "Maddenin uzayda kapladığı yer; sıvılarda dereceli silindirle ölçülür.",
+            "keyIndex": 0
+          },
+          {
+            "word": "ERİME",
+            "icon": "🧊",
+            "clue": "Katı bir maddenin ısı alarak sıvı hâle geçmesi olayı.",
+            "keyIndex": 0
+          },
+          {
+            "word": "KARIŞIM",
+            "icon": "🥗",
+            "clue": "İki veya daha fazla saf maddenin özelliklerini kaybetmeden bir araya gelmesi.",
+            "keyIndex": 0
+          }
+        ],
+        "hint": "Her tanımın kaç harfli olduğuna bak ve emin olamadığında '💡 1 Harf' butonundan destek al!",
+        "solutionSteps": "<ol><li><strong>KÜTLE</strong>: Eşit kollu terazi ile ölçülen, birimi gram veya kilogram olan madde miktarı.</li><li><strong>HACİM</strong>: Maddenin uzayda kapladığı yer; sıvılarda dereceli silindirle ölçülür.</li><li><strong>ERİME</strong>: Katı bir maddenin ısı alarak sıvı hâle geçmesi olayı.</li><li><strong>KARIŞIM</strong>: İki veya daha fazla saf maddenin özelliklerini kaybetmeden bir araya gelmesi.</li></ol>",
+        "explanation": "Muhteşem! Tanımlardan tüm bilimsel kavramları bularak gizli şifreyi kırdın!"
+      }
+    },
+    {
+      "id": "auto_stem_G4-FEN-U4_cw_def",
+      "badge": "🧠 2. Aşama: Kavram Avcısı Bulmacası",
+      "title": "Tanımdan Kavramı Bul: Çapraz Bulmaca",
+      "funIntro": "1. Bölümde keşfettiğin terimleri şimdi kelimeler gizliyken sadece bilimsel tanımlarından bulabilir misin?",
+      "activity": {
+        "type": "crossword",
+        "mode": "definition",
+        "title": "Kavram Avcısı Çapraz Bulmacası (Tanım Modu)",
+        "prompt": "Soldaki/aşağıdaki bilimsel tanımları oku ve doğru kavramı çapraz bulmacaya yaz (Kelime kutusu kapalıdır!):",
+        "entries": [
+          {
+            "num": 1,
+            "word": "KÜTLE",
+            "icon": "⚖️",
+            "clue": "Eşit kollu terazi ile ölçülen, birimi gram veya kilogram olan madde miktarı."
+          },
+          {
+            "num": 2,
+            "word": "HACİM",
+            "icon": "🧪",
+            "clue": "Maddenin uzayda kapladığı yer; sıvılarda dereceli silindirle ölçülür."
+          },
+          {
+            "num": 3,
+            "word": "ERİME",
+            "icon": "🧊",
+            "clue": "Katı bir maddenin ısı alarak sıvı hâle geçmesi olayı."
+          },
+          {
+            "num": 4,
+            "word": "KARIŞIM",
+            "icon": "🥗",
+            "clue": "İki veya daha fazla saf maddenin özelliklerini kaybetmeden bir araya gelmesi."
+          }
+        ],
+        "hint": "Kesişen harfler sana en büyük ipucunu verir! Zorlandığın kelimede '💡 1 Harf İpucu Aç' butonunu kullanabilirsin.",
+        "solutionSteps": "<ul><li><strong>1. KÜTLE</strong> — Eşit kollu terazi ile ölçülen, birimi gram veya kilogram olan madde miktarı.</li><li><strong>2. HACİM</strong> — Maddenin uzayda kapladığı yer; sıvılarda dereceli silindirle ölçülür.</li><li><strong>3. ERİME</strong> — Katı bir maddenin ısı alarak sıvı hâle geçmesi olayı.</li><li><strong>4. KARIŞIM</strong> — İki veya daha fazla saf maddenin özelliklerini kaybetmeden bir araya gelmesi.</li></ul>",
+        "explanation": "Bravo! Artık bu ünitenin tüm bilimsel terimlerini tanımlarından anında tanıyorsun!"
+      }
+    }
+  ]
+}

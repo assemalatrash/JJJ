@@ -1,0 +1,538 @@
+{
+  "meta": {
+    "id": "G4-ING-U10-LESSON",
+    "title": "Unit 10: Food and Drinks — Hazırlık ve Etkileşimli Ders",
+    "subtitle": "Yiyecekler, İçecekler, Açlık/Susuzluk ve Kibar İkram Kalıpları",
+    "grade": 4,
+    "subject": "İngilizce",
+    "subjectId": "ING",
+    "unit": 10,
+    "lang": "en",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır."
+  },
+  "cheatSheetHtml": "<h3>📌 Unit 10: Food and Drinks — Özet Bilgi Kartı</h3><ul><li><strong>İhtiyaç Bildirme:</strong> <b>I am hungry!</b> (Karnım aç!) • <b>I am thirsty!</b> (Susadım!) • <b>I am full!</b> (Tokum!)</li><li><strong>Kibar İkram Etme:</strong> <b>Would you like some soup?</b> (Biraz çorba ister misin?) • <b>Do you want some milk?</b> (Biraz süt ister misin?) • <b>What about an apple?</b> (Bir elmaya ne dersin?)</li><li><strong>Kabul / Red:</strong> <b>Yes, please!</b> (Evet, lütfen!) • <b>No, thanks. Maybe later.</b> (Hayır, teşekkürler. Belki sonra.)</li><li><strong>Yiyecekler:</strong> soup, salad, bread, cheese, olives, honey, butter, egg, fish, pasta, cupcake.</li><li><strong>İçecekler:</strong> water, milk, orange juice, lemonade, tea, coffee.</li></ul>",
+  "slides": [
+    {
+      "id": "u10-l-01",
+      "stage": "A",
+      "badge": "Aşama A • Hazırlık 1/5",
+      "title": "Sunny Family Picnic! (Aile Pikniği)",
+      "curiosityHook": "🧺 Parkta harika bir piknik masası kuruldu! Karnın acıktığında veya susadığında İngilizce nasıl söylersin?",
+      "image": "assets/img/g4_ing_u10_cover.webp",
+      "imageCaption": "Sağlıklı yiyecek ve içeceklerle dolu güneşli aile pikniği.",
+      "tts": {
+        "text": "I am hungry! Would you like some soup and bread? Yes, please!",
+        "lang": "en-US",
+        "label": "Dinle"
+      },
+      "bodyHtml": "<p>Son ünitemizde yiyecekleri, içecekleri ve kibar ikram kalıplarını öğreneceğiz!</p>",
+      "activity": {
+        "type": "predict",
+        "title": "İlk Tahmin!",
+        "prompt": "'I am hungry!' cümlesi ne anlama gelir?",
+        "options": [
+          "Karnım aç!",
+          "Susadım!",
+          "Hava soğuk!",
+          "Uzun boyluyum!"
+        ],
+        "answerIndex": 0,
+        "hint": "<b>hungry</b> = aç!",
+        "explanation": "Harika! <b>I am hungry!</b> = Karnım aç!"
+      }
+    },
+    {
+      "id": "u10-l-02",
+      "stage": "A",
+      "badge": "Aşama A • Hazırlık 2/5",
+      "title": "Turkish Breakfast Warm-Up (Geleneksel Kahvaltımız)",
+      "curiosityHook": "🍯 Pazar sabahı mis gibi bir Türk kahvaltısı! Masadaki yiyeceklerden hangilerinin İngilizcesini biliyorsun?",
+      "image": "assets/img/g4_ing_u10_breakfast.webp",
+      "imageCaption": "Bal, peynir, zeytin, domates, salatalık, yumurta ve sütlü kahvaltı.",
+      "activity": {
+        "type": "matchPairs",
+        "title": "Kahvaltılıkları Eşleştir",
+        "prompt": "İngilizce yiyeceği Türkçesiyle eşleştir:",
+        "pairs": [
+          {
+            "id": "b1",
+            "left": "cheese",
+            "right": "peynir",
+            "tts": "cheese"
+          },
+          {
+            "id": "b2",
+            "left": "honey",
+            "right": "bal",
+            "tts": "honey"
+          },
+          {
+            "id": "b3",
+            "left": "milk",
+            "right": "süt",
+            "tts": "milk"
+          },
+          {
+            "id": "b4",
+            "left": "egg",
+            "right": "yumurta",
+            "tts": "egg"
+          }
+        ],
+        "explanation": "Süper! Kahvaltı masası harika görünüyor!"
+      }
+    },
+    {
+      "id": "u10-l-03",
+      "stage": "A",
+      "badge": "Aşama A • Hazırlık 3/5",
+      "title": "Hungry or Thirsty? (Aç mı, Susamış mı?)",
+      "curiosityHook": "💧 Çok koştun ve su içmek istiyorsun! 'I am hungry' mi dersin, 'I am thirsty' mi?",
+      "activity": {
+        "type": "tf",
+        "title": "Doğru mu, Yanlış mı?",
+        "prompt": "Susadığımızda 'I am thirsty!' (Susadım!) deriz.",
+        "answer": true,
+        "hint": "<b>thirsty</b> = susamış.",
+        "explanation": "Doğru! <b>hungry</b> = aç, <b>thirsty</b> = susamış!"
+      }
+    },
+    {
+      "id": "u10-l-04",
+      "stage": "A",
+      "badge": "Aşama A • Hazırlık 4/5",
+      "title": "Listen to the Polite Offer!",
+      "curiosityHook": "🍋 Güneşli kafede arkadaşın sana bir ikramda bulunuyor! Ne ikram ettiğini dinle.",
+      "image": "assets/img/g4_ing_u10_cafe_sharing.webp",
+      "imageCaption": "Arkadaşına meyve ve limonata ikram eden çocuk.",
+      "activity": {
+        "type": "listeningMcq",
+        "title": "Dinle ve Seç",
+        "tts": {
+          "text": "Would you like some fresh lemonade? Yes, please! I am thirsty!",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "prompt": "Arkadaşımız hangi içeceği ikram ediyor?",
+        "options": [
+          "Lemonade (Limonata)",
+          "Hot soup (Sıcak çorba)",
+          "Coffee (Kahve)",
+          "Tea (Çay)"
+        ],
+        "answerIndex": 0,
+        "speakOptions": true,
+        "showTranscriptOnSuccess": true,
+        "hint": "<b>lemonade</b> = limonata!",
+        "explanation": "Harika! Misafirperverlik kültürümüzün en güzel parçası!"
+      }
+    },
+    {
+      "id": "u10-l-05",
+      "stage": "A",
+      "badge": "Aşama A • Hazırlık 5/5",
+      "title": "Food or Drink? (Yiyecek mi, İçecek mi?)",
+      "curiosityHook": "🍊 'Orange juice' bir yiyecek midir yoksa içecek mi?",
+      "activity": {
+        "type": "mcq",
+        "title": "İçecek Tahmini",
+        "prompt": "Aşağıdakilerden hangisi bir İÇECEKTİR (drink)?",
+        "options": [
+          "Orange juice",
+          "Cheese",
+          "Bread",
+          "Olives"
+        ],
+        "answerIndex": 0,
+        "speakOptions": true,
+        "hint": "<b>juice</b> = meyve suyu!",
+        "explanation": "Tebrikler! Hazırlık bitti, şimdi lezzetli ana derse geçiyoruz!"
+      }
+    },
+    {
+      "id": "u10-l-06",
+      "stage": "B",
+      "badge": "Aşama B • Ders 1/10",
+      "title": "Healthy Foods (Sağlıklı Yiyecekler)",
+      "image": "assets/img/g4_ing_u10_cover.webp",
+      "tts": {
+        "text": "soup, salad, bread, fish, cheese, olives, honey, butter, pasta",
+        "lang": "en-US",
+        "label": "Dinle"
+      },
+      "bodyHtml": "<p>Sağlıklı beslenmek için sofralarımızdaki yiyecekleri sesleriyle öğrenelim:</p>",
+      "ideaCards": [
+        {
+          "title": "soup & bread",
+          "text": "çorba ve ekmek",
+          "tts": "soup, bread"
+        },
+        {
+          "title": "salad & fish",
+          "text": "salata ve balık",
+          "tts": "salad, fish"
+        },
+        {
+          "title": "olives & butter",
+          "text": "zeytin ve tereyağı",
+          "tts": "olives, butter"
+        },
+        {
+          "title": "honey & cheese",
+          "text": "bal ve peynir",
+          "tts": "honey, cheese"
+        }
+      ],
+      "activity": {
+        "type": "matchPairs",
+        "title": "Yiyecekleri Eşleştir",
+        "prompt": "Yiyeceği Türkçesiyle eşleştir:",
+        "pairs": [
+          {
+            "id": "f1",
+            "left": "soup",
+            "right": "çorba",
+            "tts": "soup"
+          },
+          {
+            "id": "f2",
+            "left": "olives",
+            "right": "zeytin",
+            "tts": "olives"
+          },
+          {
+            "id": "f3",
+            "left": "butter",
+            "right": "tereyağı",
+            "tts": "butter"
+          },
+          {
+            "id": "f4",
+            "left": "bread",
+            "right": "ekmek",
+            "tts": "bread"
+          }
+        ],
+        "explanation": "Harika! Tüm yiyecekler tamamdır!"
+      }
+    },
+    {
+      "id": "u10-l-07",
+      "stage": "B",
+      "badge": "Aşama B • Ders 2/10",
+      "title": "Refreshing Drinks (İçecekler)",
+      "tts": {
+        "text": "water, milk, orange juice, lemonade, tea",
+        "lang": "en-US",
+        "label": "Dinle"
+      },
+      "bodyHtml": "<p>Susadığımızda içtiğimiz sağlıklı içecekler:</p>",
+      "ideaCards": [
+        {
+          "title": "water",
+          "text": "su",
+          "tts": "water"
+        },
+        {
+          "title": "milk",
+          "text": "süt",
+          "tts": "milk"
+        },
+        {
+          "title": "orange juice",
+          "text": "portakal suyu",
+          "tts": "orange juice"
+        },
+        {
+          "title": "lemonade & tea",
+          "text": "limonata ve çay",
+          "tts": "lemonade, tea"
+        }
+      ],
+      "activity": {
+        "type": "fillBlank",
+        "title": "İçeceği Seç",
+        "prompt": "I am thirsty! I want a cold glass of ___.",
+        "wordBank": [
+          "water",
+          "bread",
+          "cheese",
+          "salad"
+        ],
+        "answer": "water",
+        "tts": {
+          "text": "I want a cold glass of water.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "Bir bardak soğuk su = <b>a cold glass of water</b>.",
+        "explanation": "Süper! <b>water</b> = su."
+      }
+    },
+    {
+      "id": "u10-l-08",
+      "stage": "B",
+      "badge": "Aşama B • Ders 3/10",
+      "title": "Making Polite Offers (Kibar İkram Kalıpları)",
+      "image": "assets/img/g4_ing_u10_cafe_sharing.webp",
+      "formulaBoxHtml": "<b>İkram:</b> <code>Would you like some ...?</code> / <code>Do you want some ...?</code><br/><b>Kabul:</b> <code>Yes, please!</code> • <b>Red:</b> <code>No, thanks. Maybe later.</code>",
+      "tts": {
+        "text": "Would you like some orange juice? Yes, please! What about some cake? No, thanks. I am full.",
+        "lang": "en-US",
+        "label": "Dinle"
+      },
+      "bodyHtml": "<p>Birine yiyecek veya içecek ikram ederken en kibar soru <b>Would you like some ...?</b> kalıbıdır!</p>",
+      "activity": {
+        "type": "wordOrder",
+        "title": "İkram Cümlesini Kur",
+        "prompt": "'Biraz çorba ister misin?' sorusunu oluştur:",
+        "words": [
+          "Would",
+          "you",
+          "like",
+          "some",
+          "soup?"
+        ],
+        "tts": {
+          "text": "Would you like some soup?",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "explanation": "Mükemmel! <b>Would you like some soup?</b>",
+        "answer": "Would you like some soup?"
+      }
+    },
+    {
+      "id": "u10-l-09",
+      "stage": "B",
+      "badge": "Aşama B • Ders 4/10",
+      "title": "Accepting & Refusing Politely (Kibar Kabul ve Red)",
+      "tts": {
+        "text": "Yes, please! No, thanks. Maybe later. I am full!",
+        "lang": "en-US",
+        "label": "Dinle"
+      },
+      "bodyHtml": "<p>Tok olduğumuzda veya istemediğimizde <b>No, thanks. I am full.</b> (Hayır, teşekkürler. Tokum.) demek çok kibardır.</p>",
+      "ideaCards": [
+        {
+          "title": "Yes, please!",
+          "text": "Evet, lütfen!",
+          "tts": "Yes, please!"
+        },
+        {
+          "title": "No, thanks.",
+          "text": "Hayır, teşekkürler.",
+          "tts": "No, thanks."
+        },
+        {
+          "title": "Maybe later.",
+          "text": "Belki sonra.",
+          "tts": "Maybe later."
+        },
+        {
+          "title": "I am full!",
+          "text": "Tokum / Doydum!",
+          "tts": "I am full!"
+        }
+      ],
+      "activity": {
+        "type": "mcq",
+        "title": "Diyalogu Tamamla",
+        "prompt": "Mom: Would you like a sandwich?\nEfe: ______ I just ate lunch!",
+        "options": [
+          "No, thanks. I am full.",
+          "Yes, I am very hungry!",
+          "I am from Türkiye.",
+          "It is half past eight."
+        ],
+        "answerIndex": 0,
+        "speakOptions": true,
+        "hint": "Öğle yemeğini yeni yediği için tok (<b>full</b>)!",
+        "explanation": "Harika! <b>No, thanks. I am full.</b>"
+      }
+    },
+    {
+      "id": "u10-l-10",
+      "stage": "B",
+      "badge": "Aşama B • Ders 5/10",
+      "title": "Reading the Café Menu (Menü Okuma)",
+      "svgHtml": "<svg viewBox=\"0 0 600 215\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:600px;border-radius:14px;background:#fffbeb;border:2px solid #fbbf24;\">\n  <text x=\"300\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#92400e\">Healthy Kids Café Menu (Sağlıklı Menü)</text>\n  <g font-family=\"sans-serif\" font-size=\"13\">\n    <rect x=\"25\" y=\"45\" width=\"260\" height=\"150\" rx=\"12\" fill=\"#fff\" stroke=\"#f59e0b\" stroke-width=\"2\"/>\n    <text x=\"155\" y=\"70\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#b45309\">🍽️ FOOD (Yiyecekler)</text>\n    <text x=\"45\" y=\"98\" fill=\"#1e293b\">🥣 Soup — 20 TL</text>\n    <text x=\"45\" y=\"122\" fill=\"#1e293b\">🥗 Fresh Salad — 15 TL</text>\n    <text x=\"45\" y=\"146\" fill=\"#1e293b\">🧀 Cheese &amp; Olives — 25 TL</text>\n    <text x=\"45\" y=\"170\" fill=\"#1e293b\">🐟 Grilled Fish — 40 TL</text>\n\n    <rect x=\"315\" y=\"45\" width=\"260\" height=\"150\" rx=\"12\" fill=\"#fff\" stroke=\"#f59e0b\" stroke-width=\"2\"/>\n    <text x=\"445\" y=\"70\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#b45309\">🥤 DRINKS (İçecekler)</text>\n    <text x=\"335\" y=\"98\" fill=\"#1e293b\">💧 Water — 5 TL</text>\n    <text x=\"335\" y=\"122\" fill=\"#1e293b\">🥛 Milk — 10 TL</text>\n    <text x=\"335\" y=\"146\" fill=\"#1e293b\">🍊 Orange Juice — 15 TL</text>\n    <text x=\"335\" y=\"170\" fill=\"#1e293b\">🍋 Lemonade — 12 TL</text>\n  </g>\n</svg>",
+      "bodyHtml": "<p>Sağlıklı Çocuk Kafemizin menüsünü incele ve fiyatları kontrol et!</p>",
+      "activity": {
+        "type": "numeric",
+        "title": "Menü Hesabı",
+        "prompt": "Menüye göre 1 çorba (20 TL) ve 1 süt (10 TL) toplam kaç TL eder? Rakamla yaz:",
+        "answer": 30,
+        "tolerance": 0,
+        "hint": "20 + 10 = ?",
+        "explanation": "Doğru! 20 + 10 = <b>30 (thirty) TL</b>!"
+      }
+    },
+    {
+      "id": "u10-l-11",
+      "stage": "B",
+      "badge": "Aşama B • Ders 6/10",
+      "title": "What About...? (Öneri Sunma)",
+      "tts": {
+        "text": "No, thanks. I don't like tea. What about some milk? Yes, please!",
+        "lang": "en-US",
+        "label": "Dinle"
+      },
+      "bodyHtml": "<p>Arkadaşımız ilk ikramımızı istemezse <b>What about ...?</b> (...ya ne dersin?) diye başka bir seçenek sunabiliriz!</p>",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Alternatif Sun",
+        "prompt": "A: I don't want coffee.\nB: What ___ some fresh orange juice?",
+        "wordBank": [
+          "about",
+          "time",
+          "from",
+          "under"
+        ],
+        "answer": "about",
+        "tts": {
+          "text": "What about some fresh orange juice?",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "'...ya ne dersin?' = <b>What about ...?</b>",
+        "explanation": "Süper! <b>What about some fresh orange juice?</b>"
+      }
+    },
+    {
+      "id": "u10-l-12",
+      "stage": "B",
+      "badge": "Aşama B • Ders 7/10",
+      "title": "Turkish Hospitality (Misafirperverlik Değerimiz)",
+      "image": "assets/img/g4_ing_u10_breakfast.webp",
+      "bodyHtml": "<p>Kültürümüzde misafirlerimize ikramda bulunmak ve yemeğimizi paylaşmak çok değerlidir. <b>Enjoy your meal!</b> (Afiyet olsun!)</p>",
+      "activity": {
+        "type": "mcq",
+        "title": "Afiyet Olsun!",
+        "prompt": "Yemek yemeye başlayan bir arkadaşına İngilizce 'Afiyet olsun!' nasıl dersin?",
+        "options": [
+          "Enjoy your meal!",
+          "Turn off the lights!",
+          "Put on your coat!",
+          "Where is İzmir?"
+        ],
+        "answerIndex": 0,
+        "speakOptions": true,
+        "hint": "<b>meal</b> = öğün / yemek!",
+        "explanation": "Harika! <b>Enjoy your meal!</b> = Afiyet olsun!"
+      }
+    },
+    {
+      "id": "u10-l-13",
+      "stage": "B",
+      "badge": "Aşama B • Ders 8/10",
+      "title": "Listen to the Café Order!",
+      "bodyHtml": "<p>Kafedeki siparişi dinle ve müşterinin ne istediğini yakala!</p>",
+      "activity": {
+        "type": "listeningMcq",
+        "title": "Siparişi Dinle",
+        "tts": {
+          "text": "Waiter: Would you like some pasta? Customer: No, thanks. I want grilled fish and fresh salad, please!",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "prompt": "Müşteri hangi iki yiyeceği istiyor?",
+        "options": [
+          "Grilled fish and fresh salad",
+          "Soup and bread",
+          "Cheese and olives",
+          "Pasta and cake"
+        ],
+        "answerIndex": 0,
+        "speakOptions": true,
+        "showTranscriptOnSuccess": true,
+        "hint": "<b>grilled fish and fresh salad</b> ifadesini dinle!",
+        "explanation": "Süper! Sağlıklı bir seçim: ızgara balık ve taze salata!"
+      }
+    },
+    {
+      "id": "u10-l-14",
+      "stage": "B",
+      "badge": "Aşama B • Ders 9/10",
+      "title": "Sort It Out: Food vs. Drinks!",
+      "bodyHtml": "<p>Yiyecekler (<b>Food</b>) ile içecekleri (<b>Drinks</b>) doğru kutulara ayıralım!</p>",
+      "activity": {
+        "type": "sortBuckets",
+        "title": "Yiyecek mi, İçecek mi?",
+        "prompt": "Her kelimeyi doğru kutuya yerleştir:",
+        "buckets": [
+          {
+            "id": "food",
+            "label": "🍽️ Food (Yiyecek)"
+          },
+          {
+            "id": "drink",
+            "label": "🥤 Drinks (İçecek)"
+          }
+        ],
+        "items": [
+          {
+            "id": "d1",
+            "text": "cheese",
+            "bucket": "food"
+          },
+          {
+            "id": "d2",
+            "text": "lemonade",
+            "bucket": "drink"
+          },
+          {
+            "id": "d3",
+            "text": "olives",
+            "bucket": "food"
+          },
+          {
+            "id": "d4",
+            "text": "milk",
+            "bucket": "drink"
+          },
+          {
+            "id": "d5",
+            "text": "salad",
+            "bucket": "food"
+          },
+          {
+            "id": "d6",
+            "text": "orange juice",
+            "bucket": "drink"
+          }
+        ],
+        "explanation": "Mükemmel sınıflandırma!"
+      }
+    },
+    {
+      "id": "u10-l-15",
+      "stage": "B",
+      "badge": "Aşama B • Ders 10/10",
+      "title": "Grand Picnic Finale! (4. Sınıf Final Senaryosu)",
+      "image": "assets/img/g4_ing_u10_cover.webp",
+      "bodyHtml": "<p>4. sınıf İngilizce yolculuğumuzun son ders slaytı! Piknik konuşmasını dinle ve doğru cevabı seç!</p>",
+      "activity": {
+        "type": "listeningMcq",
+        "title": "Final Dinleme Görevi",
+        "tts": {
+          "text": "I am very thirsty after playing! Would you like some water or milk? Water, please! Thank you!",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "prompt": "Oyun sonrası susayan çocuk ne içmeyi seçti?",
+        "options": [
+          "Water (Su)",
+          "Milk (Süt)",
+          "Tea (Çay)",
+          "Coffee (Kahve)"
+        ],
+        "answerIndex": 0,
+        "speakOptions": true,
+        "showTranscriptOnSuccess": true,
+        "hint": "<i>'Water, please!'</i>",
+        "explanation": "🎉 Tebrikler! 4. Sınıf İngilizce'nin 10. ve son dersini başarıyla tamamladın!"
+      }
+    }
+  ]
+}

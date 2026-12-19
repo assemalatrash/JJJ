@@ -1,0 +1,206 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Fen Bilimleri",
+    "subjectId": "FEN",
+    "unit": 7,
+    "lang": "tr",
+    "coverImage": "assets/img/g4_fen_u7_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-FEN-U7-QUIZ",
+    "title": "7. Ünite: Işığı Tanıyalım — Değerlendirme Sınavı",
+    "subtitle": "Doğal ve Yapay Işık Kaynakları • Aydınlatma ve Ses Teknolojileri • Uygun Aydınlatma • Işık ve Ses Kirliliği",
+    "maxAttempts": 4
+  },
+  "sections": [
+    {
+      "title": "Bölüm 1: Işık Kaynakları, Uygun Aydınlatma ve Işık Kirliliği",
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Aşağıdakilerden hangisi doğal bir ışık kaynağıdır?",
+          "options": [
+            "Ay",
+            "El feneri",
+            "Ayna",
+            "Yıldızlar"
+          ],
+          "answerIndex": 3,
+          "explanation": "Yıldızlar kendi ışığını üreten doğal ışık kaynaklarıdır."
+        },
+        {
+          "id": "q2",
+          "type": "tf",
+          "points": 7,
+          "prompt": "Ay ve trafik levhalarındaki reflektörler ışık kaynağı değil, ışığı yansıtan cisimlerdir.",
+          "answer": true,
+          "explanation": "Doğru! Kendi ışıklarını üretmezler, gelen ışığı yansıtırlar."
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Günümüzde en az elektrik harcayarak en uzun ömürlü aydınlatmayı sağlayan lamba türü hangisidir?",
+          "options": [
+            "LED lamba",
+            "Mum",
+            "Gaz lambası",
+            "Meşale"
+          ],
+          "answerIndex": 0,
+          "explanation": "LED lambalar çok yüksek enerji verimliliğine ve uzun ömre sahiptir."
+        },
+        {
+          "id": "q4",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Sol eliyle yazı yazan bir öğrenci masa lambasını hangi yöne yerleştirmelidir?",
+          "options": [
+            "Doğrudan gözünün karşısına",
+            "Sağ arkasına doğru",
+            "Masadan 5 metre uzağa",
+            "Tam sol elinin üstüne"
+          ],
+          "answerIndex": 1,
+          "explanation": "Sol el kullananlarda ışık sağdan gelirse elin gölgesi yazıyı kapatmaz."
+        },
+        {
+          "id": "q5",
+          "type": "mcq",
+          "points": 7,
+          "svgHtml": "<svg viewBox=\"0 0 640 200\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:12px;background:#0f172a;\">\n  <text x=\"320\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#fde047\">Uygun Aydınlatma ve Işık Kirliliğini Önleme</text>\n  <!-- Wrong Lamp -->\n  <rect x=\"30\" y=\"46\" width=\"276\" height=\"136\" rx=\"12\" fill=\"#1e293b\" stroke=\"#ef4444\" stroke-width=\"2\"/>\n  <text x=\"168\" y=\"68\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#fca5a5\">YANLIŞ: Gökyüzüne Dağılan Işık</text>\n  <line x1=\"168\" y1=\"166\" x2=\"168\" y2=\"108\" stroke=\"#94a3b8\" stroke-width=\"5\"/>\n  <circle cx=\"168\" cy=\"100\" r=\"14\" fill=\"#fde047\"/>\n  <line x1=\"168\" y1=\"84\" x2=\"140\" y2=\"74\" stroke=\"#fde047\" stroke-width=\"2\"/>\n  <line x1=\"168\" y1=\"84\" x2=\"196\" y2=\"74\" stroke=\"#fde047\" stroke-width=\"2\"/>\n  <text x=\"168\" y=\"176\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#fecaca\">Enerji israfı, yıldızlar görünmez</text>\n\n  <!-- Right Lamp -->\n  <rect x=\"334\" y=\"46\" width=\"276\" height=\"136\" rx=\"12\" fill=\"#1e293b\" stroke=\"#22c55e\" stroke-width=\"2\"/>\n  <text x=\"472\" y=\"68\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#86efac\">DOĞRU: Şapkalı, Aşağı Yönlü Işık</text>\n  <line x1=\"472\" y1=\"166\" x2=\"472\" y2=\"104\" stroke=\"#94a3b8\" stroke-width=\"5\"/>\n  <path d=\"M446 102 Q472 82 498 102 Z\" fill=\"#64748b\"/>\n  <polygon points=\"452,102 492,102 528,162 416,162\" fill=\"#fde047\" opacity=\"0.28\"/>\n  <text x=\"472\" y=\"176\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#bbf7d0\">Yalnızca yol aydınlanır, canlılar korunur</text>\n</svg>",
+          "prompt": "Işık kirliliğini azaltmak için sokak aydınlatmalarında hangi tasarım tercih edilmelidir?",
+          "options": [
+            "Çok parlak yanıp sönen tabelalar",
+            "Işığı doğrudan gökyüzüne yayan açık küre lambalar",
+            "Üstü şapkalı, ışığı yalnızca aşağı yola yönlendiren lambalar",
+            "Gündüz de yanık bırakılan projektörler"
+          ],
+          "answerIndex": 2,
+          "explanation": "Şapkalı armatürler ışığın gökyüzüne dağılmasını engeller."
+        },
+        {
+          "id": "q6",
+          "type": "fillBlank",
+          "points": 7,
+          "prompt": "Gök bilimcilerin yıldızları net inceleyebilmesi için kurulan gözlemevleri ___ kirliliğinden uzak yüksek yerlere yapılır.",
+          "wordBank": [
+            "ışık",
+            "su",
+            "besin",
+            "maden"
+          ],
+          "answer": "ışık",
+          "explanation": "Şehir ışık kirliliği teleskop gözlemlerini bozar."
+        },
+        {
+          "id": "q7",
+          "type": "mcq",
+          "points": 8,
+          "prompt": "Aşağıdaki canlılardan hangisi sahillerdeki aşırı yapay ışık nedeniyle yönünü kaybederek tehlikeye girer?",
+          "options": [
+            "Kutup ayıları",
+            "Develer",
+            "Penguenler",
+            "Yavru deniz kaplumbağaları"
+          ],
+          "answerIndex": 3,
+          "explanation": "Yavru deniz kaplumbağaları deniz yerine sahil ışıklarına yönelebilir."
+        }
+      ]
+    },
+    {
+      "title": "Bölüm 2: Ses Teknolojileri ve Ses Kirliliği",
+      "questions": [
+        {
+          "id": "q8",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Aşağıdakilerden hangisi sesi uzak mesafelere iletmek için geliştirilmiş bir teknolojidir?",
+          "options": [
+            "Telefon",
+            "Teleskop",
+            "Terazi",
+            "Termometre"
+          ],
+          "answerIndex": 0,
+          "explanation": "Telefon sesi uzak mesafelere ileten iletişim aracıdır."
+        },
+        {
+          "id": "q9",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Doktorların hastaların kalp ve akciğer seslerini dinlemek için kullandığı araç hangisidir?",
+          "options": [
+            "Pusula",
+            "Stetoskop",
+            "Periskop",
+            "Megafon"
+          ],
+          "answerIndex": 1,
+          "explanation": "Stetoskop vücut içindeki düşük şiddetli sesleri net duymayı sağlar."
+        },
+        {
+          "id": "q10",
+          "type": "tf",
+          "points": 7,
+          "prompt": "İnsanları rahatsız eden, yüksek şiddetli ve düzensiz seslere ses kirliliği (gürültü) denir.",
+          "answer": true,
+          "explanation": "Doğru! Gürültü fiziksel ve ruhsal sağlığı olumsuz etkiler."
+        },
+        {
+          "id": "q11",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Aşağıdakilerden hangisi ses kirliliğini önlemeye yönelik bir tedbirdir?",
+          "options": [
+            "Havalimanını okul bahçesinin yanına yapmak",
+            "Trafikte sürekli korna çalmak",
+            "Evlerde çift cam ve ses yalıtımı kullanmak",
+            "Televizyonu en yüksek seste açmak"
+          ],
+          "answerIndex": 2,
+          "explanation": "Çift cam ve ses yalıtımı dış gürültünün içeri girmesini azaltır."
+        },
+        {
+          "id": "q12",
+          "type": "tf",
+          "points": 7,
+          "prompt": "Ses teknolojileri yalnızca müzik dinlemek için kullanılır; sağlık alanında hiçbir kullanımı yoktur.",
+          "answer": false,
+          "explanation": "Yanlış! Ultrason, stetoskop ve işitme cihazı sağlık alanındaki başlıca ses teknolojileridir."
+        },
+        {
+          "id": "q13",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Sesi ilk kez kaydedip tekrar dinleten fonografı geliştiren mucit kimdir?",
+          "options": [
+            "Piri Reis",
+            "Kopernik",
+            "Ali Kuşçu",
+            "Thomas Edison"
+          ],
+          "answerIndex": 3,
+          "explanation": "Thomas Edison hem ampul hem de fonograf üzerinde önemli buluşlar yapmıştır."
+        },
+        {
+          "id": "q14",
+          "type": "mcq",
+          "points": 8,
+          "prompt": "Hem ışık hem de ses kirliliği için ortak söylenebilecek en doğru ifade hangisidir?",
+          "options": [
+            "Her ikisi de insan ve doğadaki canlıların sağlığını olumsuz etkiler.",
+            "Her ikisi de yalnızca gündüz oluşur.",
+            "İkisinin de hiçbir çözümü yoktur.",
+            "İkisi de doğal yaşamı güçlendirir."
+          ],
+          "answerIndex": 0,
+          "explanation": "Her iki kirlilik türü de canlıların yaşam kalitesini düşürür ve önlenebilir."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,452 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Matematik",
+    "subjectId": "MAT",
+    "unit": 3,
+    "lang": "tr",
+    "coverImage": "assets/img/g4_mat_u3_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-MAT-U3-LESSON",
+    "title": "3. Ünite: Doğal Sayılarla Çarpma, Bölme ve Eşitlik — Hazırlık ve Etkileşimli Ders",
+    "subtitle": "3·2 Basamaklı Çarpma • Kısa Yoldan Çarpma • 4÷1 ve 3÷2 Bölme • Eşitlik Terazisi"
+  },
+  "cheatSheetHtml": "\n    <div style=\"display:grid;gap:10px;\">\n      <div style=\"padding:10px;border-radius:10px;background:#eff6ff;border-left:4px solid #2563eb;\">\n        <strong>1. Kısa Yoldan Çarpma:</strong> 10, 100, 1 000 ile çarparken sayının sağına sırasıyla 1, 2 veya 3 sıfır ekle. <strong>5</strong> ile çarparken 10 ile çarpıp 2'ye böl; <strong>25</strong> ile çarparken 100 ile çarpıp 4'e böl; <strong>50</strong> ile çarparken 100 ile çarpıp 2'ye böl!\n      </div>\n      <div style=\"padding:10px;border-radius:10px;background:#fef3c7;border-left:4px solid #d97706;\">\n        <strong>2. Bölme ve Sağlama:</strong> <code>Bölünen = (Bölen · Bölüm) + Kalan</code>. Kalan her zaman bölenden <strong>küçük</strong> olmalıdır!\n      </div>\n      <div style=\"padding:10px;border-radius:10px;background:#ecfdf5;border-left:4px solid #10b981;\">\n        <strong>3. Zihinden Bölme:</strong> Sonu sıfırlı sayıları 10, 100, 1 000'e bölerken sağdan sırasıyla 1, 2 veya 3 sıfır sil!\n      </div>\n      <div style=\"padding:10px;border-radius:10px;background:#fdf2f8;border-left:4px solid #db2777;\">\n        <strong>4. Eşitlik (Terazi Kuralı):</strong> <code>=</code> işaretinin sol ve sağ tarafı eşit değere sahiptir. Eşit değilse <code>≠</code> kullanılır; teraziye ekleme veya çıkarma yaparak denge kurulur.\n      </div>\n    </div>\n    ",
+  "slides": [
+    {
+      "stage": "A",
+      "title": "Elma Bahçesindeki Sıralar",
+      "curiosityHook": "Bahçede 6 sıra var ve her sırada 8 kasa elma dizili! Tek tek saymak yerine 2 saniyede toplam kasayı nasıl bulursun?",
+      "image": "assets/img/g4_mat_u3_cover.webp",
+      "imageCaption": "Düzenli sıralar çarpma işleminin doğadaki hâlidir.",
+      "bodyHtml": "<p>Çarpma işlemi, aynı sayının <strong>kısa yoldan tekrarlı toplamıdır</strong>. 6 · 8 = 48 diyerek saniyeler içinde sonuca ulaşırız!</p>",
+      "activity": {
+        "type": "numeric",
+        "title": "Bahçedeki Kasalar",
+        "prompt": "Her sırada 9 kasa olan 7 sırada toplam kaç kasa vardır? (7 · 9)",
+        "answer": 63,
+        "unit": "kasa",
+        "explanation": "7 · 9 = 63 kasa."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Eşitlik Terazisi Dengede mi?",
+      "curiosityHook": "Terazinin sol kefesinde 15 + 5, sağ kefesinde 4 · 5 var. Sence terazi dengede kalır mı?",
+      "image": "assets/img/g4_mat_u3_scene.webp",
+      "imageCaption": "İki kefedeki değerler eşitse terazi tam dengede durur.",
+      "bodyHtml": "<p>Sol kefe 15 + 5 = <strong>20</strong>, sağ kefe 4 · 5 = <strong>20</strong>! İşlemler farklı görünse de sonuçları aynıysa aralarına <strong>=</strong> koyarız.</p>",
+      "activity": {
+        "type": "tf",
+        "title": "Denge Kontrolü",
+        "prompt": "18 + 6 = 4 · 6 eşitliği doğrudur.",
+        "answer": true,
+        "explanation": "Sol taraf 24, sağ taraf 4 · 6 = 24 olduğu için eşittir."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Çarpma Sırası Önemli mi?",
+      "curiosityHook": "3 · 4 ile 4 · 3 aynı sonucu mu verir? Peki 3 tane sayıyı çarparken parantezi kaydırırsak sonuç değişir mi?",
+      "svgHtml": "<svg viewBox=\"0 0 540 156\" width=\"100%\" style=\"max-width:540px;background:#fffbeb;border-radius:12px;border:1px solid #fde68a;\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"270\" y=\"24\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#78350f\">3 · 6 = 18 Dizisi (3 satır · 6 sütun)</text><rect x=\"174.0\" y=\"42.0\" width=\"28\" height=\"28\" rx=\"5\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"1.2\"/><rect x=\"206.0\" y=\"42.0\" width=\"28\" height=\"28\" rx=\"5\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"1.2\"/><rect x=\"238.0\" y=\"42.0\" width=\"28\" height=\"28\" rx=\"5\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"1.2\"/><rect x=\"270.0\" y=\"42.0\" width=\"28\" height=\"28\" rx=\"5\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"1.2\"/><rect x=\"302.0\" y=\"42.0\" width=\"28\" height=\"28\" rx=\"5\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"1.2\"/><rect x=\"334.0\" y=\"42.0\" width=\"28\" height=\"28\" rx=\"5\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"1.2\"/><rect x=\"174.0\" y=\"74.0\" width=\"28\" height=\"28\" rx=\"5\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"1.2\"/><rect x=\"206.0\" y=\"74.0\" width=\"28\" height=\"28\" rx=\"5\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"1.2\"/><rect x=\"238.0\" y=\"74.0\" width=\"28\" height=\"28\" rx=\"5\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"1.2\"/><rect x=\"270.0\" y=\"74.0\" width=\"28\" height=\"28\" rx=\"5\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"1.2\"/><rect x=\"302.0\" y=\"74.0\" width=\"28\" height=\"28\" rx=\"5\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"1.2\"/><rect x=\"334.0\" y=\"74.0\" width=\"28\" height=\"28\" rx=\"5\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"1.2\"/><rect x=\"174.0\" y=\"106.0\" width=\"28\" height=\"28\" rx=\"5\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"1.2\"/><rect x=\"206.0\" y=\"106.0\" width=\"28\" height=\"28\" rx=\"5\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"1.2\"/><rect x=\"238.0\" y=\"106.0\" width=\"28\" height=\"28\" rx=\"5\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"1.2\"/><rect x=\"270.0\" y=\"106.0\" width=\"28\" height=\"28\" rx=\"5\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"1.2\"/><rect x=\"302.0\" y=\"106.0\" width=\"28\" height=\"28\" rx=\"5\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"1.2\"/><rect x=\"334.0\" y=\"106.0\" width=\"28\" height=\"28\" rx=\"5\" fill=\"#f59e0b\" stroke=\"#92400e\" stroke-width=\"1.2\"/></svg>",
+      "bodyHtml": "<p>Çarpma işleminde çarpanların yerini veya gruplama sırasını değiştirmek sonucu <strong>asla değiştirmez</strong>!</p>",
+      "activity": {
+        "type": "mcq",
+        "title": "Kolay Gruplama",
+        "prompt": "(5 · 7) · 2 işlemini zihinden en kolay nasıl gruplayabiliriz?",
+        "options": [
+          "(5 · 2) · 7 = 10 · 7 = 70",
+          "(5 + 2) · 7 = 49",
+          "(7 · 2) + 5 = 19",
+          "5 · (7 + 2) = 45"
+        ],
+        "answerIndex": 0,
+        "explanation": "5 · 2 = 10 ettiği için 10 · 7 = 70 şeklinde saniyede hesaplanır!"
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Paylaştırma Zamanı (Bölme)",
+      "curiosityHook": "48 cevizi 6 arkadaşa eşit paylaştırırsak her birine kaç ceviz düşer?",
+      "bodyHtml": "<p>Bölme işlemi, bir bütünü <strong>eşit gruplara ayırma</strong> veya paylaştırmadır. Çarpma işleminin tersidir!</p>",
+      "activity": {
+        "type": "numeric",
+        "title": "Eşit Paylaşım",
+        "prompt": "56 kalem 8 kutuya eşit paylaştırılırsa her kutuda kaç kalem olur?",
+        "answer": 7,
+        "unit": "kalem",
+        "explanation": "56 ÷ 8 = 7 (çünkü 7 · 8 = 56)."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Sıfırların Süper Gücü",
+      "curiosityHook": "Bir sayıyı 100 ile çarpmak için neden alt alta uzun işlem yapmaya hiç gerek yoktur?",
+      "bodyHtml": "<p>Bir doğal sayıyı 10, 100 veya 1 000 ile çarpmak, sayının sağına sadece <strong>0'ları eklemek</strong> demektir!</p>",
+      "activity": {
+        "type": "numeric",
+        "title": "Sıfır Ekleme Isınması",
+        "prompt": "47 · 100 işleminin zihinden sonucu kaçtır?",
+        "answer": 4700,
+        "unit": "",
+        "explanation": "47'nin sağına iki sıfır eklenir: 4 700."
+      }
+    },
+    {
+      "id": "auto_stem_G4-MAT-U3_cw_disc",
+      "stage": "A",
+      "badge": "🧩 1. Aşama: Keşif Bulmacası",
+      "title": "Yeni Kavramları Keşfet: Çapraz Bulmaca",
+      "curiosityHook": "Bu ünitede karşılaşacağın temel bilimsel kavramları eğlenceli bulmacayla önceden tanı!",
+      "bodyHtml": "<p>Aşağıdaki <strong>Yeni Kavramlar Kutusundan</strong> terimleri incele ve bulmacadaki yerlerine yerleştir. Bu aşamada amacımız yeni kelimeleri tanımak; 2. Bölümde aynı kavramları sadece <em>tanımlarından</em> kendin bulacaksın!</p>",
+      "activity": {
+        "type": "crossword",
+        "mode": "discovery",
+        "title": "Keşif Çapraz Bulmacası (Kelime Kutusu Açık)",
+        "prompt": "Önce bir ipucu satırına tıkla, sonra yukarıdaki kavram kutusundan uygun kelimeyi seç veya harfleri yaz!",
+        "entries": [
+          {
+            "num": 1,
+            "word": "ÇARPIM",
+            "icon": "✖️",
+            "clue": "Çarpma işleminde çarpanların çarpılmasıyla elde edilen sonuç."
+          },
+          {
+            "num": 2,
+            "word": "BÖLÜM",
+            "icon": "➗",
+            "clue": "Bölme işleminde bölünenin bölene bölünmesiyle bulunan ana sonuç."
+          },
+          {
+            "num": 3,
+            "word": "KALAN",
+            "icon": "📦",
+            "clue": "Bölme işleminde eşit paylaşımdan sonra artan ve bölenden küçük olan sayı."
+          },
+          {
+            "num": 4,
+            "word": "EŞİTLİK",
+            "icon": "⚖️",
+            "clue": "İki tarafındaki işlemlerin değerlerinin birbirine denk olduğunu gösteren denge."
+          }
+        ],
+        "explanation": "Harika! Ünitenin 4 temel kavramını başarıyla keşfettin ve zihnine yerleştirdin!"
+      }
+    },
+    {
+      "stage": "B",
+      "title": "3 Basamaklı ile 2 Basamaklı Doğal Sayıları Çarpma",
+      "liveSim": {
+        "scene": "math_array",
+        "title": "Çarpma Dizisi ve Alan Modeli Laboratuvarı"
+      },
+      "bodyHtml": "<p>Önce 1. çarpanı 2. çarpanın <strong>birler</strong> basamağıyla çarparız; sonra <strong>onlar</strong> basamağıyla çarpıp bir basamak sola kaydırarak toplarız.</p>",
+      "formulaBoxHtml": "<strong>Örnek:</strong> 234 · 15 = (234 · 5) + (234 · 10) = 1 170 + 2 340 = <strong>3 510</strong>",
+      "activity": {
+        "type": "numeric",
+        "title": "3·2 Basamaklı Çarpma",
+        "prompt": "142 · 23 işleminin sonucu kaçtır?",
+        "answer": 3266,
+        "unit": "",
+        "explanation": "142 · 3 = 426; 142 · 20 = 2 840; 426 + 2 840 = 3 266."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "10, 100, 1 000'in Katları ve 5, 25, 50 ile Kısa Yoldan Çarpma",
+      "bodyHtml": "<p><strong>5 ile çarpma:</strong> 10 ile çarp, 2'ye böl.<br><strong>25 ile çarpma:</strong> 100 ile çarp, 4'e böl.<br><strong>50 ile çarpma:</strong> 100 ile çarp, 2'ye böl.</p>",
+      "ideaCards": [
+        {
+          "title": "24 · 5",
+          "text": "240 ÷ 2 = 120"
+        },
+        {
+          "title": "16 · 25",
+          "text": "1 600 ÷ 4 = 400"
+        },
+        {
+          "title": "18 · 50",
+          "text": "1 800 ÷ 2 = 900"
+        }
+      ],
+      "activity": {
+        "type": "numeric",
+        "title": "25 ile Kısa Yoldan Çarpma",
+        "prompt": "28 · 25 işlemini kısa yoldan hesapla.",
+        "answer": 700,
+        "unit": "",
+        "explanation": "28 · 100 = 2 800; 2 800 ÷ 4 = 700."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Çarpım Tahmini",
+      "externalLab": {
+        "provider": "PhET Interactive Simulations",
+        "title": "Alan Modeli Çarpma Laboratuvarı",
+        "url": "https://phet.colorado.edu/tr/simulations/area-model-multiplication",
+        "embedUrl": "https://phet.colorado.edu/sims/html/area-model-multiplication/latest/area-model-multiplication_all.html?locale=tr",
+        "embeddable": true,
+        "prompt": "Büyük çarpma işlemlerini onluk ve birlik parçalara ayırarak keşfet!"
+      },
+      "bodyHtml": "<p>Çarpımı tahmin ederken çarpanları en yakın <strong>onluğa</strong> yuvarlayıp çarparız. Örnek: <code>48 · 21</code> → <code>50 · 20 = 1 000</code>.</p>",
+      "activity": {
+        "type": "numeric",
+        "title": "Tahminî Çarpım",
+        "prompt": "62 · 29 işleminin çarpanlarını en yakın onluğa yuvarlayarak tahminî çarpımı bul.",
+        "answer": 1800,
+        "unit": "",
+        "explanation": "62 → 60, 29 → 30. Tahmin: 60 · 30 = 1 800."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "4 Basamaklıyı 1 Basamaklıya ve 3 Basamaklıyı 2 Basamaklıya Bölme",
+      "formulaBoxHtml": "<strong>Bölümün Basamak Sayısı:</strong> Bölünenin en büyük basamağı bölenden büyük veya eşitse bölüm, bölünenle aynı basamak sayısındadır; küçükse 1 basamak eksiktir!",
+      "bodyHtml": "<p>Bölme işlemine her zaman <strong>en büyük basamaktan</strong> (soldan) başlanır. Kalan her adımda bölenden küçük olmalıdır.</p>",
+      "activity": {
+        "type": "numeric",
+        "title": "3 Basamaklıyı 2 Basamaklıya Bölme",
+        "prompt": "432 ÷ 18 işleminin bölümü kaçtır?",
+        "answer": 24,
+        "unit": "",
+        "explanation": "43 içinde 18, 2 kez (36), kalan 7; 72 içinde 18, 4 kez (72), kalan 0 → Bölüm: 24."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "10, 100 ve 1 000'e Zihinden Bölme",
+      "bodyHtml": "<p>Son üç basamağı sıfır olan bir sayıyı <strong>10</strong>'a bölerken 1 sıfır, <strong>100</strong>'e bölerken 2 sıfır, <strong>1 000</strong>'e bölerken 3 sıfır sileriz!</p>",
+      "activity": {
+        "type": "sortBuckets",
+        "title": "Zihinden Bölme Sonuçları",
+        "prompt": "Her bölme işlemini doğru sonucunun kutusuna yerleştir.",
+        "buckets": [
+          {
+            "id": "r80",
+            "label": "Sonucu 80 Olanlar"
+          },
+          {
+            "id": "r8",
+            "label": "Sonucu 8 Olanlar"
+          }
+        ],
+        "items": [
+          {
+            "id": "d1",
+            "label": "8 000 ÷ 100",
+            "bucketId": "r80",
+            "bucket": "r80"
+          },
+          {
+            "id": "d2",
+            "label": "8 000 ÷ 1 000",
+            "bucketId": "r8",
+            "bucket": "r8"
+          },
+          {
+            "id": "d3",
+            "label": "800 ÷ 10",
+            "bucketId": "r80",
+            "bucket": "r80"
+          },
+          {
+            "id": "d4",
+            "label": "800 ÷ 100",
+            "bucketId": "r8",
+            "bucket": "r8"
+          }
+        ],
+        "explanation": "8 000 ÷ 100 = 80 ve 800 ÷ 10 = 80; 8 000 ÷ 1 000 = 8 ve 800 ÷ 100 = 8."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Bölme İşleminde Tahmin",
+      "bodyHtml": "<p>Bölümü tahmin ederken bölüneni bölene tam bölünebilen en yakın onluğa veya yüzlüğe yuvarlarız. Örnek: <code>358 ÷ 6</code> → <code>360 ÷ 6 = 60</code>.</p>",
+      "activity": {
+        "type": "numeric",
+        "title": "Tahminî Bölüm",
+        "prompt": "482 ÷ 24 işleminde sayıları en yakın onluğa yuvarlayarak tahminî bölümü bul.",
+        "answer": 24,
+        "unit": "",
+        "explanation": "482 → 480, 24 → 20. 480 ÷ 20 = 24."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Çarpma ile Bölme Arasındaki İlişki (Sağlama)",
+      "formulaBoxHtml": "<strong>Altın Kural:</strong> Bölünen = (Bölen · Bölüm) + Kalan &nbsp;|&nbsp; Kalan &lt; Bölen",
+      "bodyHtml": "<p>Bir bölme işleminin doğruluğunu kontrol etmek için bölen ile bölümü çarpar, varsa kalanı ekleriz.</p>",
+      "activity": {
+        "type": "numeric",
+        "title": "Bölüneni Bul",
+        "prompt": "Bir bölme işleminde bölen 15, bölüm 24 ve kalan 7'dir. Bölünen sayı kaçtır?",
+        "answer": 367,
+        "unit": "",
+        "explanation": "15 · 24 = 360; 360 + 7 = 367."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Eşitlikte Verilmeyen Değeri Bulma",
+      "liveSim": {
+        "scene": "balance_scale",
+        "title": "Eşitlik Terazisi Laboratuvarı"
+      },
+      "svgHtml": "<svg viewBox=\"0 0 560 190\" width=\"100%\" style=\"max-width:560px;background:#f8fafc;border-radius:12px;border:1px solid #e2e8f0;\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"280\" y=\"24\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#0f172a\">Dengeli Eşitlik Terazisi</text><polygon points=\"280,68 258,165 302,165\" fill=\"#64748b\"/><rect x=\"220\" y=\"165\" width=\"120\" height=\"14\" rx=\"6\" fill=\"#334155\"/><g transform=\"rotate(0 280 68)\"><line x1=\"115\" y1=\"68\" x2=\"445\" y2=\"68\" stroke=\"#0f172a\" stroke-width=\"6\" stroke-linecap=\"round\"/><line x1=\"115\" y1=\"68\" x2=\"90\" y2=\"115\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"115\" y1=\"68\" x2=\"140\" y2=\"115\" stroke=\"#94a3b8\" stroke-width=\"2\"/><rect x=\"55\" y=\"115\" width=\"120\" height=\"34\" rx=\"10\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"115\" y=\"137\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"800\" fill=\"#1e3a8a\">12 · 5</text><line x1=\"445\" y1=\"68\" x2=\"420\" y2=\"115\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"445\" y1=\"68\" x2=\"470\" y2=\"115\" stroke=\"#94a3b8\" stroke-width=\"2\"/><rect x=\"385\" y=\"115\" width=\"120\" height=\"34\" rx=\"10\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"445\" y=\"137\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"800\" fill=\"#92400e\">40 + ?</text></g><circle cx=\"280\" cy=\"68\" r=\"16\" fill=\"#16a34a\"/><text x=\"280\" y=\"74\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"900\" fill=\"#ffffff\">=</text></svg>",
+      "bodyHtml": "<p>Terazinin bir kefesindeki işlemin sonucunu hesaplayıp, diğer kefedeki verilmeyen sayıyı bulabiliriz: <code>12 · 5 = 60</code> olduğuna göre <code>40 + ? = 60</code> → <code>? = 20</code>.</p>",
+      "activity": {
+        "type": "numeric",
+        "title": "Teraziyi Dengele",
+        "prompt": "15 · 4 = 35 + ★ eşitliğinde ★ yerine hangi sayı yazılmalıdır?",
+        "answer": 25,
+        "unit": "",
+        "explanation": "15 · 4 = 60; 60 − 35 = 25."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Eşit Olmayan İfadeleri (≠) Eşit Hâle Getirme",
+      "svgHtml": "<svg viewBox=\"0 0 560 190\" width=\"100%\" style=\"max-width:560px;background:#f8fafc;border-radius:12px;border:1px solid #e2e8f0;\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"280\" y=\"24\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#0f172a\">Eşit Olmayan İfade (48 ≠ 42)</text><polygon points=\"280,68 258,165 302,165\" fill=\"#64748b\"/><rect x=\"220\" y=\"165\" width=\"120\" height=\"14\" rx=\"6\" fill=\"#334155\"/><g transform=\"rotate(-8 280 68)\"><line x1=\"115\" y1=\"68\" x2=\"445\" y2=\"68\" stroke=\"#0f172a\" stroke-width=\"6\" stroke-linecap=\"round\"/><line x1=\"115\" y1=\"68\" x2=\"90\" y2=\"115\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"115\" y1=\"68\" x2=\"140\" y2=\"115\" stroke=\"#94a3b8\" stroke-width=\"2\"/><rect x=\"55\" y=\"115\" width=\"120\" height=\"34\" rx=\"10\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"115\" y=\"137\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"800\" fill=\"#1e3a8a\">8 · 6 = 48</text><line x1=\"445\" y1=\"68\" x2=\"420\" y2=\"115\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"445\" y1=\"68\" x2=\"470\" y2=\"115\" stroke=\"#94a3b8\" stroke-width=\"2\"/><rect x=\"385\" y=\"115\" width=\"120\" height=\"34\" rx=\"10\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"445\" y=\"137\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"800\" fill=\"#92400e\">30 + 12 = 42</text></g><circle cx=\"280\" cy=\"68\" r=\"16\" fill=\"#dc2626\"/><text x=\"280\" y=\"74\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"900\" fill=\"#ffffff\">≠</text></svg>",
+      "bodyHtml": "<p>İki taraf eşit değilse (<code>48 ≠ 42</code>), eşitliği sağlamak için küçük tarafa <strong>+6 ekleyebilir</strong> veya büyük taraftan <strong>−6 çıkarabiliriz</strong>.</p>",
+      "activity": {
+        "type": "mcq",
+        "title": "Eşitliği Nasıl Sağlarız?",
+        "prompt": "9 · 7 ≠ 50 + 5 ifadesini eşit hâle getirmek için sağ tarafa kaç eklemeliyiz?",
+        "options": [
+          "6",
+          "7",
+          "8",
+          "9"
+        ],
+        "answerIndex": 2,
+        "explanation": "Sol taraf 9 · 7 = 63; sağ taraf 50 + 5 = 55. 63 − 55 = 8 eklenmelidir."
+      }
+    },
+    {
+      "id": "auto_stem_G4-MAT-U3_lab_explore",
+      "stage": "B",
+      "badge": "🧪 Sanal Laboratuvar (Keşif)",
+      "title": "Matematiksel Eşitlik Terazisi Laboratuvarı",
+      "curiosityHook": "Bilim ve matematik deneyerek öğrenilir! Aşağıdaki sanal laboratuvarda değişkenlerle oyna ve sonucu kendi gözlerinle gör.",
+      "liveSim": {
+        "scene": "balance_scale",
+        "title": "Matematiksel Eşitlik Terazisi Laboratuvarı"
+      },
+      "externalLabs": [
+        {
+          "provider": "PhET Interactive Simulations",
+          "title": "Alan Modeli Çarpma Laboratuvarı (Türkçe)",
+          "url": "https://phet.colorado.edu/tr/simulations/area-model-multiplication",
+          "embedUrl": "https://phet.colorado.edu/sims/html/area-model-multiplication/latest/area-model-multiplication_all.html?locale=tr",
+          "embeddable": true,
+          "prompt": "Çok basamaklı çarpma işlemlerini alan modeliyle görsel olarak keşfet!"
+        },
+        {
+          "provider": "Mathigon Polypad",
+          "title": "Mathigon Eşitlik Terazisi ve Çarpma",
+          "url": "https://mathigon.org/polypad",
+          "embeddable": false,
+          "prompt": "Denge terazisiyle kendi matematik eşitliklerini oluştur!"
+        }
+      ],
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "discovery",
+        "title": "Kavram Keşif Yapbozu",
+        "prompt": "Laboratuvarda gözlemlediğin kavramların harf taşlarını birleştirerek ünitenin altın şifresini aç!",
+        "items": [
+          {
+            "word": "ÇARPIM",
+            "icon": "✖️",
+            "clue": "Çarpma işleminde çarpanların çarpılmasıyla elde edilen sonuç.",
+            "keyIndex": 0
+          },
+          {
+            "word": "BÖLÜM",
+            "icon": "➗",
+            "clue": "Bölme işleminde bölünenin bölene bölünmesiyle bulunan ana sonuç.",
+            "keyIndex": 0
+          },
+          {
+            "word": "KALAN",
+            "icon": "📦",
+            "clue": "Bölme işleminde eşit paylaşımdan sonra artan ve bölenden küçük olan sayı.",
+            "keyIndex": 0
+          },
+          {
+            "word": "EŞİTLİK",
+            "icon": "⚖️",
+            "clue": "İki tarafındaki işlemlerin değerlerinin birbirine denk olduğunu gösteren denge.",
+            "keyIndex": 0
+          }
+        ],
+        "explanation": "Süper! Hem sanal laboratuvarda deney yaptın hem de kavram yapbozunu tamamladın!"
+      }
+    },
+    {
+      "stage": "B",
+      "title": "3 Adımlı Çarpma ve Bölme Problemi",
+      "bodyHtml": "<p>Elma bahçesindeki kasaları 3 adımda hesaplayalım!</p>",
+      "activity": {
+        "type": "problem3line",
+        "title": "Hasat Kasaları",
+        "prompt": "Bir bahçede 24 kasa elma toplandı ve her kasada 15 kg elma var. Toplam elmalar 6 markete eşit paylaştırılırsa her markete kaç kg elma gider?",
+        "line1": [
+          {
+            "t": "text",
+            "v": "Market Başı = Toplam Elma"
+          },
+          {
+            "t": "slot",
+            "id": "u3l_s1",
+            "options": [
+              "+",
+              "−",
+              "÷"
+            ],
+            "answer": "÷"
+          },
+          {
+            "t": "text",
+            "v": "Market Sayısı"
+          }
+        ],
+        "line2": [
+          {
+            "t": "text",
+            "v": "Market Başı ="
+          },
+          {
+            "t": "input",
+            "id": "u3l_i1",
+            "answer": 360
+          },
+          {
+            "t": "text",
+            "v": "÷"
+          },
+          {
+            "t": "input",
+            "id": "u3l_i2",
+            "answer": 6
+          }
+        ],
+        "line3": {
+          "label": "Sonuç =",
+          "answer": 60,
+          "tolerance": 0.01,
+          "unit": "(kg)",
+          "unitOptions": [
+            "(kg)",
+            "(TL)",
+            "(kasa)",
+            "(litre)"
+          ]
+        },
+        "explanation": "Toplam elma: 24 · 15 = 360 kg. Market başına: 360 ÷ 6 = 60 kg."
+      }
+    }
+  ]
+}

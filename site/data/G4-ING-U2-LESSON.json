@@ -1,0 +1,607 @@
+{
+  "meta": {
+    "id": "G4-ING-U2-LESSON",
+    "title": "Unit 2: Nationality — Hazırlık ve Etkileşimli Ders",
+    "subtitle": "Ülkeler, Milliyetler, Nereli Olduğunu Sorma ve Yönler",
+    "grade": 4,
+    "subject": "İngilizce",
+    "subjectId": "ING",
+    "unit": 2,
+    "lang": "en",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır."
+  },
+  "cheatSheetHtml": "<h3>📌 Unit 2: Nationality — Özet Bilgi Kartı</h3><ul><li><strong>Nereli Olduğunu Sorma:</strong> <b>Where are you from?</b> → <b>I'm from Türkiye. I'm Turkish.</b></li><li><strong>Başkasını Sorma:</strong> <b>Where is he/she from?</b> → <b>He is from Japan. He is Japanese.</b> / <b>She is from Spain. She is Spanish.</b></li><li><strong>Tahmin Etme:</strong> <b>Is she Italian?</b> → <b>Yes, she is.</b> / <b>No, she isn't.</b> • <b>Maybe!</b> (Belki!)</li><li><strong>Ülkeler & Milliyetler:</strong> Türkiye–Turkish, Britain–British, Germany–German, France–French, Italy–Italian, Spain–Spanish, Japan–Japanese, Pakistan–Pakistani, Iraq–Iraqi, Russia–Russian, the USA–American.</li><li><strong>Yönler:</strong> <b>North</b> (Kuzey), <b>South</b> (Güney), <b>East</b> (Doğu), <b>West</b> (Batı).</li></ul>",
+  "slides": [
+    {
+      "id": "u2-l-01",
+      "stage": "A",
+      "badge": "Aşama A • Hazırlık 1/5",
+      "title": "23 Nisan World Children's Day! (Dünya Çocukları Buluşuyor)",
+      "curiosityHook": "🌍 23 Nisan Ulusal Egemenlik ve Çocuk Bayramı'nda ülkemize dünyanın dört bir yanından çocuklar geliyor! Onlara İngilizce 'Nerelisin?' diye nasıl sorarsın?",
+      "image": "assets/img/g4_ing_u2_cover.webp",
+      "imageCaption": "Farklı ülkelerden çocuklar 23 Nisan şenliğinde el ele!",
+      "tts": {
+        "text": "Hello! Welcome to Türkiye! Where are you from?",
+        "lang": "en-US",
+        "label": "Dinle"
+      },
+      "bodyHtml": "<p>Yeni arkadaşlar edinmenin ilk adımı selamlaşmak ve nereli olduklarını sormaktır. Ses kaydını dinle ve tahmin et!</p>",
+      "activity": {
+        "type": "predict",
+        "title": "İlk Tahmin!",
+        "prompt": "'Where are you from?' sorusunun Türkçesi hangisidir?",
+        "options": [
+          "Nerelisin?",
+          "Adın ne?",
+          "Kaç yaşındasın?",
+          "Sınıfta kaç kişi var?"
+        ],
+        "answerIndex": 0,
+        "hint": "<b>Where</b> = Nerede / Nere, <b>from</b> = -den/-dan.",
+        "explanation": "Harika! <b>Where are you from?</b> = Nerelisin?"
+      }
+    },
+    {
+      "id": "u2-l-02",
+      "stage": "A",
+      "badge": "Aşama A • Hazırlık 2/5",
+      "title": "Review: Meeting New Friends (Ön Bilgiler)",
+      "curiosityHook": "👋 Geçen yıl ve önceki ünitede öğrendiğimiz tanışma ve kibarlık ifadelerini hatırlıyor musun?",
+      "image": "assets/img/g4_ing_u2_world_friends.webp",
+      "imageCaption": "Dünya haritası önünde tanışan çocuklar.",
+      "bodyHtml": "<p>Yeni bir arkadaşla tanışırken kullandığımız ifadeleri eşleştir!</p>",
+      "activity": {
+        "type": "matchPairs",
+        "title": "Tanışma Kalıplarını Eşleştir",
+        "prompt": "İngilizce ifadeyi Türkçesiyle eşleştir:",
+        "pairs": [
+          {
+            "id": "w1",
+            "left": "Hello!",
+            "right": "Merhaba!",
+            "tts": "Hello!"
+          },
+          {
+            "id": "w2",
+            "left": "Nice to meet you!",
+            "right": "Tanıştığıma memnun oldum!",
+            "tts": "Nice to meet you!"
+          },
+          {
+            "id": "w3",
+            "left": "My name is...",
+            "right": "Benim adım...",
+            "tts": "My name is"
+          },
+          {
+            "id": "w4",
+            "left": "Thank you!",
+            "right": "Teşekkür ederim!",
+            "tts": "Thank you!"
+          }
+        ],
+        "explanation": "Süper! Tanışma kalıpları cepte!"
+      }
+    },
+    {
+      "id": "u2-l-03",
+      "stage": "A",
+      "badge": "Aşama A • Hazırlık 3/5",
+      "title": "Country vs. Nationality (Ülke ve Milliyet Farkı)",
+      "curiosityHook": "🇹🇷 'Türkiye' bir ülke adıdır, 'Turkish' ise milliyettir! Peki başka hangi ülkelerin İngilizce adını duydun?",
+      "tts": {
+        "text": "I am from Türkiye. I am Turkish.",
+        "lang": "en-US",
+        "label": "Dinle"
+      },
+      "bodyHtml": "<p>Ülke adından önce <b>from</b> kullanırız (<i>I'm from Türkiye</i>), milliyet söylerken <b>from</b> kullanmayız (<i>I'm Turkish</i>).</p>",
+      "activity": {
+        "type": "tf",
+        "title": "Doğru mu, Yanlış mı?",
+        "prompt": "'I am from Türkiye. I am Turkish.' cümlesi 'Türkiyeliyim, Türküm.' anlamına gelir.",
+        "answer": true,
+        "hint": "<b>from + ülke</b>, sadece <b>milliyet</b>!",
+        "explanation": "Doğru! <b>I'm from Türkiye. I'm Turkish.</b>"
+      }
+    },
+    {
+      "id": "u2-l-04",
+      "stage": "A",
+      "badge": "Aşama A • Hazırlık 4/5",
+      "title": "Listen and Guess the Country!",
+      "curiosityHook": "🎧 Bakalım 23 Nisan misafirimiz hangi ülkeden gelmiş?",
+      "image": "assets/img/g4_ing_u2_quiz_flags.webp",
+      "imageCaption": "Şenlikte renkli dünya bayrakları.",
+      "activity": {
+        "type": "listeningMcq",
+        "title": "Misafiri Dinle",
+        "tts": {
+          "text": "Hi! My name is Kenji. I am from Japan. I am Japanese!",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "prompt": "Kenji hangi ülkeden geliyor?",
+        "options": [
+          "Japan (Japonya)",
+          "Spain (İspanya)",
+          "Italy (İtalya)",
+          "Germany (Almanya)"
+        ],
+        "answerIndex": 0,
+        "speakOptions": true,
+        "showTranscriptOnSuccess": true,
+        "hint": "Kayıtta <b>Japan</b> ve <b>Japanese</b> kelimelerini duyacaksın.",
+        "explanation": "Harika! Kenji Japonya'dan (<b>Japan / Japanese</b>) geliyor."
+      }
+    },
+    {
+      "id": "u2-l-05",
+      "stage": "A",
+      "badge": "Aşama A • Hazırlık 5/5",
+      "title": "Compass Curiosity (Yönleri Biliyor musun?)",
+      "curiosityHook": "🧭 Türkiye haritasında Antalya güneyde, Sinop ise kuzeydedir! Pusuladaki 4 ana yönün İngilizcesini keşfetmeye hazır mısın?",
+      "image": "assets/img/g4_ing_u2_turkey_compass.webp",
+      "imageCaption": "Pusula yardımıyla Türkiye'nin dört yönünü keşfediyoruz.",
+      "activity": {
+        "type": "mcq",
+        "title": "Yön Tahmini",
+        "prompt": "Pusuladaki 'N' harfi İngilizce hangi yönü gösterir?",
+        "options": [
+          "North (Kuzey)",
+          "South (Güney)",
+          "East (Doğu)",
+          "West (Batı)"
+        ],
+        "answerIndex": 0,
+        "speakOptions": true,
+        "hint": "N harfiyle başlayan İngilizce yön: <b>North</b>!",
+        "explanation": "Tebrikler! Hazırlık bitti, şimdi dünya turuna çıkıyoruz!"
+      }
+    },
+    {
+      "id": "u2-l-06",
+      "stage": "B",
+      "badge": "Aşama B • Ders 1/10",
+      "title": "Countries & Nationalities — Group 1",
+      "image": "assets/img/g4_ing_u2_world_friends.webp",
+      "tts": {
+        "text": "Türkiye, Turkish. Germany, German. France, French. Spain, Spanish.",
+        "lang": "en-US",
+        "label": "Hepsini Dinle"
+      },
+      "bodyHtml": "<p>İlk grup ülkelerimizi ve milliyetlerini sesli kartlarla öğrenelim:</p>",
+      "ideaCards": [
+        {
+          "title": "Türkiye → Turkish",
+          "text": "Türkiye → Türk",
+          "tts": "Türkiye, Turkish"
+        },
+        {
+          "title": "Germany → German",
+          "text": "Almanya → Alman",
+          "tts": "Germany, German"
+        },
+        {
+          "title": "France → French",
+          "text": "Fransa → Fransız",
+          "tts": "France, French"
+        },
+        {
+          "title": "Spain → Spanish",
+          "text": "İspanya → İspanyol",
+          "tts": "Spain, Spanish"
+        }
+      ],
+      "activity": {
+        "type": "matchPairs",
+        "title": "Ülke – Milliyet Eşleştir",
+        "prompt": "Her ülkeyi doğru milliyetiyle eşleştir:",
+        "pairs": [
+          {
+            "id": "n1",
+            "left": "Türkiye",
+            "right": "Turkish",
+            "tts": "Turkish"
+          },
+          {
+            "id": "n2",
+            "left": "Germany",
+            "right": "German",
+            "tts": "German"
+          },
+          {
+            "id": "n3",
+            "left": "France",
+            "right": "French",
+            "tts": "French"
+          },
+          {
+            "id": "n4",
+            "left": "Spain",
+            "right": "Spanish",
+            "tts": "Spanish"
+          }
+        ],
+        "explanation": "Harika! İlk 4 ülke ve milliyet tamam!"
+      }
+    },
+    {
+      "id": "u2-l-07",
+      "stage": "B",
+      "badge": "Aşama B • Ders 2/10",
+      "title": "Countries & Nationalities — Group 2",
+      "tts": {
+        "text": "Italy, Italian. Britain, British. Russia, Russian. The USA, American.",
+        "lang": "en-US",
+        "label": "Hepsini Dinle"
+      },
+      "bodyHtml": "<p>İkinci grup ülkelerimize ve milliyetlerimize göz atalım:</p>",
+      "ideaCards": [
+        {
+          "title": "Italy → Italian",
+          "text": "İtalya → İtalyan",
+          "tts": "Italy, Italian"
+        },
+        {
+          "title": "Britain → British",
+          "text": "Britanya → Britanyalı",
+          "tts": "Britain, British"
+        },
+        {
+          "title": "Russia → Russian",
+          "text": "Rusya → Rus",
+          "tts": "Russia, Russian"
+        },
+        {
+          "title": "the USA → American",
+          "text": "ABD → Amerikalı",
+          "tts": "the USA, American"
+        }
+      ],
+      "activity": {
+        "type": "fillBlank",
+        "title": "Milliyeti Tamamla",
+        "prompt": "Marco is from Italy. He is ___.",
+        "wordBank": [
+          "Italian",
+          "British",
+          "Russian",
+          "Spanish"
+        ],
+        "answer": "Italian",
+        "tts": {
+          "text": "Marco is from Italy. He is Italian.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "<b>Italy</b> ülkesinin milliyeti hangisi?",
+        "explanation": "Süper! <b>Italy → Italian</b>."
+      }
+    },
+    {
+      "id": "u2-l-08",
+      "stage": "B",
+      "badge": "Aşama B • Ders 3/10",
+      "title": "Countries & Nationalities — Group 3",
+      "tts": {
+        "text": "Japan, Japanese. Pakistan, Pakistani. Iraq, Iraqi.",
+        "lang": "en-US",
+        "label": "Dinle"
+      },
+      "bodyHtml": "<p>Asya ve Orta Doğu'dan komşu ve dost ülkelerimizi tanıyalım:</p>",
+      "ideaCards": [
+        {
+          "title": "Japan → Japanese",
+          "text": "Japonya → Japon",
+          "tts": "Japan, Japanese"
+        },
+        {
+          "title": "Pakistan → Pakistani",
+          "text": "Pakistan → Pakistanlı",
+          "tts": "Pakistan, Pakistani"
+        },
+        {
+          "title": "Iraq → Iraqi",
+          "text": "Irak → Iraklı",
+          "tts": "Iraq, Iraqi"
+        }
+      ],
+      "activity": {
+        "type": "listeningMcq",
+        "title": "Dinle ve Seç",
+        "tts": {
+          "text": "Amina is from Pakistan. She is Pakistani.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "prompt": "Amina'nın milliyeti nedir?",
+        "options": [
+          "Pakistani",
+          "Japanese",
+          "Iraqi",
+          "French"
+        ],
+        "answerIndex": 0,
+        "speakOptions": true,
+        "showTranscriptOnSuccess": true,
+        "hint": "Kayıtta <b>Pakistan</b> ve <b>Pakistani</b> geçiyor.",
+        "explanation": "Harika! <b>Pakistan → Pakistani</b>."
+      }
+    },
+    {
+      "id": "u2-l-09",
+      "stage": "B",
+      "badge": "Aşama B • Ders 4/10",
+      "title": "Asking About Yourself (Kendini Tanıtma)",
+      "formulaBoxHtml": "<b>Soru:</b> <code>Where are you from?</code><br/><b>Cevap:</b> <code>I'm from Türkiye. I'm Turkish.</code>",
+      "tts": {
+        "text": "Where are you from? I am from Türkiye. I am Turkish.",
+        "lang": "en-US",
+        "label": "Dinle"
+      },
+      "bodyHtml": "<p>Birisi sana <b>Where are you from?</b> diye sorduğunda önce ülkeni, ardından milliyetini söyleyebilirsin.</p>",
+      "activity": {
+        "type": "wordOrder",
+        "title": "Soruyu Oluştur",
+        "prompt": "Kelimeleri doğru sıraya diz: 'Sen nerelisin?'",
+        "words": [
+          "Where",
+          "are",
+          "you",
+          "from?"
+        ],
+        "tts": {
+          "text": "Where are you from?",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "explanation": "Mükemmel! <b>Where are you from?</b>",
+        "answer": "Where are you from?"
+      }
+    },
+    {
+      "id": "u2-l-10",
+      "stage": "B",
+      "badge": "Aşama B • Ders 5/10",
+      "title": "Asking About Friends: He / She",
+      "formulaBoxHtml": "<b>Erkek arkadaş için:</b> <code>Where is he from?</code> → <code>He is from Germany. He is German.</code><br/><b>Kız arkadaş için:</b> <code>Where is she from?</code> → <code>She is from France. She is French.</code>",
+      "tts": {
+        "text": "Where is Clara from? She is from France. She is French.",
+        "lang": "en-US",
+        "label": "Dinle"
+      },
+      "bodyHtml": "<p>Erkek bir arkadaşımızdan söz ederken <b>he</b>, kız bir arkadaşımızdan söz ederken <b>she</b> kullanırız.</p>",
+      "activity": {
+        "type": "mcq",
+        "title": "Diyalogu Tamamla",
+        "prompt": "Ece: Where is Hans from?\nMert: ______ He is German.",
+        "options": [
+          "He is from Germany.",
+          "She is from Germany.",
+          "I am from Japan.",
+          "You are from Spain."
+        ],
+        "answerIndex": 0,
+        "speakOptions": true,
+        "hint": "Hans erkek ismi ve ikinci cümle <b>He is German</b> diyor.",
+        "explanation": "Doğru! <b>He is from Germany. He is German.</b>"
+      }
+    },
+    {
+      "id": "u2-l-11",
+      "stage": "B",
+      "badge": "Aşama B • Ders 6/10",
+      "title": "Guessing Nationalities (Yes / No / Maybe)",
+      "tts": {
+        "text": "Is she Spanish? Yes, she is! Is he British? No, he isn't. Maybe he is American!",
+        "lang": "en-US",
+        "label": "Dinle"
+      },
+      "bodyHtml": "<p>Birinin milliyetini tahmin ederken <b>Is he/she ...?</b> diye sorarız. Emin değilsek <b>Maybe!</b> (Belki!) veya <b>I think so!</b> (Sanırım öyle!) diyebiliriz.</p>",
+      "ideaCards": [
+        {
+          "title": "Yes, he is. / Yes, she is.",
+          "text": "Evet, öyle.",
+          "tts": "Yes, he is. Yes, she is."
+        },
+        {
+          "title": "No, he isn't. / No, she isn't.",
+          "text": "Hayır, değil.",
+          "tts": "No, he isn't. No, she isn't."
+        },
+        {
+          "title": "Maybe!",
+          "text": "Belki!",
+          "tts": "Maybe!"
+        },
+        {
+          "title": "I think so!",
+          "text": "Sanırım öyle!",
+          "tts": "I think so!"
+        }
+      ],
+      "activity": {
+        "type": "mcq",
+        "title": "Kısa Cevap Seç",
+        "prompt": "A: Is Sofia from Spain?\nB: ______, she is from Italy. She is Italian.",
+        "options": [
+          "No, she isn't.",
+          "Yes, she is.",
+          "Yes, he is.",
+          "I am Turkish."
+        ],
+        "answerIndex": 0,
+        "speakOptions": true,
+        "hint": "Sofia İspanya'dan değil, İtalya'dan geliyor!",
+        "explanation": "Süper! Olumsuz kısa cevap: <b>No, she isn't.</b>"
+      }
+    },
+    {
+      "id": "u2-l-12",
+      "stage": "B",
+      "badge": "Aşama B • Ders 7/10",
+      "title": "Directions on the Compass (Pusula Yönleri)",
+      "svgHtml": "<svg viewBox=\"0 0 600 250\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:600px;border-radius:14px;background:#eff6ff;border:2px solid #93c5fd;\">\n  <text x=\"300\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#1e3a8a\">Compass Directions in Türkiye</text>\n  <circle cx=\"300\" cy=\"135\" r=\"78\" fill=\"#fff\" stroke=\"#2563eb\" stroke-width=\"3\"/>\n  <polygon points=\"300,68 312,135 300,122 288,135\" fill=\"#ef4444\"/>\n  <polygon points=\"300,202 312,135 300,148 288,135\" fill=\"#64748b\"/>\n  <polygon points=\"233,135 300,123 287,135 300,147\" fill=\"#3b82f6\"/>\n  <polygon points=\"367,135 300,123 313,135 300,147\" fill=\"#10b981\"/>\n  <circle cx=\"300\" cy=\"135\" r=\"7\" fill=\"#1e293b\"/>\n  <g font-family=\"sans-serif\" font-weight=\"bold\" font-size=\"14\" text-anchor=\"middle\">\n    <text x=\"300\" y=\"52\" fill=\"#dc2626\">NORTH (Sinop)</text>\n    <text x=\"300\" y=\"232\" fill=\"#334155\">SOUTH (Antalya)</text>\n    <text x=\"120\" y=\"140\" fill=\"#1d4ed8\">WEST (İzmir)</text>\n    <text x=\"480\" y=\"140\" fill=\"#047857\">EAST (Van)</text>\n  </g>\n</svg>",
+      "tts": {
+        "text": "North, South, East, West!",
+        "lang": "en-US",
+        "label": "Yönleri Dinle"
+      },
+      "bodyHtml": "<p>Haritada şehirlerin yerini söylerken 4 ana yönü kullanırız:</p>",
+      "ideaCards": [
+        {
+          "title": "North",
+          "text": "Kuzey (Sinop is in the north)",
+          "tts": "North"
+        },
+        {
+          "title": "South",
+          "text": "Güney (Antalya is in the south)",
+          "tts": "South"
+        },
+        {
+          "title": "East",
+          "text": "Doğu (Van is in the east)",
+          "tts": "East"
+        },
+        {
+          "title": "West",
+          "text": "Batı (İzmir is in the west)",
+          "tts": "West"
+        }
+      ],
+      "activity": {
+        "type": "fillBlank",
+        "title": "Şehrin Yönünü Yaz",
+        "prompt": "Antalya is in the ___ of Türkiye.",
+        "wordBank": [
+          "south",
+          "north",
+          "east",
+          "west"
+        ],
+        "answer": "south",
+        "tts": {
+          "text": "Antalya is in the south of Türkiye.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "Yukarıdaki pusulada Antalya hangi yönde görünüyor?",
+        "explanation": "Harika! Antalya Türkiye'nin güneyindedir: <b>in the south</b>."
+      }
+    },
+    {
+      "id": "u2-l-13",
+      "stage": "B",
+      "badge": "Aşama B • Ders 8/10",
+      "title": "Where Is İzmir? (Şehirleri Haritada Bulma)",
+      "image": "assets/img/g4_ing_u2_turkey_compass.webp",
+      "tts": {
+        "text": "Where is İzmir? It is in the west of Türkiye. Where is Van? It is in the east.",
+        "lang": "en-US",
+        "label": "Dinle"
+      },
+      "formulaBoxHtml": "<b>Şehir Yeri Sorma:</b> <code>Where is ...?</code> → <code>It is in the north / south / east / west.</code>",
+      "bodyHtml": "<p>Ülkemizin güzel şehirlerinin hangi yönde olduğunu İngilizce söyleyelim!</p>",
+      "activity": {
+        "type": "mcq",
+        "title": "Harita Sorusu",
+        "prompt": "A: Where is Van?\nB: It is in the ______ of Türkiye.",
+        "options": [
+          "east",
+          "west",
+          "south",
+          "north"
+        ],
+        "answerIndex": 0,
+        "speakOptions": true,
+        "hint": "Van Türkiye'nin doğusundadır (Doğu = <b>east</b>).",
+        "explanation": "Doğru! <b>Van is in the east of Türkiye.</b>"
+      }
+    },
+    {
+      "id": "u2-l-14",
+      "stage": "B",
+      "badge": "Aşama B • Ders 9/10",
+      "title": "Sort It Out: Country or Nationality?",
+      "bodyHtml": "<p>Karışık verilen kelimeleri <b>Country</b> (Ülke) ve <b>Nationality</b> (Milliyet) kutularına ayıralım!</p>",
+      "activity": {
+        "type": "sortBuckets",
+        "title": "Ülke mi, Milliyet mi?",
+        "prompt": "Her kelimeyi doğru kutuya yerleştir:",
+        "buckets": [
+          {
+            "id": "country",
+            "label": "🗺️ Country (Ülke)"
+          },
+          {
+            "id": "nat",
+            "label": "🏷️ Nationality (Milliyet)"
+          }
+        ],
+        "items": [
+          {
+            "id": "s1",
+            "text": "Japan",
+            "bucket": "country"
+          },
+          {
+            "id": "s2",
+            "text": "Turkish",
+            "bucket": "nat"
+          },
+          {
+            "id": "s3",
+            "text": "Spain",
+            "bucket": "country"
+          },
+          {
+            "id": "s4",
+            "text": "French",
+            "bucket": "nat"
+          },
+          {
+            "id": "s5",
+            "text": "Germany",
+            "bucket": "country"
+          },
+          {
+            "id": "s6",
+            "text": "Italian",
+            "bucket": "nat"
+          }
+        ],
+        "explanation": "Mükemmel! Ülkelerle milliyetleri hiç karıştırmıyorsun!"
+      }
+    },
+    {
+      "id": "u2-l-15",
+      "stage": "B",
+      "badge": "Aşama B • Ders 10/10",
+      "title": "23 Nisan Festival Interview (Ders Sonu Senaryosu)",
+      "image": "assets/img/g4_ing_u2_cover.webp",
+      "bodyHtml": "<p>23 Nisan çocuk şenliğindeki röportajı dinle ve doğru bilgiyi yakala!</p>",
+      "activity": {
+        "type": "listeningMcq",
+        "title": "Röportajı Dinle",
+        "tts": {
+          "text": "Hello! I am Elif. I am from İzmir, in the west of Türkiye. My new friend Leo is from Britain. He is British!",
+          "lang": "en-US",
+          "label": "Röportajı Dinle"
+        },
+        "prompt": "Ses kaydına göre Leo nereden geliyor?",
+        "options": [
+          "Britain (British)",
+          "France (French)",
+          "Italy (Italian)",
+          "Japan (Japanese)"
+        ],
+        "answerIndex": 0,
+        "speakOptions": true,
+        "showTranscriptOnSuccess": true,
+        "hint": "<i>'My new friend Leo is from...'</i> cümlesine dikkat et.",
+        "explanation": "Tebrikler! Unit 2 dersini başarıyla tamamladın!"
+      }
+    }
+  ]
+}

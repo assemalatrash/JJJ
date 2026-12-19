@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2. Bölüm: Alıştırmalar ve Etkinlikler — JJJ</title>
+  <link rel="stylesheet" href="css/theme.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <a href="index.html" class="btn btn-outline btn-sm">← Ana Sayfa</a>
+        <span id="pageTitle" style="font-weight:800;">Alıştırmalar ve Etkinlikler</span>
+      </div>
+      <div class="hud-group">
+        <span class="hud-pill" id="streakPill">🔥 Seri: 0</span>
+        <div class="hud-group" id="hudMount"></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="slideMeta" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;"></div>
+    <div class="progress-wrap"><div class="progress-bar" id="progBar" style="width:0%"></div></div>
+    <div id="quickChallengeBarMount"></div>
+    <div id="resumeMount"></div>
+    <div id="slideDotsMount" class="slide-dots" style="margin-bottom:14px;"></div>
+    <div id="slideMount"></div>
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-top:16px;gap:12px;">
+      <button class="btn btn-outline" id="btnPrev">← Önceki Etkinlik</button>
+      <button class="btn btn-primary" id="btnNext">Sonraki Etkinlik →</button>
+    </div>
+  </main>
+
+  <footer class="site-footer" id="siteFooter"></footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/engine-core.js"></script>
+  <script src="js/live-sims.js"></script>
+  <script>
+    (async function () {
+      const sectionStartedAt = Date.now();
+      const rawUnit = (new URLSearchParams(location.search).get("unit") || "G4-MAT-U3").trim().toUpperCase();
+      const unitKey = /^G\d+-[A-Z]+-U\d+$/.test(rawUnit) ? rawUnit : "G4-MAT-U3";
+      AssemEngine.renderTopbarHUD();
+
+      let data;
+      try {
+        data = await AssemEngine.loadLessonJson(`${unitKey}-PRACTICE.json`);
+      } catch (e) {
+        document.getElementById("slideMount").innerHTML = `<div class="card"><h2>Hata</h2><p>${AssemEngine.escapeHtml(e.message)}</p><a href="index.html" class="btn btn-primary">Ana Sayfaya Dön</a></div>`;
+        return;
+      }
+
+      const qcBar = document.getElementById("quickChallengeBarMount");
+      if (qcBar) {
+        qcBar.innerHTML = `<div class="quick-challenge-bar"><span>⚔️ <strong>Arkadaşınla veya sınıfınla bu bölümde yarışmak ister misin?</strong> <small style="color:var(--text-muted);">(+25% bonus altın 🪙)</small></span><a class="btn btn-purple btn-sm" href="${AssemEngine.getQuickChallengeUrl(unitKey, "PRACTICE")}">🚀 Bu Bölümde Meydan Oku</a></div>`;
+      }
+      document.getElementById("pageTitle").textContent = `2. Bölüm: ${data.meta.title}`;
+      let idx = 0;
+      let streak = 0;
+      let totalRetries = 0;
+      const solved = {};
+      const labDoneSlides = new Set();
+      const gameDoneSlides = new Set();
+
+      const CHEERS = [
+        "🎉 Vay canına! Zekân ışık hızında çalışıyor!",
+        "🚀 Süper şampiyonsun! Bir sonraki göreve hazırsın!",
+        "🌟 Harika hamle! Kitaptaki bu soru tipini tamamen çözdün!",
+        "🏆 Alkışlar sana! Hem hızlı hem hatasız!"
+      ];
+
+      function onCorrect(slideIdx) {
+        streak++;
+        document.getElementById("streakPill").textContent = `🔥 Seri: ${streak}`;
+        if (!solved[slideIdx]) {
+          solved[slideIdx] = true;
+          const sl = data.slides[slideIdx];
+          if (sl && sl.liveSim) labDoneSlides.add(slideIdx);
+          if (sl && sl.activity && (sl.activity.type === "crossword" || sl.activity.type === "conceptPuzzle")) {
+            gameDoneSlides.add(slideIdx);
+          }
+          AssemEngine.addRewards(30, 20);
+        }
+        if (streak % 3 === 0) {
+          AssemEngine.fireFireworks(3);
+          AssemEngine.sfx.fanfare();
+        } else {
+          AssemEngine.celebrateStep();
+        }
+      }
+
+      function onWrong() {
+        streak = 0;
+        totalRetries++;
+        document.getElementById("streakPill").textContent = `🔥 Seri: 0`;
+        AssemEngine.sfx.wrong();
+      }
+
+      function renderSlide(opts = {}) {
+        const s = data.slides[idx];
+        const total = data.slides.length;
+        if (!opts.skipSaveResume) {
+          AssemEngine.saveResumeState(unitKey, "PRACTICE", { slideIdx: idx, doneSlides: Object.keys(solved).map(Number), totalSlides: data.slides.length });
+        }
+        const dotsEl = document.getElementById("slideDotsMount");
+        if (dotsEl) {
+          dotsEl.innerHTML = data.slides.map((_, di) => {
+            const isDone = !!solved[di];
+            const isCur = di === idx;
+            return `<button type="button" class="slide-dot ${isDone ? "done" : ""} ${isCur ? "active" : ""}" data-jump="${di}" title="Slayt ${di + 1}">${isDone ? "✓" : (di + 1)}</button>`;
+          }).join("");
+          dotsEl.querySelectorAll("[data-jump]").forEach(db => {
+            db.onclick = () => { AssemEngine.tts.stop(); idx = Number(db.dataset.jump); AssemEngine.sfx.click(); renderSlide(); window.scrollTo(0, 0); };
+          });
+        }
+        document.getElementById("slideMeta").innerHTML = `
+          <div><span class="tag green">${s.badge || "Alıştırma"}</span> <span class="tag">${data.meta.grade}. Sınıf • ${data.meta.subject}</span></div>
+          <div style="font-weight:800;color:var(--text-muted);">Etkinlik ${idx + 1} / ${total}</div>
+        `;
+        document.getElementById("progBar").style.width = `${Math.round(((idx + 1) / total) * 100)}%`;
+
+        let html = `<article class="card slide-enter">`;
+        html += `<h1 style="margin:0 0 8px;font-size:1.5rem;">${AssemEngine.formatMathHtml(s.title)}</h1>`;
+        if (s.funIntro) {
+          html += `<p style="margin:0 0 12px;color:var(--text-muted);font-style:italic;">😄 ${AssemEngine.formatMathHtml(s.funIntro)}</p>`;
+        }
+        if (s.tts) {
+          html += AssemEngine.tts.renderAudioBar(s.tts);
+        }
+        if (s.image) {
+          html += `<div class="slide-img-box"><img src="${s.image}" alt="${AssemEngine.escapeHtml(s.title)}" />${s.imageCaption ? `<div class="slide-img-caption">${s.imageCaption}</div>` : ""}</div>`;
+        }
+        if (s.tableHtml) {
+          html += `<div style="overflow-x:auto;margin:10px 0;">${s.tableHtml}</div>`;
+        }
+        if (s.svgHtml) {
+          html += `<div style="margin:12px 0;text-align:center;overflow-x:auto;">${s.svgHtml}</div>`;
+        }
+        if (s.liveSim) {
+          html += `<div id="simMount"></div>`;
+        }
+        if (s.externalLab) {
+          html += AssemEngine.renderExternalLabHtml(s.externalLab);
+        }
+        if (s.externalLabs) {
+          html += AssemEngine.renderExternalLabHtml(s.externalLabs);
+        }
+        html += `<div id="activityMount"></div>`;
+        html += `</article>`;
+
+        document.getElementById("slideMount").innerHTML = html;
+        if (s.liveSim) {
+          AssemLiveSims.mount(document.getElementById("simMount"), s.liveSim, {
+            onMissionComplete: () => { labDoneSlides.add(idx); onCorrect(idx); }
+          });
+        }
+        AssemEngine.tts.bindAudioBars(document.getElementById("slideMount"));
+        mountActivity(document.getElementById("activityMount"), s.activity, idx);
+
+        document.getElementById("btnPrev").disabled = idx === 0;
+        document.getElementById("btnNext").textContent = idx === total - 1 ? "🎆 Alıştırmaları Tamamla ve Sınava Geç!" : "Sonraki Etkinlik →";
+      }
+
+      function renderHintAndSolutionControls(container, act) {
+        const wrap = document.createElement("div");
+        wrap.style.cssText = "margin-top:12px;display:flex;gap:8px;flex-wrap:wrap;";
+        if (act.hint) {
+          const btnHint = document.createElement("button");
+          btnHint.className = "btn btn-outline btn-sm";
+          btnHint.textContent = "💡 Akıllı İpucu Göster";
+          const hintBox = document.createElement("div");
+          hintBox.className = "feedback-banner";
+          hintBox.style.cssText = "width:100%;background:#fef3c7;color:#92400e;border:1px solid #fcd34d;";
+          hintBox.innerHTML = `💡 <strong>İpucu:</strong> ${AssemEngine.formatMathHtml(act.hint)}`;
+          btnHint.onclick = () => { hintBox.classList.toggle("show"); AssemEngine.sfx.click(); };
+          wrap.appendChild(btnHint);
+          container.appendChild(wrap);
+          container.appendChild(hintBox);
+        }
+        if (act.solutionSteps) {
+          const btnSol = document.createElement("button");
+          btnSol.className = "btn btn-outline btn-sm";
+          btnSol.textContent = "📖 Adım Adım Çözümü Gör";
+          const solBox = document.createElement("div");
+          solBox.className = "feedback-banner";
+          solBox.style.cssText = "width:100%;background:#e0f2fe;color:#075985;border:1px solid #7dd3fc;";
+          solBox.innerHTML = `📖 <strong>Adım Adım Çözüm:</strong><br>${AssemEngine.formatMathHtml(act.solutionSteps)}`;
+          btnSol.onclick = () => { solBox.classList.toggle("show"); AssemEngine.sfx.click(); };
+          wrap.appendChild(btnSol);
+          if (!wrap.parentElement) container.appendChild(wrap);
+          container.appendChild(solBox);
+        }
+      }
+
+      function mountActivity(el, act, slideIdx) {
+        if (!act) return;
+        const cheer = CHEERS[slideIdx % CHEERS.length];
+        if (AssemEngine.mountExtraActivity(el, act, {
+          rewardLabel: "+30 XP • +20 🪙",
+          okPrefix: cheer + "<br>",
+          onCorrect: () => onCorrect(slideIdx),
+          onWrong: () => onWrong(),
+          afterRender: (box, a) => renderHintAndSolutionControls(box, a)
+        })) return;
+
+        if (act.type === "mcq" || act.type === "tf") {
+          const opts = act.type === "tf" ? ["Doğru", "Yanlış"] : act.options;
+          el.innerHTML = `
+            <div class="activity-box">
+              <div class="activity-header">
+                <div class="activity-title">🎮 ${act.title || "Etkileşimli Alıştırma"}</div>
+                <span class="tag green">+30 XP • +20 🪙</span>
+              </div>
+              ${act.tts ? AssemEngine.tts.renderAudioBar(act.tts) : ""}
+              <p style="margin:0 0 10px;font-weight:700;">${AssemEngine.formatMathHtml(act.prompt)}</p>
+              <div id="optsWrap"></div>
+              <div class="feedback-banner" id="fbBox"></div>
+            </div>
+          `;
+          const box = el.querySelector(".activity-box");
+          const wrap = el.querySelector("#optsWrap");
+          const fb = el.querySelector("#fbBox");
+          opts.forEach((opt, i) => {
+            const btn = document.createElement("button");
+            btn.className = "option-btn";
+            btn.innerHTML = `<span class="tag">${String.fromCharCode(65 + i)}</span> <span>${AssemEngine.formatMathHtml(opt)}</span>`;
+            btn.onclick = () => {
+              const isOk = act.type === "tf"
+                ? ((i === 0 && act.answer === true) || (i === 1 && act.answer === false))
+                : (i === act.answerIndex);
+              wrap.querySelectorAll("button").forEach(b => b.classList.remove("wrong", "correct"));
+              if (isOk) {
+                btn.classList.add("correct");
+                fb.className = "feedback-banner show ok";
+                fb.innerHTML = `${cheer}<br>${AssemEngine.formatMathHtml(act.explanation || "")}`;
+                onCorrect(slideIdx);
+              } else {
+                btn.classList.add("wrong");
+                fb.className = "feedback-banner show err";
+                fb.innerHTML = `😄 Neredeyse oluyordu! İpucuna göz atıp tekrar deneyebilirsin.`;
+                onWrong();
+              }
+            };
+            if (act.speakOptions) {
+              const row = document.createElement("div");
+              row.className = "option-row";
+              row.appendChild(btn);
+              const sp = document.createElement("span");
+              sp.innerHTML = AssemEngine.tts.renderInlineSpeakBtn({ text: opt, lang: (act.tts && act.tts.lang) || "en-US" });
+              if (sp.firstElementChild) row.appendChild(sp.firstElementChild);
+              wrap.appendChild(row);
+            } else {
+              wrap.appendChild(btn);
+            }
+          });
+          AssemEngine.tts.bindAudioBars(el);
+          renderHintAndSolutionControls(box, act);
+        } else if (act.type === "numeric") {
+          el.innerHTML = `
+            <div class="activity-box">
+              <div class="activity-header">
+                <div class="activity-title">🧮 ${act.title || "Sayısal Alıştırma"}</div>
+                <span class="tag green">+30 XP • +20 🪙</span>
+              </div>
+              <p style="margin:0 0 10px;font-weight:700;">${AssemEngine.formatMathHtml(act.prompt)}</p>
+              <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
+                <input type="text" class="num-input" id="numAns" placeholder="Cevabını yaz..." />
+                ${act.unit ? `<span class="tag">${act.unit}</span>` : ""}
+                <button class="btn btn-primary" id="btnCheckNum">Kontrol Et</button>
+              </div>
+              <div class="feedback-banner" id="fbBox"></div>
+            </div>
+          `;
+          const box = el.querySelector(".activity-box");
+          const fb = el.querySelector("#fbBox");
+          el.querySelector("#btnCheckNum").onclick = () => {
+            const rawVal = el.querySelector("#numAns").value;
+            if (AssemEngine.isNumericMatch(rawVal, act.answer, act.tolerance || 0.01)) {
+              fb.className = "feedback-banner show ok";
+              fb.innerHTML = `${cheer}<br>${AssemEngine.formatMathHtml(act.explanation || "")}`;
+              onCorrect(slideIdx);
+            } else {
+              fb.className = "feedback-banner show err";
+              fb.innerHTML = `😄 Küçük bir hesap hatası olmuş olabilir! İpucunu açıp tekrar dene.`;
+              onWrong();
+            }
+          };
+          renderHintAndSolutionControls(box, act);
+        } else if (act.type === "sortBuckets") {
+          el.innerHTML = `
+            <div class="activity-box">
+              <div class="activity-header">
+                <div class="activity-title">🗂️ ${act.title || "Eşleştirme ve Sınıflandırma Oyunu"}</div>
+                <span class="tag green">+30 XP • +20 🪙</span>
+              </div>
+              <p style="margin:0 0 10px;font-weight:700;">${AssemEngine.formatMathHtml(act.prompt)} <small style="color:var(--text-muted);">(Karta tıkla, sonra doğru kutuya tıkla)</small></p>
+              <div id="chipPool" style="margin-bottom:10px;"></div>
+              <div class="bucket-grid" id="bucketsWrap"></div>
+              <div class="feedback-banner" id="fbBox"></div>
+            </div>
+          `;
+          const box = el.querySelector(".activity-box");
+          let selectedChip = null;
+          let remaining = act.items.length;
+          const pool = el.querySelector("#chipPool");
+          const bWrap = el.querySelector("#bucketsWrap");
+          const fb = el.querySelector("#fbBox");
+
+          act.items.forEach(it => {
+            const c = document.createElement("button");
+            c.className = "chip";
+            c.innerHTML = AssemEngine.formatMathHtml(AssemEngine.escapeHtml(it.label));
+            c.dataset.bucket = it.bucket || it.bucketId || "";
+            c.onclick = () => {
+              pool.querySelectorAll(".chip").forEach(x => x.classList.remove("active"));
+              c.classList.add("active");
+              selectedChip = c;
+              AssemEngine.sfx.click();
+            };
+            pool.appendChild(c);
+          });
+          act.buckets.forEach(b => {
+            const card = document.createElement("div");
+            card.className = "bucket-card";
+            card.innerHTML = `<div style="font-weight:800;margin-bottom:8px;color:var(--primary);">${AssemEngine.formatMathHtml(AssemEngine.escapeHtml(b.label))}</div><div class="bucket-items"></div>`;
+            card.style.cursor = "pointer";
+            card.onclick = () => {
+              if (!selectedChip) return;
+              if (selectedChip.dataset.bucket === b.id) {
+                selectedChip.classList.remove("active");
+                selectedChip.classList.add("placed-ok");
+                selectedChip.disabled = true;
+                card.querySelector(".bucket-items").appendChild(selectedChip);
+                selectedChip = null;
+                remaining--;
+                AssemEngine.sfx.correct();
+                if (remaining === 0) {
+                  fb.className = "feedback-banner show ok";
+                  fb.innerHTML = `${cheer}<br>${AssemEngine.formatMathHtml(act.explanation || "")}`;
+                  onCorrect(slideIdx);
+                }
+              } else {
+                onWrong();
+                fb.className = "feedback-banner show err";
+                fb.textContent = "😄 O kart diğer kutuya göz kırpıyor! Tekrar dene.";
+              }
+            };
+            bWrap.appendChild(card);
+          });
+          renderHintAndSolutionControls(box, act);
+        } else if (act.type === "problem3line" && act.line3 && Array.isArray(act.line3.unitOptions)) {
+          el.innerHTML = `
+            <div class="activity-box">
+              <div class="activity-header">
+                <div class="activity-title">📐 ${act.title || "3 Adımlı Alıştırma Problemi"}</div>
+                <span class="tag green">+30 XP • +20 🪙</span>
+              </div>
+              <p style="margin:0 0 10px;font-weight:700;">${AssemEngine.formatMathHtml(act.prompt)}</p>
+              <div class="p3-wrap">
+                <div class="p3-line"><span class="p3-step-tag">1. Kural</span> ${renderP3Tokens(act.line1 || [])}</div>
+                <div class="p3-line"><span class="p3-step-tag">2. Yerleştirme</span> ${renderP3Tokens(act.line2 || [])}</div>
+                <div class="p3-line">
+                  <span class="p3-step-tag">3. Sonuç</span>
+                  <strong>${AssemEngine.formatMathHtml(act.line3.label || "")}</strong>
+                  <input type="text" class="p3-input" id="p3FinalVal" style="width:120px;" placeholder="Sayı" />
+                  <select class="select-input" id="p3FinalUnit">
+                    <option value="">Birim seç...</option>
+                    ${act.line3.unitOptions.map(u => `<option value="${AssemEngine.escapeHtml(u)}">${AssemEngine.escapeHtml(u)}</option>`).join("")}
+                  </select>
+                </div>
+              </div>
+              <button class="btn btn-primary" id="btnCheckP3" style="margin-top:12px;">Adımları Kontrol Et</button>
+              <div class="feedback-banner" id="fbBox"></div>
+            </div>
+          `;
+          const box = el.querySelector(".activity-box");
+          const fb = el.querySelector("#fbBox");
+          el.querySelector("#btnCheckP3").onclick = () => {
+            let allOk = true;
+            [...(act.line1 || []), ...(act.line2 || [])].forEach(tok => {
+              if (tok.t === "slot") {
+                const sel = el.querySelector(`[data-p3id="${tok.id}"]`);
+                if (!sel || sel.value !== tok.answer) allOk = false;
+              } else if (tok.t === "input") {
+                const inp = el.querySelector(`[data-p3id="${tok.id}"]`);
+                if (!AssemEngine.isNumericMatch(inp ? inp.value : "", tok.answer, 0.01)) allOk = false;
+              }
+            });
+            const fUnit = el.querySelector("#p3FinalUnit").value;
+            if (!AssemEngine.isNumericMatch(el.querySelector("#p3FinalVal").value, act.line3.answer, act.line3.tolerance || 0.01)) allOk = false;
+            if (fUnit !== act.line3.unit) allOk = false;
+            if (allOk) {
+              fb.className = "feedback-banner show ok";
+              fb.innerHTML = `${cheer}<br>${AssemEngine.formatMathHtml(act.explanation || "")}`;
+              onCorrect(slideIdx);
+            } else {
+              fb.className = "feedback-banner show err";
+              fb.innerHTML = `😄 Adımlardan birini tekrar kontrol et! İstersen ipucundan destek alabilirsin.`;
+              onWrong();
+            }
+          };
+          renderHintAndSolutionControls(box, act);
+        }
+      }
+
+      function renderP3Tokens(tokens) {
+        return tokens.map(tok => {
+          if (tok.t === "text") return `<span>${AssemEngine.formatMathHtml(tok.v)}</span>`;
+          if (tok.t === "slot") return `<select class="select-input" data-p3id="${tok.id}"><option value="">Seç...</option>${tok.options.map(o => `<option value="${o}">${o}</option>`).join("")}</select>`;
+          if (tok.t === "input") return `<input type="text" class="p3-input" data-p3id="${tok.id}" style="width:92px;" placeholder="?" />`;
+          return "";
+        }).join(" ");
+      }
+
+      document.getElementById("btnPrev").onclick = () => { AssemEngine.tts.stop(); if (idx > 0) { idx--; AssemEngine.sfx.click(); renderSlide(); window.scrollTo(0, 0); } };
+      document.getElementById("btnNext").onclick = async () => {
+        AssemEngine.tts.stop();
+        if (idx < data.slides.length - 1) {
+          idx++; AssemEngine.sfx.click(); renderSlide(); window.scrollTo(0, 0);
+        } else {
+          const doneCount = Object.keys(solved).length;
+          const actSlidesCount = data.slides.filter(sl => sl && sl.activity).length || data.slides.length;
+          const pct = Math.min(100, Math.round((doneCount / actSlidesCount) * 100));
+          AssemEngine.celebrateStage();
+          AssemEngine.clearResumeState(unitKey, "PRACTICE");
+          AssemEngine.markQuestDone("q_section");
+          if (doneCount > 0) {
+            AssemEngine.submitHonorEntry({ grade: data.meta.grade, unitKey, section: "PRACTICE", score: pct, doneCount, elapsedSec: Math.max(1, Math.round((Date.now() - sectionStartedAt) / 1000)) });
+          }
+          await AssemEngine.saveSectionProgress(unitKey, "PRACTICE", pct, {
+            doneCount,
+            totalSlides: data.slides.length,
+            totalRetries,
+            labsCompleted: labDoneSlides.size,
+            gamesCompleted: gameDoneSlides.size
+          });
+          document.getElementById("slideMount").innerHTML = `
+            <div class="card" style="text-align:center;padding:34px 20px;">
+              <div style="font-size:3.4rem;margin-bottom:8px;">🎆</div>
+              <h1 style="margin:0 0 8px;">Alıştırmalar ve Etkinlikler Tamamlandı!</h1>
+              <p style="font-size:1.05rem;color:var(--text-muted);max-width:580px;margin:0 auto 18px;">
+                ${data.slides.length} etkinlikten <strong>${doneCount}</strong> tanesini başarıyla tamamladın (Toplam tekrar denemesi: ${totalRetries}). Şimdi <strong>3. Bölüm: Değerlendirme Sınavı</strong> ile sertifikanı kapma zamanı!
+              </p>
+              <div style="display:flex;justify-content:center;gap:12px;flex-wrap:wrap;">
+                <a href="quiz.html?unit=${encodeURIComponent(unitKey)}" class="btn btn-purple">📝 3. Bölüme Geç: Değerlendirme Sınavı</a>
+                <a href="${AssemEngine.getQuickChallengeUrl(unitKey, "PRACTICE")}" class="btn btn-purple">⚔️ Bu Bölümü Arkadaşla Yarış</a>
+                <a href="honor-board.html?unit=${encodeURIComponent(unitKey)}&section=PRACTICE&grade=${encodeURIComponent(data.meta.grade)}" class="btn btn-primary">🏆 Onur Panosunu Gör</a>
+                <button type="button" class="btn btn-accent" id="btnShareResult">📤 Sonucu Paylaş (Veli Onaylı)</button>
+                <a href="index.html" class="btn btn-outline">🏠 Ana Sayfaya Dön</a>
+              </div>
+            </div>
+          `;
+          document.getElementById("btnPrev").style.display = "none";
+          document.getElementById("btnNext").style.display = "none";
+          const shBtn = document.getElementById("btnShareResult");
+          if (shBtn) shBtn.onclick = () => AssemEngine.openShareModal({ unitTitle: data.meta.title, scoreText: `%${pct}`, badgeText: "ALIŞTIRMALAR BİTTİ!" });
+        }
+      };
+
+      let hasResumeBanner = false;
+      const savedRes = AssemEngine.loadResumeState(unitKey, "PRACTICE");
+      if (savedRes && (savedRes.slideIdx > 0 || (savedRes.doneSlides && savedRes.doneSlides.length > 0)) && savedRes.slideIdx < data.slides.length) {
+        hasResumeBanner = true;
+        (savedRes.doneSlides || []).forEach(i => { solved[i] = true; });
+        const rm = document.getElementById("resumeMount");
+        if (rm) {
+          rm.innerHTML = `
+            <div class="resume-banner">
+              <div>
+                <strong>📌 Kaldığın yer kaydedildi!</strong>
+                <div style="font-size:0.88rem;color:var(--text-muted);">En son <strong>Slayt ${savedRes.slideIdx + 1} / ${data.slides.length}</strong> konumundaydın (${(savedRes.doneSlides||[]).length} görev tamamlandı).</div>
+              </div>
+              <div style="display:flex;gap:8px;flex-wrap:wrap;">
+                <button type="button" class="btn btn-primary btn-sm" id="btnResumeYes">▶️ Kaldığım Yerden Devam Et</button>
+                <button type="button" class="btn btn-outline btn-sm" id="btnResumeRestart">🔄 Baştan Başla</button>
+              </div>
+            </div>
+          `;
+          document.getElementById("btnResumeYes").onclick = () => {
+            idx = savedRes.slideIdx;
+            rm.innerHTML = "";
+            AssemEngine.sfx.click();
+            renderSlide();
+          };
+          document.getElementById("btnResumeRestart").onclick = () => {
+            Object.keys(solved).forEach(k => delete solved[k]);
+            idx = 0;
+            AssemEngine.clearResumeState(unitKey, "PRACTICE");
+            rm.innerHTML = "";
+            AssemEngine.sfx.click();
+            renderSlide();
+          };
+        }
+      }
+      renderSlide({ skipSaveResume: hasResumeBanner });
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,708 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Türkçe",
+    "subjectId": "TUR",
+    "unit": 8,
+    "lang": "tr",
+    "coverImage": "assets/img/g4_tur_u8_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-TUR-U8-PRACTICE",
+    "title": "8. Tema: Bilim ve Teknoloji — Kapsamlı Alıştırmalar",
+    "subtitle": "Paragraf Yapısı • Başlık ve Görselden Tahmin • Akıllı İşaretler • Koyu Yazılan İfadeler • Kullanım Kılavuzu ve Broşür • Dijital Mahremiyet"
+  },
+  "slides": [
+    {
+      "title": "Alıştırma 1: Paragrafta Ana Düşünce",
+      "funIntro": "Kısa paragrafın temel mesajını yakala!",
+      "hint": "Paragraf: 'Bilim insanları deney yaparken bazen onlarca kez yanılırlar. Ancak her yanlış sonuç, doğruya giden yolda yeni bir ipucu sunar. Önemli olan merakı kaybetmeden denemeye devam etmektir.'",
+      "solutionSteps": "<ol><li>Ana düşünce: Bilimde yanılmak doğaldır, önemli olan pes etmeden araştırmayı sürdürmektir.</li></ol>",
+      "explanation": "Ana düşünce, paragrafın yazılma amacı ve temel mesajıdır.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Yukarıdaki paragrafın ANA DÜŞÜNCESİ nedir?",
+        "options": [
+          "Bilimde hatalardan ders çıkarıp pes etmeden çalışmak gerekir.",
+          "Deneyler sadece tek seferde başarılı olur.",
+          "Bilim insanları hiç hata yapmaz.",
+          "Laboratuvarlar çok büyüktür."
+        ],
+        "answerIndex": 0
+      },
+      "image": "assets/img/g4_tur_u8_cover.webp"
+    },
+    {
+      "title": "Alıştırma 2: Paragrafın Akışını Bozan Cümle (1)",
+      "funIntro": "Konu dışına çıkan cümleyi bul!",
+      "hint": "Paragraf teleskopları anlatıyor; ilgisiz cümleyi yakala!",
+      "solutionSteps": "<ol><li>'(3) En sevdiğim meyve çilektir.' cümlesi teleskoplarla ilgisizdir.</li></ol>",
+      "explanation": "Bir paragraftaki tüm cümleler aynı konuya hizmet etmelidir.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "(1) Teleskoplar uzak yıldızları incelememizi sağlar. (2) İlk teleskoplar merceklerle yapılmıştır. (3) En sevdiğim meyve çilektir. (4) Günümüzde uzayda bile teleskoplar vardır. Hangi cümle akışı bozar?",
+        "options": [
+          "1. cümle",
+          "3. cümle",
+          "2. cümle",
+          "4. cümle"
+        ],
+        "answerIndex": 1
+      },
+      "svgHtml": "<svg viewBox=\"0 0 680 155\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:680px;height:auto;border-radius:14px;background:#eef2ff;border:1px solid #f1f5f9;\"><text x=\"340.0\" y=\"29\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1e293b\">Paragraf Kontrol Listesi</text><rect x=\"20\" y=\"48\" width=\"149\" height=\"86\" rx=\"12\" fill=\"#ffffff\" stroke=\"#6366f1\" stroke-width=\"2\"/><text x=\"94.5\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#6366f1\">1. Girinti</text><text x=\"94.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Satır başından içeriden başlar</text><rect x=\"183\" y=\"48\" width=\"149\" height=\"86\" rx=\"12\" fill=\"#ffffff\" stroke=\"#6366f1\" stroke-width=\"2\"/><text x=\"257.5\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#6366f1\">2. Tek Konu</text><text x=\"257.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Bütün cümleler bağlantılı</text><rect x=\"346\" y=\"48\" width=\"149\" height=\"86\" rx=\"12\" fill=\"#ffffff\" stroke=\"#6366f1\" stroke-width=\"2\"/><text x=\"420.5\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#6366f1\">3. Ana Düşünce</text><text x=\"420.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Net bir temel mesaj</text><rect x=\"509\" y=\"48\" width=\"149\" height=\"86\" rx=\"12\" fill=\"#ffffff\" stroke=\"#6366f1\" stroke-width=\"2\"/><text x=\"583.5\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#6366f1\">4. Yardımcı Fikir</text><text x=\"583.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Örnek ve kanıtlar</text></svg>"
+    },
+    {
+      "title": "Alıştırma 3: Paragrafın Akışını Bozan Cümle (2)",
+      "funIntro": "İkinci bir akış testi!",
+      "hint": "Paragraf rüzgâr enerjisinden bahsediyor.",
+      "solutionSteps": "<ol><li>'(2) Kardeşim dün bisiklet sürdü.' cümlesi konuyla ilgisizdir.</li></ol>",
+      "explanation": "İlgisiz cümle çıkarıldığında paragraf bütünlüğüne kavuşur.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "(1) Rüzgâr türbinleri havayı kirletmeden elektrik üretir. (2) Kardeşim dün bisiklet sürdü. (3) Rüzgârlı tepelere bu türbinlerden kurulur. (4) Böylece yenilenebilir enerji elde edilir. Akışı bozan cümle hangisidir?",
+        "options": [
+          "1. cümle",
+          "3. cümle",
+          "2. cümle",
+          "4. cümle"
+        ],
+        "answerIndex": 2
+      }
+    },
+    {
+      "title": "Alıştırma 4: Paragrafın İlk Cümlesi",
+      "funIntro": "Hangi cümle yeni bir paragrafın BAŞI olabilir?",
+      "hint": "'Bu nedenle, ayrıca, kısacası' ile başlayan cümleler ilk cümle olamaz!",
+      "solutionSteps": "<ol><li>'Matbaanın icadı kitapların hızla çoğalmasını sağladı.' bağımsız bir giriş cümlesidir.</li></ol>",
+      "explanation": "Paragrafın giriş cümlesi kendinden önce başka bir cümleye bağlı olmaz.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Aşağıdakilerden hangisi bir paragrafın GİRİŞ cümlesi olabilir?",
+        "options": [
+          "Bu yüzden teknolojiyi dikkatli kullanmalıyız.",
+          "Ayrıca tabletler de çok yaygındır.",
+          "Kısacası her icat önemlidir.",
+          "Matbaanın icadı kitapların hızla çoğalmasını sağladı."
+        ],
+        "answerIndex": 3
+      }
+    },
+    {
+      "title": "Alıştırma 5: Yardımcı Düşünce Nedir?",
+      "funIntro": "Ana düşünceyi destekleyen örneklere ne denir?",
+      "hint": "Paragrafta ana fikri açıklayan, örnekleyen cümleler...",
+      "solutionSteps": "<ol><li>Bunlara 'yardımcı düşünceler' denir.</li></ol>",
+      "explanation": "Yardımcı düşünceler ana düşünceyi daha anlaşılır ve ikna edici kılar.",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Boşluğu Tamamla",
+        "prompt": "Paragrafta ana düşünceyi örneklerle açıklayıp destekleyen ifadelere ____ denir.",
+        "wordBank": [
+          "yardımcı düşünce",
+          "kısaltma",
+          "akıllı işaret",
+          "başlık"
+        ],
+        "answer": "yardımcı düşünce"
+      }
+    },
+    {
+      "title": "Alıştırma 6: Paragraf Biçimi",
+      "funIntro": "Yeni bir düşünceye geçerken ne yaparız?",
+      "hint": "Alt satıra geçip satır başından biraz içeriden yeni paragraf başlatırız!",
+      "solutionSteps": "<ol><li>Yeni bir konuya veya fikre geçerken yeni paragraf açılır.</li></ol>",
+      "explanation": "Paragraf düzeni metnin okunmasını kolaylaştırır.",
+      "activity": {
+        "type": "tf",
+        "title": "Doğru mu, Yanlış mı?",
+        "prompt": "Bir yazıda farklı bir düşünceye geçildiğinde yeni bir paragrafa başlanır.",
+        "answer": true
+      }
+    },
+    {
+      "title": "Alıştırma 7: Dinleme — Aziz Sancar ve Azim",
+      "funIntro": "Bilim insanlarının çalışma disiplinini anlatan özgün metni dinle!",
+      "hint": "Metnin ana mesajına dikkat et.",
+      "solutionSteps": "<ol><li>Başarı tesadüf değil; merak, disiplinli çalışma ve asla vazgeçmemenin sonucudur.</li></ol>",
+      "explanation": "Bilim insanlarının yaşam öyküleri bize çalışma azmi kazandırır.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Dinlediğin metne göre bilimsel başarıya ulaşmanın temel yolu nedir?",
+        "options": [
+          "Merak etmek, düzenli çalışmak ve vazgeçmemek",
+          "Hiç kitap okumamak",
+          "Sadece şansa güvenmek",
+          "Zorlanınca hemen bırakmak"
+        ],
+        "answerIndex": 0
+      },
+      "tts": {
+        "text": "Nobel Kimya Ödülü kazanan Türk bilim insanı Aziz Sancar, çocukluğundan beri çok meraklı ve çalışkan bir öğrenciydi. Yıllarca laboratuvarda hücrelerin kendi DNA'sını nasıl onardığını sabırla araştırdı. Gençlere her zaman şu öğüdü verdi: 'Çok çalışın, bilime inanın ve merakınızı hiç kaybetmeyin.'",
+        "lang": "tr-TR",
+        "label": "Metni Dinle"
+      }
+    },
+    {
+      "title": "Alıştırma 8: Başlıktan Konu Tahmini (1)",
+      "funIntro": "Başlığı oku ve içeriği tahmin et!",
+      "hint": "'Mikroskobun Altındaki Gizli Dünya'",
+      "solutionSteps": "<ol><li>Mikroskop gözle görülmeyen çok küçük canlıları/yapıları incelemeye yarar.</li></ol>",
+      "explanation": "Başlık, metnin içeriği hakkında en güçlü ilk ipucudur.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "'Mikroskobun Altındaki Gizli Dünya' başlıklı metin ne hakkında olabilir?",
+        "options": [
+          "Yüksek dağların tepeleri",
+          "Gözle görülmeyen mikroorganizmalar ve hücreler",
+          "Uçak yolculuğu",
+          "Eski masallar"
+        ],
+        "answerIndex": 1
+      }
+    },
+    {
+      "title": "Alıştırma 9: Başlıktan Konu Tahmini (2)",
+      "funIntro": "İkinci bir başlık tahmini!",
+      "hint": "'Kızıl Gezegene Yolculuk'",
+      "solutionSteps": "<ol><li>'Kızıl Gezegen' Mars'tır; metin Mars'a gönderilen uzay araçlarını anlatabilir.</li></ol>",
+      "explanation": "Ön bilgilerimizi başlıkla birleştirerek isabetli tahminler yaparız.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "'Kızıl Gezegene Yolculuk' başlıklı bir bilim yazısı hangi gezegenle ilgilidir?",
+        "options": [
+          "Venüs",
+          "Neptün",
+          "Mars",
+          "Merkür"
+        ],
+        "answerIndex": 2
+      }
+    },
+    {
+      "title": "Alıştırma 10: Görselden Tahmin",
+      "funIntro": "Bir metnin yanında güneş panelli bir ev çizimi varsa...",
+      "hint": "Güneş ışığından elektrik üreten çevre dostu evler!",
+      "solutionSteps": "<ol><li>Görseller metnin konusunu ve önemli kavramlarını destekler.</li></ol>",
+      "explanation": "Okuma öncesi başlık ve görselleri incelemek anlamayı %30'a kadar artırır.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Bir dergi sayfasında çatısında güneş panelleri olan bir ev görseli varsa metnin konusu ne olabilir?",
+        "options": [
+          "Müzik aletleri",
+          "Denizaltı keşifleri",
+          "Kışlık örgü modelleri",
+          "Güneş enerjisiyle temiz elektrik üretimi"
+        ],
+        "answerIndex": 3
+      }
+    },
+    {
+      "title": "Alıştırma 11: Bilimsel Araçları Eşleştir",
+      "funIntro": "Dört bilimsel aracı göreviyle eşleştir!",
+      "hint": "Teleskop, mikroskop, pusula, termometre.",
+      "solutionSteps": "<ol><li>Her araç farklı bir ölçüm veya gözlem yapar.</li></ol>",
+      "explanation": "Bilimsel araçlar duyularımızın sınırlarını aşmamızı sağlar.",
+      "activity": {
+        "type": "matchPairs",
+        "title": "Eşleştir",
+        "prompt": "Bilimsel araçları görevleriyle eşleştir.",
+        "pairs": [
+          {
+            "id": "p1",
+            "left": "Teleskop",
+            "right": "Uzak gök cisimlerini gözlemler"
+          },
+          {
+            "id": "p2",
+            "left": "Mikroskop",
+            "right": "Çok küçük yapıları büyütür"
+          },
+          {
+            "id": "p3",
+            "left": "Termometre",
+            "right": "Sıcaklığı ölçer"
+          },
+          {
+            "id": "p4",
+            "left": "Pusula",
+            "right": "Yön bulmamızı sağlar"
+          }
+        ]
+      }
+    },
+    {
+      "title": "Alıştırma 12: Tahmin Doğru/Yanlış",
+      "funIntro": "Tahminimiz metni okuyunca kontrol edilmeli mi?",
+      "hint": "Evet! Okuduktan sonra tahminimizle gerçek içeriği karşılaştırırız.",
+      "solutionSteps": "<ol><li>Bu yöntem aktif ve eleştirel okuma becerisi kazandırır.</li></ol>",
+      "explanation": "Tahmin et – Oku – Kontrol et döngüsü harika bir okuma stratejisidir.",
+      "activity": {
+        "type": "tf",
+        "title": "Doğru mu, Yanlış mı?",
+        "prompt": "Metni okumadan önce başlıktan tahmin yapıp okuduktan sonra tahminimizi kontrol etmek anlamayı güçlendirir.",
+        "answer": true
+      }
+    },
+    {
+      "title": "Alıştırma 13: Akıllı İşaretler — Genel İzleyici",
+      "funIntro": "Ekranda yeşil 'Genel İzleyici' simgesi çıktı!",
+      "hint": "Her yaştan izleyici için uygun demek.",
+      "solutionSteps": "<ol><li>Ailecek güvenle izlenebilecek programlarda 'Genel İzleyici' işareti bulunur.</li></ol>",
+      "explanation": "Akıllı işaretler bilinçli medya kullanımı için tasarlanmıştır.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Ekranda 'Genel İzleyici' akıllı işareti görünmesi ne anlama gelir?",
+        "options": [
+          "Program her yaştan izleyici için uygundur.",
+          "Sadece yetişkinler izleyebilir.",
+          "Programda korku ögeleri vardır.",
+          "Ses kapalı izlenmelidir."
+        ],
+        "answerIndex": 0
+      },
+      "svgHtml": "<svg viewBox=\"0 0 680 150\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:680px;height:auto;border-radius:14px;background:#ffffff;border:1px solid #e2e8f0;\"><text x=\"340\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0f172a\">Akıllı İşaretler Rehberi</text><circle cx=\"92\" cy=\"76\" r=\"28\" fill=\"#10b981\"/><text x=\"92\" y=\"83\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"20\" font-weight=\"800\" fill=\"#ffffff\">G</text><text x=\"92\" y=\"120\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">Genel İzleyici</text><text x=\"92\" y=\"137\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#64748b\">Her yaşa uygun</text><circle cx=\"257\" cy=\"76\" r=\"28\" fill=\"#3b82f6\"/><text x=\"257\" y=\"83\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"20\" font-weight=\"800\" fill=\"#ffffff\">7+</text><text x=\"257\" y=\"120\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">7 Yaş ve Üzeri</text><text x=\"257\" y=\"137\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#64748b\">7+ yaş grubu</text><circle cx=\"422\" cy=\"76\" r=\"28\" fill=\"#f59e0b\"/><text x=\"422\" y=\"83\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"20\" font-weight=\"800\" fill=\"#ffffff\">13+</text><text x=\"422\" y=\"120\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">13 Yaş ve Üzeri</text><text x=\"422\" y=\"137\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#64748b\">13+ yaş grubu</text><circle cx=\"587\" cy=\"76\" r=\"28\" fill=\"#ef4444\"/><text x=\"587\" y=\"83\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"20\" font-weight=\"800\" fill=\"#ffffff\">!</text><text x=\"587\" y=\"120\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">Olumsuz Örnek</text><text x=\"587\" y=\"137\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#64748b\">Dikkat gerektirir</text></svg>"
+    },
+    {
+      "title": "Alıştırma 14: Akıllı İşaretler — Yaş Sınırı",
+      "funIntro": "10 yaşındaki bir öğrenci hangi işareti görünce programı izlememelidir?",
+      "hint": "10 yaş, 13'ten küçüktür!",
+      "solutionSteps": "<ol><li>'13+' ve '18+' işaretli yayınlar 10 yaşındaki çocuklar için uygun değildir.</li></ol>",
+      "explanation": "Yaş işaretlerine uymak zihinsel ve duygusal sağlığımızı korur.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "10 yaşındaki bir çocuk aşağıdaki akıllı işaretlerden hangisini taşıyan yayını İZLEMEMELİDİR?",
+        "options": [
+          "Genel İzleyici",
+          "13+",
+          "7+",
+          "Eğitici çocuk belgeseli (Genel İzleyici)"
+        ],
+        "answerIndex": 1
+      }
+    },
+    {
+      "title": "Alıştırma 15: Akıllı İşaret — Olumsuz Örnek",
+      "funIntro": "Ünlem veya olumsuz örnek işareti ne uyarısı verir?",
+      "hint": "Programda çocukların taklit etmemesi gereken yanlış davranışlar bulunabilir.",
+      "solutionSteps": "<ol><li>Bu işareti görünce bir aile büyüğüne danışmalıyız.</li></ol>",
+      "explanation": "Akıllı işaretler koruyucu bir kalkan gibidir.",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Boşluğu Tamamla",
+        "prompt": "İçeriğinde çocukların örnek almaması gereken yanlış davranışlar bulunabileceğini gösteren akıllı işaret ____ işaretidir.",
+        "wordBank": [
+          "Olumsuz Örnek",
+          "Genel İzleyici",
+          "7+",
+          "Geri Dönüşüm"
+        ],
+        "answer": "Olumsuz Örnek"
+      }
+    },
+    {
+      "title": "Alıştırma 16: Akıllı İşaret Eşleştirme",
+      "funIntro": "Dört akıllı işareti anlamıyla eşleştir!",
+      "hint": "Genel İzleyici, 7+, 13+, Şiddet/Korku.",
+      "solutionSteps": "<ol><li>Her işareti doğru açıklamayla birleştir.</li></ol>",
+      "explanation": "Program başlamadan köşedeki işaretlere bakmayı alışkanlık edinelim.",
+      "activity": {
+        "type": "matchPairs",
+        "title": "Eşleştir",
+        "prompt": "Akıllı işaretleri anlamlarıyla eşleştir.",
+        "pairs": [
+          {
+            "id": "p1",
+            "left": "Genel İzleyici",
+            "right": "Her yaşa uygun"
+          },
+          {
+            "id": "p2",
+            "left": "7+",
+            "right": "7 yaş ve üzeri için uygun"
+          },
+          {
+            "id": "p3",
+            "left": "13+",
+            "right": "13 yaş ve üzeri için uygun"
+          },
+          {
+            "id": "p4",
+            "left": "Şiddet / Korku",
+            "right": "Korkutucu veya şiddet sahnesi içerebilir"
+          }
+        ]
+      }
+    },
+    {
+      "title": "Alıştırma 17: Akıllı İşaret Kutulama",
+      "funIntro": "9 yaşındaki bir öğrenci hangilerini izleyebilir, hangilerini izlememelidir?",
+      "hint": "Genel İzleyici ve 7+ uygun; 13+ ve Şiddet/Korku uygun değil!",
+      "solutionSteps": "<ol><li>Yaş ve içerik uyarılarını dikkate al.</li></ol>",
+      "explanation": "Doğru seçimler keyifli ve güvenli izleme deneyimi sunar.",
+      "activity": {
+        "type": "sortBuckets",
+        "title": "Grupla",
+        "prompt": "9 yaşındaki bir öğrenci için programları ayır.",
+        "buckets": [
+          {
+            "id": "uygun",
+            "label": "İzleyebilir"
+          },
+          {
+            "id": "degil",
+            "label": "İzlememeli"
+          }
+        ],
+        "items": [
+          {
+            "id": "i1",
+            "label": "Genel İzleyici bilim belgeseli",
+            "bucketId": "uygun",
+            "bucket": "uygun"
+          },
+          {
+            "id": "i2",
+            "label": "7+ doğa animasyonu",
+            "bucketId": "uygun",
+            "bucket": "uygun"
+          },
+          {
+            "id": "i3",
+            "label": "13+ aksiyon dizisi",
+            "bucketId": "degil",
+            "bucket": "degil"
+          },
+          {
+            "id": "i4",
+            "label": "Şiddet / Korku işaretli film",
+            "bucketId": "degil",
+            "bucket": "degil"
+          }
+        ]
+      }
+    },
+    {
+      "title": "Alıştırma 18: Akıllı İşaretler Nerede Görülür?",
+      "funIntro": "Sadece televizyonda mı?",
+      "hint": "Televizyon, sinema afişleri ve dijital yayın platformlarında da bulunur!",
+      "solutionSteps": "<ol><li>Dijital dünyada da yaş ve içerik uyarılarına dikkat etmeliyiz.</li></ol>",
+      "explanation": "Akıllı işaretler tüm görsel medyada bize rehberlik eder.",
+      "activity": {
+        "type": "tf",
+        "title": "Doğru mu, Yanlış mı?",
+        "prompt": "Akıllı işaretler yalnızca televizyonda değil, dijital yayınlarda ve sinemalarda da izleyiciyi bilgilendirir.",
+        "answer": true
+      }
+    },
+    {
+      "title": "Alıştırma 19: Koyu (Kalın) Yazılan İfadelerin İşlevi",
+      "funIntro": "Metinlerde neden bazı kelimeler kalın (koyu) yazılır?",
+      "hint": "Gözümüzün hemen fark etmesini sağlamak için!",
+      "solutionSteps": "<ol><li>Önemli kavramlara, başlıklara ve kritik uyarılara dikkat çeker.</li></ol>",
+      "explanation": "Koyu yazım metni tararken anahtar bilgiyi saniyeler içinde bulmamızı sağlar.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Bir ders kitabında veya broşürde bazı kelimelerin KOYU (kalın) yazılmasının temel amacı nedir?",
+        "options": [
+          "Kelimeyi gizlemek",
+          "Sayfayı daha hızlı doldurmak",
+          "Önemli kavramlara ve uyarılara dikkat çekmek",
+          "Okumayı zorlaştırmak"
+        ],
+        "answerIndex": 2
+      }
+    },
+    {
+      "title": "Alıştırma 20: Kullanım Kılavuzu — Güvenlik Uyarısı",
+      "funIntro": "Yeni alınan bir blenderın kullanım kılavuzunda ne yazar?",
+      "hint": "Kurulum, güvenli çalıştırma, fişi çekme ve temizlik kuralları!",
+      "solutionSteps": "<ol><li>Kullanım kılavuzunu okumadan elektrikli aletleri çalıştırmak tehlikeli olabilir.</li></ol>",
+      "explanation": "Kullanım kılavuzu hem güvenliğimizi hem ürünün ömrünü korur.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Bir elektrikli cihazın kullanım kılavuzunda aşağıdakilerden hangisi mutlaka yer alır?",
+        "options": [
+          "Sınıf listesi",
+          "Yazarın çocukluk anıları",
+          "Bir masal metni",
+          "Güvenlik uyarıları ve doğru kullanım adımları"
+        ],
+        "answerIndex": 3
+      }
+    },
+    {
+      "title": "Alıştırma 21: Kullanım Kılavuzu Adım Sıralama",
+      "funIntro": "Yeni bir masa lambasını kurarken kılavuz sırası nasıl olur?",
+      "hint": "Parçaları kontrol et → Ampulü tak → Fişi prize tak → Düğmeye bas.",
+      "solutionSteps": "<ol><li>Elektrik güvenliği için ampul mutlaka fiş prize takılmadan önce takılır!</li></ol>",
+      "explanation": "Kılavuzdaki adım sırasına uymak elektrik kazalarını önler.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Yeni bir masa lambası kurarken hangi adımı FİŞİ PRİZE TAKMADAN ÖNCE yapmalıyız?",
+        "options": [
+          "Ampulü yuvasına güvenli biçimde yerleştirmek",
+          "Lambayı yakıp ışığını ölçmek",
+          "Islak bezle duy kısmını silmek",
+          "Kabloyu çekmek"
+        ],
+        "answerIndex": 0
+      }
+    },
+    {
+      "title": "Alıştırma 22: Broşür Hazırlama",
+      "funIntro": "Okul Bilim Şenliği için katlanabilir bir broşür hazırlıyorsun!",
+      "hint": "Kısa başlıklar, madde işaretleri, görseller ve adres/saat bilgileri olmalı.",
+      "solutionSteps": "<ol><li>Broşür, bir konuyu veya etkinliği hızlı ve düzenli tanıtan yayındır.</li></ol>",
+      "explanation": "Broşürlerde uzun sıkıcı yazılar yerine net maddeler ve görseller kullanılır.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Bir Bilim Merkezi tanıtım broşüründe aşağıdakilerden hangisinin bulunması UYGUNDUR?",
+        "options": [
+          "Yirmi sayfalık kesintisiz küçük yazı",
+          "Ziyaret saatleri, sergi bölümleri, görseller ve adres",
+          "Hiç başlık olmadan karışık notlar",
+          "Ziyaretçilerin özel telefon numaraları"
+        ],
+        "answerIndex": 1
+      }
+    },
+    {
+      "title": "Alıştırma 23: Kullanım Kılavuzu mu, Broşür mü?",
+      "funIntro": "İki belge türünü karşılaştır ve kutula!",
+      "hint": "Cihaz çalıştırma/bakım → Kılavuz; müze/etkinlik/sağlık tanıtımı → Broşür.",
+      "solutionSteps": "<ol><li>Her örneği kendi belge türüne yerleştir.</li></ol>",
+      "explanation": "Kılavuz 'nasıl kullanılır'ı, broşür 'nedir / ne zaman / nerede'yi anlatır.",
+      "activity": {
+        "type": "sortBuckets",
+        "title": "Grupla",
+        "prompt": "Örnekleri doğru kutuya ayır.",
+        "buckets": [
+          {
+            "id": "k",
+            "label": "Kullanım Kılavuzu"
+          },
+          {
+            "id": "b",
+            "label": "Broşür"
+          }
+        ],
+        "items": [
+          {
+            "id": "i1",
+            "label": "Robotik set kurulum adımları",
+            "bucketId": "k",
+            "bucket": "k"
+          },
+          {
+            "id": "i2",
+            "label": "Cihaz temizlik ve güvenlik uyarıları",
+            "bucketId": "k",
+            "bucket": "k"
+          },
+          {
+            "id": "i3",
+            "label": "Bilim Müzesi gezi ve sergi rehberi",
+            "bucketId": "b",
+            "bucket": "b"
+          },
+          {
+            "id": "i4",
+            "label": "Su tasarrufu bilgilendirme kitapçığı",
+            "bucketId": "b",
+            "bucket": "b"
+          }
+        ]
+      }
+    },
+    {
+      "title": "Alıştırma 24: Koyu Yazım Örneği",
+      "funIntro": "Kullanım kılavuzundaki koyu uyarıyı tamamla!",
+      "hint": "'DİKKAT: Cihazı ____ elle tutmayınız.'",
+      "solutionSteps": "<ol><li>Elektrik güvenliği için 'ıslak' elle asla dokunulmaz.</li></ol>",
+      "explanation": "Koyu ve büyük harfli uyarılar hayati güvenlik bilgilerini vurgular.",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Boşluğu Tamamla",
+        "prompt": "Kullanım kılavuzu uyarısı: 'DİKKAT: Elektrikli aletleri ____ elle tutmayınız.'",
+        "wordBank": [
+          "ıslak",
+          "kuru",
+          "temiz",
+          "sıcak"
+        ],
+        "answer": "ıslak"
+      }
+    },
+    {
+      "title": "Alıştırma 25: Kılavuz ve Broşür Kontrolü",
+      "funIntro": "Doğru mu, yanlış mı?",
+      "hint": "Broşürler kolay taşınabilmesi için genellikle ikiye veya üçe katlanarak hazırlanır.",
+      "solutionSteps": "<ol><li>İfade doğrudur.</li></ol>",
+      "explanation": "Katlanabilir tasarım broşürün pratik taşınmasını sağlar.",
+      "activity": {
+        "type": "tf",
+        "title": "Doğru mu, Yanlış mı?",
+        "prompt": "Broşürler genellikle kısa başlıklar, net maddeler ve görsellerle katlanabilir biçimde hazırlanır.",
+        "answer": true
+      }
+    },
+    {
+      "title": "Alıştırma 26: Dijital Mahremiyet (2026 Programı)",
+      "funIntro": "Kişisel verilerimizi dijital dünyada nasıl koruruz?",
+      "hint": "T.C. kimlik no, ev adresi, okul adı, şifre ve izinsiz fotoğraflar paylaşılmaz.",
+      "solutionSteps": "<ol><li>Dijital mahremiyet hem kendi hem başkalarının özel bilgilerine saygı duymaktır.</li></ol>",
+      "explanation": "Paylaştığımız her şeyin internette kalıcı olabileceğini unutmamalıyız.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Aşağıdakilerden hangisi DİJİTAL MAHREMİYETE uygun bir davranıştır?",
+        "options": [
+          "Ev adresini herkese açık yorumlara yazmak",
+          "Arkadaşının fotoğrafını ondan izinsiz paylaşmak",
+          "Kişisel bilgilerini ve şifrelerini gizli tutmak",
+          "Şifresini oyun sohbetinde söylemek"
+        ],
+        "answerIndex": 2
+      }
+    },
+    {
+      "title": "Alıştırma 27: Bilgi Kaynağını Sorgulama",
+      "funIntro": "İnternette 'Ay peynirden yapılmıştır!' diye bir haber gördün. Ne yaparsın?",
+      "hint": "Hemen inanma! Güvenilir bilim kurumlarından (.edu.tr, .gov.tr, bilim ansiklopedisi) doğrula.",
+      "solutionSteps": "<ol><li>Bilgi kaynağını sorgulamak dijital okuryazarlığın en önemli adımıdır.</li></ol>",
+      "explanation": "Birden fazla güvenilir kaynaktan doğrulanan bilgiye güveniriz.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "İnternette şaşırtıcı bir bilim haberi okuduğumuzda ilk olarak ne yapmalıyız?",
+        "options": [
+          "Hiç araştırmadan ödevimize yazmalıyız.",
+          "Hemen herkese doğruymuş gibi göndermeliyiz.",
+          "Sadece başlığına bakıp inanmalıyız.",
+          "Güvenilir bilim ve eğitim kaynaklarından doğruluğunu kontrol etmeliyiz."
+        ],
+        "answerIndex": 3
+      }
+    },
+    {
+      "title": "Alıştırma 28: Dengeli Ekran Kullanımı",
+      "funIntro": "Uzun süre ekrana bakmak gözlerimizi yorar mı?",
+      "hint": "Evet! Düzenli göz molası vermek, fiziksel oyun oynamak ve uykudan önce ekranı kapatmak gerekir.",
+      "solutionSteps": "<ol><li>Teknolojiyi ölçülü ve amaçlı kullanmak sağlığımızı korur.</li></ol>",
+      "explanation": "Dengeli ekran süresi hem okul başarısını hem sağlığı destekler.",
+      "activity": {
+        "type": "tf",
+        "title": "Doğru mu, Yanlış mı?",
+        "prompt": "Ekran başında uzun süre ara vermeden oturmak yerine düzenli göz ve hareket molası vermek sağlıklıdır.",
+        "answer": true
+      }
+    },
+    {
+      "title": "Alıştırma 29: Dijital Alışkanlıklar Kutulama",
+      "funIntro": "Sağlıklı ve sağlıksız dijital alışkanlıkları ayır!",
+      "hint": "Ölçülü kullanım ve kaynak kontrolü sağlıklıdır.",
+      "solutionSteps": "<ol><li>Her alışkanlığı doğru kutuya bırak.</li></ol>",
+      "explanation": "Teknolojiyi biz yönetmeliyiz, teknoloji bizi değil!",
+      "activity": {
+        "type": "sortBuckets",
+        "title": "Grupla",
+        "prompt": "Alışkanlıkları ayır.",
+        "buckets": [
+          {
+            "id": "s",
+            "label": "Sağlıklı Dijital Alışkanlık"
+          },
+          {
+            "id": "ss",
+            "label": "Sağlıksız Alışkanlık"
+          }
+        ],
+        "items": [
+          {
+            "id": "i1",
+            "label": "Bilgiyi güvenilir kaynaklardan doğrulamak",
+            "bucketId": "s",
+            "bucket": "s"
+          },
+          {
+            "id": "i2",
+            "label": "Ekran süresi dolunca kapatıp oyun/kitaba geçmek",
+            "bucketId": "s",
+            "bucket": "s"
+          },
+          {
+            "id": "i3",
+            "label": "Gece geç saatlere kadar ekrana bakmak",
+            "bucketId": "ss",
+            "bucket": "ss"
+          },
+          {
+            "id": "i4",
+            "label": "Kişisel şifreleri başkalarıyla paylaşmak",
+            "bucketId": "ss",
+            "bucket": "ss"
+          }
+        ]
+      }
+    },
+    {
+      "title": "Alıştırma 30: Yanlış İfadeyi Bul!",
+      "funIntro": "8. Tema bilgilerinden hatalı olanı yakala!",
+      "hint": "13+ işaretli programı 8 yaşındaki biri izlemeli mi?",
+      "solutionSteps": "<ol><li>'13+ işaretli programlar her yaş grubuna uygundur.' ifadesi yanlıştır.</li></ol>",
+      "explanation": "Her yaşa uygun olan işaret 'Genel İzleyici'dir.",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Aşağıdaki bilgilerden hangisi YANLIŞTIR?",
+        "options": [
+          "'13+' işaretli programlar her yaş grubuna uygundur.",
+          "Paragrafta cümleler aynı konu etrafında birleşir.",
+          "Koyu yazılan ifadeler önemli bilgilere dikkat çeker.",
+          "Kullanım kılavuzu cihazı güvenle kullanmamızı sağlar."
+        ],
+        "answerIndex": 0
+      }
+    },
+    {
+      "title": "Alıştırma 31: Ekran Molası Hesabı",
+      "funIntro": "Her 20 dakikada 1 kez kısa göz molası veren bir öğrenci, 60 dakikalık ders çalışmasında kaç kez mola verir?",
+      "hint": "60 ÷ 20 = 3.",
+      "solutionSteps": "<ol><li>20., 40. ve 60. dakikalarda toplam 3 kez göz molası verir.</li></ol>",
+      "explanation": "Düzenli göz molası göz yorgunluğunu önler.",
+      "activity": {
+        "type": "numeric",
+        "title": "Sayısal Yanıt",
+        "prompt": "Her 20 dakikada 1 kez göz molası veren bir öğrenci 60 dakikada kaç kez mola verir?",
+        "answer": 3,
+        "unit": "kez"
+      }
+    },
+    {
+      "title": "Alıştırma 32: 4. Sınıf Türkçe Final Öz Değerlendirmesi!",
+      "funIntro": "Tebrikler! 8 Temanın tamamını (256 alıştırma!) harika bir azimle tamamladın!",
+      "hint": "Okuma, dinleme, yazım, noktalama, görsel okuma ve dijital bilinçte artık gerçek bir ustasın.",
+      "solutionSteps": "<ol><li>Tüm temalarda 100% özgün metinlerle Türkçemizi güvenle kullanmayı öğrendin.</li></ol>",
+      "explanation": "4. Sınıf Türkçe dersinin tüm temalarını başarıyla tamamladın — yolun açık olsun!",
+      "activity": {
+        "type": "tf",
+        "title": "Doğru mu, Yanlış mı?",
+        "prompt": "Türkçemizi doğru, özenli ve saygılı kullanmak hem okul başarımızı hem toplumsal iletişimimizi güçlendirir.",
+        "answer": true
+      }
+    }
+  ]
+}

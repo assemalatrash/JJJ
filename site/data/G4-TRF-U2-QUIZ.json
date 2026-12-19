@@ -1,0 +1,207 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Trafik Güvenliği",
+    "subjectId": "TRF",
+    "unit": 2,
+    "lang": "tr",
+    "coverImage": "assets/img/g4_trf_u2_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-TRF-U2-QUIZ",
+    "title": "2. Ünite: Ulaşım Araçları ve Güvenli Yolculuk — Değerlendirme Sınavı",
+    "subtitle": "Ulaşım Türleri • Geçiş Üstünlüğü • Kurumlar ve Meslekler • Toplu Taşıma • Teknoloji ve Erişilebilirlik",
+    "maxAttempts": 4
+  },
+  "sections": [
+    {
+      "title": "Bölüm 1: Ulaşım Türleri, Geçiş Üstünlüğü ve Kurumlar",
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Bir adaya gitmek isteyen yolcunun kara yolunu seçememesi ulaşım tercihinde hangi ölçütün etkisini gösterir?",
+          "options": [
+            "Sadece bilet rengi",
+            "Yalnızca kişisel müzik zevki",
+            "Sadece araç koltuk sayısı",
+            "Ulaşım türünün altyapısı ve yeryüzü şekilleri"
+          ],
+          "answerIndex": 3,
+          "explanation": "Yeryüzü şekilleri ve altyapı ulaşım türü seçimini doğrudan belirler."
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Aşağıdaki araçlardan hangisinin acil görev hâlindeyken geçiş üstünlüğü YOKTUR?",
+          "options": [
+            "Özel yolcu motosikleti",
+            "Ambulans",
+            "İtfaiye aracı",
+            "Polis ve jandarma aracı"
+          ],
+          "answerIndex": 0,
+          "explanation": "Özel motosikletlerin geçiş üstünlüğü yoktur; ambulans, itfaiye, polis, jandarma, AFAD gibi araçların vardır."
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Ambulans ve itfaiye araçlarının ön kaputundaki yazıların ters yazılmasının temel sebebi nedir?",
+          "options": [
+            "Sadece süs amaçlı olması",
+            "Öndeki sürücülerin dikiz aynasından yazıyı düz okuyup hemen yol verebilmesi",
+            "Gece görünmemesi",
+            "Boyama hatası yapılması"
+          ],
+          "answerIndex": 1,
+          "explanation": "Dikiz aynası görüntüyü ters çevirdiği için ters yazılan yazı aynada düz okunur."
+        },
+        {
+          "id": "q4",
+          "type": "tf",
+          "points": 7,
+          "prompt": "Geçiş üstünlüğüne sahip araçlar görev hâlinde olmadıkları zamanlarda da siren çalıp geçiş üstünlüğü kullanabilirler.",
+          "answer": false,
+          "explanation": "Yanlış! Geçiş üstünlüğü yalnızca zorunlu görev hâlinde kullanılabilir."
+        },
+        {
+          "id": "q5",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Kara yollarının yapım, bakım ve işaretleme standartlarını belirleyen resmî kurum hangisidir?",
+          "options": [
+            "Denizcilik Genel Müdürlüğü",
+            "Sağlık Bakanlığı",
+            "Karayolları Genel Müdürlüğü",
+            "Sivil Havacılık Genel Müdürlüğü"
+          ],
+          "answerIndex": 2,
+          "explanation": "Kara yollarının yapım, bakım ve işaretlemelerinden KGM sorumludur."
+        },
+        {
+          "id": "q6",
+          "type": "mcq",
+          "points": 7,
+          "svgHtml": "<svg viewBox=\"0 0 680 260\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:680px;height:auto;border-radius:14px;background:#eff6ff;\">\n  <rect x=\"0\" y=\"0\" width=\"680\" height=\"260\" rx=\"14\" fill=\"#eff6ff\"/>\n  <text x=\"340\" y=\"34\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"18\" font-weight=\"800\" fill=\"#1e3a8a\">Ulaşım Türleri ve Trafikle İlgili Meslekler</text>\n  <g font-family=\"system-ui,sans-serif\" text-anchor=\"middle\">\n    <rect x=\"20\" y=\"54\" width=\"150\" height=\"182\" rx=\"12\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n    <text x=\"95\" y=\"84\" font-size=\"14\" font-weight=\"800\" fill=\"#1d4ed8\">Kara Yolu</text>\n    <text x=\"95\" y=\"112\" font-size=\"12\" fill=\"#334155\">Otobüs, otomobil,</text>\n    <text x=\"95\" y=\"130\" font-size=\"12\" fill=\"#334155\">kamyon, dolmuş</text>\n    <rect x=\"36\" y=\"152\" width=\"118\" height=\"28\" rx=\"6\" fill=\"#dbeafe\"/>\n    <text x=\"95\" y=\"170\" font-size=\"12\" font-weight=\"700\" fill=\"#1e40af\">Şoför / Polis</text>\n    <text x=\"95\" y=\"206\" font-size=\"10.5\" fill=\"#64748b\">KGM • EGM • Jandarma</text>\n\n    <rect x=\"184\" y=\"54\" width=\"150\" height=\"182\" rx=\"12\" fill=\"#ffffff\" stroke=\"#10b981\" stroke-width=\"2\"/>\n    <text x=\"259\" y=\"84\" font-size=\"14\" font-weight=\"800\" fill=\"#047857\">Demir Yolu</text>\n    <text x=\"259\" y=\"112\" font-size=\"12\" fill=\"#334155\">Hızlı tren, metro,</text>\n    <text x=\"259\" y=\"130\" font-size=\"12\" fill=\"#334155\">tramvay, yük treni</text>\n    <rect x=\"200\" y=\"152\" width=\"118\" height=\"28\" rx=\"6\" fill=\"#d1fae5\"/>\n    <text x=\"259\" y=\"170\" font-size=\"12\" font-weight=\"700\" fill=\"#065f46\">Makinist / Vatman</text>\n    <text x=\"259\" y=\"206\" font-size=\"10.5\" fill=\"#64748b\">TCDD Genel Müd.</text>\n\n    <rect x=\"348\" y=\"54\" width=\"150\" height=\"182\" rx=\"12\" fill=\"#ffffff\" stroke=\"#0891b2\" stroke-width=\"2\"/>\n    <text x=\"423\" y=\"84\" font-size=\"14\" font-weight=\"800\" fill=\"#0e7490\">Deniz Yolu</text>\n    <text x=\"423\" y=\"112\" font-size=\"12\" fill=\"#334155\">Vapur, feribot,</text>\n    <text x=\"423\" y=\"130\" font-size=\"12\" fill=\"#334155\">gemi, deniz otobüsü</text>\n    <rect x=\"364\" y=\"152\" width=\"118\" height=\"28\" rx=\"6\" fill=\"#cffafe\"/>\n    <text x=\"423\" y=\"170\" font-size=\"12\" font-weight=\"700\" fill=\"#155e75\">Kaptan</text>\n    <text x=\"423\" y=\"206\" font-size=\"10.5\" fill=\"#64748b\">Denizcilik Gen. Müd.</text>\n\n    <rect x=\"512\" y=\"54\" width=\"150\" height=\"182\" rx=\"12\" fill=\"#ffffff\" stroke=\"#8b5cf6\" stroke-width=\"2\"/>\n    <text x=\"587\" y=\"84\" font-size=\"14\" font-weight=\"800\" fill=\"#6d28d9\">Hava Yolu</text>\n    <text x=\"587\" y=\"112\" font-size=\"12\" fill=\"#334155\">Yolcu uçağı,</text>\n    <text x=\"587\" y=\"130\" font-size=\"12\" fill=\"#334155\">helikopter, kargo</text>\n    <rect x=\"528\" y=\"152\" width=\"118\" height=\"28\" rx=\"6\" fill=\"#ede9fe\"/>\n    <text x=\"587\" y=\"170\" font-size=\"12\" font-weight=\"700\" fill=\"#5b21b6\">Pilot</text>\n    <text x=\"587\" y=\"206\" font-size=\"10.5\" fill=\"#64748b\">Sivil Havacılık GM</text>\n  </g>\n</svg>",
+          "prompt": "Yolcu ve yük trenlerini kullanan (1) ve geminin yönetiminden sorumlu olan (2) meslekler sırasıyla hangileridir?",
+          "options": [
+            "Vatman — Pilot",
+            "Şoför — Makinist",
+            "Pilot — Kaptan",
+            "Makinist — Kaptan"
+          ],
+          "answerIndex": 3,
+          "explanation": "Treni makinist, gemiyi kaptan yönetir."
+        },
+        {
+          "id": "q7",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Sürücü kurslarını denetlemek, ehliyet sınavlarını yapmak ve okullara trafik eğitimi dersi koymak hangi kurumun görevidir?",
+          "options": [
+            "Millî Eğitim Bakanlığı",
+            "Karayolları Genel Müdürlüğü",
+            "Sağlık Bakanlığı",
+            "Jandarma Genel Komutanlığı"
+          ],
+          "answerIndex": 0,
+          "explanation": "Eğitim ve sürücü kursu sınavları Millî Eğitim Bakanlığının görevidir."
+        }
+      ]
+    },
+    {
+      "title": "Bölüm 2: Toplu Taşıma, Yolculuk Kuralları ve Teknoloji",
+      "questions": [
+        {
+          "id": "q8",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Toplu taşıma araçlarının tercih edilmesi şehir hayatına hangi önemli katkıyı sağlar?",
+          "options": [
+            "Ulaşım süresini gereksiz yere uzatır.",
+            "Trafik yoğunluğunu ve hava kirliliğini azaltır, ekonomik ulaşım sunar.",
+            "Sadece tek kişiyi taşır.",
+            "Yoldaki otomobil sayısını artırır."
+          ],
+          "answerIndex": 1,
+          "explanation": "Toplu taşıma hem trafik sıkışıklığını hem egzoz salınımını azaltır."
+        },
+        {
+          "id": "q9",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Toplu taşıma araçlarında yolculuk ederken aşağıdaki davranışlardan hangisi DOĞRUDUR?",
+          "options": [
+            "Araç içinde yiyecek yiyip kabuklarını koltuğa bırakmak",
+            "Durak dışında indirmesi için şoföre ısrar etmek",
+            "İnmek istediğimiz durağa yaklaşırken izin isteyip uygun kapıya ilerlemek",
+            "Araç tamamen durmadan kapıdan atlamak"
+          ],
+          "answerIndex": 2,
+          "explanation": "İzin isteyip hazırlıklı olmak ve sadece durakta inmek doğru davranıştır."
+        },
+        {
+          "id": "q10",
+          "type": "tf",
+          "points": 7,
+          "prompt": "Araçlardan inerken her zaman taşıt yoluna bakan kapıdan değil, kaldırım tarafındaki kapıdan inmeliyiz.",
+          "answer": true,
+          "explanation": "Doğru! Kaldırım tarafı arkadan gelen araçlara karşı bizi korur."
+        },
+        {
+          "id": "q11",
+          "type": "mcq",
+          "points": 7,
+          "svgHtml": "<svg viewBox=\"0 0 680 250\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:680px;height:auto;border-radius:14px;background:#f5f3ff;\">\n  <rect x=\"0\" y=\"0\" width=\"680\" height=\"250\" rx=\"14\" fill=\"#f5f3ff\"/>\n  <text x=\"340\" y=\"34\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"18\" font-weight=\"800\" fill=\"#4c1d95\">Teknoloji, Akıllı Trafik ve Erişilebilir Ulaşım</text>\n  <g font-family=\"system-ui,sans-serif\">\n    <rect x=\"26\" y=\"56\" width=\"302\" height=\"168\" rx=\"12\" fill=\"#ffffff\" stroke=\"#7c3aed\" stroke-width=\"2\"/>\n    <text x=\"177\" y=\"84\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#5b21b6\">Akıllı Ulaşım Sistemleri</text>\n    <text x=\"44\" y=\"112\" font-size=\"12\" fill=\"#334155\">• Otonom (sürücüsüz) araçlar ve hızlı trenler</text>\n    <text x=\"44\" y=\"136\" font-size=\"12\" fill=\"#334155\">• ADAS (Gelişmiş Sürücü Destek Sistemleri)</text>\n    <text x=\"44\" y=\"160\" font-size=\"12\" fill=\"#334155\">• V2V (Araçtan Araca) ve V2I (Araçtan Altyapıya)</text>\n    <text x=\"44\" y=\"184\" font-size=\"12\" fill=\"#334155\">• Elektrikli araçlar → enerji tasarrufu ve temiz hava</text>\n\n    <rect x=\"352\" y=\"56\" width=\"302\" height=\"168\" rx=\"12\" fill=\"#ffffff\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n    <text x=\"503\" y=\"84\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#115e59\">Engelli Bireyler İçin Teknolojiler</text>\n    <text x=\"370\" y=\"112\" font-size=\"12\" fill=\"#334155\">• Engelli rampaları ve asansörlü toplu taşıma</text>\n    <text x=\"370\" y=\"136\" font-size=\"12\" fill=\"#334155\">• Trafik ışıklarında sesli yönlendirme sistemleri</text>\n    <text x=\"370\" y=\"160\" font-size=\"12\" fill=\"#334155\">• Görme engelliler için Braille haritalar</text>\n    <text x=\"370\" y=\"184\" font-size=\"12\" fill=\"#334155\">• Engelleri algılayan akıllı bastonlar</text>\n  </g>\n</svg>",
+          "prompt": "Araçların birbirleriyle (V2V) ve akıllı yol altyapısıyla (V2I) iletişim kurması trafiğe nasıl bir fayda sağlar?",
+          "options": [
+            "Yakıt tüketimini ve gürültüyü artırır.",
+            "Trafik kurallarını tamamen gereksiz kılar.",
+            "Sadece yolları daraltır.",
+            "Tehlikeleri önceden algılayarak trafik kazalarını azaltır."
+          ],
+          "answerIndex": 3,
+          "explanation": "Akıllı iletişim sistemleri tehlikeleri erkenden bildirip güvenliği artırır."
+        },
+        {
+          "id": "q12",
+          "type": "tf",
+          "points": 7,
+          "prompt": "Elektrikli araçlar ve toplu taşıma sistemleri enerji tasarrufu sağlayarak çevre kirliliğinin azaltılmasına yardımcı olur.",
+          "answer": true,
+          "explanation": "Doğru!"
+        },
+        {
+          "id": "q13",
+          "type": "mcq",
+          "points": 8,
+          "prompt": "Aşağıdakilerden hangisi engelli bireylerin trafik ve ulaşım hizmetlerinden eşit yararlanmasını sağlayan uygulamalardan biridir?",
+          "options": [
+            "Asansörlü/rampalı otobüsler, Braille haritalar ve sesli trafik ışıkları",
+            "Yalnızca merdivenli üst geçitler",
+            "Sadece dar ve yüksek kaldırımlar",
+            "Sesi kapalı uyarı sistemleri"
+          ],
+          "answerIndex": 0,
+          "explanation": "Erişilebilir teknolojiler engelli bireylerin güvenle seyahat etmesini sağlar."
+        },
+        {
+          "id": "q14",
+          "type": "mcq",
+          "points": 8,
+          "prompt": "Geçiş üstünlüğüne sahip araçların ışıklı ve sesli uyarı işaretleri en az kaç metreden fark edilebilir olmalıdır?",
+          "options": [
+            "30 metre",
+            "150 metre",
+            "50 metre",
+            "15 metre"
+          ],
+          "answerIndex": 1,
+          "explanation": "Işıklı ve sesli uyarı işaretleri en az 150 metreden görülebilir ve duyulabilir olmalıdır."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,539 @@
+{
+  "meta": {
+    "id": "G4-ING-U9-LESSON",
+    "title": "Unit 9: My Friends — Hazırlık ve Etkileşimli Ders",
+    "subtitle": "Fiziksel Görünüş, Saç ve Göz Özellikleri, Aile Bireylerini Tanımlama",
+    "grade": 4,
+    "subject": "İngilizce",
+    "subjectId": "ING",
+    "unit": 9,
+    "lang": "en",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır."
+  },
+  "cheatSheetHtml": "<h3>📌 Unit 9: My Friends — Özet Bilgi Kartı</h3><ul><li><strong>Görünüş Sorma:</strong> <b>What does he/she look like?</b> (O nasıl görünür?)</li><li><strong>Boy / Yaş / Yapı (is):</strong> <b>He is tall / short / slim / young / old.</b></li><li><strong>Saç / Göz / Detay (has got):</strong> <b>She has got long straight blonde hair and blue eyes.</b> • <b>He has got short curly dark hair and glasses.</b> • <b>My grandpa has got a white beard.</b> • <b>My dad has got a mustache.</b></li><li><strong>Soru Sorma:</strong> <b>Has she got curly hair?</b> → <b>Yes, she has.</b> / <b>No, she hasn't.</b> • <b>Is he tall?</b> → <b>Yes, he is.</b></li></ul>",
+  "slides": [
+    {
+      "id": "u9-l-01",
+      "stage": "A",
+      "badge": "Aşama A • Hazırlık 1/5",
+      "title": "Meet My Wonderful Friends! (Arkadaşlarımla Tanış)",
+      "curiosityHook": "👫 Her arkadaşımız birbirinden farklı ve özel! Birinin uzun sarı saçları var, birinin kıvırcık saçları, birinin gözlüğü... Onları İngilizce nasıl tarif edersin?",
+      "image": "assets/img/g4_ing_u9_cover.webp",
+      "imageCaption": "Okul bahçesinde farklı saç ve göz renkleriyle gülümseyen beş arkadaş.",
+      "tts": {
+        "text": "What does she look like? She has got long blonde hair and glasses!",
+        "lang": "en-US",
+        "label": "Dinle"
+      },
+      "bodyHtml": "<p>Bu ünitede arkadaşlarımızın ve aile bireylerimizin fiziksel görünüşlerini kibar ve net biçimde tarif etmeyi öğreneceğiz!</p>",
+      "activity": {
+        "type": "predict",
+        "title": "İlk Tahmin!",
+        "prompt": "'What does she look like?' sorusu neyi sorar?",
+        "options": [
+          "Onun fiziksel görünüşü nasıldır?",
+          "Onun mesleği nedir?",
+          "O nerelidir?",
+          "Saat kaçtır?"
+        ],
+        "answerIndex": 0,
+        "hint": "<b>look like</b> = nasıl görünmek.",
+        "explanation": "Harika! <b>What does she look like?</b> = O nasıl görünür?"
+      }
+    },
+    {
+      "id": "u9-l-02",
+      "stage": "A",
+      "badge": "Aşama A • Hazırlık 2/5",
+      "title": "Opposites Warm-Up (Zıt Kavramları Hatırla!)",
+      "curiosityHook": "📏 'Tall' (uzun) kelimesinin zıttı nedir? Bakalım temel kelimeleri eşleştirebilecek misin?",
+      "activity": {
+        "type": "matchPairs",
+        "title": "Kelimeleri Eşleştir",
+        "prompt": "İngilizce görünüş kelimesini Türkçesiyle eşleştir:",
+        "pairs": [
+          {
+            "id": "a1",
+            "left": "tall",
+            "right": "uzun boylu",
+            "tts": "tall"
+          },
+          {
+            "id": "a2",
+            "left": "short",
+            "right": "kısa",
+            "tts": "short"
+          },
+          {
+            "id": "a3",
+            "left": "young",
+            "right": "genç",
+            "tts": "young"
+          },
+          {
+            "id": "a4",
+            "left": "old",
+            "right": "yaşlı",
+            "tts": "old"
+          }
+        ],
+        "explanation": "Süper! Temel zıtlıklar hafızanda!"
+      }
+    },
+    {
+      "id": "u9-l-03",
+      "stage": "A",
+      "badge": "Aşama A • Hazırlık 3/5",
+      "title": "Family Portrait Check! (Aile Portresi)",
+      "curiosityHook": "👨‍👩‍👧‍👦 Bahçedeki sevgi dolu ailemize bak! Dedenin bembeyaz sakalı ve gözlüğü var.",
+      "image": "assets/img/g4_ing_u9_family_portrait.webp",
+      "imageCaption": "Bahçede çay eşliğinde gülümseyen mutlu aile.",
+      "activity": {
+        "type": "tf",
+        "title": "Doğru mu, Yanlış mı?",
+        "prompt": "Görseldeki dedenin gözlüğü (glasses) ve beyaz sakalı (white beard) vardır.",
+        "answer": true,
+        "hint": "Bankta oturan dedeye dikkatlice bak!",
+        "explanation": "Doğru! <b>Grandpa has got glasses and a white beard.</b>"
+      }
+    },
+    {
+      "id": "u9-l-04",
+      "stage": "A",
+      "badge": "Aşama A • Hazırlık 4/5",
+      "title": "Listen and Spot the Friend!",
+      "curiosityHook": "🎧 Bakalım sınıf arkadaşlarımızdan hangisini tarif ediyoruz?",
+      "image": "assets/img/g4_ing_u9_guess_who.webp",
+      "imageCaption": "Masadaki dört portre kartı ile 'Guess Who?' oyunu.",
+      "activity": {
+        "type": "listeningMcq",
+        "title": "Dinle ve Bul",
+        "tts": {
+          "text": "She has got curly brown hair and bright green eyes!",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "prompt": "Tarif edilen kızın saçları nasıl?",
+        "options": [
+          "Curly brown hair (Kıvırcık kahverengi)",
+          "Short black hair (Kısa siyah)",
+          "Straight blonde hair (Düz sarı)",
+          "Grey hair (Gri)"
+        ],
+        "answerIndex": 0,
+        "speakOptions": true,
+        "showTranscriptOnSuccess": true,
+        "hint": "<b>curly</b> = kıvırcık!",
+        "explanation": "Harika! En soldaki portre: kıvırcık saçlı ve yeşil gözlü kız!"
+      }
+    },
+    {
+      "id": "u9-l-05",
+      "stage": "A",
+      "badge": "Aşama A • Hazırlık 5/5",
+      "title": "Glasses & Details!",
+      "curiosityHook": "👓 Gözlük takan bir arkadaşımızı İngilizce nasıl tarif ederiz?",
+      "activity": {
+        "type": "mcq",
+        "title": "Detay Tahmini",
+        "prompt": "'O (erkek) gözlüklüdür.' anlamındaki cümle hangisidir?",
+        "options": [
+          "He has got glasses.",
+          "He is a pilot.",
+          "He can fly.",
+          "It is snowy."
+        ],
+        "answerIndex": 0,
+        "speakOptions": true,
+        "hint": "Sahip olma ifadesi: <b>has got</b>.",
+        "explanation": "Tebrikler! Hazırlık bitti, şimdi görünüş tariflerini ustaca öğrenelim!"
+      }
+    },
+    {
+      "id": "u9-l-06",
+      "stage": "B",
+      "badge": "Aşama B • Ders 1/10",
+      "title": "Describing Hair (Saç Özellikleri)",
+      "image": "assets/img/g4_ing_u9_cover.webp",
+      "tts": {
+        "text": "long hair, short hair, curly hair, wavy hair, straight hair, blonde hair, dark hair",
+        "lang": "en-US",
+        "label": "Dinle"
+      },
+      "bodyHtml": "<p>Saçları tarif ederken uzunluk, şekil ve renk kelimelerini kullanırız:</p>",
+      "ideaCards": [
+        {
+          "title": "curly hair",
+          "text": "kıvırcık saç",
+          "tts": "curly hair"
+        },
+        {
+          "title": "wavy hair",
+          "text": "dalgalı saç",
+          "tts": "wavy hair"
+        },
+        {
+          "title": "straight hair",
+          "text": "düz saç",
+          "tts": "straight hair"
+        },
+        {
+          "title": "blonde / dark hair",
+          "text": "sarı / koyu renk saç",
+          "tts": "blonde hair, dark hair"
+        }
+      ],
+      "activity": {
+        "type": "matchPairs",
+        "title": "Saç Tiplerini Eşleştir",
+        "prompt": "Saç tipini Türkçesiyle eşleştir:",
+        "pairs": [
+          {
+            "id": "h1",
+            "left": "curly",
+            "right": "kıvırcık",
+            "tts": "curly"
+          },
+          {
+            "id": "h2",
+            "left": "wavy",
+            "right": "dalgalı",
+            "tts": "wavy"
+          },
+          {
+            "id": "h3",
+            "left": "straight",
+            "right": "düz",
+            "tts": "straight"
+          },
+          {
+            "id": "h4",
+            "left": "blonde",
+            "right": "sarışın / sarı saçlı",
+            "tts": "blonde"
+          }
+        ],
+        "explanation": "Harika! Saç tiplerinin hepsi tamam!"
+      }
+    },
+    {
+      "id": "u9-l-07",
+      "stage": "B",
+      "badge": "Aşama B • Ders 2/10",
+      "title": "Height, Build & Age (Boy, Yapı ve Yaş)",
+      "svgHtml": "<svg viewBox=\"0 0 600 210\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:600px;border-radius:14px;background:#fefce8;border:2px solid #fde047;\">\n  <text x=\"300\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#854d0e\">Describing People Guide (Kişileri Tanımlama)</text>\n  <g font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\">\n    <rect x=\"20\" y=\"45\" width=\"175\" height=\"145\" rx=\"12\" fill=\"#fff\" stroke=\"#eab308\" stroke-width=\"2\"/>\n    <text x=\"107\" y=\"75\" font-weight=\"bold\" font-size=\"14\" fill=\"#a16207\">📏 Height &amp; Age (is)</text>\n    <text x=\"107\" y=\"102\" fill=\"#334155\">tall ↔ short</text>\n    <text x=\"107\" y=\"126\" fill=\"#334155\">slim ↔ plump</text>\n    <text x=\"107\" y=\"150\" fill=\"#334155\">young ↔ old</text>\n    <text x=\"107\" y=\"176\" font-weight=\"bold\" fill=\"#854d0e\">He is tall and young.</text>\n\n    <rect x=\"212\" y=\"45\" width=\"175\" height=\"145\" rx=\"12\" fill=\"#fff\" stroke=\"#eab308\" stroke-width=\"2\"/>\n    <text x=\"300\" y=\"75\" font-weight=\"bold\" font-size=\"14\" fill=\"#a16207\">💇 Hair (has got)</text>\n    <text x=\"300\" y=\"102\" fill=\"#334155\">long ↔ short</text>\n    <text x=\"300\" y=\"126\" fill=\"#334155\">curly / wavy / straight</text>\n    <text x=\"300\" y=\"150\" fill=\"#334155\">blonde / brown / dark</text>\n    <text x=\"300\" y=\"176\" font-weight=\"bold\" fill=\"#854d0e\">She has got curly hair.</text>\n\n    <rect x=\"405\" y=\"45\" width=\"175\" height=\"145\" rx=\"12\" fill=\"#fff\" stroke=\"#eab308\" stroke-width=\"2\"/>\n    <text x=\"492\" y=\"75\" font-weight=\"bold\" font-size=\"14\" fill=\"#a16207\">👀 Details (has got)</text>\n    <text x=\"492\" y=\"102\" fill=\"#334155\">green / blue / brown eyes</text>\n    <text x=\"492\" y=\"126\" fill=\"#334155\">glasses / freckles</text>\n    <text x=\"492\" y=\"150\" fill=\"#334155\">beard / mustache</text>\n    <text x=\"492\" y=\"176\" font-weight=\"bold\" fill=\"#854d0e\">He has got glasses.</text>\n  </g>\n</svg>",
+      "tts": {
+        "text": "tall, short, slim, plump, young, old, middle-aged",
+        "lang": "en-US",
+        "label": "Dinle"
+      },
+      "bodyHtml": "<p>Boy, yapı ve yaş söylerken <b>He is ... / She is ...</b> kalıbını kullanırız:</p>",
+      "ideaCards": [
+        {
+          "title": "tall / short",
+          "text": "uzun boylu / kısa boylu",
+          "tts": "tall, short"
+        },
+        {
+          "title": "slim / plump",
+          "text": "ince yapılı / tombul",
+          "tts": "slim, plump"
+        },
+        {
+          "title": "young / old",
+          "text": "genç / yaşlı",
+          "tts": "young, old"
+        }
+      ],
+      "activity": {
+        "type": "fillBlank",
+        "title": "Cümleyi Tamamla",
+        "prompt": "My little brother is only 4 years old. He is very ___.",
+        "wordBank": [
+          "young",
+          "old",
+          "beard",
+          "curly"
+        ],
+        "answer": "young",
+        "tts": {
+          "text": "He is very young.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "4 yaşındaki kardeş gençtir/küçüktür (<b>young</b>)!",
+        "explanation": "Süper! <b>young</b> = genç."
+      }
+    },
+    {
+      "id": "u9-l-08",
+      "stage": "B",
+      "badge": "Aşama B • Ders 3/10",
+      "title": "Facial Details (Gözler, Sakal, Bıyık, Gözlük)",
+      "image": "assets/img/g4_ing_u9_family_portrait.webp",
+      "tts": {
+        "text": "brown eyes, green eyes, blue eyes, beard, mustache, glasses, headscarf",
+        "lang": "en-US",
+        "label": "Dinle"
+      },
+      "bodyHtml": "<p>Aile büyüklerimizi ve arkadaşlarımızı tarif ederken bu detaylar çok işe yarar:</p>",
+      "ideaCards": [
+        {
+          "title": "beard",
+          "text": "sakal",
+          "tts": "beard"
+        },
+        {
+          "title": "mustache",
+          "text": "bıyık",
+          "tts": "mustache"
+        },
+        {
+          "title": "glasses",
+          "text": "gözlük",
+          "tts": "glasses"
+        },
+        {
+          "title": "headscarf",
+          "text": "başörtüsü",
+          "tts": "headscarf"
+        }
+      ],
+      "activity": {
+        "type": "mcq",
+        "title": "Aile Portresine Bak",
+        "prompt": "Aile portresinde ayakta duran babanın (father) yüzünde ne var?",
+        "options": [
+          "A dark mustache (Koyu bıyık)",
+          "A long white beard (Uzun beyaz sakal)",
+          "Round glasses (Yuvarlak gözlük)",
+          "Blonde hair (Sarı saç)"
+        ],
+        "answerIndex": 0,
+        "speakOptions": true,
+        "hint": "Ayaktaki babaya bak: koyu renk bıyığı var (<b>mustache</b>)!",
+        "explanation": "Doğru! <b>Father has got a dark mustache.</b>"
+      }
+    },
+    {
+      "id": "u9-l-09",
+      "stage": "B",
+      "badge": "Aşama B • Ders 4/10",
+      "title": "Is vs. Has Got (İki Altın Kalıp!)",
+      "formulaBoxHtml": "<b>Boy / Yaş / Yapı:</b> <code>She is tall and slim.</code><br/><b>Saç / Göz / Gözlük:</b> <code>She has got long blonde hair and glasses.</code>",
+      "tts": {
+        "text": "She is slim. She has got long blonde hair and glasses.",
+        "lang": "en-US",
+        "label": "Dinle"
+      },
+      "bodyHtml": "<p>Çok kolay bir ipucu: Boy ve yaş için <b>is</b>, saç/göz/gözlük/sakal için <b>has got</b> kullanırız!</p>",
+      "activity": {
+        "type": "wordOrder",
+        "title": "Tarif Cümlesini Kur",
+        "prompt": "'Onun (kız) yeşil gözleri var.' cümlesini oluştur:",
+        "words": [
+          "She",
+          "has",
+          "got",
+          "green",
+          "eyes."
+        ],
+        "tts": {
+          "text": "She has got green eyes.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "explanation": "Harika! <b>She has got green eyes.</b>",
+        "answer": "She has got green eyes."
+      }
+    },
+    {
+      "id": "u9-l-10",
+      "stage": "B",
+      "badge": "Aşama B • Ders 5/10",
+      "title": "Asking Yes / No Questions (Has he got...? / Is she...?)",
+      "formulaBoxHtml": "<code>Is he tall?</code> → <code>Yes, he is.</code> / <code>No, he isn't.</code><br/><code>Has she got wavy hair?</code> → <code>Yes, she has.</code> / <code>No, she hasn't.</code>",
+      "tts": {
+        "text": "Has your grandfather got a white beard? Yes, he has!",
+        "lang": "en-US",
+        "label": "Dinle"
+      },
+      "bodyHtml": "<p>Guess Who (Kim Bu?) oynarken <b>Is he/she...?</b> ve <b>Has he/she got...?</b> sorularını kullanırız!</p>",
+      "activity": {
+        "type": "mcq",
+        "title": "Doğru Kısa Cevap",
+        "prompt": "A: Has Ali got glasses?\nB: ______ He wears round glasses.",
+        "options": [
+          "Yes, he has.",
+          "No, he hasn't.",
+          "Yes, she is.",
+          "No, I don't."
+        ],
+        "answerIndex": 0,
+        "speakOptions": true,
+        "hint": "Yuvarlak gözlük taktığına göre cevap olumlu: <b>Yes, he has.</b>",
+        "explanation": "Süper! <b>Has he got...?</b> → <b>Yes, he has.</b>"
+      }
+    },
+    {
+      "id": "u9-l-11",
+      "stage": "B",
+      "badge": "Aşama B • Ders 6/10",
+      "title": "Guess Who? Portrait Game!",
+      "image": "assets/img/g4_ing_u9_guess_who.webp",
+      "bodyHtml": "<p>Masadaki 4 portre kartına bak! En sağdaki kartı nasıl tarif edersin?</p>",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Portreyi Tarif Et",
+        "prompt": "The girl on the right has got long ___ red hair.",
+        "wordBank": [
+          "straight",
+          "short",
+          "beard",
+          "old"
+        ],
+        "answer": "straight",
+        "tts": {
+          "text": "She has got long straight red hair.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "Düz saç = <b>straight hair</b>.",
+        "explanation": "Doğru! <b>long straight red hair</b>."
+      }
+    },
+    {
+      "id": "u9-l-12",
+      "stage": "B",
+      "badge": "Aşama B • Ders 7/10",
+      "title": "Friends Comparison Table",
+      "tableHtml": "<table class='jjj-table'><thead><tr><th>Friend</th><th>Height</th><th>Hair</th><th>Glasses</th></tr></thead><tbody><tr><td>Kaan</td><td>Tall</td><td>Short curly</td><td>No</td></tr><tr><td>Nil</td><td>Short</td><td>Long blonde</td><td>Yes</td></tr><tr><td>Bora</td><td>Medium</td><td>Wavy red</td><td>No</td></tr></tbody></table>",
+      "bodyHtml": "<p>Tabloyu incele ve hangi arkadaşın gözlüğü olduğunu bul!</p>",
+      "activity": {
+        "type": "mcq",
+        "title": "Tabloyu Yorumla",
+        "prompt": "Tabloya göre kimin uzun sarı saçları ve gözlüğü var?",
+        "options": [
+          "Nil",
+          "Kaan",
+          "Bora",
+          "Nobody"
+        ],
+        "answerIndex": 0,
+        "explanation": "Süper! <b>Nil</b> has got long blonde hair and glasses."
+      }
+    },
+    {
+      "id": "u9-l-13",
+      "stage": "B",
+      "badge": "Aşama B • Ders 8/10",
+      "title": "Listen and Identify!",
+      "bodyHtml": "<p>Tarifi dinle ve hangi aile bireyinden bahsedildiğini seç!</p>",
+      "activity": {
+        "type": "listeningMcq",
+        "title": "Dinle ve Bul",
+        "tts": {
+          "text": "She is old and kind. She has got short grey hair and a warm smile.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "prompt": "Tarif edilen kişi kimdir?",
+        "options": [
+          "Grandmother (Büyükanne)",
+          "Little brother (Küçük kardeş)",
+          "Father (Baba)",
+          "Baby (Bebek)"
+        ],
+        "answerIndex": 0,
+        "speakOptions": true,
+        "showTranscriptOnSuccess": true,
+        "hint": "<b>old</b> ve <b>short grey hair</b> (kısa gri saç)!",
+        "explanation": "Harika! Sevgi dolu büyükannemiz (<b>Grandmother</b>)!"
+      }
+    },
+    {
+      "id": "u9-l-14",
+      "stage": "B",
+      "badge": "Aşama B • Ders 9/10",
+      "title": "Sort It Out: 'is' or 'has got'?",
+      "bodyHtml": "<p>Hangi ifadeler <b>is</b> ile, hangileri <b>has got</b> ile kullanılır? Doğru kutulara ayır!</p>",
+      "activity": {
+        "type": "sortBuckets",
+        "title": "'is' mi, 'has got' mu?",
+        "prompt": "Her ifadeyi doğru kutuya yerleştir:",
+        "buckets": [
+          {
+            "id": "is",
+            "label": "📏 He/She is ..."
+          },
+          {
+            "id": "has",
+            "label": "👀 He/She has got ..."
+          }
+        ],
+        "items": [
+          {
+            "id": "q1",
+            "text": "tall",
+            "bucket": "is"
+          },
+          {
+            "id": "q2",
+            "text": "curly hair",
+            "bucket": "has"
+          },
+          {
+            "id": "q3",
+            "text": "young",
+            "bucket": "is"
+          },
+          {
+            "id": "q4",
+            "text": "glasses",
+            "bucket": "has"
+          },
+          {
+            "id": "q5",
+            "text": "slim",
+            "bucket": "is"
+          },
+          {
+            "id": "q6",
+            "text": "green eyes",
+            "bucket": "has"
+          }
+        ],
+        "explanation": "Mükemmel sınıflandırma! <b>is</b> ve <b>has got</b> ayrımını kusursuz yaptın!"
+      }
+    },
+    {
+      "id": "u9-l-15",
+      "stage": "B",
+      "badge": "Aşama B • Ders 10/10",
+      "title": "Best Friend Introduction (Ders Sonu Senaryosu)",
+      "image": "assets/img/g4_ing_u9_cover.webp",
+      "bodyHtml": "<p>En iyi arkadaş tanıtımını dinle ve doğru bilgiyi seç!</p>",
+      "activity": {
+        "type": "listeningMcq",
+        "title": "Tanıtımı Dinle",
+        "tts": {
+          "text": "My best friend is Emir. He is tall and slim. He has got short curly dark hair and brown eyes.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "prompt": "Emir'in saçları nasıldır?",
+        "options": [
+          "Short curly dark hair",
+          "Long straight blonde hair",
+          "Grey hair",
+          "Red wavy hair"
+        ],
+        "answerIndex": 0,
+        "speakOptions": true,
+        "showTranscriptOnSuccess": true,
+        "hint": "<i>'short curly dark hair'</i> ifadesini dinle!",
+        "explanation": "Tebrikler! Unit 9 dersini başarıyla tamamladın!"
+      }
+    }
+  ]
+}

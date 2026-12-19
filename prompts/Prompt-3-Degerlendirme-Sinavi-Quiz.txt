@@ -1,0 +1,34 @@
+JJJ PLATFORMU — BÖLÜM 3: DEĞERLENDİRME SINAVI (QUIZ) JSON ÜRETİM İSTEMİ
+© 2026 Assem Alatrassh. Tüm hakları saklıdır.
+
+GÖREV:
+Verilen ünite için güncel Türkiye eğitim müfredatı değerlendirme ilkelerine uygun, çok yönlü, yeni nesil ve toplam puanı KESİNLİKLE 100 olan özgün bir `*-QUIZ.json` dosyası üret.
+
+ZORUNLU SINAV KURALLARI:
+1. TOPLAM PUAN: Tüm soruların `points` değerlerinin toplamı KESİNLİKLE 100 olmalıdır (ör. 10 soru × 10 puan veya ağırlıklı dağılım = 100).
+2. DENEME VE GÜVENLİK: `maxAttempts: 4`. Motor yanlış cevapta doğru cevabı öğrenciye sızdırmaz; buna rağmen soru metinlerinde cevabı ele veren ipucu bırakma.
+3. SORU TÜRLERİ VE ZENGİN MEDYA DESTEĞİ:
+   - Sorular `sections: [{ title, subtitle?, questions: [...] }]` yapısı altında gruplanmalıdır.
+   - Desteklenen soru türleri: `mcq`, `tf`, `numeric`, `fillBlank` (tek `___` boşluklu ve `wordBank` destekli), `matchPairs`, `sortBuckets` (`items[].bucket`), `listeningMcq`, `wordOrder` (`answer` alanı zorunlu), `problem3line`.
+   - `quiz.html` tarafından tam desteklenen zengin alanları aktif kullan:
+     * `q.image` ve `q.imageCaption` (görsel yorumlama soruları için %100 metinsiz özgün WebP görsel: `assets/img/<dosya>.webp` — yalnızca `.webp`)
+     * `q.svgHtml` (harita, saat, şekil, grafik, yön pusulası veya deney düzeneği için inline SVG)
+     * `q.tableHtml` (tablo, haftalık program, menü veya deney verisi yorumlama)
+     * `q.tts` (yabancı dil sınavlarında dinleme-anlama soruları için `{ text, lang: "en-US", label: "Listen / Dinle" }`)
+
+DERSLERE GÖRE ÖZEL SINAV ÖLÇÜTLERİ:
+- Matematik / Fen Bilimleri / Genel Dersler:
+  * Çoktan seçmeli (`mcq`), Doğru/Yanlış (`tf`), Sayısal Hesaplama (`numeric`), Tablo/Deney Yorumlama (`tableHtml`/`svgHtml`) ve 3 Adımlı Yeni Nesil Senaryo Problemi (`problem3line`) dengeli dağıtılır.
+  * Çarpma işareti olarak `·` kullan; dil tamamen akıcı Türkçe olmalıdır.
+- 4. Sınıf İngilizce (A1.3 — 2025 Bütünsel Müfredat Uyumu):
+  * 4 temel beceri (Dinleme-Anlama `q.tts`, Okuma-Anlama, Diyalog/Konuşma Tepkisi, Yazılı Kalıp Seçimi) ve 3 destekleyici beceri (Bağlam İçi Kullanım, Kelime, Telaffuz/Anlam Eşleştirme) dengeli ölçülür.
+  * En az 2–3 soru `q.tts` destekli dinleme-anlama sorusu, en az 2–3 soru görsel/SVG veya tablo yorumlama sorusu, en az 2 soru günlük hayat diyaloğu tamamlama ve 1 soru "Yanlış tepkiyi seç (Choose the wrong answer)" veya bağlamsal çıkarım sorusu olmalıdır.
+  * AÇIK DİLBİLGİSİ TERİMİ VE FONETİK SEMBOL KESİNLİKLE YASAKTIR; tüm sorular bağlam içi kalıpları (Language Chunks) ölçer.
+  * Mümkün olan sorularda millî/kültürel değerler ve günlük yaşam bağlamları doğal biçimde kullanılır.
+
+TELİF VE MARKA KURALI (KESİN):
+- Platform adı "JJJ"dir. Resmi kurum kısaltmaları, yayınevi adları veya telifli karakter/marka adları KESİNLİKLE kullanılmaz.
+- Hiçbir soru kitaptan veya dış kaynaklardan birebir kopyalanmaz; tüm sorular, diyaloglar, tablolar ve görseller %100 özgündür.
+- Telif ibaresi: © 2026 Assem Alatrassh. Tüm hakları saklıdır.
+
+ÇIKTI: Yalnızca geçerli UTF-8 JSON üret.

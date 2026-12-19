@@ -1,0 +1,666 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Sosyal Bilgiler",
+    "subjectId": "SOS",
+    "unit": 1,
+    "lang": "tr",
+    "coverImage": "assets/img/g4_sos_u1_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-SOS-U1-PRACTICE",
+    "title": "1. Ünite: Birey, Kimlik ve Birlikte Yaşamak — Uygulama ve Alıştırmalar",
+    "subtitle": "32 Paralel Etkinlik: Kimlik Kartı • Tarihçe • Kronoloji • Fiziksel/Kişisel Özellikler • Empati • Toplumsal Birlik"
+  },
+  "slides": [
+    {
+      "title": "Resmî Kimlik Belgemiz",
+      "funIntro": "Ülkemizde kim olduğumuzu kanıtlayan en temel belge hangisi?",
+      "hint": "2017 Ocak'ta yenilenen çipli kartı düşün.",
+      "solutionSteps": "<ol><li>Her vatandaşın resmî kimliği T.C. Kimlik Kartıdır.</li></ol>",
+      "explanation": "T.C. Kimlik Kartı resmî işlemlerde kimliğimizi kanıtlar.",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "Türkiye Cumhuriyeti vatandaşlarının resmî kimliğini kanıtlayan çipli belgeye ___ denir.",
+        "wordBank": [
+          "T.C. Kimlik Kartı",
+          "kütüphane kartı",
+          "kroki",
+          "bütçe"
+        ],
+        "answer": "T.C. Kimlik Kartı",
+        "explanation": "Resmî kimlik belgemiz T.C. Kimlik Kartıdır."
+      },
+      "image": "assets/img/g4_sos_u1_cover.webp"
+    },
+    {
+      "title": "11 Rakamlı Benzersiz Numara",
+      "funIntro": "Aynı adlı iki kişi nasıl ayırt edilir?",
+      "hint": "Parmak izi gibi kişiye özel numarayı hatırla.",
+      "solutionSteps": "<ol><li>T.C. Kimlik Numarası 11 rakamdan oluşur ve her bireyde farklıdır.</li></ol>",
+      "explanation": "Hiçbir iki vatandaşın T.C. Kimlik Numarası aynı değildir.",
+      "activity": {
+        "type": "numeric",
+        "prompt": "T.C. Kimlik Kartının ön yüzünde yer alan ve kişiye özel olan T.C. Kimlik Numarası kaç rakamlıdır?",
+        "answer": 11,
+        "unit": "rakam",
+        "explanation": "T.C. Kimlik Numarası 11 rakamdan oluşur."
+      }
+    },
+    {
+      "title": "Kimlik Kartı Ön Yüz İncelemesi",
+      "funIntro": "Ön yüzde neler yazılı?",
+      "hint": "Fotoğraf, ad-soyadı ve doğum tarihini kontrol et.",
+      "solutionSteps": "<ol><li>Ön yüzde: T.C. No, ad, soyadı, doğum tarihi, cinsiyet, seri no, son geçerlilik tarihi, uyruk.</li></ol>",
+      "explanation": "Anne-baba adı ön yüzde değil, arka yüzdedir.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Aşağıdaki bilgilerden hangisi yeni T.C. Kimlik Kartının ÖN YÜZÜNDE yer almaz?",
+        "options": [
+          "Anne ve baba adı",
+          "Doğum tarihi",
+          "Seri numarası",
+          "Uyruk (T.C./TUR)"
+        ],
+        "answerIndex": 0,
+        "explanation": "Anne ve baba adı kimlik kartının arka yüzünde bulunur."
+      },
+      "svgHtml": "<svg viewBox=\"0 0 640 240\" width=\"100%\" style=\"max-width:640px;display:block;margin:12px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"15\" width=\"295\" height=\"205\" rx=\"14\" fill=\"#ecfdf5\" stroke=\"#10b981\" stroke-width=\"2.5\"/><rect x=\"10\" y=\"15\" width=\"295\" height=\"36\" rx=\"12\" fill=\"#059669\"/><text x=\"157\" y=\"38\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"13\" font-weight=\"bold\" font-family=\"sans-serif\">ÖN YÜZ — KİMLİK KARTI</text><rect x=\"26\" y=\"66\" width=\"68\" height=\"84\" rx=\"8\" fill=\"#d1fae5\" stroke=\"#059669\" stroke-width=\"1.5\"/><circle cx=\"60\" cy=\"95\" r=\"15\" fill=\"#10b981\"/><path d=\"M38 138 Q60 116 82 138\" fill=\"#10b981\"/><text x=\"60\" y=\"165\" text-anchor=\"middle\" fill=\"#065f46\" font-size=\"10\" font-family=\"sans-serif\">15 yaşta fotoğraf</text><text x=\"108\" y=\"80\" fill=\"#064e3b\" font-size=\"11\" font-weight=\"bold\" font-family=\"sans-serif\">• T.C. Kimlik No (11 Rakam)</text><text x=\"108\" y=\"102\" fill=\"#064e3b\" font-size=\"11\" font-family=\"sans-serif\">• Adı ve Soyadı</text><text x=\"108\" y=\"124\" fill=\"#064e3b\" font-size=\"11\" font-family=\"sans-serif\">• Doğum Tarihi &amp; Cinsiyet</text><text x=\"108\" y=\"146\" fill=\"#064e3b\" font-size=\"11\" font-family=\"sans-serif\">• Seri No &amp; Son Geçerlilik</text><text x=\"108\" y=\"168\" fill=\"#064e3b\" font-size=\"11\" font-family=\"sans-serif\">• Uyruk (T.C. / TUR)</text><text x=\"157\" y=\"202\" text-anchor=\"middle\" fill=\"#047857\" font-size=\"11\" font-weight=\"bold\" font-family=\"sans-serif\">Parmak izi gibi benzersiz numara!</text><rect x=\"335\" y=\"15\" width=\"295\" height=\"205\" rx=\"14\" fill=\"#f0fdf4\" stroke=\"#0d9488\" stroke-width=\"2.5\"/><rect x=\"335\" y=\"15\" width=\"295\" height=\"36\" rx=\"12\" fill=\"#0d9488\"/><text x=\"482\" y=\"38\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"13\" font-weight=\"bold\" font-family=\"sans-serif\">ARKA YÜZ — ÇİP VE BARKOD</text><rect x=\"355\" y=\"70\" width=\"54\" height=\"42\" rx=\"6\" fill=\"#fbbf24\" stroke=\"#b45309\" stroke-width=\"2\"/><line x1=\"355\" y1=\"84\" x2=\"409\" y2=\"84\" stroke=\"#b45309\" stroke-width=\"1.5\"/><line x1=\"355\" y1=\"98\" x2=\"409\" y2=\"98\" stroke=\"#b45309\" stroke-width=\"1.5\"/><line x1=\"373\" y1=\"70\" x2=\"373\" y2=\"112\" stroke=\"#b45309\" stroke-width=\"1.5\"/><line x1=\"391\" y1=\"70\" x2=\"391\" y2=\"112\" stroke=\"#b45309\" stroke-width=\"1.5\"/><text x=\"382\" y=\"128\" text-anchor=\"middle\" fill=\"#92400e\" font-size=\"10\" font-weight=\"bold\" font-family=\"sans-serif\">Akıllı Çip</text><text x=\"424\" y=\"84\" fill=\"#134e4a\" font-size=\"11\" font-weight=\"bold\" font-family=\"sans-serif\">• Anne ve Baba Adı</text><text x=\"424\" y=\"106\" fill=\"#134e4a\" font-size=\"11\" font-family=\"sans-serif\">• Veren Makam (İçişleri Bak.)</text><text x=\"424\" y=\"128\" fill=\"#134e4a\" font-size=\"11\" font-family=\"sans-serif\">• Kimliğe Özgü Barkod</text><text x=\"424\" y=\"150\" fill=\"#134e4a\" font-size=\"11\" font-family=\"sans-serif\">• Çipte: Kan grubu, il/ilçe</text><rect x=\"355\" y=\"168\" width=\"255\" height=\"34\" rx=\"6\" fill=\"#ccfbf1\" stroke=\"#0d9488\"/><text x=\"482\" y=\"189\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"11\" font-weight=\"bold\" font-family=\"sans-serif\">Güvenli • Dayanıklı • 10 Yıl Geçerli</text></svg>"
+    },
+    {
+      "title": "Akıllı Çip (Yonga) Ne Saklar?",
+      "funIntro": "Kartın arkasındaki altın renkli çip ne işe yarar?",
+      "hint": "Kan grubu ve kayıtlı il/ilçe nerede saklanır?",
+      "solutionSteps": "<ol><li>Akıllı çipte kan grubu, il/ilçe, medeni hâl ve biyometrik veriler güvenle saklanır.</li></ol>",
+      "explanation": "Çip, sahteciliği önler ve bilgileri korur.",
+      "activity": {
+        "type": "tf",
+        "prompt": "T.C. Kimlik Kartının arka yüzündeki akıllı çipte kan grubu ve kayıtlı olunan il/ilçe bilgileri saklanabilir.",
+        "answer": true,
+        "explanation": "Doğru!"
+      }
+    },
+    {
+      "title": "15 Yaş Fotoğraf ve İmza Kuralı",
+      "funIntro": "Kimlikte fotoğraf ne zaman zorunlu olur?",
+      "hint": "15 yaş sınırını hatırla.",
+      "solutionSteps": "<ol><li>15 yaşını dolduran vatandaşların kimlik kartında fotoğraf ve imza bulunması zorunludur.</li></ol>",
+      "explanation": "15 yaşından küçüklerde isteğe bağlı fotoğraf konabilir.",
+      "activity": {
+        "type": "numeric",
+        "prompt": "T.C. Kimlik Kartında fotoğraf ve imza bulunması kaç yaşını dolduran vatandaşlar için zorunludur?",
+        "answer": 15,
+        "unit": "yaş",
+        "explanation": "15 yaş itibarıyla fotoğraf ve imza zorunludur."
+      }
+    },
+    {
+      "title": "Kimlik Kartının Dayanıklılık Süresi",
+      "funIntro": "Yeni çipli kartlar kaç yıl geçerlidir?",
+      "hint": "Son geçerlilik tarihini düşün.",
+      "solutionSteps": "<ol><li>Yeni T.C. Kimlik Kartları yaklaşık 10 yıl dayanıklı olacak şekilde üretilir.</li></ol>",
+      "explanation": "10 yıl sonunda yenilenebilir.",
+      "activity": {
+        "type": "numeric",
+        "prompt": "Yeni T.C. Kimlik Kartları kaç yıl geçerli ve dayanıklı olacak şekilde tasarlanmıştır?",
+        "answer": 10,
+        "unit": "yıl",
+        "explanation": "Yeni kimlik kartları 10 yıl geçerlidir."
+      }
+    },
+    {
+      "title": "Veren Makam ve Barkod",
+      "funIntro": "Kimlik kartımızı hangi bakanlık düzenler?",
+      "hint": "Kartın arka yüzüne bak.",
+      "solutionSteps": "<ol><li>Veren makam: T.C. İçişleri Bakanlığıdır.</li></ol>",
+      "explanation": "Arka yüzde ayrıca kartın kendine özgü barkodu yer alır.",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "T.C. Kimlik Kartının arka yüzünde 'Veren Makam' bölümünde ___ Bakanlığı yazar.",
+        "wordBank": [
+          "İçişleri",
+          "Sağlık",
+          "Ulaştırma",
+          "Tarım"
+        ],
+        "answer": "İçişleri",
+        "explanation": "Nüfus ve kimlik işlemleri İçişleri Bakanlığına bağlıdır."
+      }
+    },
+    {
+      "title": "Kimlik Belgelerinin Tarihçesi",
+      "funIntro": "1904'ten 2017'ye kimlik yolculuğu!",
+      "hint": "Tezkire → Defter → Kart → e-Kimlik.",
+      "solutionSteps": "<ol><li>1904 Tezkire, 1926 defter cüzdan, 1976 kart cüzdan, 2016–2017 çipli kimlik kartı.</li></ol>",
+      "explanation": "Kimlikler zamanla daha güvenli ve pratik olmuştur.",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Kimlik belgelerini dönemleriyle eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "1904",
+            "right": "Devlet-i Aliyye-i Osmaniyye Tezkiresi"
+          },
+          {
+            "id": "2",
+            "left": "1926",
+            "right": "Defter biçimli nüfus cüzdanı"
+          },
+          {
+            "id": "3",
+            "left": "1976",
+            "right": "Pembe ve mavi kart nüfus cüzdanı"
+          },
+          {
+            "id": "4",
+            "left": "2016–2017",
+            "right": "Akıllı çipli T.C. Kimlik Kartı"
+          }
+        ],
+        "explanation": "Kimlik tarihçemizi doğru sıraladın!"
+      }
+    },
+    {
+      "title": "Özel Kimlik Kartları",
+      "funIntro": "Okulda ve kütüphanede kullandığımız kartlar!",
+      "hint": "Resmî vatandaşlık belgesi ile kurum kartını ayır.",
+      "solutionSteps": "<ol><li>Öğrenci kartı, kütüphane üye kartı, sürücü belgesi, meslek tanıtım kartı özel/kurumsal kartlardır.</li></ol>",
+      "explanation": "Her kart ilgili kurumda bize kolaylık sağlar.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Beren'in okul kütüphanesinden kitap ödünç alırken görevliye gösterdiği kart hangi tür kimlik belgesidir?",
+        "options": [
+          "Uluslararası sürücü belgesi",
+          "Kuruma özgü özel kimlik (üye) kartı",
+          "Tapu senedi",
+          "Pasaport"
+        ],
+        "answerIndex": 1,
+        "explanation": "Kütüphane üye kartı kuruma özel bir tanıtım kartıdır."
+      }
+    },
+    {
+      "title": "Kimlik Bilgilerini Koruma",
+      "funIntro": "T.C. Kimlik Numaramızı herkese söylemeli miyiz?",
+      "hint": "Kişisel veri güvenliğini düşün.",
+      "solutionSteps": "<ol><li>Kimlik bilgilerimiz kişiye özeldir, yabancı kişilerle paylaşılmamalıdır.</li></ol>",
+      "explanation": "Güvenlik için yalnızca resmî işlemlerde paylaşılır.",
+      "activity": {
+        "type": "tf",
+        "prompt": "T.C. Kimlik Numaramızı ve kimlik kartımızın fotoğrafını internette tanımadığımız kişilerle paylaşmamalıyız.",
+        "answer": true,
+        "explanation": "Doğru! Kimlik güvenliği çok önemlidir."
+      }
+    },
+    {
+      "title": "Kronoloji Nedir?",
+      "funIntro": "Olayları sıraya koyma sanatı!",
+      "hint": "Geçmişten günümüze doğru sıralama!",
+      "solutionSteps": "<ol><li>Kronoloji olayları oluş tarihine göre sıralar.</li></ol>",
+      "explanation": "Tarih şeridi kronolojiyi görselleştirir.",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "Hayatımızdaki önemli olayları en eski tarihten en yeni tarihe doğru sıralamaya ___ denir.",
+        "wordBank": [
+          "kronoloji",
+          "empati",
+          "hobi",
+          "yetenek"
+        ],
+        "answer": "kronoloji",
+        "explanation": "Olayların zaman sırasına dizilmesine kronoloji denir."
+      }
+    },
+    {
+      "title": "Yaşam Öyküsü Sıralama — 1",
+      "funIntro": "Çınar'ın yaşam çizgisi!",
+      "hint": "Önce doğdu, sonra büyüdü!",
+      "solutionSteps": "<ol><li>2016 doğum → 2017 ilk adım → 2022 ilkokul 1. sınıf → 2025 4. sınıf.</li></ol>",
+      "explanation": "Yıllar küçükten büyüğe sıralanır.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Çınar'ın yaşamındaki olaylar: (1) 2022'de 1. sınıfa başladı, (2) 2016'da doğdu, (3) 2025'te 4. sınıfa geçti, (4) 2018'de konuşmaya başladı. Doğru kronolojik sıra hangisidir?",
+        "options": [
+          "3 → 1 → 4 → 2",
+          "1 → 2 → 3 → 4",
+          "2 → 4 → 1 → 3",
+          "2 → 1 → 4 → 3"
+        ],
+        "answerIndex": 2,
+        "explanation": "2016 (2) → 2018 (4) → 2022 (1) → 2025 (3)."
+      }
+    },
+    {
+      "title": "Yaşam Öyküsü Kaynakları",
+      "funIntro": "Bebekliğimizi nasıl öğreniriz?",
+      "hint": "Hatırlamadığımız yıllar için kime ve neye bakarız?",
+      "solutionSteps": "<ol><li>Aile büyükleri, doğum belgesi, fotoğraflar ve karneler kaynak olur.</li></ol>",
+      "explanation": "Fotoğraflar geçmişi somutlaştırır.",
+      "activity": {
+        "type": "tf",
+        "prompt": "Kendi yaşam öykümüzü yazarken anne-babamızla konuşmak ve eski fotoğraf albümlerine bakmak doğru bir yöntemdir.",
+        "answer": true,
+        "explanation": "Doğru!"
+      }
+    },
+    {
+      "title": "Fiziksel Özelliklerimiz",
+      "funIntro": "Aynaya baktığında neler görürsün?",
+      "hint": "Gözle görülebilen dış özellikler!",
+      "solutionSteps": "<ol><li>Boy, kilo, saç rengi, göz rengi, ten rengi fiziksel özelliktir.</li></ol>",
+      "explanation": "Fiziksel özellikler zamanla değişebilir.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Aşağıdakilerden hangisi bir öğrencinin FİZİKSEL özelliklerine örnek olarak verilebilir?",
+        "options": [
+          "Çok dürüst ve yardımsever olması",
+          "Satranç oynamayı sevmesi",
+          "Müziğe yetenekli olması",
+          "Yeşil gözlü ve dalgalı saçlı olması"
+        ],
+        "answerIndex": 3,
+        "explanation": "Göz ve saç rengi dış görünüşle ilgili fiziksel özelliklerdir."
+      }
+    },
+    {
+      "title": "Kişisel (Karakter) Özellikler",
+      "funIntro": "Arkadaşını tanıdıkça keşfettiğin özellikler!",
+      "hint": "Dış görünüşten değil davranışlardan anlaşılır.",
+      "solutionSteps": "<ol><li>Sabırlı, dürüst, neşeli, meraklı, çalışkan kişisel özelliklerdir.</li></ol>",
+      "explanation": "Karakter özellikleri ilişkilerimizi şekillendirir.",
+      "activity": {
+        "type": "sortBuckets",
+        "prompt": "Özellikleri Fiziksel veya Kişisel sepetine at.",
+        "buckets": [
+          {
+            "id": "f",
+            "label": "Fiziksel Özellik"
+          },
+          {
+            "id": "k",
+            "label": "Kişisel Özellik"
+          }
+        ],
+        "items": [
+          {
+            "id": "1",
+            "label": "Uzun boylu olmak",
+            "bucketId": "f",
+            "bucket": "f"
+          },
+          {
+            "id": "2",
+            "label": "Güler yüzlü ve sabırlı olmak",
+            "bucketId": "k",
+            "bucket": "k"
+          },
+          {
+            "id": "3",
+            "label": "Kumral saçlı olmak",
+            "bucketId": "f",
+            "bucket": "f"
+          },
+          {
+            "id": "4",
+            "label": "Sorumluluk sahibi olmak",
+            "bucketId": "k",
+            "bucket": "k"
+          }
+        ],
+        "explanation": "Fiziksel ve kişisel özellikleri hatasız ayırdın!"
+      }
+    },
+    {
+      "title": "Parmak İzimiz Neden Benzersiz?",
+      "funIntro": "İkizlerin bile farklı olan özelliği!",
+      "hint": "Her insanın parmak izi tek ve benzersizdir.",
+      "solutionSteps": "<ol><li>Tek yumurta ikizlerinin bile parmak izi birbirinden farklıdır.</li></ol>",
+      "explanation": "Bu nedenle parmak izi kimlik tespitinde kullanılır.",
+      "activity": {
+        "type": "tf",
+        "prompt": "Tek yumurta ikizlerinin dış görünüşleri çok benzese de parmak izleri ve kişilik özellikleri farklı olabilir.",
+        "answer": true,
+        "explanation": "Doğru! Her birey eşsizdir."
+      }
+    },
+    {
+      "title": "İlgi ve Yetenek Farkı",
+      "funIntro": "Sevmek ile ustalıkla yapabilmek!",
+      "hint": "İlgi merak/hoşlanma, yetenek beceridir.",
+      "solutionSteps": "<ol><li>Resim yapmayı sevmek ilgi; çok başarılı portre çizmek yetenektir.</li></ol>",
+      "explanation": "İlgi duyduğumuz alanda çalışarak yeteneğimizi geliştirebiliriz.",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Kavramları doğru açıklamalarıyla eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "İlgi",
+            "right": "Bir konuya duyulan merak ve hoşlanma"
+          },
+          {
+            "id": "2",
+            "left": "Yetenek",
+            "right": "Bir işi kolayca ve ustalıkla yapabilme gücü"
+          },
+          {
+            "id": "3",
+            "left": "Hobi",
+            "right": "Boş zamanlarda keyifle yapılan uğraş"
+          },
+          {
+            "id": "4",
+            "left": "İhtiyaç",
+            "right": "Yaşam ve gelişim için gerekli olan şey"
+          }
+        ],
+        "explanation": "Dört temel kavramı da mükemmel eşleştirdin!"
+      }
+    },
+    {
+      "title": "Hobilerimizi Keşfedelim",
+      "funIntro": "Boş zamanlarını nasıl değerlendirirsin?",
+      "hint": "Origami, pul koleksiyonu, bitki yetiştirme!",
+      "solutionSteps": "<ol><li>Hobi zorunlu iş değil, severek yapılan dinlendirici uğraştır.</li></ol>",
+      "explanation": "Hobiler stresimizi azaltır ve bizi geliştirir.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Ece'nin hafta sonları keyif alarak kâğıt katlama (origami) figürleri yapması aşağıdakilerden hangisidir?",
+        "options": [
+          "Hobi",
+          "Resmî görev",
+          "Fiziksel özellik",
+          "Kronoloji"
+        ],
+        "answerIndex": 0,
+        "explanation": "Boş zamanlarda severek yapılan uğraşa hobi denir."
+      }
+    },
+    {
+      "title": "İhtiyaç ve İlgi İlişkisi",
+      "funIntro": "Bireysel farklılıklar neden zenginliktir?",
+      "hint": "Herkes aynı yeteneğe sahip olsaydı ne olurdu?",
+      "solutionSteps": "<ol><li>Farklı yetenekler toplumda doktor, öğretmen, müzisyen, mühendis gibi çeşitli mesleklerin oluşmasını sağlar.</li></ol>",
+      "explanation": "Farklılıklar bizi tamamlar.",
+      "activity": {
+        "type": "tf",
+        "prompt": "Toplumda insanların farklı ilgi ve yeteneklere sahip olması çeşitli mesleklerin ve sanat dallarının gelişmesini sağlar.",
+        "answer": true,
+        "explanation": "Doğru!"
+      }
+    },
+    {
+      "title": "Duygularımız Değişkendir",
+      "funIntro": "Aynı olayda herkes aynı şeyi mi hisseder?",
+      "hint": "Bir köpeği gören iki çocuğu düşün.",
+      "solutionSteps": "<ol><li>Biri sevinirken diğeri korkabilir; bu tamamen doğaldır.</li></ol>",
+      "explanation": "Başkalarının duygularını küçümsememeliyiz.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Sınıfta bir arkadaşı gök gürültüsünden korktuğunu söylediğinde nasıl davranmalıyız?",
+        "options": [
+          "Korkmanın çok saçma olduğunu söylemeliyiz",
+          "Onun korkusuna saygı duyup sakinleşmesi için yanında olmalıyız",
+          "Sınıftan çıkmasını istemeliyiz",
+          "Onunla alay etmeliyiz"
+        ],
+        "answerIndex": 1,
+        "explanation": "Herkesin duygularına saygı duymak empatinin gereğidir."
+      }
+    },
+    {
+      "title": "Empati Kurmak",
+      "funIntro": "Karşındakinin gözünden bak!",
+      "hint": "Onun yerinde ben olsaydım ne hissederdim?",
+      "solutionSteps": "<ol><li>Empati: Kendini başkasının yerine koyarak duygusunu anlamaktır.</li></ol>",
+      "explanation": "Empati kavgaları azaltır, dostluğu artırır.",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "Kendimizi karşımızdaki kişinin yerine koyarak onun duygularını ve düşüncelerini anlamaya çalışmaya ___ denir.",
+        "wordBank": [
+          "empati",
+          "kronoloji",
+          "uyruk",
+          "hobi"
+        ],
+        "answer": "empati",
+        "explanation": "Empati sağlıklı insan ilişkilerinin anahtarıdır."
+      }
+    },
+    {
+      "title": "Empati Senaryosu",
+      "funIntro": "Yeni gelen arkadaşımız İpek!",
+      "hint": "İlk gün okulda kimseyi tanımıyorsun...",
+      "solutionSteps": "<ol><li>İpek'i oyuna davet etmek ve okulu gezdirmek empati örneğidir.</li></ol>",
+      "explanation": "Küçük bir gülümseme büyük güven verir.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Sınıfına yeni taşınan ve teneffüste tek başına oturan İpek'e empatiyle yaklaşan Doruk ne yapmalıdır?",
+        "options": [
+          "Onunla konuşanları uyarmak",
+          "Kendi kendine alışmasını bekleyip hiç konuşmamak",
+          "Yanına gidip tanışmak ve onu arkadaş grubunun oyununa davet etmek",
+          "Sadece eski arkadaşlarıyla oynamaya devam etmek"
+        ],
+        "answerIndex": 2,
+        "explanation": "Yeni gelen arkadaşımızı aramıza katmak en güzel empati örneğidir."
+      }
+    },
+    {
+      "title": "Dezavantajlı Bireyler Kimlerdir?",
+      "funIntro": "Toplumda desteğe ihtiyaç duyan gruplar!",
+      "hint": "Yaşlılar, engelliler, yoksullar, kronik hastalar.",
+      "solutionSteps": "<ol><li>Dezavantajlı bireylerin hayatını kolaylaştırmak toplumsal görevimizdir.</li></ol>",
+      "explanation": "Herkes eşit hak ve saygıyı hak eder.",
+      "activity": {
+        "type": "tf",
+        "prompt": "Yaşlılar, engelli bireyler ve kronik rahatsızlığı bulunan kişiler toplumda özel duyarlılık göstermemiz gereken dezavantajlı gruplardandır.",
+        "answer": true,
+        "explanation": "Doğru!"
+      }
+    },
+    {
+      "title": "Erişilebilirlik ve Saygı",
+      "funIntro": "Engelli bireylerin hayatını kolaylaştırmak!",
+      "hint": "Kılavuz izler ve rampalar ne içindir?",
+      "solutionSteps": "<ol><li>Görme engelli kılavuz yolları ve tekerlekli sandalye rampaları daima açık tutulmalıdır.</li></ol>",
+      "explanation": "Engel bireyde değil, çevredeki engellerdedir.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Aşağıdakilerden hangisi engelli bireylere karşı duyarlı bir vatandaşlık davranışıdır?",
+        "options": [
+          "Engelli otoparkına araç park etmek",
+          "İşitme engelli arkadaşla konuşurken yüzünü başka yöne çevirmek",
+          "Oyunlara engelli arkadaşları dâhil etmemek",
+          "Tekerlekli sandalye rampalarının ve sarı kılavuz izlerin önünü daima açık tutmak"
+        ],
+        "answerIndex": 3,
+        "explanation": "Erişilebilirlik alanlarını açık tutmak herkesin sorumluluğudur."
+      }
+    },
+    {
+      "title": "Farklı Düşüncelere Hoşgörü",
+      "funIntro": "Herkes aynı takımı mı tutmalı?",
+      "hint": "Fikir ayrılığı düşmanlık değildir!",
+      "solutionSteps": "<ol><li>Farklı görüşleri dinlemek bize yeni bakış açıları kazandırır.</li></ol>",
+      "explanation": "Tartışmalarda nazik dil kullanmalıyız.",
+      "activity": {
+        "type": "tf",
+        "prompt": "Bizimle aynı müzik türünü sevmeyen veya farklı bir görüşü savunan arkadaşımıza saygılı davranmalıyız.",
+        "answer": true,
+        "explanation": "Doğru! Hoşgörü birlikte yaşamanın temelidir."
+      }
+    },
+    {
+      "title": "Ön Yargıdan Uzak Durmak",
+      "funIntro": "Birini tanımadan yargılama!",
+      "hint": "Dış görünüşe bakıp karar vermek doğru mu?",
+      "solutionSteps": "<ol><li>Ön yargı, bir kişi hakkında yeterli bilgi sahibi olmadan peşin hüküm vermektir.</li></ol>",
+      "explanation": "İnsanları tanıyarak değerlendirmeliyiz.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Yeni tanıştığı bir arkadaşını sadece gözlük taktığı için oyunlarda başarısız olacağını düşünmek hangi olumsuz tutuma örnektir?",
+        "options": [
+          "Ön yargı",
+          "Empati",
+          "İş birliği",
+          "Hoşgörü"
+        ],
+        "answerIndex": 0,
+        "explanation": "Tanımadan peşin hüküm vermek ön yargıdır ve yanlıştır."
+      }
+    },
+    {
+      "title": "Sosyal Bilgiler Dersinin Katkısı",
+      "funIntro": "Bu ders bize ne kazandırır?",
+      "hint": "Etkin ve sorumlu vatandaşlık!",
+      "solutionSteps": "<ol><li>Haklarımızı, tarihimizı, çevremizi ve birlikte yaşama kurallarını öğreniriz.</li></ol>",
+      "explanation": "Sosyal bilgiler hayata hazırlar.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Aşağıdakilerden hangisi Sosyal Bilgiler dersinin bireye kazandırdığı özelliklerden biri DEĞİLDİR?",
+        "options": [
+          "Çevreye ve doğaya duyarlı olmak",
+          "Başkalarının haklarını görmezden gelmek",
+          "Demokratik değerlere saygı duymak",
+          "Millî kültür ve tarih bilinci kazanmak"
+        ],
+        "answerIndex": 1,
+        "explanation": "Sosyal bilgiler başkalarının haklarına saygılı olmayı öğretir."
+      }
+    },
+    {
+      "title": "Ailede Birlik ve Dayanışma",
+      "funIntro": "Evde herkesin bir rolü var!",
+      "hint": "Sofra kurmak, odayı toplamak, paylaşmak.",
+      "solutionSteps": "<ol><li>Aile içi yardımlaşma sevgi bağlarını ve birliği güçlendirir.</li></ol>",
+      "explanation": "Mutlu aileler mutlu toplumları oluşturur.",
+      "activity": {
+        "type": "tf",
+        "prompt": "Ev işlerinde yaşımıza uygun sorumluluklar üstlenmek aile içi birlik ve dayanışmayı artırır.",
+        "answer": true,
+        "explanation": "Doğru!"
+      }
+    },
+    {
+      "title": "Sınıfta ve Okulda Toplumsal Birlik",
+      "funIntro": "Birlikten kuvvet doğar!",
+      "hint": "Okul kermesi veya kitap bağışı kampanyası!",
+      "solutionSteps": "<ol><li>Ortak amaç için çalışmak okulda birlik duygusunu geliştirir.</li></ol>",
+      "explanation": "Yardımlaşma toplumu ayakta tutar.",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "Sınıfta ve okulda zor durumda olan arkadaşlarımıza destek olmak ve ortak etkinliklerde iş birliği yapmak ___ birliği güçlendirir.",
+        "wordBank": [
+          "toplumsal",
+          "bireysel",
+          "gizli",
+          "tek taraflı"
+        ],
+        "answer": "toplumsal",
+        "explanation": "İş birliği ve yardımlaşma toplumsal birliği güçlendirir."
+      }
+    },
+    {
+      "title": "Doğru ve Yanlış Davranış Ayrımı",
+      "funIntro": "Birlikte yaşama kurallarını sınıflandır!",
+      "hint": "Hangi davranışlar huzuru artırır?",
+      "solutionSteps": "<ol><li>Dinlemek ve paylaşmak olumlu; alay etmek ve söz kesmek olumsuzdur.</li></ol>",
+      "explanation": "Saygı her kapıyı açar.",
+      "activity": {
+        "type": "sortBuckets",
+        "prompt": "Davranışları Birlikteliği Güçlendiren veya Zedeleyen olarak ayır.",
+        "buckets": [
+          {
+            "id": "g",
+            "label": "Birlikteliği Güçlendirir"
+          },
+          {
+            "id": "z",
+            "label": "Birlikteliği Zedeler"
+          }
+        ],
+        "items": [
+          {
+            "id": "1",
+            "label": "Söz alarak konuşmak ve arkadaşını dinlemek",
+            "bucketId": "g",
+            "bucket": "g"
+          },
+          {
+            "id": "2",
+            "label": "Farklı fiziksel özelliklerle alay etmek",
+            "bucketId": "z",
+            "bucket": "z"
+          },
+          {
+            "id": "3",
+            "label": "Yaşlı komşunun poşetlerini taşımaya yardım etmek",
+            "bucketId": "g",
+            "bucket": "g"
+          },
+          {
+            "id": "4",
+            "label": "Grup ödevinde tüm işi tek kişiye bırakmak",
+            "bucketId": "z",
+            "bucket": "z"
+          }
+        ],
+        "explanation": "Harika! Birlikte yaşam kurallarını çok iyi biliyorsun."
+      }
+    },
+    {
+      "title": "Kimlik Kartı Kontrol Listesi",
+      "funIntro": "Yeni kimlik kartında hangileri kesinlikle var?",
+      "hint": "Ön ve arka yüzü birlikte düşün.",
+      "solutionSteps": "<ol><li>Seri no, T.C. No, barkod ve çip vardır; kan grubu çiptedir, ev adresi kartta yazmaz.</li></ol>",
+      "explanation": "Ev adresi değişebildiği için kartın üzerinde yazılı değildir.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Aşağıdaki bilgilerden hangisi T.C. Kimlik Kartının üzerinde YAZILI olarak bulunmaz?",
+        "options": [
+          "Anne ve baba adı",
+          "Adı ve soyadı",
+          "Ev adresi ve okul numarası",
+          "T.C. Kimlik Numarası"
+        ],
+        "answerIndex": 2,
+        "explanation": "Ev adresi ve okul numarası değişebileceği için kimlik kartında yazılı değildir."
+      }
+    },
+    {
+      "title": "1. Ünite Büyük Tekrar",
+      "funIntro": "Ünitenin dört temel direğini birleştir!",
+      "hint": "Kimlik, kronoloji, empati, toplumsal birlik!",
+      "solutionSteps": "<ol><li>Her kavramın temel işlevini eşleştir.</li></ol>",
+      "explanation": "1. Üniteyi başarıyla tamamladın!",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "1. Ünite temel kavramlarını örnekleriyle eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "T.C. Kimlik Kartı",
+            "right": "11 rakamlı benzersiz numara ve akıllı çip"
+          },
+          {
+            "id": "2",
+            "left": "Kronoloji",
+            "right": "Doğum → 1. sınıf → 4. sınıf sıralaması"
+          },
+          {
+            "id": "3",
+            "left": "Empati",
+            "right": "Üzgün arkadaşının duygusunu anlayıp destek olmak"
+          },
+          {
+            "id": "4",
+            "left": "Toplumsal birlik",
+            "right": "Farklılıklara saygı ve dayanışma içinde yaşamak"
+          }
+        ],
+        "explanation": "Tebrikler! 1. Ünitenin tüm 32 etkinliğini tamamladın!"
+      }
+    }
+  ]
+}

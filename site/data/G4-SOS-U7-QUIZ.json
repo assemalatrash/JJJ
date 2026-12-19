@@ -1,0 +1,206 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Sosyal Bilgiler",
+    "subjectId": "SOS",
+    "unit": 7,
+    "lang": "tr",
+    "coverImage": "assets/img/g4_sos_u7_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-SOS-U7-QUIZ",
+    "title": "7. Ünite: Dünya Ailesi ve Farklı Kültürler — Değerlendirme Sınavı",
+    "subtitle": "7 Kıta ve Dünya Ülkeleri • 8 Kara Komşumuz • 6 Türk Cumhuriyeti • Farklı Kültürlere Saygı",
+    "maxAttempts": 4
+  },
+  "sections": [
+    {
+      "title": "Bölüm 1: 7 Kıta, Dünya Ülkeleri ve Komşularımız",
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Türkiye'nin toprakları hangi iki kıta üzerinde yer almaktadır?",
+          "options": [
+            "Avustralya ve Asya",
+            "Afrika ve Asya",
+            "Asya (Anadolu) ve Avrupa (Trakya)",
+            "Avrupa ve Kuzey Amerika"
+          ],
+          "answerIndex": 2,
+          "explanation": "Anadolu Asya'da, Trakya Avrupa kıtasındadır."
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "points": 7,
+          "svgHtml": "<svg viewBox=\"0 0 650 235\" width=\"100%\" style=\"max-width:650px;display:block;margin:12px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"8\" y=\"8\" width=\"634\" height=\"219\" rx=\"14\" fill=\"#f0fdfa\" stroke=\"#14b8a6\" stroke-width=\"2\"/><text x=\"325\" y=\"32\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"14\" font-weight=\"bold\" font-family=\"sans-serif\">TÜRKİYE'NİN 8 KARA SINIR KOMŞUSU</text><rect x=\"225\" y=\"92\" width=\"200\" height=\"58\" rx=\"12\" fill=\"#dc2626\" stroke=\"#991b1b\" stroke-width=\"2\"/><text x=\"325\" y=\"126\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"15\" font-weight=\"bold\" font-family=\"sans-serif\">🇹🇷 TÜRKİYE</text><rect x=\"24\" y=\"56\" width=\"168\" height=\"44\" rx=\"8\" fill=\"#ffffff\" stroke=\"#0d9488\"/><text x=\"108\" y=\"74\" text-anchor=\"middle\" fill=\"#0f766e\" font-size=\"11\" font-weight=\"bold\" font-family=\"sans-serif\">KUZEYBATI &amp; BATI</text><text x=\"108\" y=\"91\" text-anchor=\"middle\" fill=\"#1f2937\" font-size=\"11\" font-family=\"sans-serif\">Bulgaristan • Yunanistan</text><rect x=\"458\" y=\"50\" width=\"168\" height=\"38\" rx=\"8\" fill=\"#ffffff\" stroke=\"#0d9488\"/><text x=\"542\" y=\"66\" text-anchor=\"middle\" fill=\"#0f766e\" font-size=\"10.5\" font-weight=\"bold\" font-family=\"sans-serif\">KUZEYDOĞU</text><text x=\"542\" y=\"81\" text-anchor=\"middle\" fill=\"#1f2937\" font-size=\"11\" font-family=\"sans-serif\">Gürcistan (Tiflis)</text><rect x=\"458\" y=\"98\" width=\"168\" height=\"60\" rx=\"8\" fill=\"#ffffff\" stroke=\"#0d9488\"/><text x=\"542\" y=\"114\" text-anchor=\"middle\" fill=\"#0f766e\" font-size=\"10.5\" font-weight=\"bold\" font-family=\"sans-serif\">DOĞU</text><text x=\"542\" y=\"131\" text-anchor=\"middle\" fill=\"#1f2937\" font-size=\"10.5\" font-family=\"sans-serif\">Ermenistan • Nahçıvan (AZ)</text><text x=\"542\" y=\"148\" text-anchor=\"middle\" fill=\"#1f2937\" font-size=\"10.5\" font-family=\"sans-serif\">İran (Tahran)</text><rect x=\"220\" y=\"168\" width=\"210\" height=\"44\" rx=\"8\" fill=\"#ffffff\" stroke=\"#0d9488\"/><text x=\"325\" y=\"185\" text-anchor=\"middle\" fill=\"#0f766e\" font-size=\"11\" font-weight=\"bold\" font-family=\"sans-serif\">GÜNEY</text><text x=\"325\" y=\"202\" text-anchor=\"middle\" fill=\"#1f2937\" font-size=\"11\" font-family=\"sans-serif\">Suriye (en uzun sınır) • Irak</text><line x1=\"192\" y1=\"88\" x2=\"225\" y2=\"112\" stroke=\"#0d9488\" stroke-width=\"2\"/><line x1=\"458\" y1=\"74\" x2=\"425\" y2=\"106\" stroke=\"#0d9488\" stroke-width=\"2\"/><line x1=\"458\" y1=\"126\" x2=\"425\" y2=\"126\" stroke=\"#0d9488\" stroke-width=\"2\"/><line x1=\"325\" y1=\"150\" x2=\"325\" y2=\"168\" stroke=\"#0d9488\" stroke-width=\"2\"/></svg>",
+          "prompt": "Türkiye'nin EN UZUN kara sınırına sahip olduğu güney komşumuz hangisidir?",
+          "options": [
+            "Yunanistan",
+            "Bulgaristan",
+            "Gürcistan",
+            "Suriye"
+          ],
+          "answerIndex": 3,
+          "explanation": "En uzun kara sınırımız Suriye iledir."
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Batı sınır komşularımız olan Bulgaristan ve Yunanistan'ın başkentleri sırasıyla hangisidir?",
+          "options": [
+            "Sofya ve Atina",
+            "Tiflis ve Tahran",
+            "Şam ve Bağdat",
+            "Bakü ve Erivan"
+          ],
+          "answerIndex": 0,
+          "explanation": "Bulgaristan'ın başkenti Sofya, Yunanistan'ın başkenti Atina'dır."
+        },
+        {
+          "id": "q4",
+          "type": "tf",
+          "points": 7,
+          "prompt": "Türkiye'nin doğusunda Azerbaycan'a bağlı Nahçıvan Özerk Cumhuriyeti ile kara sınırımız vardır.",
+          "answer": true,
+          "explanation": "Doğru!"
+        },
+        {
+          "id": "q5",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Nil Nehri ve Piramitleriyle ünlü, başkenti Kahire olan Afrika ülkesi hangisidir?",
+          "options": [
+            "Peru",
+            "Mısır",
+            "Polonya",
+            "Hindistan"
+          ],
+          "answerIndex": 1,
+          "explanation": "Mısır Afrika kıtasındadır ve başkenti Kahire'dir."
+        },
+        {
+          "id": "q6",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Tac Mahal, Ganj Nehri ve Himalaya Dağları aşağıdaki ülkelerden hangisinde bulunur?",
+          "options": [
+            "Polonya",
+            "Meksika",
+            "Hindistan",
+            "Avustralya"
+          ],
+          "answerIndex": 2,
+          "explanation": "Tac Mahal ve Ganj Nehri Hindistan'ın simgelerindendir."
+        },
+        {
+          "id": "q7",
+          "type": "tf",
+          "points": 7,
+          "prompt": "Avustralya bir kıta-ada ülkesi olduğu için hiçbir ülkeyle kara sınır komşusu yoktur.",
+          "answer": true,
+          "explanation": "Doğru!"
+        }
+      ]
+    },
+    {
+      "title": "Bölüm 2: Türk Cumhuriyetleri ve Farklı Kültürlere Saygı",
+      "questions": [
+        {
+          "id": "q8",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Ülkemize 65 km mesafede bulunan, başkenti Lefkoşa olan kardeş Türk Cumhuriyeti hangisidir?",
+          "options": [
+            "Kazakistan",
+            "Türkmenistan",
+            "Kırgızistan",
+            "Kuzey Kıbrıs Türk Cumhuriyeti (KKTC)"
+          ],
+          "answerIndex": 3,
+          "explanation": "KKTC'nin başkenti Lefkoşa'dır."
+        },
+        {
+          "id": "q9",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Başkenti Aşkabat olan ve zengin doğal gaz kaynaklarıyla tanınan kardeş Türk Cumhuriyeti hangisidir?",
+          "options": [
+            "Türkmenistan",
+            "Azerbaycan",
+            "Özbekistan",
+            "Kırgızistan"
+          ],
+          "answerIndex": 0,
+          "explanation": "Türkmenistan'ın başkenti Aşkabat'tır."
+        },
+        {
+          "id": "q10",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Aşağıdaki Türk Cumhuriyeti – Başkent eşleştirmelerinden hangisi YANLIŞTIR?",
+          "options": [
+            "Kazakistan — Astana",
+            "Özbekistan — Sofya",
+            "Kırgızistan — Bişkek",
+            "Azerbaycan — Bakü"
+          ],
+          "answerIndex": 1,
+          "explanation": "Özbekistan'ın başkenti Taşkent'tir; Sofya Bulgaristan'ın başkentidir."
+        },
+        {
+          "id": "q11",
+          "type": "tf",
+          "points": 7,
+          "prompt": "Kagome Kagome Japonya'da, Pierogi yemeği Polonya'da, Kimbap ise Güney Kore'de kültürel ögelere örnektir.",
+          "answer": true,
+          "explanation": "Doğru!"
+        },
+        {
+          "id": "q12",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Fatih Sultan Mehmet'in 1463'te yayımlayarak farklı inanç ve kültürlerin özgürlüğünü koruduğu belge hangisidir?",
+          "options": [
+            "Sevr Antlaşması",
+            "Mondros Ateşkesi",
+            "Bosna Ahitnamesi",
+            "Lozan Antlaşması"
+          ],
+          "answerIndex": 2,
+          "explanation": "Bosna Ahitnamesi kültürel hoşgörünün tarihî simgesidir."
+        },
+        {
+          "id": "q13",
+          "type": "mcq",
+          "points": 8,
+          "prompt": "Keloğlan'ın Türk dünyasında Taşza Bala ve Keçel Memed gibi benzer isimlerle anlatılması neyin göstergesidir?",
+          "options": [
+            "Keloğlan'ın yalnızca Avrupa'da bilindiğinin",
+            "Kültürlerin birbirinden tamamen kopuk olduğunun",
+            "Sadece yeni dijital oyunların",
+            "Türk Cumhuriyetleri arasındaki köklü ortak kültür ve masal mirasının"
+          ],
+          "answerIndex": 3,
+          "explanation": "Ortak masal kahramanları köklü kültürel birliğimizi gösterir."
+        },
+        {
+          "id": "q14",
+          "type": "mcq",
+          "points": 8,
+          "prompt": "Küreselleşme çağında farklı kültürlerle etkileşim kurarken en dengeli tutum hangisidir?",
+          "options": [
+            "Kendi dilimize ve kültürümüze sahip çıkarken diğer kültürlere saygı ve hoşgörü göstermek",
+            "Kendi geleneklerimizi tamamen terk etmek",
+            "Başka ülkelerin kültürlerini küçümsemek",
+            "Dünyadaki hiçbir ülkeyle iletişim kurmamak"
+          ],
+          "answerIndex": 0,
+          "explanation": "Kendi kültürümüzü koruyup farklılıklara saygı duymak en sağlıklı yaklaşımdır."
+        }
+      ]
+    }
+  ]
+}

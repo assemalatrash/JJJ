@@ -1,0 +1,206 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Din Kültürü ve Ahlak Bilgisi",
+    "subjectId": "DIN",
+    "unit": 3,
+    "lang": "tr",
+    "coverImage": "assets/img/g4_din_u3_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-DIN-U3-QUIZ",
+    "title": "3. Ünite: Güzel Ahlak — Değerlendirme Sınavı",
+    "subtitle": "Din Güzel Ahlaktır • İnsani İlişkilerde Sevgi ve Saygı • Fatiha Suresi ve Anlamı",
+    "maxAttempts": 4
+  },
+  "sections": [
+    {
+      "title": "Bölüm 1: Güzel Ahlak ve İnsani İlişkiler",
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Peygamberimizin 'Ben ancak güzel ahlakı tamamlamak için gönderildim.' hadisi neyi gösterir?",
+          "options": [
+            "Güzel ahlakın İslam dininin en temel amaçlarından biri olduğunu",
+            "Ahlakın sadece büyükler için geçerli olduğunu",
+            "İbadetlerin ahlaktan tamamen bağımsız olduğunu",
+            "Sadece sözlü nezaketin yeterli olduğunu"
+          ],
+          "answerIndex": 0,
+          "explanation": "İslam'ın temel amacı güzel ahlaklı bireyler yetiştirmektir."
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Akrabaları ziyaret etmek, hâl-hatır sormak ve sevinç-üzüntülerini paylaşmak hangi kavramla ifade edilir?",
+          "options": [
+            "Mukabele",
+            "Sılayırahim",
+            "Kıraat",
+            "İstiğfar"
+          ],
+          "answerIndex": 1,
+          "explanation": "Akrabalık bağlarını gözetmeye sılayırahim denir."
+        },
+        {
+          "id": "q3",
+          "type": "tf",
+          "points": 7,
+          "prompt": "Kur'an-ı Kerim'de anne ve babamıza 'öf bile demememiz' ve onlara saygılı davranmamız öğütlenir.",
+          "answer": true,
+          "explanation": "Doğru! İsra suresi 23. ayette bu ilke yer alır."
+        },
+        {
+          "id": "q4",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "'Çorba pişirdiğinde suyunu biraz fazla koy ve komşuna da ikram et.' tavsiyesi hangi değeri öne çıkarır?",
+          "options": [
+            "İsraf etmeyi",
+            "Yalnız yaşamayı",
+            "Komşulukta paylaşma ve cömertliği",
+            "Sadece tatlı yapmayı"
+          ],
+          "answerIndex": 2,
+          "explanation": "Komşularla elindeki nimeti paylaşmak güzel ahlakın gereğidir."
+        },
+        {
+          "id": "q5",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "'Kişi arkadaşının yaşayışı üzeredir.' hadisine göre arkadaş seçerken en çok neye dikkat etmeliyiz?",
+          "options": [
+            "Sadece pahalı oyuncakları olmasına",
+            "En çok konuşan kişi olmasına",
+            "Her zaman bizimle aynı fikirde olmasına",
+            "Dürüst, saygılı ve iyi huylu olmasına"
+          ],
+          "answerIndex": 3,
+          "explanation": "İyi huylu arkadaşlar bizi iyiliğe yönlendirir."
+        },
+        {
+          "id": "q6",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Aşağıdakilerden hangisi kardeşler arasındaki sevgi ve saygı ortamını GÜÇLENDİRİR?",
+          "options": [
+            "Oyuncak ve sorumlulukları adaletle paylaşmak",
+            "Küçük kardeşle alay etmek",
+            "Büyük kardeşin eşyasını izinsiz almak",
+            "Sorunları bağırarak çözmeye çalışmak"
+          ],
+          "answerIndex": 0,
+          "explanation": "Paylaşmak ve adil olmak kardeşlik bağını güçlendirir."
+        },
+        {
+          "id": "q7",
+          "type": "tf",
+          "points": 7,
+          "prompt": "Öğretmenlerimizin emeğine saygı göstermek, dersi dikkatle dinlemek ve sorumluluklarımızı yerine getirmek güzel ahlakın parçasıdır.",
+          "answer": true,
+          "explanation": "Doğru!"
+        }
+      ]
+    },
+    {
+      "title": "Bölüm 2: Fatiha Suresi ve Ahlaki Değerler",
+      "questions": [
+        {
+          "id": "q8",
+          "type": "mcq",
+          "points": 7,
+          "svgHtml": "<svg viewBox=\"0 0 680 250\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:680px;height:auto;border-radius:14px;background:#ecfeff;\">\n  <rect x=\"0\" y=\"0\" width=\"680\" height=\"250\" rx=\"14\" fill=\"#ecfeff\"/>\n  <rect x=\"20\" y=\"18\" width=\"640\" height=\"214\" rx=\"12\" fill=\"#ffffff\" stroke=\"#0891b2\" stroke-width=\"2.5\"/>\n  <text x=\"340\" y=\"48\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"18\" font-weight=\"800\" fill=\"#155e75\">Fatiha Suresi — Temel Bilgiler</text>\n  <g font-family=\"system-ui,sans-serif\">\n    <rect x=\"42\" y=\"66\" width=\"185\" height=\"68\" rx=\"10\" fill=\"#cffafe\"/>\n    <text x=\"134\" y=\"92\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#155e75\">Anlamı: Açan / Başlangıç</text>\n    <text x=\"134\" y=\"114\" text-anchor=\"middle\" font-size=\"12\" fill=\"#334155\">Kur'an'ın 1. suresidir</text>\n\n    <rect x=\"247\" y=\"66\" width=\"185\" height=\"68\" rx=\"10\" fill=\"#e0e7ff\"/>\n    <text x=\"340\" y=\"92\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#3730a3\">7 Ayet • Mekke'de İndi</text>\n    <text x=\"340\" y=\"114\" text-anchor=\"middle\" font-size=\"12\" fill=\"#334155\">Her namazın her rekâtında</text>\n\n    <rect x=\"452\" y=\"66\" width=\"185\" height=\"68\" rx=\"10\" fill=\"#dcfce7\"/>\n    <text x=\"544\" y=\"92\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#166534\">Günde 40 Kez Okunur</text>\n    <text x=\"544\" y=\"114\" text-anchor=\"middle\" font-size=\"12\" fill=\"#334155\">5 vakit namazın 40 rekâtında</text>\n\n    <rect x=\"42\" y=\"150\" width=\"595\" height=\"62\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n    <text x=\"340\" y=\"176\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">İçeriği: Allah'a hamd, yalnızca O'na kulluk ve dosdoğru yola (Sırat-ı Müstakim) iletilme duasıdır.</text>\n    <text x=\"340\" y=\"198\" text-anchor=\"middle\" font-size=\"12\" fill=\"#475569\">Sonunda \"Âmin\" (Allah'ım kabul et) denir; \"Âmin\" ifadesi sureye dâhil değildir.</text>\n  </g>\n</svg>",
+          "prompt": "'Fatiha' kelimesinin sözlük anlamı nedir?",
+          "options": [
+            "Şükür, hamd",
+            "Açan, başlangıç",
+            "Barış, esenlik",
+            "Kapanış, son"
+          ],
+          "answerIndex": 1,
+          "explanation": "Fatiha, Kur'an'ı açan ilk sure olduğu için 'açan/başlangıç' anlamına gelir."
+        },
+        {
+          "id": "q9",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Fatiha suresinin indirildiği şehir ve ayet sayısı aşağıdakilerden hangisidir?",
+          "options": [
+            "Mekke — 10 ayet",
+            "Medine — 3 ayet",
+            "Mekke — 7 ayet",
+            "Taif — 5 ayet"
+          ],
+          "answerIndex": 2,
+          "explanation": "Fatiha suresi Mekke'de inmiştir ve 7 ayettir."
+        },
+        {
+          "id": "q10",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Fatiha suresinin sonunda söylenen 'Âmin' ifadesi hakkında hangisi DOĞRUDUR?",
+          "options": [
+            "Fatiha suresinin 8. ayetidir.",
+            "Yalnızca cenaze namazında söylenir.",
+            "Sadece Ramazan ayında söylenir.",
+            "'Allah'ım kabul et' anlamına gelir, sureye dâhil değildir."
+          ],
+          "answerIndex": 3,
+          "explanation": "Âmin dua kabul dileğidir ve surenin ayetlerinden değildir."
+        },
+        {
+          "id": "q11",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Fatiha suresindeki 'İyyâke na'büdü ve iyyâke neste'în' ayetinin anlamı nedir?",
+          "options": [
+            "Yalnız sana ibadet eder ve yalnız senden yardım dileriz.",
+            "Hamd âlemlerin Rabbi Allah'a mahsustur.",
+            "Hesap gününün sahibidir.",
+            "Bizi dosdoğru yola ilet."
+          ],
+          "answerIndex": 0,
+          "explanation": "Bu ayet yalnızca Allah'a kulluk ve O'ndan yardım dileğini ifade eder."
+        },
+        {
+          "id": "q12",
+          "type": "tf",
+          "points": 7,
+          "prompt": "Adalet, sabır, dürüstlük ve yardımseverlik İslam'ın öğütlediği temel ahlaki değerlerdendir.",
+          "answer": true,
+          "explanation": "Doğru!"
+        },
+        {
+          "id": "q13",
+          "type": "mcq",
+          "points": 8,
+          "prompt": "Beş vakit namaz kılan bir kişi, her rekâtta okuduğu için Fatiha suresini günde toplam kaç kez okumuş olur?",
+          "options": [
+            "10 kez",
+            "40 kez",
+            "20 kez",
+            "5 kez"
+          ],
+          "answerIndex": 1,
+          "explanation": "Beş vakit namazın toplam 40 rekâtında 40 kez okunur."
+        },
+        {
+          "id": "q14",
+          "type": "mcq",
+          "points": 8,
+          "prompt": "Arkadaşının kalem kutusunu yanlışlıkla düşürüp kıran Selim'in güzel ahlaka uygun davranışı hangisidir?",
+          "options": [
+            "Arkadaşına kızıp onunla küsmek",
+            "Suçu başka bir arkadaşının üzerine atmak",
+            "Doğruyu söyleyip özür dilemek ve zararını telafi etmeye çalışmak",
+            "Kırık kutuyu saklayıp hiçbir şey olmamış gibi davranmak"
+          ],
+          "answerIndex": 2,
+          "explanation": "Dürüstlük, özür dilemek ve sorumluluk almak güzel ahlakın gereğidir."
+        }
+      ]
+    }
+  ]
+}

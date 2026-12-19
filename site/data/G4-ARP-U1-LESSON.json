@@ -1,0 +1,408 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Arapça",
+    "subjectId": "ARP",
+    "unit": 1,
+    "lang": "ar",
+    "coverImage": "assets/img/g4_arp_u1_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-ARP-U1-LESSON",
+    "title": "1. Ünite: التَّحِيَّةُ وَالوَداعُ (Selamlaşma ve Vedalaşma)",
+    "subtitle": "Harfler: أ، ب، ت، ث • Harekeler (َ ُ ِ) • Selamlaşma ve Vedalaşma İfadeleri"
+  },
+  "cheatSheetHtml": "<div class=\"cheat-sheet\">\n      <h3>🖋️ 1. Ünite Hızlı Özet — التَّحِيَّةُ وَالوَداعُ</h3>\n      <ul>\n        <li><strong>Harfler:</strong> أ (Elif — kendisinden sonraya birleşmez), ب (Be — altta 1 nokta), ت (Te — üstte 2 nokta), ث (Se — üstte 3 nokta).</li>\n        <li><strong>Harekeler:</strong> Fetha/Üstün (ـَ : e/a), Damme/Ötre (ـُ : u/ü), Kesra/Esre (ـِ : i/ı).</li>\n        <li><strong>Selamlaşma:</strong> صَباحُ الخَيْر (Günaydın) → صَباحُ النُّور | مَساءُ الخَيْر (İyi akşamlar) → مَساءُ النُّور | مَرْحَباً (Merhaba) → أَهْلاً وَسَهْلاً (Hoş geldin).</li>\n        <li><strong>Vedalaşma:</strong> إِلى اللِّقاء (Görüşürüz) → في أَمانِ الله (Allah'a emanet ol).</li>\n      </ul>\n    </div>",
+  "slides": [
+    {
+      "stage": "A",
+      "title": "Arapça Dünyasına Merhaba! (مَرْحَباً)",
+      "curiosityHook": "Arapça yazıların sağdan sola doğru yazıldığını ve Türkçede de kullandığımız 'merhaba', 'kitap', 'sabah' gibi pek çok ortak kelime olduğunu biliyor muydun?",
+      "image": "assets/img/g4_arp_u1_cover.webp",
+      "imageCaption": "Yeni bir dil öğrenmeye güzel bir selamla başlıyoruz!",
+      "tts": {
+        "text": "مَرْحَباً، أَهْلاً وَسَهْلاً، صَباحُ الخَيْر.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      },
+      "bodyHtml": "<p>Arapça <strong>sağdan sola</strong> doğru okunur ve yazılır. İlk ünitemizde alfabenin ilk dört harfini (<strong>أ، ب، ت، ث</strong>) ve günlük selamlaşma-vedalaşma ifadelerini öğreneceğiz.</p>",
+      "activity": {
+        "type": "tf",
+        "prompt": "Arapça metinler ve kelimeler sağdan sola doğru okunur ve yazılır.",
+        "answer": true,
+        "explanation": "Doğru! Arap alfabesi sağdan sola doğru yazılır."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Noktaların Sırrı: ب، ت، ث",
+      "curiosityHook": "Gövdeleri neredeyse aynı olan üç kardeş harfi birbirinden nasıl ayırt ederiz dersin?",
+      "svgHtml": "<svg viewBox=\"0 0 640 232\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:12px;background:#f0f9ff;\">\n  <text x=\"320\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#0369a1\">حُروفُ الوَحْدَةِ الأُولى — 1. Ünite Harfleri (أ، ب، ت، ث)</text>\n  <g font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#fff\">\n    <rect x=\"20\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#0284c7\"/><text x=\"75\" y=\"54\">آخر الكلمة (Sonda)</text>\n    <rect x=\"140\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#0d9488\"/><text x=\"195\" y=\"54\">وسط الكلمة (Ortada)</text>\n    <rect x=\"260\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#2563eb\"/><text x=\"315\" y=\"54\">أول الكلمة (Başta)</text>\n    <rect x=\"380\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#7c3aed\"/><text x=\"435\" y=\"54\">منفصل (Tek)</text>\n    <rect x=\"500\" y=\"36\" width=\"120\" height=\"28\" rx=\"6\" fill=\"#0f172a\"/><text x=\"560\" y=\"54\">اسم الحرف</text>\n  </g>\n  <rect x=\"20\" y=\"70\" width=\"600\" height=\"34\" rx=\"6\" fill=\"#ffffff\" stroke=\"#bae6fd\"/>\n  <g font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">\n    <text x=\"75\" y=\"93\">ـأ</text>\n    <text x=\"195\" y=\"93\">ـأ</text>\n    <text x=\"315\" y=\"93\">أ</text>\n    <text x=\"435\" y=\"93\">أ</text>\n    <text x=\"560\" y=\"92\" font-size=\"14\" fill=\"#0369a1\">أَلِف (Elif)</text>\n  </g>\n  <rect x=\"20\" y=\"110\" width=\"600\" height=\"34\" rx=\"6\" fill=\"#e0f2fe\" stroke=\"#bae6fd\"/>\n  <g font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">\n    <text x=\"75\" y=\"133\">ـب</text>\n    <text x=\"195\" y=\"133\">ـبـ</text>\n    <text x=\"315\" y=\"133\">بـ</text>\n    <text x=\"435\" y=\"133\">ب</text>\n    <text x=\"560\" y=\"132\" font-size=\"14\" fill=\"#0369a1\">باء (Be)</text>\n  </g>\n  <rect x=\"20\" y=\"150\" width=\"600\" height=\"34\" rx=\"6\" fill=\"#ffffff\" stroke=\"#bae6fd\"/>\n  <g font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">\n    <text x=\"75\" y=\"173\">ـت</text>\n    <text x=\"195\" y=\"173\">ـتـ</text>\n    <text x=\"315\" y=\"173\">تـ</text>\n    <text x=\"435\" y=\"173\">ت</text>\n    <text x=\"560\" y=\"172\" font-size=\"14\" fill=\"#0369a1\">تاء (Te)</text>\n  </g>\n  <rect x=\"20\" y=\"190\" width=\"600\" height=\"34\" rx=\"6\" fill=\"#e0f2fe\" stroke=\"#bae6fd\"/>\n  <g font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">\n    <text x=\"75\" y=\"213\">ـث</text>\n    <text x=\"195\" y=\"213\">ـثـ</text>\n    <text x=\"315\" y=\"213\">ثـ</text>\n    <text x=\"435\" y=\"213\">ث</text>\n    <text x=\"560\" y=\"212\" font-size=\"14\" fill=\"#0369a1\">ثاء (Peltek Se)</text>\n  </g>\n</svg>",
+      "tts": {
+        "text": "أَلِف، باء، تاء، ثاء.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      },
+      "bodyHtml": "<p><strong>ب، ت، ث</strong> harfleri aynı tekne şekline sahiptir; onları <strong>nokta sayısı ve yeri</strong> ayırır: <strong>ب</strong> altta 1 nokta, <strong>ت</strong> üstte 2 nokta, <strong>ث</strong> üstte 3 noktadır!</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Üstünde 3 noktası bulunan Arapça harf hangisidir?",
+        "options": [
+          "ث (Se)",
+          "ب (Be)",
+          "ت (Te)",
+          "أ (Elif)"
+        ],
+        "answerIndex": 0,
+        "explanation": "ث (peltek Se) harfinin üstünde 3 nokta bulunur."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Harekeler Harflere Ses Verir!",
+      "curiosityHook": "Harflerin üstüne veya altına konulan küçük çizgiler bir harfin okunuşunu nasıl değiştirir?",
+      "svgHtml": "<svg viewBox=\"0 0 640 185\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:12px;background:#fffbeb;\">\n  <text x=\"320\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#92400e\">الحركات القصيرة — Kısa Sesli İşaretler (Harekeler)</text>\n  <g font-family=\"sans-serif\" text-anchor=\"middle\">\n    <rect x=\"24\" y=\"46\" width=\"184\" height=\"120\" rx=\"12\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <text x=\"116\" y=\"88\" font-size=\"34\" font-weight=\"bold\" fill=\"#991b1b\">بَ</text>\n    <text x=\"116\" y=\"118\" font-size=\"14\" font-weight=\"bold\" fill=\"#7f1d1d\">الفَتْحَة (Üstün)</text>\n    <text x=\"116\" y=\"142\" font-size=\"12\" fill=\"#450a0a\">Harfin üstünde: \"e / a\" sesi</text>\n\n    <rect x=\"228\" y=\"46\" width=\"184\" height=\"120\" rx=\"12\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n    <text x=\"320\" y=\"88\" font-size=\"34\" font-weight=\"bold\" fill=\"#1d4ed8\">بُ</text>\n    <text x=\"320\" y=\"118\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e3a8a\">الضَّمَّة (Ötre)</text>\n    <text x=\"320\" y=\"142\" font-size=\"12\" fill=\"#172554\">Harfin üstünde: \"u / ü\" sesi</text>\n\n    <rect x=\"432\" y=\"46\" width=\"184\" height=\"120\" rx=\"12\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"2\"/>\n    <text x=\"524\" y=\"88\" font-size=\"34\" font-weight=\"bold\" fill=\"#166534\">بِ</text>\n    <text x=\"524\" y=\"118\" font-size=\"14\" font-weight=\"bold\" fill=\"#14532d\">الكَسْرَة (Esre)</text>\n    <text x=\"524\" y=\"142\" font-size=\"12\" fill=\"#052e16\">Harfin altında: \"i / ı\" sesi</text>\n  </g>\n</svg>",
+      "tts": {
+        "text": "بَ، بُ، بِ. تَ، تُ، تِ.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      },
+      "bodyHtml": "<p>Arapçada kısa sesli işaretlere <strong>hareke</strong> denir: Üstteki çizgi <strong>Fetha (َ)</strong> 'e/a', üstteki küçük vav <strong>Damme (ُ)</strong> 'u/ü', alttaki çizgi <strong>Kesra (ِ)</strong> 'i/ı' sesi verir.</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Harfin ALTINA yazılan ve 'i / ı' sesi veren hareke hangisidir?",
+        "options": [
+          "Fetha / Üstün (ـَ)",
+          "Kesra / Esre (ـِ)",
+          "Damme / Ötre (ـُ)",
+          "Nokta"
+        ],
+        "answerIndex": 1,
+        "explanation": "Kesra (ـِ) harfin altına yazılır ve i/ı sesi verir."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Sabah ve Akşam Selamı",
+      "curiosityHook": "Sabah okula geldiğinde arkadaşına Arapça 'Günaydın' demek istesen hangi ifadeyi kullanırsın?",
+      "tts": {
+        "text": "صَباحُ الخَيْر. صَباحُ النُّور.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      },
+      "bodyHtml": "<p>Sabahları <strong>صَباحُ الخَيْر</strong> (Günaydın) deriz, karşılık olarak <strong>صَباحُ النُّور</strong> (Günaydın / Nurlu sabahlar) cevabını alırız. Akşamları ise <strong>مَساءُ الخَيْر</strong> → <strong>مَساءُ النُّور</strong> kullanılır.</p>",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "Biri bize 'صَباحُ الخَيْر' dediğinde 'صَباحُ ___' şeklinde cevap veririz.",
+        "wordBank": [
+          "النُّور",
+          "الوَداع",
+          "التُّفّاح",
+          "البَيْت"
+        ],
+        "answer": "النُّور",
+        "explanation": "صَباحُ الخَيْر ifadesine صَباحُ النُّور ile karşılık verilir."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Nazikçe Vedalaşmak",
+      "curiosityHook": "Okul çıkışında arkadaşlarınla ayrılırken Arapça nasıl vedalaşırsın?",
+      "tts": {
+        "text": "إِلى اللِّقاء. في أَمانِ الله.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      },
+      "bodyHtml": "<p>Ayrılırken <strong>إِلى اللِّقاء</strong> (Görüşürüz) veya <strong>في أَمانِ الله</strong> (Allah'a emanet ol) ifadelerini kullanırız.</p>",
+      "activity": {
+        "type": "tf",
+        "prompt": "'إِلى اللِّقاء' ifadesi vedalaşırken 'Görüşürüz' anlamında kullanılır.",
+        "answer": true,
+        "explanation": "Doğru! إِلى اللِّقاء vedalaşma ifadesidir."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Elif Harfi (أ) ve Yazılış Şekilleri",
+      "svgHtml": "<svg viewBox=\"0 0 640 232\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:12px;background:#f0f9ff;\">\n  <text x=\"320\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#0369a1\">حُروفُ الوَحْدَةِ الأُولى — 1. Ünite Harfleri (أ، ب، ت، ث)</text>\n  <g font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#fff\">\n    <rect x=\"20\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#0284c7\"/><text x=\"75\" y=\"54\">آخر الكلمة (Sonda)</text>\n    <rect x=\"140\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#0d9488\"/><text x=\"195\" y=\"54\">وسط الكلمة (Ortada)</text>\n    <rect x=\"260\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#2563eb\"/><text x=\"315\" y=\"54\">أول الكلمة (Başta)</text>\n    <rect x=\"380\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#7c3aed\"/><text x=\"435\" y=\"54\">منفصل (Tek)</text>\n    <rect x=\"500\" y=\"36\" width=\"120\" height=\"28\" rx=\"6\" fill=\"#0f172a\"/><text x=\"560\" y=\"54\">اسم الحرف</text>\n  </g>\n  <rect x=\"20\" y=\"70\" width=\"600\" height=\"34\" rx=\"6\" fill=\"#ffffff\" stroke=\"#bae6fd\"/>\n  <g font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">\n    <text x=\"75\" y=\"93\">ـأ</text>\n    <text x=\"195\" y=\"93\">ـأ</text>\n    <text x=\"315\" y=\"93\">أ</text>\n    <text x=\"435\" y=\"93\">أ</text>\n    <text x=\"560\" y=\"92\" font-size=\"14\" fill=\"#0369a1\">أَلِف (Elif)</text>\n  </g>\n  <rect x=\"20\" y=\"110\" width=\"600\" height=\"34\" rx=\"6\" fill=\"#e0f2fe\" stroke=\"#bae6fd\"/>\n  <g font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">\n    <text x=\"75\" y=\"133\">ـب</text>\n    <text x=\"195\" y=\"133\">ـبـ</text>\n    <text x=\"315\" y=\"133\">بـ</text>\n    <text x=\"435\" y=\"133\">ب</text>\n    <text x=\"560\" y=\"132\" font-size=\"14\" fill=\"#0369a1\">باء (Be)</text>\n  </g>\n  <rect x=\"20\" y=\"150\" width=\"600\" height=\"34\" rx=\"6\" fill=\"#ffffff\" stroke=\"#bae6fd\"/>\n  <g font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">\n    <text x=\"75\" y=\"173\">ـت</text>\n    <text x=\"195\" y=\"173\">ـتـ</text>\n    <text x=\"315\" y=\"173\">تـ</text>\n    <text x=\"435\" y=\"173\">ت</text>\n    <text x=\"560\" y=\"172\" font-size=\"14\" fill=\"#0369a1\">تاء (Te)</text>\n  </g>\n  <rect x=\"20\" y=\"190\" width=\"600\" height=\"34\" rx=\"6\" fill=\"#e0f2fe\" stroke=\"#bae6fd\"/>\n  <g font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">\n    <text x=\"75\" y=\"213\">ـث</text>\n    <text x=\"195\" y=\"213\">ـثـ</text>\n    <text x=\"315\" y=\"213\">ثـ</text>\n    <text x=\"435\" y=\"213\">ث</text>\n    <text x=\"560\" y=\"212\" font-size=\"14\" fill=\"#0369a1\">ثاء (Peltek Se)</text>\n  </g>\n</svg>",
+      "tts": {
+        "text": "أَ أُسْرَة، أُ أُذُن، إِ إِبْرَة.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      },
+      "bodyHtml": "<p><strong>Elif (أ)</strong> kendisinden <em>önceki</em> harfe birleşir (ـأ), ancak kendisinden <em>sonraki</em> harfe <strong>asla birleşmez</strong>. Örnek kelimeler: <strong>أَسَد</strong> (aslan), <strong>أُذُن</strong> (kulak), <strong>إِبْرَة</strong> (iğne), <strong>قَرَأَ</strong> (okudu).</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Elif (أ) harfiyle ilgili aşağıdaki bilgilerden hangisi DOĞRUDUR?",
+        "options": [
+          "Hem önceki hem sonraki harfe birleşir.",
+          "Altında iki nokta vardır.",
+          "Kendisinden önceki harfe birleşir, sonrakine birleşmez.",
+          "Yalnızca kelime sonunda yazılır."
+        ],
+        "answerIndex": 2,
+        "explanation": "Elif, kendisinden sonraki harfle birleşmeyen 6 harften ilkidir."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Be Harfi (ب) ve Harekeli Okunuşu",
+      "tts": {
+        "text": "بَ بَطَّة، بُ بُرْتُقال، بِ بِساط.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      },
+      "bodyHtml": "<p><strong>Be (ب)</strong> hem önceki hem sonraki harfe birleşir: başta <strong>بـ</strong>, ortada <strong>ـبـ</strong>, sonda <strong>ـب</strong>. Altında tek nokta vardır. Harekelerle: <strong>بَ</strong> (be — بَطَّة: ördek), <strong>بُ</strong> (bu — بُرْتُقال: portakal), <strong>بِ</strong> (bi — بِساط: halı/kilim).</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "'مَكْتَبَة' (kütüphane) kelimesinde Be (ب) harfi hangi konumda ve şekilde yazılmıştır?",
+        "options": [
+          "Sonda tek başına (ب)",
+          "Kelimede Be harfi yoktur",
+          "Başta (بـ)",
+          "Ortada (ـبـ)"
+        ],
+        "answerIndex": 3,
+        "explanation": "مَكْتَبَة kelimesinde ب harfi ortada iki yandan birleşik (ـبـ) yazılır."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Te Harfi (ت) ve Harekeli Okunuşu",
+      "tts": {
+        "text": "تَ تَمْر، تُ تُفّاح، تِ تِلْفاز.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      },
+      "bodyHtml": "<p><strong>Te (ت)</strong> üstünde iki nokta taşır: başta <strong>تـ</strong>, ortada <strong>ـتـ</strong>, sonda <strong>ـت</strong>. Harekelerle: <strong>تَ</strong> (تَمْر: hurma), <strong>تُ</strong> (تُفّاح: elma), <strong>تِ</strong> (تِلْفاز: televizyon). Diğer örnekler: <strong>كِتاب</strong> (kitap), <strong>بَيْت</strong> (ev).</p>",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Te harfli kelimeleri Türkçe anlamlarıyla eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "تُفّاح",
+            "right": "Elma"
+          },
+          {
+            "id": "2",
+            "left": "تَمْر",
+            "right": "Hurma"
+          },
+          {
+            "id": "3",
+            "left": "تِلْفاز",
+            "right": "Televizyon"
+          },
+          {
+            "id": "4",
+            "left": "كِتاب",
+            "right": "Kitap"
+          }
+        ],
+        "explanation": "Kelimelerdeki ت harfinin harekeli okunuşuna dikkat et!"
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Peltek Se Harfi (ث) ve Harekeli Okunuşu",
+      "tts": {
+        "text": "ثَ ثَوْب، ثُ ثُوم، ثِ ثِمار.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      },
+      "bodyHtml": "<p><strong>Se (ث)</strong> dil ucu üst ön dişlere hafifçe değdirilerek peltek okunur; üstünde 3 nokta vardır: <strong>ثـ / ـثـ / ـث</strong>. Harekelerle: <strong>ثَ</strong> (ثَوْب: elbise, ثَلْج: kar), <strong>ثُ</strong> (ثُوم: sarımsak), <strong>ثِ</strong> (ثِمار: meyveler). Örnek: <strong>أَثاث</strong> (mobilya), <strong>مُثَلَّث</strong> (üçgen).</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Aşağıdaki kelimelerden hangisinde ث (Se) harfi İKİ KEZ geçmektedir?",
+        "options": [
+          "أَثاث (mobilya)",
+          "تُفّاح (elma)",
+          "بَيْت (ev)",
+          "أَسَد (aslan)"
+        ],
+        "answerIndex": 0,
+        "explanation": "أَثاث kelimesinde ortada ve sonda olmak üzere iki ث harfi vardır."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Dört Harfi Karşılaştıralım: أ، ب، ت، ث",
+      "bodyHtml": "<p>Şimdi öğrendiğimiz 4 harfi bir arada görelim: <strong>أَرْنَب</strong> (tavşan: أ ve ب), <strong>بُرْتُقال</strong> (portakal: ب ve ت), <strong>تَلَوُّث</strong> (kirlilik: ت ve ث), <strong>أَثاث</strong> (mobilya: أ ve ث). Eksik harfi tamamlarken hem noktaya hem birleşme kuralına bakarız.</p>",
+      "activity": {
+        "type": "sortBuckets",
+        "prompt": "Kelimeleri içerdikleri ilk harfe göre sınıflandır.",
+        "buckets": [
+          {
+            "id": "elif",
+            "label": "أ ile Başlayan"
+          },
+          {
+            "id": "be",
+            "label": "ب ile Başlayan"
+          },
+          {
+            "id": "te",
+            "label": "ت ile Başlayan"
+          },
+          {
+            "id": "se",
+            "label": "ث ile Başlayan"
+          }
+        ],
+        "items": [
+          {
+            "id": "1",
+            "label": "أَسَد",
+            "bucketId": "elif",
+            "bucket": "elif"
+          },
+          {
+            "id": "2",
+            "label": "بُلْبُل",
+            "bucketId": "be",
+            "bucket": "be"
+          },
+          {
+            "id": "3",
+            "label": "تِمْساح",
+            "bucketId": "te",
+            "bucket": "te"
+          },
+          {
+            "id": "4",
+            "label": "ثَعْلَب",
+            "bucketId": "se",
+            "bucket": "se"
+          }
+        ],
+        "explanation": "İlk harflere ve nokta sayılarına bakarak kolayca ayırt edebiliriz."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Harekelerle Okuma Pratiği",
+      "svgHtml": "<svg viewBox=\"0 0 640 185\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:12px;background:#fffbeb;\">\n  <text x=\"320\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#92400e\">الحركات القصيرة — Kısa Sesli İşaretler (Harekeler)</text>\n  <g font-family=\"sans-serif\" text-anchor=\"middle\">\n    <rect x=\"24\" y=\"46\" width=\"184\" height=\"120\" rx=\"12\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <text x=\"116\" y=\"88\" font-size=\"34\" font-weight=\"bold\" fill=\"#991b1b\">بَ</text>\n    <text x=\"116\" y=\"118\" font-size=\"14\" font-weight=\"bold\" fill=\"#7f1d1d\">الفَتْحَة (Üstün)</text>\n    <text x=\"116\" y=\"142\" font-size=\"12\" fill=\"#450a0a\">Harfin üstünde: \"e / a\" sesi</text>\n\n    <rect x=\"228\" y=\"46\" width=\"184\" height=\"120\" rx=\"12\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n    <text x=\"320\" y=\"88\" font-size=\"34\" font-weight=\"bold\" fill=\"#1d4ed8\">بُ</text>\n    <text x=\"320\" y=\"118\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e3a8a\">الضَّمَّة (Ötre)</text>\n    <text x=\"320\" y=\"142\" font-size=\"12\" fill=\"#172554\">Harfin üstünde: \"u / ü\" sesi</text>\n\n    <rect x=\"432\" y=\"46\" width=\"184\" height=\"120\" rx=\"12\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"2\"/>\n    <text x=\"524\" y=\"88\" font-size=\"34\" font-weight=\"bold\" fill=\"#166534\">بِ</text>\n    <text x=\"524\" y=\"118\" font-size=\"14\" font-weight=\"bold\" fill=\"#14532d\">الكَسْرَة (Esre)</text>\n    <text x=\"524\" y=\"142\" font-size=\"12\" fill=\"#052e16\">Harfin altında: \"i / ı\" sesi</text>\n  </g>\n</svg>",
+      "tts": {
+        "text": "أَ أُ إِ، بَ بُ بِ، تَ تُ تِ، ثَ ثُ ثِ.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      },
+      "bodyHtml": "<p>Unutma! <strong>أَ</strong> (e), <strong>أُ</strong> (u), <strong>إِ</strong> (i — hemze aşağı iner!). Diğer harflerde: <strong>بَ بُ بِ</strong>, <strong>تَ تُ تِ</strong>, <strong>ثَ ثُ ثِ</strong>. Kelimenin ilk harfinin harekesini dinleyerek doğru işareti seçebiliriz.</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "'إِبْرَة' (iğne) kelimesinin ilk harfi hangi harekeyi almıştır?",
+        "options": [
+          "Damme (أُ)",
+          "Kesra (إِ)",
+          "Hareketsiz",
+          "Fetha (أَ)"
+        ],
+        "answerIndex": 1,
+        "explanation": "İğne kelimesi 'i' sesiyle başladığı için Elif kesra (إِ) ile yazılır."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Günlük Selamlaşma Diyalogları",
+      "tts": {
+        "text": "صَباحُ الخَيْر يا طارِق! صَباحُ النُّور يا زَيْنَب!",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      },
+      "bodyHtml": "<div class='info-card'><p><strong>Sabah:</strong> صَباحُ الخَيْر (Günaydın) ↔ صَباحُ النُّور<br/><strong>Akşam:</strong> مَساءُ الخَيْر (İyi akşamlar) ↔ مَساءُ النُّور<br/><strong>Karşılama:</strong> مَرْحَباً (Merhaba) ↔ أَهْلاً وَسَهْلاً (Hoş geldin)</p></div>",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Selamlaşma ifadelerini doğru karşılıklarıyla eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "صَباحُ الخَيْر",
+            "right": "صَباحُ النُّور"
+          },
+          {
+            "id": "2",
+            "left": "مَساءُ الخَيْر",
+            "right": "مَساءُ النُّور"
+          },
+          {
+            "id": "3",
+            "left": "مَرْحَباً",
+            "right": "أَهْلاً وَسَهْلاً"
+          },
+          {
+            "id": "4",
+            "left": "إِلى اللِّقاء",
+            "right": "في أَمانِ الله"
+          }
+        ],
+        "explanation": "Her selam ve veda ifadesinin zarif bir karşılığı vardır."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Hitap Sözcüğü: يا (Ey / ...)",
+      "tts": {
+        "text": "مَساءُ الخَيْر يا كَريم! مَساءُ النُّور يا سَلْمى!",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      },
+      "bodyHtml": "<p>Arapçada bir arkadaşımıza ismiyle seslenirken ismin önüne <strong>يا</strong> getiririz: <strong>صَباحُ الخَيْر يا طارِق</strong> (Günaydın Tarık!), <strong>إِلى اللِّقاء يا سَلْمى</strong> (Görüşürüz Selma!).</p>",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "Arkadaşımız Kerim'e iyi akşamlar derken 'مَساءُ الخَيْر ___ كَريم!' deriz.",
+        "wordBank": [
+          "يا",
+          "في",
+          "مِنْ",
+          "لا"
+        ],
+        "answer": "يا",
+        "explanation": "Arapçada seslenirken ismin önüne 'يا' getirilir."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Güzel Sözler ve Değerlerimiz",
+      "tts": {
+        "text": "المُؤْمِنُ أَخو المُؤْمِن. الوَقْتُ أَغْلى ثَرْوَة.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      },
+      "bodyHtml": "<p>Bu ünitede iki güzel özlü söz öğreniyoruz: <ul><li><strong>المُؤْمِنُ أَخو المُؤْمِن</strong> (Mümin, müminin kardeşidir.)</li><li><strong>الوَقْتُ أَغْلى ثَرْوَة</strong> (Zaman en değerli hazinedir.)</li></ul> Bu sözlerde <strong>أ، ت، ث</strong> harflerini kolayca fark edebilirsin!</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "'الوَقْتُ أَغْلى ثَرْوَة' sözünün Türkçe anlamı nedir?",
+        "options": [
+          "Kitap okumak güzeldir.",
+          "Evimiz çok geniştir.",
+          "Zaman en değerli hazinedir.",
+          "Sabah güneşi çok parlaktır."
+        ],
+        "answerIndex": 2,
+        "explanation": "الوَقْت = zaman, أَغْلى = en değerli, ثَرْوَة = hazine/servet."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "1. Ünite Diyalog Tamamlama",
+      "tts": {
+        "text": "مَرْحَباً يا سَلْمى. أَهْلاً وَسَهْلاً يا يوسُف. إِلى اللِّقاء. في أَمانِ الله.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      },
+      "bodyHtml": "<p>Artık 4 harfi tanıyor, harekeleri okuyor ve Arapça selamlaşıp vedalaşabiliyorsun! Unutma: akşamüstü karşılaştığımızda <strong>مَساءُ الخَيْر</strong>, ayrılırken <strong>إِلى اللِّقاء</strong> deriz.</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Akşam saatlerinde karşılaştığımız komşumuza hangisini söylemek en uygundur?",
+        "options": [
+          "أَرْنَب",
+          "صَباحُ الخَيْر",
+          "تُفّاح",
+          "مَساءُ الخَيْر"
+        ],
+        "answerIndex": 3,
+        "explanation": "مَساءُ الخَيْر 'İyi akşamlar' anlamına gelir."
+      }
+    }
+  ]
+}

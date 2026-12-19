@@ -1,0 +1,249 @@
+{
+  "meta": {
+    "id": "G4-ING-U1-QUIZ",
+    "title": "Unit 1: Classroom Rules — Değerlendirme Sınavı",
+    "subtitle": "Dinleme, Okuma, Diyalog ve Bağlam İçi Kullanım (100 Puan)",
+    "grade": 4,
+    "subject": "İngilizce",
+    "subjectId": "ING",
+    "unit": 1,
+    "lang": "en",
+    "maxAttempts": 4,
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır."
+  },
+  "sections": [
+    {
+      "title": "Bölüm 1: Dinleme ve Anlama (Listening)",
+      "questions": [
+        {
+          "id": "u1-q-01",
+          "type": "mcq",
+          "points": 8,
+          "tts": {
+            "text": "Please clean the board before the break.",
+            "lang": "en-US",
+            "label": "Listen / Dinle"
+          },
+          "prompt": "Listen to the teacher. What does she ask the student to do?",
+          "options": [
+            "Clean the board.",
+            "Open the door.",
+            "Turn on the lights.",
+            "Close the book."
+          ],
+          "answerIndex": 0,
+          "speakOptions": true,
+          "explanation": "Kayıtta <b>clean the board</b> (tahtayı sil) ifadesi geçmektedir."
+        },
+        {
+          "id": "u1-q-02",
+          "type": "mcq",
+          "points": 8,
+          "tts": {
+            "text": "We need forty-six balloons for the April 23rd celebration.",
+            "lang": "en-US",
+            "label": "Listen / Dinle"
+          },
+          "prompt": "Listen! How many balloons do the students need for 23 Nisan?",
+          "options": [
+            "36",
+            "46",
+            "26",
+            "49"
+          ],
+          "answerIndex": 1,
+          "explanation": "<b>forty-six</b> = 46 demektir."
+        },
+        {
+          "id": "u1-q-03",
+          "type": "mcq",
+          "points": 7,
+          "tts": {
+            "text": "A: Give me the dictionary, please. B: Sorry, not right now.",
+            "lang": "en-US",
+            "label": "Listen / Dinle"
+          },
+          "prompt": "Listen to the dialogue. Can B give the dictionary now?",
+          "options": [
+            "Yes, here it is.",
+            "Yes, of course.",
+            "No, not right now.",
+            "Yes, fifty."
+          ],
+          "answerIndex": 2,
+          "speakOptions": true,
+          "explanation": "B kişisi <b>Sorry, not right now</b> diyerek şu an veremeyeceğini kibarca belirtmiştir."
+        }
+      ]
+    },
+    {
+      "title": "Bölüm 2: Görsel ve Tablo Yorumlama (Visuals & Tables)",
+      "questions": [
+        {
+          "id": "u1-q-04",
+          "type": "mcq",
+          "points": 7,
+          "image": "assets/img/g4_ing_u1_door_permission.webp",
+          "imageCaption": "Kapıdaki öğrenci öğretmeninden izin istiyor.",
+          "prompt": "Look at the picture. What does the student say?",
+          "options": [
+            "Turn off the lights.",
+            "Be quiet, please.",
+            "Clean the board.",
+            "May I come in?"
+          ],
+          "answerIndex": 3,
+          "speakOptions": true,
+          "explanation": "Sınıfa girerken izin isteme kalıbı <b>May I come in?</b> şeklindedir."
+        },
+        {
+          "id": "u1-q-05",
+          "type": "mcq",
+          "points": 7,
+          "image": "assets/img/g4_ing_u1_energy_saving.webp",
+          "imageCaption": "Sınıftan çıkarken yapılan davranış.",
+          "prompt": "Look at the picture. Which rule matches this good habit?",
+          "options": [
+            "Turn off the lights.",
+            "Open the window.",
+            "Look at the board.",
+            "Give me the eraser."
+          ],
+          "answerIndex": 0,
+          "speakOptions": true,
+          "explanation": "Işığı kapatmak İngilizcede <b>Turn off the lights</b> olarak ifade edilir."
+        },
+        {
+          "id": "u1-q-06",
+          "type": "mcq",
+          "points": 7,
+          "tableHtml": "<table class='jjj-table'><thead><tr><th>Student</th><th>Item</th><th>Number</th></tr></thead><tbody><tr><td>Deniz</td><td>Pencils</td><td>19</td></tr><tr><td>Mina</td><td>Erasers</td><td>28</td></tr><tr><td>Efe</td><td>Notebooks</td><td>35</td></tr></tbody></table>",
+          "prompt": "Look at the table. Who has 'thirty-five' notebooks?",
+          "options": [
+            "Deniz",
+            "Efe",
+            "Mina",
+            "Teacher"
+          ],
+          "answerIndex": 1,
+          "explanation": "Tabloda 35 (<b>thirty-five</b>) defteri olan öğrenci <b>Efe</b>'dir."
+        },
+        {
+          "id": "u1-q-07",
+          "type": "numeric",
+          "points": 7,
+          "svgHtml": "<svg viewBox=\"0 0 640 160\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;border-radius:14px;background:#f0f9ff;border:2px solid #bae6fd;\">\n  <text x=\"320\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#0369a1\">Tens Jump! (10 → 50)</text>\n  <line x1=\"50\" y1=\"95\" x2=\"590\" y2=\"95\" stroke=\"#0284c7\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n  <g font-family=\"sans-serif\" text-anchor=\"middle\">\n    <circle cx=\"80\" cy=\"95\" r=\"22\" fill=\"#38bdf8\"/><text x=\"80\" y=\"101\" font-size=\"16\" font-weight=\"bold\" fill=\"#fff\">10</text><text x=\"80\" y=\"138\" font-size=\"13\" fill=\"#0c4a6e\">ten</text>\n    <circle cx=\"200\" cy=\"95\" r=\"22\" fill=\"#0ea5e9\"/><text x=\"200\" y=\"101\" font-size=\"16\" font-weight=\"bold\" fill=\"#fff\">20</text><text x=\"200\" y=\"138\" font-size=\"13\" fill=\"#0c4a6e\">twenty</text>\n    <circle cx=\"320\" cy=\"95\" r=\"22\" fill=\"#0284c7\"/><text x=\"320\" y=\"101\" font-size=\"16\" font-weight=\"bold\" fill=\"#fff\">30</text><text x=\"320\" y=\"138\" font-size=\"13\" fill=\"#0c4a6e\">thirty</text>\n    <circle cx=\"440\" cy=\"95\" r=\"22\" fill=\"#0369a1\"/><text x=\"440\" y=\"101\" font-size=\"16\" font-weight=\"bold\" fill=\"#fff\">40</text><text x=\"440\" y=\"138\" font-size=\"13\" fill=\"#0c4a6e\">forty</text>\n    <circle cx=\"560\" cy=\"95\" r=\"22\" fill=\"#075985\"/><text x=\"560\" y=\"101\" font-size=\"16\" font-weight=\"bold\" fill=\"#fff\">50</text><text x=\"560\" y=\"138\" font-size=\"13\" fill=\"#0c4a6e\">fifty</text>\n  </g>\n  <path d=\"M 102 72 Q 140 42 178 72\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"3\" stroke-dasharray=\"5,4\"/>\n  <path d=\"M 222 72 Q 260 42 298 72\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"3\" stroke-dasharray=\"5,4\"/>\n  <path d=\"M 342 72 Q 380 42 418 72\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"3\" stroke-dasharray=\"5,4\"/>\n  <path d=\"M 462 72 Q 500 42 538 72\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"3\" stroke-dasharray=\"5,4\"/>\n</svg>",
+          "prompt": "Look at the number line. What number is 'fifty'? Write it in digits:",
+          "answer": 50,
+          "tolerance": 0,
+          "explanation": "<b>fifty</b> = 50."
+        }
+      ]
+    },
+    {
+      "title": "Bölüm 3: Diyalog ve Bağlam İçi Kullanım (Dialogues & Context)",
+      "questions": [
+        {
+          "id": "u1-q-08",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Elif: Give me the pencil sharpener, please.\nCan: ______\nElif: Thank you!",
+          "options": [
+            "Stand up!",
+            "Be quiet!",
+            "Here you are.",
+            "Close the door."
+          ],
+          "answerIndex": 2,
+          "speakOptions": true,
+          "explanation": "İstenen eşyayı uzatırken <b>Here you are</b> (Buyur) deriz."
+        },
+        {
+          "id": "u1-q-09",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Yusuf: May I join your game?\nSelin: ______ You are welcome to play!\nYusuf: Great!",
+          "options": [
+            "Sorry, not right now.",
+            "Clean the board.",
+            "Turn off the lights.",
+            "Sure, of course."
+          ],
+          "answerIndex": 3,
+          "speakOptions": true,
+          "explanation": "Olumlu devam cümlesi ('You are welcome to play!') olduğu için <b>Sure, of course</b> uygundur."
+        },
+        {
+          "id": "u1-q-10",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Teacher: Open page forty-two.\nBora: Excuse me? ______\nTeacher: Page forty-two, Bora.",
+          "options": [
+            "Say that again, please.",
+            "Here you are.",
+            "Thank you very much.",
+            "Go back to your place."
+          ],
+          "answerIndex": 0,
+          "speakOptions": true,
+          "explanation": "Anlaşılmayan bir ifadeyi tekrarlatmak için <b>Say that again, please</b> kullanılır."
+        },
+        {
+          "id": "u1-q-11",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Choose the WRONG response!\nA: May I open the window?\nWhich answer is NOT suitable?",
+          "options": [
+            "Yes, you may.",
+            "Here you are.",
+            "Sure.",
+            "Sorry, not right now."
+          ],
+          "answerIndex": 1,
+          "speakOptions": true,
+          "explanation": "<b>Here you are</b> (Buyur) bir eşya verirken kullanılır, pencere açma iznine cevap olamaz."
+        },
+        {
+          "id": "u1-q-12",
+          "type": "mcq",
+          "points": 7,
+          "image": "assets/img/g4_ing_u1_quiz_desk.webp",
+          "imageCaption": "Sıra üzerindeki okul gereçleri.",
+          "prompt": "Which item helps you draw a straight line in maths class?",
+          "options": [
+            "eraser",
+            "dictionary",
+            "ruler",
+            "door"
+          ],
+          "answerIndex": 2,
+          "speakOptions": true,
+          "explanation": "Düz çizgi çizmeye yarayan araç <b>ruler</b> (cetvel) dir."
+        },
+        {
+          "id": "u1-q-13",
+          "type": "tf",
+          "points": 7,
+          "prompt": "True or False: In English, the number 40 is written as 'forty'.",
+          "answer": true,
+          "explanation": "Doğru! 40 sayısı <b>forty</b> şeklinde yazılır."
+        },
+        {
+          "id": "u1-q-14",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Complete the politeness chain:\nA: Here you are.\nB: Thank you!\nA: ______",
+          "options": [
+            "May I come in?",
+            "Be quiet!",
+            "Clean the board!",
+            "You're welcome!"
+          ],
+          "answerIndex": 3,
+          "speakOptions": true,
+          "explanation": "<b>Thank you!</b> ifadesine <b>You're welcome!</b> (Rica ederim!) diye karşılık verilir."
+        }
+      ]
+    }
+  ]
+}

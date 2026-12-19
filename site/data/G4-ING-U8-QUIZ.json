@@ -1,0 +1,247 @@
+{
+  "meta": {
+    "id": "G4-ING-U8-QUIZ",
+    "title": "Unit 8: My Clothes — Değerlendirme Sınavı",
+    "subtitle": "Hava Durumu, Mevsimler, Kıyafetler ve Ödünç İsteme (100 Puan)",
+    "grade": 4,
+    "subject": "İngilizce",
+    "subjectId": "ING",
+    "unit": 8,
+    "lang": "en",
+    "maxAttempts": 4,
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır."
+  },
+  "sections": [
+    {
+      "title": "Bölüm 1: Dinleme ve Anlama (Listening)",
+      "questions": [
+        {
+          "id": "u8-q-01",
+          "type": "mcq",
+          "points": 8,
+          "tts": {
+            "text": "It is snowy and cold today. Put on your coat and scarf!",
+            "lang": "en-US",
+            "label": "Listen / Dinle"
+          },
+          "prompt": "Listen! What is the weather like?",
+          "options": [
+            "Snowy and cold",
+            "Hot and sunny",
+            "Warm and dry",
+            "Windy and hot"
+          ],
+          "answerIndex": 0,
+          "speakOptions": true,
+          "explanation": "Kayıtta <b>snowy and cold</b> (karlı ve soğuk) geçmektedir."
+        },
+        {
+          "id": "u8-q-02",
+          "type": "mcq",
+          "points": 8,
+          "tts": {
+            "text": "A: May I borrow your raincoat? B: Yes, here you are!",
+            "lang": "en-US",
+            "label": "Listen / Dinle"
+          },
+          "prompt": "Listen! What does A want to borrow?",
+          "options": [
+            "Sunglasses",
+            "A raincoat",
+            "A dress",
+            "Gloves"
+          ],
+          "answerIndex": 1,
+          "speakOptions": true,
+          "explanation": "A kişisi <b>raincoat</b> (yağmurluk) ödünç istemektedir."
+        },
+        {
+          "id": "u8-q-03",
+          "type": "mcq",
+          "points": 7,
+          "tts": {
+            "text": "My favorite season is summer because I like swimming and wearing my sunglasses!",
+            "lang": "en-US",
+            "label": "Listen / Dinle"
+          },
+          "prompt": "Listen! What is the speaker's favorite season?",
+          "options": [
+            "Winter",
+            "Autumn",
+            "Summer",
+            "Spring"
+          ],
+          "answerIndex": 2,
+          "speakOptions": true,
+          "explanation": "Kayıtta <b>My favorite season is summer</b> denmektedir."
+        }
+      ]
+    },
+    {
+      "title": "Bölüm 2: Görsel ve Tablo Yorumlama",
+      "questions": [
+        {
+          "id": "u8-q-04",
+          "type": "mcq",
+          "points": 7,
+          "svgHtml": "<svg viewBox=\"0 0 600 200\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:600px;border-radius:14px;background:#f0f9ff;border:2px solid #7dd3fc;\">\n  <text x=\"300\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#0c4a6e\">Four Seasons &amp; Weather (4 Mevsim ve Hava Durumu)</text>\n  <g font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\">\n    <rect x=\"20\" y=\"45\" width=\"128\" height=\"135\" rx=\"12\" fill=\"#ecfdf5\" stroke=\"#10b981\" stroke-width=\"2\"/>\n    <text x=\"84\" y=\"80\" font-size=\"26\">🌸</text><text x=\"84\" y=\"108\" font-weight=\"bold\" fill=\"#065f46\">Spring</text><text x=\"84\" y=\"130\" fill=\"#047857\">warm &amp; rainy</text><text x=\"84\" y=\"156\" fill=\"#334155\">jacket, umbrella</text>\n\n    <rect x=\"164\" y=\"45\" width=\"128\" height=\"135\" rx=\"12\" fill=\"#fefce8\" stroke=\"#eab308\" stroke-width=\"2\"/>\n    <text x=\"228\" y=\"80\" font-size=\"26\">☀️</text><text x=\"228\" y=\"108\" font-weight=\"bold\" fill=\"#854d0e\">Summer</text><text x=\"228\" y=\"130\" fill=\"#a16207\">hot &amp; sunny</text><text x=\"228\" y=\"156\" fill=\"#334155\">t-shirt, sunglasses</text>\n\n    <rect x=\"308\" y=\"45\" width=\"128\" height=\"135\" rx=\"12\" fill=\"#fff7ed\" stroke=\"#f97316\" stroke-width=\"2\"/>\n    <text x=\"372\" y=\"80\" font-size=\"26\">🍂</text><text x=\"372\" y=\"108\" font-weight=\"bold\" fill=\"#9a3412\">Autumn</text><text x=\"372\" y=\"130\" fill=\"#c2410c\">cool &amp; windy</text><text x=\"372\" y=\"156\" fill=\"#334155\">raincoat, boots</text>\n\n    <rect x=\"452\" y=\"45\" width=\"128\" height=\"135\" rx=\"12\" fill=\"#eff6ff\" stroke=\"#3b82f6\" stroke-width=\"2\"/>\n    <text x=\"516\" y=\"80\" font-size=\"26\">❄️</text><text x=\"516\" y=\"108\" font-weight=\"bold\" fill=\"#1e3a8a\">Winter</text><text x=\"516\" y=\"130\" fill=\"#1d4ed8\">cold &amp; snowy</text><text x=\"516\" y=\"156\" fill=\"#334155\">coat, scarf, gloves</text>\n  </g>\n</svg>",
+          "prompt": "Look at the seasons chart. In which season is it 'cold & snowy'?",
+          "options": [
+            "Spring",
+            "Summer",
+            "Autumn",
+            "Winter"
+          ],
+          "answerIndex": 3,
+          "speakOptions": true,
+          "explanation": "Soğuk ve karlı mevsim <b>Winter</b> (Kış) tır."
+        },
+        {
+          "id": "u8-q-05",
+          "type": "mcq",
+          "points": 7,
+          "image": "assets/img/g4_ing_u8_closet.webp",
+          "prompt": "Look at the closet. What color is the raincoat hanging inside?",
+          "options": [
+            "Yellow",
+            "Red",
+            "Green",
+            "Blue"
+          ],
+          "answerIndex": 0,
+          "speakOptions": true,
+          "explanation": "Dolaptaki yağmurluk sarıdır (<b>Yellow</b>)."
+        },
+        {
+          "id": "u8-q-06",
+          "type": "mcq",
+          "points": 7,
+          "image": "assets/img/g4_ing_u8_rainy_sharing.webp",
+          "prompt": "Look at the picture. What are the children holding to stay dry?",
+          "options": [
+            "Sunglasses",
+            "A red umbrella",
+            "A kite",
+            "A book"
+          ],
+          "answerIndex": 1,
+          "speakOptions": true,
+          "explanation": "Çocuklar kırmızı bir şemsiye (<b>red umbrella</b>) tutuyor."
+        },
+        {
+          "id": "u8-q-07",
+          "type": "numeric",
+          "points": 7,
+          "image": "assets/img/g4_ing_u8_closet.webp",
+          "prompt": "Look at the closet hanging rod. How many clothes are hanging on hangers (dress, jeans, raincoat, sweater)? Write the number:",
+          "answer": 4,
+          "tolerance": 0,
+          "explanation": "Askıda <b>4</b> parça kıyafet asılıdır."
+        }
+      ]
+    },
+    {
+      "title": "Bölüm 3: Diyalog ve Bağlam İçi Kullanım",
+      "questions": [
+        {
+          "id": "u8-q-08",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Mert: ______\nEla: It is windy and cool.",
+          "options": [
+            "What time is it?",
+            "Where are you from?",
+            "What's the weather like?",
+            "What is your job?"
+          ],
+          "answerIndex": 2,
+          "speakOptions": true,
+          "explanation": "Hava durumunu sormak için <b>What's the weather like?</b> denir."
+        },
+        {
+          "id": "u8-q-09",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "It is sunny and very bright outside! Put on your ______.",
+          "options": [
+            "gloves",
+            "scarf",
+            "boots",
+            "sunglasses"
+          ],
+          "answerIndex": 3,
+          "speakOptions": true,
+          "explanation": "Güneşli havada <b>sunglasses</b> (güneş gözlüğü) takılır."
+        },
+        {
+          "id": "u8-q-10",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Choose the WRONG sentence!\nWhich one is NOT suitable?",
+          "options": [
+            "I wear gloves and a coat on a hot summer beach.",
+            "I wear a t-shirt in summer.",
+            "I take my umbrella on rainy days.",
+            "I wear a scarf in winter."
+          ],
+          "answerIndex": 0,
+          "speakOptions": true,
+          "explanation": "Sıcak yaz plajında eldiven ve palto giyilmez!"
+        },
+        {
+          "id": "u8-q-11",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "A: May I ______ your green sweater?\nB: Sure, here you are.",
+          "options": [
+            "freeze",
+            "borrow",
+            "swim",
+            "climb"
+          ],
+          "answerIndex": 1,
+          "speakOptions": true,
+          "explanation": "Ödünç almak = <b>borrow</b>."
+        },
+        {
+          "id": "u8-q-12",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Flowers bloom and trees turn green in ______.",
+          "options": [
+            "winter",
+            "autumn",
+            "spring",
+            "night"
+          ],
+          "answerIndex": 2,
+          "speakOptions": true,
+          "explanation": "Çiçeklerin açtığı mevsim = <b>spring</b> (ilkbahar)."
+        },
+        {
+          "id": "u8-q-13",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "To keep your hands warm in the snow, wear ______.",
+          "options": [
+            "shorts",
+            "sunglasses",
+            "t-shirt",
+            "gloves"
+          ],
+          "answerIndex": 3,
+          "speakOptions": true,
+          "explanation": "Ellerimizi sıcak tutan = <b>gloves</b> (eldiven)."
+        },
+        {
+          "id": "u8-q-14",
+          "type": "tf",
+          "points": 7,
+          "prompt": "True or False: 'Autumn' is the cool and windy season when leaves fall.",
+          "answer": true,
+          "explanation": "Doğru! <b>Autumn</b> = sonbahar."
+        }
+      ]
+    }
+  ]
+}

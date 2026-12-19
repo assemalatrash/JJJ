@@ -1,0 +1,250 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Türkçe",
+    "subjectId": "TUR",
+    "unit": 4,
+    "lang": "tr",
+    "coverImage": "assets/img/g4_tur_u4_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-TUR-U4-QUIZ",
+    "title": "4. Tema: Millî Kültürümüz — Değerlendirme Sınavı",
+    "subtitle": "Kısaltmaların Yazımı • Türkçe Karşılıklar • Sayıların Yazımı • Mektup ve Zarf • 'de' ve 'ki' Yazımı • Pekiştirmeler",
+    "maxAttempts": 4
+  },
+  "sections": [
+    {
+      "title": "1. Bölüm: Kısaltmalar, Sayılar ve Türkçe Karşılıklar",
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Aşağıdaki kısaltmalardan hangisinin yazımı DOĞRUDUR?",
+          "options": [
+            "T.B.M.M.",
+            "T.C.",
+            "T.D.K.",
+            "m.m."
+          ],
+          "answerIndex": 1,
+          "explanation": "Büyük harfli kısaltmalarda sadece T.C. ve T. noktalı yazılır."
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "'Online' kelimesinin doğru Türkçe karşılığı aşağıdakilerden hangisidir?",
+          "options": [
+            "Çevrim dışı",
+            "Bağlantı",
+            "Çevrim içi",
+            "Paylaşım"
+          ],
+          "answerIndex": 2,
+          "explanation": "'Online' kelimesinin Türkçe karşılığı 'çevrim içi'dir."
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Aşağıdaki cümlelerin hangisinde sayıların yazımı DOĞRUDUR?",
+          "options": [
+            "Sınıfta yirmisekiz öğrenci var.",
+            "4'ncü sınıfa geçtim.",
+            "Tören 10:30'da başlayacak.",
+            "Sınıfta yirmi sekiz öğrenci var."
+          ],
+          "answerIndex": 3,
+          "explanation": "Yazıyla yazılan sayılar ayrı yazılır: 'yirmi sekiz'. Saatlerde nokta (10.30) kullanılır, 4'üncü yazılır."
+        },
+        {
+          "id": "q4",
+          "type": "tf",
+          "points": 7,
+          "prompt": "Saat ve dakika arasına iki nokta (:) değil, tek nokta (.) konur.",
+          "answer": true,
+          "explanation": "Türkçe yazım kurallarına göre saatler 09.15 şeklinde tek nokta ile yazılır."
+        },
+        {
+          "id": "q5",
+          "type": "fillBlank",
+          "points": 7,
+          "prompt": "Mektup zarfında alıcının adresi zarfın ____ köşesine yazılır.",
+          "wordBank": [
+            "sağ alt",
+            "sol üst",
+            "sağ üst",
+            "sol alt"
+          ],
+          "answer": "sağ alt",
+          "explanation": "Gönderen sol üste, pul sağ üste, alıcı sağ alta yazılır."
+        },
+        {
+          "id": "q6",
+          "type": "matchPairs",
+          "points": 8,
+          "prompt": "Yabancı kelimeleri Türkçe karşılıklarıyla eşleştir.",
+          "pairs": [
+            {
+              "id": "p1",
+              "left": "link",
+              "right": "bağlantı"
+            },
+            {
+              "id": "p2",
+              "left": "star",
+              "right": "yıldız"
+            },
+            {
+              "id": "p3",
+              "left": "full",
+              "right": "dolu"
+            },
+            {
+              "id": "p4",
+              "left": "exit",
+              "right": "çıkış"
+            }
+          ],
+          "explanation": "Yabancı sözcükler yerine Türkçe karşılıklarını kullanmak dilimizi korur."
+        },
+        {
+          "id": "q7",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "'TBMM' kısaltmasına gelen ek aşağıdakilerin hangisinde doğru yazılmıştır?",
+          "options": [
+            "TBMM'ye",
+            "TBMM'ne",
+            "TBMM'na",
+            "TBMM'ya"
+          ],
+          "answerIndex": 0,
+          "explanation": "Son harf 'me' diye okunduğu için 'TBMM'ye' şeklinde yazılır."
+        }
+      ]
+    },
+    {
+      "title": "2. Bölüm: 'de', 'ki' ve Pekiştirmeli Sözcükler",
+      "questions": [
+        {
+          "id": "q8",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Aşağıdaki cümlelerin hangisinde 'de/da' YANLIŞ yazılmıştır?",
+          "options": [
+            "Sinema bileti cebimde kalmış.",
+            "Oda bizimle gelmek istiyor.",
+            "Benim de kırmızı bisikletim var.",
+            "Bahçede oyun oynadık."
+          ],
+          "answerIndex": 1,
+          "explanation": "'O da bizimle gelmek istiyor.' cümlesindeki 'da' bağlaçtır, ayrı yazılmalıdır."
+        },
+        {
+          "id": "q9",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Aşağıdaki cümlelerin hangisinde 'ki' DOĞRU yazılmıştır?",
+          "options": [
+            "Duydumki yarışmayı kazanmışsın.",
+            "Sınıfta ki sıralar yenilendi.",
+            "Çalış ki başarılı olasın.",
+            "Senin ki daha güzelmiş."
+          ],
+          "answerIndex": 2,
+          "explanation": "'Çalış ki'deki 'ki' bağlaçtır ve ayrı yazılır; diğerlerinde yazım yanlışı vardır."
+        },
+        {
+          "id": "q10",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Aşağıdaki pekiştirmeli sözcüklerden hangisi DOĞRU yazılmıştır?",
+          "options": [
+            "ter temiz",
+            "bem beyaz",
+            "yem yeşil",
+            "kıpkırmızı"
+          ],
+          "answerIndex": 3,
+          "explanation": "Pekiştirmeli sözcükler daima bitişik yazılır: 'kıpkırmızı'."
+        },
+        {
+          "id": "q11",
+          "type": "tf",
+          "points": 7,
+          "prompt": "Bağlaç olan 'de/da' hiçbir zaman 'te/ta' şeklinde yazılmaz.",
+          "answer": true,
+          "explanation": "Bağlaç olan 'de/da' ünsüz benzeşmesine uğramaz, asla 'te/ta' olmaz."
+        },
+        {
+          "id": "q12",
+          "type": "fillBlank",
+          "points": 7,
+          "prompt": "Odamı topladım, her yer ____ oldu.",
+          "wordBank": [
+            "tertemiz",
+            "ter temiz",
+            "tes temiz",
+            "temtemiz"
+          ],
+          "answer": "tertemiz",
+          "explanation": "'r' sesiyle pekiştirilen 'tertemiz' bitişik yazılır."
+        },
+        {
+          "id": "q13",
+          "type": "sortBuckets",
+          "points": 8,
+          "prompt": "Cümleleri 'de/da'nın görevine göre ayır.",
+          "buckets": [
+            {
+              "id": "ek",
+              "label": "Ek (Bitişik)"
+            },
+            {
+              "id": "bag",
+              "label": "Bağlaç (Ayrı)"
+            }
+          ],
+          "items": [
+            {
+              "id": "i1",
+              "label": "Defterim masada duruyor.",
+              "bucketId": "ek",
+              "bucket": "ek"
+            },
+            {
+              "id": "i2",
+              "label": "Mert de bizimle gelecek.",
+              "bucketId": "bag",
+              "bucket": "bag"
+            },
+            {
+              "id": "i3",
+              "label": "Okulda koro çalışması var.",
+              "bucketId": "ek",
+              "bucket": "ek"
+            },
+            {
+              "id": "i4",
+              "label": "Elma da portakal da faydalıdır.",
+              "bucketId": "bag",
+              "bucket": "bag"
+            }
+          ],
+          "explanation": "Yer bildirenler bitişik ek, 'dahi' anlamı katanlar ayrı bağlaçtır."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "points": 7,
+          "prompt": "Romen rakamı ile 'IX' hangi doğal sayıyı gösterir?",
+          "answer": 9,
+          "unit": "",
+          "explanation": "X (10) önündeki I (1) çıkarılır: 10 - 1 = 9."
+        }
+      ]
+    }
+  ]
+}

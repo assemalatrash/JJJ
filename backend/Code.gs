@@ -1,0 +1,489 @@
+/**
+ * ============================================================================
+ * JJJ — Etkileşimli Kendi Kendine Öğrenme Platformu
+ * Google Apps Script Arka Uç Servisi (Code.gs) — 3 Aşamalı + Deneme Takibi + KVKK Güvenli
+ * © 2026 Assem Alatrassh. Tüm hakları saklıdır.
+ * ============================================================================
+ */
+
+const SHEET_STUDENTS = "Students";
+const SHEET_RESULTS = "Results";
+const SHEET_PROGRESS = "Section_Progress";
+const SHEET_SHOP = "Shop_Inventory";
+const SHEET_FEEDBACK = "Feedback_Log";
+const SHEET_CHALLENGE = "Challenge_Scores";
+const SHEET_HONOR = "Honor_Board";
+const SHEET_ROOMS = "Challenge_Rooms";
+const SHEET_LAB_GAMES = "Lab_Game_Activity";
+
+/**
+ * ScriptProperties üzerinde benzersiz HMAC gizli anahtarını yönetir.
+ * İlk çalışmada kriptografik rastgele bir anahtar üretip kalıcı olarak saklar.
+ */
+function getSecretSalt_() {
+  const props = PropertiesService.getScriptProperties();
+  let secret = props.getProperty("JJJ_HMAC_SECRET");
+  if (!secret) {
+    secret = "JJJ-" + Utilities.getUuid() + "-" + Utilities.getUuid();
+    props.setProperty("JJJ_HMAC_SECRET", secret);
+  }
+  return secret;
+}
+
+/**
+ * Google Sheets Formül Enjeksiyonu (CSV/Formula Injection) Koruması:
+ * =, +, -, @, sekme veya satır başı ile başlayan metinlerin başına tek tırnak ekler.
+ */
+function sanitizeCell_(val) {
+  if (val === null || val === undefined) return "";
+  if (typeof val === "number" || typeof val === "boolean") return val;
+  const s = String(val);
+  if (/^[=+\-@\t\r]/.test(s)) {
+    return "'" + s;
+  }
+  return s;
+}
+
+function clampNum_(val, min, max, fallback) {
+  const n = Number(val);
+  if (!isFinite(n)) return fallback;
+  return Math.min(max, Math.max(min, n));
+}
+
+function sanitizePin_(pin) {
+  const s = String(pin || "").trim();
+  return /^\d{4}$/.test(s) ? s : "";
+}
+
+function getOrCreateSheet_(ss, name, headers) {
+  let sh = ss.getSheetByName(name);
+  if (!sh) {
+    sh = ss.insertSheet(name);
+    sh.appendRow(headers);
+    sh.getRange(1, 1, 1, headers.length).setFontWeight("bold").setBackground("#e0f2fe");
+    sh.setFrozenRows(1);
+  } else if (name === SHEET_STUDENTS) {
+    // Mevcut Students sayfasında ParentPIN sütunu yoksa güvenli biçimde 8. sütuna ekle
+    const lastCol = Math.max(1, sh.getLastColumn());
+    const firstRow = sh.getRange(1, 1, 1, lastCol).getValues()[0];
+    if (firstRow.indexOf("ParentPIN") === -1) {
+      sh.getRange(1, lastCol + 1).setValue("ParentPIN").setFontWeight("bold").setBackground("#e0f2fe");
+    }
+  }
+  return sh;
+}
+
+function initSheets_() {
+  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  getOrCreateSheet_(ss, SHEET_STUDENTS, [
+    "StudentID", "StudentName", "Grade", "AvatarID", "XP", "Coins", "LastActiveISO", "ParentPIN"
+  ]);
+  getOrCreateSheet_(ss, SHEET_RESULTS, [
+    "TimestampISO", "StudentID", "StudentName", "Grade", "UnitKey", "SectionType",
+    "ScorePct", "Attempts", "XP", "Coins", "VerificationCode", "DetailsJSON"
+  ]);
+  getOrCreateSheet_(ss, SHEET_PROGRESS, [
+    "StudentID", "StudentName", "Grade", "UnitKey",
+    "LessonBestPct", "LessonAttempts",
+    "PracticeBestPct", "PracticeAttempts",
+    "QuizBestPct", "QuizAttempts",
+    "LastUpdatedISO"
+  ]);
+  getOrCreateSheet_(ss, SHEET_SHOP, [
+    "TimestampISO", "StudentID", "StudentName", "ItemID", "ItemName", "Price"
+  ]);
+  getOrCreateSheet_(ss, SHEET_FEEDBACK, [
+    "TimestampISO", "ParentOrStudentName", "StudentID", "Topic", "Message"
+  ]);
+  getOrCreateSheet_(ss, SHEET_CHALLENGE, [
+    "TimestampMS", "RoomCode", "Nickname", "Avatar", "Mode", "UnitKey", "Section", "Score", "Correct", "Total", "ElapsedSec"
+  ]);
+  getOrCreateSheet_(ss, SHEET_HONOR, [
+    "TimestampMS", "Grade", "UnitKey", "Section", "Nickname", "Avatar", "Score", "DoneCount", "ElapsedSec", "LegendaryItem", "Kind"
+  ]);
+  getOrCreateSheet_(ss, SHEET_ROOMS, [
+    "TimestampMS", "RoomCode", "ConfigJSON"
+  ]);
+  getOrCreateSheet_(ss, SHEET_LAB_GAMES, [
+    "TimestampISO", "StudentID", "UnitKey", "SectionType", "LabsCompleted", "GamesCompleted"
+  ]);
+  return ss;
+}
+
+/**
+ * KVKK 24 Saat Otomatik Veri İmha Politikası:
+ * Süresi dolan (>24 saat) meydan okuma skorlarını ve oda kayıtlarını tablodan kalıcı olarak siler.
+ * Ayrıca Apps Script Zaman Tetikleyicisi (Time-driven trigger) olarak günlük çalıştırılabilir.
+ */
+function purgeExpiredChallengeData_(ss) {
+  const workbook = ss || SpreadsheetApp.getActiveSpreadsheet();
+  const cutoff = Date.now() - 86400000;
+  [SHEET_CHALLENGE, SHEET_ROOMS].forEach(sheetName => {
+    const sh = workbook.getSheetByName(sheetName);
+    if (!sh) return;
+    const vals = sh.getDataRange().getValues();
+    for (let i = vals.length - 1; i >= 1; i--) {
+      if (Number(vals[i][0] || 0) < cutoff) {
+        sh.deleteRow(i + 1);
+      }
+    }
+  });
+}
+
+function computeHmacCode_(studentName, unitKey, scorePct) {
+  const msg = String(studentName) + "|" + String(unitKey) + "|" + String(scorePct);
+  const sig = Utilities.computeHmacSha256Signature(msg, getSecretSalt_());
+  const hex = sig.map(b => ("0" + ((b + 256) % 256).toString(16)).slice(-2)).join("").toUpperCase();
+  return "AA-" + hex.slice(0, 10);
+}
+
+function jsonOut_(obj) {
+  return ContentService.createTextOutput(JSON.stringify(obj))
+    .setMimeType(ContentService.MimeType.JSON);
+}
+
+function doGet(e) {
+  try {
+    const params = (e && e.parameter) || {};
+    const action = String(params.action || "health").trim();
+
+    if (action === "health") {
+      return jsonOut_({
+        ok: true,
+        brand: "JJJ",
+        status: "JJJ 3-Stage Self-Learning API Active",
+        timestamp: new Date().toISOString()
+      });
+    }
+
+    const ss = initSheets_();
+
+    if (action === "getHonorBoard") {
+      const sh = ss.getSheetByName(SHEET_HONOR);
+      const grade = String(params.grade || "").trim();
+      const unitKey = String(params.unitKey || "").trim().toUpperCase();
+      const section = String(params.section || "").trim().toUpperCase();
+      const timeframe = String(params.timeframe || "week").trim();
+      const weekCutoff = Date.now() - 7 * 86400000;
+      const rows = sh.getDataRange().getValues().slice(1).filter(r => {
+        if (timeframe === "week" && Number(r[0] || 0) < weekCutoff) return false;
+        if (grade && String(r[1]) !== grade) return false;
+        if (unitKey && String(r[2]).toUpperCase() !== unitKey) return false;
+        if (section && String(r[3]).toUpperCase() !== section) return false;
+        return true;
+      }).map(r => ({
+        ts: Number(r[0] || 0), grade: String(r[1] || ""), unitKey: String(r[2] || ""), section: String(r[3] || ""),
+        nickname: String(r[4] || "Kâşif"), avatar: String(r[5] || "🚀"),
+        score: clampNum_(r[6], 0, 100, 0), doneCount: clampNum_(r[7], 0, 500, 0), elapsedSec: clampNum_(r[8], 1, 86400, 60),
+        legendaryItem: String(r[9] || ""), kind: String(r[10] || "SECTION")
+      }));
+      return jsonOut_({ ok: true, entries: rows.slice(-200).reverse() });
+    }
+
+    if (action === "getChallengeBoard") {
+      const roomCode = String(params.roomCode || "").trim().toUpperCase();
+      if (!/^[A-Z0-9]{4,10}$/.test(roomCode)) {
+        return jsonOut_({ ok: false, error: "Geçersiz oda kodu." });
+      }
+      const sh = ss.getSheetByName(SHEET_CHALLENGE);
+      const cutoff = Date.now() - 86400000;
+      const rows = sh.getDataRange().getValues().slice(1).filter(r =>
+        String(r[1]).toUpperCase() === roomCode && Number(r[0] || 0) >= cutoff
+      ).map(r => ({
+        nickname: String(r[2] || "Kâşif"), avatar: String(r[3] || "🚀"), mode: String(r[4] || "async_duel"),
+        score: clampNum_(r[7], 0, 100000, 0),
+        correct: clampNum_(r[8], 0, 200, 0), total: clampNum_(r[9], 0, 200, 0), elapsedSec: clampNum_(r[10], 1, 86400, 1)
+      }));
+      rows.sort((a, b) => (b.score - a.score) || (a.elapsedSec - b.elapsedSec));
+      return jsonOut_({ ok: true, scores: rows.slice(0, 50) });
+    }
+
+    if (action === "getRoomConfig") {
+      const roomCode = String(params.roomCode || "").trim().toUpperCase();
+      if (!/^[A-Z0-9]{4,10}$/.test(roomCode)) {
+        return jsonOut_({ ok: false, error: "Geçersiz oda kodu." });
+      }
+      const sh = ss.getSheetByName(SHEET_ROOMS);
+      const cutoff = Date.now() - 86400000;
+      const rows = sh.getDataRange().getValues().slice(1);
+      for (let i = rows.length - 1; i >= 0; i--) {
+        if (String(rows[i][1]).toUpperCase() === roomCode && Number(rows[i][0] || 0) >= cutoff) {
+          try {
+            return jsonOut_({ ok: true, config: JSON.parse(String(rows[i][2] || "{}")) });
+          } catch (err) {}
+        }
+      }
+      return jsonOut_({ ok: false, error: "Bu oda kodu bulunamadı veya 24 saatlik süresi doldu." });
+    }
+
+    if (action === "getStudentReport") {
+      // KVKK Koruması: Yalnızca tam StudentID + 4 haneli Veli PIN doğrulaması ile erişim sağlanır (kısmi isim araması kapalıdır)
+      const studentId = String(params.studentId || "").trim().toUpperCase();
+      const pin = sanitizePin_(params.pin);
+      if (!studentId || !pin) {
+        return jsonOut_({ ok: false, error: "KVKK güvenliği gereği Öğrenci ID ve 4 haneli Veli PIN kodu gereklidir." });
+      }
+
+      const stSh = ss.getSheetByName(SHEET_STUDENTS);
+      const stRows = stSh.getDataRange().getValues().slice(1);
+      const studentRow = stRows.find(r => String(r[0]).trim().toUpperCase() === studentId);
+      if (!studentRow) {
+        return jsonOut_({ ok: false, error: "Öğrenci ID veya Veli PIN kodu hatalı." });
+      }
+      const storedPin = String(studentRow[7] || "").replace(/^'/, "").trim();
+      if (!storedPin || storedPin !== pin) {
+        return jsonOut_({ ok: false, error: "Öğrenci ID veya Veli PIN kodu hatalı." });
+      }
+
+      const progSh = ss.getSheetByName(SHEET_PROGRESS);
+      const resSh = ss.getSheetByName(SHEET_RESULTS);
+      const progRows = progSh.getDataRange().getValues().slice(1);
+      const resRows = resSh.getDataRange().getValues().slice(1);
+
+      const matchedProg = progRows.filter(r =>
+        String(r[0]).trim().toUpperCase() === studentId
+      ).map(r => ({
+        studentId: r[0], studentName: r[1], grade: r[2], unitKey: r[3],
+        lessonBestPct: r[4], lessonAttempts: r[5],
+        practiceBestPct: r[6], practiceAttempts: r[7],
+        quizBestPct: r[8], quizAttempts: r[9],
+        lastUpdatedISO: r[10]
+      }));
+
+      const matchedRes = resRows.filter(r =>
+        String(r[1]).trim().toUpperCase() === studentId
+      ).slice(-30).reverse().map(r => ({
+        timestampISO: r[0], studentId: r[1], studentName: r[2], grade: r[3],
+        unitKey: r[4], sectionType: r[5], scorePct: r[6], attempts: r[7], verificationCode: r[10]
+      }));
+
+      return jsonOut_({ ok: true, progress: matchedProg, recentResults: matchedRes });
+    }
+
+    if (action === "verifyCertificate") {
+      const code = String(params.code || "").trim().toUpperCase();
+      if (!/^AA-[0-9A-F]{8,10}$/.test(code)) {
+        return jsonOut_({ ok: false, valid: false, error: "Geçersiz doğrulama kodu formatı." });
+      }
+      const resSh = ss.getSheetByName(SHEET_RESULTS);
+      const rows = resSh.getDataRange().getValues().slice(1);
+      const found = rows.find(r => String(r[10]).toUpperCase() === code);
+      if (!found) return jsonOut_({ ok: true, valid: false, message: "Bu doğrulama kodu kayıtlarda bulunamadı." });
+      return jsonOut_({
+        ok: true,
+        valid: true,
+        studentName: found[2],
+        grade: found[3],
+        unitKey: found[4],
+        sectionType: found[5],
+        scorePct: found[6],
+        attempts: found[7],
+        timestampISO: found[0]
+      });
+    }
+
+    return jsonOut_({ ok: false, error: "Bilinmeyen GET eylemi: " + action });
+  } catch (err) {
+    return jsonOut_({ ok: false, error: "Sunucu hatası: " + String(err) });
+  }
+}
+
+function doPost(e) {
+  const lock = LockService.getScriptLock();
+  let hasLock = false;
+  try {
+    lock.waitLock(15000);
+    hasLock = true;
+    const body = JSON.parse((e && e.postData && e.postData.contents) || "{}");
+    const action = String(body.action || "").trim();
+    const ss = initSheets_();
+    const now = new Date().toISOString();
+
+    if (action === "submitSelfLearning") {
+      const rawId = String(body.studentId || "STD-ANON").trim().toUpperCase();
+      const studentId = /^STD-[A-Z0-9]{4,12}$/.test(rawId) ? rawId : "STD-ANON";
+      const studentName = sanitizeCell_(String(body.studentName || "Misafir Öğrenci").trim().slice(0, 40));
+      const grade = sanitizeCell_(String(body.grade || "4").slice(0, 4));
+      const avatarId = sanitizeCell_(String(body.avatarId || "av_astronaut").slice(0, 32));
+      const rawUnit = String(body.unitKey || "UNKNOWN").trim().toUpperCase();
+      const unitKey = /^G\d+-[A-Z]+-U\d+$/.test(rawUnit) ? rawUnit : "UNKNOWN";
+      const rawSec = String(body.sectionType || "LESSON").toUpperCase();
+      const sectionType = ["LESSON", "PRACTICE", "QUIZ"].indexOf(rawSec) !== -1 ? rawSec : "LESSON";
+      const scorePct = Math.round(clampNum_(body.scorePct, 0, 100, 0));
+      const attempts = Math.round(clampNum_(body.attempts, 1, 999, 1));
+      const xp = Math.round(clampNum_(body.xp, 0, 1000000, 0));
+      const coins = Math.round(clampNum_(body.coins, 0, 1000000, 0));
+      const pin = sanitizePin_(body.pin);
+      const detailsJson = sanitizeCell_(JSON.stringify(body.details || {}).slice(0, 2000));
+      const vCode = (sectionType === "QUIZ") ? computeHmacCode_(studentName, unitKey, scorePct) : "";
+
+      // 1. Upsert Student (Veli PIN kodunu koru veya güncelle)
+      const stSh = ss.getSheetByName(SHEET_STUDENTS);
+      const stData = stSh.getDataRange().getValues();
+      let stRowIdx = -1;
+      for (let i = 1; i < stData.length; i++) {
+        if (String(stData[i][0]).trim().toUpperCase() === studentId) { stRowIdx = i + 1; break; }
+      }
+      if (stRowIdx > 0) {
+        const existingPin = String(stData[stRowIdx - 1][7] || "").replace(/^'/, "").trim();
+        const finalPin = pin || existingPin || "";
+        stSh.getRange(stRowIdx, 2, 1, 7).setValues([[studentName, grade, avatarId, xp, coins, now, finalPin ? "'" + finalPin : ""]]);
+      } else {
+        stSh.appendRow([studentId, studentName, grade, avatarId, xp, coins, now, pin ? "'" + pin : ""]);
+      }
+
+      // 2. Append Result Log
+      const resSh = ss.getSheetByName(SHEET_RESULTS);
+      resSh.appendRow([now, studentId, studentName, grade, unitKey, sectionType, scorePct, attempts, xp, coins, vCode, detailsJson]);
+
+      // 2b. Optional Lab & Educational Game Engagement Log
+      const detObj = (body.details && typeof body.details === "object") ? body.details : {};
+      const labsDone = Math.round(clampNum_(detObj.labsCompleted, 0, 50, 0));
+      const gamesDone = Math.round(clampNum_(detObj.gamesCompleted, 0, 50, 0));
+      if (labsDone > 0 || gamesDone > 0) {
+        const lgSh = ss.getSheetByName(SHEET_LAB_GAMES);
+        if (lgSh) lgSh.appendRow([now, studentId, unitKey, sectionType, labsDone, gamesDone]);
+      }
+
+      // 3. Upsert 3-Stage Progress Summary with Attempts
+      const prSh = ss.getSheetByName(SHEET_PROGRESS);
+      const prData = prSh.getDataRange().getValues();
+      let prRowIdx = -1;
+      for (let i = 1; i < prData.length; i++) {
+        if (String(prData[i][0]).trim().toUpperCase() === studentId && String(prData[i][3]).trim().toUpperCase() === unitKey) {
+          prRowIdx = i + 1;
+          break;
+        }
+      }
+      if (prRowIdx > 0) {
+        const row = prData[prRowIdx - 1];
+        const lBest = sectionType === "LESSON"   ? Math.max(Number(row[4]||0), scorePct) : Number(row[4]||0);
+        const lAtt  = sectionType === "LESSON"   ? Math.max(Number(row[5]||0)+1, attempts) : Number(row[5]||0);
+        const pBest = sectionType === "PRACTICE" ? Math.max(Number(row[6]||0), scorePct) : Number(row[6]||0);
+        const pAtt  = sectionType === "PRACTICE" ? Math.max(Number(row[7]||0)+1, attempts) : Number(row[7]||0);
+        const qBest = sectionType === "QUIZ"     ? Math.max(Number(row[8]||0), scorePct) : Number(row[8]||0);
+        const qAtt  = sectionType === "QUIZ"     ? Math.max(Number(row[9]||0)+1, attempts) : Number(row[9]||0);
+        prSh.getRange(prRowIdx, 2, 1, 10).setValues([[
+          studentName, grade, unitKey, lBest, lAtt, pBest, pAtt, qBest, qAtt, now
+        ]]);
+      } else {
+        prSh.appendRow([
+          studentId, studentName, grade, unitKey,
+          sectionType === "LESSON" ? scorePct : 0,   sectionType === "LESSON" ? attempts : 0,
+          sectionType === "PRACTICE" ? scorePct : 0, sectionType === "PRACTICE" ? attempts : 0,
+          sectionType === "QUIZ" ? scorePct : 0,     sectionType === "QUIZ" ? attempts : 0,
+          now
+        ]);
+      }
+
+      return jsonOut_({ ok: true, verificationCode: vCode, savedAt: now });
+    }
+
+    if (action === "updateParentPin") {
+      const studentId = String(body.studentId || "").trim().toUpperCase();
+      const oldPin = sanitizePin_(body.oldPin);
+      const newPin = sanitizePin_(body.newPin);
+      if (!/^STD-[A-Z0-9]{4,12}$/.test(studentId) || !newPin) {
+        return jsonOut_({ ok: false, error: "Geçerli Öğrenci ID ve 4 haneli yeni PIN gereklidir." });
+      }
+      const stSh = ss.getSheetByName(SHEET_STUDENTS);
+      const stData = stSh.getDataRange().getValues();
+      for (let i = 1; i < stData.length; i++) {
+        if (String(stData[i][0]).trim().toUpperCase() === studentId) {
+          const existingPin = String(stData[i][7] || "").replace(/^'/, "").trim();
+          if (existingPin && existingPin !== oldPin) {
+            return jsonOut_({ ok: false, error: "Mevcut Veli PIN kodu doğrulanamadı." });
+          }
+          stSh.getRange(i + 1, 8).setValue("'" + newPin);
+          return jsonOut_({ ok: true, savedAt: now });
+        }
+      }
+      return jsonOut_({ ok: true, savedAt: now, note: "Öğrenci ilk ders kaydında senkronize edilecektir." });
+    }
+
+    if (action === "logShopPurchase") {
+      const sh = ss.getSheetByName(SHEET_SHOP);
+      sh.appendRow([
+        now,
+        sanitizeCell_(String(body.studentId || "").slice(0, 20)),
+        sanitizeCell_(String(body.studentName || "").slice(0, 40)),
+        sanitizeCell_(String(body.itemId || "").slice(0, 32)),
+        sanitizeCell_(String(body.itemName || "").slice(0, 60)),
+        clampNum_(body.price, 0, 100000, 0)
+      ]);
+      return jsonOut_({ ok: true, savedAt: now });
+    }
+
+    if (action === "saveHonorEntry") {
+      const sh = ss.getSheetByName(SHEET_HONOR);
+      sh.appendRow([
+        Date.now(),
+        sanitizeCell_(String(body.grade || "4").slice(0, 4)),
+        sanitizeCell_(String(body.unitKey || "").toUpperCase().slice(0, 20)),
+        sanitizeCell_(String(body.section || "LESSON").toUpperCase().slice(0, 16)),
+        sanitizeCell_(String(body.nickname || "Kâşif").slice(0, 26)),
+        sanitizeCell_(String(body.avatar || "🚀").slice(0, 8)),
+        Math.round(clampNum_(body.score, 0, 100, 0)),
+        Math.round(clampNum_(body.doneCount, 0, 200, 1)),
+        Math.round(clampNum_(body.elapsedSec, 1, 86400, 60)),
+        sanitizeCell_(String(body.legendaryItem || "").slice(0, 60)),
+        sanitizeCell_(String(body.kind || "SECTION").slice(0, 16))
+      ]);
+      return jsonOut_({ ok: true, savedAt: now });
+    }
+
+    if (action === "saveRoomConfig") {
+      purgeExpiredChallengeData_(ss);
+      const roomCode = String(body.roomCode || "").trim().toUpperCase();
+      if (!/^[A-Z0-9]{4,10}$/.test(roomCode)) {
+        return jsonOut_({ ok: false, error: "Geçersiz oda kodu." });
+      }
+      const sh = ss.getSheetByName(SHEET_ROOMS);
+      sh.appendRow([Date.now(), roomCode, sanitizeCell_(JSON.stringify(body.config || {}).slice(0, 1500))]);
+      return jsonOut_({ ok: true, savedAt: now });
+    }
+
+    if (action === "saveChallengeScore") {
+      purgeExpiredChallengeData_(ss);
+      const roomCode = String(body.roomCode || "").trim().toUpperCase();
+      if (!/^[A-Z0-9]{4,10}$/.test(roomCode)) {
+        return jsonOut_({ ok: false, error: "Geçersiz oda kodu." });
+      }
+      const sh = ss.getSheetByName(SHEET_CHALLENGE);
+      sh.appendRow([
+        Date.now(),
+        roomCode,
+        sanitizeCell_(String(body.nickname || "Kâşif").slice(0, 32)),
+        sanitizeCell_(String(body.avatar || "🚀").slice(0, 8)),
+        sanitizeCell_(String(body.mode || "async_duel").slice(0, 24)),
+        sanitizeCell_(String(body.unitKey || "").slice(0, 20)),
+        sanitizeCell_(String(body.section || "QUIZ").slice(0, 16)),
+        Math.round(clampNum_(body.score, 0, 100000, 0)),
+        Math.round(clampNum_(body.correct, 0, 200, 0)),
+        Math.round(clampNum_(body.total, 0, 200, 0)),
+        Math.round(clampNum_(body.elapsedSec, 1, 86400, 1))
+      ]);
+      return jsonOut_({ ok: true, savedAt: now });
+    }
+
+    if (action === "submitFeedback") {
+      const sh = ss.getSheetByName(SHEET_FEEDBACK);
+      sh.appendRow([
+        now,
+        sanitizeCell_(String(body.name || "").slice(0, 60)),
+        sanitizeCell_(String(body.studentId || "").slice(0, 20)),
+        sanitizeCell_(String(body.topic || "Genel").slice(0, 40)),
+        sanitizeCell_(String(body.message || "").slice(0, 2000))
+      ]);
+      return jsonOut_({ ok: true, savedAt: now });
+    }
+
+    return jsonOut_({ ok: false, error: "Bilinmeyen POST eylemi: " + action });
+  } catch (err) {
+    return jsonOut_({ ok: false, error: String(err) });
+  } finally {
+    if (hasLock) {
+      try { lock.releaseLock(); } catch (e) {}
+    }
+  }
+}

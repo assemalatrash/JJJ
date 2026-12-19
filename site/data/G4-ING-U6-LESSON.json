@@ -1,0 +1,584 @@
+{
+  "meta": {
+    "id": "G4-ING-U6-LESSON",
+    "title": "Unit 6: Fun with Science — Hazırlık ve Etkileşimli Ders",
+    "subtitle": "Deney Komutları, Laboratuvar Araçları, Renk Karışımı ve Eşyaların Yeri",
+    "grade": 4,
+    "subject": "İngilizce",
+    "subjectId": "ING",
+    "unit": 6,
+    "lang": "en",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır."
+  },
+  "cheatSheetHtml": "<h3>📌 Unit 6: Fun with Science — Özet Bilgi Kartı</h3><ul><li><strong>Deney Eylemleri:</strong> <b>do an experiment</b> (deney yapmak), <b>mix</b> (karıştırmak), <b>shake</b> (çalkalamak), <b>water</b> (sulamak), <b>plant</b> (dikmek/ekmek), <b>cut</b> (kesmek), <b>fold</b> (katlamak), <b>melt</b> (eritmek), <b>freeze</b> (dondurmak).</li><li><strong>Laboratuvar Eşyaları:</strong> <b>beaker</b> (beher/deney kabı), <b>test tube</b> (deney tüpü), <b>magnifying glass</b> (büyüteç), <b>goggles</b> (koruyucu gözlük), <b>jar</b> (kavanoz), <b>brush</b> (fırça).</li><li><strong>Renk Karışımı:</strong> <b>Mix red and yellow, you get orange!</b> • <b>Mix blue and yellow, you get green!</b> • <b>Mix red and blue, you get purple!</b></li><li><strong>Eşyaların Yeri:</strong> <b>Where is the apple?</b> → <b>on</b> (üstünde), <b>in</b> (içinde), <b>under</b> (altında), <b>next to / near</b> (yanında), <b>behind</b> (arkasında), <b>in front of</b> (önünde).</li></ul>",
+  "slides": [
+    {
+      "id": "u6-l-01",
+      "stage": "A",
+      "badge": "Aşama A • Hazırlık 1/5",
+      "title": "Welcome to the Science Corner! (Bilim Köşesine Hoş Geldin)",
+      "curiosityHook": "🔬 Pamuğun içinde fasulye filizlendirdin mi hiç? Bugün İngilizce deney yapıp renkleri karıştıracağız!",
+      "image": "assets/img/g4_ing_u6_cover.webp",
+      "imageCaption": "Deney tüpleri, büyüteç, fasulye bitkisi ve koruyucu gözlükler.",
+      "tts": {
+        "text": "Let's do an experiment! Put on your goggles!",
+        "lang": "en-US",
+        "label": "Dinle"
+      },
+      "bodyHtml": "<p>Bilim köşemizde hem deney yapmayı hem de eşyaların yerini İngilizce tarif etmeyi öğreneceğiz!</p>",
+      "activity": {
+        "type": "predict",
+        "title": "İlk Tahmin!",
+        "prompt": "'Let's do an experiment!' ifadesi ne anlama gelir?",
+        "options": [
+          "Hadi bir deney yapalım!",
+          "Hadi okula gidelim!",
+          "Hadi uyuyalım!",
+          "Hadi satranç oynayalım!"
+        ],
+        "answerIndex": 0,
+        "hint": "<b>experiment</b> = deney!",
+        "explanation": "Harika! <b>Let's do an experiment!</b> = Hadi bir deney yapalım!"
+      }
+    },
+    {
+      "id": "u6-l-02",
+      "stage": "A",
+      "badge": "Aşama A • Hazırlık 2/5",
+      "title": "Colors Warm-Up (Ön Bilgiler: Renkler)",
+      "curiosityHook": "🎨 Renk karıştırma deneyine başlamadan önce temel renklerin İngilizcesini hatırlayalım!",
+      "image": "assets/img/g4_ing_u6_color_mixing.webp",
+      "imageCaption": "Kırmızı, sarı ve mavi sularla renkli deney.",
+      "activity": {
+        "type": "matchPairs",
+        "title": "Renkleri Eşleştir",
+        "prompt": "İngilizce rengi Türkçesiyle eşleştir:",
+        "pairs": [
+          {
+            "id": "c1",
+            "left": "red",
+            "right": "kırmızı",
+            "tts": "red"
+          },
+          {
+            "id": "c2",
+            "left": "yellow",
+            "right": "sarı",
+            "tts": "yellow"
+          },
+          {
+            "id": "c3",
+            "left": "blue",
+            "right": "mavi",
+            "tts": "blue"
+          },
+          {
+            "id": "c4",
+            "left": "green",
+            "right": "yeşil",
+            "tts": "green"
+          }
+        ],
+        "explanation": "Süper! Temel renkler tamamdır!"
+      }
+    },
+    {
+      "id": "u6-l-03",
+      "stage": "A",
+      "badge": "Aşama A • Hazırlık 3/5",
+      "title": "Color Guess! (Renk Tahmini)",
+      "curiosityHook": "🧪 Mavi ile sarı boyayı karıştırırsan hangi yeni renk ortaya çıkar?",
+      "activity": {
+        "type": "tf",
+        "title": "Doğru mu, Yanlış mı?",
+        "prompt": "Mavi (blue) ve sarıyı (yellow) karıştırınca yeşil (green) elde ederiz.",
+        "answer": true,
+        "hint": "Çimen rengini düşün!",
+        "explanation": "Doğru! <b>Mix blue and yellow, you get green!</b>"
+      }
+    },
+    {
+      "id": "u6-l-04",
+      "stage": "A",
+      "badge": "Aşama A • Hazırlık 4/5",
+      "title": "Listen to the Lab Instruction!",
+      "curiosityHook": "🎧 Bakalım genç bilim insanımız fasulye deneyinde ne yapıyor?",
+      "activity": {
+        "type": "listeningMcq",
+        "title": "Dinle ve Seç",
+        "tts": {
+          "text": "Plant the beans in the cup and water them every day!",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "prompt": "Kayıttaki öğrenci fasulyelere her gün ne yapıyor?",
+        "options": [
+          "Onları suluyor (water them)",
+          "Onları boyuyor (paint them)",
+          "Onları donduruyor (freeze them)",
+          "Onları kesiyor (cut them)"
+        ],
+        "answerIndex": 0,
+        "showTranscriptOnSuccess": true,
+        "hint": "<b>water</b> burada 'sulamak' anlamındadır!",
+        "explanation": "Harika! Bitkilerin büyümesi için onları sulamalıyız (<b>water them</b>)!"
+      }
+    },
+    {
+      "id": "u6-l-05",
+      "stage": "A",
+      "badge": "Aşama A • Hazırlık 5/5",
+      "title": "Where Is the Apple? (Elma Nerede?)",
+      "curiosityHook": "🍎 Masaya bak! Kırmızı elma kitabın üstünde, top ise masanın altında duruyor. İngilizcede 'üstünde' ne demek?",
+      "image": "assets/img/g4_ing_u6_prepositions_lab.webp",
+      "imageCaption": "Masanın üstünde, içinde, yanında, arkasında ve altında eşyalar.",
+      "activity": {
+        "type": "mcq",
+        "title": "Yer Tahmini",
+        "prompt": "Görsele göre kırmızı elma kitabın neresindedir?",
+        "options": [
+          "On the book (Üstünde)",
+          "Under the table (Altında)",
+          "In the cup (İçinde)",
+          "Behind the plant (Arkasında)"
+        ],
+        "answerIndex": 0,
+        "speakOptions": true,
+        "hint": "Elma tam kitabın üstünde duruyor (<b>on</b>)!",
+        "explanation": "Tebrikler! Hazırlık bitti, şimdi bilim laboratuvarına girelim!"
+      }
+    },
+    {
+      "id": "u6-l-06",
+      "stage": "B",
+      "badge": "Aşama B • Ders 1/10",
+      "title": "Science Lab Objects (Laboratuvar Araçları)",
+      "image": "assets/img/g4_ing_u6_cover.webp",
+      "tts": {
+        "text": "magnifying glass, test tube, beaker, goggles, jar, brush",
+        "lang": "en-US",
+        "label": "Dinle"
+      },
+      "bodyHtml": "<p>Bilim köşemizdeki araçları sesleriyle tanıyalım:</p>",
+      "ideaCards": [
+        {
+          "title": "magnifying glass",
+          "text": "büyüteç",
+          "tts": "magnifying glass"
+        },
+        {
+          "title": "test tube",
+          "text": "deney tüpü",
+          "tts": "test tube"
+        },
+        {
+          "title": "goggles",
+          "text": "koruyucu gözlük",
+          "tts": "goggles"
+        },
+        {
+          "title": "jar",
+          "text": "kavanoz",
+          "tts": "jar"
+        }
+      ],
+      "activity": {
+        "type": "matchPairs",
+        "title": "Araçları Eşleştir",
+        "prompt": "Laboratuvar aracını Türkçesiyle eşleştir:",
+        "pairs": [
+          {
+            "id": "l1",
+            "left": "magnifying glass",
+            "right": "büyüteç",
+            "tts": "magnifying glass"
+          },
+          {
+            "id": "l2",
+            "left": "test tube",
+            "right": "deney tüpü",
+            "tts": "test tube"
+          },
+          {
+            "id": "l3",
+            "left": "goggles",
+            "right": "koruyucu gözlük",
+            "tts": "goggles"
+          },
+          {
+            "id": "l4",
+            "left": "jar",
+            "right": "kavanoz",
+            "tts": "jar"
+          }
+        ],
+        "explanation": "Harika! Laboratuvar araçlarını artık tanıyorsun!"
+      }
+    },
+    {
+      "id": "u6-l-07",
+      "stage": "B",
+      "badge": "Aşama B • Ders 2/10",
+      "title": "Experiment Actions 1 (Deney Eylemleri - 1)",
+      "tts": {
+        "text": "cut the paper, fold the paper, mix the colors, shake the bottle",
+        "lang": "en-US",
+        "label": "Dinle"
+      },
+      "bodyHtml": "<p>Deney yaparken kullandığımız temel komutlar:</p>",
+      "ideaCards": [
+        {
+          "title": "cut",
+          "text": "kesmek (cut the paper)",
+          "tts": "cut the paper"
+        },
+        {
+          "title": "fold",
+          "text": "katlamak (fold the paper)",
+          "tts": "fold the paper"
+        },
+        {
+          "title": "mix",
+          "text": "karıştırmak (mix red and blue)",
+          "tts": "mix red and blue"
+        },
+        {
+          "title": "shake",
+          "text": "çalkalamak (shake the jar)",
+          "tts": "shake the jar"
+        }
+      ],
+      "activity": {
+        "type": "fillBlank",
+        "title": "Komutu Tamamla",
+        "prompt": "Take the scissors and ___ the paper carefully!",
+        "wordBank": [
+          "cut",
+          "melt",
+          "freeze",
+          "sleep"
+        ],
+        "answer": "cut",
+        "tts": {
+          "text": "Take the scissors and cut the paper carefully!",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "Makasla (<b>scissors</b>) kağıdı keseriz (<b>cut</b>)!",
+        "explanation": "Süper! <b>cut the paper</b> = kağıdı kes."
+      }
+    },
+    {
+      "id": "u6-l-08",
+      "stage": "B",
+      "badge": "Aşama B • Ders 3/10",
+      "title": "Experiment Actions 2 (Eritme, Dondurma, Sulama)",
+      "tts": {
+        "text": "melt the ice, freeze the water, plant the seeds, water the plant",
+        "lang": "en-US",
+        "label": "Dinle"
+      },
+      "bodyHtml": "<p>Buzun erimesi ve suyun donması da harika birer fen deneyidir!</p>",
+      "ideaCards": [
+        {
+          "title": "melt",
+          "text": "eritmek / erimek (Ice melts!)",
+          "tts": "melt"
+        },
+        {
+          "title": "freeze",
+          "text": "dondurmak / donmak (Water freezes!)",
+          "tts": "freeze"
+        },
+        {
+          "title": "plant",
+          "text": "ekmek / dikmek (plant beans)",
+          "tts": "plant"
+        },
+        {
+          "title": "water",
+          "text": "sulamak (water the plant)",
+          "tts": "water"
+        }
+      ],
+      "activity": {
+        "type": "mcq",
+        "title": "Doğru Deney Kelimesi",
+        "prompt": "Güneşin altında buz parçası ne olur?",
+        "options": [
+          "It melts (Erir)",
+          "It freezes (Donar)",
+          "It folds (Katlanır)",
+          "It jumps (Zıplar)"
+        ],
+        "answerIndex": 0,
+        "speakOptions": true,
+        "hint": "Erimek = <b>melt</b>.",
+        "explanation": "Doğru! Buz sıcakta erir (<b>melts</b>)."
+      }
+    },
+    {
+      "id": "u6-l-09",
+      "stage": "B",
+      "badge": "Aşama B • Ders 4/10",
+      "title": "Color Mixing Lab (Renk Karışımları)",
+      "svgHtml": "<svg viewBox=\"0 0 600 210\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:600px;border-radius:14px;background:#f8fafc;border:2px solid #cbd5e1;\">\n  <text x=\"300\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#0f172a\">Color Mixing Lab! (Renk Karışım Deneyi)</text>\n  <g font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\">\n    <circle cx=\"100\" cy=\"70\" r=\"22\" fill=\"#ef4444\"/><text x=\"100\" y=\"75\" fill=\"#fff\" font-size=\"11\">Red</text>\n    <text x=\"165\" y=\"75\" fill=\"#334155\">+</text>\n    <circle cx=\"230\" cy=\"70\" r=\"22\" fill=\"#eab308\"/><text x=\"230\" y=\"75\" fill=\"#fff\" font-size=\"11\">Yellow</text>\n    <text x=\"295\" y=\"75\" fill=\"#334155\">=</text>\n    <circle cx=\"370\" cy=\"70\" r=\"24\" fill=\"#f97316\"/><text x=\"370\" y=\"75\" fill=\"#fff\" font-size=\"11\">Orange</text>\n    <text x=\"485\" y=\"75\" fill=\"#ea580c\" font-size=\"13\">Mix red &amp; yellow!</text>\n\n    <circle cx=\"100\" cy=\"128\" r=\"22\" fill=\"#3b82f6\"/><text x=\"100\" y=\"133\" fill=\"#fff\" font-size=\"11\">Blue</text>\n    <text x=\"165\" y=\"133\" fill=\"#334155\">+</text>\n    <circle cx=\"230\" cy=\"128\" r=\"22\" fill=\"#eab308\"/><text x=\"230\" y=\"133\" fill=\"#fff\" font-size=\"11\">Yellow</text>\n    <text x=\"295\" y=\"133\" fill=\"#334155\">=</text>\n    <circle cx=\"370\" cy=\"128\" r=\"24\" fill=\"#22c55e\"/><text x=\"370\" y=\"133\" fill=\"#fff\" font-size=\"11\">Green</text>\n    <text x=\"485\" y=\"133\" fill=\"#16a34a\" font-size=\"13\">Mix blue &amp; yellow!</text>\n\n    <circle cx=\"100\" cy=\"182\" r=\"22\" fill=\"#ef4444\"/><text x=\"100\" y=\"187\" fill=\"#fff\" font-size=\"11\">Red</text>\n    <text x=\"165\" y=\"187\" fill=\"#334155\">+</text>\n    <circle cx=\"230\" cy=\"182\" r=\"22\" fill=\"#3b82f6\"/><text x=\"230\" y=\"187\" fill=\"#fff\" font-size=\"11\">Blue</text>\n    <text x=\"295\" y=\"187\" fill=\"#334155\">=</text>\n    <circle cx=\"370\" cy=\"182\" r=\"24\" fill=\"#9333ea\"/><text x=\"370\" y=\"187\" fill=\"#fff\" font-size=\"11\">Purple</text>\n    <text x=\"485\" y=\"187\" fill=\"#7e22ce\" font-size=\"13\">Mix red &amp; blue!</text>\n  </g>\n</svg>",
+      "formulaBoxHtml": "<code>Red + Yellow = Orange</code> • <code>Blue + Yellow = Green</code> • <code>Red + Blue = Purple</code>",
+      "tts": {
+        "text": "Mix red and yellow, you get orange. Mix blue and yellow, you get green. Mix red and blue, you get purple!",
+        "lang": "en-US",
+        "label": "Deneyi Dinle"
+      },
+      "bodyHtml": "<p>Yukarıdaki renk karışım şemasına bak ve yeni renkleri keşfet!</p>",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Yeni Rengi Bul",
+        "prompt": "Mix red and blue, and you get ___!",
+        "wordBank": [
+          "purple",
+          "orange",
+          "green",
+          "yellow"
+        ],
+        "answer": "purple",
+        "tts": {
+          "text": "Mix red and blue, and you get purple!",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "Kırmızı + Mavi = Mor (<b>purple</b>)!",
+        "explanation": "Mükemmel! <b>Red + Blue = Purple</b>."
+      }
+    },
+    {
+      "id": "u6-l-10",
+      "stage": "B",
+      "badge": "Aşama B • Ders 5/10",
+      "title": "Where Is It? — Part 1 (in / on / under)",
+      "image": "assets/img/g4_ing_u6_prepositions_lab.webp",
+      "tts": {
+        "text": "The pencil is in the cup. The apple is on the book. The ball is under the table.",
+        "lang": "en-US",
+        "label": "Dinle"
+      },
+      "bodyHtml": "<p>Görsele bakarak <b>in</b> (içinde), <b>on</b> (üstünde) ve <b>under</b> (altında) yer ifadelerini öğrenelim!</p>",
+      "ideaCards": [
+        {
+          "title": "in the cup",
+          "text": "bardağın içinde",
+          "tts": "in the cup"
+        },
+        {
+          "title": "on the book",
+          "text": "kitabın üstünde",
+          "tts": "on the book"
+        },
+        {
+          "title": "under the table",
+          "text": "masanın altında",
+          "tts": "under the table"
+        }
+      ],
+      "activity": {
+        "type": "mcq",
+        "title": "Top Nerede?",
+        "prompt": "Görsele göre renkli top (ball) nerededir?",
+        "options": [
+          "Under the table",
+          "On the book",
+          "In the yellow cup",
+          "On the chair"
+        ],
+        "answerIndex": 0,
+        "speakOptions": true,
+        "hint": "Masanın altına bak!",
+        "explanation": "Süper! <b>The ball is under the table.</b>"
+      }
+    },
+    {
+      "id": "u6-l-11",
+      "stage": "B",
+      "badge": "Aşama B • Ders 6/10",
+      "title": "Where Is It? — Part 2 (next to / behind / in front of)",
+      "image": "assets/img/g4_ing_u6_prepositions_lab.webp",
+      "tts": {
+        "text": "The magnifying glass is next to the jar. The box is behind the plant. The plant is in front of the box.",
+        "lang": "en-US",
+        "label": "Dinle"
+      },
+      "bodyHtml": "<p>Diğer üç önemli yer ifademiz:</p>",
+      "ideaCards": [
+        {
+          "title": "next to / near",
+          "text": "yanında / yakınında",
+          "tts": "next to the jar"
+        },
+        {
+          "title": "behind",
+          "text": "arkasında",
+          "tts": "behind the plant"
+        },
+        {
+          "title": "in front of",
+          "text": "önünde",
+          "tts": "in front of the box"
+        }
+      ],
+      "activity": {
+        "type": "wordOrder",
+        "title": "Yer Cümlesi Kur",
+        "prompt": "'Kalem bardağın içinde.' cümlesini oluştur:",
+        "words": [
+          "The",
+          "pencil",
+          "is",
+          "in",
+          "the",
+          "cup."
+        ],
+        "tts": {
+          "text": "The pencil is in the cup.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "explanation": "Harika! <b>The pencil is in the cup.</b>",
+        "answer": "The pencil is in the cup."
+      }
+    },
+    {
+      "id": "u6-l-12",
+      "stage": "B",
+      "badge": "Aşama B • Ders 7/10",
+      "title": "Bean Plant Growth (Fasulye Deneyi Takibi)",
+      "svgHtml": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:600px;border-radius:14px;background:#ecfdf5;border:2px solid #6ee7b7;\">\n  <text x=\"300\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#065f46\">Bean Plant Experiment Steps!</text>\n  <g font-family=\"sans-serif\" text-anchor=\"middle\" font-size=\"12\" fill=\"#064e3b\">\n    <rect x=\"25\" y=\"50\" width=\"120\" height=\"100\" rx=\"12\" fill=\"#fff\" stroke=\"#10b981\" stroke-width=\"2\"/>\n    <text x=\"85\" y=\"82\" font-size=\"24\">☁️</text><text x=\"85\" y=\"112\" font-weight=\"bold\">Step 1</text><text x=\"85\" y=\"132\">Put cotton in cup</text>\n    <text x=\"163\" y=\"104\" font-size=\"20\" fill=\"#10b981\">➔</text>\n    <rect x=\"180\" y=\"50\" width=\"120\" height=\"100\" rx=\"12\" fill=\"#fff\" stroke=\"#10b981\" stroke-width=\"2\"/>\n    <text x=\"240\" y=\"82\" font-size=\"24\">🫘</text><text x=\"240\" y=\"112\" font-weight=\"bold\">Step 2</text><text x=\"240\" y=\"132\">Plant the beans</text>\n    <text x=\"318\" y=\"104\" font-size=\"20\" fill=\"#10b981\">➔</text>\n    <rect x=\"335\" y=\"50\" width=\"120\" height=\"100\" rx=\"12\" fill=\"#fff\" stroke=\"#10b981\" stroke-width=\"2\"/>\n    <text x=\"395\" y=\"82\" font-size=\"24\">💧</text><text x=\"395\" y=\"112\" font-weight=\"bold\">Step 3</text><text x=\"395\" y=\"132\">Water the beans</text>\n    <text x=\"473\" y=\"104\" font-size=\"20\" fill=\"#10b981\">➔</text>\n    <rect x=\"490\" y=\"50\" width=\"90\" height=\"100\" rx=\"12\" fill=\"#d1fae5\" stroke=\"#059669\" stroke-width=\"2\"/>\n    <text x=\"535\" y=\"82\" font-size=\"24\">🌱</text><text x=\"535\" y=\"112\" font-weight=\"bold\">Step 4</text><text x=\"535\" y=\"132\">Watch it grow!</text>\n  </g>\n</svg>",
+      "bodyHtml": "<p>Fasulye deneyi 4 adımda gerçekleşir! Görseli incele ve 3. adımda ne yaptığımızı bul.</p>",
+      "activity": {
+        "type": "mcq",
+        "title": "Deney Adımı",
+        "prompt": "Şemaya göre 3. adımda (Step 3) ne yaparız?",
+        "options": [
+          "Water the beans",
+          "Cut the paper",
+          "Freeze the cup",
+          "Mix purple paint"
+        ],
+        "answerIndex": 0,
+        "speakOptions": true,
+        "hint": "Step 3 kutusundaki su damlasına bak!",
+        "explanation": "Doğru! <b>Water the beans</b> (Fasulyeleri sula)."
+      }
+    },
+    {
+      "id": "u6-l-13",
+      "stage": "B",
+      "badge": "Aşama B • Ders 8/10",
+      "title": "Listen and Locate! (Dinle ve Yerini Bul)",
+      "bodyHtml": "<p>Bilim masasında büyütecin yerini dinleyip seç!</p>",
+      "activity": {
+        "type": "listeningMcq",
+        "title": "Büyüteç Nerede?",
+        "tts": {
+          "text": "Where is the magnifying glass? Look! It is next to the glass jar.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "prompt": "Ses kaydına göre büyüteç (magnifying glass) nerededir?",
+        "options": [
+          "Next to the jar (Kavanozun yanında)",
+          "Under the table (Masanın altında)",
+          "In the box (Kutunun içinde)",
+          "On the chair (Sandalyenin üstünde)"
+        ],
+        "answerIndex": 0,
+        "speakOptions": true,
+        "showTranscriptOnSuccess": true,
+        "hint": "<b>next to</b> = yanında.",
+        "explanation": "Harika! <b>It is next to the glass jar.</b>"
+      }
+    },
+    {
+      "id": "u6-l-14",
+      "stage": "B",
+      "badge": "Aşama B • Ders 9/10",
+      "title": "Sort It Out: Science Tool or Action?",
+      "bodyHtml": "<p>Laboratuvar araçları (<b>Tools</b>) ile deney eylemlerini (<b>Actions</b>) ayıralım!</p>",
+      "activity": {
+        "type": "sortBuckets",
+        "title": "Araç mı, Eylem mi?",
+        "prompt": "Her kelimeyi doğru kutuya yerleştir:",
+        "buckets": [
+          {
+            "id": "tool",
+            "label": "🔬 Lab Tools (Araçlar)"
+          },
+          {
+            "id": "act",
+            "label": "⚡ Science Actions (Eylemler)"
+          }
+        ],
+        "items": [
+          {
+            "id": "k1",
+            "text": "magnifying glass",
+            "bucket": "tool"
+          },
+          {
+            "id": "k2",
+            "text": "mix",
+            "bucket": "act"
+          },
+          {
+            "id": "k3",
+            "text": "goggles",
+            "bucket": "tool"
+          },
+          {
+            "id": "k4",
+            "text": "fold",
+            "bucket": "act"
+          },
+          {
+            "id": "k5",
+            "text": "test tube",
+            "bucket": "tool"
+          },
+          {
+            "id": "k6",
+            "text": "freeze",
+            "bucket": "act"
+          }
+        ],
+        "explanation": "Mükemmel sınıflandırma!"
+      }
+    },
+    {
+      "id": "u6-l-15",
+      "stage": "B",
+      "badge": "Aşama B • Ders 10/10",
+      "title": "Young Scientist Challenge (Ders Sonu Senaryosu)",
+      "image": "assets/img/g4_ing_u6_color_mixing.webp",
+      "bodyHtml": "<p>Küçük bilim insanlarımızın deney konuşmasını dinle ve doğru rengi seç!</p>",
+      "activity": {
+        "type": "listeningMcq",
+        "title": "Deney Sonucunu Dinle",
+        "tts": {
+          "text": "First, put red water in the jar. Now add yellow water and shake it! Wow, it is orange!",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "prompt": "Kavanozdaki su çalkalanınca hangi renk oldu?",
+        "options": [
+          "Orange (Turuncu)",
+          "Green (Yeşil)",
+          "Purple (Mor)",
+          "Blue (Mavi)"
+        ],
+        "answerIndex": 0,
+        "speakOptions": true,
+        "showTranscriptOnSuccess": true,
+        "hint": "Kırmızı + Sarı = ?",
+        "explanation": "Tebrikler! Unit 6 dersini başarıyla tamamladın!"
+      }
+    }
+  ]
+}

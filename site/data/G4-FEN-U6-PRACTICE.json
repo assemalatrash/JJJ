@@ -1,0 +1,777 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Fen Bilimleri",
+    "subjectId": "FEN",
+    "unit": 6,
+    "lang": "tr",
+    "coverImage": "assets/img/g4_fen_u6_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-FEN-U6-PRACTICE",
+    "title": "6. Ünite: Elektrik ve Enerji Kaynakları — Uygulama ve Alıştırmalar",
+    "subtitle": "32 Paralel Etkinlik: Basit Elektrik Devresi • Devre Arızaları • Yenilenebilir ve Fosil Enerji Kaynakları"
+  },
+  "slides": [
+    {
+      "title": "Enerji Kaynağını Bul",
+      "funIntro": "Devreye elektriği kim verir?",
+      "hint": "Pilin (+) ve (−) kutuplarını hatırla!",
+      "solutionSteps": "<ol><li>Pil, basit elektrik devresinin enerji kaynağıdır.</li></ol>",
+      "explanation": "Pil olmadan devrede elektrik akışı başlamaz.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Basit bir elektrik devresinde enerjiyi sağlayan eleman hangisidir?",
+        "options": [
+          "Anahtar",
+          "Duy",
+          "Bağlantı kablosu",
+          "Pil"
+        ],
+        "answerIndex": 3,
+        "explanation": "Pil devreye elektrik enerjisi sağlar."
+      },
+      "image": "assets/img/g4_fen_u6_cover.webp"
+    },
+    {
+      "title": "Ampulün Görevi Nedir?",
+      "funIntro": "Elektrik enerjisi neye dönüşür?",
+      "hint": "Odamızı aydınlatan enerji!",
+      "solutionSteps": "<ol><li>Ampul elektrik enerjisini ışık enerjisine (ve bir miktar ısıya) dönüştürür.</li></ol>",
+      "explanation": "Ampul devrenin ışık üreten elemanıdır.",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "Basit elektrik devresinde elektrik enerjisini ışık enerjisine dönüştüren elemana ___ denir.",
+        "wordBank": [
+          "ampul",
+          "pil",
+          "kablo",
+          "anahtar"
+        ],
+        "answer": "ampul",
+        "explanation": "Ampul elektriği ışığa çevirir."
+      },
+      "svgHtml": "<svg viewBox=\"0 0 640 210\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:12px;background:#fefce8;\">\n  <text x=\"320\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#854d0e\">Basit Elektrik Devresi Elemanları</text>\n  <rect x=\"110\" y=\"54\" width=\"420\" height=\"114\" rx=\"14\" fill=\"none\" stroke=\"#334155\" stroke-width=\"4\"/>\n  <!-- Battery left -->\n  <rect x=\"86\" y=\"88\" width=\"48\" height=\"46\" rx=\"6\" fill=\"#0284c7\"/>\n  <text x=\"110\" y=\"108\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#fff\">PİL</text>\n  <text x=\"110\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#e0f2fe\">(+ / −)</text>\n  <!-- Bulb top -->\n  <circle cx=\"320\" cy=\"54\" r=\"22\" fill=\"#fde047\" stroke=\"#ca8a04\" stroke-width=\"3\"/>\n  <text x=\"320\" y=\"59\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#713f12\">AMPUL</text>\n  <!-- Switch bottom -->\n  <rect x=\"268\" y=\"152\" width=\"104\" height=\"30\" rx=\"8\" fill=\"#16a34a\"/>\n  <text x=\"320\" y=\"172\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#fff\">KAPALI ANAHTAR</text>\n  <!-- Wire label right -->\n  <rect x=\"468\" y=\"96\" width=\"128\" height=\"30\" rx=\"8\" fill=\"#e2e8f0\"/>\n  <text x=\"532\" y=\"116\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#1e293b\">Bağlantı Kablosu</text>\n  <text x=\"320\" y=\"200\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#713f12\">Anahtar KAPALIYKEN devre tamamlanır ve ampul yanar; AÇIKKEN ampul söner.</text>\n</svg>"
+    },
+    {
+      "title": "Bağlantı Kablosu Ne İşe Yarar?",
+      "funIntro": "Elektrik pil ve ampul arasında nasıl taşınır?",
+      "hint": "İletken bakır telleri düşün!",
+      "solutionSteps": "<ol><li>Bağlantı kablosu enerjiyi devre elemanları arasında iletir.</li></ol>",
+      "explanation": "Kablo kopuksa devre tamamlanmaz.",
+      "activity": {
+        "type": "tf",
+        "prompt": "Bağlantı kabloları elektrik enerjisini pil ile diğer devre elemanları arasında taşır.",
+        "answer": true,
+        "explanation": "Doğru! Kablolar elektriğin aktığı yoldur."
+      }
+    },
+    {
+      "title": "Anahtarın Açık ve Kapalı Durumu",
+      "funIntro": "En çok karıştırılan kurala dikkat!",
+      "hint": "Fen bilimlerinde kapalı anahtar = yanan lamba!",
+      "solutionSteps": "<ol><li>Anahtar kapalıyken yol birleşir ve elektrik akar → ampul yanar.</li><li>Anahtar açıkken yol kesilir → ampul söner.</li></ol>",
+      "explanation": "Anahtar devrenin kontrol kapısıdır.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Sağlam bir basit elektrik devresinde anahtar AÇIK konuma getirilirse ne olur?",
+        "options": [
+          "Devre kesilir ve ampul söner.",
+          "Ampul iki kat parlak yanar.",
+          "Pil hemen dolmaya başlar.",
+          "Kablolar uzar."
+        ],
+        "answerIndex": 0,
+        "explanation": "Açık anahtar akım yolunu keser, ampul söner."
+      }
+    },
+    {
+      "title": "Duy ve Pil Yatağı Zorunlu mu?",
+      "funIntro": "Duy olmadan da ampul yakılabilir mi?",
+      "hint": "Yardımcı elemanları ayırt et!",
+      "solutionSteps": "<ol><li>Duy ampulü, pil yatağı pili tutar; ama kablolar doğrudan temas ettirilirse bunlar olmadan da ampul yanar.</li></ol>",
+      "explanation": "Zorunlu elemanlar: pil, ampul, bağlantı kablosu.",
+      "activity": {
+        "type": "sortBuckets",
+        "prompt": "Elemanları Zorunlu ve Yardımcı (Kolaylık Sağlayan) olarak grupla.",
+        "buckets": [
+          {
+            "id": "z",
+            "label": "Ampulün Yanması İçin Zorunlu"
+          },
+          {
+            "id": "y",
+            "label": "Yardımcı Eleman"
+          }
+        ],
+        "items": [
+          {
+            "id": "1",
+            "label": "Pil",
+            "bucketId": "z",
+            "bucket": "z"
+          },
+          {
+            "id": "2",
+            "label": "Duy",
+            "bucketId": "y",
+            "bucket": "y"
+          },
+          {
+            "id": "3",
+            "label": "Bağlantı kablosu",
+            "bucketId": "z",
+            "bucket": "z"
+          },
+          {
+            "id": "4",
+            "label": "Pil yatağı",
+            "bucketId": "y",
+            "bucket": "y"
+          }
+        ],
+        "explanation": "Pil ve kablo zorunludur; duy ve pil yatağı kolaylık sağlar."
+      }
+    },
+    {
+      "title": "Devre Arıza Dedektifi 1",
+      "funIntro": "Ampul yanmıyor! Sorun nerede?",
+      "hint": "Kablolara ve anahtara bak.",
+      "solutionSteps": "<ol><li>Bağlantı kablosunun bir ucu pil yatağından çıkmışsa devre açık kalır ve ampul yanmaz.</li></ol>",
+      "explanation": "Tüm bağlantı noktaları sıkı olmalıdır.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Ali'nin kurduğu devrede pil yeni, ampul sağlam ve anahtar kapalıdır ama ampul yanmıyor. Aşağıdakilerden hangisi bu soruna yol açmış olabilir?",
+        "options": [
+          "Anahtarın kapalı olması",
+          "Bağlantı kablosunun bir ucunun kopuk veya gevşek olması",
+          "Duyun plastik olması",
+          "Pilin dolu olması"
+        ],
+        "answerIndex": 1,
+        "explanation": "Kopuk veya gevşek kablo elektrik akışını keser."
+      }
+    },
+    {
+      "title": "Devre Arıza Dedektifi 2",
+      "funIntro": "İki pil kullandık ama ampul yanmadı!",
+      "hint": "Piller nasıl bağlanmalı?",
+      "solutionSteps": "<ol><li>Piller ardışık bağlanırken birinin (+) ucu diğerinin (−) ucuna temas etmelidir.</li><li>(+) ile (+) karşılaşırsa akım oluşmaz.</li></ol>",
+      "explanation": "Kutup yönü doğru bağlanmalıdır.",
+      "activity": {
+        "type": "tf",
+        "prompt": "İki pilli bir el fenerinde pillerin (+) uçları birbirine değecek şekilde ters takılırsa el feneri çalışmaz.",
+        "answer": true,
+        "explanation": "Doğru! Piller (+) ucu (−) ucuna gelecek şekilde seri bağlanmalıdır."
+      }
+    },
+    {
+      "title": "Devre Arıza Dedektifi 3",
+      "funIntro": "Ampul duya gevşek takılırsa ne olur?",
+      "hint": "Temas kesilirse elektrik geçmez!",
+      "solutionSteps": "<ol><li>Ampulün dip kısmı duyun metal temas noktasına değmelidir.</li></ol>",
+      "explanation": "Gevşek ampul devreyi tamamlayamaz.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Devrede ampulü duya yarım çevirip gevşek bırakırsak ne gözlemleriz?",
+        "options": [
+          "Anahtar kendiliğinden kapanır.",
+          "Ampul daha parlak yanar.",
+          "Temas sağlanmadığı için ampul yanmaz.",
+          "Pil soğur."
+        ],
+        "answerIndex": 2,
+        "explanation": "Elektrik akışı için metal noktaların tam teması şarttır."
+      }
+    },
+    {
+      "title": "Evimizdeki Büyük Devre",
+      "funIntro": "Odamızdaki eşyalar basit devrede neye benzer?",
+      "hint": "Düğme = Anahtar, Tavan lambası = Ampul!",
+      "solutionSteps": "<ol><li>Duvar içi kablolar = bağlantı kablosu, şehir elektriği = pil.</li></ol>",
+      "explanation": "Ev elektrik sistemi basit devrenin gelişmiş hâlidir.",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Evdeki elektrik parçalarını basit devre elemanlarıyla eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "Duvar elektrik düğmesi",
+            "right": "Anahtar"
+          },
+          {
+            "id": "2",
+            "left": "Tavan lambası",
+            "right": "Ampul"
+          },
+          {
+            "id": "3",
+            "left": "Duvar içi elektrik telleri",
+            "right": "Bağlantı kablosu"
+          },
+          {
+            "id": "4",
+            "left": "Şehir elektrik hattı",
+            "right": "Pil (enerji kaynağı)"
+          }
+        ],
+        "explanation": "Aynı bilimsel ilke hem deney masasında hem evimizde çalışır."
+      }
+    },
+    {
+      "title": "Şehir Elektriği Tehlikesi!",
+      "funIntro": "Neden deneylerde priz kullanmayız?",
+      "hint": "Yüksek gerilim hayatı tehdit eder!",
+      "solutionSteps": "<ol><li>Ev prizlerindeki elektrik çok güçlüdür; deneylerde sadece düşük voltajlı pil kullanılır.</li></ol>",
+      "explanation": "Elektrikle asla şaka olmaz!",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Okulda elektrik devresi kurarken pil yerine duvar prizine kablo sokmak neden kesinlikle yasaktır?",
+        "options": [
+          "Prizden elektrik gelmez.",
+          "Ampul çok yavaş yanar.",
+          "Kabloların rengi değişir.",
+          "Şehir elektriği çok yüksek gerilimlidir ve ölümcül elektrik çarpmasına yol açabilir."
+        ],
+        "answerIndex": 3,
+        "explanation": "Şehir elektriği çok tehlikelidir; deneylerde yalnızca pil kullanılır."
+      }
+    },
+    {
+      "title": "Pilin Kutbu ve Plastik Kaplama",
+      "funIntro": "Kabloların dışı neden plastikle kaplıdır?",
+      "hint": "Plastik elektriği iletmez (yalıtkan)!",
+      "solutionSteps": "<ol><li>İçteki bakır tel elektriği iletir, dıştaki plastik kaplama elimizi elektrikten korur.</li></ol>",
+      "explanation": "Yıpranmış kablolar hemen değiştirilmelidir.",
+      "activity": {
+        "type": "tf",
+        "prompt": "Elektrik kablolarının dışının plastikle kaplanması bizi elektrik çarpmasından korumak içindir.",
+        "answer": true,
+        "explanation": "Doğru! Plastik yalıtkandır ve güvenli tutuş sağlar."
+      }
+    },
+    {
+      "title": "Atık Pil Sorumluluğu",
+      "funIntro": "Oyuncağının pili bittiğinde nereye atarsın?",
+      "hint": "Atık pil kutusuna!",
+      "solutionSteps": "<ol><li>Piller ağır metal içerir; doğaya atılırsa toprağı ve suyu zehirler.</li></ol>",
+      "explanation": "Okullarda ve marketlerde atık pil kutuları vardır.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Bitmiş kalem pillerle ilgili en çevre dostu davranış hangisidir?",
+        "options": [
+          "Atık pil toplama kutusuna atmak",
+          "Bahçeye gömmek",
+          "Ateşe atmak",
+          "Lavaboya bırakmak"
+        ],
+        "answerIndex": 0,
+        "explanation": "Atık piller özel tesislerde güvenle işlenmelidir."
+      }
+    },
+    {
+      "title": "Nikola Tesla Kimdir?",
+      "funIntro": "Elektriğin dünyaya yayılmasını sağlayan dâhi!",
+      "hint": "Alternatif akım (AC) sistemini geliştirdi.",
+      "solutionSteps": "<ol><li>Nikola Tesla'nın buluşları sayesinde santrallerde üretilen elektrik kilometrelerce uzaktaki evlere ulaşır.</li></ol>",
+      "explanation": "Modern elektrik ağının temelinde Tesla'nın çalışmaları vardır.",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "Alternatif akım elektrik iletim sistemini geliştirerek elektriğin uzak şehirlere ulaşmasını sağlayan mucit Nikola ___'dır.",
+        "wordBank": [
+          "Tesla",
+          "Galileo",
+          "Biruni",
+          "Macellan"
+        ],
+        "answer": "Tesla",
+        "explanation": "Nikola Tesla elektrik mühendisliğinin en büyük öncülerindendir."
+      }
+    },
+    {
+      "title": "Yenilenebilir Enerji Nedir?",
+      "funIntro": "Kullandıkça bitmeyen, doğayı kirletmeyen enerji!",
+      "hint": "Güneş, rüzgâr, su, jeotermal!",
+      "solutionSteps": "<ol><li>Yenilenebilir kaynaklar doğada sürekli yenilenir.</li></ol>",
+      "explanation": "Geleceğin enerjisi temiz ve yenilenebilir kaynaklardır.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Aşağıdakilerden hangisi yenilenebilir enerji kaynaklarının ortak özelliğidir?",
+        "options": [
+          "Havaya yoğun kömür dumanı salması",
+          "Doğada sürekli yenilenmesi ve çevreye zararının çok az olması",
+          "Yalnızca yer altından kazılarak çıkarılması",
+          "Milyonlarca yılda oluşup hızla tükenmesi"
+        ],
+        "answerIndex": 1,
+        "explanation": "Yenilenebilir kaynaklar tükenmez ve temizdir."
+      }
+    },
+    {
+      "title": "Güneş Enerjisi Panelleri",
+      "funIntro": "Çatılardaki mavi-siyah paneller ne yapar?",
+      "hint": "Güneş ışığını elektriğe veya sıcak suya çevirir!",
+      "solutionSteps": "<ol><li>Güneş panelleri sessiz ve duman çıkarmadan elektrik üretir.</li></ol>",
+      "explanation": "Türkiye güneşlenme süresi bakımından çok avantajlıdır.",
+      "activity": {
+        "type": "tf",
+        "prompt": "Güneş panelleri güneş ışığını doğrudan elektrik enerjisine dönüştürebilir.",
+        "answer": true,
+        "explanation": "Doğru! Fotovoltaik paneller ışığı elektriğe çevirir."
+      }
+    },
+    {
+      "title": "Rüzgâr Türbinleri",
+      "funIntro": "Tepelerdeki dev beyaz pervaneler ne işe yarar?",
+      "hint": "Rüzgârın hareketini elektriğe çevirir!",
+      "solutionSteps": "<ol><li>Rüzgâr kanatları döndürür, jeneratör elektrik üretir.</li></ol>",
+      "explanation": "Rüzgâr enerjisi tamamen yenilenebilirdir.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Yüksek ve sürekli rüzgâr alan tepelere kurulan dev pervaneli yapılar hangi enerjiyi üretir?",
+        "options": [
+          "Doğal gaz",
+          "Petrol",
+          "Rüzgâr enerjisinden elektrik",
+          "Taş kömürü"
+        ],
+        "answerIndex": 2,
+        "explanation": "Rüzgâr türbinleri rüzgâr enerjisini elektrik enerjisine dönüştürür."
+      }
+    },
+    {
+      "title": "Hidroelektrik (Su) Enerjisi",
+      "funIntro": "Barajlar sadece su mu biriktirir?",
+      "hint": "Yüksekten akan su türbinleri döndürür!",
+      "solutionSteps": "<ol><li>Hidroelektrik santraller (HES) akan suyun gücüyle elektrik üretir.</li></ol>",
+      "explanation": "Su enerjisi yenilenebilir bir kaynaktır.",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "Barajlarda biriken suyun yüksekten akarak elektrik üretmesine ___ enerji denir.",
+        "wordBank": [
+          "hidroelektrik",
+          "petrol",
+          "kömür",
+          "nikotin"
+        ],
+        "answer": "hidroelektrik",
+        "explanation": "Hidro = su demektir; akan sudan elde edilen elektriktir."
+      }
+    },
+    {
+      "title": "Jeotermal Enerji",
+      "funIntro": "Yer altından çıkan kaynar sular!",
+      "hint": "Buhar gücüyle hem ısınma hem elektrik!",
+      "solutionSteps": "<ol><li>Yer kabuğunun derinliklerindeki sıcak su ve buhardan jeotermal enerji elde edilir.</li></ol>",
+      "explanation": "Türkiye jeotermal kaynaklar bakımından zengindir.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Yer altındaki sıcak su ve buhar kaynaklarından elde edilen yenilenebilir enerji türü hangisidir?",
+        "options": [
+          "Rüzgâr enerjisi",
+          "Güneş enerjisi",
+          "Kömür enerjisi",
+          "Jeotermal enerji"
+        ],
+        "answerIndex": 3,
+        "explanation": "Jeo = yer, termal = ısı; yer altı ısısından elde edilen enerjidir."
+      }
+    },
+    {
+      "title": "Yenilenemeyen (Fosil) Kaynaklar",
+      "funIntro": "Kömür, petrol ve doğal gaz neden sınırlıdır?",
+      "hint": "Oluşumları milyonlarca yıl sürer!",
+      "solutionSteps": "<ol><li>Tüketildikçe yer altındaki rezervleri azalır ve yerine hemen yenisi konamaz.</li></ol>",
+      "explanation": "Fosil yakıtlar tükenebilir kaynaklardır.",
+      "activity": {
+        "type": "sortBuckets",
+        "prompt": "Kaynakları Yenilenebilir ve Yenilenemeyen olarak grupla.",
+        "buckets": [
+          {
+            "id": "y",
+            "label": "Yenilenebilir"
+          },
+          {
+            "id": "f",
+            "label": "Yenilenemeyen (Fosil)"
+          }
+        ],
+        "items": [
+          {
+            "id": "1",
+            "label": "Güneş",
+            "bucketId": "y",
+            "bucket": "y"
+          },
+          {
+            "id": "2",
+            "label": "Doğal gaz",
+            "bucketId": "f",
+            "bucket": "f"
+          },
+          {
+            "id": "3",
+            "label": "Jeotermal",
+            "bucketId": "y",
+            "bucket": "y"
+          },
+          {
+            "id": "4",
+            "label": "Linyit kömürü",
+            "bucketId": "f",
+            "bucket": "f"
+          }
+        ],
+        "explanation": "Güneş ve jeotermal yenilenebilir; doğal gaz ve linyit fosil yakıttır."
+      }
+    },
+    {
+      "title": "Hava Kirliliği ve Fosil Yakıtlar",
+      "funIntro": "Kömür ve petrol yakıldığında ne olur?",
+      "hint": "Baca ve egzoz gazları havayı kirletir!",
+      "solutionSteps": "<ol><li>Fosil yakıtlar sera gazı salarak hava kirliliğine ve küresel ısınmaya neden olur.</li></ol>",
+      "explanation": "Temiz enerjiye geçiş gezegenimizi korur.",
+      "activity": {
+        "type": "tf",
+        "prompt": "Kömür ve petrol gibi fosil yakıtların aşırı kullanımı hava kirliliğini ve iklim değişikliğini artırır.",
+        "answer": true,
+        "explanation": "Doğru! Yanma sonucu atmosfere zararlı gazlar karışır."
+      }
+    },
+    {
+      "title": "Doğru Santral Seçimi",
+      "funIntro": "Bol güneşli bir ovaya ne kuralım?",
+      "hint": "Bölgenin doğal şartlarına göre karar ver!",
+      "solutionSteps": "<ol><li>Güneşli ova → Güneş santrali; Rüzgârlı kıyı → Rüzgâr türbini; Büyük akarsu → Hidroelektrik.</li></ol>",
+      "explanation": "Her bölgenin kendi temiz enerji potansiyeli vardır.",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Coğrafi özellikleri en uygun yenilenebilir enerji kaynağıyla eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "Yıl boyu güneşli geniş ova",
+            "right": "Güneş enerjisi santrali"
+          },
+          {
+            "id": "2",
+            "left": "Sürekli sert rüzgâr alan tepe",
+            "right": "Rüzgâr türbinleri"
+          },
+          {
+            "id": "3",
+            "left": "Güçlü akan büyük nehir",
+            "right": "Hidroelektrik santral"
+          },
+          {
+            "id": "4",
+            "left": "Yer altı sıcak su kaynağı olan vadi",
+            "right": "Jeotermal santral"
+          }
+        ],
+        "explanation": "Doğal koşullara uygun santral seçimi verimliliği en üst düzeye çıkarır."
+      }
+    },
+    {
+      "title": "Tasarruf Hesabı: LED vs Eski Ampul",
+      "funIntro": "Tasarruflu LED lamba ne kadar kazandırır?",
+      "hint": "Basit bir enerji hesabı yapalım!",
+      "solutionSteps": "<ol><li>Eski ampul 60 W, LED ampul 10 W harcıyorsa her saat 60 − 10 = 50 W tasarruf edilir.</li></ol>",
+      "explanation": "LED ampuller aynı ışığı çok daha az elektrikle verir.",
+      "activity": {
+        "type": "numeric",
+        "prompt": "Eski bir ampul saatte 60 birim, LED ampul ise 10 birim elektrik harcıyor. LED ampul kullanarak 1 saatte kaç birim elektrik tasarruf edilir?",
+        "answer": 50,
+        "unit": "birim",
+        "explanation": "60 − 10 = 50 birim tasarruf sağlanır."
+      }
+    },
+    {
+      "title": "Bekleme Modu (Stand-by) Tuzağı",
+      "funIntro": "Televizyonu kumandadan kapatınca elektrik kesilir mi?",
+      "hint": "Kırmızı küçük ışık hâlâ elektrik harcar!",
+      "solutionSteps": "<ol><li>Kullanılmayan cihazları düğmesinden kapatmak veya fişten çekmek gereksiz tüketimi önler.</li></ol>",
+      "explanation": "Küçük tasarruflar yıl sonunda büyük fark yaratır.",
+      "activity": {
+        "type": "tf",
+        "prompt": "Şarj işlemi biten telefon adaptörünü prizden çekmek elektrik tasarrufuna katkı sağlar.",
+        "answer": true,
+        "explanation": "Doğru! Prizde kalan adaptörler az da olsa enerji tüketmeye devam eder."
+      }
+    },
+    {
+      "title": "Paralel/Çoklu Ampul Mantığı",
+      "funIntro": "Bir devrede ampul sayısı artarken pil sayısı sabit kalırsa?",
+      "hint": "Enerji ampuller arasında paylaşılır!",
+      "solutionSteps": "<ol><li>Aynı pil ile daha fazla ampul yakılmaya çalışılırsa ampullerin parlaklığı azalabilir.</li></ol>",
+      "explanation": "Devredeki pil sayısı enerji miktarını etkiler.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "1 pil ve 1 ampulle kurulan devrede ampul parlak yanıyor. Pili değiştirmeden devreye bir ampul daha eklenirse ne gözlemlenir?",
+        "options": [
+          "Ampullerin parlaklığı azalır.",
+          "Pilin sayısı kendiliğinden ikiye çıkar.",
+          "Kablolar yok olur.",
+          "Ampuller suya dönüşür."
+        ],
+        "answerIndex": 0,
+        "explanation": "Tek pilin enerjisi iki ampul arasında paylaşıldığı için parlaklık düşer."
+      }
+    },
+    {
+      "title": "Pil Sayısı Artarsa Ne Olur?",
+      "funIntro": "1 ampule uygun şekilde 2 pil bağladık!",
+      "hint": "Daha fazla enerji = daha parlak ışık!",
+      "solutionSteps": "<ol><li>Pil sayısı doğru bağlanarak artırıldığında ampul daha parlak yanar (ampulün dayanabileceği sınır içinde).</li></ol>",
+      "explanation": "Pil sayısı devrenin parlaklığını doğrudan etkiler.",
+      "activity": {
+        "type": "tf",
+        "prompt": "Tek ampul bulunan bir devreye doğru yönde ikinci bir özdeş pil eklenirse ampulün parlaklığı artar.",
+        "answer": true,
+        "explanation": "Doğru! Daha fazla elektrik enerjisi ampulü daha parlak yakar."
+      }
+    },
+    {
+      "title": "İletken mi, Yalıtkan mı?",
+      "funIntro": "Devrede kopan kablonun yerine tahta çubuk koyarsak?",
+      "hint": "Tahta elektriği iletmez!",
+      "solutionSteps": "<ol><li>Bakır ve demir gibi metaller elektriği iletir; plastik, tahta ve cam iletmez.</li></ol>",
+      "explanation": "Bağlantı kablolarının içi bakır telden yapılır.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Basit elektrik devresinde kablonun iki ucu arasına hangisi konulursa ampul YANAR?",
+        "options": [
+          "Plastik silgi",
+          "Bakır madeni tel",
+          "Kâğıt şerit",
+          "Tahta kürdan"
+        ],
+        "answerIndex": 1,
+        "explanation": "Bakır elektriği iyi iletir; tahta, plastik ve kâğıt yalıtkandır."
+      }
+    },
+    {
+      "title": "Okulda Elektrik Tasarrufu",
+      "funIntro": "Sınıftan teneffüse çıkarken ne yapmalıyız?",
+      "hint": "Gündüz güneş varken lambalar kapalı kalsın!",
+      "solutionSteps": "<ol><li>Sınıftan çıkarken ışıkları ve akıllı tahtayı kapatmak büyük tasarruf sağlar.</li></ol>",
+      "explanation": "Enerji nöbetçiliği harika bir okul alışkanlığıdır.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Okulda elektrik tasarrufu sağlamak için aşağıdakilerden hangisi en doğru davranıştır?",
+        "options": [
+          "Kırık düğmeleri bildirmemek",
+          "Teneffüste tüm ışıkları ve projektörü açık bırakmak",
+          "Gündüz doğal güneş ışığından yararlanmak ve boş sınıfların ışığını kapatmak",
+          "Perdeleri kapatıp gündüz lambaları yakmak"
+        ],
+        "answerIndex": 2,
+        "explanation": "Doğal ışık varken yapay ışık kullanmamak en kolay tasarruftur."
+      }
+    },
+    {
+      "title": "Yenilenebilir Enerji ve Ekonomi",
+      "funIntro": "Temiz enerji sadece doğayı mı korur?",
+      "hint": "Dışa bağımlılığı da azaltır!",
+      "solutionSteps": "<ol><li>Kendi güneş ve rüzgârımızdan elektrik üretmek yakıt ithalatını azaltır ve ekonomiyi güçlendirir.</li></ol>",
+      "explanation": "Temiz enerji hem çevreci hem ekonomiktir.",
+      "activity": {
+        "type": "tf",
+        "prompt": "Ülkemizin güneş ve rüzgâr potansiyelini kullanmak hem çevreyi korur hem enerji maliyetlerini azaltır.",
+        "answer": true,
+        "explanation": "Doğru! Yerli ve yenilenebilir kaynaklar büyük avantaj sağlar."
+      }
+    },
+    {
+      "title": "Buzdolabı Kapağı Kuralı",
+      "funIntro": "Buzdolabı kapağını uzun süre açık bırakmak neden yanlış?",
+      "hint": "İçeri sıcak hava girer, motor daha çok elektrik harcar!",
+      "solutionSteps": "<ol><li>Ne alacağımızı düşünüp kapağı kısa süre açmak elektrik tasarrufu sağlar.</li></ol>",
+      "explanation": "Küçük mutfak alışkanlıkları faturayı düşürür.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Mutfakta elektrik tasarrufu yapmak için buzdolabı nasıl kullanılmalıdır?",
+        "options": [
+          "Kapağı sürekli aralık bırakılmalıdır.",
+          "Fırının hemen bitişiğine yapıştırılmalıdır.",
+          "Sıcak tencere doğrudan içine konulmalıdır.",
+          "Kapağı gereksiz yere uzun süre açık tutulmamalı ve sıcak yemekler soğutulup konulmalıdır."
+        ],
+        "answerIndex": 3,
+        "explanation": "Soğuk havanın kaçmasını önlemek motorun fazla çalışmasını engeller."
+      }
+    },
+    {
+      "title": "Şarjlı Pillerin Avantajı",
+      "funIntro": "Tek kullanımlık pil mi, şarj edilebilir pil mi?",
+      "hint": "Yüzlerce kez yeniden doldurulabilir!",
+      "solutionSteps": "<ol><li>Şarj edilebilir piller daha az atık pil oluşmasını sağlar ve doğayı korur.</li></ol>",
+      "explanation": "Yeniden kullanım atık miktarını azaltır.",
+      "activity": {
+        "type": "tf",
+        "prompt": "Sık kullanılan oyuncak ve cihazlarda şarj edilebilir pil tercih etmek atık pil miktarını azaltır.",
+        "answer": true,
+        "explanation": "Doğru! Tek bir şarjlı pil onlarca tek kullanımlık pilin yerini tutar."
+      }
+    },
+    {
+      "title": "Yanlış İfadeyi Bul! (Ünite 6)",
+      "funIntro": "4 ifadeden biri hatalı!",
+      "hint": "Devre ve enerji kurallarını kontrol et.",
+      "solutionSteps": "<ol><li>Doğal gaz yenilenebilir değil, yenilenemeyen (fosil) bir enerji kaynağıdır.</li></ol>",
+      "explanation": "Kömür, petrol ve doğal gaz fosil yakıtlardır.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Elektrik ve enerji kaynaklarıyla ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+        "options": [
+          "Doğal gaz yenilenebilir bir enerji kaynağıdır.",
+          "Basit devrede ampulün yanması için anahtar kapalı olmalıdır.",
+          "Pil devreye elektrik enerjisi sağlar.",
+          "Rüzgâr ve güneş temiz enerji kaynaklarıdır."
+        ],
+        "answerIndex": 0,
+        "explanation": "Doğal gaz yer altından çıkarılan tükenebilir bir fosil yakıttır."
+      }
+    },
+    {
+      "title": "6. Ünite Büyük Tekrar!",
+      "funIntro": "Elektrik ve temiz enerji uzmanısın!",
+      "hint": "Son kez tüm kavramları eşleştir.",
+      "solutionSteps": "<ol><li>Pil, anahtar, jeotermal ve fosil yakıtları pekiştir.</li></ol>",
+      "explanation": "6. Üniteyi başarıyla tamamladın!",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Kavramları doğru açıklamalarıyla eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "Kapalı anahtar",
+            "right": "Devreyi tamamlar, ampul yanar"
+          },
+          {
+            "id": "2",
+            "left": "Atık pil",
+            "right": "Özel toplama kutusuna atılmalıdır"
+          },
+          {
+            "id": "3",
+            "left": "Hidroelektrik",
+            "right": "Akan suyun gücünden üretilen temiz enerji"
+          },
+          {
+            "id": "4",
+            "left": "Fosil yakıt",
+            "right": "Kömür, petrol ve doğal gaz"
+          }
+        ],
+        "explanation": "Elektrik devresi ve enerji kaynakları artık çok net!"
+      }
+    },
+    {
+      "id": "auto_stem_G4-FEN-U6_lab_mission",
+      "badge": "🧪 Uygulamalı Sanal Laboratuvar Görevi",
+      "title": "Sanal Elektrik Görevi: Devre Arızasını Onar ve Ampulü Yak!",
+      "funIntro": "Laboratuvar önlüğünü giy! Bu kez deney düzeneğinde hedefi kendin tuttur ve kavram şifresini tanımdan çöz!",
+      "liveSim": {
+        "scene": "electric_circuit",
+        "title": "Sanal Elektrik Görevi: Devre Arızasını Onar ve Ampulü Yak!",
+        "mission": {
+          "target": "fix_fault",
+          "prompt": "Kopuk kabloyu onar ve anahtarı KAPALI konuma getirerek ampulü yak!"
+        }
+      },
+      "externalLabs": [
+        {
+          "provider": "PhET Interactive Simulations",
+          "title": "Devre Kurulum Kiti: DC (Türkçe)",
+          "url": "https://phet.colorado.edu/tr/simulations/circuit-construction-kit-dc",
+          "embedUrl": "https://phet.colorado.edu/sims/html/circuit-construction-kit-dc/latest/circuit-construction-kit-dc_all.html?locale=tr",
+          "embeddable": true,
+          "prompt": "Pil, kablo, anahtar ve ampul kullanarak kendi elektrik devreni tasarla!"
+        },
+        {
+          "provider": "JavaLab",
+          "title": "JavaLab Elektrik Devresi Simülasyonları",
+          "url": "https://javalab.org/en/category/electricity_en/",
+          "embeddable": false,
+          "prompt": "Elektrik akımı ve devre elemanlarını interaktif olarak keşfet!"
+        }
+      ],
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "definition",
+        "title": "Tanımdan Şifre Çöz (Kavram Yapbozu)",
+        "prompt": "Bu bölümde kelime ipucu yok! Bilimsel tanımları oku, harfleri dizerek ünitenin gizli şifresini çöz:",
+        "items": [
+          {
+            "word": "DEVRE",
+            "icon": "⚡",
+            "clue": "Pil, kablo, anahtar ve ampulden oluşan kapalı elektrik yolu.",
+            "keyIndex": 0
+          },
+          {
+            "word": "ANAHTAR",
+            "icon": "🔌",
+            "clue": "Elektrik devresinde akımı açıp kapatarak ampulü kontrol eden eleman.",
+            "keyIndex": 0
+          },
+          {
+            "word": "AMPUL",
+            "icon": "💡",
+            "clue": "Elektrik enerjisini ışık enerjisine dönüştüren devre elemanı.",
+            "keyIndex": 0
+          },
+          {
+            "word": "KABLO",
+            "icon": "🧵",
+            "clue": "Pildeki elektrik enerjisini diğer devre elemanlarına taşıyan iletken tel.",
+            "keyIndex": 0
+          }
+        ],
+        "hint": "Her tanımın kaç harfli olduğuna bak ve emin olamadığında '💡 1 Harf' butonundan destek al!",
+        "solutionSteps": "<ol><li><strong>DEVRE</strong>: Pil, kablo, anahtar ve ampulden oluşan kapalı elektrik yolu.</li><li><strong>ANAHTAR</strong>: Elektrik devresinde akımı açıp kapatarak ampulü kontrol eden eleman.</li><li><strong>AMPUL</strong>: Elektrik enerjisini ışık enerjisine dönüştüren devre elemanı.</li><li><strong>KABLO</strong>: Pildeki elektrik enerjisini diğer devre elemanlarına taşıyan iletken tel.</li></ol>",
+        "explanation": "Muhteşem! Tanımlardan tüm bilimsel kavramları bularak gizli şifreyi kırdın!"
+      }
+    },
+    {
+      "id": "auto_stem_G4-FEN-U6_cw_def",
+      "badge": "🧠 2. Aşama: Kavram Avcısı Bulmacası",
+      "title": "Tanımdan Kavramı Bul: Çapraz Bulmaca",
+      "funIntro": "1. Bölümde keşfettiğin terimleri şimdi kelimeler gizliyken sadece bilimsel tanımlarından bulabilir misin?",
+      "activity": {
+        "type": "crossword",
+        "mode": "definition",
+        "title": "Kavram Avcısı Çapraz Bulmacası (Tanım Modu)",
+        "prompt": "Soldaki/aşağıdaki bilimsel tanımları oku ve doğru kavramı çapraz bulmacaya yaz (Kelime kutusu kapalıdır!):",
+        "entries": [
+          {
+            "num": 1,
+            "word": "DEVRE",
+            "icon": "⚡",
+            "clue": "Pil, kablo, anahtar ve ampulden oluşan kapalı elektrik yolu."
+          },
+          {
+            "num": 2,
+            "word": "ANAHTAR",
+            "icon": "🔌",
+            "clue": "Elektrik devresinde akımı açıp kapatarak ampulü kontrol eden eleman."
+          },
+          {
+            "num": 3,
+            "word": "AMPUL",
+            "icon": "💡",
+            "clue": "Elektrik enerjisini ışık enerjisine dönüştüren devre elemanı."
+          },
+          {
+            "num": 4,
+            "word": "KABLO",
+            "icon": "🧵",
+            "clue": "Pildeki elektrik enerjisini diğer devre elemanlarına taşıyan iletken tel."
+          }
+        ],
+        "hint": "Kesişen harfler sana en büyük ipucunu verir! Zorlandığın kelimede '💡 1 Harf İpucu Aç' butonunu kullanabilirsin.",
+        "solutionSteps": "<ul><li><strong>1. DEVRE</strong> — Pil, kablo, anahtar ve ampulden oluşan kapalı elektrik yolu.</li><li><strong>2. ANAHTAR</strong> — Elektrik devresinde akımı açıp kapatarak ampulü kontrol eden eleman.</li><li><strong>3. AMPUL</strong> — Elektrik enerjisini ışık enerjisine dönüştüren devre elemanı.</li><li><strong>4. KABLO</strong> — Pildeki elektrik enerjisini diğer devre elemanlarına taşıyan iletken tel.</li></ul>",
+        "explanation": "Bravo! Artık bu ünitenin tüm bilimsel terimlerini tanımlarından anında tanıyorsun!"
+      }
+    }
+  ]
+}

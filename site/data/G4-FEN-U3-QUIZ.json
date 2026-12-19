@@ -1,0 +1,207 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Fen Bilimleri",
+    "subjectId": "FEN",
+    "unit": 3,
+    "lang": "tr",
+    "coverImage": "assets/img/g4_fen_u3_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-FEN-U3-QUIZ",
+    "title": "3. Ünite: Dünyamızı Keşfedelim — Değerlendirme Sınavı",
+    "subtitle": "Dünya'nın Katmanları • Kayaçlar, Madenler ve Fosiller • Dünya'nın Dönme ve Dolanma Hareketleri",
+    "maxAttempts": 4
+  },
+  "sections": [
+    {
+      "title": "Bölüm 1: Yer Kabuğu, Kayaçlar, Madenler ve Fosiller",
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "points": 7,
+          "svgHtml": "<svg viewBox=\"0 0 640 220\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:12px;background:#eef2ff;\">\n  <text x=\"320\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#1e3a8a\">Dünya'nın Katmanları ve Yer Kabuğu</text>\n  <circle cx=\"170\" cy=\"126\" r=\"84\" fill=\"#38bdf8\" opacity=\"0.35\"/>\n  <circle cx=\"170\" cy=\"126\" r=\"74\" fill=\"#854d0e\"/>\n  <circle cx=\"170\" cy=\"126\" r=\"64\" fill=\"#ea580c\"/>\n  <circle cx=\"170\" cy=\"126\" r=\"42\" fill=\"#f59e0b\"/>\n  <circle cx=\"170\" cy=\"126\" r=\"22\" fill=\"#fef08a\"/>\n  <g font-family=\"sans-serif\" font-size=\"12\" fill=\"#1e293b\">\n    <line x1=\"250\" y1=\"62\" x2=\"310\" y2=\"54\" stroke=\"#0284c7\" stroke-width=\"2\"/>\n    <text x=\"318\" y=\"58\" font-weight=\"bold\" fill=\"#0369a1\">Hava Küre (Atmosfer)</text>\n    <line x1=\"242\" y1=\"90\" x2=\"310\" y2=\"86\" stroke=\"#854d0e\" stroke-width=\"2\"/>\n    <text x=\"318\" y=\"90\" font-weight=\"bold\" fill=\"#713f12\">Taş Küre (Yer Kabuğu — Kayaçlar, Madenler)</text>\n    <line x1=\"226\" y1=\"120\" x2=\"310\" y2=\"120\" stroke=\"#ea580c\" stroke-width=\"2\"/>\n    <text x=\"318\" y=\"124\" font-weight=\"bold\" fill=\"#c2410c\">Manto (Sıcak Magma Katmanı)</text>\n    <line x1=\"208\" y1=\"146\" x2=\"310\" y2=\"152\" stroke=\"#d97706\" stroke-width=\"2\"/>\n    <text x=\"318\" y=\"156\" font-weight=\"bold\" fill=\"#b45309\">Dış Çekirdek (Sıvı ve Çok Sıcak)</text>\n    <line x1=\"186\" y1=\"132\" x2=\"310\" y2=\"184\" stroke=\"#ca8a04\" stroke-width=\"2\"/>\n    <text x=\"318\" y=\"188\" font-weight=\"bold\" fill=\"#854d0e\">İç Çekirdek (En Sıcak, Katı Merkez)</text>\n  </g>\n</svg>",
+          "prompt": "Üzerinde yaşadığımız, kayaç ve madenlerin bulunduğu katman hangisidir?",
+          "options": [
+            "Yer kabuğu (Taş küre)",
+            "İç çekirdek",
+            "Manto",
+            "Dış çekirdek"
+          ],
+          "answerIndex": 0,
+          "explanation": "Yer kabuğu Dünya'nın en dış katı katmanıdır."
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Kayaçların farklı renk ve sertlikte olmasını sağlayan temel unsur nedir?",
+          "options": [
+            "Havanın nemi",
+            "İçerdikleri mineraller",
+            "Bulutların şekli",
+            "Sadece güneş ışığı"
+          ],
+          "answerIndex": 1,
+          "explanation": "Kayaçlara rengini, parlaklığını ve sertliğini yapısındaki mineraller verir."
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Dünya rezervlerinin yaklaşık dörtte üçü Türkiye'de bulunan ve camdan roket yakıtına kadar kullanılan maden hangisidir?",
+          "options": [
+            "Cıva",
+            "Altın",
+            "Bor",
+            "Elmas"
+          ],
+          "answerIndex": 2,
+          "explanation": "Türkiye dünya bor rezervlerinin yaklaşık %73'üne (dörtte üçüne) sahiptir."
+        },
+        {
+          "id": "q4",
+          "type": "tf",
+          "points": 7,
+          "prompt": "Bir canlının fosilleşmesi birkaç haftalık kısa bir süreçte tamamlanır.",
+          "answer": false,
+          "explanation": "Yanlış! Fosilleşme milyonlarca yıl süren çok uzun bir doğal süreçtir."
+        },
+        {
+          "id": "q5",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Kayaçların küçükten büyüğe doğru sıralaması hangisidir?",
+          "options": [
+            "Kayaç → Kaya → Taş → Çakıl → Kum",
+            "Çakıl → Kum → Kaya → Taş → Kayaç",
+            "Taş → Kum → Çakıl → Kayaç → Kaya",
+            "Kum → Çakıl → Taş → Kaya → Kayaç"
+          ],
+          "answerIndex": 3,
+          "explanation": "En küçük parça kum, en büyük kütle kayaçtır."
+        },
+        {
+          "id": "q6",
+          "type": "fillBlank",
+          "points": 7,
+          "prompt": "Fosilleri inceleyen bilim dalına ___ denir.",
+          "wordBank": [
+            "paleontoloji",
+            "astronomi",
+            "botanik",
+            "ekoloji"
+          ],
+          "answer": "paleontoloji",
+          "explanation": "Paleontoloji fosil bilimidir."
+        },
+        {
+          "id": "q7",
+          "type": "mcq",
+          "points": 8,
+          "prompt": "Aşağıdakilerden hangisi fosillerin bize sağladığı bilgilerden biri DEĞİLDİR?",
+          "options": [
+            "Gelecek hafta havanın kaç derece olacağı",
+            "Bölgenin milyonlarca yıl önceki iklimi",
+            "Soyu tükenmiş canlıların yapısı",
+            "Geçmişte o bölgenin deniz mi kara mı olduğu"
+          ],
+          "answerIndex": 0,
+          "explanation": "Fosiller geçmişi aydınlatır; gelecek haftanın hava durumunu göstermez."
+        }
+      ]
+    },
+    {
+      "title": "Bölüm 2: Dünya'nın Hareketleri ve Bilim İnsanları",
+      "questions": [
+        {
+          "id": "q8",
+          "type": "mcq",
+          "points": 7,
+          "svgHtml": "<svg viewBox=\"0 0 640 200\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:12px;background:#0f172a;\">\n  <text x=\"320\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#fde047\">Dünya'nın İki Hareketi</text>\n  <ellipse cx=\"320\" cy=\"116\" rx=\"220\" ry=\"58\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"2\" stroke-dasharray=\"6,6\"/>\n  <circle cx=\"320\" cy=\"116\" r=\"34\" fill=\"#facc15\"/>\n  <text x=\"320\" y=\"121\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#713f12\">GÜNEŞ</text>\n  <circle cx=\"110\" cy=\"116\" r=\"20\" fill=\"#2563eb\" stroke=\"#93c5fd\" stroke-width=\"2\"/>\n  <path d=\"M110 96 A20 20 0 0 0 110 136 Z\" fill=\"#1e293b\"/>\n  <text x=\"110\" y=\"154\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#e0f2fe\">Dönme: 24 Saat</text>\n  <text x=\"110\" y=\"168\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#93c5fd\">(Gece - Gündüz)</text>\n  <circle cx=\"530\" cy=\"116\" r=\"20\" fill=\"#2563eb\" stroke=\"#93c5fd\" stroke-width=\"2\"/>\n  <text x=\"530\" y=\"154\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#fef08a\">Dolanma: 365 Gün 6 Saat</text>\n  <text x=\"530\" y=\"168\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#fde047\">(1 Yıl ve Mevsimler)</text>\n  <text x=\"320\" y=\"190\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#cbd5e1\">Her iki hareket de Batıdan Doğuya (saat yönünün tersine) gerçekleşir.</text>\n</svg>",
+          "prompt": "Dünya'nın kendi ekseni etrafında dönme yönü ve süresi nedir?",
+          "options": [
+            "Batıdan doğuya, 365 gün",
+            "Batıdan doğuya, 24 saat",
+            "Kuzeyden güneye, 12 saat",
+            "Doğudan batıya, 24 saat"
+          ],
+          "answerIndex": 1,
+          "explanation": "Dünya kendi ekseni etrafında batıdan doğuya 24 saatte döner."
+        },
+        {
+          "id": "q9",
+          "type": "tf",
+          "points": 7,
+          "prompt": "Mevsimlerin oluşması Dünya'nın Güneş etrafındaki dolanma hareketiyle ilgilidir.",
+          "answer": true,
+          "explanation": "Doğru! 365 gün 6 saatlik dolanma hareketi ve eksen eğikliği mevsimleri oluşturur."
+        },
+        {
+          "id": "q10",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Aynı anda Dünya'nın Güneş'e dönük yüzünde gündüz yaşanırken diğer yüzünde ne yaşanır?",
+          "options": [
+            "Yılbaşı",
+            "Yaz mevsimi",
+            "Gece",
+            "Öğle vakti"
+          ],
+          "answerIndex": 2,
+          "explanation": "Güneş ışığını alamayan arka yüzde gece yaşanır."
+        },
+        {
+          "id": "q11",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Dünya'nın Güneş etrafındaki dolanma süresi ne kadardır?",
+          "options": [
+            "24 saat",
+            "30 gün",
+            "100 gün",
+            "365 gün 6 saat"
+          ],
+          "answerIndex": 3,
+          "explanation": "Bir tam dolanım 365 gün 6 saat yani 1 yıl sürer."
+        },
+        {
+          "id": "q12",
+          "type": "tf",
+          "points": 7,
+          "prompt": "Güneş'i sabah doğuda, akşam batıda görmemizin nedeni Güneş'in Dünya etrafında hızla dönmesidir.",
+          "answer": false,
+          "explanation": "Yanlış! Bunun nedeni Dünya'nın kendi ekseni etrafında batıdan doğuya dönmesidir."
+        },
+        {
+          "id": "q13",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Teleskopla gökyüzünü inceleyip Dünya'nın Güneş etrafında dolandığını savunan bilim insanı kimdir?",
+          "options": [
+            "Galileo Galilei",
+            "Thomas Edison",
+            "Graham Bell",
+            "Louis Pasteur"
+          ],
+          "answerIndex": 0,
+          "explanation": "Galileo teleskopla yaptığı gözlemlerle gök bilimine büyük katkı sunmuştur."
+        },
+        {
+          "id": "q14",
+          "type": "mcq",
+          "points": 8,
+          "prompt": "Elektrik kablolarının iç tellerinde iletkenliği yüksek olduğu için en yaygın kullanılan maden hangisidir?",
+          "options": [
+            "Linyit",
+            "Bakır",
+            "Tebeşir",
+            "Mermer"
+          ],
+          "answerIndex": 1,
+          "explanation": "Bakır elektriği çok iyi ilettiği için kablolarda yaygın olarak kullanılır."
+        }
+      ]
+    }
+  ]
+}

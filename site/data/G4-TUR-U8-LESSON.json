@@ -1,0 +1,328 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Türkçe",
+    "subjectId": "TUR",
+    "unit": 8,
+    "lang": "tr",
+    "coverImage": "assets/img/g4_tur_u8_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-TUR-U8-LESSON",
+    "title": "8. Tema: Bilim ve Teknoloji",
+    "subtitle": "Paragraf Yapısı • Başlık ve Görselden Tahmin • Akıllı İşaretler • Koyu Yazılan İfadeler • Kullanım Kılavuzu ve Broşür • Dijital Mahremiyet"
+  },
+  "cheatSheetHtml": "<h3>8. Tema Hızlı Özet — Bilim ve Teknoloji</h3><ul><li><strong>Paragraf:</strong> Tek bir ana düşünce etrafında birleşen, anlamca birbirine bağlı cümleler topluluğudur. Paragraf başı satır başından biraz içeriden başlar.</li><li><strong>Akıllı İşaretler:</strong> Televizyon ve dijital yayınların hangi yaş grubuna uygun olduğunu (<em>Genel İzleyici, 7+, 13+, Şiddet/Korku, Olumsuz Örnek</em>) gösterir.</li><li><strong>Koyu (Kalın) Yazılan İfadeler:</strong> Okurun dikkatini önemli kavramlara, başlıklara ve anahtar sözcüklere çeker.</li><li><strong>Kullanım Kılavuzu & Broşür:</strong> Kılavuz bir ürünün güvenli ve doğru kullanım adımlarını açıklar; broşür ise bir konu/yer/ürün hakkında özet bilgi verir.</li><li><strong>Dijital Mahremiyet:</strong> Ekran süresini dengeli kullanmak, kişisel verileri korumak ve bilgi kaynağını doğrulamak temel sorumluluğumuzdur.</li></ul>",
+  "slides": [
+    {
+      "stage": "A",
+      "title": "Hazırlık 1: Merak Bilimin Başlangıcıdır",
+      "curiosityHook": "Evdeki tüm icatları düşün: Ampul, pusula, bilgisayar... Sence hepsi hangi tek soruyla başladı?",
+      "image": "assets/img/g4_tur_u8_cover.webp",
+      "imageCaption": "Merak etmek, soru sormak ve araştırmak bilimsel keşiflerin ilk adımıdır.",
+      "bodyHtml": "<p>Son temamızda bilim ve teknoloji dünyasını keşfederken; paragrafın özelliklerini, akıllı işaretleri, koyu yazılan ifadelerin işlevini, kullanım kılavuzu ve broşür okumayı öğreneceğiz.</p>",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Bir bilim insanının en önemli özelliği aşağıdakilerden hangisidir?",
+        "options": [
+          "Hiç soru sormamak",
+          "Meraklı, gözlemci ve sabırlı olmak",
+          "İlk denemede vazgeçmek",
+          "Sadece tahminle yetinmek"
+        ],
+        "answerIndex": 1
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Hazırlık 2: Başlık ve Görselden Tahmin",
+      "curiosityHook": "Bir dergi sayfasında güneş panelli bir araba fotoğrafı ve 'Temiz Enerjiyle Yolculuk' başlığını görsen, yazının ne hakkında olduğunu tahmin edebilir misin?",
+      "bodyHtml": "<p>Metni okumaya başlamadan önce <strong>başlığa ve görsellere</strong> bakarak konuyu tahmin etmek zihnimizi okumaya hazırlar.</p>",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "'Gökyüzündeki Gözümüz: Teleskop' başlıklı bir metnin konusu ne olabilir?",
+        "options": [
+          "Yemek tarifleri",
+          "Denizaltı canlıları",
+          "Uzayı gözlemlemeye yarayan teleskoplar",
+          "Futbol kuralları"
+        ],
+        "answerIndex": 2
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Hazırlık 3: Paragraf Nedir?",
+      "curiosityHook": "Uzun bir yazıda satırlar neden belli aralıklarla biraz içeriden yeni bir bölüm olarak başlar?",
+      "bodyHtml": "<p>Her <strong>paragraf</strong> tek bir düşünceyi veya olayın bir aşamasını anlatır. Paragraflar metni düzenli, okunaklı ve anlaşılır kılar.</p>",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Boşluğu Tamamla",
+        "prompt": "Bir yazıda satır başından biraz içeriden başlayarak tek bir düşünceyi anlatan cümleler grubuna ____ denir.",
+        "wordBank": [
+          "paragraf",
+          "dize",
+          "hece",
+          "ünlem"
+        ],
+        "answer": "paragraf"
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Hazırlık 4: Ekrandaki Akıllı İşaretler",
+      "curiosityHook": "Bir çizgi film veya belgesel başlarken ekranın köşesinde çıkan '7+' veya 'Genel İzleyici' simgesi kime mesaj verir?",
+      "bodyHtml": "<p><strong>Akıllı işaretler</strong>, izleyicileri ve aileleri programın yaş uygunluğu ve içeriği konusunda önceden bilgilendirir.</p>",
+      "activity": {
+        "type": "tf",
+        "title": "Doğru mu, Yanlış mı?",
+        "prompt": "'Genel İzleyici' simgesi, programın her yaştan izleyici için uygun olduğunu gösterir.",
+        "answer": true
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Hazırlık 5: Yeni Bir Alet Aldığımızda Neyi Okuruz?",
+      "curiosityHook": "Yeni bir robotik set veya küçük bir ev aleti kutusundan çıkan o küçük kitapçık neden çok önemlidir?",
+      "bodyHtml": "<p><strong>Kullanım kılavuzu</strong>, bir aracın nasıl kurulacağını, güvenle nasıl çalıştırılacağını ve nelere dikkat edilmesi gerektiğini adım adım anlatır.</p>",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Yeni alınan bir elektronik cihazı çalıştırmadan önce hangisini incelemeliyiz?",
+        "options": [
+          "Haritayı",
+          "Masal kitabını",
+          "Şiir defterini",
+          "Kullanım kılavuzunu"
+        ],
+        "answerIndex": 3
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Bölüm 1: Paragrafın Özellikleri (Ana ve Yardımcı Düşünce)",
+      "svgHtml": "<svg viewBox=\"0 0 680 155\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:680px;height:auto;border-radius:14px;background:#eef2ff;border:1px solid #f1f5f9;\"><text x=\"340.0\" y=\"29\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1e293b\">Paragrafın Yapısı</text><rect x=\"20\" y=\"48\" width=\"204\" height=\"86\" rx=\"12\" fill=\"#ffffff\" stroke=\"#6366f1\" stroke-width=\"2\"/><text x=\"122.0\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#6366f1\">Ana Düşünce</text><text x=\"122.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Paragrafın temel mesajı</text><rect x=\"238\" y=\"48\" width=\"204\" height=\"86\" rx=\"12\" fill=\"#ffffff\" stroke=\"#6366f1\" stroke-width=\"2\"/><text x=\"340.0\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#6366f1\">Yardımcı Düşünce</text><text x=\"340.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Örnek ve açıklamalar</text><rect x=\"456\" y=\"48\" width=\"204\" height=\"86\" rx=\"12\" fill=\"#ffffff\" stroke=\"#6366f1\" stroke-width=\"2\"/><text x=\"558.0\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#6366f1\">Akış Birliği</text><text x=\"558.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Tüm cümleler aynı konuda</text></svg>",
+      "bodyHtml": "<p>İyi bir paragrafta tüm cümleler <strong>aynı konu</strong> etrafında birleşir. Bir paragrafta konuyla ilgisiz bir cümle varsa o cümle <em>düşüncenin akışını bozar</em>.</p>",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "(1) Güneş enerjisi temiz bir enerji kaynağıdır. (2) Çatılara kurulan paneller elektrik üretir. (3) Dün akşam sütlaç yedim. (4) Bu yöntem doğayı kirletmez. Hangi cümle paragrafın akışını bozmaktadır?",
+        "options": [
+          "3. cümle",
+          "2. cümle",
+          "1. cümle",
+          "4. cümle"
+        ],
+        "answerIndex": 0
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Bölüm 2: Okuma ve Dinleme — Küçük Mucitlerin Feneri",
+      "tts": {
+        "text": "Bilim kulübündeki dördüncü sınıf öğrencileri, elektrik kesildiğinde çalışacak çevre dostu bir el feneri tasarlamak istediler. Önce kullanım kılavuzlarını inceleyip küçük bir güneş pili bağladılar. İlk iki denemede ışık yanmadı ama pes etmediler. Kablo bağlantısını düzeltince fener parlak bir ışık verdi. O an sabırlı çalışmanın bilimde en büyük anahtar olduğunu gördüler.",
+        "lang": "tr-TR",
+        "label": "Metni Dinle"
+      },
+      "bodyHtml": "<div class='reading-box'><strong>Küçük Mucitlerin Feneri (Özgün Metin)</strong><br>Bilim kulübündeki dördüncü sınıf öğrencileri, elektrik kesildiğinde çalışacak çevre dostu bir el feneri tasarlamak istediler. Önce kullanım kılavuzlarını inceleyip küçük bir güneş pili bağladılar. İlk iki denemede ışık yanmadı ama pes etmediler. Kablo bağlantısını düzeltince fener parlak bir ışık verdi. O an sabırlı çalışmanın bilimde en büyük anahtar olduğunu gördüler.</div>",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Öğrenciler ilk iki denemede fener yanmayınca ne yaptılar?",
+        "options": [
+          "Projeyi bıraktılar.",
+          "Pes etmeyip kablo bağlantısını düzelttiler.",
+          "Başka bir sınıfa geçtiler.",
+          "Feneri çöpe attılar."
+        ],
+        "answerIndex": 1
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Bölüm 3: Akıllı İşaretler Rehberi",
+      "svgHtml": "<svg viewBox=\"0 0 680 150\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:680px;height:auto;border-radius:14px;background:#ffffff;border:1px solid #e2e8f0;\"><text x=\"340\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0f172a\">Akıllı İşaretler Rehberi</text><circle cx=\"92\" cy=\"76\" r=\"28\" fill=\"#10b981\"/><text x=\"92\" y=\"83\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"20\" font-weight=\"800\" fill=\"#ffffff\">G</text><text x=\"92\" y=\"120\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">Genel İzleyici</text><text x=\"92\" y=\"137\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#64748b\">Her yaşa uygun</text><circle cx=\"257\" cy=\"76\" r=\"28\" fill=\"#3b82f6\"/><text x=\"257\" y=\"83\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"20\" font-weight=\"800\" fill=\"#ffffff\">7+</text><text x=\"257\" y=\"120\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">7 Yaş ve Üzeri</text><text x=\"257\" y=\"137\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#64748b\">7+ yaş grubu</text><circle cx=\"422\" cy=\"76\" r=\"28\" fill=\"#f59e0b\"/><text x=\"422\" y=\"83\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"20\" font-weight=\"800\" fill=\"#ffffff\">13+</text><text x=\"422\" y=\"120\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">13 Yaş ve Üzeri</text><text x=\"422\" y=\"137\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#64748b\">13+ yaş grubu</text><circle cx=\"587\" cy=\"76\" r=\"28\" fill=\"#ef4444\"/><text x=\"587\" y=\"83\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"20\" font-weight=\"800\" fill=\"#ffffff\">!</text><text x=\"587\" y=\"120\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">Olumsuz Örnek</text><text x=\"587\" y=\"137\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#64748b\">Dikkat gerektirir</text></svg>",
+      "bodyHtml": "<p>Televizyon ve dijital platformlarda gördüğümüz <strong>akıllı işaretler</strong> çocukları zararlı içeriklerden korumaya yardım eder: <strong>Genel İzleyici</strong> (her yaş), <strong>7+</strong> (7 yaş ve üzeri), <strong>13+</strong> (13 yaş ve üzeri), <strong>Şiddet/Korku</strong> ve <strong>Olumsuz Örnek</strong>.</p>",
+      "activity": {
+        "type": "matchPairs",
+        "title": "Eşleştir",
+        "prompt": "Akıllı işaretleri anlamlarıyla eşleştir.",
+        "pairs": [
+          {
+            "id": "p1",
+            "left": "Genel İzleyici",
+            "right": "Her yaştan izleyiciye uygundur"
+          },
+          {
+            "id": "p2",
+            "left": "7+",
+            "right": "7 yaş ve üzeri için uygundur"
+          },
+          {
+            "id": "p3",
+            "left": "13+",
+            "right": "13 yaş ve üzeri için uygundur"
+          },
+          {
+            "id": "p4",
+            "left": "Olumsuz Örnek",
+            "right": "Yanlış davranış örneği içerebilir"
+          }
+        ]
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Bölüm 4: Metinde Koyu (Kalın) Yazılan İfadelerin İşlevi",
+      "bodyHtml": "<p>Ders kitaplarında, broşürlerde ve kullanım kılavuzlarında bazı sözcükler <strong>koyu (kalın)</strong> yazılır. Bunun amacı; <strong>anahtar kavramlara dikkat çekmek</strong>, önemli uyarıları belirginleştirmek ve okuyucunun aradığı bilgiyi hızla bulmasını sağlamaktır.</p>",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Bir kullanım kılavuzunda 'Cihazı ıslak elle tutmayınız.' uyarısı neden koyu yazılır?",
+        "options": [
+          "Süs olsun diye",
+          "Mürekkep fazla geldiği için",
+          "Önemli bir güvenlik uyarısına dikkat çekmek için",
+          "Okunmasın diye"
+        ],
+        "answerIndex": 2
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Bölüm 5: Kullanım Kılavuzu Okuma",
+      "bodyHtml": "<p>Bir <strong>kullanım kılavuzu</strong> genellikle şu bölümlerden oluşur: <em>1) Parça listesi, 2) Kurulum adımları, 3) Güvenlik uyarıları, 4) Bakım ve temizlik</em>. Adımları sırasıyla uygulamak hem cihazı korur hem kazaları önler.</p>",
+      "activity": {
+        "type": "sortBuckets",
+        "title": "Grupla",
+        "prompt": "Bilgileri 'Kullanım Kılavuzunda Yer Alır' veya 'Yer Almaz' olarak ayır.",
+        "buckets": [
+          {
+            "id": "var",
+            "label": "Yer Alır"
+          },
+          {
+            "id": "yok",
+            "label": "Yer Almaz"
+          }
+        ],
+        "items": [
+          {
+            "id": "i1",
+            "label": "Güvenlik uyarıları ve kurulum adımları",
+            "bucketId": "var",
+            "bucket": "var"
+          },
+          {
+            "id": "i2",
+            "label": "Bakım ve temizlik talimatları",
+            "bucketId": "var",
+            "bucket": "var"
+          },
+          {
+            "id": "i3",
+            "label": "Kişisel günlük anıları",
+            "bucketId": "yok",
+            "bucket": "yok"
+          },
+          {
+            "id": "i4",
+            "label": "Masal kahramanları",
+            "bucketId": "yok",
+            "bucket": "yok"
+          }
+        ]
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Bölüm 6: Broşür Hazırlama Kuralları",
+      "bodyHtml": "<p><strong>Broşür</strong>; bir müzeyi, bilim merkezini, etkinliği veya faydalı bir alışkanlığı tanıtmak için katlanarak hazırlanan kısa bilgilendirici yayındır. Kısa başlıklar, net maddeler, renkli görseller ve iletişim/adres bilgileri içerir.</p>",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Boşluğu Tamamla",
+        "prompt": "Bir bilim merkezini tanıtmak için kısa bilgiler ve görsellerle hazırlanan katlanabilir tanıtım kâğıdına ____ denir.",
+        "wordBank": [
+          "broşür",
+          "roman",
+          "şiir",
+          "mektup"
+        ],
+        "answer": "broşür"
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Bölüm 7: Dijital Mahremiyet ve Teknolojiyi Dengeli Kullanma",
+      "bodyHtml": "<p>Teknoloji öğrenmeyi kolaylaştırır; ama <strong>ekran süresini dengeli tutmak</strong> göz sağlığımız, uykumuz ve oyun zamanımız için çok önemlidir. Ayrıca dijital ortamda kendimize ve başkalarına ait fotoğraf veya özel bilgileri izinsiz paylaşmamak <strong>dijital mahremiyet</strong> kuralıdır.</p>",
+      "activity": {
+        "type": "tf",
+        "title": "Doğru mu, Yanlış mı?",
+        "prompt": "Arkadaşımızın fotoğrafını onun izni olmadan internette paylaşmak dijital mahremiyete aykırıdır.",
+        "answer": true
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Bölüm 8: Bilgi Kaynağını Sorgulama",
+      "bodyHtml": "<p>Bilimsel bir haberi veya teknoloji bilgisini okurken şu 3 soruyu sorarız:<br>1. <em>Bu bilgiyi kim yazmış?</em><br>2. <em>Güncel ve güvenilir bir kaynağı (.edu.tr, .gov.tr, bilim dergisi) var mı?</em><br>3. <em>Başka güvenilir kaynaklar da bunu doğruluyor mu?</em></p>",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Bir bilimsel bilginin doğruluğundan emin olmak için en iyi yöntem nedir?",
+        "options": [
+          "Tek bir sosyal medya yorumuna inanmak",
+          "Görseli beğenince doğru saymak",
+          "Sadece başlığı okuyup geçmek",
+          "Bilgiyi güvenilir bilim ve eğitim kaynaklarından karşılaştırmak"
+        ],
+        "answerIndex": 3
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Bölüm 9: İcatlar ve Günlük Hayatımıza Katkıları",
+      "bodyHtml": "<p>Pusula yön bulmayı, matbaa kitapların çoğalmasını, telgraf ve telefon uzak mesafelerle iletişimi, güneş panelleri ise temiz enerji üretimini mümkün kılmıştır. Her icat, insanlığın bir ihtiyacına çözüm üretir.</p>",
+      "activity": {
+        "type": "matchPairs",
+        "title": "Eşleştir",
+        "prompt": "İcatları sağladığı kolaylıkla eşleştir.",
+        "pairs": [
+          {
+            "id": "p1",
+            "left": "Pusula",
+            "right": "Yön bulmayı kolaylaştırır"
+          },
+          {
+            "id": "p2",
+            "left": "Matbaa",
+            "right": "Kitapların hızla basılmasını sağlar"
+          },
+          {
+            "id": "p3",
+            "left": "Teleskop",
+            "right": "Uzak gök cisimlerini gözlemler"
+          },
+          {
+            "id": "p4",
+            "left": "Güneş Paneli",
+            "right": "Güneş ışığından elektrik üretir"
+          }
+        ]
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Bölüm 10: 4. Sınıf Türkçe Tamamlandı!",
+      "bodyHtml": "<p>Tebrikler! 8. Temayı ve 4. Sınıf Türkçe dersinin tüm temalarını büyük bir başarıyla tamamladın. Artık hem dikkatli bir okur hem de Türkçeyi özenle kullanan bilinçli bir yazarsın!</p>",
+      "activity": {
+        "type": "numeric",
+        "title": "Sayısal Yanıt",
+        "prompt": "4. Sınıf Türkçe dersimizde toplam kaç tema işledik?",
+        "answer": 8,
+        "unit": "tema"
+      }
+    }
+  ]
+}

@@ -1,0 +1,427 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Matematik",
+    "subjectId": "MAT",
+    "unit": 2,
+    "lang": "tr",
+    "coverImage": "assets/img/g4_mat_u2_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-MAT-U2-LESSON",
+    "title": "2. Ünite: Toplama ve Çıkarma Tahmini, Zihinden İşlem ve Problemler — Hazırlık ve Etkileşimli Ders",
+    "subtitle": "Toplam ve Fark Tahmini • 100'ün Katlarıyla Zihinden Toplama • Çok Adımlı Problemler"
+  },
+  "cheatSheetHtml": "\n    <div style=\"display:grid;gap:10px;\">\n      <div style=\"padding:10px;border-radius:10px;background:#eff6ff;border-left:4px solid #2563eb;\">\n        <strong>1. Toplam ve Fark Tahmini:</strong> Sayıları önce en yakın <strong>onluğa</strong> veya <strong>yüzlüğe</strong> yuvarlayıp işlem yaparız; ardından tahminî sonuç ile gerçek sonuç arasındaki farkı karşılaştırırız.\n      </div>\n      <div style=\"padding:10px;border-radius:10px;background:#fef3c7;border-left:4px solid #d97706;\">\n        <strong>2. 100'ün Katlarıyla Zihinden Toplama:</strong> <code>3 425 + 300</code> yaparken sadece yüzler basamağını artır: 4 yüzlük + 3 yüzlük = 7 yüzlük → <strong>3 725</strong>.\n      </div>\n      <div style=\"padding:10px;border-radius:10px;background:#ecfdf5;border-left:4px solid #10b981;\">\n        <strong>3. Problem Çözme 4 Adımı:</strong> ① Problemi anla (verilen/istenen), ② Plan yap (hangi işlemler?), ③ Planı uygula, ④ Sonucu tahminle kontrol et!\n      </div>\n    </div>\n    ",
+  "slides": [
+    {
+      "stage": "A",
+      "title": "Pazarda Hızlı Hesap Zamanı!",
+      "curiosityHook": "Pazarda 285 TL'lik meyve ve 198 TL'lik sebze aldın. Kasaya gitmeden cebindeki 500 TL'nin yetip yetmeyeceğini 3 saniyede nasıl anlarsın?",
+      "image": "assets/img/g4_mat_u2_cover.webp",
+      "imageCaption": "Pazarda alışveriş yaparken tahmin becerisi çok işe yarar.",
+      "bodyHtml": "<p>Kasada tek tek toplamak yerine 285'i <strong>300</strong>'e, 198'i <strong>200</strong>'e yuvarlarsan 300 + 200 = 500 TL olduğunu hemen görürsün!</p>",
+      "activity": {
+        "type": "tf",
+        "title": "Hızlı Pazar Tahmini",
+        "prompt": "285 TL ve 198 TL tutarındaki iki alışveriş için 500 TL yeterlidir.",
+        "answer": true,
+        "explanation": "Gerçek toplam 285 + 198 = 483 TL'dir; 500 TL rahatlıkla yeter!"
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Fidan Dikme Günü",
+      "curiosityHook": "Parkta sabah 1 200 fidan, öğleden sonra 500 fidan dikildi. Kalem kullanmadan toplamı kaç saniyede bulabilirsin?",
+      "image": "assets/img/g4_mat_u2_scene.webp",
+      "imageCaption": "Doğa sevgisiyle fidan diken öğrenciler.",
+      "bodyHtml": "<p>100'ün katlarıyla toplama yaparken sadece <strong>yüzler</strong> basamağıyla ilgilenmek zihnimizi roket gibi hızlandırır!</p>",
+      "activity": {
+        "type": "numeric",
+        "title": "Zihinden Fidan Sayısı",
+        "prompt": "1 200 + 500 işleminin zihinden sonucu kaçtır?",
+        "answer": 1700,
+        "unit": "",
+        "explanation": "2 yüzlük + 5 yüzlük = 7 yüzlük → 1 700 fidan."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Tahmin mi Yakın, Gerçek mi Büyük?",
+      "curiosityHook": "İki sayıyı da yukarı yuvarlarsak tahminî toplam gerçek toplamdan büyük mü olur, küçük mü?",
+      "bodyHtml": "<p>Bir sayıyı <strong>yukarı</strong> yuvarladığımızda ona biraz fazlalık eklemiş oluruz. İki toplananı da yukarı yuvarlarsak tahminimiz gerçek sonuçtan büyük çıkar.</p>",
+      "activity": {
+        "type": "mcq",
+        "title": "Tahmin Yönü",
+        "prompt": "378 + 489 işleminde her iki sayı en yakın yüzlüğe yuvarlanırsa tahminî toplam gerçek toplamdan nasıl olur?",
+        "options": [
+          "Daha küçük olur",
+          "Daha büyük olur",
+          "Aynı olur",
+          "Sıfır olur"
+        ],
+        "answerIndex": 1,
+        "explanation": "378 → 400 (+22) ve 489 → 500 (+11). Her ikisi de büyüdüğü için tahmin (900) gerçek sonuçtan (867) büyüktür."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Eksik Veriyi Yakala",
+      "curiosityHook": "Bir problemde 'önce ekleniyor, sonra çıkarılıyor' diyorsa kaç işlem yapmalıyız?",
+      "bodyHtml": "<p>Bazı problemler tek adımda bitmez! Önce bir ara sonuç bulur, sonra o sonucu ikinci işlemde kullanırız.</p>",
+      "activity": {
+        "type": "numeric",
+        "title": "İki Adımlı Isınma",
+        "prompt": "Sepette 25 elma vardı. 15 elma daha eklendi, sonra 10 elma yenildi. Sepette kaç elma kaldı?",
+        "answer": 30,
+        "unit": "",
+        "explanation": "25 + 15 = 40; 40 − 10 = 30 elma."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Ön Bilgi: Yüzlüğe Yuvarlama Kontrolü",
+      "curiosityHook": "Tahmin yapmadan önce yüzlüğe yuvarlama kaslarımızı esnetelim!",
+      "svgHtml": "<svg viewBox=\"0 0 600 120\" width=\"100%\" style=\"max-width:600px;background:#f8fafc;border-radius:12px;border:1px solid #e2e8f0;\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"300\" y=\"26\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#0f172a\">2 480 Nereye Yakın?</text><line x1=\"40\" y1=\"68\" x2=\"560\" y2=\"68\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"565,68 553,62 553,74\" fill=\"#334155\"/><polygon points=\"35,68 47,62 47,74\" fill=\"#334155\"/><line x1=\"60.0\" y1=\"58\" x2=\"60.0\" y2=\"78\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"60.0\" cy=\"68\" r=\"5\" fill=\"#2563eb\"/><text x=\"60.0\" y=\"100\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#0f172a\">2 400</text><line x1=\"180.0\" y1=\"58\" x2=\"180.0\" y2=\"78\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"180.0\" cy=\"68\" r=\"5\" fill=\"#2563eb\"/><text x=\"180.0\" y=\"100\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#0f172a\">2 430</text><line x1=\"300.0\" y1=\"58\" x2=\"300.0\" y2=\"78\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"300.0\" cy=\"68\" r=\"5\" fill=\"#2563eb\"/><text x=\"300.0\" y=\"100\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#0f172a\">2 450</text><line x1=\"420.0\" y1=\"58\" x2=\"420.0\" y2=\"78\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"420.0\" cy=\"68\" r=\"7\" fill=\"#ef4444\"/><text x=\"420.0\" y=\"100\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#b91c1c\">2 480</text><line x1=\"540.0\" y1=\"58\" x2=\"540.0\" y2=\"78\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"540.0\" cy=\"68\" r=\"5\" fill=\"#2563eb\"/><text x=\"540.0\" y=\"100\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#0f172a\">2 500</text></svg>",
+      "bodyHtml": "<p>2 480 sayısı 2 500'e sadece 20 birim uzaklıktadır; bu yüzden en yakın yüzlüğü <strong>2 500</strong>'dür.</p>",
+      "activity": {
+        "type": "numeric",
+        "title": "Yuvarlama Kontrolü",
+        "prompt": "3 642 sayısı en yakın yüzlüğe yuvarlandığında kaç olur?",
+        "answer": 3600,
+        "unit": "",
+        "explanation": "Son iki basamak 42 < 50 olduğundan 3 600'e yuvarlanır."
+      }
+    },
+    {
+      "id": "auto_stem_G4-MAT-U2_cw_disc",
+      "stage": "A",
+      "badge": "🧩 1. Aşama: Keşif Bulmacası",
+      "title": "Yeni Kavramları Keşfet: Çapraz Bulmaca",
+      "curiosityHook": "Bu ünitede karşılaşacağın temel bilimsel kavramları eğlenceli bulmacayla önceden tanı!",
+      "bodyHtml": "<p>Aşağıdaki <strong>Yeni Kavramlar Kutusundan</strong> terimleri incele ve bulmacadaki yerlerine yerleştir. Bu aşamada amacımız yeni kelimeleri tanımak; 2. Bölümde aynı kavramları sadece <em>tanımlarından</em> kendin bulacaksın!</p>",
+      "activity": {
+        "type": "crossword",
+        "mode": "discovery",
+        "title": "Keşif Çapraz Bulmacası (Kelime Kutusu Açık)",
+        "prompt": "Önce bir ipucu satırına tıkla, sonra yukarıdaki kavram kutusundan uygun kelimeyi seç veya harfleri yaz!",
+        "entries": [
+          {
+            "num": 1,
+            "word": "TAHMİN",
+            "icon": "🔮",
+            "clue": "Sayıları yuvarlayarak işlemin sonucunu zihinden yaklaşık olarak öngörme."
+          },
+          {
+            "num": 2,
+            "word": "FARK",
+            "icon": "➖",
+            "clue": "Çıkarma işleminde eksilen sayıdan çıkan sayı çıkarıldığında kalan sonuç."
+          },
+          {
+            "num": 3,
+            "word": "ZİHİNDEN",
+            "icon": "🧠",
+            "clue": "Kâğıt kalem kullanmadan 100'ün katlarıyla hızlıca yapılan hesaplama yolu."
+          },
+          {
+            "num": 4,
+            "word": "PROBLEM",
+            "icon": "📝",
+            "clue": "Verilen ve isteneni belirleyerek bir veya çok adımda çözülen matematik sorusu."
+          }
+        ],
+        "explanation": "Harika! Ünitenin 4 temel kavramını başarıyla keşfettin ve zihnine yerleştirdin!"
+      }
+    },
+    {
+      "stage": "B",
+      "title": "En Yakın Onluğa Yuvarlayarak Toplamı Tahmin Etme",
+      "formulaBoxHtml": "<strong>Örnek:</strong> 1 468 + 2 324 → Onluğa yuvarla: 1 470 + 2 320 = <strong>3 790</strong> (Gerçek: 3 792, Fark: 2)",
+      "bodyHtml": "<p>En yakın onluğa yuvarlayarak yapılan tahminler gerçek sonuca <strong>çok yakın</strong> çıkar!</p>",
+      "activity": {
+        "type": "numeric",
+        "title": "Onluğa Yuvarlayarak Tahmin",
+        "prompt": "2 547 + 1 232 işleminin toplananlarını en yakın onluğa yuvarlayarak tahminî toplamı bul.",
+        "answer": 3780,
+        "unit": "",
+        "explanation": "2 547 → 2 550; 1 232 → 1 230. Tahminî toplam: 2 550 + 1 230 = 3 780."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "En Yakın Yüzlüğe Yuvarlayarak Toplamı Tahmin Etme",
+      "formulaBoxHtml": "<strong>Örnek:</strong> 3 482 + 2 215 → Yüzlüğe yuvarla: 3 500 + 2 200 = <strong>5 700</strong> (Gerçek: 5 697, Fark: 3)",
+      "bodyHtml": "<p>Sayıları en yakın yüzlüğe yuvarlamak toplama işlemini zihinden bile yapabilecek kadar kolaylaştırır.</p>",
+      "activity": {
+        "type": "numeric",
+        "title": "Yüzlüğe Yuvarlayarak Tahmin",
+        "prompt": "4 675 + 2 130 işleminin toplananlarını en yakın yüzlüğe yuvarlayarak tahminî toplamı bul.",
+        "answer": 6800,
+        "unit": "",
+        "explanation": "4 675 → 4 700; 2 130 → 2 100. Tahmin: 4 700 + 2 100 = 6 800."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Tahminî Sonuç ile Gerçek Sonucu Karşılaştırma",
+      "bodyHtml": "<p>Tahminimizin ne kadar isabetli olduğunu görmek için <strong>büyük sonuçtan küçük sonucu çıkarırız</strong>.</p>",
+      "ideaCards": [
+        {
+          "title": "Gerçek Sonuç",
+          "text": "1 645 + 1 238 = 2 883"
+        },
+        {
+          "title": "Yüzlüğe Tahmin",
+          "text": "1 600 + 1 200 = 2 800"
+        },
+        {
+          "title": "Fark",
+          "text": "2 883 − 2 800 = 83"
+        }
+      ],
+      "activity": {
+        "type": "numeric",
+        "title": "Farkı Hesapla",
+        "prompt": "2 380 + 1 415 işleminde gerçek sonuç ile en yakın yüzlüğe yuvarlanarak bulunan tahminî sonuç arasındaki fark kaçtır?",
+        "answer": 5,
+        "unit": "",
+        "explanation": "Gerçek: 2 380 + 1 415 = 3 795. Tahmin: 2 400 + 1 400 = 3 800. Fark: 3 800 − 3 795 = 5."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "100'ün Katlarıyla Zihinden Toplama (Eldesiz)",
+      "bodyHtml": "<p>En çok 4 basamaklı bir sayıya 100'ün katını zihinden eklerken sadece <strong>yüzler basamağı</strong> değişir.</p>",
+      "formulaBoxHtml": "5 246 + 400 = 5 <strong>6</strong>46 &nbsp; (2 yüzlük + 4 yüzlük = 6 yüzlük)",
+      "activity": {
+        "type": "numeric",
+        "title": "Zihinden Yüzlük Ekle",
+        "prompt": "6 184 + 700 işleminin zihinden sonucu kaçtır?",
+        "answer": 6884,
+        "unit": "",
+        "explanation": "1 yüzlük + 7 yüzlük = 8 yüzlük → 6 884."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "100'ün Katlarıyla Zihinden Toplama (Binliğe Geçiş)",
+      "bodyHtml": "<p>Yüzler basamağındaki toplam 10'u geçerse <strong>1 binlik</strong> binler basamağına eklenir! Örnek: <code>3 750 + 500</code> → 700 + 500 = 1 200 → <strong>4 250</strong>.</p>",
+      "activity": {
+        "type": "numeric",
+        "title": "Binliğe Geçişli Zihinden Toplama",
+        "prompt": "4 830 + 600 işleminin zihinden sonucu kaçtır?",
+        "answer": 5430,
+        "unit": "",
+        "explanation": "800 + 600 = 1 400; 4 000 + 1 400 + 30 = 5 430."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Çıkarma İşleminin Sonucunu Tahmin Etme",
+      "formulaBoxHtml": "<strong>Örnek:</strong> 5 814 − 2 389 → Yüzlüğe yuvarla: 5 800 − 2 400 = <strong>3 400</strong> (Gerçek: 3 425)",
+      "bodyHtml": "<p>Çıkarma işleminde de eksileni ve çıkanı en yakın onluğa veya yüzlüğe yuvarlayarak sonucu hızlıca tahmin ederiz.</p>",
+      "activity": {
+        "type": "numeric",
+        "title": "Fark Tahmini",
+        "prompt": "7 485 − 3 210 işlemini sayıları en yakın yüzlüğe yuvarlayarak tahmin et.",
+        "answer": 4300,
+        "unit": "",
+        "explanation": "7 485 → 7 500; 3 210 → 3 200. Tahminî fark: 7 500 − 3 200 = 4 300."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Toplama İşlemi Gerektiren Problemler",
+      "bodyHtml": "<p>'Fazlası', 'toplamı', 'ikisi birlikte', 'hepsi' gibi ifadeler genellikle <strong>toplama</strong> işlemine işaret eder.</p>",
+      "activity": {
+        "type": "numeric",
+        "title": "İki Günlük Üretim",
+        "prompt": "Bir fırın Pazartesi günü 1 450 ekmek, Salı günü Pazartesi'den 280 ekmek fazla üretti. İki günde toplam kaç ekmek üretildi?",
+        "answer": 3180,
+        "unit": "ekmek",
+        "explanation": "Salı: 1 450 + 280 = 1 730. Toplam: 1 450 + 1 730 = 3 180 ekmek."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Toplama ve Çıkarma Gerektiren Çok Adımlı Problemler",
+      "bodyHtml": "<p>Çok adımlı problemlerde her adımı ayrı bir satırda yazmak hata yapmanı önler.</p>",
+      "activity": {
+        "type": "problem3line",
+        "title": "Fidan Dikme Kampanyası",
+        "prompt": "Bir okulun hedefi 5 000 fidan dikmektir. İlk hafta 1 850, ikinci hafta 2 140 fidan dikildi. Hedefe ulaşmak için kaç fidan daha dikilmelidir?",
+        "line1": [
+          {
+            "t": "text",
+            "v": "Kalan = Hedef"
+          },
+          {
+            "t": "slot",
+            "id": "u2l_s1",
+            "options": [
+              "+",
+              "−",
+              "·"
+            ],
+            "answer": "−"
+          },
+          {
+            "t": "text",
+            "v": "Dikilen Toplam"
+          }
+        ],
+        "line2": [
+          {
+            "t": "text",
+            "v": "Kalan ="
+          },
+          {
+            "t": "input",
+            "id": "u2l_i1",
+            "answer": 5000
+          },
+          {
+            "t": "text",
+            "v": "−"
+          },
+          {
+            "t": "input",
+            "id": "u2l_i2",
+            "answer": 3990
+          }
+        ],
+        "line3": {
+          "label": "Kalan =",
+          "answer": 1010,
+          "tolerance": 0.01,
+          "unit": "(fidan)",
+          "unitOptions": [
+            "(fidan)",
+            "(TL)",
+            "(kg)",
+            "(gün)"
+          ]
+        },
+        "explanation": "Dikilen toplam: 1 850 + 2 140 = 3 990. Kalan: 5 000 − 3 990 = 1 010 fidan."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Verilmeyen Rakamı ve Toplananı Bulma",
+      "bodyHtml": "<p>Bir toplama işleminde verilmeyen toplananı bulmak için <strong>toplamdan verilen toplananı çıkarırız</strong>. Çıkarma işleminde eksileni bulmak için <strong>çıkan ile farkı toplarız</strong>.</p>",
+      "activity": {
+        "type": "sortBuckets",
+        "title": "Hangi İşlemi Yapmalıyım?",
+        "prompt": "Verilmeyen ögeyi bulmak için gereken işlemi seç.",
+        "buckets": [
+          {
+            "id": "add",
+            "label": "Toplama Yapılır (+)"
+          },
+          {
+            "id": "sub",
+            "label": "Çıkarma Yapılır (−)"
+          }
+        ],
+        "items": [
+          {
+            "id": "p1",
+            "label": "Verilmeyen Eksileni Bulma",
+            "bucketId": "add",
+            "bucket": "add"
+          },
+          {
+            "id": "p2",
+            "label": "Verilmeyen Toplananı Bulma",
+            "bucketId": "sub",
+            "bucket": "sub"
+          },
+          {
+            "id": "p3",
+            "label": "Verilmeyen Çıkanı Bulma",
+            "bucketId": "sub",
+            "bucket": "sub"
+          },
+          {
+            "id": "p4",
+            "label": "Çıkarma İşlemini Sağlama",
+            "bucketId": "add",
+            "bucket": "add"
+          }
+        ],
+        "explanation": "Eksilen = Çıkan + Fark (+). Verilmeyen toplanan veya çıkan için çıkarma (−) yapılır."
+      }
+    },
+    {
+      "id": "auto_stem_G4-MAT-U2_lab_explore",
+      "stage": "B",
+      "badge": "🧪 Sanal Laboratuvar (Keşif)",
+      "title": "100'ün Katlarıyla Zihinden İşlem ve Sayı Doğrusu Laboratuvarı",
+      "curiosityHook": "Bilim ve matematik deneyerek öğrenilir! Aşağıdaki sanal laboratuvarda değişkenlerle oyna ve sonucu kendi gözlerinle gör.",
+      "liveSim": {
+        "scene": "mental_math",
+        "title": "100'ün Katlarıyla Zihinden İşlem ve Sayı Doğrusu Laboratuvarı"
+      },
+      "externalLabs": [
+        {
+          "provider": "Mathigon Polypad",
+          "title": "Mathigon Sayı Doğrusu ve Zihinden İşlem",
+          "url": "https://mathigon.org/polypad",
+          "embeddable": false,
+          "prompt": "Etkileşimli sayı doğrusu üzerinde toplama ve çıkarma adımlarını modelle!"
+        }
+      ],
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "discovery",
+        "title": "Kavram Keşif Yapbozu",
+        "prompt": "Laboratuvarda gözlemlediğin kavramların harf taşlarını birleştirerek ünitenin altın şifresini aç!",
+        "items": [
+          {
+            "word": "TAHMİN",
+            "icon": "🔮",
+            "clue": "Sayıları yuvarlayarak işlemin sonucunu zihinden yaklaşık olarak öngörme.",
+            "keyIndex": 0
+          },
+          {
+            "word": "FARK",
+            "icon": "➖",
+            "clue": "Çıkarma işleminde eksilen sayıdan çıkan sayı çıkarıldığında kalan sonuç.",
+            "keyIndex": 0
+          },
+          {
+            "word": "ZİHİNDEN",
+            "icon": "🧠",
+            "clue": "Kâğıt kalem kullanmadan 100'ün katlarıyla hızlıca yapılan hesaplama yolu.",
+            "keyIndex": 0
+          },
+          {
+            "word": "PROBLEM",
+            "icon": "📝",
+            "clue": "Verilen ve isteneni belirleyerek bir veya çok adımda çözülen matematik sorusu.",
+            "keyIndex": 0
+          }
+        ],
+        "explanation": "Süper! Hem sanal laboratuvarda deney yaptın hem de kavram yapbozunu tamamladın!"
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Kendi Problemini Kur!",
+      "bodyHtml": "<p>Matematikte usta olmanın en eğlenceli yolu kendi problemini kurmaktır! Bir alışveriş bütçesi veya gezi mesafesi seçip iki işlemli bir hikâye yazabilirsin.</p>",
+      "activity": {
+        "type": "mcq",
+        "title": "Doğru Problem Eşleştirmesi",
+        "prompt": "'(3 200 + 1 450) − 950' işleminin çözüm olduğu problem hangisi olabilir?",
+        "options": [
+          "3 200 TL'si olan Ali 1 450 TL harcayıp 950 TL kazandı.",
+          "Depoda 3 200 kg elma vardı. 1 450 kg daha geldi, 950 kg satıldı. Kaç kg kaldı?",
+          "3 200 metrelik yolun 1 450 metresini ve 950 metresini yürüdük.",
+          "Üç günde toplam 3 200, 1 450 ve 950 adım attık."
+        ],
+        "answerIndex": 1,
+        "explanation": "Önce 3 200 + 1 450 ile toplam bulunur, sonra 950 satıldığı için çıkarılır."
+      }
+    }
+  ]
+}

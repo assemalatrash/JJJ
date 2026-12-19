@@ -1,0 +1,619 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Sosyal Bilgiler",
+    "subjectId": "SOS",
+    "unit": 6,
+    "lang": "tr",
+    "coverImage": "assets/img/g4_sos_u6_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-SOS-U6-PRACTICE",
+    "title": "6. Ünite: Yaşayan Demokrasimiz: Haklar ve Sorumluluklar — Uygulama ve Alıştırmalar",
+    "subtitle": "32 Paralel Etkinlik: Çocuk Hakları • Sorumluluklar • Okulda Demokrasi • Dilekçe • Kulüpler • Ulusal Egemenlik"
+  },
+  "slides": [
+    {
+      "title": "Birleşmiş Milletler (1945)",
+      "funIntro": "Dünya barışı ve insan hakları örgütü!",
+      "hint": "İkinci Dünya Savaşı sonrası kuruldu!",
+      "solutionSteps": "<ol><li>1945'te kurulan BM, insan ve çocuk hakları sözleşmelerini hazırlamıştır.</li></ol>",
+      "explanation": "Türkiye BM'nin kurucu üyelerindendir.",
+      "activity": {
+        "type": "numeric",
+        "prompt": "Dünya barışını ve insan haklarını korumak amacıyla Birleşmiş Milletler (BM) kaç yılında kurulmuştur?",
+        "answer": 1945,
+        "unit": "yılı",
+        "explanation": "Birleşmiş Milletler 1945 yılında kurulmuştur."
+      },
+      "image": "assets/img/g4_sos_u6_cover.webp"
+    },
+    {
+      "title": "İnsan Hakları Evrensel Beyannamesi",
+      "funIntro": "10 Aralık 1948'in önemi!",
+      "hint": "Tüm insanlar özgür ve eşit doğar!",
+      "solutionSteps": "<ol><li>10 Aralık 1948'de kabul edildi; her yıl 10 Aralık Dünya İnsan Hakları Günüdür.</li></ol>",
+      "explanation": "İnsan hakları doğuştan kazanılır, devredilemez.",
+      "activity": {
+        "type": "tf",
+        "prompt": "10 Aralık 1948'de kabul edilen İnsan Hakları Evrensel Beyannamesi, tüm insanların eşit haklarla doğduğunu ilan eder.",
+        "answer": true,
+        "explanation": "Doğru!"
+      }
+    },
+    {
+      "title": "Çocuk Haklarına Dair Sözleşme",
+      "funIntro": "20 Kasım 1989'da dünyaya armağan!",
+      "hint": "Çocukların haklarını koruyan uluslararası sözleşme!",
+      "solutionSteps": "<ol><li>Türkiye de bu sözleşmeyi imzalayarak çocuk haklarını güvence altına almıştır.</li></ol>",
+      "explanation": "20 Kasım Dünya Çocuk Hakları Günüdür.",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "Çocukların haklarını dünya genelinde güvence altına alan Çocuk Haklarına Dair Sözleşme 20 Kasım ___ yılında kabul edilmiştir.",
+        "wordBank": [
+          "1989",
+          "1923",
+          "1945",
+          "2017"
+        ],
+        "answer": "1989",
+        "explanation": "20 Kasım 1989'da kabul edilmiştir."
+      },
+      "svgHtml": "<svg viewBox=\"0 0 640 220\" width=\"100%\" style=\"max-width:640px;display:block;margin:12px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"8\" y=\"8\" width=\"624\" height=\"204\" rx=\"14\" fill=\"#f5f3ff\" stroke=\"#8b5cf6\" stroke-width=\"2\"/><text x=\"320\" y=\"34\" text-anchor=\"middle\" fill=\"#5b21b6\" font-size=\"14\" font-weight=\"bold\" font-family=\"sans-serif\">TEMEL ÇOCUK HAKLARI VE DEMOKRATİK SORUMLULUK</text><rect x=\"26\" y=\"52\" width=\"112\" height=\"92\" rx=\"10\" fill=\"#ffffff\" stroke=\"#7c3aed\" stroke-width=\"1.8\"/><text x=\"82\" y=\"82\" text-anchor=\"middle\" font-size=\"22\">📚</text><text x=\"82\" y=\"108\" text-anchor=\"middle\" fill=\"#4c1d95\" font-size=\"11.5\" font-weight=\"bold\" font-family=\"sans-serif\">Eğitim Hakkı</text><text x=\"82\" y=\"128\" text-anchor=\"middle\" fill=\"#6b7280\" font-size=\"10\" font-family=\"sans-serif\">Madde 28</text><rect x=\"148\" y=\"52\" width=\"112\" height=\"92\" rx=\"10\" fill=\"#ffffff\" stroke=\"#7c3aed\" stroke-width=\"1.8\"/><text x=\"204\" y=\"82\" text-anchor=\"middle\" font-size=\"22\">🩺</text><text x=\"204\" y=\"108\" text-anchor=\"middle\" fill=\"#4c1d95\" font-size=\"11.5\" font-weight=\"bold\" font-family=\"sans-serif\">Sağlık Hakkı</text><text x=\"204\" y=\"128\" text-anchor=\"middle\" fill=\"#6b7280\" font-size=\"10\" font-family=\"sans-serif\">Madde 24</text><rect x=\"270\" y=\"52\" width=\"112\" height=\"92\" rx=\"10\" fill=\"#ffffff\" stroke=\"#7c3aed\" stroke-width=\"1.8\"/><text x=\"326\" y=\"82\" text-anchor=\"middle\" font-size=\"22\">⚽</text><text x=\"326\" y=\"108\" text-anchor=\"middle\" fill=\"#4c1d95\" font-size=\"11.5\" font-weight=\"bold\" font-family=\"sans-serif\">Oyun Hakkı</text><text x=\"326\" y=\"128\" text-anchor=\"middle\" fill=\"#6b7280\" font-size=\"10\" font-family=\"sans-serif\">Madde 31</text><rect x=\"392\" y=\"52\" width=\"112\" height=\"92\" rx=\"10\" fill=\"#ffffff\" stroke=\"#7c3aed\" stroke-width=\"1.8\"/><text x=\"448\" y=\"82\" text-anchor=\"middle\" font-size=\"22\">🗣️</text><text x=\"448\" y=\"108\" text-anchor=\"middle\" fill=\"#4c1d95\" font-size=\"11.5\" font-weight=\"bold\" font-family=\"sans-serif\">Görüş Hakkı</text><text x=\"448\" y=\"128\" text-anchor=\"middle\" fill=\"#6b7280\" font-size=\"10\" font-family=\"sans-serif\">Madde 13</text><rect x=\"514\" y=\"52\" width=\"102\" height=\"92\" rx=\"10\" fill=\"#ffffff\" stroke=\"#7c3aed\" stroke-width=\"1.8\"/><text x=\"565\" y=\"82\" text-anchor=\"middle\" font-size=\"22\">🛡️</text><text x=\"565\" y=\"108\" text-anchor=\"middle\" fill=\"#4c1d95\" font-size=\"11.5\" font-weight=\"bold\" font-family=\"sans-serif\">Korunma</text><text x=\"565\" y=\"128\" text-anchor=\"middle\" fill=\"#6b7280\" font-size=\"10\" font-family=\"sans-serif\">Madde 32</text><rect x=\"36\" y=\"160\" width=\"568\" height=\"36\" rx=\"8\" fill=\"#ede9fe\"/><text x=\"320\" y=\"182\" text-anchor=\"middle\" fill=\"#5b21b6\" font-size=\"11.5\" font-weight=\"bold\" font-family=\"sans-serif\">Her hak bir sorumluluk getirir • 18 yaşına kadar her birey çocuktur (20 Kasım 1989)</text></svg>"
+    },
+    {
+      "title": "Madde 1: Kim Çocuktur?",
+      "funIntro": "Yaş sınırını hatırla!",
+      "hint": "18 yaşına kadar herkes çocuktur!",
+      "solutionSteps": "<ol><li>Sözleşmenin 1. maddesine göre 18 yaşından küçük her birey çocuktur.</li></ol>",
+      "explanation": "Tüm çocuklar özel korumaya layıktır.",
+      "activity": {
+        "type": "numeric",
+        "prompt": "Çocuk Haklarına Dair Sözleşme'ye göre kaç yaşını doldurmamış her birey çocuk sayılır?",
+        "answer": 18,
+        "unit": "yaş",
+        "explanation": "18 yaşına kadar herkes çocuktur."
+      }
+    },
+    {
+      "title": "Madde 2: Ayrım Gözetmeme",
+      "funIntro": "Tüm çocuklar eşittir!",
+      "hint": "Dil, din, ırk, cinsiyet fark etmez!",
+      "solutionSteps": "<ol><li>Madde 2 hiçbir çocuğa ayrımcılık yapılamayacağını belirtir.</li></ol>",
+      "explanation": "Her çocuk aynı saygıyı hak eder.",
+      "activity": {
+        "type": "tf",
+        "prompt": "Çocuk Haklarına Dair Sözleşme'nin 2. maddesi, çocuklar arasında dil, din, ırk veya cinsiyet ayrımı yapılmasını kesinlikle yasaklar.",
+        "answer": true,
+        "explanation": "Doğru!"
+      }
+    },
+    {
+      "title": "Madde 6 ve Madde 24: Yaşama ve Sağlık",
+      "funIntro": "En temel iki hak!",
+      "hint": "Sağlıklı büyüme ve tedavi olma!",
+      "solutionSteps": "<ol><li>Madde 6 yaşama hakkını, Madde 24 sağlık hizmetlerinden yararlanma hakkını korur.</li></ol>",
+      "explanation": "Aşılar ve düzenli sağlık kontrolleri bu hakkın parçasıdır.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Hastalanan bir çocuğun hastanede ücretsiz muayene ve tedavi olabilmesi Çocuk Haklarına Dair Sözleşme'nin hangi maddesiyle ilgilidir?",
+        "options": [
+          "Oyun hakkı (Madde 31)",
+          "Özel yaşam hakkı (Madde 16)",
+          "Sadece dinlenme hakkı",
+          "Sağlık hakkı (Madde 24)"
+        ],
+        "answerIndex": 3,
+        "explanation": "Madde 24 her çocuğun sağlık hizmetlerinden yararlanma hakkını güvence altına alır."
+      }
+    },
+    {
+      "title": "Madde 13 ve Madde 16: Düşünce ve Özel Yaşam",
+      "funIntro": "Fikrini özgürce söyle, mahremiyetini koru!",
+      "hint": "İki önemli özgürlük!",
+      "solutionSteps": "<ol><li>Madde 13 düşünce/ifade özgürlüğü; Madde 16 özel yaşamın gizliliğidir.</li></ol>",
+      "explanation": "Başkalarının günlüğünü veya özel mesajlarını izinsiz okumamalıyız.",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Sözleşme maddelerini haklarla eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "Madde 6",
+            "right": "Yaşama hakkı"
+          },
+          {
+            "id": "2",
+            "left": "Madde 13",
+            "right": "Düşüncesini özgürce ifade etme hakkı"
+          },
+          {
+            "id": "3",
+            "left": "Madde 16",
+            "right": "Özel yaşamın ve mahremiyetin korunması"
+          },
+          {
+            "id": "4",
+            "left": "Madde 23",
+            "right": "Engelli çocukların özel bakım ve eğitim hakkı"
+          }
+        ],
+        "explanation": "Çocuk hakları maddelerini çok iyi biliyorsun!"
+      }
+    },
+    {
+      "title": "Madde 28: Parasız ve Zorunlu İlköğretim",
+      "funIntro": "Her çocuğun okula gitme hakkı var!",
+      "hint": "Eğitim geleceğin anahtarıdır!",
+      "solutionSteps": "<ol><li>İlköğretim kız ve erkek tüm çocuklar için parasız ve zorunludur.</li></ol>",
+      "explanation": "Devlet okulları bu hakkı tüm çocuklara sunar.",
+      "activity": {
+        "type": "tf",
+        "prompt": "Çocuk Haklarına Dair Sözleşme'nin 28. maddesine göre ilköğretim tüm çocuklar için parasız ve zorunludur.",
+        "answer": true,
+        "explanation": "Doğru!"
+      }
+    },
+    {
+      "title": "Madde 31: Oyun ve Dinlenme Hakkı",
+      "funIntro": "Çocukluk oyunla güzeldir!",
+      "hint": "Oyun oynamak sadece eğlence değil, haktır!",
+      "solutionSteps": "<ol><li>Madde 31 çocukların dinlenme, oyun ve kültürel etkinliklere katılma hakkını korur.</li></ol>",
+      "explanation": "Oyun çocuğun zihinsel ve bedensel gelişimini destekler.",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "Çocuk Haklarına Dair Sözleşme'nin 31. maddesi çocukların dinlenme ve ___ hakkını güvence altına alır.",
+        "wordBank": [
+          "oyun",
+          "çalışma",
+          "vergi",
+          "ticaret"
+        ],
+        "answer": "oyun",
+        "explanation": "Oyun ve dinlenme her çocuğun temel hakkıdır."
+      }
+    },
+    {
+      "title": "Madde 32: Ekonomik Sömürüden Korunma",
+      "funIntro": "Çocukların yeri iş yerleri değil, okuldur!",
+      "hint": "Ağır işlerde çalıştırma yasağı!",
+      "solutionSteps": "<ol><li>Madde 32 çocukların eğitimine ve sağlığına zarar veren işlerde çalıştırılmasını yasaklar.</li></ol>",
+      "explanation": "Çocuk işçiliği çocuk hakları ihlalidir.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Okul çağındaki bir çocuğun eğitiminden alıkonularak ağır bir atölyede çalıştırılması hangi maddenin ihlalidir?",
+        "options": [
+          "Ekonomik sömürüden korunma hakkı (Madde 32) ve eğitim hakkı (Madde 28)",
+          "Yalnızca ulaşım hakkı",
+          "Yalnızca spor kulübü seçimi",
+          "Hiçbir hak ihlali değildir"
+        ],
+        "answerIndex": 0,
+        "explanation": "Çocuklar çalıştırılamaz; eğitim ve korunma hakkına sahiptir."
+      }
+    },
+    {
+      "title": "Hak ve Sorumluluk Dengesi",
+      "funIntro": "Her hakkın yanında bir sorumluluk vardır!",
+      "hint": "Eğitim hakkı → Ders çalışmak!",
+      "solutionSteps": "<ol><li>Sağlık hakkı → Temiz ve sağlıklı beslenmek; Oyun hakkı → Oyun kurallarına uymak.</li></ol>",
+      "explanation": "Sorumluluklarını bilen birey özgürlüğünü de korur.",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Hakları karşılık gelen sorumluluklarla eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "Eğitim hakkı",
+            "right": "Derslere hazırlanmak ve ödevlerini yapmak"
+          },
+          {
+            "id": "2",
+            "left": "Temiz çevrede yaşama hakkı",
+            "right": "Çöpleri kutuya atıp doğayı korumak"
+          },
+          {
+            "id": "3",
+            "left": "Oyun oynama hakkı",
+            "right": "Oyun kurallarına ve arkadaşlarına saygı duymak"
+          },
+          {
+            "id": "4",
+            "left": "Sağlık hakkı",
+            "right": "Kişisel temizliğine ve beslenmesine dikkat etmek"
+          }
+        ],
+        "explanation": "Hak ve sorumluluk dengesini harika kavradın!"
+      }
+    },
+    {
+      "title": "Evdeki Sorumluluklarımız",
+      "funIntro": "Aile içinde bize düşen görevler!",
+      "hint": "Odamızı toplamak, kaynakları korumak!",
+      "solutionSteps": "<ol><li>Yaşımıza uygun ev işlerine yardım etmek aile düzenini kolaylaştırır.</li></ol>",
+      "explanation": "Küçük sorumluluklar bizi hayata hazırlar.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Aşağıdakilerden hangisi 4. sınıf bir öğrencinin EVDEKİ sorumluluklarına uygun bir örnektir?",
+        "options": [
+          "Aile arabasını kullanmak",
+          "Çalışma masasını düzenli tutmak ve kendi odasını toplamak",
+          "Ağır mobilyaları tek başına taşımak",
+          "Evin elektrik tesisatını tamir etmek"
+        ],
+        "answerIndex": 1,
+        "explanation": "Odamızı ve eşyalarımızı toplamak yaşımıza uygun sorumluluktur."
+      }
+    },
+    {
+      "title": "Okuldaki Sorumluluklarımız",
+      "funIntro": "Okul hepimizin ortak yuvası!",
+      "hint": "Sıraları çizmemek, zamanında gelmek!",
+      "solutionSteps": "<ol><li>Okul eşyalarını korumak, öğretmen ve arkadaşlara saygılı olmak okul sorumluluğumuzdur.</li></ol>",
+      "explanation": "Temiz ve düzenli sınıfta daha iyi öğreniriz.",
+      "activity": {
+        "type": "tf",
+        "prompt": "Okul sıralarını, tahtayı ve kütüphane kitaplarını özenle kullanmak tüm öğrencilerin ortak sorumluluğudur.",
+        "answer": true,
+        "explanation": "Doğru!"
+      }
+    },
+    {
+      "title": "Canlılara ve Hayvanlara Duyarlılık",
+      "funIntro": "Dünyayı yalnızca insanlar paylaşmıyor!",
+      "hint": "Sokak hayvanlarına sevgi ve şefkat!",
+      "solutionSteps": "<ol><li>Sıcak günlerde kapı önüne su koymak, canlılara zarar vermemek toplumsal sorumluluğumuzdur.</li></ol>",
+      "explanation": "Merhamet insan olmanın en güzel yönüdür.",
+      "activity": {
+        "type": "tf",
+        "prompt": "Hayvanlara, bitkilere ve tüm canlılara zarar vermemek, ihtiyaç duyduklarında onlara destek olmak toplumsal sorumluluğumuzdur.",
+        "answer": true,
+        "explanation": "Doğru!"
+      }
+    },
+    {
+      "title": "Söz ve Davranışlarımızın Sorumluluğunu Almak",
+      "funIntro": "Hata yapınca ne demeliyiz?",
+      "hint": "Özür dilemek ve telafi etmek erdemdir!",
+      "solutionSteps": "<ol><li>Kendi davranışımızın sonucunu kabul etmek olgunluktur.</li></ol>",
+      "explanation": "Başkalarını suçlamak sorunu çözmez.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Söz verdiği hâlde grup projesindeki kendi bölümünü zamanında hazırlamayan bir öğrencinin sorumlu davranışı hangisidir?",
+        "options": [
+          "Ödevin iptal edilmesini istemek",
+          "Gruptaki diğer arkadaşlarını suçlamak",
+          "Arkadaşlarından özür dileyip en kısa sürede görevini tamamlayarak telafi etmek",
+          "Hiçbir açıklama yapmadan gruptan ayrılmak"
+        ],
+        "answerIndex": 2,
+        "explanation": "Hatayı kabul edip telafi etmek sorumluluk bilincidir."
+      }
+    },
+    {
+      "title": "Sınıf Başkanı Seçimi ve Demokrasi",
+      "funIntro": "Okulda seçim heyecanı!",
+      "hint": "Aday olma, propaganda, gizli oy, açık sayım!",
+      "solutionSteps": "<ol><li>Herkes eşit bir oy hakkına sahiptir ve çoğunluğun kararına saygı duyulur.</li></ol>",
+      "explanation": "Seçimi kaybeden aday kazananı tebrik eder.",
+      "activity": {
+        "type": "tf",
+        "prompt": "Sınıf başkanı seçiminde kazanan adayı tebrik etmek ve alınan ortak kararlara uymak demokratik kültürün gereğidir.",
+        "answer": true,
+        "explanation": "Doğru!"
+      }
+    },
+    {
+      "title": "Dilekçe Hakkı ve Dilekçe Yazma",
+      "funIntro": "İsteklerimizi resmî ve nazik yoldan iletmek!",
+      "hint": "Dilekçede neler bulunur?",
+      "solutionSteps": "<ol><li>Dilekçede kurum başlığı, istek özeti, tarih, imza ve ad-soyadı/adres bulunur.</li></ol>",
+      "explanation": "Dilekçe yazmak anayasal katılım hakkımızdır.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Okul bahçesine yeni bisiklet park yeri yapılmasını isteyen öğrenciler, okul müdürlüğüne verecekleri dilekçede aşağıdakilerden hangisine mutlaka yer vermelidir?",
+        "options": [
+          "Sadece resimler ve çıkartmalar",
+          "İsimsiz ve imzasız şikâyet cümleleri",
+          "Sadece arkadaşlarının lakapları",
+          "Kurum başlığı, açık istek ifadesi, tarih, ad-soyadı ve imza"
+        ],
+        "answerIndex": 3,
+        "explanation": "Geçerli bir dilekçede başlık, talep, tarih, ad-soyadı ve imza bulunur."
+      }
+    },
+    {
+      "title": "Anlaşmazlıklarda Uzlaşma",
+      "funIntro": "Kavga yerine konuşarak çözüm!",
+      "hint": "İki tarafı da dinlemek!",
+      "solutionSteps": "<ol><li>Uzlaşma, farklı istekleri karşılıklı saygı ve diyalogla ortak noktada buluşturmaktır.</li></ol>",
+      "explanation": "Uzlaşma barışçıl bir sınıf ortamı sağlar.",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "İki grup arasında fikir ayrılığı yaşandığında kavga etmek yerine konuşarak ortak bir çözümde buluşmaya ___ denir.",
+        "wordBank": [
+          "uzlaşma",
+          "zorbalık",
+          "israf",
+          "ayrımcılık"
+        ],
+        "answer": "uzlaşma",
+        "explanation": "Uzlaşma demokratik toplumların temel becerisidir."
+      }
+    },
+    {
+      "title": "Eğitsel ve Sosyal Kulüpler",
+      "funIntro": "Hangi kulübü seçersin?",
+      "hint": "Drama, satranç, izcilik, spor, çevre!",
+      "solutionSteps": "<ol><li>Kulüpler ilgi ve yeteneklerimizi geliştirir, sosyalleşmemizi sağlar.</li></ol>",
+      "explanation": "Takım ruhu ve öz güven kazandırır.",
+      "activity": {
+        "type": "sortBuckets",
+        "prompt": "Etkinlikleri Eğitsel/Sosyal Kulüp Etkinliği veya Bireysel Ev İşi olarak ayır.",
+        "buckets": [
+          {
+            "id": "k",
+            "label": "Okul Kulübü / Sosyal Etkinlik"
+          },
+          {
+            "id": "e",
+            "label": "Bireysel Ev Görevi"
+          }
+        ],
+        "items": [
+          {
+            "id": "1",
+            "label": "Drama gösterisi ve satranç turnuvası",
+            "bucketId": "k",
+            "bucket": "k"
+          },
+          {
+            "id": "2",
+            "label": "İzcilik kampı ve fidan dikme şenliği",
+            "bucketId": "k",
+            "bucket": "k"
+          },
+          {
+            "id": "3",
+            "label": "Kendi yatağını toplamak",
+            "bucketId": "e",
+            "bucket": "e"
+          },
+          {
+            "id": "4",
+            "label": "Okul çantasını akşamdan hazırlamak",
+            "bucketId": "e",
+            "bucket": "e"
+          }
+        ],
+        "explanation": "Sosyal etkinlikler ile bireysel görevleri doğru ayırdın!"
+      }
+    },
+    {
+      "title": "Sosyalleşme ve Özgüven",
+      "funIntro": "Grup çalışmaları bize ne katar?",
+      "hint": "Yeni dostluklar ve iletişim becerisi!",
+      "solutionSteps": "<ol><li>Birlikte geziye gitmek, fidan dikmek veya tiyatro oynamak öz güvenimizi artırır.</li></ol>",
+      "explanation": "Paylaşarak büyürüz.",
+      "activity": {
+        "type": "tf",
+        "prompt": "Okuldaki fidan dikme, spor ve kültür gezisi gibi etkinlikler öğrencilerin sosyalleşmesine ve çevre bilinci kazanmasına katkı sağlar.",
+        "answer": true,
+        "explanation": "Doğru!"
+      }
+    },
+    {
+      "title": "Özgürlük ve Bağımsızlık",
+      "funIntro": "Kendi kararlarımızı özgürce verebilmek!",
+      "hint": "Bağımsız ülke, özgür birey!",
+      "solutionSteps": "<ol><li>Bağımsızlık bir milletin başka bir devletin baskısı olmadan kendi kendini yönetmesidir.</li></ol>",
+      "explanation": "Özgürlüğümüzün sınırları başkalarının haklarının başladığı yerdir.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Bir bireyin özgürlüğü nerede sınır bulur?",
+        "options": [
+          "Başka bir insanın hak ve özgürlüğünün başladığı yerde",
+          "Hiçbir sınırı yoktur",
+          "Sadece kendi evinde",
+          "Yalnızca tatil günlerinde"
+        ],
+        "answerIndex": 0,
+        "explanation": "Kendi özgürlüğümüzü kullanırken başkalarının haklarına zarar veremeyiz."
+      }
+    },
+    {
+      "title": "Ulusal Egemenlik: Hâkimiyet Milletindir!",
+      "funIntro": "Ülkeyi yönetme yetkisi kimdedir?",
+      "hint": "Seçimler ve TBMM!",
+      "solutionSteps": "<ol><li>Ulusal egemenlikte millet, seçtiği milletvekilleri aracılığıyla TBMM'de söz sahibi olur.</li></ol>",
+      "explanation": "23 Nisan bu büyük değerin bayramıdır.",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "Devleti yönetme yetkisinin doğrudan millete ait olmasına ___ egemenlik denir.",
+        "wordBank": [
+          "ulusal",
+          "bireysel",
+          "gizli",
+          "tek taraflı"
+        ],
+        "answer": "ulusal",
+        "explanation": "Ulusal egemenlik demokrasinin temel taşıdır."
+      }
+    },
+    {
+      "title": "Gazi Meclis: TBMM",
+      "funIntro": "Neden 'Gazi Meclis' denir?",
+      "hint": "Kurtuluş Savaşı'nı yöneten ve demokrasiyi koruyan meclis!",
+      "solutionSteps": "<ol><li>TBMM hem Millî Mücadele'de hem 15 Temmuz'da milletin iradesini koruduğu için Gazi Meclis unvanını taşır.</li></ol>",
+      "explanation": "Başkentimiz Ankara'da yer alır.",
+      "activity": {
+        "type": "tf",
+        "prompt": "Türkiye Büyük Millet Meclisi (TBMM), Millî Mücadele'yi yönettiği için 'Gazi Meclis' unvanıyla anılır.",
+        "answer": true,
+        "explanation": "Doğru!"
+      }
+    },
+    {
+      "title": "Bağımsızlık Sembollerimiz",
+      "funIntro": "Bayrağımız ve İstiklâl Marşımız!",
+      "hint": "Saygıyla selamladığımız kutsal değerler!",
+      "solutionSteps": "<ol><li>Türk bayrağı, İstiklâl Marşı, başkent Ankara ve TBMM bağımsızlığımızın sembolleridir.</li></ol>",
+      "explanation": "İstiklâl Marşı okunurken saygıyla hazır ol duruşunda dururuz.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Aşağıdakilerden hangisi Türkiye Cumhuriyeti'nin bağımsızlık ve egemenlik sembollerinden biri DEĞİLDİR?",
+        "options": [
+          "İstiklâl Marşı",
+          "Alışveriş fişi",
+          "Başkent Ankara ve TBMM",
+          "Ay yıldızlı Türk bayrağı"
+        ],
+        "answerIndex": 1,
+        "explanation": "Bayrağımız, İstiklâl Marşımız, başkentimiz ve TBMM bağımsızlık sembollerimizdir."
+      }
+    },
+    {
+      "title": "15 Temmuz Demokrasi ve Millî Birlik Günü",
+      "funIntro": "Milletin demokrasiye sahip çıktığı gece!",
+      "hint": "15 Temmuz 2016!",
+      "solutionSteps": "<ol><li>15 Temmuz 2016'da milletimiz millî iradesine ve özgürlüğüne sahip çıkarak darbe girişimini engelledi.</li></ol>",
+      "explanation": "Şehitlerimizi rahmetle, gazilerimizi minnetle anarız.",
+      "activity": {
+        "type": "numeric",
+        "prompt": "Milletimizin demokrasiye ve özgürlüğüne sahip çıktığı 15 Temmuz Demokrasi ve Millî Birlik Günü hangi yılda yaşanan olayın anısınadır?",
+        "answer": 2016,
+        "unit": "yılı",
+        "explanation": "15 Temmuz 2016 gecesi milletimiz demokrasisini korumuştur."
+      }
+    },
+    {
+      "title": "Demokratik ve Laik Devlet",
+      "funIntro": "Özgür seçimler ve inanç özgürlüğü!",
+      "hint": "Anayasamızdaki temel nitelikler!",
+      "solutionSteps": "<ol><li>Demokratik devlette yöneticiler seçimle gelir; laik devlette din ve vicdan özgürlüğü korunur.</li></ol>",
+      "explanation": "Herkes inancını özgürce yaşayabilir.",
+      "activity": {
+        "type": "tf",
+        "prompt": "Demokratik devlette yöneticiler belirli aralıklarla yapılan özgür ve adil seçimlerle halk tarafından belirlenir.",
+        "answer": true,
+        "explanation": "Doğru!"
+      }
+    },
+    {
+      "title": "Sosyal Devlet ve Hukuk Devleti",
+      "funIntro": "Eşitlik ve destek!",
+      "hint": "Devlet yurttaşını korur!",
+      "solutionSteps": "<ol><li>Sosyal devlet eğitim/sağlık ve ihtiyaç sahiplerini destekler; hukuk devletinde herkes kanun önünde eşittir.</li></ol>",
+      "explanation": "Türkiye Cumhuriyeti demokratik, laik, sosyal bir hukuk devletidir.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Devletin tüm vatandaşlara ücretsiz ilköğretim ve sağlık hizmeti sunması, yaşlı ve engellileri desteklemesi hangi niteliğin gereğidir?",
+        "options": [
+          "Tek kişi yönetimi",
+          "Sadece ticaret",
+          "Sosyal devlet",
+          "Özel kulüp"
+        ],
+        "answerIndex": 2,
+        "explanation": "Sosyal devlet vatandaşlarının refahını ve temel ihtiyaçlarını gözetir."
+      }
+    },
+    {
+      "title": "Evde Demokratik Karar Alma",
+      "funIntro": "Demokrasi evde başlar!",
+      "hint": "Hafta sonu planını birlikte yapalım!",
+      "solutionSteps": "<ol><li>Ailede alınacak kararlarda çocukların da fikrinin sorulması demokratik aile ortamıdır.</li></ol>",
+      "explanation": "Görüşü alınan çocuk kendini değerli hisseder.",
+      "activity": {
+        "type": "tf",
+        "prompt": "Aile içinde tatil veya hafta sonu planı yapılırken çocukların da fikrinin alınması demokratik bir tutumdur.",
+        "answer": true,
+        "explanation": "Doğru!"
+      }
+    },
+    {
+      "title": "Hak İhlalini Fark Etmek",
+      "funIntro": "Hangi durumda hak ihlali var?",
+      "hint": "Örnekleri dikkatle incele!",
+      "solutionSteps": "<ol><li>Bir çocuğun engelli olduğu için okula alınmaması hem Madde 2 hem Madde 23 hem Madde 28 ihlalidir.</li></ol>",
+      "explanation": "Her çocuğun eşit eğitim hakkı vardır.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Aşağıdaki durumlardan hangisi bir ÇOCUK HAKKI İHLALİDİR?",
+        "options": [
+          "Çocuğun hafta sonu parkta arkadaşlarıyla oyun oynaması",
+          "Öğrencinin sınıf başkanlığı seçiminde oy kullanması",
+          "Çocuğun sağlık ocağında aşı yaptırması",
+          "10 yaşındaki bir çocuğun okula gönderilmeyip tarlada ağır işte çalıştırılması"
+        ],
+        "answerIndex": 3,
+        "explanation": "Eğitimden alıkonulmak ve çalıştırılmak ciddi çocuk hakkı ihlalidir."
+      }
+    },
+    {
+      "title": "Sorumluluk ve Özgürlük İlişkisi",
+      "funIntro": "Özgür olmak kuralsız olmak mıdır?",
+      "hint": "Kurallar herkesin özgürlüğünü korur!",
+      "solutionSteps": "<ol><li>Kurallara uyduğumuzda hem kendi özgürlüğümüz hem başkalarının hakları güvende olur.</li></ol>",
+      "explanation": "Özgürlük sorumlulukla anlam kazanır.",
+      "activity": {
+        "type": "tf",
+        "prompt": "Özgür olmak istediğimiz her şeyi kuralsızca yapmak değil, başkalarının haklarına saygı göstererek davranmaktır.",
+        "answer": true,
+        "explanation": "Doğru!"
+      }
+    },
+    {
+      "title": "Sivil Toplum ve Gönüllülük",
+      "funIntro": "Toplum yararına el ele!",
+      "hint": "Fidan dikme, kitap toplama, kermes!",
+      "solutionSteps": "<ol><li>Gönüllü çalışmalara katılmak etkin vatandaşlığın en güzel örneğidir.</li></ol>",
+      "explanation": "Küçük yaşta gönüllülük bilinci kazanmak çok değerlidir.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Okulda ihtiyacı olan bir köy okulu için kitap ve kırtasiye toplama kampanyasına gönüllü katılan öğrenciler hangi değeri yaşatmış olur?",
+        "options": [
+          "Dayanışma, yardımlaşma ve etkin vatandaşlık",
+          "Bencillik",
+          "İsraf",
+          "Ayrımcılık"
+        ],
+        "answerIndex": 0,
+        "explanation": "Gönüllü yardımlaşma toplumsal sorumluluğun en güzel örneğidir."
+      }
+    },
+    {
+      "title": "6. Ünite Büyük Tekrar",
+      "funIntro": "Çocuk haklarından yaşayan demokrasiye!",
+      "hint": "Dört anahtar eşleştirme!",
+      "solutionSteps": "<ol><li>20 Kasım 1989, dilekçe, Gazi Meclis ve 15 Temmuz!</li></ol>",
+      "explanation": "6. Ünitenin tüm 32 etkinliğini başarıyla tamamladın!",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "6. Ünite anahtar kavramlarını eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "20 Kasım 1989",
+            "right": "Çocuk Haklarına Dair Sözleşme'nin kabulü"
+          },
+          {
+            "id": "2",
+            "left": "Dilekçe hakkı",
+            "right": "İstek ve önerileri yazılı olarak iletme yolu"
+          },
+          {
+            "id": "3",
+            "left": "Gazi Meclis (TBMM)",
+            "right": "Ulusal egemenliğimizin temsil edildiği meclis"
+          },
+          {
+            "id": "4",
+            "left": "Hukuk devleti",
+            "right": "Herkesin yasalar önünde eşit olması"
+          }
+        ],
+        "explanation": "Harika! 6. Üniteyi başarıyla tamamladın!"
+      }
+    }
+  ]
+}

@@ -1,0 +1,324 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Sosyal Bilgiler",
+    "subjectId": "SOS",
+    "unit": 1,
+    "lang": "tr",
+    "coverImage": "assets/img/g4_sos_u1_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-SOS-U1-LESSON",
+    "title": "1. Ünite: Birey, Kimlik ve Birlikte Yaşamak",
+    "subtitle": "Resmî ve Özel Kimlik • Kronoloji ve Yaşam Öyküsü • İlgi ve Yetenekler • Empati ve Toplumsal Birlik"
+  },
+  "cheatSheetHtml": "<div class=\"cheat-sheet\">\n      <h3>🪪 1. Ünite Hızlı Özet — Birey, Kimlik ve Birlikte Yaşamak</h3>\n      <ul>\n        <li><strong>T.C. Kimlik Kartı:</strong> Ocak 2017'de kullanıma geçti, <strong>10 yıl</strong> dayanıklıdır. <strong>11 rakamlı T.C. Kimlik No</strong> parmak izi gibi benzersizdir. <strong>15 yaş</strong> itibarıyla fotoğraf ve imza zorunludur. Arka yüzdeki çipte kan grubu, il/ilçe, medeni hâl gibi bilgiler saklanır.</li>\n        <li><strong>Özel Kimlikler &amp; Tarihçe:</strong> Öğrenci, kütüphane, sürücü belgesi, meslek tanıtım kartı. Tarihçe: <em>1904 Tezkire → 1926 Nüfus Defteri → 1976 Nüfus Cüzdanı → 2016 e-Kimlik Kartı</em>.</li>\n        <li><strong>Kronoloji:</strong> Olayları oluş sırasına göre geçmişten günümüze sıralama bilimidir.</li>\n        <li><strong>Bireysel Farklılıklar:</strong> Fiziksel özellikler (boy, göz/saç rengi), kişisel özellikler (sabırlı, güler yüzlü), ilgi, ihtiyaç, yetenek ve hobi kişiden kişiye değişir.</li>\n        <li><strong>Empati &amp; Birlikte Yaşam:</strong> Kendini başkasının yerine koymak empatidir. Dezavantajlı bireylere (yaşlılar, engelliler, yoksullar, kronik hastalar) duyarlı olmak ve farklı düşüncelere saygı göstermek toplumsal birliği güçlendirir.</li>\n      </ul>\n    </div>",
+  "slides": [
+    {
+      "stage": "A",
+      "title": "Sosyal Bilgiler Neden Önemli?",
+      "curiosityHook": "Kendimizi tanımak, başkalarıyla uyum içinde yaşamak ve haklarımızı bilmek için hangi dersten yararlanırız?",
+      "image": "assets/img/g4_sos_u1_cover.webp",
+      "imageCaption": "Sosyal bilgiler dersi etkin, sorumlu ve duyarlı bireyler olmamızı destekler.",
+      "bodyHtml": "<p><strong>Sosyal bilgiler</strong> dersi; bireyin kendisini, ailesini, toplumunu, tarihini, yaşadığı çevreyi ve dünyayı tanımasına yardımcı olur. Bu ders sayesinde hak ve sorumluluklarımızı öğrenir, <strong>toplumsal birliği</strong> güçlendiren davranışlar kazanırız.</p>",
+      "activity": {
+        "type": "tf",
+        "prompt": "Sosyal bilgiler dersi, hem bireysel gelişimimize hem de toplumla uyum içinde yaşamamıza katkı sağlar.",
+        "answer": true,
+        "explanation": "Doğru! Sosyal bilgiler etkin ve sorumlu vatandaşlık bilinci kazandırır."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Kimlik Kartımız Bizi Nasıl Tanıtır?",
+      "curiosityHook": "Aynı adı ve soyadı taşıyan iki öğrenci okula kaydolsa sistem onları birbirinden nasıl ayırır?",
+      "bodyHtml": "<p>Her Türkiye Cumhuriyeti vatandaşının resmî kimlik belgesi olan <strong>T.C. Kimlik Kartı</strong> üzerinde, yalnızca o kişiye ait <strong>11 rakamlı</strong> benzersiz bir T.C. Kimlik Numarası bulunur.</p>",
+      "activity": {
+        "type": "numeric",
+        "prompt": "Her vatandaşa özel olarak verilen T.C. Kimlik Numarası kaç rakamdan oluşur?",
+        "answer": 11,
+        "unit": "rakam",
+        "explanation": "T.C. Kimlik Numarası 11 rakamdan oluşur ve kişiye özeldir."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Zamanı Sıraya Koymak",
+      "curiosityHook": "Doğduğun gün, ilk kez okula başladığın gün ve dördüncü sınıfa geçtiğin yıl hangi sırayla yaşanmıştır?",
+      "bodyHtml": "<p>Hayatımızdaki önemli olayları <strong>geçmişten günümüze doğru</strong> oluş sırasına koyduğumuzda kendi yaşam öykümüzün <strong>kronolojisini</strong> oluştururuz.</p>",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "Olayların meydana geliş sırasına göre geçmişten günümüze sıralanmasına ___ denir.",
+        "wordBank": [
+          "kronoloji",
+          "empati",
+          "kroki",
+          "bütçe"
+        ],
+        "answer": "kronoloji",
+        "explanation": "Olayların tarih sırasına dizilmesine kronoloji denir."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Hepimiz Farklı ve Özeliz",
+      "curiosityHook": "Aynı sınıfta olmanıza rağmen kiminiz resim yapmayı, kiminiz futbol oynamayı, kiminiz satrancı daha çok seviyorsunuz — bu neden güzel bir şey?",
+      "bodyHtml": "<p>İnsanların dış görünüşleri kadar <strong>ilgileri, yetenekleri, hobileri ve duyguları</strong> da farklıdır. Bu farklılıklar sınıfımızı ve toplumumuzu zenginleştirir.</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Bir öğrencinin müzik aleti çalmaya büyük bir merak duyması ve boş zamanlarında flüt çalışması aşağıdakilerden hangisine örnektir?",
+        "options": [
+          "İlgi ve hobi",
+          "Fiziksel özellik",
+          "Resmî kimlik bilgisi",
+          "Kronolojik tarih"
+        ],
+        "answerIndex": 0,
+        "explanation": "Bir alana duyulan merak ilgi, boş zamanlarda severek yapılan uğraş hobidir."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Başkasının Gözünden Bakabilmek",
+      "curiosityHook": "Sınıfınıza yeni nakil gelen ve henüz hiç arkadaşı olmayan bir öğrenci ilk teneffüste kendini nasıl hisseder?",
+      "bodyHtml": "<p>Kendimizi bir başkasının yerine koyarak onun ne hissettiğini ve ne düşündüğünü anlamaya çalışmaya <strong>empati</strong> denir. Empati kurmak saygılı ve huzurlu bir ortam oluşturur.</p>",
+      "activity": {
+        "type": "tf",
+        "prompt": "Empati kurmak, yalnızca yakın arkadaşlarımızın değil tüm insanların duygularını anlamaya çalışmaktır.",
+        "answer": true,
+        "explanation": "Doğru! Empati sağlıklı iletişimin temelidir."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "T.C. Kimlik Kartının Ön ve Arka Yüzü",
+      "svgHtml": "<svg viewBox=\"0 0 640 240\" width=\"100%\" style=\"max-width:640px;display:block;margin:12px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"15\" width=\"295\" height=\"205\" rx=\"14\" fill=\"#ecfdf5\" stroke=\"#10b981\" stroke-width=\"2.5\"/><rect x=\"10\" y=\"15\" width=\"295\" height=\"36\" rx=\"12\" fill=\"#059669\"/><text x=\"157\" y=\"38\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"13\" font-weight=\"bold\" font-family=\"sans-serif\">ÖN YÜZ — KİMLİK KARTI</text><rect x=\"26\" y=\"66\" width=\"68\" height=\"84\" rx=\"8\" fill=\"#d1fae5\" stroke=\"#059669\" stroke-width=\"1.5\"/><circle cx=\"60\" cy=\"95\" r=\"15\" fill=\"#10b981\"/><path d=\"M38 138 Q60 116 82 138\" fill=\"#10b981\"/><text x=\"60\" y=\"165\" text-anchor=\"middle\" fill=\"#065f46\" font-size=\"10\" font-family=\"sans-serif\">15 yaşta fotoğraf</text><text x=\"108\" y=\"80\" fill=\"#064e3b\" font-size=\"11\" font-weight=\"bold\" font-family=\"sans-serif\">• T.C. Kimlik No (11 Rakam)</text><text x=\"108\" y=\"102\" fill=\"#064e3b\" font-size=\"11\" font-family=\"sans-serif\">• Adı ve Soyadı</text><text x=\"108\" y=\"124\" fill=\"#064e3b\" font-size=\"11\" font-family=\"sans-serif\">• Doğum Tarihi &amp; Cinsiyet</text><text x=\"108\" y=\"146\" fill=\"#064e3b\" font-size=\"11\" font-family=\"sans-serif\">• Seri No &amp; Son Geçerlilik</text><text x=\"108\" y=\"168\" fill=\"#064e3b\" font-size=\"11\" font-family=\"sans-serif\">• Uyruk (T.C. / TUR)</text><text x=\"157\" y=\"202\" text-anchor=\"middle\" fill=\"#047857\" font-size=\"11\" font-weight=\"bold\" font-family=\"sans-serif\">Parmak izi gibi benzersiz numara!</text><rect x=\"335\" y=\"15\" width=\"295\" height=\"205\" rx=\"14\" fill=\"#f0fdf4\" stroke=\"#0d9488\" stroke-width=\"2.5\"/><rect x=\"335\" y=\"15\" width=\"295\" height=\"36\" rx=\"12\" fill=\"#0d9488\"/><text x=\"482\" y=\"38\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"13\" font-weight=\"bold\" font-family=\"sans-serif\">ARKA YÜZ — ÇİP VE BARKOD</text><rect x=\"355\" y=\"70\" width=\"54\" height=\"42\" rx=\"6\" fill=\"#fbbf24\" stroke=\"#b45309\" stroke-width=\"2\"/><line x1=\"355\" y1=\"84\" x2=\"409\" y2=\"84\" stroke=\"#b45309\" stroke-width=\"1.5\"/><line x1=\"355\" y1=\"98\" x2=\"409\" y2=\"98\" stroke=\"#b45309\" stroke-width=\"1.5\"/><line x1=\"373\" y1=\"70\" x2=\"373\" y2=\"112\" stroke=\"#b45309\" stroke-width=\"1.5\"/><line x1=\"391\" y1=\"70\" x2=\"391\" y2=\"112\" stroke=\"#b45309\" stroke-width=\"1.5\"/><text x=\"382\" y=\"128\" text-anchor=\"middle\" fill=\"#92400e\" font-size=\"10\" font-weight=\"bold\" font-family=\"sans-serif\">Akıllı Çip</text><text x=\"424\" y=\"84\" fill=\"#134e4a\" font-size=\"11\" font-weight=\"bold\" font-family=\"sans-serif\">• Anne ve Baba Adı</text><text x=\"424\" y=\"106\" fill=\"#134e4a\" font-size=\"11\" font-family=\"sans-serif\">• Veren Makam (İçişleri Bak.)</text><text x=\"424\" y=\"128\" fill=\"#134e4a\" font-size=\"11\" font-family=\"sans-serif\">• Kimliğe Özgü Barkod</text><text x=\"424\" y=\"150\" fill=\"#134e4a\" font-size=\"11\" font-family=\"sans-serif\">• Çipte: Kan grubu, il/ilçe</text><rect x=\"355\" y=\"168\" width=\"255\" height=\"34\" rx=\"6\" fill=\"#ccfbf1\" stroke=\"#0d9488\"/><text x=\"482\" y=\"189\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"11\" font-weight=\"bold\" font-family=\"sans-serif\">Güvenli • Dayanıklı • 10 Yıl Geçerli</text></svg>",
+      "bodyHtml": "<p>Ocak 2017'de yürürlüğe giren yeni <strong>T.C. Kimlik Kartı</strong> 10 yıl dayanıklı olacak şekilde tasarlanmıştır:</p><ul><li><strong>Ön Yüz:</strong> T.C. Kimlik No (11 rakam), ad, soyadı, doğum tarihi, cinsiyet, seri no, son geçerlilik tarihi, uyruk (T.C./TUR), 15 yaşını dolduranlar için fotoğraf ve imza.</li><li><strong>Arka Yüz:</strong> Anne ve baba adı, veren makam (İçişleri Bakanlığı), barkod ve <strong>akıllı çip (yonga)</strong>. Çip içinde kan grubu, kayıtlı il/ilçe, medeni hâl gibi veriler güvenle saklanır.</li></ul>",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Kimlik kartındaki bölümleri içerdikleri bilgilerle eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "Ön yüz",
+            "right": "T.C. Kimlik No, ad-soyadı, doğum tarihi, seri no"
+          },
+          {
+            "id": "2",
+            "left": "Arka yüz (yazılı)",
+            "right": "Anne-baba adı, veren makam ve barkod"
+          },
+          {
+            "id": "3",
+            "left": "Akıllı çip (yonga)",
+            "right": "Kan grubu, kayıtlı il/ilçe, medeni hâl"
+          },
+          {
+            "id": "4",
+            "left": "15 yaş kuralı",
+            "right": "Fotoğraf ve imza zorunluluğunun başladığı yaş"
+          }
+        ],
+        "explanation": "T.C. Kimlik Kartının tüm bölümlerini doğru eşleştirdin!"
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Kimlik Belgelerimizin Tarihsel Gelişimi",
+      "bodyHtml": "<p>Kimlik belgelerimiz zaman içinde teknolojinin ve ihtiyaçların gelişmesiyle değişmiştir:</p><ol><li><strong>1904:</strong> Devlet-i Aliyye-i Osmaniyye Tezkiresi (kâğıt belge).</li><li><strong>1926:</strong> Cumhuriyetin ilk yıllarında defter biçimindeki nüfus cüzdanı.</li><li><strong>1976:</strong> Kadınlar için pembe, erkekler için mavi renkli kart biçiminde nüfus cüzdanı.</li><li><strong>2016–2017:</strong> Çipli, yüksek güvenlikli, standart boyutlu <strong>e-Kimlik Kartı</strong>.</li></ol>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Kimlik belgelerimizin geçmişten günümüze doğru kronolojik sıralaması hangisidir?",
+        "options": [
+          "Çipli kimlik kartı → Kart cüzdan → Defter cüzdan → Tezkire",
+          "Tezkire (1904) → Defter cüzdan (1926) → Kart cüzdan (1976) → Çipli kimlik kartı (2016-2017)",
+          "Defter cüzdan → Tezkire → Çipli kimlik kartı → Kart cüzdan",
+          "Kart cüzdan → Tezkire → Çipli kimlik kartı → Defter cüzdan"
+        ],
+        "answerIndex": 1,
+        "explanation": "Kimlik belgeleri 1904'ten 2017'ye daha güvenli ve kullanışlı hâle gelmiştir."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Resmî Kimlik ve Özel Kimlik Kartları",
+      "bodyHtml": "<p>Resmî kimliğimizin (T.C. Kimlik Kartı ve pasaport) yanında günlük hayatta farklı kurumlarca verilen <strong>özel kimlik belgeleri</strong> de kullanırız: <strong>öğrenci kimlik kartı</strong>, <strong>kütüphane üye kartı</strong>, <strong>sürücü belgesi</strong>, <strong>spor kulübü kartı</strong> ve <strong>meslek tanıtım kartı</strong>.</p>",
+      "activity": {
+        "type": "sortBuckets",
+        "prompt": "Belgeleri resmî nüfus/vatandaşlık kimliği mi yoksa kuruma özgü özel kart mı olduğuna göre ayır.",
+        "buckets": [
+          {
+            "id": "r",
+            "label": "Resmî Kimlik / Vatandaşlık"
+          },
+          {
+            "id": "o",
+            "label": "Kurum / Özel Kimlik Kartı"
+          }
+        ],
+        "items": [
+          {
+            "id": "1",
+            "label": "T.C. Kimlik Kartı",
+            "bucketId": "r",
+            "bucket": "r"
+          },
+          {
+            "id": "2",
+            "label": "Kütüphane Üye Kartı",
+            "bucketId": "o",
+            "bucket": "o"
+          },
+          {
+            "id": "3",
+            "label": "Öğrenci Kimlik Kartı",
+            "bucketId": "o",
+            "bucket": "o"
+          },
+          {
+            "id": "4",
+            "label": "Pasaport",
+            "bucketId": "r",
+            "bucket": "r"
+          }
+        ],
+        "explanation": "T.C. Kimlik Kartı ve pasaport resmî kimliktir; kütüphane ve öğrenci kartı kuruma özeldir."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Yaşam Öyküsü ve Kronoloji Hazırlama",
+      "bodyHtml": "<p>Kendi yaşam öykümüzü yazarken aile büyüklerimizle konuşabilir, fotoğraflara, doğum belgemize ve okul karnelerimize bakabiliriz. Olayları <strong>en eski tarihten en yeni tarihe</strong> doğru sıralamak, yaşamımızdaki değişimleri net biçimde görmemizi sağlar.</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Defne'nin yaşamındaki şu olaylar: (I) 4. sınıfa başlaması, (II) Doğması, (III) İlk kez yürümesi, (IV) 1. sınıfa başlaması. Kronolojik sıralama hangisidir?",
+        "options": [
+          "III → II → IV → I",
+          "I → IV → III → II",
+          "II → III → IV → I",
+          "II → IV → III → I"
+        ],
+        "answerIndex": 2,
+        "explanation": "Doğum (II), yürüme (III), 1. sınıf (IV) ve 4. sınıf (I) doğru zaman sırasıdır."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Fiziksel Özellikler ve Kişisel Özellikler",
+      "bodyHtml": "<div class='info-card'><ul><li><strong>Fiziksel Özellikler:</strong> Dışarıdan bakıldığında gözle görülebilen özelliklerdir (boy uzunluğu, saç ve göz rengi, ten rengi, parmak izi).</li><li><strong>Kişisel (Karakter) Özellikler:</strong> Davranışlarımızla ve zamanla tanınan özelliklerdir (dürüst, sabırlı, yardımsever, neşeli, meraklı).</li></ul></div>",
+      "activity": {
+        "type": "sortBuckets",
+        "prompt": "Özellikleri fiziksel veya kişisel olarak sınıflandır.",
+        "buckets": [
+          {
+            "id": "f",
+            "label": "Fiziksel Özellik"
+          },
+          {
+            "id": "k",
+            "label": "Kişisel Özellik"
+          }
+        ],
+        "items": [
+          {
+            "id": "1",
+            "label": "Kıvırcık siyah saçlı olmak",
+            "bucketId": "f",
+            "bucket": "f"
+          },
+          {
+            "id": "2",
+            "label": "Sabırlı ve dürüst olmak",
+            "bucketId": "k",
+            "bucket": "k"
+          },
+          {
+            "id": "3",
+            "label": "Ela gözlü olmak",
+            "bucketId": "f",
+            "bucket": "f"
+          },
+          {
+            "id": "4",
+            "label": "Yardımsever olmak",
+            "bucketId": "k",
+            "bucket": "k"
+          }
+        ],
+        "explanation": "Dış görünüş fiziksel, karakter ve tutumlar kişisel özelliktir."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "İlgi, İhtiyaç, Yetenek ve Hobi",
+      "bodyHtml": "<p><strong>İlgi:</strong> Bir konuya duyulan merak ve hoşlanma duygusudur. <strong>Yetenek:</strong> Bir işi kolayca ve ustalıkla yapabilme becerisidir (örneğin müzik kulağı güçlü olmak veya hızlı koşmak). <strong>Hobi:</strong> Boş zamanlarda zevk alarak yapılan uğraştır (koleksiyon, origami). <strong>İhtiyaç:</strong> Yaşamımızı sürdürmek veya gelişmek için gerekli olan şeylerdir.</p>",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "Bir kişinin bir işi kolayca ve başarıyla yapabilme gücüne ___ denir.",
+        "wordBank": [
+          "yetenek",
+          "kronoloji",
+          "barkod",
+          "uyruk"
+        ],
+        "answer": "yetenek",
+        "explanation": "Bir alandaki doğal veya geliştirilmiş beceri yetenektir."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Duygularımız ve Empati Becerisi",
+      "bodyHtml": "<p>Aynı olay karşısında farklı insanlar farklı duygular yaşayabilir; örneğin yüksek bir kaydırak bir çocuğu heyecanlandırırken başka bir çocuğu korkutabilir. <strong>Empati</strong> kuran bir birey, arkadaşının korkusuyla alay etmez; onu dinler ve destekler.</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Tahtaya kalkıp şiir okurken heyecanlanıp kelimeleri karıştıran bir arkadaşına empatiyle yaklaşan bir öğrenci ne yapmalıdır?",
+        "options": [
+          "Onunla alay edip gülmek",
+          "Sırasına dönmesini söyleyip susmasını istemek",
+          "Bir daha tahtaya kalkmamasını söylemek",
+          "Onu alkışlayıp 'Heyecanlanman çok normal, çok güzel devam ettin' diyerek desteklemek"
+        ],
+        "answerIndex": 3,
+        "explanation": "Empati, karşımızdakinin duygusunu anlayıp destekleyici davranmayı gerektirir."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Dezavantajlı Bireylere Duyarlılık",
+      "bodyHtml": "<p>Toplumumuzda günlük yaşamda daha fazla desteğe ihtiyaç duyabilen <strong>dezavantajlı bireyler</strong> vardır: <strong>yaşlılar, engelli bireyler (görme, işitme, ortopedik), kronik hastalar ve ekonomik desteğe ihtiyaç duyanlar</strong>. Toplu taşımada yer vermek, görme engelli yollarına engel bırakmamak ve engelli rampalarını açık tutmak görevimizdir.</p>",
+      "activity": {
+        "type": "tf",
+        "prompt": "Kaldırımlardaki sarı kabartmalı kılavuz izlerin üzerine bisiklet veya çöp kutusu koymamak görme engelli bireylere saygının gereğidir.",
+        "answer": true,
+        "explanation": "Doğru! Kılavuz izler görme engelli yurttaşların güvenle yürümesi için yapılır."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Farklı Düşüncelere Saygı",
+      "bodyHtml": "<p>Sınıf veya aile toplantılarında herkesin aynı fikirde olması gerekmez. Farklı düşünceleri söz kesmeden dinlemek, kırıcı ifadeler kullanmamak ve ortak karara saygı göstermek <strong>demokratik birlikte yaşam</strong> kültürünün temelidir.</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Sınıf gezisi için iki farklı müze önerildiğinde en yapıcı davranış hangisidir?",
+        "options": [
+          "Her iki önerinin gerekçelerini dinleyip oylama sonucunda çıkan karara saygı duymak",
+          "Kendi fikrini kabul ettirmek için yüksek sesle tartışmak",
+          "Diğer fikri söyleyenlerle konuşmayı bırakmak",
+          "Gezinin tamamen iptal edilmesini istemek"
+        ],
+        "answerIndex": 0,
+        "explanation": "Farklı görüşleri saygıyla dinleyip ortak karara uymak birlik duygusunu korur."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Ailede, Sınıfta ve Okulda Toplumsal Birlik",
+      "bodyHtml": "<p>Toplumsal birlik önce <strong>ailede</strong> başlar, <strong>sınıfta ve okulda</strong> güçlenir. Ev işlerini paylaşmak, sınıf eşyalarını ortak sorumlulukla korumak, bayramlarda ve zor günlerde yardımlaşmak bizi güçlü bir toplum yapar.</p>",
+      "activity": {
+        "type": "tf",
+        "prompt": "Sınıf arkadaşlarımızla iş birliği yapmak ve zor durumda kalanlara destek olmak toplumsal birliği güçlendirir.",
+        "answer": true,
+        "explanation": "Doğru! Dayanışma ve iş birliği toplumsal birliğin temelidir."
+      }
+    }
+  ]
+}

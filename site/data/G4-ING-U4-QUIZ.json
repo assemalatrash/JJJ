@@ -1,0 +1,245 @@
+{
+  "meta": {
+    "id": "G4-ING-U4-QUIZ",
+    "title": "Unit 4: Free Time — Değerlendirme Sınavı",
+    "subtitle": "Hobiler, Sevdiklerimiz, Anket Yorumlama ve Diyaloglar (100 Puan)",
+    "grade": 4,
+    "subject": "İngilizce",
+    "subjectId": "ING",
+    "unit": 4,
+    "lang": "en",
+    "maxAttempts": 4,
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır."
+  },
+  "sections": [
+    {
+      "title": "Bölüm 1: Dinleme ve Anlama (Listening)",
+      "questions": [
+        {
+          "id": "u4-q-01",
+          "type": "mcq",
+          "points": 8,
+          "tts": {
+            "text": "I like reading comics and drawing pictures in my free time.",
+            "lang": "en-US",
+            "label": "Listen / Dinle"
+          },
+          "prompt": "Listen! What does the speaker like doing?",
+          "options": [
+            "Reading comics and drawing",
+            "Swimming and diving",
+            "Playing chess and tennis",
+            "Flying a kite"
+          ],
+          "answerIndex": 0,
+          "speakOptions": true,
+          "explanation": "Kayıtta <b>reading comics and drawing pictures</b> geçmektedir."
+        },
+        {
+          "id": "u4-q-02",
+          "type": "mcq",
+          "points": 8,
+          "tts": {
+            "text": "A: Do you like planting trees? B: Yes, I do! I love nature.",
+            "lang": "en-US",
+            "label": "Listen / Dinle"
+          },
+          "prompt": "Listen! Does B like planting trees?",
+          "options": [
+            "No, not at all.",
+            "Yes, B does.",
+            "Maybe.",
+            "B dislikes trees."
+          ],
+          "answerIndex": 1,
+          "explanation": "B kişisi <b>Yes, I do! I love nature</b> demektedir."
+        },
+        {
+          "id": "u4-q-03",
+          "type": "mcq",
+          "points": 7,
+          "tts": {
+            "text": "A: I like playing table tennis. B: Pardon me? Slowly, please!",
+            "lang": "en-US",
+            "label": "Listen / Dinle"
+          },
+          "prompt": "Listen! What does B want A to do?",
+          "options": [
+            "Play chess",
+            "Close the door",
+            "Speak slowly",
+            "Ride a bike"
+          ],
+          "answerIndex": 2,
+          "speakOptions": true,
+          "explanation": "<b>Slowly, please!</b> daha yavaş konuşmasını istemektedir."
+        }
+      ]
+    },
+    {
+      "title": "Bölüm 2: Görsel ve Grafik Yorumlama",
+      "questions": [
+        {
+          "id": "u4-q-04",
+          "type": "mcq",
+          "points": 7,
+          "svgHtml": "<svg viewBox=\"0 0 600 220\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:600px;border-radius:14px;background:#f0fdf4;border:2px solid #86efac;\">\n  <text x=\"300\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#166534\">4-A Class Free-Time Survey (Students)</text>\n  <g font-family=\"sans-serif\" font-size=\"13\" fill=\"#14532d\">\n    <text x=\"25\" y=\"72\" font-weight=\"bold\">Drawing</text><rect x=\"155\" y=\"54\" width=\"240\" height=\"24\" rx=\"6\" fill=\"#22c55e\"/><text x=\"408\" y=\"72\" font-weight=\"bold\">12</text>\n    <text x=\"25\" y=\"112\" font-weight=\"bold\">Playing chess</text><rect x=\"155\" y=\"94\" width=\"160\" height=\"24\" rx=\"6\" fill=\"#10b981\"/><text x=\"328\" y=\"112\" font-weight=\"bold\">8</text>\n    <text x=\"25\" y=\"152\" font-weight=\"bold\">Riding a bike</text><rect x=\"155\" y=\"134\" width=\"300\" height=\"24\" rx=\"6\" fill=\"#059669\"/><text x=\"468\" y=\"152\" font-weight=\"bold\">15</text>\n    <text x=\"25\" y=\"192\" font-weight=\"bold\">Flying a kite</text><rect x=\"155\" y=\"174\" width=\"100\" height=\"24\" rx=\"6\" fill=\"#34d399\"/><text x=\"268\" y=\"192\" font-weight=\"bold\">5</text>\n  </g>\n</svg>",
+          "prompt": "Look at the survey. Which hobby has the FEWEST (en az) students?",
+          "options": [
+            "Riding a bike",
+            "Drawing",
+            "Playing chess",
+            "Flying a kite"
+          ],
+          "answerIndex": 3,
+          "explanation": "Grafikte en az öğrenci (5) <b>Flying a kite</b> etkinliğindedir."
+        },
+        {
+          "id": "u4-q-05",
+          "type": "mcq",
+          "points": 7,
+          "svgHtml": "<svg viewBox=\"0 0 600 220\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:600px;border-radius:14px;background:#f0fdf4;border:2px solid #86efac;\">\n  <text x=\"300\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#166534\">4-A Class Free-Time Survey (Students)</text>\n  <g font-family=\"sans-serif\" font-size=\"13\" fill=\"#14532d\">\n    <text x=\"25\" y=\"72\" font-weight=\"bold\">Drawing</text><rect x=\"155\" y=\"54\" width=\"240\" height=\"24\" rx=\"6\" fill=\"#22c55e\"/><text x=\"408\" y=\"72\" font-weight=\"bold\">12</text>\n    <text x=\"25\" y=\"112\" font-weight=\"bold\">Playing chess</text><rect x=\"155\" y=\"94\" width=\"160\" height=\"24\" rx=\"6\" fill=\"#10b981\"/><text x=\"328\" y=\"112\" font-weight=\"bold\">8</text>\n    <text x=\"25\" y=\"152\" font-weight=\"bold\">Riding a bike</text><rect x=\"155\" y=\"134\" width=\"300\" height=\"24\" rx=\"6\" fill=\"#059669\"/><text x=\"468\" y=\"152\" font-weight=\"bold\">15</text>\n    <text x=\"25\" y=\"192\" font-weight=\"bold\">Flying a kite</text><rect x=\"155\" y=\"174\" width=\"100\" height=\"24\" rx=\"6\" fill=\"#34d399\"/><text x=\"268\" y=\"192\" font-weight=\"bold\">5</text>\n  </g>\n</svg>",
+          "prompt": "Look at the survey. How many students like 'Drawing'?",
+          "options": [
+            "12",
+            "8",
+            "15",
+            "5"
+          ],
+          "answerIndex": 0,
+          "explanation": "Grafikte Drawing = <b>12</b> öğrenci."
+        },
+        {
+          "id": "u4-q-06",
+          "type": "mcq",
+          "points": 7,
+          "image": "assets/img/g4_ing_u4_outdoor_hobbies.webp",
+          "prompt": "Look at the outdoor scene. Which activity is an OUTDOOR hobby?",
+          "options": [
+            "Watching TV",
+            "Flying a kite",
+            "Coloring at a desk",
+            "Reading in bed"
+          ],
+          "answerIndex": 1,
+          "speakOptions": true,
+          "explanation": "<b>Flying a kite</b> (uçurtma uçurmak) açık hava etkinliğidir."
+        },
+        {
+          "id": "u4-q-07",
+          "type": "numeric",
+          "points": 7,
+          "svgHtml": "<svg viewBox=\"0 0 600 220\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:600px;border-radius:14px;background:#f0fdf4;border:2px solid #86efac;\">\n  <text x=\"300\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#166534\">4-A Class Free-Time Survey (Students)</text>\n  <g font-family=\"sans-serif\" font-size=\"13\" fill=\"#14532d\">\n    <text x=\"25\" y=\"72\" font-weight=\"bold\">Drawing</text><rect x=\"155\" y=\"54\" width=\"240\" height=\"24\" rx=\"6\" fill=\"#22c55e\"/><text x=\"408\" y=\"72\" font-weight=\"bold\">12</text>\n    <text x=\"25\" y=\"112\" font-weight=\"bold\">Playing chess</text><rect x=\"155\" y=\"94\" width=\"160\" height=\"24\" rx=\"6\" fill=\"#10b981\"/><text x=\"328\" y=\"112\" font-weight=\"bold\">8</text>\n    <text x=\"25\" y=\"152\" font-weight=\"bold\">Riding a bike</text><rect x=\"155\" y=\"134\" width=\"300\" height=\"24\" rx=\"6\" fill=\"#059669\"/><text x=\"468\" y=\"152\" font-weight=\"bold\">15</text>\n    <text x=\"25\" y=\"192\" font-weight=\"bold\">Flying a kite</text><rect x=\"155\" y=\"174\" width=\"100\" height=\"24\" rx=\"6\" fill=\"#34d399\"/><text x=\"268\" y=\"192\" font-weight=\"bold\">5</text>\n  </g>\n</svg>",
+          "prompt": "Look at the survey. How many students like 'Riding a bike' (15) and 'Flying a kite' (5) in total?",
+          "answer": 20,
+          "tolerance": 0,
+          "explanation": "15 + 5 = <b>20</b> öğrenci."
+        }
+      ]
+    },
+    {
+      "title": "Bölüm 3: Diyalog ve Bağlam İçi Kullanım",
+      "questions": [
+        {
+          "id": "u4-q-08",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Ada: Do you like coloring books?\nEren: ______ I like drawing pictures, too!",
+          "options": [
+            "No, I don't.",
+            "Sorry, not right now.",
+            "Yes, I do.",
+            "I am German."
+          ],
+          "answerIndex": 2,
+          "speakOptions": true,
+          "explanation": "Olumlu devam cümlesi olduğu için <b>Yes, I do</b> doğrudur."
+        },
+        {
+          "id": "u4-q-09",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Yaren: I like swimming, ______ I don't like playing chess.",
+          "options": [
+            "where",
+            "whose",
+            "may",
+            "but"
+          ],
+          "answerIndex": 3,
+          "speakOptions": true,
+          "explanation": "Sevilen ve sevilmeyen iki durumu <b>but</b> (ama) ile bağlarız."
+        },
+        {
+          "id": "u4-q-10",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Choose the WRONG response!\nA: Do you like playing table tennis?",
+          "options": [
+            "It is in the north.",
+            "Yes, I do.",
+            "No, I don't.",
+            "Yes, it is fun!"
+          ],
+          "answerIndex": 0,
+          "speakOptions": true,
+          "explanation": "<b>It is in the north</b> yön cevabıdır, hobi sorusuna uymaz."
+        },
+        {
+          "id": "u4-q-11",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "A: Say that again, please.\nB: Sure! I like ______ comics.",
+          "options": [
+            "riding",
+            "reading",
+            "flying",
+            "planting"
+          ],
+          "answerIndex": 1,
+          "speakOptions": true,
+          "explanation": "Çizgi roman okumak = <b>reading comics</b>."
+        },
+        {
+          "id": "u4-q-12",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Which sentence has the SAME meaning as 'I don't like singing'?",
+          "options": [
+            "I like singing.",
+            "I can sing.",
+            "I dislike singing.",
+            "May I sing?"
+          ],
+          "answerIndex": 2,
+          "speakOptions": true,
+          "explanation": "<b>I don't like</b> = <b>I dislike</b> (Sevmem)."
+        },
+        {
+          "id": "u4-q-13",
+          "type": "mcq",
+          "points": 7,
+          "image": "assets/img/g4_ing_u4_indoor_hobbies.webp",
+          "prompt": "Which game do you play with black and white pieces on a board?",
+          "options": [
+            "kite",
+            "bike",
+            "rope",
+            "chess"
+          ],
+          "answerIndex": 3,
+          "speakOptions": true,
+          "explanation": "Siyah beyaz taşlarla tahtada oynanan oyun <b>chess</b> (satranç) tir."
+        },
+        {
+          "id": "u4-q-14",
+          "type": "tf",
+          "points": 7,
+          "prompt": "True or False: 'Pardon me?' is a polite way to ask someone to repeat.",
+          "answer": true,
+          "explanation": "Doğru! <b>Pardon me?</b> kibarca tekrar isteme ifadesidir."
+        }
+      ]
+    }
+  ]
+}

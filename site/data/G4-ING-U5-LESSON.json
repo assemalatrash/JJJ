@@ -1,0 +1,552 @@
+{
+  "meta": {
+    "id": "G4-ING-U5-LESSON",
+    "title": "Unit 5: My Day — Hazırlık ve Etkileşimli Ders",
+    "subtitle": "Günlük Rutinler, Günün Bölümleri, Haftanın Günleri ve Saatleri Söyleme",
+    "grade": 4,
+    "subject": "İngilizce",
+    "subjectId": "ING",
+    "unit": 5,
+    "lang": "en",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır."
+  },
+  "cheatSheetHtml": "<h3>📌 Unit 5: My Day — Özet Bilgi Kartı</h3><ul><li><strong>Günlük Rutinler:</strong> <b>wake up</b> (uyanmak), <b>wash my face</b> (yüz yıkamak), <b>brush my teeth</b> (diş fırçalamak), <b>get dressed</b> (giyinmek), <b>have breakfast</b> (kahvaltı yapmak), <b>go to school</b> (okula gitmek), <b>do homework</b> (ödev yapmak), <b>go to bed</b> (yatmak).</li><li><strong>Günün Bölümleri:</strong> <b>in the morning</b> (sabah), <b>in the afternoon</b> (öğleden sonra), <b>in the evening</b> (akşam), <b>at night</b> (gece).</li><li><strong>Saat Sorma ve Söyleme:</strong> <b>What time is it?</b> → <b>It is seven o'clock</b> (07:00) • <b>It is half past eight</b> (08:30) • <b>It is quarter past nine</b> (09:15).</li><li><strong>Rutin Sorma:</strong> <b>What do you do in the morning?</b> → <b>I wake up at seven o'clock.</b></li><li><strong>Haftanın Günleri:</strong> <b>Monday, Tuesday, Wednesday, Thursday, Friday</b> (Hafta içi) • <b>Saturday, Sunday</b> (Hafta sonu).</li></ul>",
+  "slides": [
+    {
+      "id": "u5-l-01",
+      "stage": "A",
+      "badge": "Aşama A • Hazırlık 1/5",
+      "title": "Good Morning! (Güne Başlarken)",
+      "curiosityHook": "☀️ Sabah güneş odana dolduğunda ilk ne yaparsın? İngilizce günlük rutinini anlatmaya hazır mısın?",
+      "image": "assets/img/g4_ing_u5_cover.webp",
+      "imageCaption": "Güneşli bir sabahta uyanan mutlu öğrenci.",
+      "tts": {
+        "text": "Good morning! I wake up at seven o'clock!",
+        "lang": "en-US",
+        "label": "Dinle"
+      },
+      "bodyHtml": "<p>Bu ünitede sabah uyanıp gece yatana kadar yaptığımız işleri ve saatleri İngilizce anlatacağız!</p>",
+      "activity": {
+        "type": "predict",
+        "title": "İlk Tahmin!",
+        "prompt": "'I wake up at seven o'clock.' cümlesi ne anlama gelir?",
+        "options": [
+          "Saat yedide uyanırım.",
+          "Saat yedide uyurum.",
+          "Yedi kitabım var.",
+          "Okula gitmem."
+        ],
+        "answerIndex": 0,
+        "hint": "<b>wake up</b> = uyanmak, <b>seven</b> = yedi.",
+        "explanation": "Harika! <b>I wake up at seven o'clock</b> = Saat yedide uyanırım."
+      }
+    },
+    {
+      "id": "u5-l-02",
+      "stage": "A",
+      "badge": "Aşama A • Hazırlık 2/5",
+      "title": "Numbers for the Clock (Saat İçin Sayıları Hatırla!)",
+      "curiosityHook": "🔢 1. ünitede 1–50 arası sayıları öğrenmiştik. Saat okurken 1'den 12'ye kadar olan sayılar çok işimize yarayacak!",
+      "activity": {
+        "type": "matchPairs",
+        "title": "Saat Sayılarını Eşleştir",
+        "prompt": "Rakamı İngilizce yazılışıyla eşleştir:",
+        "pairs": [
+          {
+            "id": "t1",
+            "left": "7",
+            "right": "seven",
+            "tts": "seven"
+          },
+          {
+            "id": "t2",
+            "left": "8",
+            "right": "eight",
+            "tts": "eight"
+          },
+          {
+            "id": "t3",
+            "left": "11",
+            "right": "eleven",
+            "tts": "eleven"
+          },
+          {
+            "id": "t4",
+            "left": "12",
+            "right": "twelve",
+            "tts": "twelve"
+          }
+        ],
+        "explanation": "Süper! Saat sayılarının hepsi hafızanda!"
+      }
+    },
+    {
+      "id": "u5-l-03",
+      "stage": "A",
+      "badge": "Aşama A • Hazırlık 3/5",
+      "title": "Morning or Night? (Sabah mı, Gece mi?)",
+      "curiosityHook": "🌙 Yıldızlar gökyüzünde parlarken 'Good morning!' mi deriz yoksa 'Good night!' mı?",
+      "image": "assets/img/g4_ing_u5_evening_night.webp",
+      "imageCaption": "Yıldızlı gecede odasında ders çalışan öğrenci.",
+      "activity": {
+        "type": "tf",
+        "title": "Doğru mu, Yanlış mı?",
+        "prompt": "'At night' ifadesi 'geceleyin' anlamına gelir.",
+        "answer": true,
+        "hint": "<b>Good night</b> = İyi geceler!",
+        "explanation": "Doğru! <b>at night</b> = geceleyin."
+      }
+    },
+    {
+      "id": "u5-l-04",
+      "stage": "A",
+      "badge": "Aşama A • Hazırlık 4/5",
+      "title": "Listen to the Morning Routine!",
+      "curiosityHook": "🎧 Bakalım arkadaşımız sabah kahvaltıdan önce ne yapıyor?",
+      "image": "assets/img/g4_ing_u5_morning_routine.webp",
+      "imageCaption": "Sabah rutini: diş fırçalama, kahvaltı ve okula yürüyüş.",
+      "activity": {
+        "type": "listeningMcq",
+        "title": "Dinle ve Seç",
+        "tts": {
+          "text": "In the morning, I brush my teeth and have breakfast!",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "prompt": "Konuşan çocuk sabahları hangi iki şeyi yapıyor?",
+        "options": [
+          "Dişlerini fırçalıyor ve kahvaltı yapıyor",
+          "Ödev yapıyor ve uyuyor",
+          "Satranç oynuyor ve yüzüyor",
+          "Uçurtma uçuruyor ve ağaç dikiyor"
+        ],
+        "answerIndex": 0,
+        "showTranscriptOnSuccess": true,
+        "hint": "<b>brush my teeth</b> = dişlerimi fırçalarım, <b>have breakfast</b> = kahvaltı yaparım.",
+        "explanation": "Harika! Sağlıklı bir sabah rutini!"
+      }
+    },
+    {
+      "id": "u5-l-05",
+      "stage": "A",
+      "badge": "Aşama A • Hazırlık 5/5",
+      "title": "School Days vs. Weekend (Okul Günleri ve Hafta Sonu)",
+      "curiosityHook": "📅 Haftada kaç gün okula gidiyoruz, hangi günler tatil? İngilizce günleri keşfetmeye hazır mısın?",
+      "activity": {
+        "type": "mcq",
+        "title": "Hafta Sonu Tahmini",
+        "prompt": "İngilizcede 'Pazar' günü hangisidir?",
+        "options": [
+          "Sunday",
+          "Monday",
+          "Wednesday",
+          "Friday"
+        ],
+        "answerIndex": 0,
+        "speakOptions": true,
+        "hint": "<b>Sun</b> (Güneş) + <b>day</b> (gün) = Pazar!",
+        "explanation": "Tebrikler! Hazırlık bitti, şimdi günümüzü saat saat planlayalım!"
+      }
+    },
+    {
+      "id": "u5-l-06",
+      "stage": "B",
+      "badge": "Aşama B • Ders 1/10",
+      "title": "Morning Routines (Sabah Rutinleri)",
+      "image": "assets/img/g4_ing_u5_morning_routine.webp",
+      "tts": {
+        "text": "wake up, wash my face, brush my teeth, get dressed, have breakfast, go to school",
+        "lang": "en-US",
+        "label": "Dinle"
+      },
+      "bodyHtml": "<p>Sabah uyandıktan okula gidene kadar yaptığımız işleri sesleriyle öğrenelim:</p>",
+      "ideaCards": [
+        {
+          "title": "wake up",
+          "text": "uyanmak",
+          "tts": "wake up"
+        },
+        {
+          "title": "wash my face",
+          "text": "yüzümü yıkamak",
+          "tts": "wash my face"
+        },
+        {
+          "title": "brush my teeth",
+          "text": "dişlerimi fırçalamak",
+          "tts": "brush my teeth"
+        },
+        {
+          "title": "have breakfast",
+          "text": "kahvaltı yapmak",
+          "tts": "have breakfast"
+        },
+        {
+          "title": "go to school",
+          "text": "okula gitmek",
+          "tts": "go to school"
+        }
+      ],
+      "activity": {
+        "type": "matchPairs",
+        "title": "Sabah Rutinlerini Eşleştir",
+        "prompt": "Sabah rutinlerini Türkçeleriyle eşleştir:",
+        "pairs": [
+          {
+            "id": "m1",
+            "left": "wake up",
+            "right": "uyanmak",
+            "tts": "wake up"
+          },
+          {
+            "id": "m2",
+            "left": "wash my face",
+            "right": "yüzümü yıkamak",
+            "tts": "wash my face"
+          },
+          {
+            "id": "m3",
+            "left": "have breakfast",
+            "right": "kahvaltı yapmak",
+            "tts": "have breakfast"
+          },
+          {
+            "id": "m4",
+            "left": "go to school",
+            "right": "okula gitmek",
+            "tts": "go to school"
+          }
+        ],
+        "explanation": "Harika! Sabah rutinleri tamamdır!"
+      }
+    },
+    {
+      "id": "u5-l-07",
+      "stage": "B",
+      "badge": "Aşama B • Ders 2/10",
+      "title": "Afternoon & Evening Routines (Öğleden Sonra ve Akşam)",
+      "image": "assets/img/g4_ing_u5_evening_night.webp",
+      "tts": {
+        "text": "have lunch, meet my friends, do homework, have dinner, read a book, go to bed",
+        "lang": "en-US",
+        "label": "Dinle"
+      },
+      "bodyHtml": "<p>Okul sonrası ve akşam yaptığımız günlük işler:</p>",
+      "ideaCards": [
+        {
+          "title": "have lunch",
+          "text": "öğle yemeği yemek",
+          "tts": "have lunch"
+        },
+        {
+          "title": "do homework",
+          "text": "ödev yapmak",
+          "tts": "do homework"
+        },
+        {
+          "title": "have dinner",
+          "text": "akşam yemeği yemek",
+          "tts": "have dinner"
+        },
+        {
+          "title": "go to bed",
+          "text": "yatmak / uyumaya gitmek",
+          "tts": "go to bed"
+        }
+      ],
+      "activity": {
+        "type": "fillBlank",
+        "title": "Akşam Rutini",
+        "prompt": "In the evening, I ___ my homework at my desk.",
+        "wordBank": [
+          "do",
+          "wake",
+          "brush",
+          "wash"
+        ],
+        "answer": "do",
+        "tts": {
+          "text": "In the evening, I do my homework at my desk.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "Ödev yapmak = <b>do homework</b>.",
+        "explanation": "Süper! <b>do my homework</b> = ödevimi yaparım."
+      }
+    },
+    {
+      "id": "u5-l-08",
+      "stage": "B",
+      "badge": "Aşama B • Ders 3/10",
+      "title": "Parts of the Day (Günün Bölümleri)",
+      "formulaBoxHtml": "<code>in the morning</code> (sabah) • <code>in the afternoon</code> (öğleden sonra) • <code>in the evening</code> (akşam) • <code>at night</code> (gece)",
+      "tts": {
+        "text": "in the morning, in the afternoon, in the evening, at night",
+        "lang": "en-US",
+        "label": "Dinle"
+      },
+      "bodyHtml": "<p>Dikkat et: Sabah, öğleden sonra ve akşam için <b>in the ...</b>, gece için ise <b>at night</b> deriz!</p>",
+      "activity": {
+        "type": "mcq",
+        "title": "Doğru Zaman İfadesi",
+        "prompt": "I go to bed at nine o'clock ______.",
+        "options": [
+          "at night",
+          "in the morning",
+          "in the afternoon",
+          "on Monday morning"
+        ],
+        "answerIndex": 0,
+        "speakOptions": true,
+        "hint": "Uyumaya gece (<b>at night</b>) gideriz!",
+        "explanation": "Doğru! <b>at night</b> = geceleyin."
+      }
+    },
+    {
+      "id": "u5-l-09",
+      "stage": "B",
+      "badge": "Aşama B • Ders 4/10",
+      "title": "Telling the Time (Saat Kaç?)",
+      "svgHtml": "<svg viewBox=\"0 0 600 200\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:600px;border-radius:14px;background:#fefce8;border:2px solid #fde047;\">\n  <text x=\"300\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#854d0e\">Telling the Time (Saatleri Söyleme)</text>\n  <g font-family=\"sans-serif\" text-anchor=\"middle\">\n    <circle cx=\"110\" cy=\"105\" r=\"52\" fill=\"#fff\" stroke=\"#ca8a04\" stroke-width=\"3\"/>\n    <text x=\"110\" y=\"67\" font-size=\"11\" font-weight=\"bold\" fill=\"#713f12\">12</text>\n    <text x=\"150\" y=\"109\" font-size=\"11\" font-weight=\"bold\" fill=\"#713f12\">3</text>\n    <text x=\"110\" y=\"150\" font-size=\"11\" font-weight=\"bold\" fill=\"#713f12\">6</text>\n    <text x=\"70\" y=\"109\" font-size=\"11\" font-weight=\"bold\" fill=\"#713f12\">9</text>\n    <line x1=\"110\" y1=\"105\" x2=\"110\" y2=\"72\" stroke=\"#0284c7\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n    <line x1=\"110\" y1=\"105\" x2=\"90\" y2=\"128\" stroke=\"#dc2626\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n    <circle cx=\"110\" cy=\"105\" r=\"4\" fill=\"#1e293b\"/>\n    <text x=\"110\" y=\"180\" font-size=\"13\" font-weight=\"bold\" fill=\"#854d0e\">07:00 — seven o'clock</text>\n\n    <circle cx=\"300\" cy=\"105\" r=\"52\" fill=\"#fff\" stroke=\"#ca8a04\" stroke-width=\"3\"/>\n    <text x=\"300\" y=\"67\" font-size=\"11\" font-weight=\"bold\" fill=\"#713f12\">12</text>\n    <text x=\"340\" y=\"109\" font-size=\"11\" font-weight=\"bold\" fill=\"#713f12\">3</text>\n    <text x=\"300\" y=\"150\" font-size=\"11\" font-weight=\"bold\" fill=\"#713f12\">6</text>\n    <text x=\"260\" y=\"109\" font-size=\"11\" font-weight=\"bold\" fill=\"#713f12\">9</text>\n    <line x1=\"300\" y1=\"105\" x2=\"300\" y2=\"138\" stroke=\"#0284c7\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n    <line x1=\"300\" y1=\"105\" x2=\"274\" y2=\"118\" stroke=\"#dc2626\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n    <circle cx=\"300\" cy=\"105\" r=\"4\" fill=\"#1e293b\"/>\n    <text x=\"300\" y=\"180\" font-size=\"13\" font-weight=\"bold\" fill=\"#854d0e\">08:30 — half past eight</text>\n\n    <circle cx=\"490\" cy=\"105\" r=\"52\" fill=\"#fff\" stroke=\"#ca8a04\" stroke-width=\"3\"/>\n    <text x=\"490\" y=\"67\" font-size=\"11\" font-weight=\"bold\" fill=\"#713f12\">12</text>\n    <text x=\"530\" y=\"109\" font-size=\"11\" font-weight=\"bold\" fill=\"#713f12\">3</text>\n    <text x=\"490\" y=\"150\" font-size=\"11\" font-weight=\"bold\" fill=\"#713f12\">6</text>\n    <text x=\"450\" y=\"109\" font-size=\"11\" font-weight=\"bold\" fill=\"#713f12\">9</text>\n    <line x1=\"490\" y1=\"105\" x2=\"522\" y2=\"105\" stroke=\"#0284c7\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n    <line x1=\"490\" y1=\"105\" x2=\"465\" y2=\"102\" stroke=\"#dc2626\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n    <circle cx=\"490\" cy=\"105\" r=\"4\" fill=\"#1e293b\"/>\n    <text x=\"490\" y=\"180\" font-size=\"13\" font-weight=\"bold\" fill=\"#854d0e\">09:15 — quarter past nine</text>\n  </g>\n</svg>",
+      "formulaBoxHtml": "<b>Soru:</b> <code>What time is it?</code><br/><b>Tam saat:</b> <code>It is seven o'clock.</code> • <b>Buçuk:</b> <code>It is half past eight.</code> • <b>Çeyrek geçe:</b> <code>It is quarter past nine.</code>",
+      "tts": {
+        "text": "What time is it? It is seven o'clock. It is half past eight. It is quarter past nine.",
+        "lang": "en-US",
+        "label": "Saatleri Dinle"
+      },
+      "bodyHtml": "<p>Yukarıdaki 3 saati dikkatlice incele ve seslerini dinle!</p>",
+      "activity": {
+        "type": "mcq",
+        "title": "Saati Oku",
+        "prompt": "Saat 08:30 olduğunda İngilizce nasıl söyleriz?",
+        "options": [
+          "It is half past eight.",
+          "It is eight o'clock.",
+          "It is quarter past eight.",
+          "It is seven o'clock."
+        ],
+        "answerIndex": 0,
+        "speakOptions": true,
+        "hint": "Buçuk = <b>half past</b>!",
+        "explanation": "Mükemmel! 08:30 = <b>It is half past eight.</b>"
+      }
+    },
+    {
+      "id": "u5-l-10",
+      "stage": "B",
+      "badge": "Aşama B • Ders 5/10",
+      "title": "Asking About Daily Routines (Saat Kaçta Yaparsın?)",
+      "formulaBoxHtml": "<b>Soru:</b> <code>What time do you wake up?</code><br/><b>Cevap:</b> <code>I wake up at seven o'clock.</code> (Saatlerden önce <b>at</b> kullanılır!)",
+      "tts": {
+        "text": "What time do you go to school? I go to school at eight o'clock.",
+        "lang": "en-US",
+        "label": "Dinle"
+      },
+      "bodyHtml": "<p>Bir işi saat kaçta yaptığımızı söylerken saatten önce her zaman <b>at</b> kullanırız.</p>",
+      "activity": {
+        "type": "wordOrder",
+        "title": "Saat Sorma Cümlesi",
+        "prompt": "'Saat kaç?' sorusunu kelimeleri sıralayarak oluştur:",
+        "words": [
+          "What",
+          "time",
+          "is",
+          "it?"
+        ],
+        "tts": {
+          "text": "What time is it?",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "explanation": "Harika! <b>What time is it?</b> = Saat kaç?",
+        "answer": "What time is it?"
+      }
+    },
+    {
+      "id": "u5-l-11",
+      "stage": "B",
+      "badge": "Aşama B • Ders 6/10",
+      "title": "Days of the Week (Haftanın 7 Günü)",
+      "tts": {
+        "text": "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday!",
+        "lang": "en-US",
+        "label": "Günleri Dinle"
+      },
+      "bodyHtml": "<p>Haftanın 7 gününü sesleriyle sırayla öğrenelim! Günlerden önce <b>on</b> kullanırız (<i>on Monday</i>).</p>",
+      "ideaCards": [
+        {
+          "title": "Monday & Tuesday",
+          "text": "Pazartesi ve Salı",
+          "tts": "Monday, Tuesday"
+        },
+        {
+          "title": "Wednesday & Thursday",
+          "text": "Çarşamba ve Perşembe",
+          "tts": "Wednesday, Thursday"
+        },
+        {
+          "title": "Friday",
+          "text": "Cuma",
+          "tts": "Friday"
+        },
+        {
+          "title": "Saturday & Sunday",
+          "text": "Cumartesi ve Pazar (Hafta Sonu)",
+          "tts": "Saturday, Sunday"
+        }
+      ],
+      "activity": {
+        "type": "fillBlank",
+        "title": "Sıradaki Günü Bul",
+        "prompt": "Monday, Tuesday, ___, Thursday, Friday!",
+        "wordBank": [
+          "Wednesday",
+          "Sunday",
+          "Saturday",
+          "Morning"
+        ],
+        "answer": "Wednesday",
+        "tts": {
+          "text": "Wednesday",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "Salı ile Perşembe arasındaki gün: Çarşamba!",
+        "explanation": "Süper! <b>Wednesday</b> = Çarşamba."
+      }
+    },
+    {
+      "id": "u5-l-12",
+      "stage": "B",
+      "badge": "Aşama B • Ders 7/10",
+      "title": "My Weekly Schedule (Haftalık Programım)",
+      "tableHtml": "<table class='jjj-table'><thead><tr><th>Day</th><th>Activity</th><th>Time</th></tr></thead><tbody><tr><td>Monday</td><td>Go to school</td><td>08:30</td></tr><tr><td>Wednesday</td><td>Play chess club</td><td>15:00</td></tr><tr><td>Saturday</td><td>Visit grandparents</td><td>11:00</td></tr></tbody></table>",
+      "bodyHtml": "<p>Aile büyüklerimizi hafta sonları ziyaret etmek güzel bir geleneğimizdir! Tabloyu incele ve soruyu yanıtla.</p>",
+      "activity": {
+        "type": "mcq",
+        "title": "Programı Oku",
+        "prompt": "Tabloya göre 'Visit grandparents' (Büyükanne ve büyükbabayı ziyaret) hangi gündür?",
+        "options": [
+          "Saturday",
+          "Monday",
+          "Wednesday",
+          "Friday"
+        ],
+        "answerIndex": 0,
+        "speakOptions": true,
+        "hint": "Tablonun en alt satırına bak!",
+        "explanation": "Doğru! <b>on Saturday at eleven o'clock</b>."
+      }
+    },
+    {
+      "id": "u5-l-13",
+      "stage": "B",
+      "badge": "Aşama B • Ders 8/10",
+      "title": "Listen and Match the Time!",
+      "bodyHtml": "<p>Dinleme becerimizi sınayalım! Ali'nin sabah kahvaltı saatini yakala.</p>",
+      "activity": {
+        "type": "listeningMcq",
+        "title": "Kahvaltı Saatini Bul",
+        "tts": {
+          "text": "I wake up at seven o'clock, and I have breakfast at half past seven!",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "prompt": "Ali kahvaltısını saat kaçta yapıyor?",
+        "options": [
+          "07:30 (half past seven)",
+          "07:00 (seven o'clock)",
+          "08:30 (half past eight)",
+          "09:15 (quarter past nine)"
+        ],
+        "answerIndex": 0,
+        "showTranscriptOnSuccess": true,
+        "hint": "<i>'have breakfast at...'</i> kısmını dinle!",
+        "explanation": "Harika! <b>half past seven = 07:30</b>."
+      }
+    },
+    {
+      "id": "u5-l-14",
+      "stage": "B",
+      "badge": "Aşama B • Ders 9/10",
+      "title": "Sort It Out: Morning vs. Evening!",
+      "bodyHtml": "<p>Günlük rutinleri <b>Morning</b> (Sabah) ve <b>Evening / Night</b> (Akşam/Gece) kutularına ayıralım!</p>",
+      "activity": {
+        "type": "sortBuckets",
+        "title": "Kutulara Ayır",
+        "prompt": "Her rutini doğru zamana yerleştir:",
+        "buckets": [
+          {
+            "id": "am",
+            "label": "☀️ Morning (Sabah)"
+          },
+          {
+            "id": "pm",
+            "label": "🌙 Evening & Night (Akşam/Gece)"
+          }
+        ],
+        "items": [
+          {
+            "id": "r1",
+            "text": "wake up",
+            "bucket": "am"
+          },
+          {
+            "id": "r2",
+            "text": "have dinner",
+            "bucket": "pm"
+          },
+          {
+            "id": "r3",
+            "text": "have breakfast",
+            "bucket": "am"
+          },
+          {
+            "id": "r4",
+            "text": "go to bed",
+            "bucket": "pm"
+          },
+          {
+            "id": "r5",
+            "text": "go to school",
+            "bucket": "am"
+          },
+          {
+            "id": "r6",
+            "text": "do evening homework",
+            "bucket": "pm"
+          }
+        ],
+        "explanation": "Mükemmel! Günlük akışı kusursuz sıraladın!"
+      }
+    },
+    {
+      "id": "u5-l-15",
+      "stage": "B",
+      "badge": "Aşama B • Ders 10/10",
+      "title": "A Busy Day! (Ders Sonu Senaryosu)",
+      "image": "assets/img/g4_ing_u5_cover.webp",
+      "bodyHtml": "<p>Zeynep'in gününü dinle ve gece kaçta yattığını bul!</p>",
+      "activity": {
+        "type": "listeningMcq",
+        "title": "Günü Dinle",
+        "tts": {
+          "text": "On weekdays, I go to school at eight o'clock. In the evening, I read a book and go to bed at nine o'clock.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "prompt": "Zeynep saat kaçta yatağa gidiyor (go to bed)?",
+        "options": [
+          "09:00 (nine o'clock)",
+          "08:00 (eight o'clock)",
+          "07:00 (seven o'clock)",
+          "10:00 (ten o'clock)"
+        ],
+        "answerIndex": 0,
+        "showTranscriptOnSuccess": true,
+        "hint": "Son cümlede <b>go to bed at...</b> ifadesini dinle.",
+        "explanation": "Tebrikler! Unit 5 dersini başarıyla tamamladın!"
+      }
+    }
+  ]
+}

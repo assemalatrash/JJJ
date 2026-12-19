@@ -1,0 +1,250 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Türkçe",
+    "subjectId": "TUR",
+    "unit": 3,
+    "lang": "tr",
+    "coverImage": "assets/img/g4_tur_u3_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-TUR-U3-QUIZ",
+    "title": "3. Tema: Erdemler — Değerlendirme Sınavı",
+    "subtitle": "Deyimler ve Atasözleri • Hikâye Unsurları • Uygun Başlık • Yay Ayraç, Eğik ve Kısa Çizgi • Büyük Harflerin Yazımı",
+    "maxAttempts": 4
+  },
+  "sections": [
+    {
+      "title": "1. Bölüm: Deyimler, Atasözleri ve Hikâye Unsurları",
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "'Bir elin nesi var, iki elin sesi var.' atasözü hangi değeri vurgular?",
+          "options": [
+            "Hızlı koşmak",
+            "Tek başına çalışmak",
+            "İş birliği ve dayanışma",
+            "Sessiz kalmak"
+          ],
+          "answerIndex": 2,
+          "explanation": "Bu atasözü birlikte çalışmanın ve dayanışmanın gücünü anlatır."
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "'Öğretmen masalı anlatırken bütün sınıf kulak kesildi.' cümlesindeki deyimin anlamı nedir?",
+          "options": [
+            "Çok gürültü yapmak",
+            "Dışarı bakmak",
+            "Uyumak istemek",
+            "Büyük bir dikkatle dinlemek"
+          ],
+          "answerIndex": 3,
+          "explanation": "'Kulak kesilmek' büyük bir dikkatle dinlemek anlamındadır."
+        },
+        {
+          "id": "q3",
+          "type": "tf",
+          "points": 7,
+          "prompt": "Deyimlerdeki kelimelerin yerine eş anlamlılarını koyarak deyimi değiştirebiliriz.",
+          "answer": false,
+          "explanation": "Deyimler kalıplaşmış sözlerdir; kelimeleri değiştirilemez."
+        },
+        {
+          "id": "q4",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "'Sabahın erken saatlerinde Ece, köydeki dedesinin bahçesinde kiraz topladı.' cümlesinde hikâyenin ZAMAN unsuru hangisidir?",
+          "options": [
+            "Sabahın erken saatleri",
+            "Ece",
+            "Köydeki bahçe",
+            "Kiraz toplamak"
+          ],
+          "answerIndex": 0,
+          "explanation": "Olayın ne zaman gerçekleştiğini bildiren ifade 'Sabahın erken saatleri'dir."
+        },
+        {
+          "id": "q5",
+          "type": "fillBlank",
+          "points": 7,
+          "prompt": "Uzun deneyimlerden doğan ve öğüt veren kalıplaşmış sözlere ____ denir.",
+          "wordBank": [
+            "atasözü",
+            "deyim",
+            "bilmece",
+            "tekerleme"
+          ],
+          "answer": "atasözü",
+          "explanation": "Atasözleri öğüt ve genel kural bildirir."
+        },
+        {
+          "id": "q6",
+          "type": "sortBuckets",
+          "points": 8,
+          "prompt": "Sözleri 'Atasözü' veya 'Deyim' olarak ayır.",
+          "buckets": [
+            {
+              "id": "a",
+              "label": "Atasözü"
+            },
+            {
+              "id": "d",
+              "label": "Deyim"
+            }
+          ],
+          "items": [
+            {
+              "id": "i1",
+              "label": "Damlaya damlaya göl olur.",
+              "bucketId": "a",
+              "bucket": "a"
+            },
+            {
+              "id": "i2",
+              "label": "Gözüne girmek",
+              "bucketId": "d",
+              "bucket": "d"
+            },
+            {
+              "id": "i3",
+              "label": "Ayağını yorganına göre uzat.",
+              "bucketId": "a",
+              "bucket": "a"
+            },
+            {
+              "id": "i4",
+              "label": "Ağzı kulaklarına varmak",
+              "bucketId": "d",
+              "bucket": "d"
+            }
+          ],
+          "explanation": "Öğüt veren tam yargılar atasözü, durum anlatan kalıplar deyimdir."
+        },
+        {
+          "id": "q7",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Aşağıdakilerden hangisi hikâyenin dört temel unsurundan biri DEĞİLDİR?",
+          "options": [
+            "Olay",
+            "Kaynakça",
+            "Zaman",
+            "Yer (Mekân)"
+          ],
+          "answerIndex": 1,
+          "explanation": "Kaynakça kitabın bölümüdür; hikâye unsurları olay, yer, zaman ve varlık kadrosudur."
+        }
+      ]
+    },
+    {
+      "title": "2. Bölüm: Noktalama ve Büyük Harflerin Yazımı",
+      "questions": [
+        {
+          "id": "q8",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Aşağıdakilerin hangisinde eğik çizgi (/) DOĞRU kullanılmıştır?",
+          "options": [
+            "Merhaba / nasılsın?",
+            "Bugün / hava güneşli.",
+            "Adres: Çiçek Sok. No: 7/3",
+            "Elma / armut / muz."
+          ],
+          "answerIndex": 2,
+          "explanation": "Adreslerde apartman ve daire numarası arasında eğik çizgi kullanılır."
+        },
+        {
+          "id": "q9",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "'Satır sonuna sığmayan kelimeleri bölerken' hangi noktalama işareti kullanılır?",
+          "options": [
+            "Yay ayraç ( )",
+            "Üç nokta (...)",
+            "Eğik çizgi (/)",
+            "Kısa çizgi (-)"
+          ],
+          "answerIndex": 3,
+          "explanation": "Kelimeler satır sonunda hecelerinden kısa çizgi (-) ile bölünür."
+        },
+        {
+          "id": "q10",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Aşağıdaki cümlelerin hangisinde büyük harflerin yazımında YANLIŞLIK vardır?",
+          "options": [
+            "Yarın ankara'dan teyzem gelecek.",
+            "Mars, Güneş sistemindeki bir gezegendir.",
+            "Kedim Mırnav sütünü içti.",
+            "23 Nisan Ulusal Egemenlik ve Çocuk Bayramı'nı kutladık."
+          ],
+          "answerIndex": 0,
+          "explanation": "Şehir adı olan 'Ankara' büyük harfle başlamalıdır."
+        },
+        {
+          "id": "q11",
+          "type": "tf",
+          "points": 7,
+          "prompt": "'Penceremden içeri sıcak güneş ışığı doldu.' cümlesinde 'güneş' kelimesi küçük harfle yazılır.",
+          "answer": true,
+          "explanation": "Gök bilimi terimi dışında kullanıldığında 'güneş' küçük harfle yazılır."
+        },
+        {
+          "id": "q12",
+          "type": "fillBlank",
+          "points": 7,
+          "prompt": "Tiyatro metinlerinde konuşanın hareketlerini göstermek için ____ kullanılır.",
+          "wordBank": [
+            "yay ayraç ( )",
+            "kısa çizgi (-)",
+            "eğik çizgi (/)",
+            "nokta (.)"
+          ],
+          "answer": "yay ayraç ( )",
+          "explanation": "Tiyatroda sahne ve hareket açıklamaları yay ayraç içinde verilir."
+        },
+        {
+          "id": "q13",
+          "type": "matchPairs",
+          "points": 8,
+          "prompt": "İşaretleri doğru örnekleriyle eşleştir.",
+          "pairs": [
+            {
+              "id": "p1",
+              "left": "Yay ayraç ( )",
+              "right": "öykü (hikâye)"
+            },
+            {
+              "id": "p2",
+              "left": "Eğik çizgi (/)",
+              "right": "12/04/2026"
+            },
+            {
+              "id": "p3",
+              "left": "Kısa çizgi (-)",
+              "right": "İzmir-Aydın yolu"
+            },
+            {
+              "id": "p4",
+              "left": "Büyük harf",
+              "right": "Dünya, Güneş'in etrafında döner."
+            }
+          ],
+          "explanation": "Her kural kendi doğru örneğiyle eşleşmektedir."
+        },
+        {
+          "id": "q14",
+          "type": "numeric",
+          "points": 7,
+          "prompt": "'Erdemli' kelimesi hecelerine ayrıldığında kaç heceden oluşur?",
+          "answer": 3,
+          "unit": "hece",
+          "explanation": "er-dem-li şeklinde 3 hecedir."
+        }
+      ]
+    }
+  ]
+}

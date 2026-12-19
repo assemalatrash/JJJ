@@ -1,0 +1,301 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Trafik Güvenliği",
+    "subjectId": "TRF",
+    "unit": 1,
+    "lang": "tr",
+    "coverImage": "assets/img/g4_trf_u1_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-TRF-U1-LESSON",
+    "title": "1. Ünite: Trafikte Güvenli Adımlar",
+    "subtitle": "Can Güvenliğimiz ve Temel Kavramlar • Trafik İşaret Levhaları • Yayalar, Güvenli Yollar ve Oyun Araçları"
+  },
+  "cheatSheetHtml": "<div class=\"cheat-sheet\">\n      <h3>🚦 1. Ünite Hızlı Özet — Trafikte Güvenli Adımlar</h3>\n      <ul>\n        <li><strong>Trafik &amp; Yaşam Hakkı:</strong> Ulaşım yollarındaki insan, araç ve hayvan hareketleridir. Kurallara uymamak başkalarının yaşam hakkını ihlal eder.</li>\n        <li><strong>Temel Kavramlar:</strong> Yaya, taşıt, yaya geçidi, kaldırım, alt/üst geçit, banket (kaldırımsız yol kenarı), ışıklı işaret cihazı, toplu taşıma.</li>\n        <li><strong>Levhalar:</strong> <strong>Uyarı</strong> (eşkenar üçgen), <strong>Yasaklama/Tanzim</strong> (genellikle daire), <strong>Bilgilendirme</strong> (kare/dikdörtgen). Levhalara zarar vermek suçtur (112'ye bildir!).</li>\n        <li><strong>Yaya Kuralları:</strong> Kaldırımda <strong>sağdan</strong>, kaldırımsız yolda <strong>sol banketten</strong> yürü. Işıksız yerde <em>önce sola → sonra sağa → tekrar sola → ortada tekrar sağa</em> bak. Duran araç önünden/arkasından geçme.</li>\n        <li><strong>Oyun Araçları:</strong> Bisiklet, scooter, kaykay, paten, kızak güvenli alanlarda kullanılır; kask, dizlik, dirseklik, eldiven takılır; kulaklık takılmaz. Taşıt yolunda bisiklet için <strong>11 yaş</strong> bitmiş olmalıdır.</li>\n      </ul>\n    </div>",
+  "slides": [
+    {
+      "stage": "A",
+      "title": "Trafik Hayatımızın Neresinde?",
+      "curiosityHook": "Sabah evden çıkıp okula ulaşana kadar kaç farklı araç, levha ve yaya ile karşılaştığını hiç saydın mı?",
+      "image": "assets/img/g4_trf_u1_cover.webp",
+      "imageCaption": "Trafik kuralları hem bizim hem sevdiklerimizin can güvenliğini korur.",
+      "bodyHtml": "<p>Ulaşım yolları üzerinde insanların, araçların ve hayvanların hâl ve hareketlerine <strong>trafik</strong> denir. Tekerleğin ve motorlu taşıtların icadıyla trafik hızla büyümüş, bu hareketliliği güvenli kılmak için <strong>trafik kuralları</strong> oluşturulmuştur.</p>",
+      "activity": {
+        "type": "tf",
+        "prompt": "Trafik kurallarına uymak yalnızca araç sürücülerinin değil, yayaların ve yolcuların da görevidir.",
+        "answer": true,
+        "explanation": "Doğru! Herkesin kurallara uyması can ve mal güvenliğini sağlar."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Kurallar ve Yaşam Hakkı",
+      "curiosityHook": "Kırmızı ışıkta geçmek yalnızca kendi canımızı mı tehlikeye atar, yoksa başkalarının hakkına da mı girer?",
+      "bodyHtml": "<p>Trafik kurallarının en önemli yönü insan yaşamıyla doğrudan ilgili olmasıdır. Kuralları ihlal eden kişi hem kendini hem de başkalarının <strong>yaşam hakkını</strong> tehlikeye atar.</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Trafik kurallarına uymayan bir kişi en temel hangi insan hakkını tehlikeye atmış olur?",
+        "options": [
+          "Yaşam hakkını",
+          "Tatil hakkını",
+          "Oyun seçme hakkını",
+          "Müzik dinleme hakkını"
+        ],
+        "answerIndex": 0,
+        "explanation": "Kuralları ihlal etmek insanların yaşam hakkını ihlal eder."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Levhaların Şekilleri Neden Farklı?",
+      "curiosityHook": "Yollarda bazı levhaların üçgen, bazılarının daire, bazılarının ise kare olduğunu fark ettin mi?",
+      "bodyHtml": "<p>Trafik işaret levhaları sürücü ve yayaların uzaktan bile anlamını hızla kavrayabilmesi için farklı geometrik şekillerde ve renklerde tasarlanmıştır.</p>",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "Sürücüleri yol üzerindeki tehlikelere karşı uyaran levhalar genellikle ___ şeklindedir.",
+        "wordBank": [
+          "eşkenar üçgen",
+          "dikdörtgen",
+          "yıldız",
+          "altıgen"
+        ],
+        "answer": "eşkenar üçgen",
+        "explanation": "Uyarı işaretleri eşkenar üçgen şeklindedir."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "En Kısa Yol mu, En Güvenli Yol mu?",
+      "curiosityHook": "Okula giderken ışıklı yaya geçidi olan yol 2 dakika daha uzunsa hangisini seçmelisin?",
+      "bodyHtml": "<p>Yaya olarak her zaman en kısa yolu değil, <strong>en güvenli yolu</strong> (kaldırımı, yaya geçidi, alt/üst geçidi ve ışıklı işaret cihazı olan yolu) tercih etmeliyiz. <em>\"Geç gitmek, hiç gitmemekten iyidir.\"</em></p>",
+      "activity": {
+        "type": "tf",
+        "prompt": "Okula veya parka giderken her zaman en kısa yolu değil, en güvenli yolu seçmeliyiz.",
+        "answer": true,
+        "explanation": "Doğru! Güvenlik her zaman hızdan önceliklidir."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Bisiklet ve Scooter Güvenliği",
+      "curiosityHook": "Bisiklet veya paten sürerken düşme ihtimaline karşı başını, dizlerini ve ellerini hangi ekipmanlarla korursun?",
+      "bodyHtml": "<p>Bisiklet, scooter, kaykay, paten ve kızak gibi motorsuz oyun araçlarını kullanırken <strong>kask, dizlik, dirseklik ve eldiven</strong> takmak ciddi yaralanmaları önler.</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Bisiklet ve kaykay kullanırken aşağıdakilerden hangisini takmak GÜVENLİĞİMİZİ TEHLİKEYE ATAR?",
+        "options": [
+          "Dizlik takmak",
+          "Müzik dinlemek için kulaklık takmak",
+          "Dirseklik ve eldiven takmak",
+          "Kask takmak"
+        ],
+        "answerIndex": 1,
+        "explanation": "Kulaklık dışarıdaki uyarı seslerini duymamızı engellediği için tehlikelidir."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Trafikle İlgili Temel Kavramlar — 1",
+      "bodyHtml": "<div class='info-card'><ul><li><strong>Yaya:</strong> Kara yolunda hareket eden veya hareketsiz duran insanlardır. Sürücü ve yolcular araçtan indiklerinde yaya olurlar.</li><li><strong>Taşıt:</strong> İnsan, hayvan ve yük taşıyan motorlu veya motorsuz araçlardır.</li><li><strong>Yaya Kaldırımı:</strong> Kara yollarında yalnızca yayaların yürümek için kullandığı, taşıt yolundan yüksek alanlardır.</li><li><strong>Banket:</strong> Yaya kaldırımı olmayan kara yollarının iki tarafında yayaların yürümesi ve taşıtların durabilmesi için ayrılan çakıl veya toprak yoldur.</li></ul></div>",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Trafik kavramlarını doğru tanımlarıyla eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "Yaya",
+            "right": "Kara yolunda yürüyen veya bekleyen insan"
+          },
+          {
+            "id": "2",
+            "left": "Taşıt",
+            "right": "İnsan, hayvan ve yük taşıyan araç"
+          },
+          {
+            "id": "3",
+            "left": "Yaya kaldırımı",
+            "right": "Taşıt yolundan yüksek, yayalara ayrılmış yol"
+          },
+          {
+            "id": "4",
+            "left": "Banket",
+            "right": "Kaldırımsız yol kenarındaki toprak/çakıl kısım"
+          }
+        ],
+        "explanation": "Temel trafik kavramlarını bilmek güvenli hareket etmenin ilk adımıdır."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Trafikle İlgili Temel Kavramlar — 2",
+      "bodyHtml": "<p><strong>Yaya Geçidi:</strong> Taşıt yolunda yayaların karşıya güvenle geçmesi için işaretlenmiş kısımdır. <strong>Alt Geçit:</strong> Trafik akışını kesmeden yolun altından geçirilen geçittir. <strong>Üst Geçit:</strong> Yolun üstünden geçirilen köprü biçimindeki geçittir.</p><p><strong>Işıklı İşaret Cihazı:</strong> Trafiği düzenleyen otomatik veya elle kumandalı ışıklı cihazdır. <strong>Toplu Taşıma:</strong> Büyük araçlarla çok sayıda insanın aynı anda taşındığı ulaşım biçimidir.</p>",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "Trafik akışını kesmemek için taşıt yolunun üstünden köprü şeklinde yapılan yaya geçiş alanına ___ denir.",
+        "wordBank": [
+          "üst geçit",
+          "banket",
+          "kaldırım",
+          "kavşak"
+        ],
+        "answer": "üst geçit",
+        "explanation": "Yolun üstünden köprü biçiminde yapılan geçit üst geçittir."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Trafik İşaret Levhalarının Sınıflandırılması",
+      "svgHtml": "<svg viewBox=\"0 0 680 265\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:680px;height:auto;border-radius:14px;background:#fef2f2;\">\n  <rect x=\"0\" y=\"0\" width=\"680\" height=\"265\" rx=\"14\" fill=\"#fef2f2\"/>\n  <text x=\"340\" y=\"34\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"18\" font-weight=\"800\" fill=\"#991b1b\">Trafik İşaret Levhalarının Şekillerine Göre Sınıflandırılması</text>\n  <g font-family=\"system-ui,sans-serif\" text-anchor=\"middle\">\n    <rect x=\"24\" y=\"54\" width=\"198\" height=\"190\" rx=\"12\" fill=\"#ffffff\" stroke=\"#ef4444\" stroke-width=\"2\"/>\n    <polygon points=\"123,72 80,144 166,144\" fill=\"#fff\" stroke=\"#dc2626\" stroke-width=\"7\" stroke-linejoin=\"round\"/>\n    <text x=\"123\" y=\"132\" font-size=\"30\" font-weight=\"900\" fill=\"#111827\">!</text>\n    <text x=\"123\" y=\"175\" font-size=\"14\" font-weight=\"800\" fill=\"#991b1b\">Uyarı İşaretleri</text>\n    <text x=\"123\" y=\"196\" font-size=\"12\" fill=\"#374151\">Eşkenar üçgen şeklindedir.</text>\n    <text x=\"123\" y=\"214\" font-size=\"11.5\" fill=\"#6b7280\">Yoldaki tehlikelere karşı uyarır.</text>\n\n    <rect x=\"241\" y=\"54\" width=\"198\" height=\"190\" rx=\"12\" fill=\"#ffffff\" stroke=\"#f59e0b\" stroke-width=\"2\"/>\n    <circle cx=\"340\" cy=\"110\" r=\"36\" fill=\"#fff\" stroke=\"#dc2626\" stroke-width=\"7\"/>\n    <line x1=\"316\" y1=\"134\" x2=\"364\" y2=\"86\" stroke=\"#dc2626\" stroke-width=\"6\"/>\n    <text x=\"340\" y=\"175\" font-size=\"14\" font-weight=\"800\" fill=\"#92400e\">Yasaklama / Tanzim</text>\n    <text x=\"340\" y=\"196\" font-size=\"12\" fill=\"#374151\">Genellikle daire şeklindedir.</text>\n    <text x=\"340\" y=\"214\" font-size=\"11.5\" fill=\"#6b7280\">Yasak, kısıtlama, mecburiyet.</text>\n\n    <rect x=\"458\" y=\"54\" width=\"198\" height=\"190\" rx=\"12\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n    <rect x=\"521\" y=\"74\" width=\"72\" height=\"72\" rx=\"8\" fill=\"#2563eb\"/>\n    <text x=\"557\" y=\"122\" font-size=\"34\" font-weight=\"900\" fill=\"#ffffff\">H</text>\n    <text x=\"557\" y=\"175\" font-size=\"14\" font-weight=\"800\" fill=\"#1e40af\">Bilgilendirme</text>\n    <text x=\"557\" y=\"196\" font-size=\"12\" fill=\"#374151\">Kare veya dikdörtgendir.</text>\n    <text x=\"557\" y=\"214\" font-size=\"11.5\" fill=\"#6b7280\">Güzergâh ve çevre bilgisi verir.</text>\n  </g>\n</svg>",
+      "bodyHtml": "<p>Trafik işaret levhaları şekil ve görevlerine göre üç ana gruba ayrılır:</p><ol><li><strong>Uyarı İşaretleri (Eşkenar Üçgen):</strong> Yoldaki tehlikelere (sağa tehlikeli viraj, kontrollü demir yolu geçidi, yaya geçidi yaklaşımı vb.) karşı uyarır.</li><li><strong>Yasaklama / Tanzim İşaretleri (Genellikle Daire):</strong> Yasak, kısıtlama ve mecburiyet bildirir (mecburi bisiklet yolu, girilmez vb.).</li><li><strong>Bilgilendirme İşaretleri (Kare / Dikdörtgen):</strong> Yol güzergâhı ve çevre hakkında bilgi verir (hastane, yaya geçidi, tek yön vb.).</li></ol>",
+      "activity": {
+        "type": "sortBuckets",
+        "prompt": "Levha özelliklerini doğru gruba sınıflandır.",
+        "buckets": [
+          {
+            "id": "u",
+            "label": "Uyarı (Üçgen)"
+          },
+          {
+            "id": "y",
+            "label": "Yasaklama (Daire)"
+          },
+          {
+            "id": "b",
+            "label": "Bilgilendirme (Kare/Dikdörtgen)"
+          }
+        ],
+        "items": [
+          {
+            "id": "1",
+            "left": "Sağa Tehlikeli Viraj",
+            "label": "Sağa Tehlikeli Viraj (Üçgen)",
+            "bucketId": "u",
+            "bucket": "u"
+          },
+          {
+            "id": "2",
+            "label": "Mecburi Bisiklet Yolu (Daire)",
+            "bucketId": "y",
+            "bucket": "y"
+          },
+          {
+            "id": "3",
+            "label": "Hastane Levhası (Kare)",
+            "bucketId": "b",
+            "bucket": "b"
+          },
+          {
+            "id": "4",
+            "label": "Kontrollü Demir Yolu Geçidi (Üçgen)",
+            "bucketId": "u",
+            "bucket": "u"
+          }
+        ],
+        "explanation": "Üçgen uyarır, daire yasak/mecburiyet bildirir, kare/dikdörtgen bilgi verir."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Trafik Levhaları Millî Servettir",
+      "bodyHtml": "<p>Trafik işaret levhaları vatandaşların vergileriyle yapılan <strong>millî servetimizdir</strong>. Levhalara ilan yapıştırmak, boyamak, eğmek veya sökmek sürücü ve yayaların hayatını tehlikeye atar ve kanunlara göre <strong>suçtur</strong>. Zarar verenleri gördüğümüzde <strong>112 Acil Çağrı Merkezi</strong>'ne bildirmeliyiz.</p>",
+      "activity": {
+        "type": "tf",
+        "prompt": "Trafik levhalarına ilan yapıştırmak veya zarar vermek can güvenliğini tehlikeye attığı için kanunen suçtur.",
+        "answer": true,
+        "explanation": "Doğru! Levhaları korumalı, zarar verenleri 112'ye bildirmeliyiz."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Yayaların Uyması Gereken Kurallar — 1",
+      "bodyHtml": "<p>Yaya olarak öncelik sıramız çok nettir: <strong>1) Trafik polisi</strong> varsa önce polisin işaretlerine, <strong>2) Işıklı işaret cihazı</strong> varsa yeşil yaya ışığına, <strong>3) Trafik levhalarına ve alt/üst geçitlere</strong> uyarız.</p><p><strong>Yürüme Kuralı:</strong> Yaya kaldırımının gidiş yönümüze göre <strong>sağ</strong> tarafından; kaldırımı olmayan yollarda ise araçları görebilmek için gidiş yönümüze göre <strong>sol taraftaki banketten</strong> yürümeliyiz.</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Yaya kaldırımı bulunmayan bir köy veya şehirler arası yolunda yürüyen bir yaya hangi taraftan yürümelidir?",
+        "options": [
+          "Sadece araçların hemen arkasından",
+          "Gidiş yönüne göre sağ taraftaki taşıt yolundan",
+          "Gidiş yönüne göre sol taraftaki banketten",
+          "Yolun tam ortasından"
+        ],
+        "answerIndex": 2,
+        "explanation": "Sol banketten yürüyünce karşıdan gelen araçları görürüz, sürücüler de bizi rahatça görür."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Yayaların Uyması Gereken Kurallar — 2",
+      "svgHtml": "<svg viewBox=\"0 0 680 220\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:680px;height:auto;border-radius:14px;background:#ecfdf5;\">\n  <rect x=\"0\" y=\"0\" width=\"680\" height=\"220\" rx=\"14\" fill=\"#ecfdf5\"/>\n  <text x=\"340\" y=\"34\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"18\" font-weight=\"800\" fill=\"#065f46\">Işık ve Polis Olmayan Yerde Karşıya Geçiş Adımları</text>\n  <g font-family=\"system-ui,sans-serif\" text-anchor=\"middle\">\n    <rect x=\"20\" y=\"58\" width=\"145\" height=\"115\" rx=\"12\" fill=\"#ffffff\" stroke=\"#10b981\" stroke-width=\"2\"/>\n    <circle cx=\"92\" cy=\"86\" r=\"18\" fill=\"#10b981\"/><text x=\"92\" y=\"92\" font-size=\"14\" font-weight=\"800\" fill=\"#fff\">1</text>\n    <text x=\"92\" y=\"124\" font-size=\"13\" font-weight=\"800\" fill=\"#065f46\">Önce SOLA Bak</text>\n    <text x=\"92\" y=\"146\" font-size=\"11\" fill=\"#475569\">Yaklaşan araçları</text>\n    <text x=\"92\" y=\"160\" font-size=\"11\" fill=\"#475569\">kontrol et</text>\n\n    <rect x=\"184\" y=\"58\" width=\"145\" height=\"115\" rx=\"12\" fill=\"#ffffff\" stroke=\"#0ea5e9\" stroke-width=\"2\"/>\n    <circle cx=\"256\" cy=\"86\" r=\"18\" fill=\"#0ea5e9\"/><text x=\"256\" y=\"92\" font-size=\"14\" font-weight=\"800\" fill=\"#fff\">2</text>\n    <text x=\"256\" y=\"124\" font-size=\"13\" font-weight=\"800\" fill=\"#0369a1\">Sonra SAĞA Bak</text>\n    <text x=\"256\" y=\"146\" font-size=\"11\" fill=\"#475569\">Karşı şeridi de</text>\n    <text x=\"256\" y=\"160\" font-size=\"11\" fill=\"#475569\">kontrol et</text>\n\n    <rect x=\"348\" y=\"58\" width=\"145\" height=\"115\" rx=\"12\" fill=\"#ffffff\" stroke=\"#8b5cf6\" stroke-width=\"2\"/>\n    <circle cx=\"420\" cy=\"86\" r=\"18\" fill=\"#8b5cf6\"/><text x=\"420\" y=\"92\" font-size=\"14\" font-weight=\"800\" fill=\"#fff\">3</text>\n    <text x=\"420\" y=\"124\" font-size=\"13\" font-weight=\"800\" fill=\"#5b21b6\">Tekrar SOLA Bak</text>\n    <text x=\"420\" y=\"146\" font-size=\"11\" fill=\"#475569\">Yol uygunsa ortaya</text>\n    <text x=\"420\" y=\"160\" font-size=\"11\" fill=\"#475569\">kadar hızlıca yürü</text>\n\n    <rect x=\"512\" y=\"58\" width=\"145\" height=\"115\" rx=\"12\" fill=\"#ffffff\" stroke=\"#f59e0b\" stroke-width=\"2\"/>\n    <circle cx=\"584\" cy=\"86\" r=\"18\" fill=\"#f59e0b\"/><text x=\"584\" y=\"92\" font-size=\"14\" font-weight=\"800\" fill=\"#fff\">4</text>\n    <text x=\"584\" y=\"124\" font-size=\"13\" font-weight=\"800\" fill=\"#92400e\">Ortada SAĞA Bak</text>\n    <text x=\"584\" y=\"146\" font-size=\"11\" fill=\"#475569\">Koşmadan hızlı</text>\n    <text x=\"584\" y=\"160\" font-size=\"11\" fill=\"#475569\">adımlarla geç</text>\n  </g>\n  <text x=\"340\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#047857\">Kaldırımda SAĞDAN yürü • Kaldırımsız yolda SOL banketten yürü!</text>\n</svg>",
+      "bodyHtml": "<p>Trafik polisi veya ışık olmayan yerlerde karşıya geçerken: <strong>Önce sola → sonra sağa → tekrar sola</strong> bakıp yol uygunsa yolun ortasına kadar hızlı adımlarla (koşmadan) yürür, ortada <strong>tekrar sağa</strong> bakıp geçeriz.</p><p><strong>Duran Araç Tehlikesi:</strong> Park etmiş veya duran bir aracın önünden ya da arkasından asla yola çıkılmaz; çünkü gelen araçları göremeyiz.</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Işık ve trafik polisi olmayan bir yolda karşıya geçerken izlenecek doğru bakış sırası hangisidir?",
+        "options": [
+          "Sadece sağa bakıp koşarak geçmek",
+          "Önce yukarı, sonra aşağı bakmak",
+          "Hiç bakmadan araçların arasından geçmek",
+          "Önce sola, sonra sağa, tekrar sola, yolun ortasında tekrar sağa"
+        ],
+        "answerIndex": 3,
+        "explanation": "Sol–sağ–sol–ortada sağ kuralı güvenli geçişin temelidir."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Güvenli Yolların Özellikleri",
+      "bodyHtml": "<p><strong>Güvenli yol</strong>; kavşakları, yaya ve okul geçitleri belirlenmiş, işaret levhaları, ışıklı işaret cihazları, alt ve üst geçitleri, yaya kaldırımı ve gerektiğinde trafik polisi bulunan yollardır. Eve, okula veya parka giderken daima güvenli yolları tercih etmeliyiz.</p>",
+      "activity": {
+        "type": "tf",
+        "prompt": "Güvenli bir yolda yaya kaldırımı, yaya/okul geçidi, trafik levhaları ve ışıklı işaret cihazları gibi önlemler bulunur.",
+        "answer": true,
+        "explanation": "Doğru!"
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Oyun Araçlarını Güvenle Kullanma Kuralları",
+      "bodyHtml": "<p>Bisiklet, scooter, kaykay, paten ve kızak gibi oyun araçları için sürücü belgesi gerekmez ancak çok önemli kuralları vardır:</p><ul><li>Taşıt trafiğine kapalı <strong>güvenli oyun alanlarında</strong> kullanılmalı, kaldırımda veya kalabalık yerlerde sürülmemelidir.</li><li><strong>Taşıt yollarında bisiklet kullanabilmek için 11 yaşını bitirmiş olmak</strong> gerekir.</li><li><strong>Kask, dizlik, dirseklik ve eldiven</strong> takılmalı; hız ve tehlikeli hareket yapılmamalıdır.</li></ul>",
+      "activity": {
+        "type": "numeric",
+        "prompt": "Karayolları kurallarına göre taşıt yollarında bisiklet kullanabilmek için en az kaç yaşını bitirmiş olmak gerekir?",
+        "answer": 11,
+        "unit": "yaş",
+        "explanation": "Taşıt yollarında bisiklet kullanmak için 11 yaşını bitirmiş olmak zorunludur."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Bisiklette Bulunması Gereken Güvenlik Donanımları",
+      "bodyHtml": "<p>Bisikletimiz boyumuza uygun olmalı, bakımı düzenli yapılmalıdır. Bisikletin üzerinde mutlaka <strong>zil</strong>, <strong>ön far</strong> ve <strong>ön/arka reflektör (yansıtıcı)</strong> bulunmalıdır. Bisiklet sürerken <strong>kulaklık takılmaz</strong>, yolun gidiş yönüne göre <strong>sağ</strong> tarafından gidilir ve yolcu sayısı kuralına uyulur.</p>",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "Gece veya karanlık havalarda bisikletimizin diğer sürücüler tarafından fark edilmesini sağlayan yansıtıcıya ___ denir.",
+        "wordBank": [
+          "reflektör",
+          "kavşak",
+          "banket",
+          "tarife"
+        ],
+        "answer": "reflektör",
+        "explanation": "Reflektör ışığı yansıtarak görünürlüğü artırır."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Trafikte Rollerimiz: Yaya, Yolcu ve Sürücü",
+      "bodyHtml": "<p>Bir gün içinde trafikte farklı roller üstleniriz: Okula yürürken <strong>yaya</strong>, servise veya otobüse bindiğimizde <strong>yolcu</strong>, parkta bisiklet sürerken <strong>sürücü</strong> oluruz. Her rolde sorumluluğumuzu bilmek önemli bir vatandaşlık görevidir.</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Okul servisinden inip yaya geçidinden evine yürüyen bir öğrenci trafikte hangi rolden hangi role geçmiş olur?",
+        "options": [
+          "Yolcu rolünden yaya rolüne",
+          "Sürücü rolünden yolcu rolüne",
+          "Yaya rolünden sürücü rolüne",
+          "Hiçbir rolde değildir"
+        ],
+        "answerIndex": 0,
+        "explanation": "Araç içindeyken yolcu, araçtan inince yaya oluruz."
+      }
+    }
+  ]
+}

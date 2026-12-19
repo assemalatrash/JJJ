@@ -1,0 +1,641 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Trafik Güvenliği",
+    "subjectId": "TRF",
+    "unit": 4,
+    "lang": "tr",
+    "coverImage": "assets/img/g4_trf_u4_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-TRF-U4-PRACTICE",
+    "title": "4. Ünite: Trafikte İlk Yardım ve Acil Durumlar — Uygulama ve Alıştırmalar",
+    "subtitle": "32 Paralel Etkinlik: 13 İlk Yardım Malzemesi • 112 Acil Çağrı • Doğru Müdahale • Hafif Yaralanma • Heimlich"
+  },
+  "slides": [
+    {
+      "title": "İlk Yardım Çantası Zorunluluğu",
+      "funIntro": "Hangi araçlarda bulunmalıdır?",
+      "hint": "Karayolları Trafik Kanunu kuralı!",
+      "solutionSteps": "<ol><li>Otomobil, minibüs, kamyon ve kamyonet gibi motorlu taşıtlarda ilk yardım çantası zorunludur.</li><li>Kolay görülen ve ulaşılabilen yerde olmalıdır.</li></ol>",
+      "explanation": "Malzemelerin son kullanma tarihleri düzenli kontrol edilmelidir.",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "Karayolları Trafik Kanunu'na göre motorlu taşıtlarda kolay ulaşılabilecek bir yerde ___ bulundurmak zorunludur.",
+        "wordBank": [
+          "ilk yardım çantası",
+          "oyuncak kutusu",
+          "piknik sepeti",
+          "düdük"
+        ],
+        "answer": "ilk yardım çantası",
+        "explanation": "İlk yardım çantası tüm motorlu taşıtlarda zorunludur."
+      },
+      "image": "assets/img/g4_trf_u4_cover.webp"
+    },
+    {
+      "title": "Çantanın Bakımı ve Yenilenmesi",
+      "funIntro": "Bir kez koyup unutulur mu?",
+      "hint": "Son kullanma tarihi ve eksilenler!",
+      "solutionSteps": "<ol><li>Son kullanma tarihi geçen veya kullanılan malzemeler mutlaka yenilenmeli ve çanta temiz tutulmalıdır.</li></ol>",
+      "explanation": "Güncel olmayan malzeme acil anda işe yaramayabilir.",
+      "activity": {
+        "type": "tf",
+        "prompt": "İlk yardım çantasındaki son kullanma tarihi geçen veya tükenen malzemeler zamanında yenilenmelidir.",
+        "answer": true,
+        "explanation": "Doğru!"
+      }
+    },
+    {
+      "title": "Büyük Sargı Bezi ve Hidrofil Gaz Steril",
+      "funIntro": "İki temel pansuman malzemesi!",
+      "hint": "Adetlerini ve görevlerini hatırla!",
+      "solutionSteps": "<ol><li>Büyük sargı bezi (2 adet): pansumanı sabitleme, koruma, kanama durdurma.</li><li>Hidrofil gaz steril / gazlı bez (1 kutu): yarayı temizleme ve açık yarayı kapatma.</li></ol>",
+      "explanation": "Steril gazlı bez yarayı mikroplardan korur.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "'Gazlı bez' olarak da bilinen, yaralı bölgenin temizlenmesinde ve açık yaraların kapatılmasında kullanılan malzeme hangisidir?",
+        "options": [
+          "El feneri (1 adet)",
+          "Hidrofil gaz steril (1 kutu)",
+          "Paslanmaz küçük makas (1 adet)",
+          "Çengelli iğne (10 adet)"
+        ],
+        "answerIndex": 1,
+        "explanation": "Hidrofil gaz steril, mikroptan arındırılmış gazlı bezdir."
+      },
+      "svgHtml": "<svg viewBox=\"0 0 680 285\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:680px;height:auto;border-radius:14px;background:#fef2f2;\">\n  <rect x=\"0\" y=\"0\" width=\"680\" height=\"285\" rx=\"14\" fill=\"#fef2f2\"/>\n  <text x=\"340\" y=\"32\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"18\" font-weight=\"800\" fill=\"#991b1b\">Motorlu Taşıtlarda Bulunması Zorunlu İlk Yardım Malzemeleri</text>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"12\">\n    <rect x=\"24\" y=\"48\" width=\"306\" height=\"216\" rx=\"12\" fill=\"#ffffff\" stroke=\"#ef4444\" stroke-width=\"2\"/>\n    <text x=\"42\" y=\"74\" font-weight=\"700\" fill=\"#1e293b\">1. Büyük Sargı Bezi (2 adet)</text>\n    <text x=\"42\" y=\"100\" font-weight=\"700\" fill=\"#1e293b\">2. Hidrofil Gaz Steril / Gazlı Bez (1 kutu)</text>\n    <text x=\"42\" y=\"126\" font-weight=\"700\" fill=\"#1e293b\">3. Üçgen Sargı Bezi (3 adet)</text>\n    <text x=\"42\" y=\"152\" font-weight=\"700\" fill=\"#1e293b\">4. Antiseptik Solüsyon (1 adet)</text>\n    <text x=\"42\" y=\"178\" font-weight=\"700\" fill=\"#1e293b\">5. Flaster / Plaster (1 adet)</text>\n    <text x=\"42\" y=\"204\" font-weight=\"700\" fill=\"#1e293b\">6. Çengelli İğne (10 adet)</text>\n    <text x=\"42\" y=\"230\" font-weight=\"700\" fill=\"#1e293b\">7. Paslanmaz Küçük Makas (1 adet)</text>\n\n    <rect x=\"350\" y=\"48\" width=\"306\" height=\"216\" rx=\"12\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <text x=\"368\" y=\"74\" font-weight=\"700\" fill=\"#1e293b\">8. Esmark Bandajı (1 adet — 20 dk gevşet)</text>\n    <text x=\"368\" y=\"100\" font-weight=\"700\" fill=\"#1e293b\">9. Turnike (1 adet — 15-20 dk gevşet)</text>\n    <text x=\"368\" y=\"126\" font-weight=\"700\" fill=\"#1e293b\">10. Yara Bandı (10 adet)</text>\n    <text x=\"368\" y=\"152\" font-weight=\"700\" fill=\"#1e293b\">11. Alüminyum Yanık Örtüsü (1 adet)</text>\n    <text x=\"368\" y=\"178\" font-weight=\"700\" fill=\"#1e293b\">12. Tıbbi Eldiven (2 çift)</text>\n    <text x=\"368\" y=\"204\" font-weight=\"700\" fill=\"#1e293b\">13. El Feneri (1 adet)</text>\n    <text x=\"368\" y=\"242\" font-size=\"11\" font-weight=\"800\" fill=\"#b91c1c\">Kolay ulaşılır yerde ve güncel tutulmalıdır!</text>\n  </g>\n</svg>"
+    },
+    {
+      "title": "Üçgen Sargı Bezi",
+      "funIntro": "Kırılan veya incinen kol için!",
+      "hint": "Çantada kaç adet bulunur?",
+      "solutionSteps": "<ol><li>Üçgen sargı bezi (3 adet): kırılan veya incinen bölgenin sabitlenip askıya alınmasında kullanılır.</li></ol>",
+      "explanation": "Kırık bölgenin hareketini önlemek çok önemlidir.",
+      "activity": {
+        "type": "numeric",
+        "prompt": "Standart araç ilk yardım çantasında kırılan veya incinen bölgeyi sabitlemek için kaç adet üçgen sargı bezi bulunmalıdır?",
+        "answer": 3,
+        "unit": "adet",
+        "explanation": "İlk yardım çantasında 3 adet üçgen sargı bezi bulunur."
+      }
+    },
+    {
+      "title": "Turnike ve Kullanım Kuralı",
+      "funIntro": "Durdurulamayan atardamar kanamaları!",
+      "hint": "Kaç dakikada bir gevşetilmelidir?",
+      "solutionSteps": "<ol><li>Turnike (1 adet) kol/bacaklardaki durdurulamayan atardamar kanamalarında kullanılır.</li><li>Kalp seviyesinin üzerinde tutulur ve 15–20 dakikada bir gevşetilir.</li></ol>",
+      "explanation": "Gevşetilmezse dokuya kan gitmediği için zarar oluşabilir.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Turnike uygulamasıyla ilgili aşağıdaki bilgilerden hangisi DOĞRUDUR?",
+        "options": [
+          "Sadece yanıklarda kullanılır.",
+          "Her küçük çizikte hemen turnike bağlanır.",
+          "Durdurulamayan kol/bacak atardamar kanamalarında kullanılır ve 15–20 dakikada bir gevşetilir.",
+          "Turnike uygulandıktan sonra hiç gevşetilmez."
+        ],
+        "answerIndex": 2,
+        "explanation": "Turnike yalnızca durdurulamayan atardamar kanamalarında kullanılır ve 15-20 dk arayla gevşetilir."
+      }
+    },
+    {
+      "title": "Esmark Bandajı",
+      "funIntro": "Atardamar kanamaları için bir diğer malzeme!",
+      "hint": "Kaç dakikada bir gevşetilir?",
+      "solutionSteps": "<ol><li>Esmark bandajı (1 adet) kol ve bacaklardaki atardamar kanamalarını durdurmak için kullanılır ve 20 dakikada bir gevşetilir.</li></ol>",
+      "explanation": "Süre takibi kanama müdahalesinde hayati önem taşır.",
+      "activity": {
+        "type": "numeric",
+        "prompt": "Kol ve bacaklardaki atardamar kanamalarını durdurmak için kullanılan esmark bandajı kaç dakikada bir gevşetilmelidir?",
+        "answer": 20,
+        "unit": "dakika",
+        "explanation": "Esmark bandajı 20 dakikada bir gevşetilmelidir."
+      }
+    },
+    {
+      "title": "Antiseptik Solüsyon ve Dikkat Kuralı",
+      "funIntro": "Basit yara ve sıyrık temizliği!",
+      "hint": "Morarma, kızarıklık veya şişlik olursa ne yapılır?",
+      "solutionSteps": "<ol><li>Antiseptik solüsyon (1 adet) basit yara ve sıyrıkları temizler.</li><li>Morarma, kızarıklık veya şişlik görülürse bölge hemen yıkanıp sağlık kuruluşuna gidilir.</li></ol>",
+      "explanation": "Alerjik reaksiyon belirtilerine dikkat edilmelidir.",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "Basit yara ve sıyrıkların mikroplardan arındırılıp temizlenmesinde ___ kullanılır.",
+        "wordBank": [
+          "antiseptik solüsyon",
+          "plaster",
+          "el feneri",
+          "çengelli iğne"
+        ],
+        "answer": "antiseptik solüsyon",
+        "explanation": "Antiseptik solüsyon yara temizliğinde kullanılır."
+      }
+    },
+    {
+      "title": "Plaster, Çengelli İğne ve Paslanmaz Makas",
+      "funIntro": "Yardımcı sabitleme ve kesme araçları!",
+      "hint": "Üç malzemeyi görevleriyle tanı!",
+      "solutionSteps": "<ol><li>Plaster (1): pansumanı açık yaraya değdirmeden sabitler.</li><li>Çengelli iğne (10): giysi veya bezleri tutturur.</li><li>Küçük makas (1, paslanmaz çelik): malzeme veya giysi keser.</li></ol>",
+      "explanation": "Makasın paslanmaz çelik olması hijyen açısından şarttır.",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "İlk yardım malzemelerini görevleriyle eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "Plaster (1 adet)",
+            "right": "Pansuman malzemelerini cilde sabitlemek"
+          },
+          {
+            "id": "2",
+            "left": "Çengelli iğne (10 adet)",
+            "right": "Sargı bezlerini veya giysileri tutturmak"
+          },
+          {
+            "id": "3",
+            "left": "Paslanmaz küçük makas (1 adet)",
+            "right": "Sargı bezini veya kazazedenin giysisini kesmek"
+          },
+          {
+            "id": "4",
+            "left": "Yara bandı (10 adet)",
+            "right": "Küçük yara ve sıyrıkları kapatmak"
+          }
+        ],
+        "explanation": "Dört malzemenin görevini eksiksiz eşleştirdin!"
+      }
+    },
+    {
+      "title": "Alüminyum Yanık Örtüsü",
+      "funIntro": "Hem yanıkta hem şokta korur!",
+      "hint": "Gümüş renkli özel örtü ne işe yarar?",
+      "solutionSteps": "<ol><li>Alüminyum yanık örtüsü (1 adet): yanıklarda yaralıyı dış etkilerden korur ve şoka giren yaralının vücut sıcaklığını muhafaza eder.</li></ol>",
+      "explanation": "Şok durumunda vücut ısısını korumak hayat kurtarır.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Şoka giren bir kazazedenin vücut sıcaklığını korumak ve yanıklarda yarayı dış etkilerden uzak tutmak için hangi malzeme kullanılır?",
+        "options": [
+          "Hidrofil gaz steril",
+          "Esmark bandajı",
+          "Plaster",
+          "Alüminyum yanık örtüsü"
+        ],
+        "answerIndex": 3,
+        "explanation": "Alüminyum yanık örtüsü bu iki önemli görevi yerine getirir."
+      }
+    },
+    {
+      "title": "Tıbbi Eldiven ve El Feneri",
+      "funIntro": "Hijyen ve karanlıkta aydınlatma!",
+      "hint": "2 çift eldiven, 1 el feneri!",
+      "solutionSteps": "<ol><li>Tıbbi eldiven (2 çift): hem yaralıyı hem ilk yardımcıyı mikroplardan korur.</li><li>El feneri (1 adet): karanlıkta aydınlatma, yer gösterme, yardım çağırma ve uyarma.</li></ol>",
+      "explanation": "El fenerinin pilleri düzenli kontrol edilmelidir.",
+      "activity": {
+        "type": "tf",
+        "prompt": "İlk yardım çantasındaki el feneri yalnızca karanlıkta aydınlatma için değil, yer göstermek ve uyarmak için de kullanılabilir.",
+        "answer": true,
+        "explanation": "Doğru!"
+      }
+    },
+    {
+      "title": "Çantada Neler Zorunludur, Neler Değildir?",
+      "funIntro": "Gereksiz eşyaları ayıkla!",
+      "hint": "İlaç veya düdük zorunlu mu?",
+      "solutionSteps": "<ol><li>İlk yardım ilaçsız yapılır; ilaç ve düdük zorunlu listede yoktur.</li><li>Tıbbi eldiven, sargı bezi, turnike ve yanık örtüsü zorunludur.</li></ol>",
+      "explanation": "Çantayı doğru malzemelerle donatmak çok önemlidir.",
+      "activity": {
+        "type": "sortBuckets",
+        "prompt": "Malzemeleri İlk Yardım Çantasında Zorunlu ve Zorunlu Değil olarak ayır.",
+        "buckets": [
+          {
+            "id": "z",
+            "label": "Zorunlu Malzeme"
+          },
+          {
+            "id": "d",
+            "label": "Zorunlu Değil"
+          }
+        ],
+        "items": [
+          {
+            "id": "1",
+            "label": "Büyük sargı bezi ve üçgen sargı bezi",
+            "bucketId": "z",
+            "bucket": "z"
+          },
+          {
+            "id": "2",
+            "label": "Düdük ve ağrı kesici ilaç",
+            "bucketId": "d",
+            "bucket": "d"
+          },
+          {
+            "id": "3",
+            "label": "Alüminyum yanık örtüsü ve el feneri",
+            "bucketId": "z",
+            "bucket": "z"
+          },
+          {
+            "id": "4",
+            "label": "Güneş gözlüğü ve oyuncak",
+            "bucketId": "d",
+            "bucket": "d"
+          }
+        ],
+        "explanation": "İlk yardım çantasında ilaç ve düdük zorunlu değildir."
+      }
+    },
+    {
+      "title": "Adetleri Hatırlayalım!",
+      "funIntro": "10 adet bulunan iki malzeme!",
+      "hint": "Çengelli iğne ve yara bandı!",
+      "solutionSteps": "<ol><li>Çantada 10 adet çengelli iğne ve 10 adet yara bandı bulunur.</li></ol>",
+      "explanation": "Küçük malzemeler yedekli olarak bulundurulur.",
+      "activity": {
+        "type": "numeric",
+        "prompt": "Araç ilk yardım çantasında küçük sıyrıkları kapatmak için kaç adet yara bandı bulundurulmalıdır?",
+        "answer": 10,
+        "unit": "adet",
+        "explanation": "İlk yardım çantasında 10 adet yara bandı bulunur."
+      }
+    },
+    {
+      "title": "112: 81 İlde Tek Numara",
+      "funIntro": "Neden tek numarada toplandı?",
+      "hint": "Hız, kalite ve kayıt!",
+      "solutionSteps": "<ol><li>Farklı numaraların yarattığı karışıklığı önlemek için 81 ilde tüm acil hatlar 112'de birleştirildi.</li><li>Bu sayede müdahale süresi kısaldı ve çağrılar kayıt altına alındı.</li></ol>",
+      "explanation": "Yangın, kaza, sağlık ve güvenlik için tek numara 112'dir.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Acil yardım numaralarının 81 ilde '112' tek numarasında toplanmasının en önemli faydası nedir?",
+        "options": [
+          "Acil yardım süresini kısaltmak, hizmet kalitesini artırmak ve koordinasyonu kolaylaştırmak",
+          "Sadece telefon rehberini kısaltmak",
+          "Yalnızca büyük şehirlerde çalışmak",
+          "Aramaları zorlaştırmak"
+        ],
+        "answerIndex": 0,
+        "explanation": "Tek numara tüm ekiplerin hızla ve koordineli yönlendirilmesini sağlar."
+      }
+    },
+    {
+      "title": "112'yi Ararken Söylenecek Bilgiler",
+      "funIntro": "Hangi bilgileri vermeliyiz?",
+      "hint": "Ad-soyad, net adres, yaralı sayısı/durumu, yapılan yardım!",
+      "solutionSteps": "<ol><li>Sakin ol, ad-soyad söyle, açık adresi ver, yaralı sayısını ve durumunu bildir, yapılan ilk yardımı söyle.</li></ol>",
+      "explanation": "Net bilgi ekibin doğru malzeme ve araçla gelmesini sağlar.",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "112 görüşmesindeki adımları nedenleriyle eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "Açık ve net adres vermek",
+            "right": "Ekiplerin olay yerine en kısa sürede ulaşması için"
+          },
+          {
+            "id": "2",
+            "left": "Yaralı sayısını ve durumunu söylemek",
+            "right": "Yeterli sayıda ambulans ve ekip gönderilmesi için"
+          },
+          {
+            "id": "3",
+            "left": "Sakin olup soruları net yanıtlamak",
+            "right": "Zaman kaybetmeden doğru bilgi aktarmak için"
+          },
+          {
+            "id": "4",
+            "left": "Görevli kapat demeden kapatmamak",
+            "right": "Eksik kalan önemli bir bilgi varsa tamamlayabilmek için"
+          }
+        ],
+        "explanation": "112 arama kurallarını mükemmel kavradın!"
+      }
+    },
+    {
+      "title": "112'ye Asılsız İhbarın Sonucu",
+      "funIntro": "Şaka amaçlı 112 aranır mı?",
+      "hint": "Gerçek bir hasta o sırada bekliyor olabilir!",
+      "solutionSteps": "<ol><li>Asılsız ihbar ekiplerin boşuna gitmesine, gerçek acil vakaların gecikmesine neden olur ve TCK'ye göre suçtur.</li></ol>",
+      "explanation": "112 hattı asla gereksiz meşgul edilmez.",
+      "activity": {
+        "type": "tf",
+        "prompt": "112 Acil Çağrı Merkezine kasıtlı olarak yanlış bilgi vermek veya gereksiz meşgul etmek Türk Ceza Kanunu'na göre suçtur.",
+        "answer": true,
+        "explanation": "Doğru!"
+      }
+    },
+    {
+      "title": "İlk Yardımın Temel Özelliği: İlaçsız!",
+      "funIntro": "İlk yardımda ilaç verilir mi?",
+      "hint": "Olay yerindeki araç gereçlerle, ilaçsız!",
+      "solutionSteps": "<ol><li>İlk yardım: olay yerindeki mevcut araç gereçlerle, ilaçsız yapılan hayati uygulamalardır.</li></ol>",
+      "explanation": "İlaç vermek yalnızca doktorların yetkisindedir.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "İlk yardım uygulamalarıyla ilgili aşağıdakilerden hangisi DOĞRUDUR?",
+        "options": [
+          "Yalnızca hastane ameliyathanesinde yapılır.",
+          "Olay yerindeki araç gereçlerle ve ilaçsız olarak yapılır.",
+          "Sadece komşuların önerdiği kremler sürülür.",
+          "Kazazedeye mutlaka ağrı kesici ilaç içirilir."
+        ],
+        "answerIndex": 1,
+        "explanation": "İlk yardım olay yerinde ve kesinlikle ilaçsız yapılır."
+      }
+    },
+    {
+      "title": "Kimler İlk Yardım Yapabilir?",
+      "funIntro": "İsteyen herkes müdahale edebilir mi?",
+      "hint": "Sağlık personeli ve sertifikalı ilk yardımcı!",
+      "solutionSteps": "<ol><li>Doktor, hemşire, acil bakım teknikeri, sağlık memuru veya ilk yardımcı sertifikası olanlar müdahale etmelidir.</li><li>Eğitimsiz müdahale durumu ağırlaştırabilir, hatta ölüme yol açabilir.</li></ol>",
+      "explanation": "Bilinçsiz müdahale yaralıya zarar verir.",
+      "activity": {
+        "type": "tf",
+        "prompt": "Ciddi trafik kazalarında ilk yardım eğitimi olmasa bile isteyen herkes yaralıya doğrudan müdahale etmelidir.",
+        "answer": false,
+        "explanation": "Yanlış! Eğitimsiz müdahale kalıcı hasara veya can kaybına yol açabilir."
+      }
+    },
+    {
+      "title": "Önce Kendi ve Olay Yeri Güvenliği",
+      "funIntro": "Güvenli olmayan ortamda müdahale edilir mi?",
+      "hint": "İlk yardımcı önce kendini ve ortamı korur!",
+      "solutionSteps": "<ol><li>Önce kendi güvenliğini al, tehlikeyi (trafik, yangın) gider, olay yerini görünür şekilde işaretle.</li></ol>",
+      "explanation": "Güvenlik sağlanmazsa ikinci bir kaza yaşanabilir.",
+      "activity": {
+        "type": "tf",
+        "prompt": "İlk yardımı yapacak kişi, kendi güvenliğini ve olay yeri güvenliğini sağlamadan yaralıya müdahale etmemelidir.",
+        "answer": true,
+        "explanation": "Doğru!"
+      }
+    },
+    {
+      "title": "Yaralı Hareket Ettirilmez!",
+      "funIntro": "Omurga ve boyun yaralanması riski!",
+      "hint": "Kazazedeyi yerinden kaldırmak neden tehlikelidir?",
+      "solutionSteps": "<ol><li>Trafik kazasında görünmeyen boyun veya omurga kırığı olabilir.</li><li>Yaralıyı hareket ettirmek felce veya daha ağır hasara yol açabilir.</li></ol>",
+      "explanation": "Hayati tehlike (yangın vb.) yoksa yaralı hareket ettirilmez.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Bir trafik kazasında yerde yatan yaralıyla ilgili doğru davranış hangisidir?",
+        "options": [
+          "Su içirmeye zorlamak",
+          "Yaralıyı kucaklayıp en yakın arabaya taşımak",
+          "Yaralıyı hareket ettirmemek, sakin kalıp 112'yi aramak ve olay yerini işaretlemek",
+          "Ayağa kalkması için kolundan çekmek"
+        ],
+        "answerIndex": 2,
+        "explanation": "Yaralı hareket ettirilmeden 112 ekipleri beklenir."
+      }
+    },
+    {
+      "title": "Sakin ve Bilinçli Olmak",
+      "funIntro": "Panik yapmak neye yol açar?",
+      "hint": "Hızlı ama sakin ve bilinçli!",
+      "solutionSteps": "<ol><li>Panik yanlış kararlara yol açar; ilk yardımcı hızlı ama sakin ve bilinçli davranır.</li></ol>",
+      "explanation": "Soğukkanlılık doğru adımları hatırlamamızı sağlar.",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "Acil bir durumda ilk yardımda bulunan kişi hızlı ama ___ ve bilinçli olmalıdır.",
+        "wordBank": [
+          "sakin",
+          "telaşlı",
+          "kızgın",
+          "kararsız"
+        ],
+        "answer": "sakin",
+        "explanation": "Hızlı, sakin ve bilinçli hareket etmek hayat kurtarır."
+      }
+    },
+    {
+      "title": "Hafif Yaralanmalar Nelerdir?",
+      "funIntro": "Hangi yaralar hafiftir?",
+      "hint": "Sıyrık, çürük, bere ve ezik!",
+      "solutionSteps": "<ol><li>Sıyrık, çürük, bere ve ezik hafif yaralanmalardır; kişi veya yakınları doğru ilk yardımı uygulayabilir.</li></ol>",
+      "explanation": "Doğru müdahale mikrop kapmayı önler ve iyileşmeyi hızlandırır.",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "Sıyrık, çürük, bere ve ezik gibi ciddi sağlık sorunu oluşturmayan yaralanmalara ___ yaralanmalar denir.",
+        "wordBank": [
+          "hafif",
+          "ağır",
+          "tam",
+          "kalıcı"
+        ],
+        "answer": "hafif",
+        "explanation": "Sıyrık, çürük, bere ve ezik hafif yaralanmalardır."
+      }
+    },
+    {
+      "title": "Çarpma ve Ezikte Buz Uygulaması",
+      "funIntro": "Buz doğrudan cilde konur mu?",
+      "hint": "Bez veya havluya sararak!",
+      "solutionSteps": "<ol><li>Çarpmada şişme ve morarmayı önlemek için buz, bir bez veya havluya sarılarak yaralı bölgeye uygulanır.</li></ol>",
+      "explanation": "Doğrudan buz teması ciltte soğuk yanığına yol açabilir.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Koşarken kolunu masaya çarpan ve kolunda hafif şişlik oluşan bir çocuğa hangi ilk yardım uygulanmalıdır?",
+        "options": [
+          "Kolunun üzerine sıcak su dökülmelidir.",
+          "Turnike bağlanmalıdır.",
+          "Buz doğrudan açık deriye bastırılıp uzun süre bekletilmelidir.",
+          "Temiz bir bez veya havluya sarılmış buz uygulaması yapılmalıdır."
+        ],
+        "answerIndex": 3,
+        "explanation": "Beze sarılı buz şişlik ve morarmayı azaltır."
+      }
+    },
+    {
+      "title": "Sıyrık ve Küçük Kesikte Temizlik",
+      "funIntro": "Mikrop kapmasını nasıl önleriz?",
+      "hint": "Su + sabun + kurulama + yara bandı!",
+      "solutionSteps": "<ol><li>Sıyrık veya küçük kesik önce su ve sabunla iyice yıkanır, kurulanır ve steril gazlı bez ya da yara bandıyla kapatılır.</li></ol>",
+      "explanation": "Temiz kapatılan yara çabuk iyileşir.",
+      "activity": {
+        "type": "tf",
+        "prompt": "Hafif sıyrık ve kesiklerde yaralı bölge su ve sabunla temizlenip kurulandıktan sonra steril bez veya yara bandıyla kapatılmalıdır.",
+        "answer": true,
+        "explanation": "Doğru!"
+      }
+    },
+    {
+      "title": "Solunumun 1 Dakika Durması",
+      "funIntro": "İlk dakika bile çok önemli!",
+      "hint": "Kalp atışında ne başlar?",
+      "solutionSteps": "<ol><li>Solunum 1 dakika durduğunda kalp atışında düzensizlik oluşmaya başlar.</li></ol>",
+      "explanation": "Solunumun sürekliliği yaşam için şarttır.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Solunumun yalnızca 1 dakika durması durumunda vücutta ilk olarak hangi sorun oluşmaya başlar?",
+        "options": [
+          "Kalp atışında düzensizlik",
+          "Saç dökülmesi",
+          "Diş ağrısı",
+          "Hiçbir değişiklik olmaz"
+        ],
+        "answerIndex": 0,
+        "explanation": "1 dakikalık solunum durmasında kalp atışında düzensizlik başlar."
+      }
+    },
+    {
+      "title": "Solunumun 6–10 Dakika Durması",
+      "funIntro": "Dakikalar geçtikçe risk büyür!",
+      "hint": "1–4 dk, 4–6 dk, 6–10 dk tablosunu hatırla!",
+      "solutionSteps": "<ol><li>1–4 dk: kalp durur, beyinde hasar.</li><li>4–6 dk: beyinde hasar.</li><li>6–10 dk: beyinde ağır hasar oluşur.</li></ol>",
+      "explanation": "Bu nedenle solunum yolu tıkanmasına anında doğru müdahale edilmelidir.",
+      "activity": {
+        "type": "tf",
+        "prompt": "Solunumun 6–10 dakika boyunca durması beyinde ağır hasar oluşmasına neden olur.",
+        "answer": true,
+        "explanation": "Doğru!"
+      }
+    },
+    {
+      "title": "Kısmi Tıkanma Belirtileri",
+      "funIntro": "Öksürüyor ve konuşabiliyorsa!",
+      "hint": "Dokunma, öksürmesini iste!",
+      "solutionSteps": "<ol><li>Kısmi tıkanmada kişi öksürür, nefes alabilir ve konuşabilir.</li><li>Sırtına vurulmaz; kendi öksürüğüyle cismi çıkarması teşvik edilir.</li></ol>",
+      "explanation": "Öksürük en güçlü doğal temizleme mekanizmasıdır.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Yemek yerken boğazına lokma kaçan ancak güçlü şekilde öksürüp 'iyiyim' diyebilen bir kişiye ne yapılmalıdır?",
+        "options": [
+          "Sırtına sertçe vurulur.",
+          "Dokunulmaz ve öksürmeye devam etmesi teşvik edilir.",
+          "Koşması istenir.",
+          "Hemen karnına kuvvetle bastırılır."
+        ],
+        "answerIndex": 1,
+        "explanation": "Kısmi tıkanmada kişiye dokunulmaz, öksürmesi istenir."
+      },
+      "svgHtml": "<svg viewBox=\"0 0 680 250\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:680px;height:auto;border-radius:14px;background:#ecfeff;\">\n  <rect x=\"0\" y=\"0\" width=\"680\" height=\"250\" rx=\"14\" fill=\"#ecfeff\"/>\n  <text x=\"340\" y=\"34\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"18\" font-weight=\"800\" fill=\"#155e75\">Solunum Yolu Tıkanmaları ve Doğru İlk Yardım</text>\n  <g font-family=\"system-ui,sans-serif\">\n    <rect x=\"26\" y=\"54\" width=\"298\" height=\"174\" rx=\"12\" fill=\"#ffffff\" stroke=\"#0891b2\" stroke-width=\"2\"/>\n    <text x=\"175\" y=\"82\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"800\" fill=\"#0e7490\">Kısmi Tıkanma</text>\n    <text x=\"46\" y=\"110\" font-size=\"12.5\" fill=\"#334155\">• Kişi öksürür, nefes alabilir.</text>\n    <text x=\"46\" y=\"134\" font-size=\"12.5\" fill=\"#334155\">• Konuşabilir ve yardım isteyebilir.</text>\n    <rect x=\"44\" y=\"156\" width=\"262\" height=\"54\" rx=\"8\" fill=\"#cffafe\"/>\n    <text x=\"175\" y=\"179\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#155e75\">NE YAPILIR?</text>\n    <text x=\"175\" y=\"198\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0e7490\">Dokunulmaz, öksürmesi teşvik edilir!</text>\n\n    <rect x=\"356\" y=\"54\" width=\"298\" height=\"174\" rx=\"12\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"2.5\"/>\n    <text x=\"505\" y=\"82\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"800\" fill=\"#b91c1c\">Tam Tıkanma (Acil!)</text>\n    <text x=\"376\" y=\"110\" font-size=\"12.5\" fill=\"#334155\">• Nefes alamaz, konuşamaz, morarır.</text>\n    <text x=\"376\" y=\"134\" font-size=\"12.5\" fill=\"#334155\">• Acı çeker, ellerini boynuna götürür.</text>\n    <rect x=\"374\" y=\"156\" width=\"262\" height=\"54\" rx=\"8\" fill=\"#fee2e2\"/>\n    <text x=\"505\" y=\"178\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#991b1b\">NE YAPILIR?</text>\n    <text x=\"505\" y=\"198\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#b91c1c\">5-7 kez sırta süpürür vuruş + Heimlich (5x)</text>\n  </g>\n</svg>"
+    },
+    {
+      "title": "Tam Tıkanma Belirtileri",
+      "funIntro": "Acil tehlike işareti!",
+      "hint": "Eller boyunda, ses yok, morarma!",
+      "solutionSteps": "<ol><li>Tam tıkanmada kişi nefes alamaz, konuşamaz, acı çeker, ellerini boynuna götürür ve rengi morarır.</li></ol>",
+      "explanation": "Tam tıkanma saniyeler içinde müdahale gerektirir.",
+      "activity": {
+        "type": "sortBuckets",
+        "prompt": "Durumları Kısmi Tıkanma ve Tam Tıkanma olarak ayır.",
+        "buckets": [
+          {
+            "id": "k",
+            "label": "Kısmi Tıkanma"
+          },
+          {
+            "id": "t",
+            "label": "Tam Tıkanma"
+          }
+        ],
+        "items": [
+          {
+            "id": "1",
+            "label": "Öksürebiliyor ve ses çıkarabiliyor",
+            "bucketId": "k",
+            "bucket": "k"
+          },
+          {
+            "id": "2",
+            "label": "Nefes alamıyor, rengi morarıyor",
+            "bucketId": "t",
+            "bucket": "t"
+          },
+          {
+            "id": "3",
+            "label": "Ellerini boynuna götürüp acı çekiyor",
+            "bucketId": "t",
+            "bucket": "t"
+          },
+          {
+            "id": "4",
+            "label": "Nefes alabiliyor, dokunulmadan öksürtülür",
+            "bucketId": "k",
+            "bucket": "k"
+          }
+        ],
+        "explanation": "İki tıkanma türünü kusursuz ayırdın!"
+      }
+    },
+    {
+      "title": "Sırta Süpürür Tarzda Vurma",
+      "funIntro": "Tam tıkanmada ilk adım!",
+      "hint": "Kaç kez vurulur?",
+      "solutionSteps": "<ol><li>Tam tıkanmada önce bilinç kontrol edilir, ardından sırtına hızla 5–7 kez süpürür tarzda vurulur.</li></ol>",
+      "explanation": "Açılmazsa Heimlich Manevrasına geçilir.",
+      "activity": {
+        "type": "tf",
+        "prompt": "Solunum yolu tam tıkanmış kazazedenin bilinci kontrol edildikten sonra sırtına hızla 5–7 kez süpürür tarzda vurulur.",
+        "answer": true,
+        "explanation": "Doğru!"
+      }
+    },
+    {
+      "title": "Heimlich Manevrası Adımları",
+      "funIntro": "Hayat kurtaran 5 tekrar!",
+      "hint": "Arkadan sarıl, yumruk midenin üstüne, arkaya ve yukarı!",
+      "solutionSteps": "<ol><li>Arkadan sarıl → bir el yumruk (başparmak çıkıntısı midenin üst kısmına) → diğer elle kavra → kuvvetle arkaya ve yukarı bastır → 5 kez tekrarla.</li></ol>",
+      "explanation": "Basınç akciğerdeki havayı iterek cismi dışarı çıkarır.",
+      "activity": {
+        "type": "numeric",
+        "prompt": "Heimlich Manevrasında yabancı cisim çıkıncaya kadar arkaya ve yukarı doğru bastırma hareketi bir turda kaç kez tekrarlanır?",
+        "answer": 5,
+        "unit": "kez",
+        "explanation": "Heimlich Manevrası 5 kez tekrarlanır."
+      }
+    },
+    {
+      "title": "İlk Yardımın Temel İlkesi",
+      "funIntro": "Öncelikle zarar vermemek!",
+      "hint": "Her uygulamanın altın kuralı!",
+      "solutionSteps": "<ol><li>İlk yardım uygulamalarında öncelikle amacımız hastaya zarar vermemektir.</li></ol>",
+      "explanation": "Bilmediğimiz bir müdahaleyi asla yapmamalı, 112'yi aramalıyız.",
+      "activity": {
+        "type": "tf",
+        "prompt": "İlk yardım uygulamalarının en temel ilkesi öncelikle hasta veya yaralıya zarar vermemektir.",
+        "answer": true,
+        "explanation": "Doğru!"
+      }
+    },
+    {
+      "title": "Yanlış İfadeyi Bul! (Ünite 4)",
+      "funIntro": "4 cümleden 1'i hatalı!",
+      "hint": "İlk yardım bilgilerini dikkatle denetle!",
+      "solutionSteps": "<ol><li>İlk yardımı yapacak kişi kendi güvenliğinden önce değil, ÖNCE kendi ve olay yeri güvenliğini sağlar!</li></ol>",
+      "explanation": "Kendi güvenliğini sağlamayan ilk yardımcı ikinci bir yaralı olabilir.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "İlk yardım kurallarıyla ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+        "options": [
+          "Turnike durdurulamayan kol ve bacak atardamar kanamalarında kullanılır.",
+          "Can güvenliği tehlikeye girmiş birine yardım etmek insanlık ve vatandaşlık görevidir.",
+          "İlk yardımı yapacak kişi, kendi güvenliğinden önce mutlaka yaralıya koşup müdahale etmelidir.",
+          "Hafif sıyrıklarda yara su ve sabunla temizlenip yara bandıyla kapatılır."
+        ],
+        "answerIndex": 2,
+        "explanation": "Önce kendi ve olay yeri güvenliği sağlanmalıdır."
+      }
+    },
+    {
+      "title": "Ünite 4 Büyük Kapanış",
+      "funIntro": "Tebrikler, Trafik Güvenliği Uzmanısın!",
+      "hint": "Tüm 4. sınıf konularını tamamladın!",
+      "solutionSteps": "<ol><li>İlk yardım çantası + 112 + doğru müdahale + hafif yaralanma ve tıkanma bilgisi hayat kurtarır!</li></ol>",
+      "explanation": "4. Sınıf Trafik Güvenliği dersinin tüm ünitelerini başarıyla tamamladın!",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Trafikte bir acil durumla karşılaştığımızda izlenecek en doğru davranış bütünü hangisidir?",
+        "options": [
+          "Panikle yaralıyı hareket ettirmek ve rastgele ilaç vermek",
+          "112'yi arayıp adres vermeden telefonu kapatmak",
+          "Olay yerini izleyip yolu kapatmak",
+          "Sakin kalmak, kendi ve çevre güvenliğini gözetmek, 112'ye net bilgi vermek ve eğitimsiz müdahaleden kaçınmak"
+        ],
+        "answerIndex": 3,
+        "explanation": "Soğukkanlılık, güvenlik ve doğru 112 bildirimi hayat kurtarır."
+      }
+    }
+  ]
+}

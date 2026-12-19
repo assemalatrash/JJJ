@@ -1,0 +1,325 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Sosyal Bilgiler",
+    "subjectId": "SOS",
+    "unit": 3,
+    "lang": "tr",
+    "coverImage": "assets/img/g4_sos_u3_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-SOS-U3-LESSON",
+    "title": "3. Ünite: Evimiz Dünya: Harita, Doğa ve Afetler",
+    "subtitle": "Yönler ve Kroki • Fiziki ve Siyasi Harita • Doğal/Beşerî Unsurlar • Hava Durumu • Afet Hazırlığı"
+  },
+  "cheatSheetHtml": "<div class=\"cheat-sheet\">\n      <h3>🧭 3. Ünite Hızlı Özet — Evimiz Dünya: Harita, Doğa ve Afetler</h3>\n      <ul>\n        <li><strong>Yönler:</strong> 4 Ana (Kuzey, Güney, Doğu, Batı) + 4 Ara (Kuzeydoğu, Kuzeybatı, Güneydoğu, Güneybatı). Yön bulma: <strong>Pusula</strong> (renkli uç Kuzey), <strong>Kutup Yıldızı</strong> (Kuzey), <strong>Yosun</strong> (Kuzey), <strong>Karınca yuvası toprağı</strong> (Kuzey), <strong>Çubuk gölgesi</strong> (1. gölge Batı, 2. gölge Doğu), GPS.</li>\n        <li><strong>Kroki &amp; Harita:</strong> Kroki kuş bakışı ve ölçüsüz (göz kararı) çizilir. Haritada <strong>başlık</strong> ve <strong>lejant (harita anahtarı)</strong> vardır. Fiziki haritada <em>yeşil</em>=ova/deniz seviyesi, <em>sarı</em>=plato/orta yükselti, <em>kahverengi</em>=yüksek dağ, <em>mavi</em>=su.</li>\n        <li><strong>Doğal vs Beşerî Unsurlar:</strong> Dağ, ova, göl, akarsu, şelale, mağara, orman <strong>doğal</strong>; ev, okul, köprü, baraj, tünel, viyadük, fabrika <strong>beşerî</strong>dir.</li>\n        <li><strong>Hava Durumu &amp; Nüfus:</strong> Meteoroloji Genel Müdürlüğü (Ankara) tahmin yapar. Yer şekilleri sade yerlerde nüfus yoğun, engebeli yerlerde seyrektir.</li>\n        <li><strong>Afetler &amp; Hazırlık:</strong> Deprem, sel, heyelan, çığ, orman yangını. <strong>13 Ekim</strong> Dünya Afet Risklerinin Azaltılması Günü. <strong>AFAD</strong>, <strong>112</strong> tek acil numara, <strong>Afet ve Acil Durum Çantası</strong>, Çök–Kapan–Tutun!</li>\n      </ul>\n    </div>",
+  "slides": [
+    {
+      "stage": "A",
+      "title": "Yönümüzü Nasıl Buluruz?",
+      "curiosityHook": "Doğada yürüyüş yaparken telefonunun şarjı bitse Kuzey yönünü pusula veya yıldızlarla bulabilir misin?",
+      "image": "assets/img/g4_sos_u3_cover.webp",
+      "imageCaption": "Yönleri bilmek hem günlük yaşamda hem doğada yolumuzu güvenle bulmamızı sağlar.",
+      "bodyHtml": "<p>Bir yerin başka bir yere göre nerede olduğunu belirtmek için <strong>yönlerden</strong> yararlanırız. Güneşin doğduğu yöne <strong>Doğu</strong>, battığı yöne <strong>Batı</strong> denir. Sağ kolumuzu doğuya uzattığımızda önümüz <strong>Kuzey</strong>, arkamız <strong>Güney</strong> olur.</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Sağ kolunu Güneş'in doğduğu yöne (Doğu'ya) uzatan bir öğrencinin yüzü hangi yöne dönüktür?",
+        "options": [
+          "Güneydoğu",
+          "Güney",
+          "Kuzey",
+          "Batı"
+        ],
+        "answerIndex": 2,
+        "explanation": "Sağ kol Doğu'yu, sol kol Batı'yı, önümüz Kuzey'i, arkamız Güney'i gösterir."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Kroki Ne İşe Yarar?",
+      "curiosityHook": "Okulunu yeni ziyaret edecek bir arkadaşına sınıfının yerini ölçüsüz, kuş bakışı basit bir çizimle nasıl tarif edersin?",
+      "bodyHtml": "<p>Bir yerin <strong>kuş bakışı</strong> görünümünün <strong>ölçek kullanılmadan, göz kararı</strong> kâğıda çizilmesine <strong>kroki</strong> denir. Krokide acil çıkışlar ve acil toplanma alanları kolayca gösterilebilir.</p>",
+      "activity": {
+        "type": "tf",
+        "prompt": "Kroki çizerken mutlaka gerçek uzunlukları matematiksel ölçekle küçültmek zorunludur.",
+        "answer": false,
+        "explanation": "Yanlış! Ölçek haritada kullanılır; kroki göz kararı (ölçüsüz) çizilir."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Doğanın Eseri mi, İnsanın Eseri mi?",
+      "curiosityHook": "Bir nehir üzerindeki taş köprü ile o köprünün altından akan akarsu arasındaki temel fark nedir?",
+      "bodyHtml": "<p>Çevremizde insan eli değmeden kendiliğinden oluşmuş varlıklara <strong>doğal unsur</strong>, insanlar tarafından yapılan yapılara ise <strong>beşerî unsur</strong> denir.</p>",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "İnsan müdahalesi olmadan doğada kendiliğinden oluşan dağ, göl ve orman gibi varlıklara ___ unsur denir.",
+        "wordBank": [
+          "doğal",
+          "beşerî",
+          "sanal",
+          "yapay"
+        ],
+        "answer": "doğal",
+        "explanation": "Kendiliğinden oluşan unsurlar doğal unsurlardır."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Bugün Hava Nasıl Olacak?",
+      "curiosityHook": "Sabah şemsiye alıp almayacağına karar verirken televizyonda veya telefonda hangi tahminlere bakarsın?",
+      "bodyHtml": "<p>Belirli bir yerde ve kısa süre içinde etkili olan güneşli, yağmurlu, karlı veya rüzgârlı atmosfere <strong>hava durumu</strong> denir. Hava durumu günlük kıyafetlerimizi ve planlarımızı doğrudan etkiler.</p>",
+      "activity": {
+        "type": "tf",
+        "prompt": "Hava durumu tahminleri yalnızca giyinmemizi değil, çiftçilik ve ulaşım gibi faaliyetleri de etkiler.",
+        "answer": true,
+        "explanation": "Doğru! Çiftçiler, pilotlar ve denizciler hava tahminlerini yakından izler."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Afetlere Karşı Hazırlıklı Olmak",
+      "curiosityHook": "Deprem, sel veya yangın gibi bir afet anında panik yapmak yerine ne yapacağını önceden bilmek neden hayat kurtarır?",
+      "bodyHtml": "<p>Doğal olaylar yeterli önlem alınmadığında can ve mal kaybına yol açan <strong>afetlere</strong> dönüşebilir. Aile afet planı yapmak ve <strong>afet çantası</strong> hazırlamak bizi güvende tutar.</p>",
+      "activity": {
+        "type": "numeric",
+        "prompt": "Ülkemizde tüm acil durumlarda (AFAD, itfaiye, ambulans, polis) aranan tek acil çağrı numarası kaçtır?",
+        "answer": 112,
+        "unit": "",
+        "explanation": "112 Acil Çağrı Merkezi tüm acil durumlar için tek numaradır."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Ana Yönler, Ara Yönler ve Yön Bulma Yöntemleri",
+      "svgHtml": "<svg viewBox=\"0 0 640 240\" width=\"100%\" style=\"max-width:640px;display:block;margin:12px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"8\" y=\"8\" width=\"290\" height=\"224\" rx=\"14\" fill=\"#eff6ff\" stroke=\"#3b82f6\" stroke-width=\"2\"/><text x=\"153\" y=\"32\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"13\" font-weight=\"bold\" font-family=\"sans-serif\">ANA VE ARA YÖNLER</text><circle cx=\"153\" cy=\"130\" r=\"68\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2\"/><polygon points=\"153,66 163,124 153,115 143,124\" fill=\"#ef4444\"/><polygon points=\"153,194 163,136 153,145 143,136\" fill=\"#64748b\"/><polygon points=\"217,130 159,120 168,130 159,140\" fill=\"#3b82f6\"/><polygon points=\"89,130 147,120 138,130 147,140\" fill=\"#3b82f6\"/><text x=\"153\" y=\"56\" text-anchor=\"middle\" fill=\"#dc2626\" font-size=\"13\" font-weight=\"bold\" font-family=\"sans-serif\">KUZEY (K)</text><text x=\"153\" y=\"214\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"13\" font-weight=\"bold\" font-family=\"sans-serif\">GÜNEY (G)</text><text x=\"242\" y=\"134\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\" font-family=\"sans-serif\">DOĞU</text><text x=\"64\" y=\"134\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\" font-family=\"sans-serif\">BATI</text><text x=\"206\" y=\"88\" text-anchor=\"middle\" fill=\"#0f766e\" font-size=\"10\" font-weight=\"bold\" font-family=\"sans-serif\">KD</text><text x=\"100\" y=\"88\" text-anchor=\"middle\" fill=\"#0f766e\" font-size=\"10\" font-weight=\"bold\" font-family=\"sans-serif\">KB</text><text x=\"206\" y=\"178\" text-anchor=\"middle\" fill=\"#0f766e\" font-size=\"10\" font-weight=\"bold\" font-family=\"sans-serif\">GD</text><text x=\"100\" y=\"178\" text-anchor=\"middle\" fill=\"#0f766e\" font-size=\"10\" font-weight=\"bold\" font-family=\"sans-serif\">GB</text><rect x=\"315\" y=\"8\" width=\"317\" height=\"224\" rx=\"14\" fill=\"#f0fdf4\" stroke=\"#10b981\" stroke-width=\"2\"/><text x=\"473\" y=\"32\" text-anchor=\"middle\" fill=\"#065f46\" font-size=\"13\" font-weight=\"bold\" font-family=\"sans-serif\">FİZİKİ HARİTA RENK ÖLÇEĞİ</text><rect x=\"335\" y=\"52\" width=\"46\" height=\"28\" rx=\"6\" fill=\"#78350f\"/><text x=\"394\" y=\"70\" fill=\"#1f2937\" font-size=\"12\" font-family=\"sans-serif\">Koyu Kahverengi: Yüksek dağlar</text><rect x=\"335\" y=\"90\" width=\"46\" height=\"28\" rx=\"6\" fill=\"#facc15\"/><text x=\"394\" y=\"108\" fill=\"#1f2937\" font-size=\"12\" font-family=\"sans-serif\">Sarı: Orta yükseklikteki platolar</text><rect x=\"335\" y=\"128\" width=\"46\" height=\"28\" rx=\"6\" fill=\"#22c55e\"/><text x=\"394\" y=\"146\" fill=\"#1f2937\" font-size=\"12\" font-family=\"sans-serif\">Yeşil: Deniz seviyesi &amp; ovalar</text><rect x=\"335\" y=\"166\" width=\"46\" height=\"28\" rx=\"6\" fill=\"#3b82f6\"/><text x=\"394\" y=\"184\" fill=\"#1f2937\" font-size=\"12\" font-family=\"sans-serif\">Mavi: Deniz, göl ve akarsular</text><text x=\"473\" y=\"216\" text-anchor=\"middle\" fill=\"#047857\" font-size=\"11\" font-weight=\"bold\" font-family=\"sans-serif\">Lejant (Harita Anahtarı) işaretleri açıklar!</text></svg>",
+      "bodyHtml": "<p><strong>4 Ana Yön:</strong> Kuzey (K), Güney (G), Doğu (D), Batı (B). <strong>4 Ara Yön:</strong> Kuzeydoğu (KD), Kuzeybatı (KB), Güneydoğu (GD), Güneybatı (GB).</p><p><strong>Yön Bulma Yöntemleri:</strong> En güvenilir araç <strong>pusuladır</strong> (renkli uç daima Kuzey'i gösterir). Doğada ise gece <strong>Kutup Yıldızı</strong>, ağaç gövdelerindeki <strong>yosunlar</strong> ve <strong>karınca yuvasının toprak yığını</strong> Kuzey'i gösterir. Çubuk gölgesi yönteminde ilk gölge Batı'yı, ikinci gölge Doğu'yu işaret eder. Ayrıca <strong>GPS/navigasyon</strong> ve <strong>oryantiring</strong> sporu yön bulma becerisini geliştirir.</p>",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Yön bulma yöntemlerini gösterdikleri yönlerle eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "Pusulanın renkli ucu",
+            "right": "Daima Kuzey'i gösterir"
+          },
+          {
+            "id": "2",
+            "left": "Kutup Yıldızı (gece)",
+            "right": "Kuzey yönünü gösterir"
+          },
+          {
+            "id": "3",
+            "left": "Ağaç gövdesinin yosunlu tarafı",
+            "right": "Kuzey yönünü gösterir"
+          },
+          {
+            "id": "4",
+            "left": "Güneşin doğduğu yön",
+            "right": "Doğu yönünü gösterir"
+          }
+        ],
+        "explanation": "Tüm yön bulma ipuçlarını başarıyla eşleştirdin!"
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Adres Bilgisi ve Kroki Çizimi",
+      "bodyHtml": "<p>Bir yerin açık adresi mahalle, cadde/sokak, bina-daire numarası, ilçe ve il bilgilerini içerir. <strong>Kroki</strong> çizerken kuş bakışı görünüm esas alınır, basit geometrik şekiller kullanılır, <strong>yön oku</strong> eklenir ve özellikle okul/ev krokilerinde <strong>acil çıkış</strong>, <strong>sığınak</strong> ve <strong>acil toplanma alanı</strong> işaretlenir.</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Okul binasının krokisinde afet anında güvenli bölgeye ulaşmak için hangisinin mutlaka gösterilmesi gerekir?",
+        "options": [
+          "Öğrencilerin sevdiği yemek listesi",
+          "Hava sıcaklığı grafiği",
+          "Sadece ders saatleri",
+          "Acil çıkış kapıları ve acil toplanma alanı"
+        ],
+        "answerIndex": 3,
+        "explanation": "Krokilerde acil çıkışlar ve toplanma alanı can güvenliği için çok önemlidir."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Harita Okuryazarlığı: Fiziki ve Siyasi Harita",
+      "bodyHtml": "<p>Harita, yeryüzünün tamamının veya bir bölümünün kuş bakışı ve <strong>belirli bir ölçekle</strong> düzleme aktarılmasıdır. Her haritada <strong>başlık</strong> ve sembollerin anlamını açıklayan <strong>harita anahtarı (lejant)</strong> bulunur.</p><ul><li><strong>Siyasi (İdari) Harita:</strong> Ülke ve il sınırlarını, başkentleri (Ankara) ve komşuları gösterir.</li><li><strong>Fiziki Harita:</strong> Yer şekillerini ve yükseltiyi renklerle gösterir: <strong>Yeşil</strong> = ova/deniz seviyesi, <strong>Sarı</strong> = plato/orta yükselti, <strong>Kahverengi</strong> = yüksek dağlar, <strong>Mavi</strong> = deniz ve göller.</li></ul>",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Fiziki harita renklerini temsil ettikleri yer şekilleriyle eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "Koyu kahverengi",
+            "right": "Yüksek dağlık alanlar"
+          },
+          {
+            "id": "2",
+            "left": "Sarı",
+            "right": "Orta yükseltideki platolar"
+          },
+          {
+            "id": "3",
+            "left": "Yeşil",
+            "right": "Deniz seviyesine yakın ovalar"
+          },
+          {
+            "id": "4",
+            "left": "Mavi",
+            "right": "Deniz, göl ve akarsular"
+          }
+        ],
+        "explanation": "Fiziki haritada renkler bitki örtüsünü değil yükseltiyi gösterir!"
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Doğal Unsurlar ve Beşerî Unsurlar",
+      "bodyHtml": "<p>Çevremiz doğal ve beşerî unsurların bir arada bulunduğu bir bütündür. <strong>Doğal unsurlar:</strong> dağ, ova, plato, göl, akarsu, şelale, mağara, orman, deniz. <strong>Beşerî unsurlar:</strong> ev, okul, hastane, köprü, baraj, tünel, viyadük, yol, fabrika.</p>",
+      "activity": {
+        "type": "sortBuckets",
+        "prompt": "Verilen unsurları Doğal veya Beşerî olarak sınıflandır.",
+        "buckets": [
+          {
+            "id": "d",
+            "label": "Doğal Unsur"
+          },
+          {
+            "id": "b",
+            "label": "Beşerî Unsur"
+          }
+        ],
+        "items": [
+          {
+            "id": "1",
+            "label": "Şelale ve Mağara",
+            "bucketId": "d",
+            "bucket": "d"
+          },
+          {
+            "id": "2",
+            "label": "Viyadük ve Baraj",
+            "bucketId": "b",
+            "bucket": "b"
+          },
+          {
+            "id": "3",
+            "label": "Akarsu ve Orman",
+            "bucketId": "d",
+            "bucket": "d"
+          },
+          {
+            "id": "4",
+            "label": "Tünel ve Hastane",
+            "bucketId": "b",
+            "bucket": "b"
+          }
+        ],
+        "explanation": "Doğal unsurlar kendiliğinden, beşerî unsurlar insan emeğiyle oluşur."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Doğa ve İnsan Etkileşimi",
+      "bodyHtml": "<p>İnsanlar ihtiyaçlarını karşılamak için doğadan yararlanır (örneğin dağlara tünel açar, akarsulara baraj kurar). Ancak ormanları yok etmek, dere yataklarına ev yapmak veya suları kirletmek <strong>doğal dengeyi</strong> bozar ve afet riskini artırır. Doğaya zarar vermeden yaşamak sorumluluğumuzdur.</p>",
+      "activity": {
+        "type": "tf",
+        "prompt": "Dere yataklarının doldurulup üzerine bina yapılması doğal dengeyi bozar ve sel felaketine zemin hazırlar.",
+        "answer": true,
+        "explanation": "Doğru! Doğal dengeyi korumak afetleri önler."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Hava Durumu Gözlemi ve Meteoroloji",
+      "bodyHtml": "<p>Ülkemizde hava olaylarını inceleyen ve tahminleri paylaşan resmî kurum merkezi Ankara'da bulunan <strong>Meteoroloji Genel Müdürlüğü</strong>'dür. Bir hafta boyunca hava durumunu sembollerle (güneşli, parçalı bulutlu, yağmurlu, rüzgârlı, karlı) kaydedip <strong>resimli grafik</strong> oluşturabiliriz.</p>",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "Ülkemizde hava durumu ölçümlerini ve tahminlerini yapan resmî kurum ___ Genel Müdürlüğüdür.",
+        "wordBank": [
+          "Meteoroloji",
+          "Karayolları",
+          "Orman",
+          "Nüfus"
+        ],
+        "answer": "Meteoroloji",
+        "explanation": "Meteoroloji Genel Müdürlüğü hava tahminlerini yayımlar."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Yer Şekilleri ve Nüfus İlişkisi",
+      "bodyHtml": "<p>İnsanlar genellikle iklimin ılıman, yer şekillerinin <strong>sade ve düz</strong> (ova, kıyı şeridi) olduğu, ulaşımın ve tarımın kolay yapıldığı yerlerde yoğun olarak yaşarlar. Çok yüksek, sarp ve engebeli dağlık alanlarda ise nüfus daha <strong>seyrektir</strong>.</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Aşağıdaki bölgelerden hangisinde nüfusun diğerlerine göre daha YOĞUN olması beklenir?",
+        "options": [
+          "Ulaşımın kolay olduğu, verimli ve düz ova alanlarında",
+          "Çok yüksek ve sarp kayalık dağ zirvelerinde",
+          "Yılın büyük bölümünde karla kaplı engebeli tepelerde",
+          "Su kaynağının hiç bulunmadığı kurak çorak alanlarda"
+        ],
+        "answerIndex": 0,
+        "explanation": "Düz, verimli ve ulaşımı kolay yerlerde nüfus yoğunlaşır."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Doğal Afet Türleri",
+      "bodyHtml": "<p>Ülkemizde en sık görülen doğal afetler:</p><ul><li><strong>Deprem:</strong> Yer kabuğundaki kırılmalar sonucu oluşan ani sarsıntılardır.</li><li><strong>Sel:</strong> Aşırı yağış veya kar erimesiyle suların yerleşim alanlarını basmasıdır.</li><li><strong>Heyelan:</strong> Eğimli yamaçlarda toprağın kütle hâlinde kaymasıdır.</li><li><strong>Çığ:</strong> Dağ yamaçlarındaki kar kütlesinin yuvarlanarak büyümesidir.</li><li><strong>Orman Yangını:</strong> Çoğunlukla insan ihmaliyle çıkan ve doğayı yok eden yangınlardır.</li></ul>",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Doğal afetleri tanımlarıyla eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "Deprem",
+            "right": "Yer kabuğundaki ani sarsıntı"
+          },
+          {
+            "id": "2",
+            "left": "Heyelan",
+            "right": "Eğimli arazide toprak kütlesinin kayması"
+          },
+          {
+            "id": "3",
+            "left": "Çığ",
+            "right": "Yamaçtan hızla inen büyük kar kütlesi"
+          },
+          {
+            "id": "4",
+            "left": "Sel",
+            "right": "Aşırı yağışla suların taşarak etrafı basması"
+          }
+        ],
+        "explanation": "Tüm afet türlerini doğru tanıdın!"
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Afet Öncesi Hazırlık ve 13 Ekim Farkındalığı",
+      "bodyHtml": "<p><strong>13 Ekim</strong>, her yıl <strong>Dünya Afet Risklerinin Azaltılması Günü</strong> olarak anılır. <strong>AFAD</strong> (Afet ve Acil Durum Yönetimi Başkanlığı) ve <strong>AKUT</strong> gibi arama-kurtarma ekipleri afetlerde görev yapar. Afet öncesinde evdeki ağır dolapları duvara sabitlemeli, aile içi toplanma noktası belirlemeli ve <strong>Afet ve Acil Durum Çantası</strong> (su, bozulmayan gıda, el feneri, pil, düdük, ilk yardım seti, önemli belge kopyaları) hazırlamalıyız.</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Afet ve Acil Durum Çantasında aşağıdakilerden hangisinin bulunmasına GEREK YOKTUR?",
+        "options": [
+          "Düdük, el feneri ve yedek pil",
+          "Ağır porselen yemek takımı ve oyuncak konsol",
+          "İlk yardım malzemeleri ve önemli belge fotokopileri",
+          "İçme suyu ve bozulmayan kuru gıda"
+        ],
+        "answerIndex": 1,
+        "explanation": "Afet çantasında yalnızca ilk 72 saatte hayati önem taşıyan malzemeler yer alır."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Deprem Sırasında ve Sonrasında Doğru Davranış",
+      "bodyHtml": "<p><strong>Deprem Sırasında:</strong> Panik yapma, merdiven ve asansöre koşma, balkon/pencereden atlama! Sağlam bir eşyanın yanında <strong>ÇÖK – KAPAN – TUTUN</strong> hareketini uygula.</p><p><strong>Deprem Sonrasında:</strong> Sarsıntı bitince elektrik, su ve doğal gaz vanalarını kapat, afet çantanı alıp güvenli biçimde <strong>acil toplanma alanına</strong> git. Telefon hatlarını yalnızca acil durumlarda kullan, gerekirse <strong>112</strong>'yi ara.</p>",
+      "activity": {
+        "type": "tf",
+        "prompt": "Deprem sarsıntısı devam ederken asansöre binip binadan hızla çıkmaya çalışmak çok tehlikelidir.",
+        "answer": true,
+        "explanation": "Doğru! Deprem sırasında asansör ve merdiven kullanılmaz, Çök-Kapan-Tutun yapılır."
+      }
+    }
+  ]
+}

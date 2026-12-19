@@ -1,0 +1,813 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Arapça",
+    "subjectId": "ARP",
+    "unit": 6,
+    "lang": "ar",
+    "coverImage": "assets/img/g4_arp_u6_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-ARP-U6-PRACTICE",
+    "title": "6. Ünite: نَبِيِّي (Peygamberim ve Aile Kavramları) — Uygulama ve Alıştırmalar",
+    "subtitle": "32 Paralel Etkinlik: ف، ق، ك • Aile ve Akrabalar • هُوَ / هِيَ • Peygamberimiz (ص)"
+  },
+  "slides": [
+    {
+      "title": "Harf Adları (ف، ق، ك)",
+      "funIntro": "6. ünitenin 3 harfini tanı!",
+      "hint": "Fe, Kaf, Kef!",
+      "solutionSteps": "<ol><li>ف=فاء، ق=قاف، ك=كاف.</li></ol>",
+      "explanation": "Üçü de iki yandan birleşir.",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Harfleri Arapça adlarıyla eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "ف",
+            "right": "فاء (Fe)"
+          },
+          {
+            "id": "2",
+            "left": "ق",
+            "right": "قاف (Kaf)"
+          },
+          {
+            "id": "3",
+            "left": "ك",
+            "right": "كاف (Kef)"
+          },
+          {
+            "id": "4",
+            "left": "كـ",
+            "right": "Başta Kef"
+          }
+        ],
+        "explanation": "ف، ق، ك harflerini tanıdın!"
+      },
+      "svgHtml": "<svg viewBox=\"0 0 640 192\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:12px;background:#f0f9ff;\">\n  <text x=\"320\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#0369a1\">حُروفُ الوَحْدَةِ السّادِسَة — 6. Ünite Harfleri (ف، ق، ك)</text>\n  <g font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#fff\">\n    <rect x=\"20\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#0284c7\"/><text x=\"75\" y=\"54\">آخر الكلمة (Sonda)</text>\n    <rect x=\"140\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#0d9488\"/><text x=\"195\" y=\"54\">وسط الكلمة (Ortada)</text>\n    <rect x=\"260\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#2563eb\"/><text x=\"315\" y=\"54\">أول الكلمة (Başta)</text>\n    <rect x=\"380\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#7c3aed\"/><text x=\"435\" y=\"54\">منفصل (Tek)</text>\n    <rect x=\"500\" y=\"36\" width=\"120\" height=\"28\" rx=\"6\" fill=\"#0f172a\"/><text x=\"560\" y=\"54\">اسم الحرف</text>\n  </g>\n  <rect x=\"20\" y=\"70\" width=\"600\" height=\"34\" rx=\"6\" fill=\"#ffffff\" stroke=\"#bae6fd\"/>\n  <g font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">\n    <text x=\"75\" y=\"93\">ـف</text>\n    <text x=\"195\" y=\"93\">ـفـ</text>\n    <text x=\"315\" y=\"93\">فـ</text>\n    <text x=\"435\" y=\"93\">ف</text>\n    <text x=\"560\" y=\"92\" font-size=\"14\" fill=\"#0369a1\">فاء (Fe)</text>\n  </g>\n  <rect x=\"20\" y=\"110\" width=\"600\" height=\"34\" rx=\"6\" fill=\"#e0f2fe\" stroke=\"#bae6fd\"/>\n  <g font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">\n    <text x=\"75\" y=\"133\">ـق</text>\n    <text x=\"195\" y=\"133\">ـقـ</text>\n    <text x=\"315\" y=\"133\">قـ</text>\n    <text x=\"435\" y=\"133\">ق</text>\n    <text x=\"560\" y=\"132\" font-size=\"14\" fill=\"#0369a1\">قاف (Kaf)</text>\n  </g>\n  <rect x=\"20\" y=\"150\" width=\"600\" height=\"34\" rx=\"6\" fill=\"#ffffff\" stroke=\"#bae6fd\"/>\n  <g font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">\n    <text x=\"75\" y=\"173\">ـك</text>\n    <text x=\"195\" y=\"173\">ـكـ</text>\n    <text x=\"315\" y=\"173\">كـ</text>\n    <text x=\"435\" y=\"173\">ك</text>\n    <text x=\"560\" y=\"172\" font-size=\"14\" fill=\"#0369a1\">كاف (Kef)</text>\n  </g>\n</svg>",
+      "image": "assets/img/g4_arp_u6_cover.webp",
+      "tts": {
+        "text": "فاء، قاف، كاف.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      }
+    },
+    {
+      "title": "ف ve ق Farkı",
+      "funIntro": "1 nokta mı 2 nokta mı?",
+      "hint": "ف üstte 1, ق üstte 2 noktalı!",
+      "solutionSteps": "<ol><li>فيل (fil) ف ile, قَلَم (kalem) ق ile başlar.</li></ol>",
+      "explanation": "Sonda ق biraz daha derin çanaklıdır.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Üstünde 2 nokta bulunan harf hangisidir?",
+        "options": [
+          "ق",
+          "ف",
+          "ك",
+          "غ"
+        ],
+        "answerIndex": 0,
+        "explanation": "ق (Kaf) üstte 2 noktalıdır."
+      }
+    },
+    {
+      "title": "ك (Kef) Şekil Değişimi",
+      "funIntro": "Başta كـ, sonda ك!",
+      "hint": "كِتاب ve مَلِك kelimelerine bak!",
+      "solutionSteps": "<ol><li>Başta ve ortada كـ / ـكـ; sonda ك / ـك yazılır.</li></ol>",
+      "explanation": "Kef harfi iki farklı görünümüyle tanınır.",
+      "activity": {
+        "type": "tf",
+        "prompt": "ك (Kef) harfi kelime başında 'كـ' şeklinde, kelime sonunda 'ك / ـك' şeklinde yazılır.",
+        "answer": true,
+        "explanation": "Doğru! Örneğin كِتاب (başta) ve سَمَك (sonda)."
+      }
+    },
+    {
+      "title": "ف Harfi Harekeleri",
+      "funIntro": "فَ، فُ، فِ sesleri!",
+      "hint": "فَراشَة، فُستان، فيل!",
+      "solutionSteps": "<ol><li>فَراشَة (kelebek) فَ, فُستان (elbise) فُ, فيل (fil) فِ.</li></ol>",
+      "explanation": "Harekelerle okumak çok kolay.",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Kelimeleri ilk harfin harekesiyle eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "فَراشَة (kelebek)",
+            "right": "فَ (Fetha)"
+          },
+          {
+            "id": "2",
+            "left": "فُستان (elbise)",
+            "right": "فُ (Damme)"
+          },
+          {
+            "id": "3",
+            "left": "فيل (fil)",
+            "right": "فِ (Kesra)"
+          },
+          {
+            "id": "4",
+            "left": "فاطِمَة",
+            "right": "فَ (Fetha)"
+          }
+        ],
+        "explanation": "فَ، فُ، فِ ayrımı kusursuz!"
+      },
+      "tts": {
+        "text": "فَراشَة، فُستان، فيل، فاطِمَة.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      }
+    },
+    {
+      "title": "ق Harfi Harekeleri",
+      "funIntro": "قَ، قُ، قِ örnekleri!",
+      "hint": "قَلَم، قُبَّعَة، قِطار!",
+      "solutionSteps": "<ol><li>قَلَم (kalem) قَ, قُبَّعَة (şapka) قُ, قِطار (tren) قِ.</li></ol>",
+      "explanation": "ق kalın 'k' sesiyle okunur.",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Kelimeleri ilk harfin harekesiyle eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "قَلَم (kalem)",
+            "right": "قَ (Fetha)"
+          },
+          {
+            "id": "2",
+            "left": "قُبَّعَة (şapka)",
+            "right": "قُ (Damme)"
+          },
+          {
+            "id": "3",
+            "left": "قِطار (tren)",
+            "right": "قِ (Kesra)"
+          },
+          {
+            "id": "4",
+            "left": "قَميص (gömlek)",
+            "right": "قَ (Fetha)"
+          }
+        ],
+        "explanation": "قَ، قُ، قِ harika!"
+      },
+      "tts": {
+        "text": "قَلَم، قُبَّعَة، قِطار، قَميص.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      }
+    },
+    {
+      "title": "ك Harfi Harekeleri",
+      "funIntro": "كَ، كُ، كِ sesleri!",
+      "hint": "كَلْب، كُرَة، كِتاب!",
+      "solutionSteps": "<ol><li>كَلْب (köpek) كَ, كُرَة (top) كُ, كِتاب (kitap) كِ.</li></ol>",
+      "explanation": "ك ince 'k' sesiyle okunur.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "'كُرَة' (top) kelimesindeki ك harfinin harekesi hangisidir?",
+        "options": [
+          "Hareketsiz",
+          "Damme (كُ)",
+          "Fetha (كَ)",
+          "Kesra (كِ)"
+        ],
+        "answerIndex": 1,
+        "explanation": "كُرَة dammeli كُ ile başlar."
+      }
+    },
+    {
+      "title": "Harf Birleştirme 1: فَهَمَ",
+      "funIntro": "ف + هـ + م birleşince ne olur?",
+      "hint": "Üçü de iki yandan birleşir!",
+      "solutionSteps": "<ol><li>ف + هـ + م = فَهَمَ (anladı).</li></ol>",
+      "explanation": "فَهَمَ = anladı.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "'ف + هـ + م' harflerinin doğru birleşimi hangisidir?",
+        "options": [
+          "فَمَهَ",
+          "قَهَمَ",
+          "فَهَمَ",
+          "ف هـ م"
+        ],
+        "answerIndex": 2,
+        "explanation": "ف + هـ + م = فَهَمَ."
+      }
+    },
+    {
+      "title": "Harf Birleştirme 2: حَفِظَ",
+      "funIntro": "ح + ف + ظ birleşince ne olur?",
+      "hint": "Ezberledi / korudu!",
+      "solutionSteps": "<ol><li>ح + ف + ظ = حَفِظَ.</li></ol>",
+      "explanation": "Türkçedeki 'hafız' bu kökten gelir.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "'ح + ف + ظ' harfleri birleştiğinde hangi kelime oluşur?",
+        "options": [
+          "جَفِظَ",
+          "حَقِظَ",
+          "حَفِطَ",
+          "حَفِظَ"
+        ],
+        "answerIndex": 3,
+        "explanation": "ح + ف + ظ = حَفِظَ."
+      }
+    },
+    {
+      "title": "Harf Birleştirme 3: قَفَص",
+      "funIntro": "ق + ف + ص birleşince ne olur?",
+      "hint": "Kafes!",
+      "solutionSteps": "<ol><li>ق + ف + ص = قَفَص (kafes).</li></ol>",
+      "explanation": "Türkçeyle ortak bir kelime: قَفَص.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "'ق + ف + ص' harfleri birleştiğinde hangi kelime oluşur?",
+        "options": [
+          "قَفَص",
+          "فَقَص",
+          "كَفَص",
+          "قَفَس"
+        ],
+        "answerIndex": 0,
+        "explanation": "ق + ف + ص = قَفَص."
+      }
+    },
+    {
+      "title": "Harf Birleştirme 4: يَقِفُ",
+      "funIntro": "ي + ق + ف birleşince ne olur?",
+      "hint": "Duruyor / ayakta duruyor!",
+      "solutionSteps": "<ol><li>ي + ق + ف = يَقِفُ.</li></ol>",
+      "explanation": "يـ + ـقـ + ـف = يَقِفُ.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "'ي + ق + ف' harflerinin birleşimi hangisidir?",
+        "options": [
+          "يَفِقُ",
+          "يَقِفُ",
+          "تَقِفُ",
+          "بَقِفُ"
+        ],
+        "answerIndex": 1,
+        "explanation": "ي + ق + ف = يَقِفُ."
+      }
+    },
+    {
+      "title": "Harf Birleştirme 5: كَتَبَ",
+      "funIntro": "ك + ت + ب birleşince ne olur?",
+      "hint": "Yazdı!",
+      "solutionSteps": "<ol><li>ك + ت + ب = كَتَبَ (yazdı).</li></ol>",
+      "explanation": "كِتاب (kitap) kelimesi de bu kökten gelir.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "'ك + ت + ب' harfleri birleştiğinde hangi kelime oluşur?",
+        "options": [
+          "قَتَبَ",
+          "فَتَبَ",
+          "كَتَبَ",
+          "كَبَتَ"
+        ],
+        "answerIndex": 2,
+        "explanation": "ك + ت + ب = كَتَبَ."
+      }
+    },
+    {
+      "title": "Harf Birleştirme 6: أَكَلَ",
+      "funIntro": "أ + ك + ل birleşince ne olur?",
+      "hint": "أ sonraya birleşmez!",
+      "solutionSteps": "<ol><li>أ + ك + ل = أَكَلَ (yedi).</li></ol>",
+      "explanation": "Elif ayrı durur, ك ve ل birleşir: أَكَلَ.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "'أ + ك + ل' harflerinin doğru birleşimi hangisidir?",
+        "options": [
+          "أَقَلَ",
+          "كَلَأَ",
+          "أك ل",
+          "أَكَلَ"
+        ],
+        "answerIndex": 3,
+        "explanation": "أ sonraya birleşmez, كـ + ـل birleşir: أَكَلَ."
+      }
+    },
+    {
+      "title": "Harf Birleştirme 7: ضَحِكَ",
+      "funIntro": "ض + ح + ك birleşince ne olur?",
+      "hint": "Güldü!",
+      "solutionSteps": "<ol><li>ض + ح + ك = ضَحِكَ (güldü).</li></ol>",
+      "explanation": "ك sonda kapalı ـك olur.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "'ض + ح + ك' harflerinin birleşimi hangisidir?",
+        "options": [
+          "ضَحِكَ",
+          "صَحِكَ",
+          "ضَجِكَ",
+          "ضَحِقَ"
+        ],
+        "answerIndex": 0,
+        "explanation": "ض + ح + ك = ضَحِكَ."
+      }
+    },
+    {
+      "title": "Çekirdek Aile (أَب، أُمّ، أَخ، أُخْت)",
+      "funIntro": "Anne, baba, erkek ve kız kardeş!",
+      "hint": "4 temel aile kelimesini eşleştir!",
+      "solutionSteps": "<ol><li>أَب=baba, أُمّ=anne, أَخ=erkek kardeş, أُخْت=kız kardeş.</li></ol>",
+      "explanation": "Günlük konuşmada en çok kullanılan aile sözcükleri.",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Çekirdek aile kelimelerini Türkçeleriyle eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "أَب",
+            "right": "Baba"
+          },
+          {
+            "id": "2",
+            "left": "أُمّ",
+            "right": "Anne"
+          },
+          {
+            "id": "3",
+            "left": "أَخ",
+            "right": "Erkek kardeş"
+          },
+          {
+            "id": "4",
+            "left": "أُخْت",
+            "right": "Kız kardeş"
+          }
+        ],
+        "explanation": "Çekirdek aile kavramları tamam!"
+      },
+      "tts": {
+        "text": "أَب، أُمّ، أَخ، أُخْت.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      }
+    },
+    {
+      "title": "Büyükanne ve Büyükbaba",
+      "funIntro": "جَدّ ve جَدَّة!",
+      "hint": "Dede ve nine!",
+      "solutionSteps": "<ol><li>جَدّ = dede, جَدَّة = nine.</li></ol>",
+      "explanation": "Sonuna ة gelince dişil (nine) olur.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "'جَدَّة' kelimesinin Türkçe anlamı nedir?",
+        "options": [
+          "Hala",
+          "Nine / Büyükanne",
+          "Teyze",
+          "Dede / Büyükbaba"
+        ],
+        "answerIndex": 1,
+        "explanation": "جَدّ = dede, جَدَّة = nine."
+      }
+    },
+    {
+      "title": "Amca, Hala, Dayı, Teyze",
+      "funIntro": "عَمّ، عَمَّة، خال، خالَة!",
+      "hint": "Baba tarafı عَمّ, anne tarafı خال!",
+      "solutionSteps": "<ol><li>عَمّ=amca, عَمَّة=hala, خال=dayı, خالَة=teyze.</li></ol>",
+      "explanation": "ة eki cinsiyeti hemen belli eder!",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Akraba adlarını Türkçeleriyle eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "عَمّ",
+            "right": "Amca"
+          },
+          {
+            "id": "2",
+            "left": "عَمَّة",
+            "right": "Hala"
+          },
+          {
+            "id": "3",
+            "left": "خال",
+            "right": "Dayı"
+          },
+          {
+            "id": "4",
+            "left": "خالَة",
+            "right": "Teyze"
+          }
+        ],
+        "explanation": "Akraba adlarını eksiksiz eşleştirdin!"
+      },
+      "tts": {
+        "text": "عَمّ، عَمَّة، خال، خالَة.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      }
+    },
+    {
+      "title": "Oğul ve Kız Evlat (اِبْن / بِنْت)",
+      "funIntro": "اِبْن ve بِنْت farkı!",
+      "hint": "اِبْن = oğul, بِنْت = kız!",
+      "solutionSteps": "<ol><li>فاطِمَةُ هِيَ بِنْتُ الرَّسول (Fatıma Peygamberin kızıdır).</li></ol>",
+      "explanation": "اِبْن ve بِنْت aile ağacını tamamlar.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "'بِنْت' kelimesinin Türkçe anlamı hangisidir?",
+        "options": [
+          "Amca",
+          "Dede",
+          "Kız / Kız evlat",
+          "Oğul"
+        ],
+        "answerIndex": 2,
+        "explanation": "بِنْت = kız / kız evlat; اِبْن = oğul."
+      }
+    },
+    {
+      "title": "Zamirler: هُوَ ve هِيَ",
+      "funIntro": "Erkek için هُوَ, kadın için هِيَ!",
+      "hint": "O (erkek) ve O (kadın)!",
+      "solutionSteps": "<ol><li>هُوَ أَبي (O benim babamdır), هِيَ أُمّي (O benim annemdir).</li></ol>",
+      "explanation": "هُوَ / هِيَ Arapçanın en temel 3. tekil zamirleridir.",
+      "activity": {
+        "type": "sortBuckets",
+        "prompt": "Aile bireylerini doğru zamirle (هُوَ / هِيَ) eşleştir.",
+        "buckets": [
+          {
+            "id": "huwa",
+            "label": "هُوَ (Eril)"
+          },
+          {
+            "id": "hiya",
+            "label": "هِيَ (Dişil)"
+          }
+        ],
+        "items": [
+          {
+            "id": "1",
+            "label": "جَدّ (dede)",
+            "bucketId": "huwa",
+            "bucket": "huwa"
+          },
+          {
+            "id": "2",
+            "label": "خالَة (teyze)",
+            "bucketId": "hiya",
+            "bucket": "hiya"
+          },
+          {
+            "id": "3",
+            "label": "عَمّ (amca)",
+            "bucketId": "huwa",
+            "bucket": "huwa"
+          },
+          {
+            "id": "4",
+            "label": "أُخْت (kız kardeş)",
+            "bucketId": "hiya",
+            "bucket": "hiya"
+          }
+        ],
+        "explanation": "Eril akrabalar هُوَ, dişil akrabalar هِيَ ile gösterilir."
+      }
+    },
+    {
+      "title": "Boşluk Doldur: هُوَ / هِيَ (1)",
+      "funIntro": "___ أُمّي زَيْنَب.",
+      "hint": "Anne dişil olduğu için hangi zamir?",
+      "solutionSteps": "<ol><li>هِيَ أُمّي (O benim annemdir).</li></ol>",
+      "explanation": "Dişil isimler هِيَ alır.",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "'___ أُمّي.' (O benim annemdir.) cümlesindeki boşluğa ne gelir?",
+        "wordBank": [
+          "هِيَ",
+          "هُوَ",
+          "أَنا",
+          "هَذا"
+        ],
+        "answer": "هِيَ",
+        "explanation": "أُمّ (anne) dişil olduğu için هِيَ kullanılır."
+      }
+    },
+    {
+      "title": "Boşluk Doldur: هُوَ / هِيَ (2)",
+      "funIntro": "___ عَمّي كَريم.",
+      "hint": "Amca eril olduğu için hangi zamir?",
+      "solutionSteps": "<ol><li>هُوَ عَمّي (O benim amcamdır).</li></ol>",
+      "explanation": "Eril isimler هُوَ alır.",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "'___ عَمّي.' (O benim amcamdır.) cümlesindeki boşluğa ne gelir?",
+        "wordBank": [
+          "هُوَ",
+          "هِيَ",
+          "هَذِهِ",
+          "كَمْ"
+        ],
+        "answer": "هُوَ",
+        "explanation": "عَمّ (amca) eril olduğu için هُوَ kullanılır."
+      }
+    },
+    {
+      "title": "Peygamberimiz Hz. Muhammed (ص)",
+      "funIntro": "نَبِيُّ الإِسْلامِ هُوَ مُحَمَّد (ص)!",
+      "hint": "İslam'ın peygamberi kimdir?",
+      "solutionSteps": "<ol><li>نَبِيُّ الإِسْلامِ هُوَ مُحَمَّد (ص)، هُوَ رَسولُ الله.</li></ol>",
+      "explanation": "نَبِيّ = peygamber, رَسولُ الله = Allah'ın elçisi.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "'هُوَ رَسولُ الله' cümlesinin Türkçe anlamı nedir?",
+        "options": [
+          "O, kitap okuyor.",
+          "O, benim öğretmenimdir.",
+          "O, Ankara'dandır.",
+          "O, Allah'ın elçisidir (peygamberidir)."
+        ],
+        "answerIndex": 3,
+        "explanation": "رَسولُ الله = Allah'ın elçisi."
+      },
+      "tts": {
+        "text": "نَبِيُّ الإِسْلامِ هُوَ مُحَمَّد صَلّى اللهُ عَلَيْهِ وَسَلَّم، هُوَ رَسولُ الله.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      }
+    },
+    {
+      "title": "Güzel Ahlakı: أَمين وَصادِق",
+      "funIntro": "Güvenilir ve doğru sözlü!",
+      "hint": "أَمين = güvenilir, صادِق = doğru sözlü!",
+      "solutionSteps": "<ol><li>هُوَ إِنْسانٌ أَمينٌ وَصادِق.</li></ol>",
+      "explanation": "Muhammedü'l-Emîn = Güvenilir Muhammed.",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "'هُوَ إِنْسانٌ ___ وَصادِق.' (O güvenilir ve doğru sözlü bir insandır.) cümlesini tamamla.",
+        "wordBank": [
+          "أَمينٌ",
+          "أَحْمَر",
+          "قَصير",
+          "ثَلاثَة"
+        ],
+        "answer": "أَمينٌ",
+        "explanation": "أَمين = güvenilir."
+      }
+    },
+    {
+      "title": "Peygamber Sevgisi",
+      "funIntro": "أَنا أُحِبُّ رَسولَ الله!",
+      "hint": "Ben Allah'ın elçisini seviyorum!",
+      "solutionSteps": "<ol><li>أُحِبُّ = seviyorum; رَسولَ الله = Allah'ın elçisi.</li></ol>",
+      "explanation": "3. ünitedeki أُحِبُّ fiilini burada da kullanıyoruz!",
+      "activity": {
+        "type": "tf",
+        "prompt": "'أَنا أُحِبُّ رَسولَ الله' cümlesi 'Ben Allah'ın elçisini seviyorum' anlamına gelir.",
+        "answer": true,
+        "explanation": "Doğru!"
+      },
+      "tts": {
+        "text": "أَنا أُحِبُّ رَسولَ الله.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      }
+    },
+    {
+      "title": "Peygamberimizin Anne ve Babası",
+      "funIntro": "أُمُّهُ آمِنَة، أَبوهُ عَبْدُ الله!",
+      "hint": "Annesi Hz. Âmine, babası Hz. Abdullah!",
+      "solutionSteps": "<ol><li>أُمُّهُ (onun annesi) = آمِنَة; أَبوهُ (onun babası) = عَبْدُ الله.</li></ol>",
+      "explanation": "ـهُ eki 'onun' anlamı katar.",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Peygamberimizin (ص) aile büyüklerini eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "أُمُّهُ (Annesi)",
+            "right": "آمِنَة (Hz. Âmine)"
+          },
+          {
+            "id": "2",
+            "left": "أَبوهُ (Babası)",
+            "right": "عَبْدُ الله (Hz. Abdullah)"
+          },
+          {
+            "id": "3",
+            "left": "جَدُّهُ (Dedesi)",
+            "right": "عَبْدُ المُطَّلِب (Abdülmuttalib)"
+          },
+          {
+            "id": "4",
+            "left": "عَمُّهُ (Amcası)",
+            "right": "أَبو طالِب (Ebu Talip)"
+          }
+        ],
+        "explanation": "Peygamberimizin aile büyüklerini eksiksiz eşleştirdin!"
+      },
+      "tts": {
+        "text": "أُمُّهُ آمِنَة، أَبوهُ عَبْدُ الله، جَدُّهُ عَبْدُ المُطَّلِب، عَمُّهُ أَبو طالِب.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      }
+    },
+    {
+      "title": "Peygamberimizin Ninesi ve Kızı",
+      "funIntro": "جَدَّتُهُ فاطِمَة ve بِنْتُهُ فاطِمَة!",
+      "hint": "İkisi de Hz. Fatıma ismini taşır!",
+      "solutionSteps": "<ol><li>جَدَّتُهُ فاطِمَة (Ninesi Fatıma), فاطِمَةُ هِيَ بِنْتُ الرَّسول (Fatıma Peygamberin kızıdır).</li></ol>",
+      "explanation": "بِنْتُ الرَّسول = Peygamberin kızı.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "'فاطِمَةُ هِيَ بِنْتُ الرَّسول' cümlesinin Türkçe anlamı nedir?",
+        "options": [
+          "Fatıma, Peygamberin kızıdır.",
+          "Fatıma, Peygamberin halasıdır.",
+          "Fatıma, Peygamberin annesidir.",
+          "Fatıma, Peygamberin teyzesidir."
+        ],
+        "answerIndex": 0,
+        "explanation": "بِنْتُ الرَّسول = Peygamberin kızı."
+      }
+    },
+    {
+      "title": "İyelik Eki: -ي (Benim) vs -هُ (Onun)",
+      "funIntro": "نَبِيّي = Peygamberim, أَبوهُ = Onun babası!",
+      "hint": "Son harfe bak!",
+      "solutionSteps": "<ol><li>نَبِيّ + ي = نَبِيّي (Peygamberim).</li><li>أَب + هُ = أَبوهُ (Onun babası).</li></ol>",
+      "explanation": "İyelik ekleri aile anlatımını kolaylaştırır.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "'نَبِيّي' kelimesinin Türkçe anlamı hangisidir?",
+        "options": [
+          "Kitabım",
+          "Peygamberim",
+          "Babam",
+          "Amcam"
+        ],
+        "answerIndex": 1,
+        "explanation": "نَبِيّ (peygamber) + ي (benim) = نَبِيّي (Peygamberim)."
+      }
+    },
+    {
+      "title": "Aile Diyaloğu",
+      "funIntro": "مَنْ هَذا؟ هَذا جَدّي!",
+      "hint": "Kim sorusu: مَنْ؟",
+      "solutionSteps": "<ol><li>مَنْ هَذا؟ (Bu kim?) → هَذا جَدّي (Bu benim dedem).</li></ol>",
+      "explanation": "İnsanlar için 'مَنْ' (kim) sorusu kullanılır.",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "'___ هَذا؟ هَذا أَخي.' (Bu kim? Bu benim erkek kardeşim.) sorusunu tamamla.",
+        "wordBank": [
+          "مَنْ",
+          "كَمْ",
+          "هَلْ",
+          "أَيْنَ"
+        ],
+        "answer": "مَنْ",
+        "explanation": "مَنْ = kim."
+      },
+      "tts": {
+        "text": "مَنْ هَذا؟ هَذا أَخي.",
+        "lang": "ar-SA",
+        "label": "Dinle (Arapça)"
+      }
+    },
+    {
+      "title": "Eksik Harfi Tamamla (6. Ünite)",
+      "funIntro": "___لَم (kalem) hangi harfle başlar?",
+      "hint": "Üstte 2 noktalı ق!",
+      "solutionSteps": "<ol><li>قَلَم = kalem.</li></ol>",
+      "explanation": "قَلَم kelimesi ق harfinin en ünlü örneğidir.",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "'___لَم' (kalem) kelimesinin başındaki eksik harf hangisidir?",
+        "wordBank": [
+          "قَ",
+          "فَ",
+          "كَ",
+          "عَ"
+        ],
+        "answer": "قَ",
+        "explanation": "قَلَم = kalem."
+      }
+    },
+    {
+      "title": "Harf Sayma: ف، ق، ك",
+      "funIntro": "'كِتابُ الفِقْهِ' ifadesinde kaç tane ف، ق، ك var?",
+      "hint": "كِتاب (ك), الفِقْه (ف، ق)!",
+      "solutionSteps": "<ol><li>كِتاب'da 1 ك, الفِقْه'de 1 ف ve 1 ق = toplam 3 harf.</li></ol>",
+      "explanation": "Harf tanıma pratiği okumayı hızlandırır.",
+      "activity": {
+        "type": "numeric",
+        "prompt": "'كِتابُ الفِقْهِ' ifadesinde toplam kaç adet ف، ق veya ك harfi vardır?",
+        "answer": 3,
+        "unit": "harf",
+        "explanation": "ك + ف + ق = toplam 3 harf."
+      }
+    },
+    {
+      "title": "Aile Ağacı Problemi",
+      "funIntro": "Ömer'in aile fotoğrafında kimler var?",
+      "hint": "Anne, baba, 2 erkek kardeş, 1 kız kardeş!",
+      "solutionSteps": "<ol><li>أُمّ (1) + أَب (1) + أَخ (2) + أُخْت (1) = 5 kişi (Ömer hariç), Ömer ile 6 kişi.</li></ol>",
+      "explanation": "Aile bireylerini sayalım!",
+      "activity": {
+        "type": "problem3line",
+        "title": "Aile Fotoğrafı Problemi (3 Adımlı)",
+        "prompt": "Ömer'in aile fotoğrafında 1 anne (أُمّ), 1 baba (أَب), 2 erkek kardeş (أَخ) ve 1 kız kardeş (أُخْت) vardır. Fotoğrafta Ömer'le birlikte toplam kaç kişi vardır?",
+        "line1": [
+          {
+            "t": "text",
+            "v": "Toplam Kişi = Anne-Baba (2)"
+          },
+          {
+            "t": "slot",
+            "id": "arp6_s1",
+            "options": [
+              "+",
+              "−"
+            ],
+            "answer": "+"
+          },
+          {
+            "t": "text",
+            "v": "Kardeşler ve Ömer"
+          }
+        ],
+        "line2": [
+          {
+            "t": "text",
+            "v": "Toplam = 2 +"
+          },
+          {
+            "t": "input",
+            "id": "arp6_i1",
+            "answer": 3
+          },
+          {
+            "t": "text",
+            "v": "+"
+          },
+          {
+            "t": "input",
+            "id": "arp6_i2",
+            "answer": 1
+          }
+        ],
+        "line3": {
+          "label": "Sonuç =",
+          "answer": 6,
+          "unit": "kişi (سِتَّة)",
+          "unitOptions": [
+            "kişi (خَمْسَة)",
+            "kişi (سِتَّة)",
+            "kişi (سَبْعَة)",
+            "kişi (ثَمانِيَة)"
+          ]
+        },
+        "hint": "Anne-Baba (2) + Kardeşler (2+1=3) + Ömer (1) = 6 kişi (سِتَّة).",
+        "solutionSteps": "<ol><li>Anne ve baba: 1 + 1 = 2</li><li>Kardeşler: 2 + 1 = 3 ve Ömer: 1</li><li>2 + 3 + 1 = 6 kişi (<strong>سِتَّة</strong>).</li></ol>",
+        "explanation": "Mükemmel! Fotoğrafta Ömer'le birlikte 6 (سِتَّة) kişi vardır."
+      }
+    },
+    {
+      "title": "Yanlış İfadeyi Bul! (6. Ünite)",
+      "funIntro": "Dört cümleden biri yanlış!",
+      "hint": "Akraba adlarını kontrol et!",
+      "solutionSteps": "<ol><li>عَمّ = amca, خال = dayıdır; tersi yanlıştır.</li></ol>",
+      "explanation": "عَمّ (baba tarafı) ve خال (anne tarafı) ayrımını unutma.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Aşağıdaki eşleştirmelerden hangisi YANLIŞTIR?",
+        "options": [
+          "خالَة = Teyze",
+          "عَمّ = Amca",
+          "خال = Amca",
+          "عَمَّة = Hala"
+        ],
+        "answerIndex": 2,
+        "explanation": "Yanlış! خال = dayı demektir; amca ise عَمّ'dir."
+      }
+    },
+    {
+      "title": "6. Ünite Büyük Kontrol",
+      "funIntro": "ف، ق، ك ve aile kavramları tamam!",
+      "hint": "Peygamberimizin güzel sıfatlarını hatırla!",
+      "solutionSteps": "<ol><li>أَمين = güvenilir, صادِق = doğru sözlü.</li></ol>",
+      "explanation": "Tebrikler! 6. üniteyi başarıyla tamamladın.",
+      "activity": {
+        "type": "tf",
+        "prompt": "ف، ق ve ك harflerinin üçü de hem önceki hem sonraki harfe birleşebilir.",
+        "answer": true,
+        "explanation": "Doğru! Üçü de iki yandan birleşen harflerdendir."
+      }
+    }
+  ]
+}

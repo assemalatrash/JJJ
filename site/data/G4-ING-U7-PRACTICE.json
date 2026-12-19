@@ -1,0 +1,728 @@
+{
+  "meta": {
+    "id": "G4-ING-U7-PRACTICE",
+    "title": "Unit 7: Jobs — Kapsamlı Alıştırmalar ve Etkinlikler",
+    "subtitle": "10 Kategoride Meslek Rozeti, Bulmaca, Şarkı, Zar Oyunu ve Pekiştirme",
+    "grade": 4,
+    "subject": "İngilizce",
+    "subjectId": "ING",
+    "unit": 7,
+    "lang": "en",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır."
+  },
+  "slides": [
+    {
+      "id": "u7-p-01",
+      "badge": "1 • Görsel Kelime Isınması",
+      "title": "Match Helpers & Tools!",
+      "funIntro": "🧰 Meslek kartları ile görevleri karışmış! Hepsini doğru eşleştirelim.",
+      "image": "assets/img/g4_ing_u7_community_action.webp",
+      "activity": {
+        "type": "matchPairs",
+        "title": "Meslekleri Görevleriyle Eşleştir",
+        "prompt": "Mesleği yaptığı işle eşleştir:",
+        "pairs": [
+          {
+            "id": "p1",
+            "left": "vet",
+            "right": "helps animals",
+            "tts": "vet, helps animals"
+          },
+          {
+            "id": "p2",
+            "left": "baker",
+            "right": "bakes bread",
+            "tts": "baker, bakes bread"
+          },
+          {
+            "id": "p3",
+            "left": "farmer",
+            "right": "grows vegetables",
+            "tts": "farmer, grows vegetables"
+          },
+          {
+            "id": "p4",
+            "left": "pilot",
+            "right": "flies planes",
+            "tts": "pilot, flies planes"
+          }
+        ],
+        "hint": "Ses düğmelerine tıklayıp dinleyebilirsin!",
+        "solutionSteps": "<ul><li><b>vet</b> → helps animals</li><li><b>baker</b> → bakes bread</li><li><b>farmer</b> → grows vegetables</li><li><b>pilot</b> → flies planes</li></ul>",
+        "explanation": "Süper! Tüm meslek görevleri yerli yerinde!"
+      }
+    },
+    {
+      "id": "u7-p-02",
+      "badge": "2 • Dinleme Etkinliği (Listen & Choose)",
+      "title": "Who Works Here?",
+      "funIntro": "🎧 Ses kaydını dinle ve bahsedilen kişinin nerede çalıştığını bul!",
+      "image": "assets/img/g4_ing_u7_workplaces.webp",
+      "activity": {
+        "type": "listeningMcq",
+        "title": "Dinle ve İş Yerini Bul",
+        "tts": {
+          "text": "My father is a police officer. He works at a police station and helps people!",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "prompt": "Konuşan çocuğun babası nerede çalışıyor?",
+        "options": [
+          "At a police station",
+          "At a bakery",
+          "On a farm",
+          "At an airport"
+        ],
+        "answerIndex": 0,
+        "speakOptions": true,
+        "showTranscriptOnSuccess": true,
+        "hint": "<b>police officer</b> → <b>police station</b>.",
+        "solutionSteps": "<ol><li>Kayıtta <i>'works at a police station'</i> deniyor.</li></ol>",
+        "explanation": "Harika! <b>at a police station</b>."
+      }
+    },
+    {
+      "id": "u7-p-03",
+      "badge": "3 • İkili Diyalog (Guess the Job)",
+      "title": "Ask & Answer About Jobs",
+      "funIntro": "🗣️ İkili diyalogu tamamlayarak yeni arkadaşının annesinin mesleğini öğren!",
+      "activity": {
+        "type": "mcq",
+        "title": "Diyalogu Tamamla",
+        "prompt": "Deniz: ______\nTuna: She is a doctor. She works at a hospital.",
+        "options": [
+          "What is her job?",
+          "What is his job?",
+          "What time is it?",
+          "Where is Sinop?"
+        ],
+        "answerIndex": 0,
+        "speakOptions": true,
+        "hint": "Cevap <b>She is a doctor</b> ile başladığı için soruda <b>her</b> olmalı!",
+        "solutionSteps": "<ol><li>Kadınlar için meslek sorusu: <b>What is her job?</b></li></ol>",
+        "explanation": "Süper! <b>What is her job?</b>"
+      }
+    },
+    {
+      "id": "u7-p-04",
+      "badge": "4 • Masa Oyunu (Town Street Board Game)",
+      "title": "🎲 Roll the Dice: Town Count!",
+      "funIntro": "🎲 Zar 5 geldi! Meslek haritasındaki meslek gruplarını say ve bitişe ilerle!",
+      "svgHtml": "<svg viewBox=\"0 0 600 210\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:600px;border-radius:14px;background:#f0f9ff;border:2px solid #7dd3fc;\">\n  <text x=\"300\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#0c4a6e\">Jobs &amp; Workplaces Map (Meslekler ve Çalışma Yerleri)</text>\n  <g font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\">\n    <rect x=\"20\" y=\"45\" width=\"128\" height=\"145\" rx=\"12\" fill=\"#fff\" stroke=\"#0284c7\" stroke-width=\"2\"/>\n    <text x=\"84\" y=\"82\" font-size=\"28\">🩺</text><text x=\"84\" y=\"115\" font-weight=\"bold\" fill=\"#0369a1\">Doctor / Nurse</text><text x=\"84\" y=\"140\" fill=\"#334155\">at a hospital</text><text x=\"84\" y=\"168\" font-size=\"11\" fill=\"#0284c7\">helps sick people</text>\n\n    <rect x=\"164\" y=\"45\" width=\"128\" height=\"145\" rx=\"12\" fill=\"#fff\" stroke=\"#0284c7\" stroke-width=\"2\"/>\n    <text x=\"228\" y=\"82\" font-size=\"28\">📚</text><text x=\"228\" y=\"115\" font-weight=\"bold\" fill=\"#0369a1\">Teacher</text><text x=\"228\" y=\"140\" fill=\"#334155\">at a school</text><text x=\"228\" y=\"168\" font-size=\"11\" fill=\"#0284c7\">teaches students</text>\n\n    <rect x=\"308\" y=\"45\" width=\"128\" height=\"145\" rx=\"12\" fill=\"#fff\" stroke=\"#0284c7\" stroke-width=\"2\"/>\n    <text x=\"372\" y=\"82\" font-size=\"28\">🚒</text><text x=\"372\" y=\"115\" font-weight=\"bold\" fill=\"#0369a1\">Firefighter</text><text x=\"372\" y=\"140\" fill=\"#334155\">at a fire station</text><text x=\"372\" y=\"168\" font-size=\"11\" fill=\"#0284c7\">puts out fires</text>\n\n    <rect x=\"452\" y=\"45\" width=\"128\" height=\"145\" rx=\"12\" fill=\"#fff\" stroke=\"#0284c7\" stroke-width=\"2\"/>\n    <text x=\"516\" y=\"82\" font-size=\"28\">🌾</text><text x=\"516\" y=\"115\" font-weight=\"bold\" fill=\"#0369a1\">Farmer</text><text x=\"516\" y=\"140\" fill=\"#334155\">on a farm</text><text x=\"516\" y=\"168\" font-size=\"11\" fill=\"#0284c7\">grows vegetables</text>\n  </g>\n</svg>",
+      "activity": {
+        "type": "numeric",
+        "title": "Harita Sayımı",
+        "prompt": "Yukarıdaki şemada kaç farklı çalışma yeri kutusu (hospital, school, fire station, farm) var? Rakamla yaz:",
+        "answer": 4,
+        "tolerance": 0,
+        "hint": "Mavi çerçeveli kartları say!",
+        "solutionSteps": "<ol><li>4 iş yeri kartı var: hospital, school, fire station, farm → <b>4</b>.</li></ol>",
+        "explanation": "🎉 Zarı kazandın! 4 iş yeri!"
+      }
+    },
+    {
+      "id": "u7-p-05",
+      "badge": "5 • Bulmaca (Wordsearch — Kelime Avı)",
+      "title": "🔍 Find the Hidden Job!",
+      "funIntro": "🔍 Harf ızgarasının sarı satırında 5 harfli çok önemli bir meslek saklı! Yakala!",
+      "tableHtml": "<table class='jjj-table' style='text-align:center;font-family:monospace;font-weight:bold;'><tbody><tr><td>F</td><td>A</td><td>R</td><td>M</td><td>E</td><td>R</td><td>X</td></tr><tr style='background:#fef08a;'><td>Q</td><td>N</td><td>U</td><td>R</td><td>S</td><td>E</td><td>K</td></tr><tr><td>P</td><td>I</td><td>L</td><td>O</td><td>T</td><td>B</td><td>V</td></tr></tbody></table>",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Gizli Mesleği Yaz",
+        "prompt": "Sarı satırda gizlenmiş 5 harfli meslek (hemşire): ___",
+        "wordBank": [
+          "NURSE",
+          "PILOT",
+          "BAKER",
+          "FARMER"
+        ],
+        "answer": "NURSE",
+        "tts": {
+          "text": "Nurse",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "Sarı satırda N'den E'ye kadar oku: N-U-R-S-E!",
+        "solutionSteps": "<ol><li>Q - <b>N-U-R-S-E</b> - K → <b>NURSE</b> (Hemşire).</li></ol>",
+        "explanation": "🔍 Süper kelime avcısı! <b>NURSE</b> bulundu!"
+      }
+    },
+    {
+      "id": "u7-p-06",
+      "badge": "6 • Sanat ve El İşi (Craft Time)",
+      "title": "⭐ Make a Dream Job Badge!",
+      "funIntro": "✂️ Hayalindeki mesleğin yıldız rozetini tasarlıyoruz! Adımları sıraya diz.",
+      "svgHtml": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:600px;border-radius:14px;background:#fef2f2;border:2px solid #fca5a5;\">\n  <text x=\"300\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#991b1b\">Make a Dream Job Badge!</text>\n  <g font-family=\"sans-serif\" text-anchor=\"middle\" font-size=\"12\" fill=\"#7f1d1d\">\n    <rect x=\"25\" y=\"50\" width=\"120\" height=\"100\" rx=\"12\" fill=\"#fff\" stroke=\"#ef4444\" stroke-width=\"2\"/>\n    <text x=\"85\" y=\"82\" font-size=\"24\">⭐</text><text x=\"85\" y=\"112\" font-weight=\"bold\">Step 1</text><text x=\"85\" y=\"132\">Cut a star card</text>\n    <text x=\"163\" y=\"104\" font-size=\"20\" fill=\"#ef4444\">➔</text>\n    <rect x=\"180\" y=\"50\" width=\"120\" height=\"100\" rx=\"12\" fill=\"#fff\" stroke=\"#ef4444\" stroke-width=\"2\"/>\n    <text x=\"240\" y=\"82\" font-size=\"24\">✏️</text><text x=\"240\" y=\"112\" font-weight=\"bold\">Step 2</text><text x=\"240\" y=\"132\">Write the job</text>\n    <text x=\"318\" y=\"104\" font-size=\"20\" fill=\"#ef4444\">➔</text>\n    <rect x=\"335\" y=\"50\" width=\"120\" height=\"100\" rx=\"12\" fill=\"#fff\" stroke=\"#ef4444\" stroke-width=\"2\"/>\n    <text x=\"395\" y=\"82\" font-size=\"24\">🎨</text><text x=\"395\" y=\"112\" font-weight=\"bold\">Step 3</text><text x=\"395\" y=\"132\">Draw the tool</text>\n    <text x=\"473\" y=\"104\" font-size=\"20\" fill=\"#ef4444\">➔</text>\n    <rect x=\"490\" y=\"50\" width=\"90\" height=\"100\" rx=\"12\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <text x=\"535\" y=\"82\" font-size=\"24\">🎤</text><text x=\"535\" y=\"112\" font-weight=\"bold\">Step 4</text><text x=\"535\" y=\"132\">Present it!</text>\n  </g>\n</svg>",
+      "activity": {
+        "type": "wordOrder",
+        "title": "Rozet Adımlarını Sırala",
+        "prompt": "Meslek rozeti yapım adımlarını doğru sıraya diz:",
+        "words": [
+          "Cut a star card",
+          "Write the job",
+          "Draw the tool",
+          "Present it"
+        ],
+        "hint": "Yukarıdaki şemada Step 1 → Step 4 sırasına bak!",
+        "solutionSteps": "<ol><li><b>Cut a star card</b></li><li><b>Write the job</b></li><li><b>Draw the tool</b></li><li><b>Present it</b></li></ol>",
+        "explanation": "⭐ Harika rozet! Artık sınıfta sunabilirsin!",
+        "answer": "Cut a star card Write the job Draw the tool Present it"
+      }
+    },
+    {
+      "id": "u7-p-07",
+      "badge": "7 • Şarkı ve Ritim (Song Time)",
+      "title": "🎵 Chant: Helpers Everywhere!",
+      "funIntro": "🎶 Meslek şarkımıza eşlik et ve boşluğa gelen mesleği tamamla!",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Şarkıyı Tamamla",
+        "prompt": "🎵 Teacher at school, doctor so kind! / Helpful people we always find! / High in the sky, flying so free, / Look at the ___ waving at me!",
+        "wordBank": [
+          "pilot",
+          "farmer",
+          "baker",
+          "chef"
+        ],
+        "answer": "pilot",
+        "tts": {
+          "text": "Teacher at school, doctor so kind! Helpful people we always find! High in the sky, flying so free, look at the pilot waving at me!",
+          "lang": "en-US",
+          "label": "Şarkıyı Dinle"
+        },
+        "hint": "Gökyüzünde uçan (<b>flying</b>) meslek hangisi?",
+        "solutionSteps": "<ol><li>Gökyüzünde uçak uçuran kişi = <b>pilot</b>.</li></ol>",
+        "explanation": "🎶 Harika söyledin! <b>Look at the pilot!</b>"
+      }
+    },
+    {
+      "id": "u7-p-08",
+      "badge": "8 • Pekiştirme Testi (Practice Time)",
+      "title": "Find the WRONG Match!",
+      "funIntro": "🕵️ Aşağıdaki meslek–iş yeri eşleşmelerinden biri YANLIŞ! Hangisi?",
+      "activity": {
+        "type": "mcq",
+        "title": "Yanlış Eşleşmeyi Bul",
+        "prompt": "Hangisi YANLIŞ bir cümledir?",
+        "options": [
+          "A pilot works on a farm.",
+          "A doctor works at a hospital.",
+          "A teacher works at a school.",
+          "A chef works at a restaurant."
+        ],
+        "answerIndex": 0,
+        "speakOptions": true,
+        "hint": "Pilot çiftlikte değil, havalimanında (<b>airport</b>) çalışır!",
+        "solutionSteps": "<ol><li>Çiftlikte çiftçi (<b>farmer</b>) çalışır, pilot değil.</li></ol>",
+        "explanation": "🕵️ Harika yakaladın!"
+      }
+    },
+    {
+      "id": "u7-p-09",
+      "badge": "8 • Pekiştirme Testi (Doğru / Yanlış)",
+      "title": "Job Fact Check!",
+      "funIntro": "📚 Yazar (writer) ne yapar? Kontrol edelim!",
+      "activity": {
+        "type": "tf",
+        "title": "Doğru mu, Yanlış mı?",
+        "prompt": "A writer likes writing stories and books.",
+        "answer": true,
+        "hint": "<b>write</b> = yazmak, <b>writer</b> = yazar.",
+        "solutionSteps": "<ol><li>Yazar (<b>writer</b>) hikaye ve kitap yazar.</li></ol>",
+        "explanation": "Doğru! <b>A writer likes writing books.</b>"
+      }
+    },
+    {
+      "id": "u7-p-10",
+      "badge": "9 • Performans Görevi ve Öz Değerlendirme",
+      "title": "⭐ My Dream Job Card & Self-Check",
+      "funIntro": "🌟 Hayalindeki meslek kartını hazırla ve kendini 1–5 yıldızla değerlendir!",
+      "bodyHtml": "<p><strong>Mikro Görev:</strong> Defterine hayalindeki mesleği çiz ve 3 cümle yaz: <i>I want to be a ... / I work at a ... / I like ...</i></p><p><strong>Öz Değerlendirme:</strong> Bu ünitenin sonunda meslekleri, çalışma yerlerini ve meslek sorma kalıplarını İngilizce kullanabiliyorum!</p>",
+      "activity": {
+        "type": "mcq",
+        "title": "Öz Değerlendirme",
+        "prompt": "Unit 7 kazanımlarında kendine kaç yıldız veriyorsun?",
+        "options": [
+          "⭐⭐⭐⭐⭐ (5/5) Tüm meslekleri ve iş yerlerini biliyorum!",
+          "⭐⭐⭐⭐ (4/5) Çoğunu çok iyi yapıyorum!",
+          "⭐⭐⭐ (3/5) Çalışma yerlerini biraz daha tekrar edeceğim.",
+          "⭐⭐ (2/5) Dersi bir kez daha gözden geçireceğim."
+        ],
+        "answerIndex": 0,
+        "hint": "Dürüstçe seç!",
+        "solutionSteps": "<p>Sonraki Flashcard slaytı ile son sesli tekrarını yapabilirsin!</p>",
+        "explanation": "🌟 Harika!"
+      }
+    },
+    {
+      "id": "u7-p-11",
+      "badge": "10 • Kelime Kartları (Flashcards)",
+      "title": "🔊 Final Flashcard Review",
+      "funIntro": "🃏 Sınav öncesi meslek kalıplarımızı sesli kartlarla son kez eşleştirelim!",
+      "activity": {
+        "type": "matchPairs",
+        "title": "Altın Kalıpları Eşleştir",
+        "prompt": "Kalıpları dinle ve Türkçeleriyle eşleştir:",
+        "pairs": [
+          {
+            "id": "f1",
+            "left": "What is his job?",
+            "right": "Onun (erkek) mesleği ne?",
+            "tts": "What is his job?"
+          },
+          {
+            "id": "f2",
+            "left": "Where does she work?",
+            "right": "O (kız) nerede çalışır?",
+            "tts": "Where does she work?"
+          },
+          {
+            "id": "f3",
+            "left": "at a fire station",
+            "right": "itfaiye istasyonunda",
+            "tts": "at a fire station"
+          },
+          {
+            "id": "f4",
+            "left": "on a farm",
+            "right": "çiftlikte",
+            "tts": "on a farm"
+          }
+        ],
+        "hint": "Sesleri dinleyip yüksek sesle tekrar et!",
+        "solutionSteps": "<p>Tüm meslek ve çalışma yeri kalıpları pekiştirildi!</p>",
+        "explanation": "🏆 Unit 7 alıştırmaları tamamlandı! Şimdi 100 puanlık sınava hazırsın!"
+      }
+    },
+    {
+      "id": "u7-p-ex01",
+      "badge": "Ek Alıştırma • Meslek Sorma",
+      "title": "What Is Your Job?",
+      "funIntro": "👩‍⚕️ Birinin mesleğini nasıl sorarız?",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Soruyu Tamamla",
+        "prompt": "___ is your father's job? — He is a doctor.",
+        "wordBank": [
+          "What",
+          "Where",
+          "When",
+          "Who"
+        ],
+        "answer": "What",
+        "tts": {
+          "text": "What is your father's job? He is a doctor.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "'Mesleği nedir?' = What is ... job?",
+        "solutionSteps": "<ol><li><b>What is your father's job?</b></li></ol>",
+        "explanation": "Doğru! <b>What</b>."
+      }
+    },
+    {
+      "id": "u7-p-ex02",
+      "badge": "Ek Alıştırma • Çalışma Yerleri",
+      "title": "Where Does a Chef Work?",
+      "funIntro": "👨‍🍳 Aşçı nerede çalışır?",
+      "activity": {
+        "type": "mcq",
+        "title": "Çalışma Yeri",
+        "prompt": "A chef works at a ___.",
+        "options": [
+          "hospital",
+          "restaurant",
+          "police station",
+          "farm"
+        ],
+        "answerIndex": 1,
+        "tts": {
+          "text": "A chef works at a restaurant.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "restaurant = restoran.",
+        "solutionSteps": "<ol><li>Chef → <b>restaurant</b>.</li></ol>",
+        "explanation": "Harika! <b>restaurant</b>."
+      }
+    },
+    {
+      "id": "u7-p-ex03",
+      "badge": "Ek Alıştırma • Eşleştirme",
+      "title": "Jobs & Workplaces",
+      "funIntro": "🏥 Meslekleri çalışma yerleriyle eşleştir!",
+      "activity": {
+        "type": "matchPairs",
+        "title": "Meslek–Mekân",
+        "prompt": "Her mesleği çalıştığı yerle eşleştir:",
+        "pairs": [
+          {
+            "id": "m1",
+            "left": "teacher",
+            "right": "school",
+            "tts": "teacher"
+          },
+          {
+            "id": "m2",
+            "left": "doctor",
+            "right": "hospital",
+            "tts": "doctor"
+          },
+          {
+            "id": "m3",
+            "left": "farmer",
+            "right": "farm",
+            "tts": "farmer"
+          },
+          {
+            "id": "m4",
+            "left": "fireman",
+            "right": "fire station",
+            "tts": "fireman"
+          }
+        ],
+        "hint": "Her kelimeyi sesli dinleyebilirsin.",
+        "solutionSteps": "<ul><li>teacher → school</li><li>doctor → hospital</li><li>farmer → farm</li><li>fireman → fire station</li></ul>",
+        "explanation": "Süper!"
+      }
+    },
+    {
+      "id": "u7-p-ex04",
+      "badge": "Ek Alıştırma • Ne Yapar?",
+      "title": "Who Helps Animals?",
+      "funIntro": "🐾 Hasta hayvanları kim tedavi eder?",
+      "activity": {
+        "type": "mcq",
+        "title": "Mesleği Bul",
+        "prompt": "I love animals and I help sick animals. Who am I?",
+        "options": [
+          "A vet",
+          "A pilot",
+          "A singer",
+          "A baker"
+        ],
+        "answerIndex": 0,
+        "tts": {
+          "text": "I love animals and I help sick animals. I am a vet.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "vet = veteriner.",
+        "solutionSteps": "<ol><li><b>vet</b> = veteriner.</li></ol>",
+        "explanation": "Doğru! <b>A vet</b>."
+      }
+    },
+    {
+      "id": "u7-p-ex05",
+      "badge": "Ek Alıştırma • Boşluk Doldurma",
+      "title": "A Pilot Flies Planes",
+      "funIntro": "✈️ Pilotun görevini tamamla!",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Fiili Seç",
+        "prompt": "A pilot ___ planes.",
+        "wordBank": [
+          "flies",
+          "cooks",
+          "teaches",
+          "grows"
+        ],
+        "answer": "flies",
+        "tts": {
+          "text": "A pilot flies planes.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "Uçurmak = fly (he/she/a pilot için flies).",
+        "solutionSteps": "<ol><li><b>flies planes</b> = uçak uçurur.</li></ol>",
+        "explanation": "Harika! <b>flies</b>."
+      }
+    },
+    {
+      "id": "u7-p-ex06",
+      "badge": "Ek Alıştırma • Sınıflandırma",
+      "title": "Jobs vs. Workplaces",
+      "funIntro": "🗂️ Meslekleri ve çalışma yerlerini ayır!",
+      "activity": {
+        "type": "sortBuckets",
+        "title": "Sınıflandır",
+        "prompt": "Kelimeleri doğru kutuya yerleştir:",
+        "buckets": [
+          {
+            "id": "job",
+            "label": "Jobs (Meslekler)"
+          },
+          {
+            "id": "plc",
+            "label": "Workplaces (Çalışma Yerleri)"
+          }
+        ],
+        "items": [
+          {
+            "id": "s1",
+            "label": "nurse",
+            "bucketId": "job",
+            "bucket": "job"
+          },
+          {
+            "id": "s2",
+            "label": "clinic",
+            "bucketId": "plc",
+            "bucket": "plc"
+          },
+          {
+            "id": "s3",
+            "label": "policeman",
+            "bucketId": "job",
+            "bucket": "job"
+          },
+          {
+            "id": "s4",
+            "label": "airport",
+            "bucketId": "plc",
+            "bucket": "plc"
+          }
+        ],
+        "hint": "nurse ve policeman meslek; clinic ve airport yer adıdır.",
+        "solutionSteps": "<ol><li>Jobs: nurse, policeman</li><li>Workplaces: clinic, airport</li></ol>",
+        "explanation": "Mükemmel!"
+      }
+    },
+    {
+      "id": "u7-p-ex07",
+      "badge": "Ek Alıştırma • Ne Yapar? (2)",
+      "title": "Who Writes Books?",
+      "funIntro": "✍️ Kitap yazan kişiye ne denir?",
+      "activity": {
+        "type": "mcq",
+        "title": "Mesleği Bul",
+        "prompt": "She writes exciting stories and books. She is a ___.",
+        "options": [
+          "writer",
+          "dancer",
+          "farmer",
+          "fireman"
+        ],
+        "answerIndex": 0,
+        "tts": {
+          "text": "She writes books. She is a writer.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "write = yazmak → writer = yazar.",
+        "solutionSteps": "<ol><li><b>writer</b> = yazar.</li></ol>",
+        "explanation": "Doğru! <b>writer</b>."
+      }
+    },
+    {
+      "id": "u7-p-ex08",
+      "badge": "Ek Alıştırma • Eşleştirme",
+      "title": "Job Duties Match",
+      "funIntro": "💼 Meslekleri yaptıkları işlerle eşleştir!",
+      "activity": {
+        "type": "matchPairs",
+        "title": "Görev Eşleştir",
+        "prompt": "Meslekleri görevleriyle eşleştir:",
+        "pairs": [
+          {
+            "id": "m1",
+            "left": "chef",
+            "right": "cooks delicious food",
+            "tts": "chef"
+          },
+          {
+            "id": "m2",
+            "left": "teacher",
+            "right": "teaches children",
+            "tts": "teacher"
+          },
+          {
+            "id": "m3",
+            "left": "singer",
+            "right": "sings songs",
+            "tts": "singer"
+          },
+          {
+            "id": "m4",
+            "left": "farmer",
+            "right": "grows vegetables",
+            "tts": "farmer"
+          }
+        ],
+        "hint": "Her görevi sesli dinleyebilirsin.",
+        "solutionSteps": "<ul><li>chef = yemek pişirir</li><li>teacher = çocuklara öğretir</li><li>singer = şarkı söyler</li><li>farmer = sebze yetiştirir</li></ul>",
+        "explanation": "Harika!"
+      }
+    },
+    {
+      "id": "u7-p-ex09",
+      "badge": "Ek Alıştırma • Doğru / Yanlış",
+      "title": "Check the Workplace",
+      "funIntro": "🚒 İtfaiyeci nerede çalışır?",
+      "activity": {
+        "type": "tf",
+        "title": "Doğru mu, Yanlış mı?",
+        "prompt": "A fireman works at a fire station and puts out fires.",
+        "answer": true,
+        "tts": {
+          "text": "A fireman works at a fire station.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "fire station = itfaiye istasyonu.",
+        "solutionSteps": "<ol><li>Doğru!</li></ol>",
+        "explanation": "Evet!"
+      }
+    },
+    {
+      "id": "u7-p-ex10",
+      "badge": "Ek Alıştırma • Okuma",
+      "title": "Meet Nurse Zeynep",
+      "funIntro": "📖 Hemşire Zeynep'i tanıyalım!",
+      "activity": {
+        "type": "mcq",
+        "title": "Okuma Sorusu",
+        "prompt": "My aunt Zeynep is a nurse. She works at a big hospital. She helps doctors and patients. Where does Zeynep work?",
+        "options": [
+          "At a school",
+          "At a hospital",
+          "On a farm",
+          "At a restaurant"
+        ],
+        "answerIndex": 1,
+        "tts": {
+          "text": "Zeynep is a nurse. She works at a big hospital.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "Metinde 'works at a big hospital' yazıyor.",
+        "solutionSteps": "<ol><li><b>At a hospital</b>.</li></ol>",
+        "explanation": "Doğru!"
+      }
+    },
+    {
+      "id": "u7-p-ex11",
+      "badge": "Ek Alıştırma • Boşluk Doldurma",
+      "title": "Where Does She Work?",
+      "funIntro": "❓ Birinin nerede çalıştığını sor!",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Soruyu Tamamla",
+        "prompt": "___ does your mother work? — At a school.",
+        "wordBank": [
+          "Where",
+          "What",
+          "Who",
+          "How"
+        ],
+        "answer": "Where",
+        "tts": {
+          "text": "Where does your mother work?",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "Yer sorusu 'Where' ile başlar.",
+        "solutionSteps": "<ol><li><b>Where</b> = Nerede.</li></ol>",
+        "explanation": "Doğru! <b>Where</b>."
+      }
+    },
+    {
+      "id": "u7-p-ex12",
+      "badge": "Ek Alıştırma • Meslek Sorma (2)",
+      "title": "What Does He Do?",
+      "funIntro": "🧑‍🔧 'What does he do?' sorusunun anlamı nedir?",
+      "activity": {
+        "type": "mcq",
+        "title": "Cevabı Seç",
+        "prompt": "A: What does your uncle do? / B: ___",
+        "options": [
+          "He is a policeman.",
+          "He is in the garden.",
+          "He is ten years old.",
+          "He likes apples."
+        ],
+        "answerIndex": 0,
+        "tts": {
+          "text": "What does your uncle do? He is a policeman.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "'What does he do?' = Ne iş yapar?",
+        "solutionSteps": "<ol><li><b>He is a policeman.</b></li></ol>",
+        "explanation": "Harika!"
+      }
+    },
+    {
+      "id": "u7-p-ex13",
+      "badge": "Ek Alıştırma • Doğru / Yanlış",
+      "title": "Baker's Job",
+      "funIntro": "🥖 Fırıncının işini kontrol et!",
+      "activity": {
+        "type": "tf",
+        "title": "Meslek Kontrolü",
+        "prompt": "A baker flies planes at an airport.",
+        "answer": false,
+        "tts": {
+          "text": "A baker bakes bread.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "baker = fırıncı (ekmek pişirir), pilot uçak uçurur.",
+        "solutionSteps": "<ol><li>Yanlış! Fırıncı ekmek pişirir.</li></ol>",
+        "explanation": "Doğru tespit!"
+      }
+    },
+    {
+      "id": "u7-p-ex14",
+      "badge": "Ek Alıştırma • Boşluk Doldurma",
+      "title": "I Like Helping People",
+      "funIntro": "💙 Doktorlar insanlara yardım eder!",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Boşluğu Doldur",
+        "prompt": "I am a doctor. I like ___ people.",
+        "wordBank": [
+          "helping",
+          "flying",
+          "planting",
+          "folding"
+        ],
+        "answer": "helping",
+        "tts": {
+          "text": "I am a doctor. I like helping people.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "help = yardım etmek → helping.",
+        "solutionSteps": "<ol><li><b>helping people</b> = insanlara yardım etmek.</li></ol>",
+        "explanation": "Harika! <b>helping</b>."
+      }
+    },
+    {
+      "id": "u7-p-ex15",
+      "badge": "Ek Alıştırma • Farklı Olanı Bul",
+      "title": "Odd One Out",
+      "funIntro": "🕵️ Üçü meslek, biri çalışma yeri!",
+      "activity": {
+        "type": "mcq",
+        "title": "Farklı Olanı Bul",
+        "prompt": "Which word is NOT a job?",
+        "options": [
+          "doctor",
+          "teacher",
+          "pilot",
+          "hospital"
+        ],
+        "answerIndex": 3,
+        "tts": {
+          "text": "doctor, teacher, pilot, hospital.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "hospital (hastane) bir yer adıdır.",
+        "solutionSteps": "<ol><li><b>hospital</b> meslek değildir.</li></ol>",
+        "explanation": "Doğru! <b>hospital</b>."
+      }
+    }
+  ]
+}

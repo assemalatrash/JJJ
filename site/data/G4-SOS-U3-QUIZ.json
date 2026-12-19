@@ -1,0 +1,206 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Sosyal Bilgiler",
+    "subjectId": "SOS",
+    "unit": 3,
+    "lang": "tr",
+    "coverImage": "assets/img/g4_sos_u3_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-SOS-U3-QUIZ",
+    "title": "3. Ünite: Evimiz Dünya: Harita, Doğa ve Afetler — Değerlendirme Sınavı",
+    "subtitle": "Yönler ve Kroki • Fiziki ve Siyasi Harita • Doğal/Beşerî Unsurlar • Hava Durumu • Afet Hazırlığı",
+    "maxAttempts": 4
+  },
+  "sections": [
+    {
+      "title": "Bölüm 1: Yönler, Kroki, Harita ve Doğal-Beşerî Unsurlar",
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "points": 7,
+          "svgHtml": "<svg viewBox=\"0 0 640 240\" width=\"100%\" style=\"max-width:640px;display:block;margin:12px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"8\" y=\"8\" width=\"290\" height=\"224\" rx=\"14\" fill=\"#eff6ff\" stroke=\"#3b82f6\" stroke-width=\"2\"/><text x=\"153\" y=\"32\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"13\" font-weight=\"bold\" font-family=\"sans-serif\">ANA VE ARA YÖNLER</text><circle cx=\"153\" cy=\"130\" r=\"68\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2\"/><polygon points=\"153,66 163,124 153,115 143,124\" fill=\"#ef4444\"/><polygon points=\"153,194 163,136 153,145 143,136\" fill=\"#64748b\"/><polygon points=\"217,130 159,120 168,130 159,140\" fill=\"#3b82f6\"/><polygon points=\"89,130 147,120 138,130 147,140\" fill=\"#3b82f6\"/><text x=\"153\" y=\"56\" text-anchor=\"middle\" fill=\"#dc2626\" font-size=\"13\" font-weight=\"bold\" font-family=\"sans-serif\">KUZEY (K)</text><text x=\"153\" y=\"214\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"13\" font-weight=\"bold\" font-family=\"sans-serif\">GÜNEY (G)</text><text x=\"242\" y=\"134\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\" font-family=\"sans-serif\">DOĞU</text><text x=\"64\" y=\"134\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\" font-family=\"sans-serif\">BATI</text><text x=\"206\" y=\"88\" text-anchor=\"middle\" fill=\"#0f766e\" font-size=\"10\" font-weight=\"bold\" font-family=\"sans-serif\">KD</text><text x=\"100\" y=\"88\" text-anchor=\"middle\" fill=\"#0f766e\" font-size=\"10\" font-weight=\"bold\" font-family=\"sans-serif\">KB</text><text x=\"206\" y=\"178\" text-anchor=\"middle\" fill=\"#0f766e\" font-size=\"10\" font-weight=\"bold\" font-family=\"sans-serif\">GD</text><text x=\"100\" y=\"178\" text-anchor=\"middle\" fill=\"#0f766e\" font-size=\"10\" font-weight=\"bold\" font-family=\"sans-serif\">GB</text><rect x=\"315\" y=\"8\" width=\"317\" height=\"224\" rx=\"14\" fill=\"#f0fdf4\" stroke=\"#10b981\" stroke-width=\"2\"/><text x=\"473\" y=\"32\" text-anchor=\"middle\" fill=\"#065f46\" font-size=\"13\" font-weight=\"bold\" font-family=\"sans-serif\">FİZİKİ HARİTA RENK ÖLÇEĞİ</text><rect x=\"335\" y=\"52\" width=\"46\" height=\"28\" rx=\"6\" fill=\"#78350f\"/><text x=\"394\" y=\"70\" fill=\"#1f2937\" font-size=\"12\" font-family=\"sans-serif\">Koyu Kahverengi: Yüksek dağlar</text><rect x=\"335\" y=\"90\" width=\"46\" height=\"28\" rx=\"6\" fill=\"#facc15\"/><text x=\"394\" y=\"108\" fill=\"#1f2937\" font-size=\"12\" font-family=\"sans-serif\">Sarı: Orta yükseklikteki platolar</text><rect x=\"335\" y=\"128\" width=\"46\" height=\"28\" rx=\"6\" fill=\"#22c55e\"/><text x=\"394\" y=\"146\" fill=\"#1f2937\" font-size=\"12\" font-family=\"sans-serif\">Yeşil: Deniz seviyesi &amp; ovalar</text><rect x=\"335\" y=\"166\" width=\"46\" height=\"28\" rx=\"6\" fill=\"#3b82f6\"/><text x=\"394\" y=\"184\" fill=\"#1f2937\" font-size=\"12\" font-family=\"sans-serif\">Mavi: Deniz, göl ve akarsular</text><text x=\"473\" y=\"216\" text-anchor=\"middle\" fill=\"#047857\" font-size=\"11\" font-weight=\"bold\" font-family=\"sans-serif\">Lejant (Harita Anahtarı) işaretleri açıklar!</text></svg>",
+          "prompt": "Kuzey ile Doğu ana yönlerinin tam arasında kalan ara yön hangisidir?",
+          "options": [
+            "Güneybatı",
+            "Güneydoğu",
+            "Kuzeydoğu",
+            "Kuzeybatı"
+          ],
+          "answerIndex": 2,
+          "explanation": "Kuzey ve Doğu arasındaki ara yön Kuzeydoğudur."
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Doğada pusulamız yokken gece gökyüzünde Kuzey yönünü bulmamızı sağlayan yıldız hangisidir?",
+          "options": [
+            "Güneş",
+            "Ay",
+            "Venüs",
+            "Kutup Yıldızı"
+          ],
+          "answerIndex": 3,
+          "explanation": "Kutup Yıldızı daima Kuzey yönünü gösterir."
+        },
+        {
+          "id": "q3",
+          "type": "tf",
+          "points": 7,
+          "prompt": "Kroki kuş bakışı ve ölçüsüz (göz kararı), harita ise kuş bakışı ve belirli bir ölçekle çizilir.",
+          "answer": true,
+          "explanation": "Doğru!"
+        },
+        {
+          "id": "q4",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Fiziki bir Türkiye haritasında koyu kahverengi ile gösterilen alanlar neyi ifade eder?",
+          "options": [
+            "Yüksek dağlık alanları",
+            "Deniz seviyesindeki ovaları",
+            "Göller ve denizleri",
+            "Ormanların yoğunluğunu"
+          ],
+          "answerIndex": 0,
+          "explanation": "Fiziki haritada kahverengi yüksek dağları, yeşil alçak ovaları gösterir."
+        },
+        {
+          "id": "q5",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Haritada kullanılan işaret ve renklerin ne anlama geldiğini açıklayan bölüme ne ad verilir?",
+          "options": [
+            "Hava grafiği",
+            "Harita anahtarı (lejant)",
+            "Afet planı",
+            "Kroki oku"
+          ],
+          "answerIndex": 1,
+          "explanation": "Sembollerin anlamı lejant (harita anahtarı) kutusunda açıklanır."
+        },
+        {
+          "id": "q6",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Aşağıdakilerden hangilerinin tamamı BEŞERÎ unsurdur?",
+          "options": [
+            "Viyadük, şelale, deniz, fabrika",
+            "Dağ, ova, köprü, şelale",
+            "Baraj, tünel, köprü, okul",
+            "Göl, orman, mağara, akarsu"
+          ],
+          "answerIndex": 2,
+          "explanation": "Baraj, tünel, köprü ve okul insanlar tarafından yapılmıştır."
+        },
+        {
+          "id": "q7",
+          "type": "tf",
+          "points": 7,
+          "prompt": "Yer şekillerinin sade ve düz olduğu, ulaşımın kolay yapıldığı yerlerde nüfus genellikle daha yoğundur.",
+          "answer": true,
+          "explanation": "Doğru!"
+        }
+      ]
+    },
+    {
+      "title": "Bölüm 2: Hava Durumu ve Afetlere Hazırlık",
+      "questions": [
+        {
+          "id": "q8",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Ülkemizde hava durumu gözlemlerini ve tahminlerini paylaşan resmî kurum hangisidir?",
+          "options": [
+            "AFAD",
+            "TSE",
+            "Nüfus Müdürlüğü",
+            "Meteoroloji Genel Müdürlüğü"
+          ],
+          "answerIndex": 3,
+          "explanation": "Hava tahminlerini Meteoroloji Genel Müdürlüğü yapar."
+        },
+        {
+          "id": "q9",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Eğimli yamaçlarda yağışın da etkisiyle toprak kütlesinin aşağı doğru kaymasıyla oluşan doğal afet hangisidir?",
+          "options": [
+            "Heyelan",
+            "Çığ",
+            "Deprem",
+            "Kuraklık"
+          ],
+          "answerIndex": 0,
+          "explanation": "Toprak kayması afetine heyelan denir."
+        },
+        {
+          "id": "q10",
+          "type": "tf",
+          "points": 7,
+          "prompt": "13 Ekim, her yıl Dünya Afet Risklerinin Azaltılması Günü olarak kutlanır ve farkındalık oluşturulur.",
+          "answer": true,
+          "explanation": "Doğru!"
+        },
+        {
+          "id": "q11",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Deprem sırasında evde bulunan bir öğrenci hangi hareketi uygulamalıdır?",
+          "options": [
+            "Balkona çıkıp beklemek",
+            "Sağlam bir eşyanın yanında Çök–Kapan–Tutun hareketini yapmak",
+            "Pencerenin önünde ayakta durmak",
+            "Hemen asansöre binip aşağı inmek"
+          ],
+          "answerIndex": 1,
+          "explanation": "Deprem anında en güvenli hareket Çök–Kapan–Tutun'dur."
+        },
+        {
+          "id": "q12",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Aşağıdakilerden hangisi Afet ve Acil Durum Çantasında mutlaka bulunması gereken bir malzemedir?",
+          "options": [
+            "Elektrikli tost makinesi",
+            "Cam süs eşyaları",
+            "Düdük, el feneri, su ve ilk yardım seti",
+            "Ağır ders kitapları"
+          ],
+          "answerIndex": 2,
+          "explanation": "Düdük sesimizi duyurmak, fener aydınlatmak, su hayatta kalmak için şarttır."
+        },
+        {
+          "id": "q13",
+          "type": "mcq",
+          "points": 8,
+          "prompt": "Ağaçların gövdesindeki yosunlar ve karınca yuvalarının toprak yığılı tarafı genellikle hangi yönü gösterir?",
+          "options": [
+            "Güney",
+            "Doğu",
+            "Batı",
+            "Kuzey"
+          ],
+          "answerIndex": 3,
+          "explanation": "Kuzey yarım kürede nemli taraf kuzey olduğu için yosunlar kuzeyde oluşur; karıncalar da yuva ağzını güneye açıp toprağı kuzeye yığar."
+        },
+        {
+          "id": "q14",
+          "type": "mcq",
+          "points": 8,
+          "prompt": "Deprem sarsıntısı bittikten sonra binadan çıkarken aşağıdakilerden hangisini yapmak DOĞRUDUR?",
+          "options": [
+            "Elektrik, su ve doğal gaz vanalarını kapatıp sakin şekilde acil toplanma alanına gitmek",
+            "Hemen telefonla tüm akrabaları uzun süre aramak",
+            "Asansörü kullanarak en alt kata inmek",
+            "Unutulan oyuncakları almak için tekrar eve dönmek"
+          ],
+          "answerIndex": 0,
+          "explanation": "Vanaları kapatıp güvenli toplanma alanına geçmek olası yangın ve artçı risklerini azaltır."
+        }
+      ]
+    }
+  ]
+}

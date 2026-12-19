@@ -1,0 +1,347 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Türkçe",
+    "subjectId": "TUR",
+    "unit": 5,
+    "lang": "tr",
+    "coverImage": "assets/img/g4_tur_u5_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-TUR-U5-LESSON",
+    "title": "5. Tema: Doğa ve Evren",
+    "subtitle": "Gerçek ve Hayalî Ögeler • Metni Özetleme • Sonuç Çıkarma • Terim Anlam • Geri Dönüşüm ve Harita Okuma • Karakter Karşılaştırma"
+  },
+  "cheatSheetHtml": "<h3>5. Tema Hızlı Özet — Doğa ve Evren</h3><ul><li><strong>Metni Özetleme:</strong> Metindeki gereksiz ayrıntıları çıkarıp ana olayları kendi cümlelerimizle, sırasını bozmadan kısa ve anlaşılır biçimde aktarmaktır.</li><li><strong>Sonuç Çıkarma:</strong> Metindeki ipuçlarını birleştirerek doğrudan yazılmayan ama mantıken ulaşılabilen yargıya varmaktır.</li><li><strong>Geri Dönüşüm:</strong> Kâğıt, cam, plastik, metal ve elektronik atıkları ayrı toplayarak doğayı ve enerjiyi koruruz.</li><li><strong>Harita Okuma:</strong> Harita anahtarı (lejant) sembolleri, ölçek ise haritadaki küçültme oranını gösterir.</li><li><strong>Karakter Karşılaştırma:</strong> İki kahramanın benzer ve farklı özelliklerini davranışlarına bakarak belirleriz.</li></ul>",
+  "slides": [
+    {
+      "stage": "A",
+      "title": "Hazırlık 1: Doğa Bize Neler Sunar?",
+      "curiosityHook": "Tek bir kâğıt defteri geri dönüşüm kutusuna attığında kaç litre suyun ve hangi ağaçların korunduğunu hiç düşündün mü?",
+      "image": "assets/img/g4_tur_u5_cover.webp",
+      "imageCaption": "Denizler, ormanlar ve gökyüzü hepimizin ortak evidir.",
+      "bodyHtml": "<p>Bu temada doğayı koruma bilincini, geri dönüşüm sembollerini ve harita okumayı öğrenirken; metin özetleme, sonuç çıkarma ve karakter karşılaştırma becerilerimizi güçlendireceğiz.</p>",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Aşağıdaki davranışlardan hangisi doğayı korumaya doğrudan katkı sağlar?",
+        "options": [
+          "Pilleri normal çöpe atmak",
+          "Musluğu gereksiz yere açık bırakmak",
+          "Ormanda ateş yakıp söndürmeden gitmek",
+          "Atıkları türüne göre ayırıp geri dönüşüme atmak"
+        ],
+        "answerIndex": 3
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Hazırlık 2: Uzun Bir Metni Kısaca Nasıl Anlatırsın?",
+      "curiosityHook": "İki saatlik bir doğa belgeselini arkadaşına 1 dakikada anlatırken neleri söylersin, neleri atlarsın?",
+      "bodyHtml": "<p>İşte buna <strong>özetleme</strong> denir! Özetlerken sadece en önemli olayları ve ana fikri alır, uzun diyalogları ve küçük ayrıntıları çıkarırız.</p>",
+      "activity": {
+        "type": "tf",
+        "title": "Doğru mu, Yanlış mı?",
+        "prompt": "Bir metni özetlerken metindeki tüm cümleleri kelimesi kelimesine kopyalamamız gerekir.",
+        "answer": false
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Hazırlık 3: İpuçlarından Sonuç Çıkarma",
+      "curiosityHook": "Pencereden baktığında herkesin şemsiye açtığını ve yerlerin ıslandığını görürsen, dışarı çıkmadan hangi sonuca ulaşırsın?",
+      "bodyHtml": "<p>Metinlerde de tıpkı böyle ipuçları vardır. Verilen bilgileri birleştirip mantıklı yargıya ulaşmaya <strong>sonuç çıkarma</strong> denir.</p>",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "'Sabah bahçeye çıktığımızda yaprakların üzerinde ince bir buz tabakası vardı.' cümlesinden hangi sonuç çıkarılabilir?",
+        "options": [
+          "Gece hava sıfırın altına düşmüştür.",
+          "Hava çok sıcak olmuştur.",
+          "Yaz mevsimi gelmiştir.",
+          "Deniz çok dalgalıdır."
+        ],
+        "answerIndex": 0
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Hazırlık 4: Geri Dönüşüm Kutularının Dili",
+      "curiosityHook": "Okul koridorundaki mavi, yeşil, sarı ve gri kutuların her biri neden farklı renkte?",
+      "bodyHtml": "<p>Atıkların yeniden hammaddeye dönüşebilmesi için <strong>kâğıt, cam, plastik, metal ve e-atıkların</strong> ayrı kutularda toplanması gerekir.</p>",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Boşluğu Tamamla",
+        "prompt": "Eski defter ve gazeteler ____ geri dönüşüm kutusuna atılır.",
+        "wordBank": [
+          "kâğıt",
+          "cam",
+          "metal",
+          "e-atık"
+        ],
+        "answer": "kâğıt"
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Hazırlık 5: Haritalar Bize Yolu Nasıl Gösterir?",
+      "curiosityHook": "Koca bir ülkeyi tek bir defter sayfasına sığdırmanın sırrı nedir?",
+      "bodyHtml": "<p>Haritalar yeryüzünü belli bir oranda (<strong>ölçek</strong>) küçülterek çizer. Haritanın köşesindeki kutucuk (<strong>harita anahtarı / lejant</strong>) ise mavi çizginin nehir, yeşil alanın orman olduğunu açıklar.</p>",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Haritalarda denizler ve göller genellikle hangi renkle gösterilir?",
+        "options": [
+          "Siyah",
+          "Mavi",
+          "Mor",
+          "Turuncu"
+        ],
+        "answerIndex": 1
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Bölüm 1: Okuma ve Dinleme — Kıyıdaki Martılar",
+      "tts": {
+        "text": "Ege kıyısındaki küçük kasabada yaşayan Mert ve ablası Seda, hafta sonları sahilde yürüyüş yapardı. Bir sabah kıyıya vuran plastik şişelerin martıların yürümesini zorlaştırdığını gördüler. Hemen eldivenlerini takıp mahalle arkadaşlarını çağırdılar. Öğlene kadar üç büyük torba atık toplayıp geri dönüşüm kutularına bıraktılar. Ertesi gün martılar temiz kumsalda özgürce kanat çırpıyordu.",
+        "lang": "tr-TR",
+        "label": "Metni Dinle"
+      },
+      "bodyHtml": "<div class='reading-box'><strong>Kıyıdaki Martılar (Özgün Metin)</strong><br>Ege kıyısındaki küçük kasabada yaşayan Mert ve ablası Seda, hafta sonları sahilde yürüyüş yapardı. Bir sabah kıyıya vuran plastik şişelerin martıların yürümesini zorlaştırdığını gördüler. Hemen eldivenlerini takıp mahalle arkadaşlarını çağırdılar. Öğlene kadar üç büyük torba atık toplayıp geri dönüşüm kutularına bıraktılar. Ertesi gün martılar temiz kumsalda özgürce kanat çırpıyordu.</div>",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Metne göre Mert ve Seda'yı harekete geçiren olay nedir?",
+        "options": [
+          "Havanın yağmurlu olması",
+          "Okulun tatil olması",
+          "Plastik şişelerin martıları zor durumda bırakması",
+          "Denizin çok soğuk olması"
+        ],
+        "answerIndex": 2
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Bölüm 2: Metni Özetleme Kuralları",
+      "svgHtml": "<svg viewBox=\"0 0 680 155\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:680px;height:auto;border-radius:14px;background:#ecfdf5;border:1px solid #f1f5f9;\"><text x=\"340.0\" y=\"29\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1e293b\">İyi Bir Özetin 4 Kuralı</text><rect x=\"20\" y=\"48\" width=\"149\" height=\"86\" rx=\"12\" fill=\"#ffffff\" stroke=\"#10b981\" stroke-width=\"2\"/><text x=\"94.5\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#10b981\">1. Kısa Ol</text><text x=\"94.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Ayrıntıyı ele</text><rect x=\"183\" y=\"48\" width=\"149\" height=\"86\" rx=\"12\" fill=\"#ffffff\" stroke=\"#10b981\" stroke-width=\"2\"/><text x=\"257.5\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#10b981\">2. Kendi Sözün</text><text x=\"257.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Kopyalama yapma</text><rect x=\"346\" y=\"48\" width=\"149\" height=\"86\" rx=\"12\" fill=\"#ffffff\" stroke=\"#10b981\" stroke-width=\"2\"/><text x=\"420.5\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#10b981\">3. Sırayı Koru</text><text x=\"420.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Olay akışını bozma</text><rect x=\"509\" y=\"48\" width=\"149\" height=\"86\" rx=\"12\" fill=\"#ffffff\" stroke=\"#10b981\" stroke-width=\"2\"/><text x=\"583.5\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#10b981\">4. Tarafsız Ol</text><text x=\"583.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Kendi fikrini katma</text></svg>",
+      "bodyHtml": "<p>Özet yazarken metni dikkatle okur, ana olayların altını çizer ve kendi cümlelerimizle kısaca yeniden yazarız. Örneğin 'Kıyıdaki Martılar' metninin özeti: <em>Mert, Seda ve arkadaşları kumsaldaki plastik atıkları toplayıp geri dönüşüme kazandırarak martılar için temiz bir kıyı oluşturdu.</em></p>",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Aşağıdakilerden hangisi iyi bir özetin özelliği DEĞİLDİR?",
+        "options": [
+          "Metnin ana olaylarını içerir.",
+          "Gereksiz konuşma ve ayrıntıları atar.",
+          "Olayların oluş sırasına uyar.",
+          "Metinden daha uzun yazılır."
+        ],
+        "answerIndex": 3
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Bölüm 3: Metinden Sonuç Çıkarma",
+      "bodyHtml": "<p>Okuduğumuz bir metindeki nedenleri ve ipuçlarını birleştirerek yeni yargılara ulaşabiliriz. 'Kıyıdaki Martılar' metninden şu sonucu çıkarabiliriz: <em>İnsanlar duyarlı davranıp iş birliği yaptığında doğadaki canlıların yaşam alanı hızla iyileşir.</em></p>",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "'Bitkiler güneş ışığı olmadan fotosentez yapamaz ve zamanla sararır.' bilgisinden hangi sonuç çıkar?",
+        "options": [
+          "Ev bitkilerini ışık alan pencerelere yakın koymalıyız.",
+          "Bitkileri karanlık dolapta yetiştirmeliyiz.",
+          "Bitkilerin suya ihtiyacı yoktur.",
+          "Tüm bitkiler kışın büyür."
+        ],
+        "answerIndex": 0
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Bölüm 4: Doğa ve Evrenle İlgili Terim Anlamlı Kelimeler",
+      "svgHtml": "<svg viewBox=\"0 0 680 155\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:680px;height:auto;border-radius:14px;background:#f0f9ff;border:1px solid #f1f5f9;\"><text x=\"340.0\" y=\"29\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1e293b\">Bilim ve Doğa Terimleri</text><rect x=\"20\" y=\"48\" width=\"149\" height=\"86\" rx=\"12\" fill=\"#ffffff\" stroke=\"#0ea5e9\" stroke-width=\"2\"/><text x=\"94.5\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0ea5e9\">Atmosfer</text><text x=\"94.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Dünya'yı saran hava katmanı</text><rect x=\"183\" y=\"48\" width=\"149\" height=\"86\" rx=\"12\" fill=\"#ffffff\" stroke=\"#0ea5e9\" stroke-width=\"2\"/><text x=\"257.5\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0ea5e9\">Fotosentez</text><text x=\"257.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Bitkilerin besin üretimi</text><rect x=\"346\" y=\"48\" width=\"149\" height=\"86\" rx=\"12\" fill=\"#ffffff\" stroke=\"#0ea5e9\" stroke-width=\"2\"/><text x=\"420.5\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0ea5e9\">Yörünge</text><text x=\"420.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Gezegenin izlediği yol</text><rect x=\"509\" y=\"48\" width=\"149\" height=\"86\" rx=\"12\" fill=\"#ffffff\" stroke=\"#0ea5e9\" stroke-width=\"2\"/><text x=\"583.5\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0ea5e9\">Ekosistem</text><text x=\"583.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Canlı ve cansız çevre</text></svg>",
+      "bodyHtml": "<p>Bilgilendirici doğa metinlerinde <strong>terim anlamlı</strong> kelimeler sıkça geçer: <em>atmosfer, gezegen, yörünge, fotosentez, iklim, erozyon, ekosistem</em>. Bu kelimelerin anlamını bilmek metni tam kavramamızı sağlar.</p>",
+      "activity": {
+        "type": "matchPairs",
+        "title": "Eşleştir",
+        "prompt": "Doğa ve uzay terimlerini anlamlarıyla eşleştir.",
+        "pairs": [
+          {
+            "id": "p1",
+            "left": "Yörünge",
+            "right": "Gök cisminin izlediği yol"
+          },
+          {
+            "id": "p2",
+            "left": "Erozyon",
+            "right": "Toprağın su ve rüzgârla taşınması"
+          },
+          {
+            "id": "p3",
+            "left": "Atmosfer",
+            "right": "Dünya'yı saran gaz tabakası"
+          },
+          {
+            "id": "p4",
+            "left": "İklim",
+            "right": "Uzun yıllar süren ortalama hava durumu"
+          }
+        ]
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Bölüm 5: Gerçek ve Hayalî Ögeleri Doğada Ayırt Etme",
+      "bodyHtml": "<p>Doğa metinleri bazen bilgilendirici (tamamen gerçek), bazen de masalsı (hayalî ögelerle süslü) olabilir:<br>• <em>Gerçek:</em> 'Arılar çiçeklerden nektar toplayarak bal yapar.'<br>• <em>Hayalî:</em> 'Kral Arı, kelebeğe fısıldayarak bahar şenliğini başlattı.'</p>",
+      "activity": {
+        "type": "sortBuckets",
+        "title": "Grupla",
+        "prompt": "Cümleleri 'Gerçek' veya 'Hayalî' kutusuna yerleştir.",
+        "buckets": [
+          {
+            "id": "g",
+            "label": "Gerçek Öge"
+          },
+          {
+            "id": "h",
+            "label": "Hayalî Öge"
+          }
+        ],
+        "items": [
+          {
+            "id": "i1",
+            "label": "Yağmur bulutları gökyüzünü kapladı.",
+            "bucketId": "g",
+            "bucket": "g"
+          },
+          {
+            "id": "i2",
+            "label": "Çam ağacı sincaba ninni söyledi.",
+            "bucketId": "h",
+            "bucket": "h"
+          },
+          {
+            "id": "i3",
+            "label": "Kutup ayıları soğuk iklimde yaşar.",
+            "bucketId": "g",
+            "bucket": "g"
+          },
+          {
+            "id": "i4",
+            "label": "Güneş şapkasını takıp uykuya daldı.",
+            "bucketId": "h",
+            "bucket": "h"
+          }
+        ]
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Bölüm 6: Geri Dönüşüm Sembolleri ve Atık Türleri",
+      "svgHtml": "<svg viewBox=\"0 0 680 155\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:680px;height:auto;border-radius:14px;background:#f0fdf4;border:1px solid #bbf7d0;\"><text x=\"340\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#065f46\">Geri Dönüşüm Kutuları ve Atık Türleri</text><rect x=\"24\" y=\"46\" width=\"112\" height=\"88\" rx=\"12\" fill=\"#3b82f6\" fill-opacity=\"0.14\" stroke=\"#3b82f6\" stroke-width=\"2\"/><rect x=\"46\" y=\"58\" width=\"68\" height=\"22\" rx=\"6\" fill=\"#3b82f6\"/><text x=\"80\" y=\"73\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#ffffff\">Kâğıt</text><text x=\"80\" y=\"110\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e293b\">Defter, gazete</text><rect x=\"152\" y=\"46\" width=\"112\" height=\"88\" rx=\"12\" fill=\"#10b981\" fill-opacity=\"0.14\" stroke=\"#10b981\" stroke-width=\"2\"/><rect x=\"174\" y=\"58\" width=\"68\" height=\"22\" rx=\"6\" fill=\"#10b981\"/><text x=\"208\" y=\"73\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#ffffff\">Cam</text><text x=\"208\" y=\"110\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e293b\">Şişe, kavanoz</text><rect x=\"280\" y=\"46\" width=\"112\" height=\"88\" rx=\"12\" fill=\"#eab308\" fill-opacity=\"0.14\" stroke=\"#eab308\" stroke-width=\"2\"/><rect x=\"302\" y=\"58\" width=\"68\" height=\"22\" rx=\"6\" fill=\"#eab308\"/><text x=\"336\" y=\"73\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#ffffff\">Plastik</text><text x=\"336\" y=\"110\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e293b\">Kapak, şişe</text><rect x=\"408\" y=\"46\" width=\"112\" height=\"88\" rx=\"12\" fill=\"#64748b\" fill-opacity=\"0.14\" stroke=\"#64748b\" stroke-width=\"2\"/><rect x=\"430\" y=\"58\" width=\"68\" height=\"22\" rx=\"6\" fill=\"#64748b\"/><text x=\"464\" y=\"73\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#ffffff\">Metal</text><text x=\"464\" y=\"110\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e293b\">Kutu, teneke</text><rect x=\"536\" y=\"46\" width=\"112\" height=\"88\" rx=\"12\" fill=\"#ef4444\" fill-opacity=\"0.14\" stroke=\"#ef4444\" stroke-width=\"2\"/><rect x=\"558\" y=\"58\" width=\"68\" height=\"22\" rx=\"6\" fill=\"#ef4444\"/><text x=\"592\" y=\"73\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#ffffff\">E-Atık</text><text x=\"592\" y=\"110\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#1e293b\">Pil, kablo</text></svg>",
+      "bodyHtml": "<p>Birbirini takip eden üç ok (<strong>Möbius döngüsü</strong>) ürünün geri dönüştürülebilir olduğunu gösterir. Kâğıt, cam, plastik, metal ve özellikle doğaya zararlı <strong>atık pil / e-atık</strong> mutlaka ayrı kutulara atılmalıdır.</p>",
+      "activity": {
+        "type": "sortBuckets",
+        "title": "Grupla",
+        "prompt": "Atıkları doğru geri dönüşüm kutusuna ayır.",
+        "buckets": [
+          {
+            "id": "kagit",
+            "label": "Kâğıt"
+          },
+          {
+            "id": "cam",
+            "label": "Cam"
+          },
+          {
+            "id": "eatik",
+            "label": "E-Atık / Pil"
+          }
+        ],
+        "items": [
+          {
+            "id": "i1",
+            "label": "Eski gazete",
+            "bucketId": "kagit",
+            "bucket": "kagit"
+          },
+          {
+            "id": "i2",
+            "label": "Boş reçel kavanozu",
+            "bucketId": "cam",
+            "bucket": "cam"
+          },
+          {
+            "id": "i3",
+            "label": "Bitmiş kumanda pili",
+            "bucketId": "eatik",
+            "bucket": "eatik"
+          },
+          {
+            "id": "i4",
+            "label": "Kullanılmış karton kutu",
+            "bucketId": "kagit",
+            "bucket": "kagit"
+          }
+        ]
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Bölüm 7: Harita Okuma, Ölçek ve Semboller",
+      "bodyHtml": "<p>Haritalarda her işaretin bir anlamı vardır: Yıldız veya büyük nokta <strong>başkenti</strong>, mavi çizgiler <strong>akarsuları</strong>, uçak simgesi <strong>havalimanını</strong> gösterir. Haritadaki sembollerin açıklamasına <strong>harita anahtarı (lejant)</strong> denir.</p>",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Boşluğu Tamamla",
+        "prompt": "Bir haritadaki sembol ve renklerin ne anlama geldiğini açıklayan kutuya ____ denir.",
+        "wordBank": [
+          "harita anahtarı (lejant)",
+          "başlık",
+          "paragraf",
+          "kaynakça"
+        ],
+        "answer": "harita anahtarı (lejant)"
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Bölüm 8: Karakterleri Karşılaştırma",
+      "bodyHtml": "<p>Bir hikâyedeki iki karakteri karşılaştırırken hem <strong>benzer</strong> hem <strong>farklı</strong> yönlerine bakarız.<br><em>Örnek:</em> İki kardeşten <strong>Deniz</strong> planlı ve sakin, <strong>Bora</strong> ise çok hızlı ve enerjiktir; ikisi de hayvanları çok sever (benzer yön).</p>",
+      "activity": {
+        "type": "mcq",
+        "title": "Seç ve Yanıtla",
+        "prompt": "Yukarıdaki örnekte Deniz ve Bora'nın ORTAK (benzer) özelliği nedir?",
+        "options": [
+          "İkisi de çok sakindir.",
+          "İkisi de hayvanları çok sever.",
+          "İkisi de planlıdır.",
+          "İkisi de aynı yaştadır."
+        ],
+        "answerIndex": 1
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Bölüm 9: Doğa Dostu Tasarruf Alışkanlıkları",
+      "bodyHtml": "<p>Suyu boşa akıtmamak, gereksiz yanan ışıkları kapatmak, kâğıdın iki yüzünü de kullanmak ve bez çanta tercih etmek hem aile bütçesini hem dünyamızı korur.</p>",
+      "activity": {
+        "type": "tf",
+        "title": "Doğru mu, Yanlış mı?",
+        "prompt": "Kullanılmayan odaların ışığını kapatmak enerji tasarrufu sağlar.",
+        "answer": true
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Bölüm 10: 5. Tema Özeti — Doğa Elçisiyiz!",
+      "bodyHtml": "<p>Harika! Metin özetleme, sonuç çıkarma, doğa terimleri, geri dönüşüm sembolleri, harita okuma ve karakter karşılaştırma becerilerinde ustalaştın.</p>",
+      "activity": {
+        "type": "numeric",
+        "title": "Sayısal Yanıt",
+        "prompt": "Geri dönüşüm sembolünde (Möbius döngüsü) birbirini izleyen kaç adet ok vardır?",
+        "answer": 3,
+        "unit": "ok"
+      }
+    }
+  ]
+}

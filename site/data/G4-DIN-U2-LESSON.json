@@ -1,0 +1,313 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Din Kültürü ve Ahlak Bilgisi",
+    "subjectId": "DIN",
+    "unit": 2,
+    "lang": "tr",
+    "coverImage": "assets/img/g4_din_u2_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-DIN-U2-LESSON",
+    "title": "2. Ünite: İslam'ı Tanıyalım",
+    "subtitle": "İmanın 6 Şartı • İslam'ın 5 Şartı • Kur'an-ı Kerim • Amentü Duası ve Anlamı"
+  },
+  "cheatSheetHtml": "<div class=\"cheat-sheet\">\n      <h3>📖 2. Ünite Hızlı Özet — İslam'ı Tanıyalım</h3>\n      <ul>\n        <li><strong>İmanın 6 Şartı:</strong> Allah'a, meleklere (Cebrail, Mikâil, İsrafil, Azrail), kitaplara (Tevrat, Zebur, İncil, Kur'an), peygamberlere, ahiret gününe, kader ve kazaya iman.</li>\n        <li><strong>İslam'ın 5 Şartı:</strong> Kelimeişehadet getirmek, namaz kılmak (5 vakit), oruç tutmak (Ramazan), zekât vermek, hacca gitmek.</li>\n        <li><strong>Kur'an-ı Kerim:</strong> 610 Ramazan Kadir Gecesi'nde Alak 1-5 ile indi, ~23 yılda tamamlandı. <strong>6236 ayet, 114 sure, 30 cüz</strong>. Kitap hâli: <strong>Mushaf</strong> (Hz. Ebu Bekir), çoğaltılması: Hz. Osman.</li>\n        <li><strong>Kur'an Kavramları:</strong> İlk sure Fatiha, son sure Nâs; en uzun Bakara (286), en kısa Kevser (3); başında besmele olmayan tek sure Tevbe. Çevirisi <strong>meal</strong>, karşılıklı okuma <strong>mukabele</strong>, ezberleyen <strong>hafız</strong>, baştan sona okuma <strong>hatim</strong>.</li>\n        <li><strong>Amentü Duası:</strong> İmanın 6 şartını ve kelimeişehadeti bir arada özetler.</li>\n      </ul>\n    </div>",
+  "slides": [
+    {
+      "stage": "A",
+      "title": "İslam Kelimesi Ne Anlama Gelir?",
+      "curiosityHook": "Barış, esenlik ve güven kelimelerini duyduğunda zihninde nasıl bir dünya canlanıyor?",
+      "image": "assets/img/g4_din_u2_cover.webp",
+      "imageCaption": "İslam; barış, esenlik ve Allah'a gönülden teslimiyet dinidir.",
+      "bodyHtml": "<p><strong>İslam</strong> kelimesi barış, esenlik, güven ve Allah'a teslim olmak anlamlarına gelir. İslam dinini öğrenmek hem inanç esaslarımızı hem de ibadetlerimizi doğru tanımamızı sağlar.</p>",
+      "activity": {
+        "type": "tf",
+        "prompt": "İslam kelimesi barış, esenlik ve Allah'a teslimiyet anlamlarını taşır.",
+        "answer": true,
+        "explanation": "Doğru! İslam insanlara huzur ve barış yolunu gösterir."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "İnanç ve İbadet İlişkisi",
+      "curiosityHook": "Bir ağacın güçlü gövdesi ve meyveleri olması için önce sağlam kökleri gerekir. İnsanın inancı ile davranışları arasında nasıl bir bağ vardır?",
+      "bodyHtml": "<p>Bir ağacın toprağa tutunan kökleri <strong>iman (inanç) esasları</strong> gibidir; dalları ve meyveleri ise <strong>ibadetler ve güzel davranışlar</strong>dır. Sağlam inanç, güzel davranışları besler.</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "İslam'da kalpten inanılması gereken temel esaslara ne ad verilir?",
+        "options": [
+          "Mevsim döngüleri",
+          "İmanın şartları",
+          "Oyun kuralları",
+          "Trafik kuralları"
+        ],
+        "answerIndex": 1,
+        "explanation": "İslam'ın temel inanç esaslarına imanın şartları denir."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Kutsal Kitabımız Kur'an-ı Kerim",
+      "curiosityHook": "Dünyanın her yerindeki Müslümanların aynı sevgiyle okuduğu, 1400 yılı aşkın süredir tek bir harfi bile değişmeyen kitap hangisidir?",
+      "bodyHtml": "<p><strong>Kur'an-ı Kerim</strong>, Allah tarafından son peygamber Hz. Muhammed'e (sav) gönderilen son ve evrensel ilahi kitaptır. Bize iyiyi, doğruyu ve güzeli öğretir.</p>",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "Son peygamber Hz. Muhammed'e (sav) indirilen son ilahi kitap ___'dir.",
+        "wordBank": [
+          "Kur'an-ı Kerim",
+          "Tevrat",
+          "Zebur",
+          "İncil"
+        ],
+        "answer": "Kur'an-ı Kerim",
+        "explanation": "Kur'an-ı Kerim tüm insanlığa gönderilen son ilahi kitaptır."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "Ramazan ve Paylaşma Sevinci",
+      "curiosityHook": "Ramazan akşamlarında kurulan iftar sofralarında aileler ve komşular neden bir araya gelir?",
+      "bodyHtml": "<p>Oruç, zekât ve namaz gibi ibadetler yalnızca bireysel görevlerimiz değildir; aynı zamanda sabrı, paylaşmayı ve ihtiyaç sahiplerini anlamayı öğretir.</p>",
+      "activity": {
+        "type": "tf",
+        "prompt": "Zekât ve oruç gibi ibadetler toplumda yardımlaşma ve dayanışmayı güçlendirir.",
+        "answer": true,
+        "explanation": "Doğru! İbadetler hem manevi huzur hem toplumsal dayanışma sağlar."
+      }
+    },
+    {
+      "stage": "A",
+      "title": "İnançlarımızı Özetleyen Dua: Amentü",
+      "curiosityHook": "İmanın altı temel şartını tek bir kısa duada özetleyebilsek bu dua hangisi olurdu?",
+      "bodyHtml": "<p><strong>Amentü duası</strong>, bir Müslümanın nelere inandığını açık ve düzenli bir şekilde ortaya koyan çok kıymetli bir metindir.</p>",
+      "activity": {
+        "type": "numeric",
+        "prompt": "İslam'da imanın temel şartları toplam kaç tanedir?",
+        "answer": 6,
+        "unit": "şart",
+        "explanation": "İmanın 6 şartı vardır."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "İmanın 6 Şartı: Bir Bütündür",
+      "svgHtml": "<svg viewBox=\"0 0 680 300\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:680px;height:auto;border-radius:14px;background:#f0f9ff;\">\n  <rect x=\"0\" y=\"0\" width=\"680\" height=\"300\" rx=\"14\" fill=\"#f0f9ff\"/>\n  <text x=\"340\" y=\"34\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"18\" font-weight=\"800\" fill=\"#0c4a6e\">İmanın 6 Şartı (Amentü Esasları)</text>\n  <g font-family=\"system-ui,sans-serif\">\n    <rect x=\"24\" y=\"54\" width=\"200\" height=\"100\" rx=\"12\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"2\"/>\n    <text x=\"124\" y=\"84\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#0369a1\">1. Allah'a İman</text>\n    <text x=\"124\" y=\"110\" text-anchor=\"middle\" font-size=\"12\" fill=\"#334155\">Varlığına ve birliğine</text>\n    <text x=\"124\" y=\"128\" text-anchor=\"middle\" font-size=\"12\" fill=\"#334155\">kalpten inanmak</text>\n\n    <rect x=\"240\" y=\"54\" width=\"200\" height=\"100\" rx=\"12\" fill=\"#ede9fe\" stroke=\"#7c3aed\" stroke-width=\"2\"/>\n    <text x=\"340\" y=\"84\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#5b21b6\">2. Meleklere İman</text>\n    <text x=\"340\" y=\"110\" text-anchor=\"middle\" font-size=\"12\" fill=\"#334155\">Cebrail, Mikâil,</text>\n    <text x=\"340\" y=\"128\" text-anchor=\"middle\" font-size=\"12\" fill=\"#334155\">İsrafil, Azrail ve tüm melekler</text>\n\n    <rect x=\"456\" y=\"54\" width=\"200\" height=\"100\" rx=\"12\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"2\"/>\n    <text x=\"556\" y=\"84\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#166534\">3. Kitaplara İman</text>\n    <text x=\"556\" y=\"110\" text-anchor=\"middle\" font-size=\"12\" fill=\"#334155\">Tevrat, Zebur, İncil ve</text>\n    <text x=\"556\" y=\"128\" text-anchor=\"middle\" font-size=\"12\" fill=\"#334155\">Kur'an-ı Kerim</text>\n\n    <rect x=\"24\" y=\"174\" width=\"200\" height=\"100\" rx=\"12\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2\"/>\n    <text x=\"124\" y=\"204\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#92400e\">4. Peygamberlere İman</text>\n    <text x=\"124\" y=\"230\" text-anchor=\"middle\" font-size=\"12\" fill=\"#334155\">Hz. Âdem'den son peygamber</text>\n    <text x=\"124\" y=\"248\" text-anchor=\"middle\" font-size=\"12\" fill=\"#334155\">Hz. Muhammed'e (sav) kadar</text>\n\n    <rect x=\"240\" y=\"174\" width=\"200\" height=\"100\" rx=\"12\" fill=\"#fce7f3\" stroke=\"#db2777\" stroke-width=\"2\"/>\n    <text x=\"340\" y=\"204\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#9d174d\">5. Ahirete İman</text>\n    <text x=\"340\" y=\"230\" text-anchor=\"middle\" font-size=\"12\" fill=\"#334155\">Ölümden sonra diriliş,</text>\n    <text x=\"340\" y=\"248\" text-anchor=\"middle\" font-size=\"12\" fill=\"#334155\">hesap ve ebedî hayat</text>\n\n    <rect x=\"456\" y=\"174\" width=\"200\" height=\"100\" rx=\"12\" fill=\"#ccfbf1\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n    <text x=\"556\" y=\"204\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#115e59\">6. Kader ve Kazaya İman</text>\n    <text x=\"556\" y=\"230\" text-anchor=\"middle\" font-size=\"12\" fill=\"#334155\">Hayır ve şerrin Allah'ın</text>\n    <text x=\"556\" y=\"248\" text-anchor=\"middle\" font-size=\"12\" fill=\"#334155\">bilgi ve takdiriyle olması</text>\n  </g>\n</svg>",
+      "bodyHtml": "<p>İslam'ın inanç esasları <strong>6 temel şarttan</strong> oluşur ve bir bütündür (birini kabul edip diğerini reddetmek olmaz): <strong>1) Allah'a iman, 2) Meleklere iman, 3) Kitaplara iman, 4) Peygamberlere iman, 5) Ahirete iman, 6) Kader ve kazaya iman.</strong></p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Aşağıdakilerden hangisi imanın 6 şartından biri DEĞİLDİR?",
+        "options": [
+          "Kitaplara iman",
+          "Meleklere iman",
+          "Zekât vermek",
+          "Ahirete iman"
+        ],
+        "answerIndex": 2,
+        "explanation": "Zekât vermek imanın değil, İslam'ın 5 şartından biridir."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Meleklere ve İlahi Kitaplara İman",
+      "bodyHtml": "<p><strong>Melekler:</strong> Gözle görülmeyen, Allah'ın emrinden asla çıkmayan nurani varlıklardır. Dört büyük melek: <strong>Cebrail</strong> (vahiy getirir), <strong>Mikâil</strong> (doğa olayları), <strong>İsrafil</strong> (kıyamet suru), <strong>Azrail</strong> (ömür bitince canı alır).</p><p><strong>Dört Büyük İlahi Kitap:</strong> <strong>Tevrat</strong> (Hz. Musa), <strong>Zebur</strong> (Hz. Davud), <strong>İncil</strong> (Hz. İsa), <strong>Kur'an-ı Kerim</strong> (Hz. Muhammed). Önceki kitapların Allah'tan ilk indirildikleri hâline iman ederiz.</p>",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Dört büyük ilahi kitabı indirildikleri peygamberlerle eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "Tevrat",
+            "right": "Hz. Musa (as)"
+          },
+          {
+            "id": "2",
+            "left": "Zebur",
+            "right": "Hz. Davud (as)"
+          },
+          {
+            "id": "3",
+            "left": "İncil",
+            "right": "Hz. İsa (as)"
+          },
+          {
+            "id": "4",
+            "left": "Kur'an-ı Kerim",
+            "right": "Hz. Muhammed (sav)"
+          }
+        ],
+        "explanation": "Dört büyük ilahi kitabın tümü Allah tarafından gönderilmiştir."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Peygamberlere, Ahirete ve Kadere İman",
+      "bodyHtml": "<p><strong>Peygamberlere İman:</strong> Allah'ın gönderdiği tüm peygamberlere ayrım yapmadan inanırız. <strong>Ahirete İman:</strong> Bu dünya hayatından sonra yeniden dirilişe, hesaba ve ebedî hayata inanmaktır.</p><p><strong>Kader ve Kaza:</strong> Allah'ın evrende olacak her şeyi önceden bilip belirli bir ölçüye göre planlamasına <strong>kader</strong>; zamanı ve yeri geldiğinde gerçekleşmesine <strong>kaza</strong> denir.</p>",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "Allah'ın olacak her şeyi önceden bilip takdir etmesine kader, yeri ve zamanı gelince gerçekleşmesine ise ___ denir.",
+        "wordBank": [
+          "kaza",
+          "zekât",
+          "meal",
+          "cüz"
+        ],
+        "answer": "kaza",
+        "explanation": "Kader planlama/takdir, kaza ise gerçekleşme anlamındadır."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "İslam'ın 5 Şartı: Kelimeişehadet ve Namaz",
+      "svgHtml": "<svg viewBox=\"0 0 680 260\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:680px;height:auto;border-radius:14px;background:#ecfdf5;\">\n  <rect x=\"0\" y=\"0\" width=\"680\" height=\"260\" rx=\"14\" fill=\"#ecfdf5\"/>\n  <text x=\"340\" y=\"36\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"18\" font-weight=\"800\" fill=\"#065f46\">İslam'ın 5 Temel Şartı</text>\n  <g font-family=\"system-ui,sans-serif\" text-anchor=\"middle\">\n    <rect x=\"20\" y=\"60\" width=\"120\" height=\"165\" rx=\"12\" fill=\"#ffffff\" stroke=\"#10b981\" stroke-width=\"2\"/>\n    <circle cx=\"80\" cy=\"92\" r=\"20\" fill=\"#10b981\"/><text x=\"80\" y=\"98\" font-size=\"15\" font-weight=\"800\" fill=\"#fff\">1</text>\n    <text x=\"80\" y=\"134\" font-size=\"12\" font-weight=\"800\" fill=\"#065f46\">Kelime-i</text>\n    <text x=\"80\" y=\"150\" font-size=\"12\" font-weight=\"800\" fill=\"#065f46\">Şehadet</text>\n    <text x=\"80\" y=\"178\" font-size=\"11\" fill=\"#475569\">İslam'a girişin</text>\n    <text x=\"80\" y=\"194\" font-size=\"11\" fill=\"#475569\">temel sözü</text>\n\n    <rect x=\"150\" y=\"60\" width=\"120\" height=\"165\" rx=\"12\" fill=\"#ffffff\" stroke=\"#0ea5e9\" stroke-width=\"2\"/>\n    <circle cx=\"210\" cy=\"92\" r=\"20\" fill=\"#0ea5e9\"/><text x=\"210\" y=\"98\" font-size=\"15\" font-weight=\"800\" fill=\"#fff\">2</text>\n    <text x=\"210\" y=\"138\" font-size=\"13\" font-weight=\"800\" fill=\"#0369a1\">Namaz</text>\n    <text x=\"210\" y=\"168\" font-size=\"11\" fill=\"#475569\">Günde 5 vakit,</text>\n    <text x=\"210\" y=\"186\" font-size=\"11\" fill=\"#475569\">dinin direği</text>\n\n    <rect x=\"280\" y=\"60\" width=\"120\" height=\"165\" rx=\"12\" fill=\"#ffffff\" stroke=\"#8b5cf6\" stroke-width=\"2\"/>\n    <circle cx=\"340\" cy=\"92\" r=\"20\" fill=\"#8b5cf6\"/><text x=\"340\" y=\"98\" font-size=\"15\" font-weight=\"800\" fill=\"#fff\">3</text>\n    <text x=\"340\" y=\"138\" font-size=\"13\" font-weight=\"800\" fill=\"#5b21b6\">Oruç</text>\n    <text x=\"340\" y=\"168\" font-size=\"11\" fill=\"#475569\">Ramazan ayında</text>\n    <text x=\"340\" y=\"186\" font-size=\"11\" fill=\"#475569\">imsaktan iftara</text>\n\n    <rect x=\"410\" y=\"60\" width=\"120\" height=\"165\" rx=\"12\" fill=\"#ffffff\" stroke=\"#f59e0b\" stroke-width=\"2\"/>\n    <circle cx=\"470\" cy=\"92\" r=\"20\" fill=\"#f59e0b\"/><text x=\"470\" y=\"98\" font-size=\"15\" font-weight=\"800\" fill=\"#fff\">4</text>\n    <text x=\"470\" y=\"138\" font-size=\"13\" font-weight=\"800\" fill=\"#92400e\">Zekât</text>\n    <text x=\"470\" y=\"168\" font-size=\"11\" fill=\"#475569\">Zenginlerin yılda</text>\n    <text x=\"470\" y=\"186\" font-size=\"11\" fill=\"#475569\">bir paylaşımı</text>\n\n    <rect x=\"540\" y=\"60\" width=\"120\" height=\"165\" rx=\"12\" fill=\"#ffffff\" stroke=\"#ec4899\" stroke-width=\"2\"/>\n    <circle cx=\"600\" cy=\"92\" r=\"20\" fill=\"#ec4899\"/><text x=\"600\" y=\"98\" font-size=\"15\" font-weight=\"800\" fill=\"#fff\">5</text>\n    <text x=\"600\" y=\"138\" font-size=\"13\" font-weight=\"800\" fill=\"#9d174d\">Hac</text>\n    <text x=\"600\" y=\"168\" font-size=\"11\" fill=\"#475569\">İmkânı olanlara</text>\n    <text x=\"600\" y=\"186\" font-size=\"11\" fill=\"#475569\">ömürde 1 kez</text>\n  </g>\n</svg>",
+      "bodyHtml": "<p><strong>1. Kelimeişehadet:</strong> <em>\"Eşhedü ellâ ilâhe illallah ve eşhedü enne Muhammeden abdühû ve rasûlüh.\"</em> (Allah'tan başka ilah olmadığına ve Hz. Muhammed'in O'nun kulu ve elçisi olduğuna tanıklık ederim.) <strong>Kelimeitevhit</strong> ise <em>\"Lâ ilâhe illallah Muhammedürrasulüllâh\"</em>tır.</p><p><strong>2. Namaz:</strong> Dinin direğidir. Günde <strong>5 vakit</strong> (sabah, öğle, ikindi, akşam, yatsı) kılınır. Cennetin anahtarı namaz, namazın anahtarı abdesttir.</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Aşağıdakilerden hangisi İslam'ın 5 şartının tamamını eksiksiz listeler?",
+        "options": [
+          "Allah'a, meleklere, kitaplara, peygamberlere, ahirete iman",
+          "Namaz, selamlaşma, tekbir, salavat, dua",
+          "Oruç, zekât, mukabele, hafızlık, hatim",
+          "Kelimeişehadet, namaz, oruç, zekât, hac"
+        ],
+        "answerIndex": 3,
+        "explanation": "İslam'ın 5 şartı: Kelimeişehadet, namaz, oruç, zekât ve hacdır."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Oruç, Zekât ve Hac İbadetleri",
+      "bodyHtml": "<p><strong>3. Oruç:</strong> Ramazan ayında <strong>imsak</strong> vaktinden <strong>iftar</strong> vaktine kadar yeme-içmeden uzak durmaktır. Sahura kalkılır; tutulamayan günler için <em>kaza orucu</em>, sağlığı kalıcı olarak elvermeyenler için <em>fidye</em> vardır.</p><p><strong>4. Zekât:</strong> Dinî açıdan zengin Müslümanların yılda bir kez mallarının belli miktarını ihtiyaç sahiplerine vermesidir. Malı temizler, toplumsal dayanışmayı artırır.</p><p><strong>5. Hac:</strong> Sağlığı ve maddi imkânı olan Müslümanların ömürde <strong>1 kez</strong> Mekke'de ihram giyerek Kâbe ve kutsal mekânları ziyaret etmesidir.</p>",
+      "activity": {
+        "type": "sortBuckets",
+        "prompt": "Kavramları ilgili ibadetle eşleştirip sınıflandır.",
+        "buckets": [
+          {
+            "id": "o",
+            "label": "Oruç"
+          },
+          {
+            "id": "h",
+            "label": "Hac"
+          }
+        ],
+        "items": [
+          {
+            "id": "1",
+            "label": "Sahur ve İmsak",
+            "bucketId": "o",
+            "bucket": "o"
+          },
+          {
+            "id": "2",
+            "label": "İhram giymek",
+            "bucketId": "h",
+            "bucket": "h"
+          },
+          {
+            "id": "3",
+            "label": "İftar vakti",
+            "bucketId": "o",
+            "bucket": "o"
+          },
+          {
+            "id": "4",
+            "label": "Kâbe'yi ziyaret",
+            "bucketId": "h",
+            "bucket": "h"
+          }
+        ],
+        "explanation": "Sahur/imsak/iftar oruçla; ihram ve Kâbe ziyareti hac ibadetiyle ilgilidir."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Kur'an-ı Kerim'in İndirilişi ve Mushaf",
+      "bodyHtml": "<p>Kur'an-ı Kerim, <strong>610 yılı Ramazan ayı Kadir Gecesi</strong>'nde Cebrail (as) aracılığıyla <strong>Alak suresinin ilk 5 ayeti (\"Oku!\")</strong> ile inmeye başladı ve yaklaşık <strong>23 yılda</strong> (632'de) tamamlandı.</p><p>Peygamberimizin vefatından sonra <strong>Hz. Ebu Bekir (ra)</strong> döneminde tek kitap hâline getirildi (buna <strong>Mushaf</strong> denir). <strong>Hz. Osman (ra)</strong> döneminde çoğaltılarak önemli İslam merkezlerine gönderildi. Kur'an'ın başka dillere yapılan çevirisine <strong>meal</strong> denir.</p>",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Kur'an tarihiyle ilgili bilgileri eşleştir.",
+        "pairs": [
+          {
+            "id": "1",
+            "left": "610 Kadir Gecesi",
+            "right": "İlk vahyin (Alak 1-5) indiği zaman"
+          },
+          {
+            "id": "2",
+            "left": "Hz. Ebu Bekir (ra)",
+            "right": "Kur'an'ın Mushaf hâline getirilmesi"
+          },
+          {
+            "id": "3",
+            "left": "Hz. Osman (ra)",
+            "right": "Mushaf'ın çoğaltılması"
+          },
+          {
+            "id": "4",
+            "left": "Meal",
+            "right": "Kur'an'ın başka bir dile çevirisi"
+          }
+        ],
+        "explanation": "Kur'an-ı Kerim ilk günden beri titizlikle korunmuştur."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Kur'an'ın İç Düzeni: Ayet, Sure ve Cüz",
+      "svgHtml": "<svg viewBox=\"0 0 680 250\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:680px;height:auto;border-radius:14px;background:#fffbeb;\">\n  <rect x=\"0\" y=\"0\" width=\"680\" height=\"250\" rx=\"14\" fill=\"#fffbeb\"/>\n  <text x=\"340\" y=\"34\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"18\" font-weight=\"800\" fill=\"#92400e\">Kur'an-ı Kerim'in İç Düzeni</text>\n  <g font-family=\"system-ui,sans-serif\" text-anchor=\"middle\">\n    <rect x=\"30\" y=\"60\" width=\"180\" height=\"150\" rx=\"14\" fill=\"#ffffff\" stroke=\"#f59e0b\" stroke-width=\"2.5\"/>\n    <text x=\"120\" y=\"95\" font-size=\"22\" font-weight=\"800\" fill=\"#d97706\">6236</text>\n    <text x=\"120\" y=\"122\" font-size=\"15\" font-weight=\"800\" fill=\"#78350f\">AYET</text>\n    <text x=\"120\" y=\"150\" font-size=\"12\" fill=\"#475569\">Kur'an surelerini</text>\n    <text x=\"120\" y=\"168\" font-size=\"12\" fill=\"#475569\">oluşturan cümleler</text>\n    <text x=\"120\" y=\"192\" font-size=\"11\" font-weight=\"700\" fill=\"#b45309\">En uzun: Bakara 282</text>\n\n    <text x=\"230\" y=\"140\" font-size=\"24\" font-weight=\"800\" fill=\"#d97706\">→</text>\n\n    <rect x=\"250\" y=\"60\" width=\"180\" height=\"150\" rx=\"14\" fill=\"#ffffff\" stroke=\"#0d9488\" stroke-width=\"2.5\"/>\n    <text x=\"340\" y=\"95\" font-size=\"22\" font-weight=\"800\" fill=\"#0d9488\">114</text>\n    <text x=\"340\" y=\"122\" font-size=\"15\" font-weight=\"800\" fill=\"#115e59\">SURE</text>\n    <text x=\"340\" y=\"150\" font-size=\"12\" fill=\"#475569\">İlk sure: Fatiha</text>\n    <text x=\"340\" y=\"168\" font-size=\"12\" fill=\"#475569\">Son sure: Nâs</text>\n    <text x=\"340\" y=\"192\" font-size=\"11\" font-weight=\"700\" fill=\"#0f766e\">En kısa: Kevser (3 ayet)</text>\n\n    <text x=\"450\" y=\"140\" font-size=\"24\" font-weight=\"800\" fill=\"#0d9488\">→</text>\n\n    <rect x=\"470\" y=\"60\" width=\"180\" height=\"150\" rx=\"14\" fill=\"#ffffff\" stroke=\"#6366f1\" stroke-width=\"2.5\"/>\n    <text x=\"560\" y=\"95\" font-size=\"22\" font-weight=\"800\" fill=\"#4f46e5\">30</text>\n    <text x=\"560\" y=\"122\" font-size=\"15\" font-weight=\"800\" fill=\"#312e81\">CÜZ</text>\n    <text x=\"560\" y=\"150\" font-size=\"12\" fill=\"#475569\">Her cüz 20 sayfa</text>\n    <text x=\"560\" y=\"168\" font-size=\"12\" fill=\"#475569\">Toplam ~600 sayfa</text>\n    <text x=\"560\" y=\"192\" font-size=\"11\" font-weight=\"700\" fill=\"#4338ca\">Kitap hâli: Mushaf</text>\n  </g>\n</svg>",
+      "bodyHtml": "<p><strong>Ayet:</strong> Sureleri oluşturan her bir cümle veya ifadedir (<strong>6236 ayet</strong>). Sonlarında durak işareti bulunur. En uzun ayet Bakara 282; en meşhur ayetlerden <em>Ayetelkürsi</em> Bakara 255'tir.</p><p><strong>Sure:</strong> Ayetlerin oluşturduğu bölümlerdir (<strong>114 sure</strong>). İlk sure <strong>Fatiha</strong>, son sure <strong>Nâs</strong>; en uzun sure <strong>Bakara (286 ayet)</strong>, en kısa sure <strong>Kevser (3 ayet)</strong>. Başında besmele olmayan tek sure <strong>Tevbe</strong> suresidir.</p><p><strong>Cüz:</strong> Kur'an'ın her 20 sayfalık bölümüdür (<strong>30 cüz</strong>, toplam ~600 sayfa). Cüz başlarında <em>cüz gülü</em> bulunur.</p>",
+      "activity": {
+        "type": "numeric",
+        "prompt": "Kur'an-ı Kerim'de toplam kaç sure bulunmaktadır?",
+        "answer": 114,
+        "unit": "sure",
+        "explanation": "Kur'an-ı Kerim Fatiha ile başlayıp Nâs ile biten 114 sureden oluşur."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Mukabele, Hafız ve Hatim Kavramları",
+      "bodyHtml": "<p>Kur'an kültürümüzde sıkça duyduğumuz üç güzel kavram:</p><ul><li><strong>Hatim:</strong> Kur'an-ı Kerim'i başından sonuna kadar eksiksiz okuyup bitirmektir.</li><li><strong>Hafız:</strong> Kur'an-ı Kerim'in tamamını ezberleyen kişidir.</li><li><strong>Mukabele:</strong> Özellikle Ramazan ayında bir kişinin Kur'an okuyup diğerlerinin Mushaf'tan takip etmesidir (Cebrail ile Peygamberimizin her Ramazan Kur'an'ı karşılıklı okumasından gelir).</li></ul>",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "Kur'an-ı Kerim'in tamamını ezberleyen kişiye ___ denir.",
+        "wordBank": [
+          "hafız",
+          "hatim",
+          "meal",
+          "cüz"
+        ],
+        "answer": "hafız",
+        "explanation": "Kur'an'ı baştan sona ezberleyen kişiye hafız denir."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Amentü Duası ve Okunuşu",
+      "bodyHtml": "<div class='info-card'><p><strong>Amentü Duası:</strong></p><p><em>\"Âmentü billâhi ve melâiketihî ve kütübihî ve rusülihî velyevmilâhiri ve bilkaderi hayrihî ve şerrihî minallâhi teâlâ velba'sü ba'delmevti hakkun. Eşhedü ellâ ilâhe illallah ve eşhedü enne Muhammeden abdühû ve rasûlüh.\"</em></p></div><p>Amentü, imanın 6 şartını eksiksiz sıralar, ölümden sonra dirilişin gerçek olduğunu vurgular ve kelimeişehadet ile tamamlanır.</p>",
+      "activity": {
+        "type": "tf",
+        "prompt": "Amentü duası hem imanın 6 şartını hem de kelimeişehadeti içinde barındırır.",
+        "answer": true,
+        "explanation": "Doğru! Amentü inanç esaslarımızın özüdür."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Amentü Duasının Anlamı",
+      "bodyHtml": "<p><strong>Anlamı:</strong> \"Ben Allah'a, meleklerine, kitaplarına, peygamberlerine, ahiret gününe, kadere; hayrın ve şerrin Allah'tan olduğuna inandım. Ölümden sonra diriliş gerçektir. Ben Allah'tan başka ilah olmadığına ve Hz. Muhammed'in O'nun kulu ve elçisi olduğuna tanıklık ederim.\"</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Amentü duasında geçen 'velba'sü ba'delmevti hakkun' cümlesinin anlamı nedir?",
+        "options": [
+          "Ölümden sonra diriliş gerçektir.",
+          "Allah'ın meleklerine inandım.",
+          "Kitaplarına inandım.",
+          "Senden başka ilah yoktur."
+        ],
+        "answerIndex": 0,
+        "explanation": "'Velba'sü ba'delmevti hakkun' ölümden sonra yeniden dirilişin gerçek olduğunu ifade eder."
+      }
+    }
+  ]
+}

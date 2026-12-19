@@ -1,0 +1,729 @@
+{
+  "meta": {
+    "id": "G4-ING-U10-PRACTICE",
+    "title": "Unit 10: Food and Drinks — Kapsamlı Alıştırmalar ve Etkinlikler",
+    "subtitle": "10 Kategoride Menü Tasarımı, Bulmaca, Şarkı, Zar Oyunu ve Pekiştirme",
+    "grade": 4,
+    "subject": "İngilizce",
+    "subjectId": "ING",
+    "unit": 10,
+    "lang": "en",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır."
+  },
+  "slides": [
+    {
+      "id": "u10-p-01",
+      "badge": "1 • Görsel Kelime Isınması",
+      "title": "Match Picnic Foods & Drinks!",
+      "funIntro": "🧺 Piknik sepeti açıldı! Yiyecek ve içecekleri Türkçeleriyle eşleştirelim.",
+      "image": "assets/img/g4_ing_u10_cover.webp",
+      "activity": {
+        "type": "matchPairs",
+        "title": "Lezzetleri Eşleştir",
+        "prompt": "Kelimeyi Türkçesiyle eşleştir:",
+        "pairs": [
+          {
+            "id": "p1",
+            "left": "lemonade",
+            "right": "limonata",
+            "tts": "lemonade"
+          },
+          {
+            "id": "p2",
+            "left": "orange juice",
+            "right": "portakal suyu",
+            "tts": "orange juice"
+          },
+          {
+            "id": "p3",
+            "left": "honey",
+            "right": "bal",
+            "tts": "honey"
+          },
+          {
+            "id": "p4",
+            "left": "salad",
+            "right": "salata",
+            "tts": "salad"
+          }
+        ],
+        "hint": "Ses düğmelerine dokunup telaffuzu dinle!",
+        "solutionSteps": "<ul><li><b>lemonade</b> = limonata</li><li><b>orange juice</b> = portakal suyu</li><li><b>honey</b> = bal</li><li><b>salad</b> = salata</li></ul>",
+        "explanation": "Süper! Piknik masası hazır!"
+      }
+    },
+    {
+      "id": "u10-p-02",
+      "badge": "2 • Dinleme Etkinliği (Listen & Choose)",
+      "title": "Breakfast Table Order!",
+      "funIntro": "🎧 Kahvaltı masasında kimin ne istediğini dinle ve bul!",
+      "image": "assets/img/g4_ing_u10_breakfast.webp",
+      "activity": {
+        "type": "listeningMcq",
+        "title": "Dinle ve Seç",
+        "tts": {
+          "text": "I am hungry! I want cheese, olives, and honey for breakfast!",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "prompt": "Konuşan çocuk kahvaltıda hangisini İSTEMEDİ?",
+        "options": [
+          "Fish (Balık)",
+          "Cheese (Peynir)",
+          "Olives (Zeytin)",
+          "Honey (Bal)"
+        ],
+        "answerIndex": 0,
+        "speakOptions": true,
+        "showTranscriptOnSuccess": true,
+        "hint": "Kayıtta balık (fish) geçmiyor!",
+        "solutionSteps": "<ol><li>Peynir, zeytin ve bal istendi; <b>fish</b> istenmedi.</li></ol>",
+        "explanation": "Harika dinleme!"
+      }
+    },
+    {
+      "id": "u10-p-03",
+      "badge": "3 • İkili Diyalog (At the Café)",
+      "title": "Polite Café Offer",
+      "funIntro": "🗣️ Arkadaşına meyve tabağı ikram ediyorsun! Diyalogu doğru tamamla.",
+      "image": "assets/img/g4_ing_u10_cafe_sharing.webp",
+      "activity": {
+        "type": "mcq",
+        "title": "Diyalogu Tamamla",
+        "prompt": "Kaan: ______ some fresh fruit?\nLina: Yes, please! Thank you!",
+        "options": [
+          "Would you like",
+          "What time is",
+          "Where is",
+          "Has she got"
+        ],
+        "answerIndex": 0,
+        "speakOptions": true,
+        "hint": "Kibar ikram kalıbı: <b>Would you like...?</b>",
+        "solutionSteps": "<ol><li><b>Would you like some fresh fruit?</b> = Biraz taze meyve ister misin?</li></ol>",
+        "explanation": "Süper! Çok kibar bir ikram!"
+      }
+    },
+    {
+      "id": "u10-p-04",
+      "badge": "4 • Masa Oyunu (Café Menu Game)",
+      "title": "🎲 Roll the Dice: Café Bill!",
+      "funIntro": "🎲 Zar 6 geldi! Menüden hesabı doğru yap ve şampiyonluk karesine ulaş!",
+      "svgHtml": "<svg viewBox=\"0 0 600 215\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:600px;border-radius:14px;background:#fffbeb;border:2px solid #fbbf24;\">\n  <text x=\"300\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#92400e\">Healthy Kids Café Menu (Sağlıklı Menü)</text>\n  <g font-family=\"sans-serif\" font-size=\"13\">\n    <rect x=\"25\" y=\"45\" width=\"260\" height=\"150\" rx=\"12\" fill=\"#fff\" stroke=\"#f59e0b\" stroke-width=\"2\"/>\n    <text x=\"155\" y=\"70\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#b45309\">🍽️ FOOD (Yiyecekler)</text>\n    <text x=\"45\" y=\"98\" fill=\"#1e293b\">🥣 Soup — 20 TL</text>\n    <text x=\"45\" y=\"122\" fill=\"#1e293b\">🥗 Fresh Salad — 15 TL</text>\n    <text x=\"45\" y=\"146\" fill=\"#1e293b\">🧀 Cheese &amp; Olives — 25 TL</text>\n    <text x=\"45\" y=\"170\" fill=\"#1e293b\">🐟 Grilled Fish — 40 TL</text>\n\n    <rect x=\"315\" y=\"45\" width=\"260\" height=\"150\" rx=\"12\" fill=\"#fff\" stroke=\"#f59e0b\" stroke-width=\"2\"/>\n    <text x=\"445\" y=\"70\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#b45309\">🥤 DRINKS (İçecekler)</text>\n    <text x=\"335\" y=\"98\" fill=\"#1e293b\">💧 Water — 5 TL</text>\n    <text x=\"335\" y=\"122\" fill=\"#1e293b\">🥛 Milk — 10 TL</text>\n    <text x=\"335\" y=\"146\" fill=\"#1e293b\">🍊 Orange Juice — 15 TL</text>\n    <text x=\"335\" y=\"170\" fill=\"#1e293b\">🍋 Lemonade — 12 TL</text>\n  </g>\n</svg>",
+      "activity": {
+        "type": "numeric",
+        "title": "Menü Hesabı",
+        "prompt": "Menüye göre 1 Fresh Salad (15 TL) + 1 Orange Juice (15 TL) toplam kaç TL eder?",
+        "answer": 30,
+        "tolerance": 0,
+        "hint": "15 + 15 = ?",
+        "solutionSteps": "<ol><li>15 + 15 = <b>30</b> TL!</li></ol>",
+        "explanation": "🎉 Zarı kazandın! 30 TL!"
+      }
+    },
+    {
+      "id": "u10-p-05",
+      "badge": "5 • Bulmaca (Food Crossword)",
+      "title": "🧩 Complete the Food Puzzle!",
+      "funIntro": "🧩 Yiyecek bulmacamızda 5 harfli çok sevilen bir kahvaltılık eksik! Bul bakalım!",
+      "tableHtml": "<table class='jjj-table' style='text-align:center;font-weight:bold;'><tbody><tr><td>1→</td><td>W</td><td>A</td><td>T</td><td>E</td><td>R</td></tr><tr><td>2→</td><td style='background:#fef08a;'>?</td><td style='background:#fef08a;'>?</td><td style='background:#fef08a;'>?</td><td style='background:#fef08a;'>?</td><td style='background:#fef08a;'>?</td></tr></tbody></table>",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Bulmacayı Tamamla",
+        "prompt": "2→ İpucu (5 harf): 'Arıların yaptığı altın renkli tatlı kahvaltılık (bal)' → ___",
+        "wordBank": [
+          "honey",
+          "salad",
+          "bread",
+          "water"
+        ],
+        "answer": "honey",
+        "tts": {
+          "text": "honey",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "Bal = <b>H-O-N-E-Y</b> (5 harf).",
+        "solutionSteps": "<ol><li><b>HONEY</b> = bal (5 harf).</li></ol>",
+        "explanation": "🧩 Bulmaca çözüldü! <b>H-O-N-E-Y</b>!"
+      }
+    },
+    {
+      "id": "u10-p-06",
+      "badge": "6 • Sanat ve El İşi (Craft Time)",
+      "title": "🍽️ Make a Healthy Café Menu!",
+      "funIntro": "✂️ Kendi sağlıklı kafe menümüzü tasarlıyoruz! Adımları sıraya diz.",
+      "svgHtml": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:600px;border-radius:14px;background:#fef2f2;border:2px solid #fca5a5;\">\n  <text x=\"300\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#991b1b\">Make a Healthy Café Menu!</text>\n  <g font-family=\"sans-serif\" text-anchor=\"middle\" font-size=\"12\" fill=\"#7f1d1d\">\n    <rect x=\"25\" y=\"50\" width=\"120\" height=\"100\" rx=\"12\" fill=\"#fff\" stroke=\"#ef4444\" stroke-width=\"2\"/>\n    <text x=\"85\" y=\"82\" font-size=\"24\">📄</text><text x=\"85\" y=\"112\" font-weight=\"bold\">Step 1</text><text x=\"85\" y=\"132\">Fold a paper</text>\n    <text x=\"163\" y=\"104\" font-size=\"20\" fill=\"#ef4444\">➔</text>\n    <rect x=\"180\" y=\"50\" width=\"120\" height=\"100\" rx=\"12\" fill=\"#fff\" stroke=\"#ef4444\" stroke-width=\"2\"/>\n    <text x=\"240\" y=\"82\" font-size=\"24\">🥗</text><text x=\"240\" y=\"112\" font-weight=\"bold\">Step 2</text><text x=\"240\" y=\"132\">Draw foods</text>\n    <text x=\"318\" y=\"104\" font-size=\"20\" fill=\"#ef4444\">➔</text>\n    <rect x=\"335\" y=\"50\" width=\"120\" height=\"100\" rx=\"12\" fill=\"#fff\" stroke=\"#ef4444\" stroke-width=\"2\"/>\n    <text x=\"395\" y=\"82\" font-size=\"24\">🥤</text><text x=\"395\" y=\"112\" font-weight=\"bold\">Step 3</text><text x=\"395\" y=\"132\">Add drinks</text>\n    <text x=\"473\" y=\"104\" font-size=\"20\" fill=\"#ef4444\">➔</text>\n    <rect x=\"490\" y=\"50\" width=\"90\" height=\"100\" rx=\"12\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <text x=\"535\" y=\"82\" font-size=\"24\">🍽️</text><text x=\"535\" y=\"112\" font-weight=\"bold\">Step 4</text><text x=\"535\" y=\"132\">Order &amp; play!</text>\n  </g>\n</svg>",
+      "activity": {
+        "type": "wordOrder",
+        "title": "Menü Adımlarını Sırala",
+        "prompt": "Kafe menüsü yapım adımlarını doğru sıraya diz:",
+        "words": [
+          "Fold a paper",
+          "Draw foods",
+          "Add drinks",
+          "Order and play"
+        ],
+        "hint": "Yukarıdaki şemada Step 1 → Step 4 sırasına bak!",
+        "solutionSteps": "<ol><li><b>Fold a paper</b></li><li><b>Draw foods</b></li><li><b>Add drinks</b></li><li><b>Order and play</b></li></ol>",
+        "explanation": "🍽️ Harika bir menü tasarladın!",
+        "answer": "Fold a paper Draw foods Add drinks Order and play"
+      }
+    },
+    {
+      "id": "u10-p-07",
+      "badge": "7 • Şarkı ve Ritim (Song Time)",
+      "title": "🎵 Chant: Yummy Healthy Table!",
+      "funIntro": "🎶 Sağlıklı beslenme şarkımızı dinle ve boşluğu tamamla!",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Şarkıyı Tamamla",
+        "prompt": "🎵 Hungry? Have some soup and bread! / Thirsty? Drink cold water instead! / Would you like some milk and ___? / Healthy food is sweet and nice!",
+        "wordBank": [
+          "cheese",
+          "gloves",
+          "pilot",
+          "north"
+        ],
+        "answer": "cheese",
+        "tts": {
+          "text": "Hungry? Have some soup and bread! Thirsty? Drink cold water instead! Would you like some milk and cheese? Healthy food is sweet and nice!",
+          "lang": "en-US",
+          "label": "Şarkıyı Dinle"
+        },
+        "hint": "Süt ile birlikte kahvaltıda yediğimiz peynir: <b>cheese</b>!",
+        "solutionSteps": "<ol><li><b>milk and cheese</b> (süt ve peynir) sağlıklı ikilidir.</li></ol>",
+        "explanation": "🎶 Harika söyledin! <b>milk and cheese!</b>"
+      }
+    },
+    {
+      "id": "u10-p-08",
+      "badge": "8 • Pekiştirme Testi (Practice Time)",
+      "title": "Find the WRONG Response!",
+      "funIntro": "🕵️ 'I am very thirsty!' diyen arkadaşına hangisini söylemek YANLIŞ olur?",
+      "activity": {
+        "type": "mcq",
+        "title": "Yanlış Tepkiyi Bul",
+        "prompt": "A: I am very thirsty!\nAşağıdaki cevaplardan hangisi YANLIŞTIR?",
+        "options": [
+          "Would you like some dry bread?",
+          "Would you like some water?",
+          "What about some lemonade?",
+          "Do you want some orange juice?"
+        ],
+        "answerIndex": 0,
+        "speakOptions": true,
+        "hint": "Susayan birine kuru ekmek değil, içecek ikram edilir!",
+        "solutionSteps": "<ol><li><b>water, lemonade, orange juice</b> içecektir; <b>dry bread</b> susuzluğu gidermez.</li></ol>",
+        "explanation": "🕵️ Süper yakaladın!"
+      }
+    },
+    {
+      "id": "u10-p-09",
+      "badge": "8 • Pekiştirme Testi (Doğru / Yanlış)",
+      "title": "Politeness Check!",
+      "funIntro": "🌟 Kibar reddetme kalıbını kontrol edelim!",
+      "activity": {
+        "type": "tf",
+        "title": "Doğru mu, Yanlış mı?",
+        "prompt": "'No, thanks. Maybe later.' is a polite way to refuse food.",
+        "answer": true,
+        "hint": "<b>No, thanks</b> = Hayır, teşekkürler.",
+        "solutionSteps": "<ol><li>Kibarca reddetmek için <b>No, thanks. Maybe later.</b> kullanılır → Doğru!</li></ol>",
+        "explanation": "Doğru! Çok kibar bir ifade!"
+      }
+    },
+    {
+      "id": "u10-p-10",
+      "badge": "9 • Performans Görevi ve Öz Değerlendirme",
+      "title": "⭐ My Healthy Plate & Final Self-Check",
+      "funIntro": "🥗 Kendi sağlıklı kahvaltı tabağını çiz ve 4. sınıf İngilizce yolculuğunu 5 yıldızla taçlandır!",
+      "bodyHtml": "<p><strong>Mikro Görev:</strong> Defterine kendi sağlıklı menünü çiz (3 yiyecek + 2 içecek) ve yanlarına İngilizcelerini yaz.</p><p><strong>Öz Değerlendirme:</strong> Bu ünitenin sonunda açlık/susuzluk bildirebiliyor, yiyecek/içecekleri söyleyebiliyor ve kibarca ikramda bulunabiliyorum!</p>",
+      "activity": {
+        "type": "mcq",
+        "title": "Final Öz Değerlendirme",
+        "prompt": "Unit 10 kazanımlarında kendine kaç yıldız veriyorsun?",
+        "options": [
+          "⭐⭐⭐⭐⭐ (5/5) 4. Sınıf İngilizce şampiyonuyum!",
+          "⭐⭐⭐⭐ (4/5) Çoğunu çok iyi öğrendim!",
+          "⭐⭐⭐ (3/5) İkram kalıplarını biraz tekrar edeceğim.",
+          "⭐⭐ (2/5) Dersi bir kez daha gözden geçireceğim."
+        ],
+        "answerIndex": 0,
+        "hint": "Kendinle gurur duy!",
+        "solutionSteps": "<p>Son Flashcard slaytıyla tüm 10. üniteyi pekiştirip final sınavına geçebilirsin!</p>",
+        "explanation": "🌟 Harika! 10 ünitenin tamamında muhteşem bir yol katettin!"
+      }
+    },
+    {
+      "id": "u10-p-11",
+      "badge": "10 • Kelime Kartları (Flashcards)",
+      "title": "🔊 Final Flashcard Review",
+      "funIntro": "🃏 Final sınavı öncesi altın yiyecek ve ikram kalıplarını sesli kartlarla eşleştir!",
+      "activity": {
+        "type": "matchPairs",
+        "title": "Altın Kalıpları Eşleştir",
+        "prompt": "Kalıpları dinle ve Türkçeleriyle eşleştir:",
+        "pairs": [
+          {
+            "id": "f1",
+            "left": "I am hungry!",
+            "right": "Karnım aç!",
+            "tts": "I am hungry!"
+          },
+          {
+            "id": "f2",
+            "left": "I am thirsty!",
+            "right": "Susadım!",
+            "tts": "I am thirsty!"
+          },
+          {
+            "id": "f3",
+            "left": "Would you like some tea?",
+            "right": "Biraz çay ister misin?",
+            "tts": "Would you like some tea?"
+          },
+          {
+            "id": "f4",
+            "left": "Enjoy your meal!",
+            "right": "Afiyet olsun!",
+            "tts": "Enjoy your meal!"
+          }
+        ],
+        "hint": "Sesleri dinleyip yüksek sesle tekrar et!",
+        "solutionSteps": "<p>Tüm yiyecek, içecek ve kibar ikram kalıpları pekiştirildi!</p>",
+        "explanation": "🏆 Unit 10 alıştırmaları tamamlandı! Şimdi 100 puanlık final sınavına hazırsın!"
+      }
+    },
+    {
+      "id": "u10-p-ex01",
+      "badge": "Ek Alıştırma • Kibar İkram",
+      "title": "Would You Like Some...?",
+      "funIntro": "☕ Misafirine kibarca çay veya meyve suyu ikram et!",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Boşluğu Doldur",
+        "prompt": "___ you like some orange juice? — Yes, please!",
+        "wordBank": [
+          "Would",
+          "Are",
+          "Is",
+          "Has"
+        ],
+        "answer": "Would",
+        "tts": {
+          "text": "Would you like some orange juice? Yes, please!",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "Kibar ikram kalıbı: 'Would you like...?'",
+        "solutionSteps": "<ol><li><b>Would you like ...?</b> = İster misin?</li></ol>",
+        "explanation": "Doğru! <b>Would</b>."
+      }
+    },
+    {
+      "id": "u10-p-ex02",
+      "badge": "Ek Alıştırma • Açlık ve Susuzluk",
+      "title": "I'm Thirsty!",
+      "funIntro": "🥤 Çok susadın! Ne istersin?",
+      "activity": {
+        "type": "mcq",
+        "title": "Doğru İstek",
+        "prompt": "I am very thirsty. Can I have some ___, please?",
+        "options": [
+          "water",
+          "cheese",
+          "bread",
+          "olives"
+        ],
+        "answerIndex": 0,
+        "tts": {
+          "text": "I am very thirsty. Can I have some water, please?",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "thirsty = susamış → water = su.",
+        "solutionSteps": "<ol><li>Susamış biri <b>water</b> ister.</li></ol>",
+        "explanation": "Harika! <b>water</b>."
+      }
+    },
+    {
+      "id": "u10-p-ex03",
+      "badge": "Ek Alıştırma • Eşleştirme",
+      "title": "Breakfast Foods Match",
+      "funIntro": "🍳 Kahvaltı yiyeceklerini Türkçeleriyle eşleştir!",
+      "activity": {
+        "type": "matchPairs",
+        "title": "Kahvaltı Eşleştir",
+        "prompt": "Yiyecekleri anlamlarıyla eşleştir:",
+        "pairs": [
+          {
+            "id": "m1",
+            "left": "cheese",
+            "right": "peynir",
+            "tts": "cheese"
+          },
+          {
+            "id": "m2",
+            "left": "olives",
+            "right": "zeytin",
+            "tts": "olives"
+          },
+          {
+            "id": "m3",
+            "left": "butter",
+            "right": "tereyağı",
+            "tts": "butter"
+          },
+          {
+            "id": "m4",
+            "left": "honey",
+            "right": "bal",
+            "tts": "honey"
+          }
+        ],
+        "hint": "Her kelimeyi sesli dinleyebilirsin.",
+        "solutionSteps": "<ul><li>cheese = peynir</li><li>olives = zeytin</li><li>butter = tereyağı</li><li>honey = bal</li></ul>",
+        "explanation": "Süper!"
+      }
+    },
+    {
+      "id": "u10-p-ex04",
+      "badge": "Ek Alıştırma • Kibar Reddetme",
+      "title": "No, Thanks!",
+      "funIntro": "🍽️ Karnın tok! İkramı kibarca nasıl reddedersin?",
+      "activity": {
+        "type": "mcq",
+        "title": "Kibar Red",
+        "prompt": "A: Would you like a sandwich? / B: ___. I am full.",
+        "options": [
+          "No, thanks",
+          "Yes, please",
+          "Here you are",
+          "I am hungry"
+        ],
+        "answerIndex": 0,
+        "tts": {
+          "text": "Would you like a sandwich? No, thanks. I am full.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "full = tok → No, thanks.",
+        "solutionSteps": "<ol><li><b>No, thanks.</b> = Hayır, teşekkürler.</li></ol>",
+        "explanation": "Doğru!"
+      }
+    },
+    {
+      "id": "u10-p-ex05",
+      "badge": "Ek Alıştırma • Boşluk Doldurma",
+      "title": "Want Some Soup?",
+      "funIntro": "🍲 Sıcak çorba ister misin?",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Soruyu Tamamla",
+        "prompt": "___ you want some hot soup?",
+        "wordBank": [
+          "Do",
+          "Are",
+          "Is",
+          "May"
+        ],
+        "answer": "Do",
+        "tts": {
+          "text": "Do you want some hot soup?",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "'Do you want...?' = İster misin?",
+        "solutionSteps": "<ol><li><b>Do you want ...?</b></li></ol>",
+        "explanation": "Harika! <b>Do</b>."
+      }
+    },
+    {
+      "id": "u10-p-ex06",
+      "badge": "Ek Alıştırma • Sınıflandırma",
+      "title": "Food vs. Drinks",
+      "funIntro": "🥗 Yiyecekleri ve içecekleri doğru masaya yerleştir!",
+      "activity": {
+        "type": "sortBuckets",
+        "title": "Sınıflandır",
+        "prompt": "Kelimeleri Food (Yiyecek) ve Drinks (İçecek) olarak ayır:",
+        "buckets": [
+          {
+            "id": "fd",
+            "label": "Food (Yiyecek)"
+          },
+          {
+            "id": "dr",
+            "label": "Drinks (İçecek)"
+          }
+        ],
+        "items": [
+          {
+            "id": "s1",
+            "label": "pasta",
+            "bucketId": "fd",
+            "bucket": "fd"
+          },
+          {
+            "id": "s2",
+            "label": "lemonade",
+            "bucketId": "dr",
+            "bucket": "dr"
+          },
+          {
+            "id": "s3",
+            "label": "salad",
+            "bucketId": "fd",
+            "bucket": "fd"
+          },
+          {
+            "id": "s4",
+            "label": "milk",
+            "bucketId": "dr",
+            "bucket": "dr"
+          }
+        ],
+        "hint": "Makarna ve salata yenir; limonata ve süt içilir.",
+        "solutionSteps": "<ol><li>Food: pasta, salad</li><li>Drinks: lemonade, milk</li></ol>",
+        "explanation": "Mükemmel!"
+      }
+    },
+    {
+      "id": "u10-p-ex07",
+      "badge": "Ek Alıştırma • Açım!",
+      "title": "I'm Hungry!",
+      "funIntro": "🥪 Karnın çok aç! Ne dersin?",
+      "activity": {
+        "type": "mcq",
+        "title": "Doğru İfade",
+        "prompt": "You didn't eat lunch and you want a sandwich. What do you say?",
+        "options": [
+          "I am hungry.",
+          "I am full.",
+          "I am cold.",
+          "It is sunny."
+        ],
+        "answerIndex": 0,
+        "tts": {
+          "text": "I am hungry.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "hungry = aç.",
+        "solutionSteps": "<ol><li><b>I am hungry.</b> = Açım.</li></ol>",
+        "explanation": "Doğru!"
+      }
+    },
+    {
+      "id": "u10-p-ex08",
+      "badge": "Ek Alıştırma • Eşleştirme",
+      "title": "Drinks & Snacks Match",
+      "funIntro": "🧁 İçecek ve atıştırmalıkları eşleştir!",
+      "activity": {
+        "type": "matchPairs",
+        "title": "Yiyecek–İçecek",
+        "prompt": "İngilizce kelimeleri Türkçeleriyle eşleştir:",
+        "pairs": [
+          {
+            "id": "m1",
+            "left": "tea",
+            "right": "çay",
+            "tts": "tea"
+          },
+          {
+            "id": "m2",
+            "left": "cupcake",
+            "right": "kapkek",
+            "tts": "cupcake"
+          },
+          {
+            "id": "m3",
+            "left": "fish and chips",
+            "right": "balık ve patates",
+            "tts": "fish and chips"
+          },
+          {
+            "id": "m4",
+            "left": "marmalade",
+            "right": "marmelat",
+            "tts": "marmalade"
+          }
+        ],
+        "hint": "Her kelimeyi sesli dinle.",
+        "solutionSteps": "<ul><li>tea = çay</li><li>cupcake = kapkek</li><li>fish and chips = balık ve patates</li><li>marmalade = marmelat</li></ul>",
+        "explanation": "Harika!"
+      }
+    },
+    {
+      "id": "u10-p-ex09",
+      "badge": "Ek Alıştırma • Doğru / Yanlış",
+      "title": "Polite Offer Check",
+      "funIntro": "✅ 'Maybe later' ne demektir?",
+      "activity": {
+        "type": "tf",
+        "title": "Anlam Kontrolü",
+        "prompt": "'Not now, maybe later' means 'Şimdi değil, belki daha sonra.'",
+        "answer": true,
+        "tts": {
+          "text": "Not now, maybe later.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "maybe later = belki daha sonra.",
+        "solutionSteps": "<ol><li>Doğru!</li></ol>",
+        "explanation": "Evet!"
+      }
+    },
+    {
+      "id": "u10-p-ex10",
+      "badge": "Ek Alıştırma • Okuma",
+      "title": "At the Cafe",
+      "funIntro": "📖 Kafedeki kısa diyaloğu oku!",
+      "activity": {
+        "type": "mcq",
+        "title": "Okuma Sorusu",
+        "prompt": "Waiter: What about some lemonade? / Ece: No, thanks. Can I have some milk, please? What does Ece want?",
+        "options": [
+          "Lemonade",
+          "Milk",
+          "Tea",
+          "Coffee"
+        ],
+        "answerIndex": 1,
+        "tts": {
+          "text": "No, thanks. Can I have some milk, please?",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "Ece limonata istemiyor, süt istiyor.",
+        "solutionSteps": "<ol><li>Ece <b>milk</b> (süt) istiyor.</li></ol>",
+        "explanation": "Süper!"
+      }
+    },
+    {
+      "id": "u10-p-ex11",
+      "badge": "Ek Alıştırma • Boşluk Doldurma",
+      "title": "How About...?",
+      "funIntro": "🍎 Öneri yaparken 'How about...?' veya 'What about...?' kullanırız!",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Öneri Kalıbı",
+        "prompt": "___ about some fresh fruit?",
+        "wordBank": [
+          "What",
+          "Where",
+          "Who",
+          "When"
+        ],
+        "answer": "What",
+        "tts": {
+          "text": "What about some fresh fruit?",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "'Peki ya biraz taze meyve?' = What about some fresh fruit?",
+        "solutionSteps": "<ol><li><b>What about ...?</b></li></ol>",
+        "explanation": "Doğru! <b>What</b>."
+      }
+    },
+    {
+      "id": "u10-p-ex12",
+      "badge": "Ek Alıştırma • İstek Kalıbı",
+      "title": "Can I Have...?",
+      "funIntro": "🍞 Kibarca biraz ekmek iste!",
+      "activity": {
+        "type": "mcq",
+        "title": "Kibar İstek",
+        "prompt": "Which sentence is a polite request for bread?",
+        "options": [
+          "Can I have some bread, please?",
+          "Give bread now!",
+          "I am bread.",
+          "Bread is under."
+        ],
+        "answerIndex": 0,
+        "tts": {
+          "text": "Can I have some bread, please?",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "Can I have some ..., please? en kibar kalıptır.",
+        "solutionSteps": "<ol><li><b>Can I have some bread, please?</b></li></ol>",
+        "explanation": "Harika!"
+      }
+    },
+    {
+      "id": "u10-p-ex13",
+      "badge": "Ek Alıştırma • Doğru / Yanlış",
+      "title": "Hungry vs. Thirsty",
+      "funIntro": "💧 İki kelimeyi karıştırma!",
+      "activity": {
+        "type": "tf",
+        "title": "Anlam Kontrolü",
+        "prompt": "'Thirsty' means you want to eat food.",
+        "answer": false,
+        "tts": {
+          "text": "Thirsty means you want to drink water.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "thirsty = susamış (içmek ister), hungry = aç (yemek ister).",
+        "solutionSteps": "<ol><li>Yanlış! Susamış olmak demektir.</li></ol>",
+        "explanation": "Harika tespit!"
+      }
+    },
+    {
+      "id": "u10-p-ex14",
+      "badge": "Ek Alıştırma • Boşluk Doldurma",
+      "title": "Yummy!",
+      "funIntro": "😋 Çok lezzetli bir pasta yediğinde ne dersin?",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Ünlem Seç",
+        "prompt": "This cupcake is ___! I love it.",
+        "wordBank": [
+          "yummy",
+          "thirsty",
+          "rainy",
+          "bald"
+        ],
+        "answer": "yummy",
+        "tts": {
+          "text": "This cupcake is yummy!",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "yummy = çok lezzetli / nefis.",
+        "solutionSteps": "<ol><li><b>yummy</b> = nefis.</li></ol>",
+        "explanation": "Doğru! <b>yummy</b>."
+      }
+    },
+    {
+      "id": "u10-p-ex15",
+      "badge": "Ek Alıştırma • Farklı Olanı Bul",
+      "title": "Odd One Out",
+      "funIntro": "🕵️ Üçü içecek, biri yiyecek!",
+      "activity": {
+        "type": "mcq",
+        "title": "Farklı Olanı Bul",
+        "prompt": "Which one is NOT a drink?",
+        "options": [
+          "milk",
+          "water",
+          "orange juice",
+          "sandwich"
+        ],
+        "answerIndex": 3,
+        "tts": {
+          "text": "milk, water, orange juice, sandwich.",
+          "lang": "en-US",
+          "label": "Dinle"
+        },
+        "hint": "sandwich (sandviç) bir yiyecektir.",
+        "solutionSteps": "<ol><li><b>sandwich</b> içecek değildir.</li></ol>",
+        "explanation": "Doğru! <b>sandwich</b>."
+      }
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Arapça",
+    "subjectId": "ARP",
+    "unit": 3,
+    "lang": "ar",
+    "coverImage": "assets/img/g4_arp_u3_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-ARP-U3-QUIZ",
+    "title": "3. Ünite: الهِواياتُ (Hobiler) — Değerlendirme Sınavı",
+    "subtitle": "Harfler: د، ذ، ر، ز • Hobiler Sözlüğü • ما هِوايَتُكَ؟ • أُحِبُّ / لا أُحِبُّ",
+    "maxAttempts": 4
+  },
+  "sections": [
+    {
+      "title": "Bölüm 1: Harfler (د، ذ، ر، ز) ve Harekeler",
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "points": 7,
+          "svgHtml": "<svg viewBox=\"0 0 640 232\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:12px;background:#f0f9ff;\">\n  <text x=\"320\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#0369a1\">حُروفُ الوَحْدَةِ الثّالِثَة — 3. Ünite Harfleri (د، ذ، ر، ز — Sonrasına Birleşmez)</text>\n  <g font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#fff\">\n    <rect x=\"20\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#0284c7\"/><text x=\"75\" y=\"54\">آخر الكلمة (Sonda)</text>\n    <rect x=\"140\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#0d9488\"/><text x=\"195\" y=\"54\">وسط الكلمة (Ortada)</text>\n    <rect x=\"260\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#2563eb\"/><text x=\"315\" y=\"54\">أول الكلمة (Başta)</text>\n    <rect x=\"380\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#7c3aed\"/><text x=\"435\" y=\"54\">منفصل (Tek)</text>\n    <rect x=\"500\" y=\"36\" width=\"120\" height=\"28\" rx=\"6\" fill=\"#0f172a\"/><text x=\"560\" y=\"54\">اسم الحرف</text>\n  </g>\n  <rect x=\"20\" y=\"70\" width=\"600\" height=\"34\" rx=\"6\" fill=\"#ffffff\" stroke=\"#bae6fd\"/>\n  <g font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">\n    <text x=\"75\" y=\"93\">ـد</text>\n    <text x=\"195\" y=\"93\">ـد</text>\n    <text x=\"315\" y=\"93\">د</text>\n    <text x=\"435\" y=\"93\">د</text>\n    <text x=\"560\" y=\"92\" font-size=\"14\" fill=\"#0369a1\">دال (Dal)</text>\n  </g>\n  <rect x=\"20\" y=\"110\" width=\"600\" height=\"34\" rx=\"6\" fill=\"#e0f2fe\" stroke=\"#bae6fd\"/>\n  <g font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">\n    <text x=\"75\" y=\"133\">ـذ</text>\n    <text x=\"195\" y=\"133\">ـذ</text>\n    <text x=\"315\" y=\"133\">ذ</text>\n    <text x=\"435\" y=\"133\">ذ</text>\n    <text x=\"560\" y=\"132\" font-size=\"14\" fill=\"#0369a1\">ذال (Zel)</text>\n  </g>\n  <rect x=\"20\" y=\"150\" width=\"600\" height=\"34\" rx=\"6\" fill=\"#ffffff\" stroke=\"#bae6fd\"/>\n  <g font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">\n    <text x=\"75\" y=\"173\">ـر</text>\n    <text x=\"195\" y=\"173\">ـر</text>\n    <text x=\"315\" y=\"173\">ر</text>\n    <text x=\"435\" y=\"173\">ر</text>\n    <text x=\"560\" y=\"172\" font-size=\"14\" fill=\"#0369a1\">راء (Ra)</text>\n  </g>\n  <rect x=\"20\" y=\"190\" width=\"600\" height=\"34\" rx=\"6\" fill=\"#e0f2fe\" stroke=\"#bae6fd\"/>\n  <g font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">\n    <text x=\"75\" y=\"213\">ـز</text>\n    <text x=\"195\" y=\"213\">ـز</text>\n    <text x=\"315\" y=\"213\">ز</text>\n    <text x=\"435\" y=\"213\">ز</text>\n    <text x=\"560\" y=\"212\" font-size=\"14\" fill=\"#0369a1\">زاي (Ze)</text>\n  </g>\n</svg>",
+          "prompt": "Aşağıdaki harflerden hangisi kendisinden sonraki harfe birleşir?",
+          "options": [
+            "Hiçbiri (د، ذ، ر، ز birleşmez)",
+            "د",
+            "ر",
+            "ز"
+          ],
+          "answerIndex": 0,
+          "explanation": "د، ذ، ر، ز harflerinin hiçbiri solundaki harfe birleşmez."
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "'زَرافَة' (zürafa) kelimesi hangi harfle başlar?",
+          "options": [
+            "ذ (Zel)",
+            "ز (Ze)",
+            "د (Dal)",
+            "ر (Ra)"
+          ],
+          "answerIndex": 1,
+          "explanation": "زَرافَة noktalı Ze (ز) ile başlar."
+        },
+        {
+          "id": "q3",
+          "type": "tf",
+          "points": 7,
+          "prompt": "ذ (Zel) harfinin üstünde tek nokta vardır.",
+          "answer": true,
+          "explanation": "Doğru! د noktasız, ذ üstte 1 noktalıdır."
+        },
+        {
+          "id": "q4",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "'ديك' (horoz) kelimesindeki د harfinin harekesi nedir?",
+          "options": [
+            "Damme (دُ)",
+            "Hareketsiz",
+            "Kesra (دِ)",
+            "Fetha (دَ)"
+          ],
+          "answerIndex": 2,
+          "explanation": "دِيك kelimesi kesralı Dal ile okunur."
+        },
+        {
+          "id": "q5",
+          "type": "fillBlank",
+          "points": 7,
+          "prompt": "'___هَب' (altın) kelimesinin başındaki eksik harfi seçip tamamla:",
+          "wordBank": [
+            "ذَ",
+            "دَ",
+            "رَ",
+            "زَ"
+          ],
+          "answer": "ذَ",
+          "explanation": "ذَهَب kelimesi fethalı Zel ile yazılır."
+        },
+        {
+          "id": "q6",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "'مَدْرَسَة' kelimesinde bu üniteden hangi iki harf bulunur?",
+          "options": [
+            "ذ ve ر",
+            "ذ ve ز",
+            "ز ve د",
+            "د ve ر"
+          ],
+          "answerIndex": 3,
+          "explanation": "مَدْرَسَة kelimesinde د ve ر harfleri vardır."
+        },
+        {
+          "id": "q7",
+          "type": "mcq",
+          "points": 8,
+          "prompt": "'رِسالَة' (mektup) kelimesinin ilk harfi ve harekesi hangisidir?",
+          "options": [
+            "رِ",
+            "رَ",
+            "رُ",
+            "زِ"
+          ],
+          "answerIndex": 0,
+          "explanation": "رِسالَة kesralı Ra (رِ) ile başlar."
+        }
+      ]
+    },
+    {
+      "title": "Bölüm 2: Hobiler ve Tercih Cümleleri",
+      "questions": [
+        {
+          "id": "q8",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "'السِّباحَة' kelimesinin Türkçe karşılığı nedir?",
+          "options": [
+            "Kitap okuma",
+            "Yüzme",
+            "Satranç",
+            "Resim"
+          ],
+          "answerIndex": 1,
+          "explanation": "السِّباحَة = yüzme."
+        },
+        {
+          "id": "q9",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "'ما هِوايَتُكَ؟' sorusuna en uygun cevap hangisidir?",
+          "options": [
+            "في أَمانِ الله.",
+            "أَنا مِنْ أَنْقَرَة.",
+            "هِوايَتي الشَّطْرَنْج.",
+            "صَباحُ النُّور."
+          ],
+          "answerIndex": 2,
+          "explanation": "Hobin nedir sorusuna 'هِوايَتي ...' diye cevap verilir."
+        },
+        {
+          "id": "q10",
+          "type": "tf",
+          "points": 7,
+          "prompt": "'أَنا أُحِبُّ قِراءَةَ الكُتُب' cümlesi 'Kitap okumayı seviyorum' demektir.",
+          "answer": true,
+          "explanation": "Doğru! أُحِبُّ = seviyorum, قِراءَةُ الكُتُب = kitap okuma."
+        },
+        {
+          "id": "q11",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "'Müzik dinleme' ifadesinin Arapçası hangisidir?",
+          "options": [
+            "رُكوبُ الدَّرّاجَة",
+            "تَرْبِيَةُ الحَيَوانات",
+            "مُشاهَدَةُ التِّلْفاز",
+            "اِسْتِماعٌ إِلى الموسيقى"
+          ],
+          "answerIndex": 3,
+          "explanation": "اِسْتِماعٌ إِلى الموسيقى = müzik dinleme."
+        },
+        {
+          "id": "q12",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "'أَنا لا أُحِبُّ الرَّسْم' cümlesinin anlamı nedir?",
+          "options": [
+            "Ben resmi sevmiyorum.",
+            "Ben resmi seviyorum.",
+            "Benim hobim resim.",
+            "Bu bir resim."
+          ],
+          "answerIndex": 0,
+          "explanation": "لا أُحِبُّ olumsuz 'sevmiyorum' anlamı verir."
+        },
+        {
+          "id": "q13",
+          "type": "tf",
+          "points": 7,
+          "prompt": "'أُحِبُّ الرِّياضَة' cümlesi 'Sporu seviyorum' anlamına gelir.",
+          "answer": true,
+          "explanation": "Doğru! الرِّياضَة = spor."
+        },
+        {
+          "id": "q14",
+          "type": "mcq",
+          "points": 8,
+          "prompt": "'تَرْبِيَةُ الحَيَوانات' hobisi hangi etkinlikle ilgilidir?",
+          "options": [
+            "Bisiklete binmek",
+            "Evcil hayvan beslemek ve bakımını yapmak",
+            "Yüzmek",
+            "Televizyon izlemek"
+          ],
+          "answerIndex": 1,
+          "explanation": "الحَيَوانات = hayvanlar; hayvan besleme hobisidir."
+        }
+      ]
+    }
+  ]
+}

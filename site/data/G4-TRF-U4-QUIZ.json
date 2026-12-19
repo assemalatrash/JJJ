@@ -1,0 +1,207 @@
+{
+  "meta": {
+    "grade": 4,
+    "subject": "Trafik Güvenliği",
+    "subjectId": "TRF",
+    "unit": 4,
+    "lang": "tr",
+    "coverImage": "assets/img/g4_trf_u4_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-TRF-U4-QUIZ",
+    "title": "4. Ünite: Trafikte İlk Yardım ve Acil Durumlar — Değerlendirme Sınavı",
+    "subtitle": "İlk Yardım Malzemeleri • 112 Acil Çağrı Merkezi • Doğru Müdahale • Hafif Yaralanmalar ve Tıkanmalar",
+    "maxAttempts": 4
+  },
+  "sections": [
+    {
+      "title": "Bölüm 1: İlk Yardım Malzemeleri ve 112 Acil Çağrı Merkezi",
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "points": 7,
+          "svgHtml": "<svg viewBox=\"0 0 680 285\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:680px;height:auto;border-radius:14px;background:#fef2f2;\">\n  <rect x=\"0\" y=\"0\" width=\"680\" height=\"285\" rx=\"14\" fill=\"#fef2f2\"/>\n  <text x=\"340\" y=\"32\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"18\" font-weight=\"800\" fill=\"#991b1b\">Motorlu Taşıtlarda Bulunması Zorunlu İlk Yardım Malzemeleri</text>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"12\">\n    <rect x=\"24\" y=\"48\" width=\"306\" height=\"216\" rx=\"12\" fill=\"#ffffff\" stroke=\"#ef4444\" stroke-width=\"2\"/>\n    <text x=\"42\" y=\"74\" font-weight=\"700\" fill=\"#1e293b\">1. Büyük Sargı Bezi (2 adet)</text>\n    <text x=\"42\" y=\"100\" font-weight=\"700\" fill=\"#1e293b\">2. Hidrofil Gaz Steril / Gazlı Bez (1 kutu)</text>\n    <text x=\"42\" y=\"126\" font-weight=\"700\" fill=\"#1e293b\">3. Üçgen Sargı Bezi (3 adet)</text>\n    <text x=\"42\" y=\"152\" font-weight=\"700\" fill=\"#1e293b\">4. Antiseptik Solüsyon (1 adet)</text>\n    <text x=\"42\" y=\"178\" font-weight=\"700\" fill=\"#1e293b\">5. Flaster / Plaster (1 adet)</text>\n    <text x=\"42\" y=\"204\" font-weight=\"700\" fill=\"#1e293b\">6. Çengelli İğne (10 adet)</text>\n    <text x=\"42\" y=\"230\" font-weight=\"700\" fill=\"#1e293b\">7. Paslanmaz Küçük Makas (1 adet)</text>\n\n    <rect x=\"350\" y=\"48\" width=\"306\" height=\"216\" rx=\"12\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <text x=\"368\" y=\"74\" font-weight=\"700\" fill=\"#1e293b\">8. Esmark Bandajı (1 adet — 20 dk gevşet)</text>\n    <text x=\"368\" y=\"100\" font-weight=\"700\" fill=\"#1e293b\">9. Turnike (1 adet — 15-20 dk gevşet)</text>\n    <text x=\"368\" y=\"126\" font-weight=\"700\" fill=\"#1e293b\">10. Yara Bandı (10 adet)</text>\n    <text x=\"368\" y=\"152\" font-weight=\"700\" fill=\"#1e293b\">11. Alüminyum Yanık Örtüsü (1 adet)</text>\n    <text x=\"368\" y=\"178\" font-weight=\"700\" fill=\"#1e293b\">12. Tıbbi Eldiven (2 çift)</text>\n    <text x=\"368\" y=\"204\" font-weight=\"700\" fill=\"#1e293b\">13. El Feneri (1 adet)</text>\n    <text x=\"368\" y=\"242\" font-size=\"11\" font-weight=\"800\" fill=\"#b91c1c\">Kolay ulaşılır yerde ve güncel tutulmalıdır!</text>\n  </g>\n</svg>",
+          "prompt": "Aşağıdakilerden hangisi motorlu taşıtlardaki ilk yardım çantasında bulunması ZORUNLU malzemelerden biri DEĞİLDİR?",
+          "options": [
+            "Düdük",
+            "Tıbbi eldiven (2 çift)",
+            "Büyük sargı bezi (2 adet)",
+            "Alüminyum yanık örtüsü (1 adet)"
+          ],
+          "answerIndex": 0,
+          "explanation": "İlk yardım çantasında düdük zorunlu değildir; diğerleri zorunlu malzemelerdendir."
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Kırılan veya incinen kolun hareketini önleyip askıya almak için hangi ilk yardım malzemesi kullanılır?",
+          "options": [
+            "El feneri",
+            "Üçgen sargı bezi",
+            "Yara bandı",
+            "Plaster"
+          ],
+          "answerIndex": 1,
+          "explanation": "Üçgen sargı bezi (3 adet) sabitleme ve askıya alma için kullanılır."
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Kol ve bacaklardaki durdurulamayan atardamar kanamalarını durdurmak için kullanılan turnike kaç dakikada bir gevşetilmelidir?",
+          "options": [
+            "Hiç gevşetilmez",
+            "1 – 2 dakikada bir",
+            "15 – 20 dakikada bir",
+            "2 saatte bir"
+          ],
+          "answerIndex": 2,
+          "explanation": "Turnike 15–20 dakikada bir gevşetilmelidir."
+        },
+        {
+          "id": "q4",
+          "type": "tf",
+          "points": 7,
+          "prompt": "İlk yardım çantasında bulunan hidrofil gaz steril (gazlı bez), yaralı bölgenin temizlenmesinde ve açık yaraların kapatılmasında kullanılır.",
+          "answer": true,
+          "explanation": "Doğru!"
+        },
+        {
+          "id": "q5",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Tıbbi eldivenin (2 çift) ilk yardım çantasında bulunma amacı nedir?",
+          "options": [
+            "Sadece soğuktan korunmak",
+            "Giysileri kesmek",
+            "Yarayı sabitlemek",
+            "Hem yaralıya mikrop bulaştırmamak hem ilk yardımcıyı mikroplardan korumak"
+          ],
+          "answerIndex": 3,
+          "explanation": "Tıbbi eldiven çift yönlü hijyen ve koruma sağlar."
+        },
+        {
+          "id": "q6",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "112 Acil Çağrı Merkezini gereksiz yere meşgul etmek veya kasıtlı yanlış bilgi vermekle ilgili hangisi DOĞRUDUR?",
+          "options": [
+            "Gerçek acil vakaların gecikmesine yol açar ve Türk Ceza Kanunu'na göre suçtur.",
+            "Sadece küçük bir şakadır, sakıncası yoktur.",
+            "Yalnızca sağlık görevlileri için yasaktır.",
+            "Telefonu hemen kapatırsak sorun olmaz."
+          ],
+          "answerIndex": 0,
+          "explanation": "Asılsız ihbar hayatları tehlikeye atar ve kanunen suçtur."
+        },
+        {
+          "id": "q7",
+          "type": "tf",
+          "points": 7,
+          "prompt": "112 Acil Çağrı Merkezini aradığımızda görevli gerekli tüm bilgileri aldığını söyleyinceye kadar telefonu kapatmamalıyız.",
+          "answer": true,
+          "explanation": "Doğru!"
+        }
+      ]
+    },
+    {
+      "title": "Bölüm 2: Doğru Müdahale, Hafif Yaralanmalar ve Tıkanmalar",
+      "questions": [
+        {
+          "id": "q8",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "İlk yardımın tanımı aşağıdakilerden hangisinde doğru verilmiştir?",
+          "options": [
+            "Yaralıya rastgele ağrı kesici ilaç vermek",
+            "Olay yerindeki araç gereçlerle, ilaçsız olarak hayat kurtarmak veya durumun kötüleşmesini önlemek için yapılan uygulamalar",
+            "Kazazedeyi hemen kucaklayıp yürütmek",
+            "Sadece hastanede doktorların yaptığı ameliyatlar"
+          ],
+          "answerIndex": 1,
+          "explanation": "İlk yardım olay yerinde ve ilaçsız olarak yapılır."
+        },
+        {
+          "id": "q9",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "İlk yardımı yapacak kişi müdahaleye başlamadan önce ilk olarak neye dikkat etmelidir?",
+          "options": [
+            "Önce fotoğraf çekmeye",
+            "Yaralıyı hemen ayağa kaldırmaya",
+            "Kendi güvenliğini ve olay yeri güvenliğini sağlamaya",
+            "Kalabalığı yaralının başına toplamaya"
+          ],
+          "answerIndex": 2,
+          "explanation": "Önce kendi ve olay yeri güvenliği sağlanır, yaralı hareket ettirilmez."
+        },
+        {
+          "id": "q10",
+          "type": "mcq",
+          "points": 7,
+          "prompt": "Çarpma sonucu oluşan şişlik ve morarmada buz uygulaması nasıl yapılmalıdır?",
+          "options": [
+            "Buz doğrudan açık yaranın içine bastırılmalıdır.",
+            "Sıcak su dökülmelidir.",
+            "Hiçbir şey yapılmadan ovulmalıdır.",
+            "Buz bir bez veya havluya sarılarak yaralı bölgenin üzerine konulmalıdır."
+          ],
+          "answerIndex": 3,
+          "explanation": "Buz mutlaka bir bez veya havluya sarılarak uygulanır."
+        },
+        {
+          "id": "q11",
+          "type": "tf",
+          "points": 7,
+          "prompt": "Solunumun 1–4 dakika durması hâlinde kalp atışı durur ve beyinde hasar oluşmaya başlar.",
+          "answer": true,
+          "explanation": "Doğru!"
+        },
+        {
+          "id": "q12",
+          "type": "mcq",
+          "points": 7,
+          "svgHtml": "<svg viewBox=\"0 0 680 250\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:680px;height:auto;border-radius:14px;background:#ecfeff;\">\n  <rect x=\"0\" y=\"0\" width=\"680\" height=\"250\" rx=\"14\" fill=\"#ecfeff\"/>\n  <text x=\"340\" y=\"34\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"18\" font-weight=\"800\" fill=\"#155e75\">Solunum Yolu Tıkanmaları ve Doğru İlk Yardım</text>\n  <g font-family=\"system-ui,sans-serif\">\n    <rect x=\"26\" y=\"54\" width=\"298\" height=\"174\" rx=\"12\" fill=\"#ffffff\" stroke=\"#0891b2\" stroke-width=\"2\"/>\n    <text x=\"175\" y=\"82\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"800\" fill=\"#0e7490\">Kısmi Tıkanma</text>\n    <text x=\"46\" y=\"110\" font-size=\"12.5\" fill=\"#334155\">• Kişi öksürür, nefes alabilir.</text>\n    <text x=\"46\" y=\"134\" font-size=\"12.5\" fill=\"#334155\">• Konuşabilir ve yardım isteyebilir.</text>\n    <rect x=\"44\" y=\"156\" width=\"262\" height=\"54\" rx=\"8\" fill=\"#cffafe\"/>\n    <text x=\"175\" y=\"179\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#155e75\">NE YAPILIR?</text>\n    <text x=\"175\" y=\"198\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0e7490\">Dokunulmaz, öksürmesi teşvik edilir!</text>\n\n    <rect x=\"356\" y=\"54\" width=\"298\" height=\"174\" rx=\"12\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"2.5\"/>\n    <text x=\"505\" y=\"82\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"800\" fill=\"#b91c1c\">Tam Tıkanma (Acil!)</text>\n    <text x=\"376\" y=\"110\" font-size=\"12.5\" fill=\"#334155\">• Nefes alamaz, konuşamaz, morarır.</text>\n    <text x=\"376\" y=\"134\" font-size=\"12.5\" fill=\"#334155\">• Acı çeker, ellerini boynuna götürür.</text>\n    <rect x=\"374\" y=\"156\" width=\"262\" height=\"54\" rx=\"8\" fill=\"#fee2e2\"/>\n    <text x=\"505\" y=\"178\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#991b1b\">NE YAPILIR?</text>\n    <text x=\"505\" y=\"198\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#b91c1c\">5-7 kez sırta süpürür vuruş + Heimlich (5x)</text>\n  </g>\n</svg>",
+          "prompt": "Boğazına yiyecek kaçan bir kişi öksürebiliyor, nefes alabiliyor ve konuşabiliyorsa (kısmi tıkanma) ne yapılmalıdır?",
+          "options": [
+            "Dokunulmaz ve öksürmesi teşvik edilir.",
+            "Hemen Heimlich Manevrası uygulanır.",
+            "Sırtına sertçe yumruk atılır.",
+            "Su içmeye zorlanır."
+          ],
+          "answerIndex": 0,
+          "explanation": "Kısmi tıkanmada kişiye dokunulmaz, öksürmesi istenir."
+        },
+        {
+          "id": "q13",
+          "type": "mcq",
+          "points": 8,
+          "prompt": "Tam tıkanma (nefes alamama, ellerini boynuna götürme, morarma) durumunda ilk olarak ne yapılır?",
+          "options": [
+            "Kişi sırtüstü yatırılır.",
+            "Bilinç kontrol edilip sırtına 5–7 kez süpürür tarzda vurulur; açılmazsa Heimlich Manevrası uygulanır.",
+            "Hiç müdahale edilmeden izlenir.",
+            "Sadece sakinleşmesi beklenir."
+          ],
+          "answerIndex": 1,
+          "explanation": "5–7 kez sırta süpürür vuruş ve ardından Heimlich Manevrası uygulanır."
+        },
+        {
+          "id": "q14",
+          "type": "mcq",
+          "points": 8,
+          "prompt": "İlk yardım çantasındaki antiseptik solüsyon kullanıldıktan sonra yaralı bölgede morarma, kızarıklık ve şişlik görülürse ne yapılmalıdır?",
+          "options": [
+            "Turnike bağlanmalıdır.",
+            "Üzerine daha fazla solüsyon dökülmelidir.",
+            "Yaralı bölge hemen yıkanmalı ve en yakın sağlık kuruluşuna gidilmelidir.",
+            "Hiçbir şey yapılmadan kapatılmalıdır."
+          ],
+          "answerIndex": 2,
+          "explanation": "Alerjik veya olumsuz tepki durumunda bölge yıkanıp sağlık kuruluşuna başvurulur."
+        }
+      ]
+    }
+  ]
+}

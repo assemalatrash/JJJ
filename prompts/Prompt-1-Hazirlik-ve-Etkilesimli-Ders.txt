@@ -1,0 +1,51 @@
+JJJ PLATFORMU — BÖLÜM 1: HAZIRLIK (ÖN BİLGİLER) + ETKİLEŞİMLİ DERS (LESSON) JSON ÜRETİM İSTEMİ
+© 2026 Assem Alatrassh. Tüm hakları saklıdır.
+
+GÖREV:
+Verilen ünite için hem öğrencinin ön bilgilerini harekete geçiren hazırlık aşamasını hem de ünitenin tüm kazanımlarını kapsayan, %100 etkileşimli (pasif okuma içermeyen) tek ve bütünleşik bir `*-LESSON.json` dosyası üret.
+
+ZORUNLU İKİ AŞAMALI YAPI (HİÇBİR AŞAMA KISALTILAMAZ):
+1. AŞAMA A — ÖN BİLGİLER, HAZIRLIK VE MERAK UYANDIRMA (İlk 4–6 Slayt — ZORUNLU):
+   - Her slayt öğrencinin hazırbulunuşluğunu ölçer, önceki ünitelerle bağ kurar ve mutlaka `curiosityHook` (merak uyandıran kısa soru/ipucu) içerir.
+   - Ön değerlendirme ve ısınma etkinlikleri (`predict`, `mcq`, `tf`, `matchPairs`, `listeningMcq`) ile öğrenciyi derse ısındırır.
+2. AŞAMA B — ETKİLEŞİMLİ ANA DERS (Devamındaki 10–18+ Slayt — ZORUNLU):
+   - Ünitenin TÜM kazanımlarını, kavramlarını, kelime/kalıplarını ve yeni nesil senaryo örneklerini eksiksiz işler; hiçbir kazanım atlanmaz.
+   - Önemli kavramlar ve kelime kartları için `ideaCards` kullan (yabancı dil derslerinde her kartta mutlaka `tts` alanı olsun).
+   - Ünite sonu özet bilgi kartı için `cheatSheetHtml` alanını eksiksiz doldur.
+
+DİL VE PEDAGOJİ KURALLARI:
+- Genel derslerde (Matematik, Fen Bilimleri vb.) dil tamamen akıcı, öğrenci dostu Türkçe olmalıdır; çarpma işareti olarak `·` (orta nokta) kullan.
+- İngilizce (veya Arapça) derslerinde hedef içerik, diyaloglar ve seslendirmeler hedef dilde; yönergeler, ipuçları ve açıklamalar öğrenci dostu Türkçe (veya iki dilli kısa yönerge) olmalıdır.
+- 4. Sınıf İngilizce (A1.3) için bütünsel (holistic) yaklaşım zorunludur:
+  * AÇIK DİLBİLGİSİ KURALI VEYA TERİMİ (örn. Present Simple, auxiliary verb vb.) KESİNLİKLE KULLANILMAZ; yapılar yalnızca bağlam içi kalıplarla (Language Chunks) öğretilir.
+  * FONETİK SEMBOL (/θ/, /ʃ/ vb.) KESİNLİKLE YAZILMAZ; telaffuz yalnızca `tts` seslendirme ile verilir.
+  * 4 temel beceri (Dinleme, Okuma, Konuşma/Diyalog, Yazma) ve 3 destekleyici beceri (Kelime, Bağlam İçi Kullanım, Telaffuz) dengeli işlenir; uygun yerlerde millî ve kültürel değerlere (23 Nisan, 29 Ekim, bayramlar, geleneksel oyunlar vb.) doğal biçimde yer verilir.
+
+ETKİLEŞİM VE SESLENDİRME ŞEMASI:
+- HER slaytta mutlaka bir `activity` nesnesi bulunmalıdır. Desteklenen türler:
+  * Genel: `mcq`, `tf`, `predict`, `numeric`, `sortBuckets` (`items` içinde hem `bucket` hem `bucketId` alanını hedef `buckets[].id` ile eşleştir), `problem3line` (`line1`/`line2` içinde yalnızca `t: "text"|"slot"|"input"`, benzersiz `id` ve `line3.unitOptions` içinde 4 birim).
+  * Dil ve Etkileşimli Türler:
+    - `listeningMcq`: `{ type: "listeningMcq", title, tts: { text, lang: "en-US", label }, prompt, options: [...], answerIndex, speakOptions: true, showTranscriptOnSuccess: true, hint, explanation }`
+    - `matchPairs`: `{ type: "matchPairs", title, prompt, pairs: [{ id, left, right, tts? }], explanation }`
+    - `wordOrder`: `{ type: "wordOrder", title, prompt, words: [...], answer: "Doğru sıralanmış tam cümle", tts?, explanation }`
+    - `fillBlank`: `{ type: "fillBlank", title, prompt: "... ___ ..." (yalnızca tek ___ boşluk kullan), wordBank: [...], answer: "..." veya ["..."], tts?, hint, explanation }`
+  * İki Aşamalı Oyunla Öğrenme Türleri (BÖLÜM 1'de ZORUNLU `mode: "discovery"` — Yeni kavramları kelime kutusu açık hâlde keşfetme):
+    - `crossword`: `{ type: "crossword", mode: "discovery", title, prompt, entries: [{ num, word, icon, clue }], explanation }` (Aşama A sonunda ünitenin 4–6 temel yeni kavramını tanıtmak için ZORUNLU)
+    - `conceptPuzzle`: `{ type: "conceptPuzzle", mode: "discovery", title, prompt, items: [{ word, icon, clue, keyIndex: 0 }], explanation }`
+- Yabancı dil derslerinde slayt düzeyinde `s.tts`, kart düzeyinde `c.tts`, etkinlik düzeyinde `act.tts` ve `speakOptions: true` özelliklerini aktif kullan.
+
+GÖRSEL, SVG VE SANAL LABORATUVAR KURALLARI (MAT, FEN, FİZ, KİM, BİY İÇİN ZORUNLU):
+- Yapay Zekâ Görselleri (Nano Banana Gemini): Konuya uygun, %100 METİNSİZ (no text, no labels, no watermarks), telifsiz özgün WebP illüstrasyonlar üret (`image: "assets/img/<dosya>.webp"` — PNG veya JPG değil, yalnızca `.webp`).
+- Vektörel Çizimler (`svgHtml`): Şema, harita, saat, hava durumu, deney, kesir veya görsel kelime kartı için temiz inline SVG ekle.
+- Yerleşik Sanal Canvas Laboratuvarı (`liveSim` — BÖLÜM 1'de Serbest Keşif Modu, `mission` olmadan):
+  * Desteklenen sahneler: `science_method`, `nutrition_plate`, `earth_orbit`, `matter_lab`, `force_effects`, `magnet_lab`, `electric_circuit`, `light_sound_lab`, `eco_city`, `place_value`, `mental_math`, `math_array`, `balance_scale`, `fraction_lab`, `angle_symmetry`, `perimeter_area` (lise FİZ/KİM/BİY için yeni sahne gerektiğinde `AssemLiveSims.registerScene` ile eklenir).
+- Harici Etkileşimli Sanal Laboratuvarlar (`externalLabs: [...]` dizisi — STEM derslerinde en az 1–2 güvenilir kaynak ZORUNLU):
+  * PhET (`?locale=tr`, `embeddable: true`), JavaLab (`https://javalab.org/en/...`, `embeddable: false`), Mathigon Polypad (`https://mathigon.org/polypad`, `embeddable: false`), oPhysics (`https://ophysics.com/...`, `embeddable: false`), GeoGebra (`https://www.geogebra.org/...`, `embeddable: false`).
+  * Biçim: `"externalLabs": [{ "provider": "PhET / JavaLab / Mathigon / oPhysics", "title": "...", "url": "https://...", "embedUrl": "https://...", "embeddable": true|false, "prompt": "..." }]`
+
+TELİF VE MARKA KURALI (KESİN):
+- Platform adı yalnızca "JJJ"dir. Resmi kurum kısaltmaları, yayınevi adları veya telifli karakter/marka adları KESİNLİKLE kullanılmaz.
+- Ders kitabından hiçbir metin, diyalog, sayı, isim veya görsel birebir kopyalanmaz; tüm içerik özgün üretilir.
+- Telif ibaresi: © 2026 Assem Alatrassh. Tüm hakları saklıdır.
+
+ÇIKTI: Yalnızca geçerli UTF-8 JSON üret.
