@@ -579,14 +579,33 @@ body.theme-space .audio-bar {
   background: rgba(37,99,235,0.06);
 }
 .match-card.selected {
-  border-color: var(--primary);
-  background: rgba(37,99,235,0.14);
+  border-color: #1d4ed8;
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  color: #ffffff;
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.32), 0 6px 14px rgba(37, 99, 235, 0.25);
+  transform: translateY(-1px) scale(1.015);
+}
+.match-card.selected .btn-speak-mini {
+  background: rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.55);
 }
 .match-card.matched {
-  border-color: var(--success);
-  background: rgba(16,185,129,0.15);
-  color: #166534;
+  border-color: #10b981;
+  background: rgba(16, 185, 129, 0.16);
+  color: #065f46;
   cursor: default;
+  opacity: 0.92;
+}
+.match-card.wrong-flash {
+  border-color: #ef4444;
+  background: rgba(239, 68, 68, 0.16);
+}
+.match-badge-ok {
+  font-size: 0.85rem;
+  font-weight: 900;
+  color: #059669;
+  margin-left: auto;
 }
 body.theme-space .match-card.matched { color: #a7f3d0; }
 
@@ -715,10 +734,35 @@ html[data-theme="dark"] .chip {
   border-color: #334155;
 }
 
-html[data-theme="dark"] .option-btn:hover,
-html[data-theme="dark"] .match-card:hover {
+html[data-theme="dark"] .option-btn:hover:not(:disabled),
+html[data-theme="dark"] .match-card:hover:not(:disabled) {
   border-color: #60a5fa;
   background: #243249;
+}
+
+html[data-theme="dark"] .option-btn.selected,
+html[data-theme="dark"] .match-card.selected,
+html[data-theme="dark"] .chip.active {
+  border-color: #60a5fa;
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  color: #ffffff;
+  box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.35);
+}
+
+html[data-theme="dark"] .option-btn.correct,
+html[data-theme="dark"] .match-card.matched,
+html[data-theme="dark"] .chip.placed-ok {
+  border-color: #10b981;
+  background: rgba(16, 185, 129, 0.24);
+  color: #a7f3d0;
+}
+
+html[data-theme="dark"] .option-btn.wrong,
+html[data-theme="dark"] .match-card.wrong-flash,
+html[data-theme="dark"] .chip.placed-err {
+  border-color: #ef4444;
+  background: rgba(239, 68, 68, 0.24);
+  color: #fecaca;
 }
 
 html[data-theme="dark"] .activity-box {

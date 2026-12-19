@@ -445,7 +445,56 @@ window.AssemEngine = (function () {
       const rightCol = el.querySelector("#matchRight");
       const fb = el.querySelector("#fbBox");
       let selectedLeft = null;
+      let selectedRight = null;
       let matchedCount = 0;
+
+      function tryMatchPair() {
+        if (!selectedLeft || !selectedRight) return;
+        const lCard = selectedLeft;
+        const rCard = selectedRight;
+        if (lCard.dataset.pid === rCard.dataset.pid) {
+          lCard.classList.remove("selected");
+          rCard.classList.remove("selected");
+          lCard.classList.add("matched");
+          rCard.classList.add("matched");
+          lCard.disabled = true;
+          rCard.disabled = true;
+          if (!rCard.querySelector(".match-badge-ok")) {
+            const okTag = document.createElement("span");
+            okTag.className = "match-badge-ok";
+            okTag.textContent = "✅";
+            rCard.appendChild(okTag);
+          }
+          pulseEl(lCard, "anim-pop");
+          pulseEl(rCard, "anim-pop");
+          selectedLeft = null;
+          selectedRight = null;
+          matchedCount++;
+          sfx.correct();
+          fb.className = "feedback-banner";
+          if (matchedCount === pairs.length) {
+            fb.className = "feedback-banner show ok";
+            fb.innerHTML = `${okPrefix} ${formatMathHtml(act.explanation || "Tüm eşleştirmeleri doğru yaptın!")}`;
+            onCorrect();
+          }
+        } else {
+          lCard.classList.remove("selected");
+          rCard.classList.remove("selected");
+          lCard.classList.add("wrong-flash");
+          rCard.classList.add("wrong-flash");
+          pulseEl(lCard, "anim-shake");
+          pulseEl(rCard, "anim-shake");
+          setTimeout(() => {
+            lCard.classList.remove("wrong-flash");
+            rCard.classList.remove("wrong-flash");
+          }, 550);
+          selectedLeft = null;
+          selectedRight = null;
+          fb.className = "feedback-banner show err";
+          fb.textContent = "💡 Bu iki kart eşleşmiyor, tekrar dene!";
+          onWrong();
+        }
+      }
 
       pairs.forEach(p => {
         const card = document.createElement("button");
@@ -455,10 +504,17 @@ window.AssemEngine = (function () {
         card.innerHTML = `<span>${formatMathHtml(p.left)}</span>${p.tts ? tts.renderInlineSpeakBtn(p.tts) : ""}`;
         card.onclick = () => {
           if (card.disabled) return;
+          if (selectedLeft === card) {
+            card.classList.remove("selected");
+            selectedLeft = null;
+            sfx.click();
+            return;
+          }
           leftCol.querySelectorAll(".match-card").forEach(c => c.classList.remove("selected"));
           card.classList.add("selected");
           selectedLeft = card;
           sfx.click();
+          tryMatchPair();
         };
         leftCol.appendChild(card);
       });
@@ -470,30 +526,18 @@ window.AssemEngine = (function () {
         card.dataset.pid = p.id;
         card.innerHTML = `<span>${formatMathHtml(p.right)}</span>`;
         card.onclick = () => {
-          if (card.disabled || !selectedLeft) return;
-          if (selectedLeft.dataset.pid === card.dataset.pid) {
-            selectedLeft.classList.remove("selected");
-            selectedLeft.classList.add("matched");
-            selectedLeft.disabled = true;
-            card.classList.add("matched");
-            card.disabled = true;
-            pulseEl(selectedLeft, "anim-pop");
-            pulseEl(card, "anim-pop");
-            selectedLeft = null;
-            matchedCount++;
-            sfx.correct();
-            if (matchedCount === pairs.length) {
-              fb.className = "feedback-banner show ok";
-              fb.innerHTML = `${okPrefix} ${formatMathHtml(act.explanation || "Tüm eşleştirmeleri doğru yaptın!")}`;
-              onCorrect();
-            }
-          } else {
-            pulseEl(card, "anim-shake");
-            pulseEl(selectedLeft, "anim-shake");
-            fb.className = "feedback-banner show err";
-            fb.textContent = "💡 Bu iki kart eşleşmiyor, tekrar dene!";
-            onWrong();
+          if (card.disabled) return;
+          if (selectedRight === card) {
+            card.classList.remove("selected");
+            selectedRight = null;
+            sfx.click();
+            return;
           }
+          rightCol.querySelectorAll(".match-card").forEach(c => c.classList.remove("selected"));
+          card.classList.add("selected");
+          selectedRight = card;
+          sfx.click();
+          tryMatchPair();
         };
         rightCol.appendChild(card);
       });
