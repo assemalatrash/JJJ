@@ -5,7 +5,7 @@
   <meta name="referrer" content="no-referrer" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>JJJ — Etkileşimli Öğrenme ve Macera Platformu</title>
-  <link rel="stylesheet" href="css/theme.css?v=20261219g" />
+  <link rel="stylesheet" href="css/theme.css?v=20261219h" />
 </head>
 <body>
   <header class="topbar">
@@ -114,8 +114,8 @@
 
   <footer class="site-footer" id="siteFooter"></footer>
 
-  <script src="js/config.js?v=20261219g"></script>
-  <script src="js/engine-core.js?v=20261219g"></script>
+  <script src="js/config.js?v=20261219h"></script>
+  <script src="js/engine-core.js?v=20261219h"></script>
   <script>
     (async function () {
       const cfg = window.PLATFORM_CONFIG;
@@ -413,34 +413,107 @@
         }).join("");
       }
 
-      // Shop Logic (22 Collectible Gifts with Nano Banana WebP & Custom Vector Artwork)
+      // Shop Logic (22 Unified Single-Object Collectible Gifts)
       let activeShopCat = "all";
       function getGiftArtHtml(item) {
         if (item.image) {
-          return `<div style="width:100%;height:112px;border-radius:12px;overflow:hidden;border:1.5px solid var(--border);background:var(--surface-2);"><img src="${item.image}" alt="${AssemEngine.escapeHtml(item.name)}" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy" /></div>`;
+          return `<div style="width:100%;height:142px;border-radius:14px;overflow:hidden;border:1.5px solid var(--border);background:var(--surface-2);"><img src="${item.image}" alt="${AssemEngine.escapeHtml(item.name)}" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy" /></div>`;
         }
-        const palettes = {
-          emerald: ["#064e3b", "#10b981", "#6ee7b7", "💎"],
-          ruby: ["#7f1d1d", "#ef4444", "#fca5a5", "❤️‍🔥"],
-          dragon_crest: ["#581c87", "#a855f7", "#fde047", "🐉"],
-          comet: ["#1e3a8a", "#38bdf8", "#fde047", "☄️"],
-          owl: ["#4c1d95", "#8b5cf6", "#fcd34d", "🦉"],
-          robot: ["#0f172a", "#06b6d4", "#a5f3fc", "🤖"],
-          dragon: ["#065f46", "#10b981", "#fde047", "🐉"],
-          pegasus: ["#831843", "#ec4899", "#f9a8d4", "🦄"],
-          trophy: ["#78350f", "#f59e0b", "#fef08a", "🏆"],
-          compass: ["#1e293b", "#0284c7", "#fde047", "🧭"]
+        const shapes = {
+          neon_ring: {
+            bg1: "#0f172a", bg2: "#1e3a8a", glow: "#38bdf8",
+            art: `<circle cx="100" cy="70" r="38" fill="none" stroke="#38bdf8" stroke-width="10"/><circle cx="100" cy="70" r="30" fill="none" stroke="#a855f7" stroke-width="4"/><circle cx="134" cy="40" r="5" fill="#fde047"/>`
+          },
+          emerald: {
+            bg1: "#064e3b", bg2: "#059669", glow: "#6ee7b7",
+            art: `<polygon points="74,40 126,40 144,62 100,112 56,62" fill="#10b981" stroke="#a7f3d0" stroke-width="3"/><polygon points="74,40 126,40 112,62 88,62" fill="#6ee7b7"/><polygon points="88,62 112,62 100,112" fill="#047857"/>`
+          },
+          ruby: {
+            bg1: "#7f1d1d", bg2: "#dc2626", glow: "#fca5a5",
+            art: `<path d="M100 108 L60 70 A22 22 0 0 1 100 50 A22 22 0 0 1 140 70 Z" fill="#ef4444" stroke="#fecaca" stroke-width="3"/><path d="M72 64 A12 12 0 0 1 92 54" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round"/>`
+          },
+          rainbow_frame: {
+            bg1: "#4c1d95", bg2: "#be185d", glow: "#f9a8d4",
+            art: `<circle cx="100" cy="70" r="38" fill="none" stroke="#f43f5e" stroke-width="7"/><circle cx="100" cy="70" r="31" fill="none" stroke="#facc15" stroke-width="6"/><circle cx="100" cy="70" r="24" fill="none" stroke="#38bdf8" stroke-width="5"/>`
+          },
+          dragon_crest: {
+            bg1: "#3b0764", bg2: "#7e22ce", glow: "#fde047",
+            art: `<path d="M100 28 L138 48 L130 92 L100 114 L70 92 L62 48 Z" fill="#a855f7" stroke="#fbbf24" stroke-width="4"/><polygon points="100,44 118,74 100,98 82,74" fill="#fde047"/>`
+          },
+          comet: {
+            bg1: "#0c4a6e", bg2: "#0284c7", glow: "#fde047",
+            art: `<path d="M50 102 Q82 88 122 54" stroke="#7dd3fc" stroke-width="14" stroke-linecap="round" opacity="0.6"/><polygon points="124,34 132,50 148,52 136,64 140,80 124,72 108,80 112,64 100,52 116,50" fill="#fde047" stroke="#f59e0b" stroke-width="2.5"/>`
+          },
+          owl: {
+            bg1: "#312e81", bg2: "#6d28d9", glow: "#fcd34d",
+            art: `<ellipse cx="100" cy="78" rx="34" ry="36" fill="#8b5cf6" stroke="#ddd6fe" stroke-width="2.5"/><ellipse cx="100" cy="90" rx="20" ry="20" fill="#ede9fe"/><circle cx="86" cy="66" r="10" fill="#fff"/><circle cx="114" cy="66" r="10" fill="#fff"/><circle cx="86" cy="66" r="5" fill="#0f172a"/><circle cx="114" cy="66" r="5" fill="#0f172a"/><polygon points="100,74 94,82 106,82" fill="#f59e0b"/><polygon points="100,34 72,44 100,52 128,44" fill="#fbbf24"/>`
+          },
+          robot: {
+            bg1: "#0f172a", bg2: "#0891b2", glow: "#67e8f9",
+            art: `<line x1="100" y1="26" x2="100" y2="42" stroke="#fde047" stroke-width="4"/><circle cx="100" cy="24" r="6" fill="#fde047"/><rect x="64" y="42" width="72" height="60" rx="16" fill="#e2e8f0" stroke="#38bdf8" stroke-width="3"/><rect x="74" y="54" width="52" height="26" rx="8" fill="#0f172a"/><circle cx="88" cy="67" r="6" fill="#38bdf8"/><circle cx="112" cy="67" r="6" fill="#38bdf8"/><rect x="84" y="88" width="32" height="6" rx="3" fill="#0284c7"/>`
+          },
+          dragon: {
+            bg1: "#064e3b", bg2: "#0d9488", glow: "#fde047",
+            art: `<circle cx="100" cy="74" r="32" fill="#10b981" stroke="#a7f3d0" stroke-width="3"/><polygon points="74,52 64,32 86,44" fill="#fbbf24"/><polygon points="126,52 136,32 114,44" fill="#fbbf24"/><circle cx="88" cy="68" r="6" fill="#fff"/><circle cx="112" cy="68" r="6" fill="#fff"/><circle cx="88" cy="68" r="3" fill="#0f172a"/><circle cx="112" cy="68" r="3" fill="#0f172a"/><path d="M88 86 Q100 94 112 86" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>`
+          },
+          dove: {
+            bg1: "#0369a1", bg2: "#38bdf8", glow: "#e0f2fe",
+            art: `<path d="M64 82 Q82 42 116 54 Q134 38 144 46 Q132 66 122 86 Q96 106 64 82 Z" fill="#ffffff" stroke="#bae6fd" stroke-width="2.5"/><circle cx="132" cy="52" r="2.5" fill="#0f172a"/><path d="M68 90 Q86 98 100 92" fill="none" stroke="#4ade80" stroke-width="3.5" stroke-linecap="round"/>`
+          },
+          pegasus: {
+            bg1: "#831843", bg2: "#db2777", glow: "#fbcfe8",
+            art: `<polygon points="100,26 106,52 136,48 112,68 126,96 100,82 74,96 88,68 64,48 94,52" fill="#f9a8d4" stroke="#fdf2f8" stroke-width="3"/><circle cx="100" cy="66" r="12" fill="#fde047"/>`
+          },
+          magnifier: {
+            bg1: "#1e3a8a", bg2: "#2563eb", glow: "#93c5fd",
+            art: `<circle cx="92" cy="60" r="28" fill="#bae6fd" stroke="#fbbf24" stroke-width="8"/><path d="M80 48 A16 16 0 0 1 98 42" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round"/><line x1="112" y1="80" x2="138" y2="108" stroke="#b45309" stroke-width="11" stroke-linecap="round"/>`
+          },
+          microscope: {
+            bg1: "#0f766e", bg2: "#0d9488", glow: "#99f6e4",
+            art: `<rect x="70" y="102" width="60" height="10" rx="5" fill="#e2e8f0"/><path d="M114 102 Q128 70 106 54" fill="none" stroke="#cbd5e1" stroke-width="8" stroke-linecap="round"/><rect x="82" y="34" width="16" height="40" rx="4" transform="rotate(20 90 54)" fill="#38bdf8" stroke="#fff" stroke-width="2"/><rect x="76" y="84" width="34" height="6" rx="3" fill="#fde047"/>`
+          },
+          abacus: {
+            bg1: "#78350f", bg2: "#d97706", glow: "#fde68a",
+            art: `<rect x="56" y="36" width="88" height="68" rx="10" fill="none" stroke="#fde68a" stroke-width="6"/><line x1="60" y1="56" x2="140" y2="56" stroke="#fef3c7" stroke-width="3"/><line x1="60" y1="82" x2="140" y2="82" stroke="#fef3c7" stroke-width="3"/><circle cx="78" cy="56" r="8" fill="#ef4444"/><circle cx="98" cy="56" r="8" fill="#38bdf8"/><circle cx="122" cy="82" r="8" fill="#22c55e"/><circle cx="84" cy="82" r="8" fill="#facc15"/>`
+          },
+          globe: {
+            bg1: "#1e3a8a", bg2: "#0284c7", glow: "#7dd3fc",
+            art: `<circle cx="100" cy="68" r="36" fill="#0ea5e9" stroke="#bae6fd" stroke-width="3"/><path d="M84 44 Q98 56 88 74 Q74 80 76 92" fill="#22c55e"/><path d="M110 46 Q126 56 122 76 Q112 88 104 72 Z" fill="#22c55e"/><path d="M74 108 L126 108" stroke="#fbbf24" stroke-width="5" stroke-linecap="round"/>`
+          },
+          trophy: {
+            bg1: "#78350f", bg2: "#b45309", glow: "#fde047",
+            art: `<path d="M72 38 L128 38 L120 76 Q100 94 80 76 Z" fill="#fbbf24" stroke="#fef08a" stroke-width="3"/><rect x="94" y="84" width="12" height="16" fill="#f59e0b"/><rect x="78" y="100" width="44" height="10" rx="4" fill="#fde047"/><path d="M72 44 Q56 44 58 60 Q60 72 76 70" fill="none" stroke="#fde047" stroke-width="4"/><path d="M128 44 Q144 44 142 60 Q140 72 124 70" fill="none" stroke="#fde047" stroke-width="4"/>`
+          },
+          diamond_crown: {
+            bg1: "#1e1b4b", bg2: "#4338ca", glow: "#a5f3fc",
+            art: `<polygon points="56,94 64,46 84,70 100,36 116,70 136,46 144,94" fill="#38bdf8" stroke="#e0f2fe" stroke-width="3" stroke-linejoin="round"/><rect x="56" y="94" width="88" height="12" rx="5" fill="#bae6fd"/><circle cx="100" cy="72" r="7" fill="#ffffff"/>`
+          },
+          planet: {
+            bg1: "#0f172a", bg2: "#312e81", glow: "#c084fc",
+            art: `<circle cx="100" cy="70" r="28" fill="#a855f7" stroke="#e9d5ff" stroke-width="2.5"/><ellipse cx="100" cy="70" rx="52" ry="14" transform="rotate(-18 100 70)" fill="none" stroke="#fde047" stroke-width="6"/>`
+          },
+          leaf_medal: {
+            bg1: "#064e3b", bg2: "#16a34a", glow: "#bbf7d0",
+            art: `<circle cx="100" cy="70" r="36" fill="#22c55e" stroke="#fde047" stroke-width="5"/><path d="M84 86 Q86 52 118 48 Q116 82 84 86 Z" fill="#ecfdf5"/><line x1="84" y1="86" x2="112" y2="56" stroke="#16a34a" stroke-width="3" stroke-linecap="round"/>`
+          },
+          compass: {
+            bg1: "#1e293b", bg2: "#0369a1", glow: "#fde047",
+            art: `<circle cx="100" cy="70" r="36" fill="#fef3c7" stroke="#f59e0b" stroke-width="6"/><polygon points="100,42 108,70 92,70" fill="#ef4444"/><polygon points="100,98 108,70 92,70" fill="#0284c7"/><circle cx="100" cy="70" r="5" fill="#0f172a"/>`
+          }
         };
-        const [c1, c2, c3, em] = palettes[item.svgIcon] || ["#1e3a8a", "#3b82f6", "#bfdbfe", item.icon || "🎁"];
+        const sh = shapes[item.svgIcon] || shapes.trophy;
         return `
-          <div style="width:100%;height:112px;border-radius:12px;overflow:hidden;border:1.5px solid var(--border);">
-            <svg viewBox="0 0 240 120" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
-              <defs><linearGradient id="g_${item.id}" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="${c1}"/><stop offset="100%" stop-color="${c2}"/></linearGradient></defs>
-              <rect width="240" height="120" fill="url(#g_${item.id})"/>
-              <circle cx="40" cy="24" r="18" fill="${c3}" opacity="0.22"/><circle cx="205" cy="94" r="26" fill="${c3}" opacity="0.18"/>
-              <circle cx="120" cy="60" r="38" fill="#ffffff" opacity="0.18" stroke="${c3}" stroke-width="2.5"/>
-              <text x="120" y="74" text-anchor="middle" font-size="44">${em}</text>
-              <text x="36" y="92" font-size="14">✨</text><text x="192" y="34" font-size="14">⭐</text>
+          <div style="width:100%;height:142px;border-radius:14px;overflow:hidden;border:1.5px solid var(--border);">
+            <svg viewBox="0 0 200 140" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <radialGradient id="rg_${item.id}" cx="50%" cy="48%" r="58%">
+                  <stop offset="0%" stop-color="${sh.bg2}"/>
+                  <stop offset="100%" stop-color="${sh.bg1}"/>
+                </radialGradient>
+              </defs>
+              <rect width="200" height="140" fill="url(#rg_${item.id})"/>
+              <circle cx="100" cy="70" r="48" fill="${sh.glow}" opacity="0.16"/>
+              ${sh.art}
             </svg>
           </div>
         `;
