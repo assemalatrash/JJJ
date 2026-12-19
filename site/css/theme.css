@@ -1262,4 +1262,147 @@ bdi.ar-rtl,
   border-color: #f59e0b;
 }
 
+/* ==========================================================================
+   JJJ v4.0 — 3D Oyunsu Mikro-Etkileşimler, Uçan Ödüller & Maskot Tezahüratı
+   ========================================================================== */
+.btn-primary, .btn-success, .btn-accent, .btn-purple, .btn-danger {
+  box-shadow: 0 4px 0 rgba(15, 23, 42, 0.24), 0 8px 16px rgba(15, 23, 42, 0.12);
+}
+.btn-primary:hover:not(:disabled),
+.btn-success:hover:not(:disabled),
+.btn-accent:hover:not(:disabled),
+.btn-purple:hover:not(:disabled),
+.btn-danger:hover:not(:disabled) {
+  transform: translateY(-2px) scale(1.015);
+  box-shadow: 0 6px 0 rgba(15, 23, 42, 0.24), 0 12px 22px rgba(15, 23, 42, 0.18);
+}
+.btn-primary:active:not(:disabled),
+.btn-success:active:not(:disabled),
+.btn-accent:active:not(:disabled),
+.btn-purple:active:not(:disabled),
+.btn-danger:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 rgba(15, 23, 42, 0.25);
+}
+
+/* Animated Shimmer Progress Bar */
+@keyframes barShimmer {
+  0%   { background-position: 0% 50%; }
+  100% { background-position: 200% 50%; }
+}
+.progress-bar {
+  background: linear-gradient(90deg, #06b6d4, #2563eb, #7c3aed, #ec4899, #06b6d4);
+  background-size: 200% 100%;
+  animation: barShimmer 4.5s linear infinite;
+  box-shadow: 0 0 12px rgba(37, 99, 235, 0.45);
+}
+
+/* Springy Slide & Visual Card Entrance */
+@keyframes slideSpringIn {
+  0%   { opacity: 0; transform: translateY(16px) scale(0.985); }
+  70%  { opacity: 1; transform: translateY(-2px) scale(1.003); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+.slide-enter {
+  animation: slideSpringIn 360ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.slide-img-box img {
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.slide-img-box:hover img {
+  transform: scale(1.025);
+}
+
+.option-btn, .match-card, .word-chip, .chip, .idea-card {
+  transition: transform 0.18s cubic-bezier(0.34, 1.56, 0.64, 1), border-color 0.16s ease, background 0.16s ease, box-shadow 0.16s ease;
+}
+.idea-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 22px -8px rgba(37, 99, 235, 0.22);
+  border-color: #60a5fa;
+}
+
+/* Subtle SVG Illustration Frame & Floating Icon Pulse */
+@keyframes gentleFloat {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-4px); }
+}
+.svg-scene-wrap {
+  margin: 12px 0;
+  text-align: center;
+  overflow-x: auto;
+  animation: slideSpringIn 420ms ease-out both;
+}
+.svg-float {
+  animation: gentleFloat 3.4s ease-in-out infinite;
+}
+
+/* Floating +XP / +Coins 3D Arcade Popup */
+@keyframes floatRewardUp {
+  0%   { opacity: 0; transform: translate(-50%, 18px) scale(0.7); }
+  18%  { opacity: 1; transform: translate(-50%, 0) scale(1.08); }
+  75%  { opacity: 1; transform: translate(-50%, -44px) scale(1); }
+  100% { opacity: 0; transform: translate(-50%, -68px) scale(0.92); }
+}
+.floating-reward-popup {
+  position: fixed;
+  left: 50%;
+  top: 24%;
+  z-index: 9998;
+  pointer-events: none;
+  display: inline-flex;
+  gap: 10px;
+  padding: 10px 18px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.92);
+  border: 2px solid #fbbf24;
+  box-shadow: 0 14px 32px rgba(245, 158, 11, 0.38);
+  font-weight: 900;
+  font-size: 1.05rem;
+  animation: floatRewardUp 1.4s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+.floating-reward-popup .fr-xp   { color: #60a5fa; }
+.floating-reward-popup .fr-coin { color: #fde047; }
+
+/* Mascot Companion Cheer Toast */
+@keyframes mascotPopIn {
+  0%   { opacity: 0; transform: translateY(28px) scale(0.82); }
+  65%  { opacity: 1; transform: translateY(-4px) scale(1.03); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+.mascot-cheer-toast {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 9997;
+  pointer-events: none;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 16px;
+  border-radius: 18px;
+  background: var(--surface);
+  color: var(--text);
+  border: 2px solid var(--accent);
+  box-shadow: 0 16px 36px rgba(15, 23, 42, 0.24);
+  animation: mascotPopIn 340ms cubic-bezier(0.34, 1.56, 0.64, 1) both;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+.mascot-cheer-toast.hide {
+  opacity: 0;
+  transform: translateY(18px) scale(0.92);
+}
+.mascot-cheer-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 1.55rem;
+  flex-shrink: 0;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.18);
+}
+
+
 

@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>3. Bölüm: Değerlendirme Sınavı — JJJ</title>
-  <link rel="stylesheet" href="css/theme.css?v=20261219c" />
+  <link rel="stylesheet" href="css/theme.css?v=20261219d" />
 </head>
 <body>
   <header class="topbar">
@@ -36,8 +36,8 @@
 
   <footer class="site-footer" id="siteFooter"></footer>
 
-  <script src="js/config.js?v=20261219c"></script>
-  <script src="js/engine-core.js?v=20261219c"></script>
+  <script src="js/config.js?v=20261219d"></script>
+  <script src="js/engine-core.js?v=20261219d"></script>
   <script>
     (async function () {
       const quizStartedAt = Date.now();
@@ -233,7 +233,7 @@
               <span class="tag amber">${q.points} Puan</span>
             </div>
             ${q.image ? `<div class="slide-img-box"><img src="${AssemEngine.escapeHtml(q.image)}" alt="Soru ${num}" />${q.imageCaption ? `<div class="slide-img-caption">${AssemEngine.escapeHtml(q.imageCaption)}</div>` : ""}</div>` : ""}
-            ${q.svgHtml ? `<div style="margin:10px 0;text-align:center;overflow-x:auto;">${q.svgHtml}</div>` : ""}
+            ${q.svgHtml ? `<div class="svg-scene-wrap">${q.svgHtml}</div>` : ""}
             ${q.tts ? AssemEngine.tts.renderAudioBar(q.tts) : ""}
             ${q.tableHtml ? `<div style="overflow-x:auto;margin-bottom:10px;">${q.tableHtml}</div>` : ""}
             <p style="margin:0 0 12px;font-weight:700;">${promptHtml}</p>

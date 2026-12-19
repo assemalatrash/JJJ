@@ -35,7 +35,7 @@ ETKİLEŞİM, PEDAGOJİ VE TELİF KURALLARI:
 - STEM SANAL LABORATUVAR GÖREVİ KURALI (MAT, FEN, FİZ, KİM, BİY İÇİN ZORUNLU):
   * Her STEM ünitesinde en az 1 uygulamalı laboratuvar görevi slaydı ekle: `liveSim` nesnesine `"mission": { "target": "...", "prompt": "..." }` ekle ki öğrenci deneyi bizzat tamamlayarak XP/Altın kazansın; ayrıca `externalLabs` dizisiyle PhET (`?locale=tr`), JavaLab (`javalab.org/en/`), Mathigon Polypad veya oPhysics bağlantılarını ekle.
 - 4. Sınıf İngilizce (A1.3) için açık dilbilgisi terimi ve fonetik sembol KESİNLİKLE kullanılmaz; kalıplar bağlam içinde ve `tts` desteğiyle verilir.
-- GÖRSEL/SVG/LAB: %100 metinsiz özgün WebP illüstrasyonlar (`image: "assets/img/<dosya>.webp"` — yalnızca `.webp`), temiz `svgHtml`, uygun konularda görev modlu `liveSim` ve `externalLabs`.
+- %100 GÖRSEL KAPSAMA (ZORUNLU): HİÇBİR etkinlik slaydı görselsiz bırakılamaz! Her slaytta etkinliğin bağlamına, sayılarına veya kelimelerine birebir uyan %100 metinsiz özgün Nano Banana WebP illüstrasyonu (`image: "assets/img/<dosya>.webp"` + `imageCaption`), konuya özel çizilmiş renkli `svgHtml` vektörel şeması, `tableHtml` veya görev modlu `liveSim` sanal laboratuvarı BULUNMAK ZORUNDADIR (`sortBuckets` dahil tüm etkinliklerde görsel destek şarttır).
 - TELİF KURALI (KESİN): Kitaptaki hiçbir cümle, soru kökü, sayı, isim veya şekil birebir kopyalanmaz; soru mantığı %100 korunur, kurgu %100 özgünleştirilir. Platform adı "JJJ"dir; resmi kurum/yayınevi/marka adı kullanılmaz. Telif ibaresi: © 2026 Assem Alatrassh. Tüm hakları saklıdır.
 
 ÇIKTI: Yalnızca geçerli UTF-8 JSON üret.

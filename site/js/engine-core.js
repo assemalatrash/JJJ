@@ -11,102 +11,302 @@
 window.AssemEngine = (function () {
   const STORAGE_KEY = "jjj_platform_profile_v1";
 
-  // 1. Web Audio API SFX Engine (Zero external audio files needed)
+  // 1. Studio-Grade Polyphonic Web Audio Synthesizer (Master Compressor + Warm Stereo Echo + FM Bell/Marimba Voices)
   let audioCtx = null;
+  let masterBus = null;
+  let echoBus = null;
+  let noiseBuf = null;
   let sfxEnabled = true;
+  let comboCount = 0;
+
+  // Dynamically load MIT-licensed canvas-confetti (100% open-source MIT license) with offline fallback
+  if (typeof window !== "undefined" && !window.confetti) {
+    try {
+      const cs = document.createElement("script");
+      cs.src = "https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js";
+      cs.async = true;
+      cs.crossOrigin = "anonymous";
+      document.head.appendChild(cs);
+    } catch (e) {}
+  }
 
   function ensureAudio() {
     if (!sfxEnabled) return null;
     try {
       if (!audioCtx) {
         const AC = window.AudioContext || window.webkitAudioContext;
-        if (AC) audioCtx = new AC();
+        if (!AC) return null;
+        audioCtx = new AC();
+
+        // Master Dynamics Compressor for studio polish & zero clipping
+        const comp = audioCtx.createDynamicsCompressor();
+        comp.threshold.setValueAtTime(-16, audioCtx.currentTime);
+        comp.knee.setValueAtTime(20, audioCtx.currentTime);
+        comp.ratio.setValueAtTime(6, audioCtx.currentTime);
+        comp.attack.setValueAtTime(0.003, audioCtx.currentTime);
+        comp.release.setValueAtTime(0.18, audioCtx.currentTime);
+        comp.connect(audioCtx.destination);
+        masterBus = comp;
+
+        // Warm Stereo Delay/Echo Send for lush bell & harp tails
+        const delay = audioCtx.createDelay(0.5);
+        delay.delayTime.setValueAtTime(0.14, audioCtx.currentTime);
+        const fb = audioCtx.createGain();
+        fb.gain.setValueAtTime(0.24, audioCtx.currentTime);
+        const lp = audioCtx.createBiquadFilter();
+        lp.type = "lowpass";
+        lp.frequency.setValueAtTime(2600, audioCtx.currentTime);
+        const wet = audioCtx.createGain();
+        wet.gain.setValueAtTime(0.22, audioCtx.currentTime);
+        delay.connect(lp);
+        lp.connect(fb);
+        fb.connect(delay);
+        lp.connect(wet);
+        wet.connect(masterBus);
+        echoBus = delay;
+
+        // Cached soft white-noise buffer for tactile percussion & sparkle shimmer
+        const len = Math.floor(audioCtx.sampleRate * 0.35);
+        noiseBuf = audioCtx.createBuffer(1, len, audioCtx.sampleRate);
+        const data = noiseBuf.getChannelData(0);
+        for (let i = 0; i < len; i++) data[i] = (Math.random() * 2 - 1) * Math.exp(-i / (len * 0.35));
       }
       if (audioCtx && audioCtx.state === "suspended") audioCtx.resume();
       return audioCtx;
     } catch (e) { return null; }
   }
 
-  function playTone(freq, dur, type = "sine", vol = 0.12, delay = 0) {
+  // Rich harmonic note player with ADSR envelope, optional pitch sweep, stereo pan & echo send
+  function playVoice({ freq, endFreq = null, dur = 0.18, type = "sine", overtone = 0.25, vol = 0.16, delay = 0, pan = 0, sendEcho = false, lpFreq = 6000 }) {
     const ctx = ensureAudio();
-    if (!ctx) return;
+    if (!ctx || !masterBus) return;
     const now = ctx.currentTime + delay;
-    const osc = ctx.createOscillator();
-    const gain = ctx.createGain();
-    osc.type = type;
-    osc.frequency.setValueAtTime(freq, now);
-    gain.gain.setValueAtTime(0.0001, now);
-    gain.gain.exponentialRampToValueAtTime(vol, now + 0.015);
-    gain.gain.exponentialRampToValueAtTime(0.0001, now + dur);
-    osc.connect(gain);
-    gain.connect(ctx.destination);
-    osc.start(now);
-    osc.stop(now + dur + 0.02);
+
+    const filter = ctx.createBiquadFilter();
+    filter.type = "lowpass";
+    filter.frequency.setValueAtTime(lpFreq, now);
+
+    const env = ctx.createGain();
+    env.gain.setValueAtTime(0.0001, now);
+    env.gain.linearRampToValueAtTime(vol, now + 0.008);
+    env.gain.exponentialRampToValueAtTime(Math.max(0.0001, vol * 0.35), now + dur * 0.45);
+    env.gain.exponentialRampToValueAtTime(0.0001, now + dur);
+
+    let outNode = filter;
+    if (ctx.createStereoPanner && pan !== 0) {
+      const panner = ctx.createStereoPanner();
+      panner.pan.setValueAtTime(Math.max(-1, Math.min(1, pan)), now);
+      filter.connect(panner);
+      outNode = panner;
+    }
+    outNode.connect(masterBus);
+    if (sendEcho && echoBus) outNode.connect(echoBus);
+    env.connect(filter);
+
+    const osc1 = ctx.createOscillator();
+    osc1.type = type;
+    osc1.frequency.setValueAtTime(freq, now);
+    if (endFreq) osc1.frequency.exponentialRampToValueAtTime(endFreq, now + dur * 0.85);
+    osc1.connect(env);
+    osc1.start(now);
+    osc1.stop(now + dur + 0.03);
+
+    // Subtle harmonic overtone (2x octave bell shimmer)
+    if (overtone > 0) {
+      const overGain = ctx.createGain();
+      overGain.gain.setValueAtTime(overtone, now);
+      const osc2 = ctx.createOscillator();
+      osc2.type = "sine";
+      osc2.frequency.setValueAtTime(freq * 2, now);
+      if (endFreq) osc2.frequency.exponentialRampToValueAtTime(endFreq * 2, now + dur * 0.85);
+      osc2.connect(overGain);
+      overGain.connect(env);
+      osc2.start(now);
+      osc2.stop(now + dur + 0.03);
+    }
+  }
+
+  function playSparkleShimmer(delay = 0, vol = 0.06) {
+    const ctx = ensureAudio();
+    if (!ctx || !noiseBuf || !masterBus) return;
+    const now = ctx.currentTime + delay;
+    const src = ctx.createBufferSource();
+    src.buffer = noiseBuf;
+    const hp = ctx.createBiquadFilter();
+    hp.type = "bandpass";
+    hp.frequency.setValueAtTime(5200, now);
+    hp.Q.setValueAtTime(2.5, now);
+    const g = ctx.createGain();
+    g.gain.setValueAtTime(vol, now);
+    g.gain.exponentialRampToValueAtTime(0.0001, now + 0.22);
+    src.connect(hp);
+    hp.connect(g);
+    g.connect(masterBus);
+    if (echoBus) g.connect(echoBus);
+    src.start(now);
   }
 
   const sfx = {
-    click: () => playTone(540, 0.06, "triangle", 0.08),
+    // Tactile Duolingo/iOS wooden bubble-pop
+    click: () => {
+      playVoice({ freq: 880, endFreq: 340, dur: 0.048, type: "sine", overtone: 0.15, vol: 0.13, lpFreq: 3200 });
+    },
+    // Lush stereo Major-9th crystal bell arpeggio (escalates pitch slightly on combo streaks!)
     correct: () => {
-      playTone(523.25, 0.11, "triangle", 0.13, 0);
-      playTone(659.25, 0.12, "triangle", 0.13, 0.09);
-      playTone(783.99, 0.18, "triangle", 0.14, 0.18);
+      comboCount = Math.min(6, comboCount + 1);
+      const semi = Math.pow(2, ((comboCount - 1) * 0.5) / 12);
+      const notes = [523.25, 659.25, 783.99, 987.77, 1174.66]; // C5 E5 G5 B5 D6
+      notes.forEach((f, i) => {
+        playVoice({
+          freq: f * semi,
+          dur: i === notes.length - 1 ? 0.38 : 0.2,
+          type: "triangle",
+          overtone: 0.32,
+          vol: i === notes.length - 1 ? 0.18 : 0.14,
+          delay: i * 0.055,
+          pan: (i - 2) * 0.22,
+          sendEcho: true,
+          lpFreq: 5400
+        });
+      });
+      playSparkleShimmer(0.18, 0.05);
     },
+    // Encouraging soft wooden marimba double-thump (never harsh)
     wrong: () => {
-      playTone(230, 0.14, "sawtooth", 0.08, 0);
-      playTone(185, 0.18, "sawtooth", 0.08, 0.12);
+      comboCount = 0;
+      playVoice({ freq: 220, endFreq: 175, dur: 0.13, type: "triangle", overtone: 0.08, vol: 0.15, delay: 0, lpFreq: 900 });
+      playVoice({ freq: 164.81, endFreq: 130.81, dur: 0.2, type: "sine", overtone: 0.05, vol: 0.16, delay: 0.11, lpFreq: 750 });
     },
+    // Dual-detuned arcade gold coin chime
     coin: () => {
-      playTone(987.77, 0.08, "sine", 0.12, 0);
-      playTone(1318.51, 0.16, "sine", 0.12, 0.07);
+      playVoice({ freq: 987.77, dur: 0.09, type: "sine", overtone: 0.4, vol: 0.14, delay: 0, pan: -0.15, sendEcho: true });
+      playVoice({ freq: 1318.51, dur: 0.32, type: "sine", overtone: 0.45, vol: 0.16, delay: 0.065, pan: 0.15, sendEcho: true });
+      playVoice({ freq: 1322.0, dur: 0.3, type: "triangle", overtone: 0, vol: 0.07, delay: 0.07, pan: -0.1 });
     },
+    // Full polyphonic victory brass + glockenspiel + sub-bass fanfare
     fanfare: () => {
-      [523.25, 659.25, 783.99, 1046.5].forEach((f, i) => playTone(f, 0.22, "triangle", 0.14, i * 0.11));
+      const chords = [
+        { t: 0.00, dur: 0.16, notes: [261.63, 523.25, 659.25, 783.99] },
+        { t: 0.15, dur: 0.16, notes: [349.23, 587.33, 698.46, 880.00] },
+        { t: 0.30, dur: 0.18, notes: [392.00, 587.33, 783.99, 987.77] },
+        { t: 0.48, dur: 0.65, notes: [261.63, 523.25, 659.25, 783.99, 1046.50, 1318.51] }
+      ];
+      chords.forEach(ch => {
+        ch.notes.forEach((f, idx) => {
+          playVoice({
+            freq: f,
+            dur: ch.dur,
+            type: idx === 0 ? "sawtooth" : "triangle",
+            overtone: idx >= 3 ? 0.35 : 0.15,
+            vol: idx === 0 ? 0.09 : 0.11,
+            delay: ch.t,
+            pan: ((idx % 3) - 1) * 0.3,
+            sendEcho: true,
+            lpFreq: idx === 0 ? 1400 : 5800
+          });
+        });
+      });
+      playSparkleShimmer(0.48, 0.08);
     },
     toggle: () => { sfxEnabled = !sfxEnabled; return sfxEnabled; },
     isEnabled: () => sfxEnabled
   };
 
-  // 2. Confetti Celebration (Lightweight Canvas Overlay)
+  // 2. Physics-Grade Confetti, Star Bursts, Floating +XP/+Coin Badges & Mascot Cheers
   function fireConfetti(count = 75) {
+    if (typeof window !== "undefined" && typeof window.confetti === "function") {
+      try {
+        if (count <= 40) {
+          window.confetti({
+            particleCount: 38,
+            spread: 68,
+            startVelocity: 34,
+            gravity: 0.95,
+            ticks: 160,
+            origin: { y: 0.68 },
+            shapes: ["circle", "square", "star"],
+            colors: ["#2563eb", "#10b981", "#f59e0b", "#ec4899", "#06b6d4", "#a855f7"]
+          });
+        } else {
+          window.confetti({ particleCount: 65, angle: 60, spread: 62, origin: { x: 0.05, y: 0.65 } });
+          window.confetti({ particleCount: 65, angle: 120, spread: 62, origin: { x: 0.95, y: 0.65 } });
+        }
+        return;
+      } catch (e) {}
+    }
+    // Built-in multi-shape (stars, circles, ribbons) physics fallback when offline
     const canvas = document.createElement("canvas");
     canvas.style.cssText = "position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:9999;";
     document.body.appendChild(canvas);
     const ctx = canvas.getContext("2d");
     canvas.width = window.innerWidth;
     canvas.height = window.innerHeight;
-    const colors = ["#2563eb", "#10b981", "#f59e0b", "#ec4899", "#06b6d4", "#8b5cf6"];
+    const colors = ["#2563eb", "#10b981", "#f59e0b", "#ec4899", "#06b6d4", "#8b5cf6", "#fde047"];
+    const shapes = ["star", "ribbon", "circle"];
     const parts = Array.from({ length: count }, () => ({
-      x: Math.random() * canvas.width,
-      y: -20 - Math.random() * 140,
+      x: canvas.width * (0.2 + Math.random() * 0.6),
+      y: canvas.height * 0.55,
       r: 5 + Math.random() * 6,
-      vx: (Math.random() - 0.5) * 4,
-      vy: 3 + Math.random() * 5,
+      vx: (Math.random() - 0.5) * 13,
+      vy: -7 - Math.random() * 9,
       rot: Math.random() * 360,
-      vrot: (Math.random() - 0.5) * 10,
-      c: colors[Math.floor(Math.random() * colors.length)]
+      vrot: (Math.random() - 0.5) * 14,
+      shape: shapes[Math.floor(Math.random() * shapes.length)],
+      c: colors[Math.floor(Math.random() * colors.length)],
+      alpha: 1
     }));
     let frames = 0;
     function step() {
       ctx.clearRect(0, 0, canvas.width, canvas.height);
       parts.forEach(p => {
-        p.x += p.vx; p.y += p.vy; p.rot += p.vrot;
+        p.x += p.vx; p.y += p.vy; p.vy += 0.32; p.vx *= 0.985; p.rot += p.vrot;
+        if (frames > 75) p.alpha = Math.max(0, p.alpha - 0.025);
         ctx.save();
+        ctx.globalAlpha = p.alpha;
         ctx.translate(p.x, p.y);
         ctx.rotate(p.rot * Math.PI / 180);
         ctx.fillStyle = p.c;
-        ctx.fillRect(-p.r / 2, -p.r / 2, p.r, p.r * 0.65);
+        if (p.shape === "circle") {
+          ctx.beginPath(); ctx.arc(0, 0, p.r * 0.6, 0, Math.PI * 2); ctx.fill();
+        } else if (p.shape === "star") {
+          ctx.beginPath();
+          for (let s = 0; s < 5; s++) {
+            ctx.lineTo(Math.cos((18 + s * 72) * Math.PI / 180) * p.r, -Math.sin((18 + s * 72) * Math.PI / 180) * p.r);
+            ctx.lineTo(Math.cos((54 + s * 72) * Math.PI / 180) * p.r * 0.45, -Math.sin((54 + s * 72) * Math.PI / 180) * p.r * 0.45);
+          }
+          ctx.closePath(); ctx.fill();
+        } else {
+          ctx.fillRect(-p.r / 2, -p.r / 2, p.r * 1.2, p.r * 0.55);
+        }
         ctx.restore();
       });
       frames++;
-      if (frames < 120) requestAnimationFrame(step);
+      if (frames < 125) requestAnimationFrame(step);
       else canvas.remove();
     }
     requestAnimationFrame(step);
   }
 
-
-  // 2b. Celebratory Fireworks Canvas Overlay (Multi-burst, smooth & joyful)
+  // 2b. Celebratory Fireworks Canvas Overlay
   function fireFireworks(bursts = 5) {
+    if (typeof window !== "undefined" && typeof window.confetti === "function") {
+      for (let b = 0; b < bursts; b++) {
+        setTimeout(() => {
+          try {
+            window.confetti({
+              particleCount: 48,
+              spread: 360,
+              startVelocity: 28,
+              decay: 0.92,
+              scalar: 1.15,
+              shapes: ["star", "circle"],
+              origin: { x: 0.2 + Math.random() * 0.6, y: 0.2 + Math.random() * 0.35 }
+            });
+          } catch (e) {}
+        }, b * 240);
+      }
+      return;
+    }
     const canvas = document.createElement("canvas");
     canvas.style.cssText = "position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:9999;";
     document.body.appendChild(canvas);
@@ -124,35 +324,21 @@ window.AssemEngine = (function () {
         for (let i = 0; i < 36; i++) {
           const ang = (Math.PI * 2 * i) / 36 + (Math.random() - 0.5) * 0.15;
           const spd = 2.2 + Math.random() * 4.5;
-          sparks.push({
-            x: cx, y: cy,
-            vx: Math.cos(ang) * spd,
-            vy: Math.sin(ang) * spd,
-            alpha: 1,
-            r: 2.5 + Math.random() * 2.5,
-            c: color
-          });
+          sparks.push({ x: cx, y: cy, vx: Math.cos(ang) * spd, vy: Math.sin(ang) * spd, alpha: 1, r: 2.5 + Math.random() * 2.5, c: color });
         }
       }, delayMs);
     }
 
     for (let b = 0; b < bursts; b++) spawnBurst(b * 260);
-
     let frames = 0;
     function tick() {
       ctx.clearRect(0, 0, canvas.width, canvas.height);
       for (let i = sparks.length - 1; i >= 0; i--) {
         const s = sparks[i];
-        s.x += s.vx;
-        s.y += s.vy;
-        s.vy += 0.06; // gravity
-        s.alpha -= 0.017;
+        s.x += s.vx; s.y += s.vy; s.vy += 0.06; s.alpha -= 0.017;
         if (s.alpha <= 0) { sparks.splice(i, 1); continue; }
-        ctx.globalAlpha = s.alpha;
-        ctx.fillStyle = s.c;
-        ctx.beginPath();
-        ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
-        ctx.fill();
+        ctx.globalAlpha = s.alpha; ctx.fillStyle = s.c;
+        ctx.beginPath(); ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2); ctx.fill();
       }
       ctx.globalAlpha = 1;
       frames++;
@@ -162,17 +348,58 @@ window.AssemEngine = (function () {
     requestAnimationFrame(tick);
   }
 
-  // Mini non-distracting celebration on each correct step
-  function celebrateStep() {
-    sfx.correct();
-    fireConfetti(28);
+  // Floating +XP / +Coins 3D Arcade Popup & Mascot Companion Cheer
+  const MASCOT_CHEERS = [
+    "Harika gidiyorsun Kâşif! 🚀",
+    "Süper hamle! Zekân parlıyor! ✨",
+    "Tam isabet! Böyle devam! 🌟",
+    "Bilim ve bilgi kahramanı! 🏆",
+    "Muhteşem çözüm! 🔥"
+  ];
+
+  function spawnFloatingReward(xpGain, coinGain) {
+    if (typeof document === "undefined" || (!xpGain && !coinGain)) return;
+    const badge = document.createElement("div");
+    badge.className = "floating-reward-popup";
+    badge.innerHTML = `${xpGain > 0 ? `<span class="fr-xp">⚡ +${xpGain} XP</span>` : ""}${coinGain > 0 ? `<span class="fr-coin">🪙 +${coinGain}</span>` : ""}`;
+    document.body.appendChild(badge);
+    setTimeout(() => badge.remove(), 1450);
   }
 
-  // Big celebration on stage completion
+  function showMascotCheer(customText) {
+    if (typeof document === "undefined") return;
+    const old = document.getElementById("jjjMascotToast");
+    if (old) old.remove();
+    const p = loadProfile();
+    const av = getAvatarObj(p.avatarId);
+    const comp = getEquippedCompanion(p);
+    const msg = customText || MASCOT_CHEERS[Math.floor(Math.random() * MASCOT_CHEERS.length)];
+    const el = document.createElement("div");
+    el.id = "jjjMascotToast";
+    el.className = "mascot-cheer-toast";
+    el.innerHTML = `
+      <div class="mascot-cheer-avatar" style="background:${av.bg};">${av.emoji}</div>
+      <div>
+        <div style="font-weight:900;font-size:0.86rem;">${escapeHtml(p.name || av.name)} ${comp}</div>
+        <div style="font-size:0.84rem;">${escapeHtml(msg)}</div>
+      </div>
+    `;
+    document.body.appendChild(el);
+    setTimeout(() => { if (el.parentNode) el.classList.add("hide"); }, 2300);
+    setTimeout(() => { if (el.parentNode) el.remove(); }, 2700);
+  }
+
+  function celebrateStep() {
+    sfx.correct();
+    fireConfetti(32);
+    showMascotCheer();
+  }
+
   function celebrateStage() {
     sfx.fanfare();
-    fireConfetti(85);
+    fireConfetti(95);
     fireFireworks(6);
+    showMascotCheer("Bölümü Şampiyon Gibi Tamamladın! 🏆🎉");
   }
 
   // Helper to render External Interactive Lab(s) (PhET, JavaLab, Mathigon, oPhysics, GeoGebra)
@@ -1524,8 +1751,13 @@ window.AssemEngine = (function () {
     p.xp = (p.xp || 0) + (xpGain || 0);
     p.coins = (p.coins || 0) + (coinGain || 0);
     saveProfile(p);
-    if (coinGain > 0) sfx.coin();
+    if (coinGain > 0) setTimeout(() => sfx.coin(), 140);
+    spawnFloatingReward(xpGain, coinGain);
     renderTopbarHUD();
+    const hudEl = document.getElementById("hudMount");
+    if (hudEl) {
+      hudEl.querySelectorAll(".hud-pill.xp, .hud-pill.coins").forEach(el => pulseEl(el, "anim-pop"));
+    }
     return p;
   }
 

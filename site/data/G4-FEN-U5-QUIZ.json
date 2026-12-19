@@ -28,7 +28,8 @@
             "Hızlanır"
           ],
           "answerIndex": 3,
-          "explanation": "Hareket yönünde uygulanan kuvvet cismi hızlandırır."
+          "explanation": "Hareket yönünde uygulanan kuvvet cismi hızlandırır.",
+          "svgHtml": "<svg viewBox=\"0 0 640 172\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #fca5a5;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#fef2f2\"/><stop offset=\"100%\" stop-color=\"#dbeafe\"/></linearGradient></defs><rect width=\"640\" height=\"172\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#b91c1c\">🧲 Kuvvet ve Mıknatıs Kutupları — Bölüm 1: Kuvvetin Etkileri ve M…</text><rect x=\"48\" y=\"64\" width=\"105\" height=\"52\" rx=\"8\" fill=\"#ef4444\"/><text x=\"100\" y=\"97\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#fff\">N</text><rect x=\"153\" y=\"64\" width=\"105\" height=\"52\" rx=\"8\" fill=\"#2563eb\"/><text x=\"205\" y=\"97\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#fff\">S</text><text x=\"320\" y=\"96\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#16a34a\">⇄ Çeker</text><rect x=\"382\" y=\"64\" width=\"105\" height=\"52\" rx=\"8\" fill=\"#ef4444\"/><text x=\"434\" y=\"97\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#fff\">N</text><rect x=\"487\" y=\"64\" width=\"105\" height=\"52\" rx=\"8\" fill=\"#2563eb\"/><text x=\"539\" y=\"97\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#fff\">S</text><text x=\"320\" y=\"148\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">Zıt kutuplar (N–S) birbirini çeker • Aynı kutuplar (N–N, S–S) birbirini iter • Demir, nikel, kobaltı çeker.</text></svg>"
         },
         {
           "id": "q2",
@@ -42,7 +43,9 @@
             "Oyun hamuru"
           ],
           "answerIndex": 0,
-          "explanation": "Lastik bant çekilip bırakıldığında eski şekline döner."
+          "explanation": "Lastik bant çekilip bırakıldığında eski şekline döner.",
+          "image": "assets/img/g4_fen_lab_scene.webp",
+          "imageCaption": "Işık prizması, basit elektrik devresi ve mıknatıs deneyi."
         },
         {
           "id": "q3",
@@ -65,7 +68,8 @@
           "points": 7,
           "prompt": "Bir çubuk mıknatıs üç parçaya bölündüğünde her parçanın yeniden N ve S kutbu olur.",
           "answer": true,
-          "explanation": "Doğru! Mıknatıs ne kadar bölünürse bölünsün her parçada iki kutup oluşur."
+          "explanation": "Doğru! Mıknatıs ne kadar bölünürse bölünsün her parçada iki kutup oluşur.",
+          "svgHtml": "<svg viewBox=\"0 0 640 172\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #fca5a5;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#fef2f2\"/><stop offset=\"100%\" stop-color=\"#dbeafe\"/></linearGradient></defs><rect width=\"640\" height=\"172\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#b91c1c\">🧲 Kuvvet ve Mıknatıs Kutupları — Bölüm 1: Kuvvetin Etkileri ve M…</text><rect x=\"48\" y=\"64\" width=\"105\" height=\"52\" rx=\"8\" fill=\"#ef4444\"/><text x=\"100\" y=\"97\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#fff\">N</text><rect x=\"153\" y=\"64\" width=\"105\" height=\"52\" rx=\"8\" fill=\"#2563eb\"/><text x=\"205\" y=\"97\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#fff\">S</text><text x=\"320\" y=\"96\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#16a34a\">⇄ Çeker</text><rect x=\"382\" y=\"64\" width=\"105\" height=\"52\" rx=\"8\" fill=\"#ef4444\"/><text x=\"434\" y=\"97\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#fff\">N</text><rect x=\"487\" y=\"64\" width=\"105\" height=\"52\" rx=\"8\" fill=\"#2563eb\"/><text x=\"539\" y=\"97\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#fff\">S</text><text x=\"320\" y=\"148\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">Zıt kutuplar (N–S) birbirini çeker • Aynı kutuplar (N–N, S–S) birbirini iter • Demir, nikel, kobaltı çeker.</text></svg>"
         },
         {
           "id": "q5",
@@ -79,7 +83,8 @@
             "Yalnızca üst yüzeyi"
           ],
           "answerIndex": 2,
-          "explanation": "Manyetik çekim gücü kutup uçlarında en yüksektir."
+          "explanation": "Manyetik çekim gücü kutup uçlarında en yüksektir.",
+          "svgHtml": "<svg viewBox=\"0 0 640 172\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #fca5a5;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#fef2f2\"/><stop offset=\"100%\" stop-color=\"#dbeafe\"/></linearGradient></defs><rect width=\"640\" height=\"172\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#b91c1c\">🧲 Kuvvet ve Mıknatıs Kutupları — Bölüm 1: Kuvvetin Etkileri ve M…</text><rect x=\"48\" y=\"64\" width=\"105\" height=\"52\" rx=\"8\" fill=\"#ef4444\"/><text x=\"100\" y=\"97\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#fff\">N</text><rect x=\"153\" y=\"64\" width=\"105\" height=\"52\" rx=\"8\" fill=\"#2563eb\"/><text x=\"205\" y=\"97\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#fff\">S</text><text x=\"320\" y=\"96\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#16a34a\">⇄ Çeker</text><rect x=\"382\" y=\"64\" width=\"105\" height=\"52\" rx=\"8\" fill=\"#ef4444\"/><text x=\"434\" y=\"97\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#fff\">N</text><rect x=\"487\" y=\"64\" width=\"105\" height=\"52\" rx=\"8\" fill=\"#2563eb\"/><text x=\"539\" y=\"97\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#fff\">S</text><text x=\"320\" y=\"148\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">Zıt kutuplar (N–S) birbirini çeker • Aynı kutuplar (N–N, S–S) birbirini iter • Demir, nikel, kobaltı çeker.</text></svg>"
         },
         {
           "id": "q6",
@@ -93,7 +98,8 @@
             "ses"
           ],
           "answer": "temas",
-          "explanation": "Manyetik kuvvet temas gerektirmeyen bir kuvvettir."
+          "explanation": "Manyetik kuvvet temas gerektirmeyen bir kuvvettir.",
+          "svgHtml": "<svg viewBox=\"0 0 640 172\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #fca5a5;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#fef2f2\"/><stop offset=\"100%\" stop-color=\"#dbeafe\"/></linearGradient></defs><rect width=\"640\" height=\"172\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#b91c1c\">🧲 Kuvvet ve Mıknatıs Kutupları — Bölüm 1: Kuvvetin Etkileri ve M…</text><rect x=\"48\" y=\"64\" width=\"105\" height=\"52\" rx=\"8\" fill=\"#ef4444\"/><text x=\"100\" y=\"97\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#fff\">N</text><rect x=\"153\" y=\"64\" width=\"105\" height=\"52\" rx=\"8\" fill=\"#2563eb\"/><text x=\"205\" y=\"97\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#fff\">S</text><text x=\"320\" y=\"96\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#16a34a\">⇄ Çeker</text><rect x=\"382\" y=\"64\" width=\"105\" height=\"52\" rx=\"8\" fill=\"#ef4444\"/><text x=\"434\" y=\"97\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#fff\">N</text><rect x=\"487\" y=\"64\" width=\"105\" height=\"52\" rx=\"8\" fill=\"#2563eb\"/><text x=\"539\" y=\"97\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#fff\">S</text><text x=\"320\" y=\"148\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">Zıt kutuplar (N–S) birbirini çeker • Aynı kutuplar (N–N, S–S) birbirini iter • Demir, nikel, kobaltı çeker.</text></svg>"
         },
         {
           "id": "q7",
@@ -107,7 +113,9 @@
             "Demir, nikel, kobalt"
           ],
           "answerIndex": 3,
-          "explanation": "Mıknatıs demir, nikel ve kobaltı (ve çeliği) çeker."
+          "explanation": "Mıknatıs demir, nikel ve kobaltı (ve çeliği) çeker.",
+          "image": "assets/img/g4_fen_lab_scene.webp",
+          "imageCaption": "Işık prizması, basit elektrik devresi ve mıknatıs deneyi."
         }
       ]
     },
@@ -126,7 +134,8 @@
             "Büyüteç"
           ],
           "answerIndex": 0,
-          "explanation": "Pusula içindeki mıknatıs ibresi Kuzey-Güney doğrultusunu gösterir."
+          "explanation": "Pusula içindeki mıknatıs ibresi Kuzey-Güney doğrultusunu gösterir.",
+          "svgHtml": "<svg viewBox=\"0 0 640 172\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #fca5a5;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#fef2f2\"/><stop offset=\"100%\" stop-color=\"#dbeafe\"/></linearGradient></defs><rect width=\"640\" height=\"172\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#b91c1c\">🧲 Kuvvet ve Mıknatıs Kutupları — Bölüm 2: Mıknatısın Kullanım Al…</text><rect x=\"48\" y=\"64\" width=\"105\" height=\"52\" rx=\"8\" fill=\"#ef4444\"/><text x=\"100\" y=\"97\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#fff\">N</text><rect x=\"153\" y=\"64\" width=\"105\" height=\"52\" rx=\"8\" fill=\"#2563eb\"/><text x=\"205\" y=\"97\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#fff\">S</text><text x=\"320\" y=\"96\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#16a34a\">⇄ Çeker</text><rect x=\"382\" y=\"64\" width=\"105\" height=\"52\" rx=\"8\" fill=\"#ef4444\"/><text x=\"434\" y=\"97\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#fff\">N</text><rect x=\"487\" y=\"64\" width=\"105\" height=\"52\" rx=\"8\" fill=\"#2563eb\"/><text x=\"539\" y=\"97\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#fff\">S</text><text x=\"320\" y=\"148\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">Zıt kutuplar (N–S) birbirini çeker • Aynı kutuplar (N–N, S–S) birbirini iter • Demir, nikel, kobaltı çeker.</text></svg>"
         },
         {
           "id": "q9",
@@ -134,7 +143,8 @@
           "points": 7,
           "prompt": "Bakır tel ve altın bilezik birer metal oldukları için mıknatıs tarafından güçlü biçimde çekilir.",
           "answer": false,
-          "explanation": "Yanlış! Mıknatıs her metali çekmez; bakır ve altını çekmez."
+          "explanation": "Yanlış! Mıknatıs her metali çekmez; bakır ve altını çekmez.",
+          "svgHtml": "<svg viewBox=\"0 0 640 172\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #fca5a5;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#fef2f2\"/><stop offset=\"100%\" stop-color=\"#dbeafe\"/></linearGradient></defs><rect width=\"640\" height=\"172\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#b91c1c\">🧲 Kuvvet ve Mıknatıs Kutupları — Bölüm 2: Mıknatısın Kullanım Al…</text><rect x=\"48\" y=\"64\" width=\"105\" height=\"52\" rx=\"8\" fill=\"#ef4444\"/><text x=\"100\" y=\"97\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#fff\">N</text><rect x=\"153\" y=\"64\" width=\"105\" height=\"52\" rx=\"8\" fill=\"#2563eb\"/><text x=\"205\" y=\"97\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#fff\">S</text><text x=\"320\" y=\"96\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#16a34a\">⇄ Çeker</text><rect x=\"382\" y=\"64\" width=\"105\" height=\"52\" rx=\"8\" fill=\"#ef4444\"/><text x=\"434\" y=\"97\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#fff\">N</text><rect x=\"487\" y=\"64\" width=\"105\" height=\"52\" rx=\"8\" fill=\"#2563eb\"/><text x=\"539\" y=\"97\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#fff\">S</text><text x=\"320\" y=\"148\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">Zıt kutuplar (N–S) birbirini çeker • Aynı kutuplar (N–N, S–S) birbirini iter • Demir, nikel, kobaltı çeker.</text></svg>"
         },
         {
           "id": "q10",
@@ -148,7 +158,8 @@
             "Tahta kalem"
           ],
           "answerIndex": 1,
-          "explanation": "Mıknatıslar elektronik cihazlara ve manyetik kartlara zarar verebilir."
+          "explanation": "Mıknatıslar elektronik cihazlara ve manyetik kartlara zarar verebilir.",
+          "svgHtml": "<svg viewBox=\"0 0 640 172\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #fca5a5;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#fef2f2\"/><stop offset=\"100%\" stop-color=\"#dbeafe\"/></linearGradient></defs><rect width=\"640\" height=\"172\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#b91c1c\">🧲 Kuvvet ve Mıknatıs Kutupları — Bölüm 2: Mıknatısın Kullanım Al…</text><rect x=\"48\" y=\"64\" width=\"105\" height=\"52\" rx=\"8\" fill=\"#ef4444\"/><text x=\"100\" y=\"97\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#fff\">N</text><rect x=\"153\" y=\"64\" width=\"105\" height=\"52\" rx=\"8\" fill=\"#2563eb\"/><text x=\"205\" y=\"97\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#fff\">S</text><text x=\"320\" y=\"96\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#16a34a\">⇄ Çeker</text><rect x=\"382\" y=\"64\" width=\"105\" height=\"52\" rx=\"8\" fill=\"#ef4444\"/><text x=\"434\" y=\"97\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#fff\">N</text><rect x=\"487\" y=\"64\" width=\"105\" height=\"52\" rx=\"8\" fill=\"#2563eb\"/><text x=\"539\" y=\"97\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#fff\">S</text><text x=\"320\" y=\"148\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">Zıt kutuplar (N–S) birbirini çeker • Aynı kutuplar (N–N, S–S) birbirini iter • Demir, nikel, kobaltı çeker.</text></svg>"
         },
         {
           "id": "q11",
@@ -162,7 +173,8 @@
             "Isıtarak"
           ],
           "answerIndex": 2,
-          "explanation": "Mıknatıs demir toplu iğneleri çeker, talaş kutuda kalır."
+          "explanation": "Mıknatıs demir toplu iğneleri çeker, talaş kutuda kalır.",
+          "svgHtml": "<svg viewBox=\"0 0 640 172\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #fca5a5;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#fef2f2\"/><stop offset=\"100%\" stop-color=\"#dbeafe\"/></linearGradient></defs><rect width=\"640\" height=\"172\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#b91c1c\">🧲 Kuvvet ve Mıknatıs Kutupları — Bölüm 2: Mıknatısın Kullanım Al…</text><rect x=\"48\" y=\"64\" width=\"105\" height=\"52\" rx=\"8\" fill=\"#ef4444\"/><text x=\"100\" y=\"97\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#fff\">N</text><rect x=\"153\" y=\"64\" width=\"105\" height=\"52\" rx=\"8\" fill=\"#2563eb\"/><text x=\"205\" y=\"97\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#fff\">S</text><text x=\"320\" y=\"96\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#16a34a\">⇄ Çeker</text><rect x=\"382\" y=\"64\" width=\"105\" height=\"52\" rx=\"8\" fill=\"#ef4444\"/><text x=\"434\" y=\"97\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#fff\">N</text><rect x=\"487\" y=\"64\" width=\"105\" height=\"52\" rx=\"8\" fill=\"#2563eb\"/><text x=\"539\" y=\"97\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#fff\">S</text><text x=\"320\" y=\"148\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">Zıt kutuplar (N–S) birbirini çeker • Aynı kutuplar (N–N, S–S) birbirini iter • Demir, nikel, kobaltı çeker.</text></svg>"
         },
         {
           "id": "q12",
@@ -170,7 +182,8 @@
           "points": 7,
           "prompt": "Hastanelerdeki MR cihazları ve bazı hızlı trenler (Maglev) mıknatısların çalışma ilkesinden yararlanır.",
           "answer": true,
-          "explanation": "Doğru! Güçlü elektromıknatıslar tıp ve ulaşımda kullanılır."
+          "explanation": "Doğru! Güçlü elektromıknatıslar tıp ve ulaşımda kullanılır.",
+          "svgHtml": "<svg viewBox=\"0 0 640 172\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #fca5a5;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#fef2f2\"/><stop offset=\"100%\" stop-color=\"#dbeafe\"/></linearGradient></defs><rect width=\"640\" height=\"172\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#b91c1c\">🧲 Kuvvet ve Mıknatıs Kutupları — Bölüm 2: Mıknatısın Kullanım Al…</text><rect x=\"48\" y=\"64\" width=\"105\" height=\"52\" rx=\"8\" fill=\"#ef4444\"/><text x=\"100\" y=\"97\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#fff\">N</text><rect x=\"153\" y=\"64\" width=\"105\" height=\"52\" rx=\"8\" fill=\"#2563eb\"/><text x=\"205\" y=\"97\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#fff\">S</text><text x=\"320\" y=\"96\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#16a34a\">⇄ Çeker</text><rect x=\"382\" y=\"64\" width=\"105\" height=\"52\" rx=\"8\" fill=\"#ef4444\"/><text x=\"434\" y=\"97\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#fff\">N</text><rect x=\"487\" y=\"64\" width=\"105\" height=\"52\" rx=\"8\" fill=\"#2563eb\"/><text x=\"539\" y=\"97\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#fff\">S</text><text x=\"320\" y=\"148\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">Zıt kutuplar (N–S) birbirini çeker • Aynı kutuplar (N–N, S–S) birbirini iter • Demir, nikel, kobaltı çeker.</text></svg>"
         },
         {
           "id": "q13",
@@ -184,7 +197,8 @@
             "Bakır teli bükerek halka yapmak"
           ],
           "answerIndex": 3,
-          "explanation": "Teli bükmek cismin şeklini değiştirir."
+          "explanation": "Teli bükmek cismin şeklini değiştirir.",
+          "svgHtml": "<svg viewBox=\"0 0 640 172\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #fca5a5;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#fef2f2\"/><stop offset=\"100%\" stop-color=\"#dbeafe\"/></linearGradient></defs><rect width=\"640\" height=\"172\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#b91c1c\">🧲 Kuvvet ve Mıknatıs Kutupları — Bölüm 2: Mıknatısın Kullanım Al…</text><rect x=\"48\" y=\"64\" width=\"105\" height=\"52\" rx=\"8\" fill=\"#ef4444\"/><text x=\"100\" y=\"97\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#fff\">N</text><rect x=\"153\" y=\"64\" width=\"105\" height=\"52\" rx=\"8\" fill=\"#2563eb\"/><text x=\"205\" y=\"97\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#fff\">S</text><text x=\"320\" y=\"96\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#16a34a\">⇄ Çeker</text><rect x=\"382\" y=\"64\" width=\"105\" height=\"52\" rx=\"8\" fill=\"#ef4444\"/><text x=\"434\" y=\"97\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#fff\">N</text><rect x=\"487\" y=\"64\" width=\"105\" height=\"52\" rx=\"8\" fill=\"#2563eb\"/><text x=\"539\" y=\"97\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#fff\">S</text><text x=\"320\" y=\"148\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">Zıt kutuplar (N–S) birbirini çeker • Aynı kutuplar (N–N, S–S) birbirini iter • Demir, nikel, kobaltı çeker.</text></svg>"
         },
         {
           "id": "q14",
@@ -198,7 +212,8 @@
             "Mıknatıs sadece su içinde çalışır."
           ],
           "answerIndex": 0,
-          "explanation": "Manyetik kuvvet kâğıt, cam gibi ince manyetik olmayan maddelerden geçerek etki eder."
+          "explanation": "Manyetik kuvvet kâğıt, cam gibi ince manyetik olmayan maddelerden geçerek etki eder.",
+          "svgHtml": "<svg viewBox=\"0 0 640 172\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #fca5a5;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#fef2f2\"/><stop offset=\"100%\" stop-color=\"#dbeafe\"/></linearGradient></defs><rect width=\"640\" height=\"172\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#b91c1c\">🧲 Kuvvet ve Mıknatıs Kutupları — Bölüm 2: Mıknatısın Kullanım Al…</text><rect x=\"48\" y=\"64\" width=\"105\" height=\"52\" rx=\"8\" fill=\"#ef4444\"/><text x=\"100\" y=\"97\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#fff\">N</text><rect x=\"153\" y=\"64\" width=\"105\" height=\"52\" rx=\"8\" fill=\"#2563eb\"/><text x=\"205\" y=\"97\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#fff\">S</text><text x=\"320\" y=\"96\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#16a34a\">⇄ Çeker</text><rect x=\"382\" y=\"64\" width=\"105\" height=\"52\" rx=\"8\" fill=\"#ef4444\"/><text x=\"434\" y=\"97\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#fff\">N</text><rect x=\"487\" y=\"64\" width=\"105\" height=\"52\" rx=\"8\" fill=\"#2563eb\"/><text x=\"539\" y=\"97\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#fff\">S</text><text x=\"320\" y=\"148\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">Zıt kutuplar (N–S) birbirini çeker • Aynı kutuplar (N–N, S–S) birbirini iter • Demir, nikel, kobaltı çeker.</text></svg>"
         }
       ]
     }

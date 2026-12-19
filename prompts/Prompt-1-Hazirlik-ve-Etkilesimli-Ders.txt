@@ -34,9 +34,10 @@ ETKİLEŞİM VE SESLENDİRME ŞEMASI:
     - `conceptPuzzle`: `{ type: "conceptPuzzle", mode: "discovery", title, prompt, items: [{ word, icon, clue, keyIndex: 0 }], explanation }`
 - Yabancı dil derslerinde slayt düzeyinde `s.tts`, kart düzeyinde `c.tts`, etkinlik düzeyinde `act.tts` ve `speakOptions: true` özelliklerini aktif kullan.
 
-GÖRSEL, SVG VE SANAL LABORATUVAR KURALLARI (MAT, FEN, FİZ, KİM, BİY İÇİN ZORUNLU):
-- Yapay Zekâ Görselleri (Nano Banana Gemini): Konuya uygun, %100 METİNSİZ (no text, no labels, no watermarks), telifsiz özgün WebP illüstrasyonlar üret (`image: "assets/img/<dosya>.webp"` — PNG veya JPG değil, yalnızca `.webp`).
-- Vektörel Çizimler (`svgHtml`): Şema, harita, saat, hava durumu, deney, kesir veya görsel kelime kartı için temiz inline SVG ekle.
+GÖRSEL YOĞUNLUK (%100 GÖRSEL KAPSAMA ZORUNLULUĞU), SVG VE SANAL LABORATUVAR KURALLARI:
+- %100 GÖRSEL KAPSAMA (ZORUNLU): Öğrenciler görsellerle öğrenmeyi çok sever; bu nedenle HİÇBİR slayt görselsiz bırakılamaz! Her slaytta bağlama birebir uyan bir Nano Banana `.webp` sahne görseli (`image` + `imageCaption`), konuya özel çizilmiş zengin renkli bir `svgHtml` diyagramı veya etkileşimli `liveSim` sanal laboratuvarı BULUNMAK ZORUNDADIR.
+- Yapay Zekâ Görselleri (Nano Banana Gemini): Konuya uygun, %100 METİNSİZ (no text, no labels, no watermarks), telifsiz özgün 16:9 WebP illüstrasyonlar üret (`image: "assets/img/<dosya>.webp"` — PNG veya JPG değil, yalnızca `.webp`).
+- Vektörel Çizimler (`svgHtml`): Her slaydın bağlamına özel (kesir modeli, saat, açıölçer, basamak tablosu, deney düzeneği, trafik levhaları, pusula, hikâye/noktalama haritası, harekeli Arapça kelime kartı veya İngilizce konuşma balonu sahnesi) temiz, renkli ve pedagojik inline SVG ekle.
 - Yerleşik Sanal Canvas Laboratuvarı (`liveSim` — BÖLÜM 1'de Serbest Keşif Modu, `mission` olmadan):
   * Desteklenen sahneler: `science_method`, `nutrition_plate`, `earth_orbit`, `matter_lab`, `force_effects`, `magnet_lab`, `electric_circuit`, `light_sound_lab`, `eco_city`, `place_value`, `mental_math`, `math_array`, `balance_scale`, `fraction_lab`, `angle_symmetry`, `perimeter_area` (lise FİZ/KİM/BİY için yeni sahne gerektiğinde `AssemLiveSims.registerScene` ile eklenir).
 - Harici Etkileşimli Sanal Laboratuvarlar (`externalLabs: [...]` dizisi — STEM derslerinde en az 1–2 güvenilir kaynak ZORUNLU):

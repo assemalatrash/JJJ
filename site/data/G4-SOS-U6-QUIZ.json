@@ -43,7 +43,9 @@
             "Yalnızca 12 yaşına kadar olanlar"
           ],
           "answerIndex": 0,
-          "explanation": "18 yaşını doldurmamış herkes çocuktur."
+          "explanation": "18 yaşını doldurmamış herkes çocuktur.",
+          "image": "assets/img/g4_sos_community_tech_scene.webp",
+          "imageCaption": "Küresel kültürler, demokratik katılım, teknoloji ve bilinçli bütçe yönetimi."
         },
         {
           "id": "q3",
@@ -57,7 +59,8 @@
             "Oyun hakkı (Madde 31)"
           ],
           "answerIndex": 1,
-          "explanation": "Madde 28 eğitim hakkını güvence altına alır."
+          "explanation": "Madde 28 eğitim hakkını güvence altına alır.",
+          "svgHtml": "<svg viewBox=\"0 0 640 172\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #93c5fd;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#eff6ff\"/><stop offset=\"100%\" stop-color=\"#fef3c7\"/></linearGradient></defs><rect width=\"640\" height=\"172\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#1e3a8a\">🗳️ Yaşayan Demokrasimiz — Bölüm 1: Çocuk Hakları ve Sor…</text><rect x=\"24\" y=\"52\" width=\"138\" height=\"96\" rx=\"14\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><text x=\"93\" y=\"88\" text-anchor=\"middle\" font-size=\"24\">🛡️</text><text x=\"93\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#2563eb\">Çocuk Hakları</text><rect x=\"174\" y=\"52\" width=\"138\" height=\"96\" rx=\"14\" fill=\"#ffffff\" stroke=\"#16a34a\" stroke-width=\"2.5\"/><text x=\"243\" y=\"88\" text-anchor=\"middle\" font-size=\"24\">✅</text><text x=\"243\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#16a34a\">Sorumluluk</text><rect x=\"324\" y=\"52\" width=\"138\" height=\"96\" rx=\"14\" fill=\"#ffffff\" stroke=\"#7c3aed\" stroke-width=\"2.5\"/><text x=\"393\" y=\"88\" text-anchor=\"middle\" font-size=\"24\">🗳️</text><text x=\"393\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#7c3aed\">Seçme & Seçilme</text><rect x=\"474\" y=\"52\" width=\"138\" height=\"96\" rx=\"14\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><text x=\"543\" y=\"88\" text-anchor=\"middle\" font-size=\"24\">🏛️</text><text x=\"543\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\">Millî Egemenlik</text></svg>"
         },
         {
           "id": "q4",
@@ -65,7 +68,8 @@
           "points": 7,
           "prompt": "Çocukların ağır işlerde çalıştırılması ve ekonomik olarak sömürülmesi Çocuk Haklarına Dair Sözleşme'ye göre yasaktır.",
           "answer": true,
-          "explanation": "Doğru! Madde 32 çocukları ekonomik sömürüden korur."
+          "explanation": "Doğru! Madde 32 çocukları ekonomik sömürüden korur.",
+          "svgHtml": "<svg viewBox=\"0 0 640 172\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #93c5fd;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#eff6ff\"/><stop offset=\"100%\" stop-color=\"#fef3c7\"/></linearGradient></defs><rect width=\"640\" height=\"172\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#1e3a8a\">🗳️ Yaşayan Demokrasimiz — Bölüm 1: Çocuk Hakları ve Sor…</text><rect x=\"24\" y=\"52\" width=\"138\" height=\"96\" rx=\"14\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><text x=\"93\" y=\"88\" text-anchor=\"middle\" font-size=\"24\">🛡️</text><text x=\"93\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#2563eb\">Çocuk Hakları</text><rect x=\"174\" y=\"52\" width=\"138\" height=\"96\" rx=\"14\" fill=\"#ffffff\" stroke=\"#16a34a\" stroke-width=\"2.5\"/><text x=\"243\" y=\"88\" text-anchor=\"middle\" font-size=\"24\">✅</text><text x=\"243\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#16a34a\">Sorumluluk</text><rect x=\"324\" y=\"52\" width=\"138\" height=\"96\" rx=\"14\" fill=\"#ffffff\" stroke=\"#7c3aed\" stroke-width=\"2.5\"/><text x=\"393\" y=\"88\" text-anchor=\"middle\" font-size=\"24\">🗳️</text><text x=\"393\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#7c3aed\">Seçme & Seçilme</text><rect x=\"474\" y=\"52\" width=\"138\" height=\"96\" rx=\"14\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><text x=\"543\" y=\"88\" text-anchor=\"middle\" font-size=\"24\">🏛️</text><text x=\"543\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\">Millî Egemenlik</text></svg>"
         },
         {
           "id": "q5",
@@ -79,7 +83,8 @@
             "24 Temmuz 1923"
           ],
           "answerIndex": 2,
-          "explanation": "10 Aralık Dünya İnsan Hakları Günüdür."
+          "explanation": "10 Aralık Dünya İnsan Hakları Günüdür.",
+          "svgHtml": "<svg viewBox=\"0 0 640 172\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #93c5fd;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#eff6ff\"/><stop offset=\"100%\" stop-color=\"#fef3c7\"/></linearGradient></defs><rect width=\"640\" height=\"172\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#1e3a8a\">🗳️ Yaşayan Demokrasimiz — Bölüm 1: Çocuk Hakları ve Sor…</text><rect x=\"24\" y=\"52\" width=\"138\" height=\"96\" rx=\"14\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><text x=\"93\" y=\"88\" text-anchor=\"middle\" font-size=\"24\">🛡️</text><text x=\"93\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#2563eb\">Çocuk Hakları</text><rect x=\"174\" y=\"52\" width=\"138\" height=\"96\" rx=\"14\" fill=\"#ffffff\" stroke=\"#16a34a\" stroke-width=\"2.5\"/><text x=\"243\" y=\"88\" text-anchor=\"middle\" font-size=\"24\">✅</text><text x=\"243\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#16a34a\">Sorumluluk</text><rect x=\"324\" y=\"52\" width=\"138\" height=\"96\" rx=\"14\" fill=\"#ffffff\" stroke=\"#7c3aed\" stroke-width=\"2.5\"/><text x=\"393\" y=\"88\" text-anchor=\"middle\" font-size=\"24\">🗳️</text><text x=\"393\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#7c3aed\">Seçme & Seçilme</text><rect x=\"474\" y=\"52\" width=\"138\" height=\"96\" rx=\"14\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><text x=\"543\" y=\"88\" text-anchor=\"middle\" font-size=\"24\">🏛️</text><text x=\"543\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\">Millî Egemenlik</text></svg>"
         },
         {
           "id": "q6",
@@ -93,7 +98,8 @@
             "Derslere zamanında katılmak ve sınıf araç gereçlerini korumak"
           ],
           "answerIndex": 3,
-          "explanation": "Okul kurallarına uymak ve eşyaları korumak okul sorumluluğumuzdur."
+          "explanation": "Okul kurallarına uymak ve eşyaları korumak okul sorumluluğumuzdur.",
+          "svgHtml": "<svg viewBox=\"0 0 640 172\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #93c5fd;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#eff6ff\"/><stop offset=\"100%\" stop-color=\"#fef3c7\"/></linearGradient></defs><rect width=\"640\" height=\"172\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#1e3a8a\">🗳️ Yaşayan Demokrasimiz — Bölüm 1: Çocuk Hakları ve Sor…</text><rect x=\"24\" y=\"52\" width=\"138\" height=\"96\" rx=\"14\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><text x=\"93\" y=\"88\" text-anchor=\"middle\" font-size=\"24\">🛡️</text><text x=\"93\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#2563eb\">Çocuk Hakları</text><rect x=\"174\" y=\"52\" width=\"138\" height=\"96\" rx=\"14\" fill=\"#ffffff\" stroke=\"#16a34a\" stroke-width=\"2.5\"/><text x=\"243\" y=\"88\" text-anchor=\"middle\" font-size=\"24\">✅</text><text x=\"243\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#16a34a\">Sorumluluk</text><rect x=\"324\" y=\"52\" width=\"138\" height=\"96\" rx=\"14\" fill=\"#ffffff\" stroke=\"#7c3aed\" stroke-width=\"2.5\"/><text x=\"393\" y=\"88\" text-anchor=\"middle\" font-size=\"24\">🗳️</text><text x=\"393\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#7c3aed\">Seçme & Seçilme</text><rect x=\"474\" y=\"52\" width=\"138\" height=\"96\" rx=\"14\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><text x=\"543\" y=\"88\" text-anchor=\"middle\" font-size=\"24\">🏛️</text><text x=\"543\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\">Millî Egemenlik</text></svg>"
         },
         {
           "id": "q7",
@@ -101,7 +107,9 @@
           "points": 7,
           "prompt": "Yaptığımız bir hatayı dürüstçe kabul edip telafi etmeye çalışmak sorumluluk bilincinin göstergesidir.",
           "answer": true,
-          "explanation": "Doğru!"
+          "explanation": "Doğru!",
+          "image": "assets/img/g4_sos_community_tech_scene.webp",
+          "imageCaption": "Küresel kültürler, demokratik katılım, teknoloji ve bilinçli bütçe yönetimi."
         }
       ]
     },
@@ -120,7 +128,8 @@
             "Hiçbir şey yapmadan beklemek"
           ],
           "answerIndex": 0,
-          "explanation": "Dilekçe hakkı demokratik katılımın temel araçlarındandır."
+          "explanation": "Dilekçe hakkı demokratik katılımın temel araçlarındandır.",
+          "svgHtml": "<svg viewBox=\"0 0 640 172\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #93c5fd;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#eff6ff\"/><stop offset=\"100%\" stop-color=\"#fef3c7\"/></linearGradient></defs><rect width=\"640\" height=\"172\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#1e3a8a\">🗳️ Yaşayan Demokrasimiz — Bölüm 2: Okulda Demokrasi, Ku…</text><rect x=\"24\" y=\"52\" width=\"138\" height=\"96\" rx=\"14\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><text x=\"93\" y=\"88\" text-anchor=\"middle\" font-size=\"24\">🛡️</text><text x=\"93\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#2563eb\">Çocuk Hakları</text><rect x=\"174\" y=\"52\" width=\"138\" height=\"96\" rx=\"14\" fill=\"#ffffff\" stroke=\"#16a34a\" stroke-width=\"2.5\"/><text x=\"243\" y=\"88\" text-anchor=\"middle\" font-size=\"24\">✅</text><text x=\"243\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#16a34a\">Sorumluluk</text><rect x=\"324\" y=\"52\" width=\"138\" height=\"96\" rx=\"14\" fill=\"#ffffff\" stroke=\"#7c3aed\" stroke-width=\"2.5\"/><text x=\"393\" y=\"88\" text-anchor=\"middle\" font-size=\"24\">🗳️</text><text x=\"393\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#7c3aed\">Seçme & Seçilme</text><rect x=\"474\" y=\"52\" width=\"138\" height=\"96\" rx=\"14\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><text x=\"543\" y=\"88\" text-anchor=\"middle\" font-size=\"24\">🏛️</text><text x=\"543\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\">Millî Egemenlik</text></svg>"
         },
         {
           "id": "q9",
@@ -134,7 +143,8 @@
             "Takım çalışması ve iş birliği becerisi"
           ],
           "answerIndex": 1,
-          "explanation": "Sosyal etkinlikler paylaşma ve iş birliği duygusunu güçlendirir."
+          "explanation": "Sosyal etkinlikler paylaşma ve iş birliği duygusunu güçlendirir.",
+          "svgHtml": "<svg viewBox=\"0 0 640 172\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #93c5fd;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#eff6ff\"/><stop offset=\"100%\" stop-color=\"#fef3c7\"/></linearGradient></defs><rect width=\"640\" height=\"172\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#1e3a8a\">🗳️ Yaşayan Demokrasimiz — Bölüm 2: Okulda Demokrasi, Ku…</text><rect x=\"24\" y=\"52\" width=\"138\" height=\"96\" rx=\"14\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><text x=\"93\" y=\"88\" text-anchor=\"middle\" font-size=\"24\">🛡️</text><text x=\"93\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#2563eb\">Çocuk Hakları</text><rect x=\"174\" y=\"52\" width=\"138\" height=\"96\" rx=\"14\" fill=\"#ffffff\" stroke=\"#16a34a\" stroke-width=\"2.5\"/><text x=\"243\" y=\"88\" text-anchor=\"middle\" font-size=\"24\">✅</text><text x=\"243\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#16a34a\">Sorumluluk</text><rect x=\"324\" y=\"52\" width=\"138\" height=\"96\" rx=\"14\" fill=\"#ffffff\" stroke=\"#7c3aed\" stroke-width=\"2.5\"/><text x=\"393\" y=\"88\" text-anchor=\"middle\" font-size=\"24\">🗳️</text><text x=\"393\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#7c3aed\">Seçme & Seçilme</text><rect x=\"474\" y=\"52\" width=\"138\" height=\"96\" rx=\"14\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><text x=\"543\" y=\"88\" text-anchor=\"middle\" font-size=\"24\">🏛️</text><text x=\"543\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\">Millî Egemenlik</text></svg>"
         },
         {
           "id": "q10",
@@ -142,7 +152,8 @@
           "points": 7,
           "prompt": "Sınıf başkanı seçiminde herkesin tek ve eşit oy hakkına sahip olması demokratik bir ilkedir.",
           "answer": true,
-          "explanation": "Doğru!"
+          "explanation": "Doğru!",
+          "svgHtml": "<svg viewBox=\"0 0 640 172\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #93c5fd;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#eff6ff\"/><stop offset=\"100%\" stop-color=\"#fef3c7\"/></linearGradient></defs><rect width=\"640\" height=\"172\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#1e3a8a\">🗳️ Yaşayan Demokrasimiz — Bölüm 2: Okulda Demokrasi, Ku…</text><rect x=\"24\" y=\"52\" width=\"138\" height=\"96\" rx=\"14\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><text x=\"93\" y=\"88\" text-anchor=\"middle\" font-size=\"24\">🛡️</text><text x=\"93\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#2563eb\">Çocuk Hakları</text><rect x=\"174\" y=\"52\" width=\"138\" height=\"96\" rx=\"14\" fill=\"#ffffff\" stroke=\"#16a34a\" stroke-width=\"2.5\"/><text x=\"243\" y=\"88\" text-anchor=\"middle\" font-size=\"24\">✅</text><text x=\"243\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#16a34a\">Sorumluluk</text><rect x=\"324\" y=\"52\" width=\"138\" height=\"96\" rx=\"14\" fill=\"#ffffff\" stroke=\"#7c3aed\" stroke-width=\"2.5\"/><text x=\"393\" y=\"88\" text-anchor=\"middle\" font-size=\"24\">🗳️</text><text x=\"393\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#7c3aed\">Seçme & Seçilme</text><rect x=\"474\" y=\"52\" width=\"138\" height=\"96\" rx=\"14\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><text x=\"543\" y=\"88\" text-anchor=\"middle\" font-size=\"24\">🏛️</text><text x=\"543\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\">Millî Egemenlik</text></svg>"
         },
         {
           "id": "q11",
@@ -156,7 +167,8 @@
             "Seçimlerin yapılmamasını"
           ],
           "answerIndex": 2,
-          "explanation": "Ulusal egemenlik, yönetme gücünün millette olmasıdır."
+          "explanation": "Ulusal egemenlik, yönetme gücünün millette olmasıdır.",
+          "svgHtml": "<svg viewBox=\"0 0 640 180\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #7dd3fc;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#f0f9ff\"/><stop offset=\"100%\" stop-color=\"#e0f2fe\"/></linearGradient></defs><rect width=\"640\" height=\"180\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#0369a1\">🧭 Pusula Gülü ve Yönlerimiz — Bölüm 2: Okulda Demokrasi, Ku…</text><circle cx=\"145\" cy=\"102\" r=\"56\" fill=\"#ffffff\" stroke=\"#0284c7\" stroke-width=\"3\"/><polygon points=\"145,50 157,102 133,102\" fill=\"#dc2626\"/><polygon points=\"145,154 157,102 133,102\" fill=\"#2563eb\"/><polygon points=\"197,102 145,90 145,114\" fill=\"#f59e0b\"/><polygon points=\"93,102 145,90 145,114\" fill=\"#10b981\"/><text x=\"145\" y=\"43\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"900\" fill=\"#dc2626\">K</text><text x=\"145\" y=\"170\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"900\" fill=\"#2563eb\">G</text><text x=\"210\" y=\"106\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"900\" fill=\"#b45309\">D</text><text x=\"74\" y=\"106\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"900\" fill=\"#047857\">B</text><rect x=\"258\" y=\"52\" width=\"346\" height=\"102\" rx=\"14\" fill=\"#ffffff\" stroke=\"#7dd3fc\" stroke-width=\"2\"/><text x=\"431\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#0c4a6e\">Ana Yönler: Kuzey • Güney • Doğu • Batı</text><text x=\"431\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#334155\">Ara Yönler: Kuzeydoğu • Kuzeybatı • Güneydoğu • Güneybatı</text><text x=\"431\" y=\"132\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#0369a1\">Güneş doğudan doğar, batıdan batar; Kutup Yıldızı daima kuzeyi gösterir.</text></svg>"
         },
         {
           "id": "q12",
@@ -170,7 +182,9 @@
             "15 Temmuz Demokrasi ve Millî Birlik Günü"
           ],
           "answerIndex": 3,
-          "explanation": "15 Temmuz 2016 gecesi milletimiz demokrasisine sahip çıkmıştır."
+          "explanation": "15 Temmuz 2016 gecesi milletimiz demokrasisine sahip çıkmıştır.",
+          "image": "assets/img/g4_sos_explorer_scene.webp",
+          "imageCaption": "Pusula ve harita ile doğal ve beşerî unsurları keşfeden öğrenciler."
         },
         {
           "id": "q13",
@@ -184,7 +198,8 @@
             "Nüfusunun az olması"
           ],
           "answerIndex": 0,
-          "explanation": "Hukuk devletinde herkes kanunlar önünde eşittir."
+          "explanation": "Hukuk devletinde herkes kanunlar önünde eşittir.",
+          "svgHtml": "<svg viewBox=\"0 0 640 172\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #93c5fd;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#eff6ff\"/><stop offset=\"100%\" stop-color=\"#fef3c7\"/></linearGradient></defs><rect width=\"640\" height=\"172\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#1e3a8a\">🗳️ Yaşayan Demokrasimiz — Bölüm 2: Okulda Demokrasi, Ku…</text><rect x=\"24\" y=\"52\" width=\"138\" height=\"96\" rx=\"14\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><text x=\"93\" y=\"88\" text-anchor=\"middle\" font-size=\"24\">🛡️</text><text x=\"93\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#2563eb\">Çocuk Hakları</text><rect x=\"174\" y=\"52\" width=\"138\" height=\"96\" rx=\"14\" fill=\"#ffffff\" stroke=\"#16a34a\" stroke-width=\"2.5\"/><text x=\"243\" y=\"88\" text-anchor=\"middle\" font-size=\"24\">✅</text><text x=\"243\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#16a34a\">Sorumluluk</text><rect x=\"324\" y=\"52\" width=\"138\" height=\"96\" rx=\"14\" fill=\"#ffffff\" stroke=\"#7c3aed\" stroke-width=\"2.5\"/><text x=\"393\" y=\"88\" text-anchor=\"middle\" font-size=\"24\">🗳️</text><text x=\"393\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#7c3aed\">Seçme & Seçilme</text><rect x=\"474\" y=\"52\" width=\"138\" height=\"96\" rx=\"14\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><text x=\"543\" y=\"88\" text-anchor=\"middle\" font-size=\"24\">🏛️</text><text x=\"543\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\">Millî Egemenlik</text></svg>"
         },
         {
           "id": "q14",
@@ -198,7 +213,8 @@
             "Askerî yönetim"
           ],
           "answerIndex": 1,
-          "explanation": "Sosyal devlet, yurttaşlarının eğitim, sağlık ve refahını destekler."
+          "explanation": "Sosyal devlet, yurttaşlarının eğitim, sağlık ve refahını destekler.",
+          "svgHtml": "<svg viewBox=\"0 0 640 180\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #7dd3fc;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#f0f9ff\"/><stop offset=\"100%\" stop-color=\"#e0f2fe\"/></linearGradient></defs><rect width=\"640\" height=\"180\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#0369a1\">🧭 Pusula Gülü ve Yönlerimiz — Bölüm 2: Okulda Demokrasi, Ku…</text><circle cx=\"145\" cy=\"102\" r=\"56\" fill=\"#ffffff\" stroke=\"#0284c7\" stroke-width=\"3\"/><polygon points=\"145,50 157,102 133,102\" fill=\"#dc2626\"/><polygon points=\"145,154 157,102 133,102\" fill=\"#2563eb\"/><polygon points=\"197,102 145,90 145,114\" fill=\"#f59e0b\"/><polygon points=\"93,102 145,90 145,114\" fill=\"#10b981\"/><text x=\"145\" y=\"43\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"900\" fill=\"#dc2626\">K</text><text x=\"145\" y=\"170\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"900\" fill=\"#2563eb\">G</text><text x=\"210\" y=\"106\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"900\" fill=\"#b45309\">D</text><text x=\"74\" y=\"106\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"900\" fill=\"#047857\">B</text><rect x=\"258\" y=\"52\" width=\"346\" height=\"102\" rx=\"14\" fill=\"#ffffff\" stroke=\"#7dd3fc\" stroke-width=\"2\"/><text x=\"431\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#0c4a6e\">Ana Yönler: Kuzey • Güney • Doğu • Batı</text><text x=\"431\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#334155\">Ara Yönler: Kuzeydoğu • Kuzeybatı • Güneydoğu • Güneybatı</text><text x=\"431\" y=\"132\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#0369a1\">Güneş doğudan doğar, batıdan batar; Kutup Yıldızı daima kuzeyi gösterir.</text></svg>"
         }
       ]
     }

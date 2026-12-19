@@ -38,7 +38,9 @@
         "answer": 112,
         "unit": "",
         "explanation": "Tüm acil durumlar için tek numara 112'dir."
-      }
+      },
+      "image": "assets/img/g4_trf_safety_scene.webp",
+      "imageCaption": "Yaya geçidi, trafik ışığı, kasklı bisikletli ve güvenli ulaşım kuralları."
     },
     {
       "stage": "A",
@@ -50,7 +52,8 @@
         "prompt": "Ciddi trafik kazalarında ilk yardım eğitimi olmayan herkes yaralıyı hemen hareket ettirip müdahale etmelidir.",
         "answer": false,
         "explanation": "Yanlış! Eğitimsiz müdahale ve yaralıyı hareket ettirmek durumu ağırlaştırabilir."
-      }
+      },
+      "svgHtml": "<svg viewBox=\"0 0 640 174\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #fca5a5;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#fef2f2\"/><stop offset=\"100%\" stop-color=\"#fee2e2\"/></linearGradient></defs><rect width=\"640\" height=\"174\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#b91c1c\">🚑 İlk Yardım ve 112 Acil Çağrı — İlk Yardımı Herkes Yapabilir…</text><rect x=\"36\" y=\"50\" width=\"160\" height=\"102\" rx=\"16\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"3\"/><rect x=\"104\" y=\"68\" width=\"24\" height=\"66\" rx=\"4\" fill=\"#dc2626\"/><rect x=\"83\" y=\"89\" width=\"66\" height=\"24\" rx=\"4\" fill=\"#dc2626\"/><rect x=\"224\" y=\"50\" width=\"180\" height=\"102\" rx=\"16\" fill=\"#dc2626\"/><text x=\"314\" y=\"96\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"30\" font-weight=\"900\" fill=\"#ffffff\">📞 112</text><text x=\"314\" y=\"126\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#fee2e2\">Tek Acil Çağrı Numarası</text><rect x=\"432\" y=\"50\" width=\"174\" height=\"102\" rx=\"16\" fill=\"#ffffff\" stroke=\"#fca5a5\" stroke-width=\"2\"/><text x=\"519\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#991b1b\">Sakin Ol &amp; Açık Adres Ver</text><text x=\"519\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">Yaralıyı gereksiz hareket</text><text x=\"519\" y=\"126\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">ettirme, uzman bekle!</text></svg>"
     },
     {
       "stage": "A",
@@ -68,7 +71,8 @@
         ],
         "answerIndex": 3,
         "explanation": "Hafif sıyrıklarda su ve sabunla temizleme ve yara bandıyla kapatma enfeksiyonu önler."
-      }
+      },
+      "svgHtml": "<svg viewBox=\"0 0 640 174\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #fca5a5;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#fef2f2\"/><stop offset=\"100%\" stop-color=\"#fee2e2\"/></linearGradient></defs><rect width=\"640\" height=\"174\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#b91c1c\">🚑 İlk Yardım ve 112 Acil Çağrı — Küçük Sıyrıklarda Ne Yaparız?</text><rect x=\"36\" y=\"50\" width=\"160\" height=\"102\" rx=\"16\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"3\"/><rect x=\"104\" y=\"68\" width=\"24\" height=\"66\" rx=\"4\" fill=\"#dc2626\"/><rect x=\"83\" y=\"89\" width=\"66\" height=\"24\" rx=\"4\" fill=\"#dc2626\"/><rect x=\"224\" y=\"50\" width=\"180\" height=\"102\" rx=\"16\" fill=\"#dc2626\"/><text x=\"314\" y=\"96\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"30\" font-weight=\"900\" fill=\"#ffffff\">📞 112</text><text x=\"314\" y=\"126\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#fee2e2\">Tek Acil Çağrı Numarası</text><rect x=\"432\" y=\"50\" width=\"174\" height=\"102\" rx=\"16\" fill=\"#ffffff\" stroke=\"#fca5a5\" stroke-width=\"2\"/><text x=\"519\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#991b1b\">Sakin Ol &amp; Açık Adres Ver</text><text x=\"519\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">Yaralıyı gereksiz hareket</text><text x=\"519\" y=\"126\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">ettirme, uzman bekle!</text></svg>"
     },
     {
       "stage": "A",
@@ -80,7 +84,8 @@
         "prompt": "Boğazına yiyecek kaçan bir kişi hâlâ öksürebiliyor ve nefes alabiliyorsa ona dokunmayıp öksürmesini teşvik etmeliyiz.",
         "answer": true,
         "explanation": "Doğru! Kısmi tıkanmada en etkili yöntem kişinin kendi öksürüğüdür."
-      }
+      },
+      "svgHtml": "<svg viewBox=\"0 0 640 174\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #fca5a5;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#fef2f2\"/><stop offset=\"100%\" stop-color=\"#fee2e2\"/></linearGradient></defs><rect width=\"640\" height=\"174\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#b91c1c\">🚑 İlk Yardım ve 112 Acil Çağrı — Nefes Borusu Tıkanırsa!</text><rect x=\"36\" y=\"50\" width=\"160\" height=\"102\" rx=\"16\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"3\"/><rect x=\"104\" y=\"68\" width=\"24\" height=\"66\" rx=\"4\" fill=\"#dc2626\"/><rect x=\"83\" y=\"89\" width=\"66\" height=\"24\" rx=\"4\" fill=\"#dc2626\"/><rect x=\"224\" y=\"50\" width=\"180\" height=\"102\" rx=\"16\" fill=\"#dc2626\"/><text x=\"314\" y=\"96\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"30\" font-weight=\"900\" fill=\"#ffffff\">📞 112</text><text x=\"314\" y=\"126\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#fee2e2\">Tek Acil Çağrı Numarası</text><rect x=\"432\" y=\"50\" width=\"174\" height=\"102\" rx=\"16\" fill=\"#ffffff\" stroke=\"#fca5a5\" stroke-width=\"2\"/><text x=\"519\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#991b1b\">Sakin Ol &amp; Açık Adres Ver</text><text x=\"519\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">Yaralıyı gereksiz hareket</text><text x=\"519\" y=\"126\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">ettirme, uzman bekle!</text></svg>"
     },
     {
       "id": "auto_game_G4-TRF-U4_cw_disc",
@@ -121,7 +126,8 @@
           }
         ],
         "explanation": "Harika! Ünitenin 4 temel kavramını başarıyla keşfettin!"
-      }
+      },
+      "svgHtml": "<svg viewBox=\"0 0 640 182\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #7dd3fc;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#f0f9ff\"/><stop offset=\"100%\" stop-color=\"#e0f2fe\"/></linearGradient></defs><rect width=\"640\" height=\"182\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"30\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"900\" fill=\"#0284c7\">🧩 Keşif Bulmacası — Yeni Kavramlarla Tanış!</text><rect x=\"22\" y=\"50\" width=\"292\" height=\"54\" rx=\"12\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"36\" y=\"72\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#2563eb\">📞 ACİL</text><text x=\"36\" y=\"91\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">Sağlık, yangın veya kaza anında 112…</text><rect x=\"326\" y=\"50\" width=\"292\" height=\"54\" rx=\"12\" fill=\"#ffffff\" stroke=\"#0d9488\" stroke-width=\"2\"/><text x=\"340\" y=\"72\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#0d9488\">🩹 SARGI</text><text x=\"340\" y=\"91\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">İlk yardım çantasında yarayı kapatm…</text><rect x=\"22\" y=\"114\" width=\"292\" height=\"54\" rx=\"12\" fill=\"#ffffff\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"36\" y=\"136\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#d97706\">🫁 TIKANMA</text><text x=\"36\" y=\"155\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">Solunum yolunun yabancı bir cisimle…</text><rect x=\"326\" y=\"114\" width=\"292\" height=\"54\" rx=\"12\" fill=\"#ffffff\" stroke=\"#db2777\" stroke-width=\"2\"/><text x=\"340\" y=\"136\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#db2777\">🩺 İLAÇSIZ</text><text x=\"340\" y=\"155\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">Olay yerindeki mevcut araçlarla yap…</text></svg>"
     },
     {
       "stage": "B",
@@ -171,7 +177,8 @@
         ],
         "answerIndex": 0,
         "explanation": "Alüminyum yanık örtüsü hem yanıkları korur hem şokta vücut ısısını muhafaza eder."
-      }
+      },
+      "svgHtml": "<svg viewBox=\"0 0 640 174\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #fca5a5;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#fef2f2\"/><stop offset=\"100%\" stop-color=\"#fee2e2\"/></linearGradient></defs><rect width=\"640\" height=\"174\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#b91c1c\">🚑 İlk Yardım ve 112 Acil Çağrı — İlk Yardım Çantası Malzemeler…</text><rect x=\"36\" y=\"50\" width=\"160\" height=\"102\" rx=\"16\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"3\"/><rect x=\"104\" y=\"68\" width=\"24\" height=\"66\" rx=\"4\" fill=\"#dc2626\"/><rect x=\"83\" y=\"89\" width=\"66\" height=\"24\" rx=\"4\" fill=\"#dc2626\"/><rect x=\"224\" y=\"50\" width=\"180\" height=\"102\" rx=\"16\" fill=\"#dc2626\"/><text x=\"314\" y=\"96\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"30\" font-weight=\"900\" fill=\"#ffffff\">📞 112</text><text x=\"314\" y=\"126\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#fee2e2\">Tek Acil Çağrı Numarası</text><rect x=\"432\" y=\"50\" width=\"174\" height=\"102\" rx=\"16\" fill=\"#ffffff\" stroke=\"#fca5a5\" stroke-width=\"2\"/><text x=\"519\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#991b1b\">Sakin Ol &amp; Açık Adres Ver</text><text x=\"519\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">Yaralıyı gereksiz hareket</text><text x=\"519\" y=\"126\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">ettirme, uzman bekle!</text></svg>"
     },
     {
       "stage": "B",
@@ -188,7 +195,8 @@
         ],
         "answerIndex": 1,
         "explanation": "Görevli tüm bilgileri aldığını söyleyene kadar telefon kesinlikle kapatılmamalıdır."
-      }
+      },
+      "svgHtml": "<svg viewBox=\"0 0 640 174\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #fca5a5;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#fef2f2\"/><stop offset=\"100%\" stop-color=\"#fee2e2\"/></linearGradient></defs><rect width=\"640\" height=\"174\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#b91c1c\">🚑 İlk Yardım ve 112 Acil Çağrı — 112 Acil Çağrı Merkezini Arar…</text><rect x=\"36\" y=\"50\" width=\"160\" height=\"102\" rx=\"16\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"3\"/><rect x=\"104\" y=\"68\" width=\"24\" height=\"66\" rx=\"4\" fill=\"#dc2626\"/><rect x=\"83\" y=\"89\" width=\"66\" height=\"24\" rx=\"4\" fill=\"#dc2626\"/><rect x=\"224\" y=\"50\" width=\"180\" height=\"102\" rx=\"16\" fill=\"#dc2626\"/><text x=\"314\" y=\"96\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"30\" font-weight=\"900\" fill=\"#ffffff\">📞 112</text><text x=\"314\" y=\"126\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#fee2e2\">Tek Acil Çağrı Numarası</text><rect x=\"432\" y=\"50\" width=\"174\" height=\"102\" rx=\"16\" fill=\"#ffffff\" stroke=\"#fca5a5\" stroke-width=\"2\"/><text x=\"519\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#991b1b\">Sakin Ol &amp; Açık Adres Ver</text><text x=\"519\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">Yaralıyı gereksiz hareket</text><text x=\"519\" y=\"126\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">ettirme, uzman bekle!</text></svg>"
     },
     {
       "stage": "B",
@@ -199,7 +207,9 @@
         "prompt": "İlk yardım uygulayacak kişi müdahaleye başlamadan önce mutlaka kendi güvenliğini ve olay yeri güvenliğini sağlamalıdır.",
         "answer": true,
         "explanation": "Doğru! Güvenlik sağlanmadan yapılan müdahale yeni kazalara yol açabilir."
-      }
+      },
+      "image": "assets/img/g4_trf_safety_scene.webp",
+      "imageCaption": "Yaya geçidi, trafik ışığı, kasklı bisikletli ve güvenli ulaşım kuralları."
     },
     {
       "stage": "B",
@@ -216,7 +226,8 @@
         ],
         "answer": "bez veya havluya",
         "explanation": "Buz doğrudan cilde temas ettirilmez, temiz bir bez veya havluya sarılarak uygulanır."
-      }
+      },
+      "svgHtml": "<svg viewBox=\"0 0 640 174\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #fca5a5;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#fef2f2\"/><stop offset=\"100%\" stop-color=\"#fee2e2\"/></linearGradient></defs><rect width=\"640\" height=\"174\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#b91c1c\">🚑 İlk Yardım ve 112 Acil Çağrı — Hafif Yaralanmalar: Çarpma ve…</text><rect x=\"36\" y=\"50\" width=\"160\" height=\"102\" rx=\"16\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"3\"/><rect x=\"104\" y=\"68\" width=\"24\" height=\"66\" rx=\"4\" fill=\"#dc2626\"/><rect x=\"83\" y=\"89\" width=\"66\" height=\"24\" rx=\"4\" fill=\"#dc2626\"/><rect x=\"224\" y=\"50\" width=\"180\" height=\"102\" rx=\"16\" fill=\"#dc2626\"/><text x=\"314\" y=\"96\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"30\" font-weight=\"900\" fill=\"#ffffff\">📞 112</text><text x=\"314\" y=\"126\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#fee2e2\">Tek Acil Çağrı Numarası</text><rect x=\"432\" y=\"50\" width=\"174\" height=\"102\" rx=\"16\" fill=\"#ffffff\" stroke=\"#fca5a5\" stroke-width=\"2\"/><text x=\"519\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#991b1b\">Sakin Ol &amp; Açık Adres Ver</text><text x=\"519\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">Yaralıyı gereksiz hareket</text><text x=\"519\" y=\"126\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">ettirme, uzman bekle!</text></svg>"
     },
     {
       "stage": "B",
@@ -248,7 +259,8 @@
           }
         ],
         "explanation": "Solunumun her dakikası hayati değer taşır."
-      }
+      },
+      "svgHtml": "<svg viewBox=\"0 0 640 174\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #fca5a5;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#fef2f2\"/><stop offset=\"100%\" stop-color=\"#fee2e2\"/></linearGradient></defs><rect width=\"640\" height=\"174\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#b91c1c\">🚑 İlk Yardım ve 112 Acil Çağrı — Solunum Durmasının Kritik Sür…</text><rect x=\"36\" y=\"50\" width=\"160\" height=\"102\" rx=\"16\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"3\"/><rect x=\"104\" y=\"68\" width=\"24\" height=\"66\" rx=\"4\" fill=\"#dc2626\"/><rect x=\"83\" y=\"89\" width=\"66\" height=\"24\" rx=\"4\" fill=\"#dc2626\"/><rect x=\"224\" y=\"50\" width=\"180\" height=\"102\" rx=\"16\" fill=\"#dc2626\"/><text x=\"314\" y=\"96\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"30\" font-weight=\"900\" fill=\"#ffffff\">📞 112</text><text x=\"314\" y=\"126\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#fee2e2\">Tek Acil Çağrı Numarası</text><rect x=\"432\" y=\"50\" width=\"174\" height=\"102\" rx=\"16\" fill=\"#ffffff\" stroke=\"#fca5a5\" stroke-width=\"2\"/><text x=\"519\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#991b1b\">Sakin Ol &amp; Açık Adres Ver</text><text x=\"519\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">Yaralıyı gereksiz hareket</text><text x=\"519\" y=\"126\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">ettirme, uzman bekle!</text></svg>"
     },
     {
       "stage": "B",
@@ -312,7 +324,8 @@
         ],
         "answerIndex": 2,
         "explanation": "Yumruk midenin üst kısmına konur, kuvvetle arkaya ve yukarı doğru bastırılır."
-      }
+      },
+      "svgHtml": "<svg viewBox=\"0 0 640 174\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #fca5a5;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#fef2f2\"/><stop offset=\"100%\" stop-color=\"#fee2e2\"/></linearGradient></defs><rect width=\"640\" height=\"174\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#b91c1c\">🚑 İlk Yardım ve 112 Acil Çağrı — Heimlich Manevrası Nasıl Uygu…</text><rect x=\"36\" y=\"50\" width=\"160\" height=\"102\" rx=\"16\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"3\"/><rect x=\"104\" y=\"68\" width=\"24\" height=\"66\" rx=\"4\" fill=\"#dc2626\"/><rect x=\"83\" y=\"89\" width=\"66\" height=\"24\" rx=\"4\" fill=\"#dc2626\"/><rect x=\"224\" y=\"50\" width=\"180\" height=\"102\" rx=\"16\" fill=\"#dc2626\"/><text x=\"314\" y=\"96\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"30\" font-weight=\"900\" fill=\"#ffffff\">📞 112</text><text x=\"314\" y=\"126\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#fee2e2\">Tek Acil Çağrı Numarası</text><rect x=\"432\" y=\"50\" width=\"174\" height=\"102\" rx=\"16\" fill=\"#ffffff\" stroke=\"#fca5a5\" stroke-width=\"2\"/><text x=\"519\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#991b1b\">Sakin Ol &amp; Açık Adres Ver</text><text x=\"519\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">Yaralıyı gereksiz hareket</text><text x=\"519\" y=\"126\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">ettirme, uzman bekle!</text></svg>"
     },
     {
       "stage": "B",
@@ -323,7 +336,8 @@
         "prompt": "112 Acil Çağrı Merkezinin tek numara olması, sağlık, polis, jandarma ve itfaiye ekiplerinin olay yerine daha hızlı ve koordineli ulaşmasını sağlar.",
         "answer": true,
         "explanation": "Doğru!"
-      }
+      },
+      "svgHtml": "<svg viewBox=\"0 0 640 174\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #fca5a5;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#fef2f2\"/><stop offset=\"100%\" stop-color=\"#fee2e2\"/></linearGradient></defs><rect width=\"640\" height=\"174\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#b91c1c\">🚑 İlk Yardım ve 112 Acil Çağrı — Acil Durumlarda Kurumların İş…</text><rect x=\"36\" y=\"50\" width=\"160\" height=\"102\" rx=\"16\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"3\"/><rect x=\"104\" y=\"68\" width=\"24\" height=\"66\" rx=\"4\" fill=\"#dc2626\"/><rect x=\"83\" y=\"89\" width=\"66\" height=\"24\" rx=\"4\" fill=\"#dc2626\"/><rect x=\"224\" y=\"50\" width=\"180\" height=\"102\" rx=\"16\" fill=\"#dc2626\"/><text x=\"314\" y=\"96\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"30\" font-weight=\"900\" fill=\"#ffffff\">📞 112</text><text x=\"314\" y=\"126\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#fee2e2\">Tek Acil Çağrı Numarası</text><rect x=\"432\" y=\"50\" width=\"174\" height=\"102\" rx=\"16\" fill=\"#ffffff\" stroke=\"#fca5a5\" stroke-width=\"2\"/><text x=\"519\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#991b1b\">Sakin Ol &amp; Açık Adres Ver</text><text x=\"519\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">Yaralıyı gereksiz hareket</text><text x=\"519\" y=\"126\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">ettirme, uzman bekle!</text></svg>"
     },
     {
       "id": "auto_game_G4-TRF-U4_cp_disc",
@@ -363,7 +377,8 @@
           }
         ],
         "explanation": "Süper! Tüm kavram yapbozlarını başarıyla tamamladın!"
-      }
+      },
+      "svgHtml": "<svg viewBox=\"0 0 640 182\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #c4b5fd;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#f5f3ff\"/><stop offset=\"100%\" stop-color=\"#ede9fe\"/></linearGradient></defs><rect width=\"640\" height=\"182\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"30\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"900\" fill=\"#7c3aed\">🧩 Keşif Bulmacası — Yeni Kavramlarla Tanış!</text><rect x=\"22\" y=\"50\" width=\"292\" height=\"54\" rx=\"12\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"36\" y=\"72\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#2563eb\">📞 ACİL</text><text x=\"36\" y=\"91\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">Sağlık, yangın veya kaza anında 112…</text><rect x=\"326\" y=\"50\" width=\"292\" height=\"54\" rx=\"12\" fill=\"#ffffff\" stroke=\"#0d9488\" stroke-width=\"2\"/><text x=\"340\" y=\"72\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#0d9488\">🩹 SARGI</text><text x=\"340\" y=\"91\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">İlk yardım çantasında yarayı kapatm…</text><rect x=\"22\" y=\"114\" width=\"292\" height=\"54\" rx=\"12\" fill=\"#ffffff\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"36\" y=\"136\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#d97706\">🫁 TIKANMA</text><text x=\"36\" y=\"155\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">Solunum yolunun yabancı bir cisimle…</text><rect x=\"326\" y=\"114\" width=\"292\" height=\"54\" rx=\"12\" fill=\"#ffffff\" stroke=\"#db2777\" stroke-width=\"2\"/><text x=\"340\" y=\"136\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#db2777\">🩺 İLAÇSIZ</text><text x=\"340\" y=\"155\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">Olay yerindeki mevcut araçlarla yap…</text></svg>"
     },
     {
       "stage": "B",
@@ -380,7 +395,8 @@
         ],
         "answerIndex": 3,
         "explanation": "Güvenli mesafede kalıp 112'ye doğru bilgi vermek en bilinçli yardımdır."
-      }
+      },
+      "svgHtml": "<svg viewBox=\"0 0 640 174\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #fca5a5;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#fef2f2\"/><stop offset=\"100%\" stop-color=\"#fee2e2\"/></linearGradient></defs><rect width=\"640\" height=\"174\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#b91c1c\">🚑 İlk Yardım ve 112 Acil Çağrı — İnsanlık ve Vatandaşlık Görev…</text><rect x=\"36\" y=\"50\" width=\"160\" height=\"102\" rx=\"16\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"3\"/><rect x=\"104\" y=\"68\" width=\"24\" height=\"66\" rx=\"4\" fill=\"#dc2626\"/><rect x=\"83\" y=\"89\" width=\"66\" height=\"24\" rx=\"4\" fill=\"#dc2626\"/><rect x=\"224\" y=\"50\" width=\"180\" height=\"102\" rx=\"16\" fill=\"#dc2626\"/><text x=\"314\" y=\"96\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"30\" font-weight=\"900\" fill=\"#ffffff\">📞 112</text><text x=\"314\" y=\"126\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#fee2e2\">Tek Acil Çağrı Numarası</text><rect x=\"432\" y=\"50\" width=\"174\" height=\"102\" rx=\"16\" fill=\"#ffffff\" stroke=\"#fca5a5\" stroke-width=\"2\"/><text x=\"519\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#991b1b\">Sakin Ol &amp; Açık Adres Ver</text><text x=\"519\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">Yaralıyı gereksiz hareket</text><text x=\"519\" y=\"126\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">ettirme, uzman bekle!</text></svg>"
     }
   ]
 }

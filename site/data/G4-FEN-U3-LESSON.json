@@ -43,7 +43,9 @@
         ],
         "answerIndex": 1,
         "explanation": "Doğal dış kuvvetler (rüzgâr, su, sıcaklık farkı) kayaçları aşındırıp ufalar."
-      }
+      },
+      "image": "assets/img/g4_fen_space_scene.webp",
+      "imageCaption": "Dünya'nın katmanları, Güneş ve Ay ile gece-gündüz oluşumu."
     },
     {
       "stage": "A",
@@ -61,7 +63,8 @@
         ],
         "answer": "fosil",
         "explanation": "Fosiller geçmiş çağlardaki canlılar ve iklim hakkında kanıt sunar."
-      }
+      },
+      "svgHtml": "<svg viewBox=\"0 0 640 180\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #93c5fd;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#eff6ff\"/><stop offset=\"100%\" stop-color=\"#dbeafe\"/></linearGradient></defs><rect width=\"640\" height=\"180\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#1e3a8a\">🌍 Dünyamızın Yapısı ve Hareketleri — Geçmişten Kalan Taşlaşmış İzler</text><circle cx=\"130\" cy=\"104\" r=\"56\" fill=\"#38bdf8\" stroke=\"#0284c7\" stroke-width=\"3\"/><circle cx=\"130\" cy=\"104\" r=\"40\" fill=\"#f97316\"/><circle cx=\"130\" cy=\"104\" r=\"24\" fill=\"#ef4444\"/><circle cx=\"130\" cy=\"104\" r=\"11\" fill=\"#fde047\"/><rect x=\"225\" y=\"48\" width=\"185\" height=\"110\" rx=\"14\" fill=\"#ffffff\" stroke=\"#60a5fa\" stroke-width=\"2\"/><text x=\"317\" y=\"76\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#1d4ed8\">🔄 Dönme (24 Saat)</text><text x=\"317\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">Kendi ekseni etrafında</text><text x=\"317\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#0284c7\">→ Gece ve Gündüz</text><rect x=\"426\" y=\"48\" width=\"190\" height=\"110\" rx=\"14\" fill=\"#ffffff\" stroke=\"#f59e0b\" stroke-width=\"2\"/><text x=\"521\" y=\"76\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#b45309\">☀️ Dolanma (365 Gün 6 Saat)</text><text x=\"521\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">Güneş etrafında</text><text x=\"521\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#d97706\">→ Mevsimler (1 Yıl)</text></svg>"
     },
     {
       "stage": "A",
@@ -87,7 +90,8 @@
         "answer": 24,
         "unit": "saat",
         "explanation": "4 × 6 = 24 saat, yani 1 tam gün eder."
-      }
+      },
+      "svgHtml": "<svg viewBox=\"0 0 640 180\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #93c5fd;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#eff6ff\"/><stop offset=\"100%\" stop-color=\"#dbeafe\"/></linearGradient></defs><rect width=\"640\" height=\"180\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#1e3a8a\">🌍 Dünyamızın Yapısı ve Hareketleri — Bir Yıl Neden 365 Gün 6 Saattir?</text><circle cx=\"130\" cy=\"104\" r=\"56\" fill=\"#38bdf8\" stroke=\"#0284c7\" stroke-width=\"3\"/><circle cx=\"130\" cy=\"104\" r=\"40\" fill=\"#f97316\"/><circle cx=\"130\" cy=\"104\" r=\"24\" fill=\"#ef4444\"/><circle cx=\"130\" cy=\"104\" r=\"11\" fill=\"#fde047\"/><rect x=\"225\" y=\"48\" width=\"185\" height=\"110\" rx=\"14\" fill=\"#ffffff\" stroke=\"#60a5fa\" stroke-width=\"2\"/><text x=\"317\" y=\"76\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#1d4ed8\">🔄 Dönme (24 Saat)</text><text x=\"317\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">Kendi ekseni etrafında</text><text x=\"317\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#0284c7\">→ Gece ve Gündüz</text><rect x=\"426\" y=\"48\" width=\"190\" height=\"110\" rx=\"14\" fill=\"#ffffff\" stroke=\"#f59e0b\" stroke-width=\"2\"/><text x=\"521\" y=\"76\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#b45309\">☀️ Dolanma (365 Gün 6 Saat)</text><text x=\"521\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">Güneş etrafında</text><text x=\"521\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#d97706\">→ Mevsimler (1 Yıl)</text></svg>"
     },
     {
       "id": "auto_stem_G4-FEN-U3_cw_disc",
@@ -128,7 +132,8 @@
           }
         ],
         "explanation": "Harika! Ünitenin 4 temel kavramını başarıyla keşfettin ve zihnine yerleştirdin!"
-      }
+      },
+      "svgHtml": "<svg viewBox=\"0 0 640 182\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #7dd3fc;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#f0f9ff\"/><stop offset=\"100%\" stop-color=\"#e0f2fe\"/></linearGradient></defs><rect width=\"640\" height=\"182\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"30\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"900\" fill=\"#0284c7\">🧩 Keşif Bulmacası — Yeni Kavramlarla Tanış!</text><rect x=\"22\" y=\"50\" width=\"292\" height=\"54\" rx=\"12\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"36\" y=\"72\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#2563eb\">🦴 FOSİL</text><text x=\"36\" y=\"91\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">Milyonlarca yıl önce yaşamış canlıl…</text><rect x=\"326\" y=\"50\" width=\"292\" height=\"54\" rx=\"12\" fill=\"#ffffff\" stroke=\"#0d9488\" stroke-width=\"2\"/><text x=\"340\" y=\"72\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#0d9488\">🌋 MANTO</text><text x=\"340\" y=\"91\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">Yer kabuğunun altında bulunan, çok…</text><rect x=\"22\" y=\"114\" width=\"292\" height=\"54\" rx=\"12\" fill=\"#ffffff\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"36\" y=\"136\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#d97706\">⛏️ MADEN</text><text x=\"36\" y=\"155\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">Sanayide ham madde olarak kullanıla…</text><rect x=\"326\" y=\"114\" width=\"292\" height=\"54\" rx=\"12\" fill=\"#ffffff\" stroke=\"#db2777\" stroke-width=\"2\"/><text x=\"340\" y=\"136\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#db2777\">🌍 DÖNME</text><text x=\"340\" y=\"155\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">Dünya&#x27;nın kendi ekseni etrafında 24…</text></svg>"
     },
     {
       "stage": "B",
@@ -163,7 +168,8 @@
         ],
         "answerIndex": 3,
         "explanation": "Kayaç en büyük, kum ise en küçük parçadır."
-      }
+      },
+      "svgHtml": "<svg viewBox=\"0 0 640 180\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #93c5fd;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#eff6ff\"/><stop offset=\"100%\" stop-color=\"#dbeafe\"/></linearGradient></defs><rect width=\"640\" height=\"180\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#1e3a8a\">🌍 Dünyamızın Yapısı ve Hareketleri — Kayaçtan Kuma Yolculuk</text><circle cx=\"130\" cy=\"104\" r=\"56\" fill=\"#38bdf8\" stroke=\"#0284c7\" stroke-width=\"3\"/><circle cx=\"130\" cy=\"104\" r=\"40\" fill=\"#f97316\"/><circle cx=\"130\" cy=\"104\" r=\"24\" fill=\"#ef4444\"/><circle cx=\"130\" cy=\"104\" r=\"11\" fill=\"#fde047\"/><rect x=\"225\" y=\"48\" width=\"185\" height=\"110\" rx=\"14\" fill=\"#ffffff\" stroke=\"#60a5fa\" stroke-width=\"2\"/><text x=\"317\" y=\"76\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#1d4ed8\">🔄 Dönme (24 Saat)</text><text x=\"317\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">Kendi ekseni etrafında</text><text x=\"317\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#0284c7\">→ Gece ve Gündüz</text><rect x=\"426\" y=\"48\" width=\"190\" height=\"110\" rx=\"14\" fill=\"#ffffff\" stroke=\"#f59e0b\" stroke-width=\"2\"/><text x=\"521\" y=\"76\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#b45309\">☀️ Dolanma (365 Gün 6 Saat)</text><text x=\"521\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">Güneş etrafında</text><text x=\"521\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#d97706\">→ Mevsimler (1 Yıl)</text></svg>"
     },
     {
       "stage": "B",
@@ -195,7 +201,8 @@
           }
         ],
         "explanation": "Her maden fiziksel özelliklerine göre farklı sanayi kollarında kullanılır."
-      }
+      },
+      "svgHtml": "<svg viewBox=\"0 0 640 180\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #93c5fd;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#eff6ff\"/><stop offset=\"100%\" stop-color=\"#dbeafe\"/></linearGradient></defs><rect width=\"640\" height=\"180\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#1e3a8a\">🌍 Dünyamızın Yapısı ve Hareketleri — Ekonomik Değeri Olan Kayaçlar:…</text><circle cx=\"130\" cy=\"104\" r=\"56\" fill=\"#38bdf8\" stroke=\"#0284c7\" stroke-width=\"3\"/><circle cx=\"130\" cy=\"104\" r=\"40\" fill=\"#f97316\"/><circle cx=\"130\" cy=\"104\" r=\"24\" fill=\"#ef4444\"/><circle cx=\"130\" cy=\"104\" r=\"11\" fill=\"#fde047\"/><rect x=\"225\" y=\"48\" width=\"185\" height=\"110\" rx=\"14\" fill=\"#ffffff\" stroke=\"#60a5fa\" stroke-width=\"2\"/><text x=\"317\" y=\"76\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#1d4ed8\">🔄 Dönme (24 Saat)</text><text x=\"317\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">Kendi ekseni etrafında</text><text x=\"317\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#0284c7\">→ Gece ve Gündüz</text><rect x=\"426\" y=\"48\" width=\"190\" height=\"110\" rx=\"14\" fill=\"#ffffff\" stroke=\"#f59e0b\" stroke-width=\"2\"/><text x=\"521\" y=\"76\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#b45309\">☀️ Dolanma (365 Gün 6 Saat)</text><text x=\"521\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">Güneş etrafında</text><text x=\"521\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#d97706\">→ Mevsimler (1 Yıl)</text></svg>"
     },
     {
       "stage": "B",
@@ -206,7 +213,9 @@
         "prompt": "Fosillerin oluşması için ölen canlının havayla temasının kesilmesi ve milyonlarca yıl geçmesi gerekir.",
         "answer": true,
         "explanation": "Doğru! Hava ile temas kesildiğinde çürüme yavaşlar ve taşlaşma gerçekleşir."
-      }
+      },
+      "image": "assets/img/g4_fen_space_scene.webp",
+      "imageCaption": "Dünya'nın katmanları, Güneş ve Ay ile gece-gündüz oluşumu."
     },
     {
       "stage": "B",
@@ -223,7 +232,8 @@
         ],
         "answerIndex": 0,
         "explanation": "Paleontologlar fosilleri inceleyerek geçmiş dönem canlıları hakkında bilgi toplar."
-      }
+      },
+      "svgHtml": "<svg viewBox=\"0 0 640 180\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #93c5fd;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#eff6ff\"/><stop offset=\"100%\" stop-color=\"#dbeafe\"/></linearGradient></defs><rect width=\"640\" height=\"180\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#1e3a8a\">🌍 Dünyamızın Yapısı ve Hareketleri — Paleontoloji ve Jeoloji</text><circle cx=\"130\" cy=\"104\" r=\"56\" fill=\"#38bdf8\" stroke=\"#0284c7\" stroke-width=\"3\"/><circle cx=\"130\" cy=\"104\" r=\"40\" fill=\"#f97316\"/><circle cx=\"130\" cy=\"104\" r=\"24\" fill=\"#ef4444\"/><circle cx=\"130\" cy=\"104\" r=\"11\" fill=\"#fde047\"/><rect x=\"225\" y=\"48\" width=\"185\" height=\"110\" rx=\"14\" fill=\"#ffffff\" stroke=\"#60a5fa\" stroke-width=\"2\"/><text x=\"317\" y=\"76\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#1d4ed8\">🔄 Dönme (24 Saat)</text><text x=\"317\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">Kendi ekseni etrafında</text><text x=\"317\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#0284c7\">→ Gece ve Gündüz</text><rect x=\"426\" y=\"48\" width=\"190\" height=\"110\" rx=\"14\" fill=\"#ffffff\" stroke=\"#f59e0b\" stroke-width=\"2\"/><text x=\"521\" y=\"76\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#b45309\">☀️ Dolanma (365 Gün 6 Saat)</text><text x=\"521\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">Güneş etrafında</text><text x=\"521\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#d97706\">→ Mevsimler (1 Yıl)</text></svg>"
     },
     {
       "stage": "B",
@@ -305,7 +315,9 @@
         ],
         "answerIndex": 2,
         "explanation": "Dünya batıdan doğuya döndüğü için doğudaki yerler Güneş ışığını daha erken alır."
-      }
+      },
+      "image": "assets/img/g4_fen_healthy_eco_scene.webp",
+      "imageCaption": "Dengeli beslenme ve doğa dostu geri dönüşüm alışkanlıkları."
     },
     {
       "stage": "B",
@@ -337,7 +349,8 @@
           }
         ],
         "explanation": "Bilim, farklı dönemlerde ve kültürlerde yaşayan insanların ortak mirasıdır."
-      }
+      },
+      "svgHtml": "<svg viewBox=\"0 0 640 180\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #93c5fd;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#eff6ff\"/><stop offset=\"100%\" stop-color=\"#dbeafe\"/></linearGradient></defs><rect width=\"640\" height=\"180\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#1e3a8a\">🌍 Dünyamızın Yapısı ve Hareketleri — Dünya ve Uzayı Keşfeden Bilim İ…</text><circle cx=\"130\" cy=\"104\" r=\"56\" fill=\"#38bdf8\" stroke=\"#0284c7\" stroke-width=\"3\"/><circle cx=\"130\" cy=\"104\" r=\"40\" fill=\"#f97316\"/><circle cx=\"130\" cy=\"104\" r=\"24\" fill=\"#ef4444\"/><circle cx=\"130\" cy=\"104\" r=\"11\" fill=\"#fde047\"/><rect x=\"225\" y=\"48\" width=\"185\" height=\"110\" rx=\"14\" fill=\"#ffffff\" stroke=\"#60a5fa\" stroke-width=\"2\"/><text x=\"317\" y=\"76\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#1d4ed8\">🔄 Dönme (24 Saat)</text><text x=\"317\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">Kendi ekseni etrafında</text><text x=\"317\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#0284c7\">→ Gece ve Gündüz</text><rect x=\"426\" y=\"48\" width=\"190\" height=\"110\" rx=\"14\" fill=\"#ffffff\" stroke=\"#f59e0b\" stroke-width=\"2\"/><text x=\"521\" y=\"76\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#b45309\">☀️ Dolanma (365 Gün 6 Saat)</text><text x=\"521\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">Güneş etrafında</text><text x=\"521\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#d97706\">→ Mevsimler (1 Yıl)</text></svg>"
     },
     {
       "id": "auto_stem_G4-FEN-U3_lab_explore",
@@ -409,7 +422,8 @@
         "prompt": "Madenler çok kısa sürede kendiliğinden yenilendiği için sınırsızca tüketilebilir.",
         "answer": false,
         "explanation": "Yanlış! Madenler milyonlarca yılda oluşur ve sınırlı kaynaklardır."
-      }
+      },
+      "svgHtml": "<svg viewBox=\"0 0 640 180\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #93c5fd;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#eff6ff\"/><stop offset=\"100%\" stop-color=\"#dbeafe\"/></linearGradient></defs><rect width=\"640\" height=\"180\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#1e3a8a\">🌍 Dünyamızın Yapısı ve Hareketleri — Doğal Kaynakları ve Fosil Miras…</text><circle cx=\"130\" cy=\"104\" r=\"56\" fill=\"#38bdf8\" stroke=\"#0284c7\" stroke-width=\"3\"/><circle cx=\"130\" cy=\"104\" r=\"40\" fill=\"#f97316\"/><circle cx=\"130\" cy=\"104\" r=\"24\" fill=\"#ef4444\"/><circle cx=\"130\" cy=\"104\" r=\"11\" fill=\"#fde047\"/><rect x=\"225\" y=\"48\" width=\"185\" height=\"110\" rx=\"14\" fill=\"#ffffff\" stroke=\"#60a5fa\" stroke-width=\"2\"/><text x=\"317\" y=\"76\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#1d4ed8\">🔄 Dönme (24 Saat)</text><text x=\"317\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">Kendi ekseni etrafında</text><text x=\"317\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#0284c7\">→ Gece ve Gündüz</text><rect x=\"426\" y=\"48\" width=\"190\" height=\"110\" rx=\"14\" fill=\"#ffffff\" stroke=\"#f59e0b\" stroke-width=\"2\"/><text x=\"521\" y=\"76\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#b45309\">☀️ Dolanma (365 Gün 6 Saat)</text><text x=\"521\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">Güneş etrafında</text><text x=\"521\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#d97706\">→ Mevsimler (1 Yıl)</text></svg>"
     }
   ]
 }

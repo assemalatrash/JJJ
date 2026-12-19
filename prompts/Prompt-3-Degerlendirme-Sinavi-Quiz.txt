@@ -10,11 +10,11 @@ ZORUNLU SINAV KURALLARI:
 3. SORU TÜRLERİ VE ZENGİN MEDYA DESTEĞİ:
    - Sorular `sections: [{ title, subtitle?, questions: [...] }]` yapısı altında gruplanmalıdır.
    - Desteklenen soru türleri: `mcq`, `tf`, `numeric`, `fillBlank` (tek `___` boşluklu ve `wordBank` destekli), `matchPairs`, `sortBuckets` (`items[].bucket`), `listeningMcq`, `wordOrder` (`answer` alanı zorunlu), `problem3line`.
-   - `quiz.html` tarafından tam desteklenen zengin alanları aktif kullan:
+   - %100 GÖRSEL KAPSAMA (ZORUNLU): Sınavdaki HER soruda (`questions[]`) cevabı doğrudan sızdırmadan sorunun bağlamını somutlaştıran bir görsel destek (`q.image` Nano Banana `.webp`, konuya özel `q.svgHtml` vektörel çizim veya `q.tableHtml` veri tablosu) BULUNMAK ZORUNDADIR:
      * `q.image` ve `q.imageCaption` (görsel yorumlama soruları için %100 metinsiz özgün WebP görsel: `assets/img/<dosya>.webp` — yalnızca `.webp`)
-     * `q.svgHtml` (harita, saat, şekil, grafik, yön pusulası veya deney düzeneği için inline SVG)
+     * `q.svgHtml` (harita, saat, kesir, açı, şekil, grafik, trafik levhası, yön pusulası, dil kartı veya deney düzeneği için bağlama özel inline SVG)
      * `q.tableHtml` (tablo, haftalık program, menü veya deney verisi yorumlama)
-     * `q.tts` (yabancı dil sınavlarında dinleme-anlama soruları için `{ text, lang: "en-US", label: "Listen / Dinle" }`)
+     * `q.tts` (yabancı dil sınavlarında dinleme-anlama soruları için `{ text, lang: "en-US"|"ar-SA", label: "Listen / Dinle" }`)
 
 DERSLERE GÖRE ÖZEL SINAV ÖLÇÜTLERİ:
 - Matematik / Fen Bilimleri / Genel Dersler:

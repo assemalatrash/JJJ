@@ -32,7 +32,8 @@
             "09:15"
           ],
           "answerIndex": 0,
-          "explanation": "Kayıtta <b>seven o'clock</b> (07:00) geçmektedir."
+          "explanation": "Kayıtta <b>seven o'clock</b> (07:00) geçmektedir.",
+          "svgHtml": "<svg viewBox=\"0 0 640 176\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #bfdbfe;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#eff6ff\"/><stop offset=\"100%\" stop-color=\"#fdf4ff\"/></linearGradient></defs><rect width=\"640\" height=\"176\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#d97706\">⏰ Unit 5: My Day — Bölüm 1: Dinleme ve Anlama (L…</text><circle cx=\"70\" cy=\"106\" r=\"32\" fill=\"#dbeafe\" stroke=\"#d97706\" stroke-width=\"2.5\"/><text x=\"70\" y=\"116\" text-anchor=\"middle\" font-size=\"28\">🧒</text><rect x=\"114\" y=\"52\" width=\"215\" height=\"62\" rx=\"16\" fill=\"#ffffff\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"221\" y=\"88\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#0f172a\">“I wake up at seven o&#x27;clock and wash my fa…”</text><rect x=\"312\" y=\"96\" width=\"215\" height=\"62\" rx=\"16\" fill=\"#d97706\"/><text x=\"419\" y=\"132\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#ffffff\">“At seven o&#x27;clock!”</text><circle cx=\"570\" cy=\"116\" r=\"32\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2.5\"/><text x=\"570\" y=\"126\" text-anchor=\"middle\" font-size=\"28\">👧</text></svg>"
         },
         {
           "id": "u5-q-02",
@@ -52,7 +53,9 @@
           ],
           "answerIndex": 1,
           "speakOptions": true,
-          "explanation": "Kayıtta <b>On Sunday</b> (Pazar günü) denmektedir."
+          "explanation": "Kayıtta <b>On Sunday</b> (Pazar günü) denmektedir.",
+          "image": "assets/img/g4_ing_u5_morning_routine.webp",
+          "imageCaption": "Daily routines and telling the time."
         },
         {
           "id": "u5-q-03",
@@ -72,7 +75,8 @@
           ],
           "answerIndex": 2,
           "speakOptions": true,
-          "explanation": "Kayıtta <b>In the evening</b> (akşamleyin) geçmektedir."
+          "explanation": "Kayıtta <b>In the evening</b> (akşamleyin) geçmektedir.",
+          "svgHtml": "<svg viewBox=\"0 0 640 176\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #bfdbfe;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#eff6ff\"/><stop offset=\"100%\" stop-color=\"#fdf4ff\"/></linearGradient></defs><rect width=\"640\" height=\"176\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#d97706\">⏰ Unit 5: My Day — Bölüm 1: Dinleme ve Anlama (L…</text><circle cx=\"70\" cy=\"106\" r=\"32\" fill=\"#dbeafe\" stroke=\"#d97706\" stroke-width=\"2.5\"/><text x=\"70\" y=\"116\" text-anchor=\"middle\" font-size=\"28\">🧒</text><rect x=\"114\" y=\"52\" width=\"215\" height=\"62\" rx=\"16\" fill=\"#ffffff\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"221\" y=\"88\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#0f172a\">“In the evening, I do my homework and read…”</text><rect x=\"312\" y=\"96\" width=\"215\" height=\"62\" rx=\"16\" fill=\"#d97706\"/><text x=\"419\" y=\"132\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#ffffff\">“At seven o&#x27;clock!”</text><circle cx=\"570\" cy=\"116\" r=\"32\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2.5\"/><text x=\"570\" y=\"126\" text-anchor=\"middle\" font-size=\"28\">👧</text></svg>"
         }
       ]
     },
@@ -134,7 +138,8 @@
           "prompt": "How many weekend days (Saturday, Sunday) are in a week? Write the number:",
           "answer": 2,
           "tolerance": 0,
-          "explanation": "Hafta sonu <b>2</b> gündür (Saturday, Sunday)."
+          "explanation": "Hafta sonu <b>2</b> gündür (Saturday, Sunday).",
+          "svgHtml": "<svg viewBox=\"0 0 640 176\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #bfdbfe;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#eff6ff\"/><stop offset=\"100%\" stop-color=\"#fdf4ff\"/></linearGradient></defs><rect width=\"640\" height=\"176\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#d97706\">⏰ Unit 5: My Day — Bölüm 2: Görsel, Saat ve Tabl…</text><circle cx=\"70\" cy=\"106\" r=\"32\" fill=\"#dbeafe\" stroke=\"#d97706\" stroke-width=\"2.5\"/><text x=\"70\" y=\"116\" text-anchor=\"middle\" font-size=\"28\">🧒</text><rect x=\"114\" y=\"52\" width=\"215\" height=\"62\" rx=\"16\" fill=\"#ffffff\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"221\" y=\"88\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#0f172a\">“What time do you wake up?”</text><rect x=\"312\" y=\"96\" width=\"215\" height=\"62\" rx=\"16\" fill=\"#d97706\"/><text x=\"419\" y=\"132\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#ffffff\">“At seven o&#x27;clock!”</text><circle cx=\"570\" cy=\"116\" r=\"32\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2.5\"/><text x=\"570\" y=\"126\" text-anchor=\"middle\" font-size=\"28\">👧</text></svg>"
         }
       ]
     },
@@ -154,7 +159,8 @@
           ],
           "answerIndex": 2,
           "speakOptions": true,
-          "explanation": "Uyanma saatini sormak için <b>What time do you wake up?</b> denir."
+          "explanation": "Uyanma saatini sormak için <b>What time do you wake up?</b> denir.",
+          "svgHtml": "<svg viewBox=\"0 0 640 176\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #bfdbfe;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#eff6ff\"/><stop offset=\"100%\" stop-color=\"#fdf4ff\"/></linearGradient></defs><rect width=\"640\" height=\"176\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#d97706\">⏰ Unit 5: My Day — Bölüm 3: Diyalog ve Bağlam İç…</text><circle cx=\"70\" cy=\"106\" r=\"32\" fill=\"#dbeafe\" stroke=\"#d97706\" stroke-width=\"2.5\"/><text x=\"70\" y=\"116\" text-anchor=\"middle\" font-size=\"28\">🧒</text><rect x=\"114\" y=\"52\" width=\"215\" height=\"62\" rx=\"16\" fill=\"#ffffff\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"221\" y=\"88\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#0f172a\">“What time do you wake up?”</text><rect x=\"312\" y=\"96\" width=\"215\" height=\"62\" rx=\"16\" fill=\"#d97706\"/><text x=\"419\" y=\"132\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#ffffff\">“At seven o&#x27;clock!”</text><circle cx=\"570\" cy=\"116\" r=\"32\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2.5\"/><text x=\"570\" y=\"126\" text-anchor=\"middle\" font-size=\"28\">👧</text></svg>"
         },
         {
           "id": "u5-q-09",
@@ -169,7 +175,8 @@
           ],
           "answerIndex": 3,
           "speakOptions": true,
-          "explanation": "Perşembe (<b>Thursday</b>) sonrası Cuma (<b>Friday</b>) gelir."
+          "explanation": "Perşembe (<b>Thursday</b>) sonrası Cuma (<b>Friday</b>) gelir.",
+          "svgHtml": "<svg viewBox=\"0 0 640 176\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #bfdbfe;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#eff6ff\"/><stop offset=\"100%\" stop-color=\"#fdf4ff\"/></linearGradient></defs><rect width=\"640\" height=\"176\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#d97706\">⏰ Unit 5: My Day — Bölüm 3: Diyalog ve Bağlam İç…</text><circle cx=\"70\" cy=\"106\" r=\"32\" fill=\"#dbeafe\" stroke=\"#d97706\" stroke-width=\"2.5\"/><text x=\"70\" y=\"116\" text-anchor=\"middle\" font-size=\"28\">🧒</text><rect x=\"114\" y=\"52\" width=\"215\" height=\"62\" rx=\"16\" fill=\"#ffffff\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"221\" y=\"88\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#0f172a\">“What time do you wake up?”</text><rect x=\"312\" y=\"96\" width=\"215\" height=\"62\" rx=\"16\" fill=\"#d97706\"/><text x=\"419\" y=\"132\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#ffffff\">“At seven o&#x27;clock!”</text><circle cx=\"570\" cy=\"116\" r=\"32\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2.5\"/><text x=\"570\" y=\"126\" text-anchor=\"middle\" font-size=\"28\">👧</text></svg>"
         },
         {
           "id": "u5-q-10",
@@ -184,7 +191,8 @@
           ],
           "answerIndex": 0,
           "speakOptions": true,
-          "explanation": "Sabah yedide yatmaya değil, uyanmaya kalkarız; gece (<b>at night</b>) uyuruz."
+          "explanation": "Sabah yedide yatmaya değil, uyanmaya kalkarız; gece (<b>at night</b>) uyuruz.",
+          "svgHtml": "<svg viewBox=\"0 0 640 176\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #bfdbfe;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#eff6ff\"/><stop offset=\"100%\" stop-color=\"#fdf4ff\"/></linearGradient></defs><rect width=\"640\" height=\"176\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#d97706\">⏰ Unit 5: My Day — Bölüm 3: Diyalog ve Bağlam İç…</text><circle cx=\"70\" cy=\"106\" r=\"32\" fill=\"#dbeafe\" stroke=\"#d97706\" stroke-width=\"2.5\"/><text x=\"70\" y=\"116\" text-anchor=\"middle\" font-size=\"28\">🧒</text><rect x=\"114\" y=\"52\" width=\"215\" height=\"62\" rx=\"16\" fill=\"#ffffff\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"221\" y=\"88\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#0f172a\">“What time do you wake up?”</text><rect x=\"312\" y=\"96\" width=\"215\" height=\"62\" rx=\"16\" fill=\"#d97706\"/><text x=\"419\" y=\"132\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#ffffff\">“At seven o&#x27;clock!”</text><circle cx=\"570\" cy=\"116\" r=\"32\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2.5\"/><text x=\"570\" y=\"126\" text-anchor=\"middle\" font-size=\"28\">👧</text></svg>"
         },
         {
           "id": "u5-q-11",
@@ -198,7 +206,8 @@
             "to"
           ],
           "answerIndex": 1,
-          "explanation": "Öğleden sonra için <b>in the afternoon</b> kullanılır."
+          "explanation": "Öğleden sonra için <b>in the afternoon</b> kullanılır.",
+          "svgHtml": "<svg viewBox=\"0 0 640 176\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #bfdbfe;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#eff6ff\"/><stop offset=\"100%\" stop-color=\"#fdf4ff\"/></linearGradient></defs><rect width=\"640\" height=\"176\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#d97706\">⏰ Unit 5: My Day — Bölüm 3: Diyalog ve Bağlam İç…</text><circle cx=\"70\" cy=\"106\" r=\"32\" fill=\"#dbeafe\" stroke=\"#d97706\" stroke-width=\"2.5\"/><text x=\"70\" y=\"116\" text-anchor=\"middle\" font-size=\"28\">🧒</text><rect x=\"114\" y=\"52\" width=\"215\" height=\"62\" rx=\"16\" fill=\"#ffffff\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"221\" y=\"88\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#0f172a\">“What time do you wake up?”</text><rect x=\"312\" y=\"96\" width=\"215\" height=\"62\" rx=\"16\" fill=\"#d97706\"/><text x=\"419\" y=\"132\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#ffffff\">“At seven o&#x27;clock!”</text><circle cx=\"570\" cy=\"116\" r=\"32\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2.5\"/><text x=\"570\" y=\"126\" text-anchor=\"middle\" font-size=\"28\">👧</text></svg>"
         },
         {
           "id": "u5-q-12",
@@ -212,7 +221,8 @@
             "from"
           ],
           "answerIndex": 2,
-          "explanation": "Gece için <b>at night</b> kullanılır."
+          "explanation": "Gece için <b>at night</b> kullanılır.",
+          "svgHtml": "<svg viewBox=\"0 0 640 176\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #bfdbfe;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#eff6ff\"/><stop offset=\"100%\" stop-color=\"#fdf4ff\"/></linearGradient></defs><rect width=\"640\" height=\"176\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#d97706\">⏰ Unit 5: My Day — Bölüm 3: Diyalog ve Bağlam İç…</text><circle cx=\"70\" cy=\"106\" r=\"32\" fill=\"#dbeafe\" stroke=\"#d97706\" stroke-width=\"2.5\"/><text x=\"70\" y=\"116\" text-anchor=\"middle\" font-size=\"28\">🧒</text><rect x=\"114\" y=\"52\" width=\"215\" height=\"62\" rx=\"16\" fill=\"#ffffff\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"221\" y=\"88\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#0f172a\">“What time do you wake up?”</text><rect x=\"312\" y=\"96\" width=\"215\" height=\"62\" rx=\"16\" fill=\"#d97706\"/><text x=\"419\" y=\"132\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#ffffff\">“At seven o&#x27;clock!”</text><circle cx=\"570\" cy=\"116\" r=\"32\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2.5\"/><text x=\"570\" y=\"126\" text-anchor=\"middle\" font-size=\"28\">👧</text></svg>"
         },
         {
           "id": "u5-q-13",
@@ -236,7 +246,8 @@
           "points": 7,
           "prompt": "True or False: 'Half past eight' means 08:30.",
           "answer": true,
-          "explanation": "Doğru! <b>half past eight</b> = 08:30."
+          "explanation": "Doğru! <b>half past eight</b> = 08:30.",
+          "svgHtml": "<svg viewBox=\"0 0 640 176\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #bfdbfe;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#eff6ff\"/><stop offset=\"100%\" stop-color=\"#fdf4ff\"/></linearGradient></defs><rect width=\"640\" height=\"176\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#d97706\">⏰ Unit 5: My Day — Bölüm 3: Diyalog ve Bağlam İç…</text><circle cx=\"70\" cy=\"106\" r=\"32\" fill=\"#dbeafe\" stroke=\"#d97706\" stroke-width=\"2.5\"/><text x=\"70\" y=\"116\" text-anchor=\"middle\" font-size=\"28\">🧒</text><rect x=\"114\" y=\"52\" width=\"215\" height=\"62\" rx=\"16\" fill=\"#ffffff\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"221\" y=\"88\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#0f172a\">“What time do you wake up?”</text><rect x=\"312\" y=\"96\" width=\"215\" height=\"62\" rx=\"16\" fill=\"#d97706\"/><text x=\"419\" y=\"132\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#ffffff\">“At seven o&#x27;clock!”</text><circle cx=\"570\" cy=\"116\" r=\"32\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2.5\"/><text x=\"570\" y=\"126\" text-anchor=\"middle\" font-size=\"28\">👧</text></svg>"
         }
       ]
     }

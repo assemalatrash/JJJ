@@ -28,7 +28,8 @@
             "Yıldızlar"
           ],
           "answerIndex": 3,
-          "explanation": "Yıldızlar kendi ışığını üreten doğal ışık kaynaklarıdır."
+          "explanation": "Yıldızlar kendi ışığını üreten doğal ışık kaynaklarıdır.",
+          "svgHtml": "<svg viewBox=\"0 0 640 176\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #fde68a;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#fffbeb\"/><stop offset=\"100%\" stop-color=\"#eef2ff\"/></linearGradient></defs><rect width=\"640\" height=\"176\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#92400e\">💡 Doğru Aydınlatma ve Ses Bilimi — Bölüm 1: Işık Kaynakları, Uyg…</text><rect x=\"34\" y=\"52\" width=\"272\" height=\"102\" rx=\"14\" fill=\"#ffffff\" stroke=\"#f59e0b\" stroke-width=\"2\"/><text x=\"170\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#b45309\">☀️ Işık Kaynakları &amp; Aydınlatma</text><text x=\"170\" y=\"108\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Doğal: Güneş, Yıldız, Ateş Böceği</text><text x=\"170\" y=\"130\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#047857\">Işık gözü yormamalı, aşağı yönlendirilmeli</text><rect x=\"334\" y=\"52\" width=\"272\" height=\"102\" rx=\"14\" fill=\"#ffffff\" stroke=\"#6366f1\" stroke-width=\"2\"/><text x=\"470\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#4338ca\">🔊 Ses Dalgaları &amp; Kirlilik</text><text x=\"470\" y=\"108\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Ses her yöne dalgalar hâlinde yayılır</text><text x=\"470\" y=\"130\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#4f46e5\">Yalıtım ve düşük ses sağlığı korur</text></svg>"
         },
         {
           "id": "q2",
@@ -36,7 +37,9 @@
           "points": 7,
           "prompt": "Ay ve trafik levhalarındaki reflektörler ışık kaynağı değil, ışığı yansıtan cisimlerdir.",
           "answer": true,
-          "explanation": "Doğru! Kendi ışıklarını üretmezler, gelen ışığı yansıtırlar."
+          "explanation": "Doğru! Kendi ışıklarını üretmezler, gelen ışığı yansıtırlar.",
+          "image": "assets/img/g4_fen_space_scene.webp",
+          "imageCaption": "Dünya'nın katmanları, Güneş ve Ay ile gece-gündüz oluşumu."
         },
         {
           "id": "q3",
@@ -50,7 +53,8 @@
             "Meşale"
           ],
           "answerIndex": 0,
-          "explanation": "LED lambalar çok yüksek enerji verimliliğine ve uzun ömre sahiptir."
+          "explanation": "LED lambalar çok yüksek enerji verimliliğine ve uzun ömre sahiptir.",
+          "svgHtml": "<svg viewBox=\"0 0 640 176\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #fde68a;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#fffbeb\"/><stop offset=\"100%\" stop-color=\"#eef2ff\"/></linearGradient></defs><rect width=\"640\" height=\"176\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#92400e\">💡 Doğru Aydınlatma ve Ses Bilimi — Bölüm 1: Işık Kaynakları, Uyg…</text><rect x=\"34\" y=\"52\" width=\"272\" height=\"102\" rx=\"14\" fill=\"#ffffff\" stroke=\"#f59e0b\" stroke-width=\"2\"/><text x=\"170\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#b45309\">☀️ Işık Kaynakları &amp; Aydınlatma</text><text x=\"170\" y=\"108\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Doğal: Güneş, Yıldız, Ateş Böceği</text><text x=\"170\" y=\"130\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#047857\">Işık gözü yormamalı, aşağı yönlendirilmeli</text><rect x=\"334\" y=\"52\" width=\"272\" height=\"102\" rx=\"14\" fill=\"#ffffff\" stroke=\"#6366f1\" stroke-width=\"2\"/><text x=\"470\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#4338ca\">🔊 Ses Dalgaları &amp; Kirlilik</text><text x=\"470\" y=\"108\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Ses her yöne dalgalar hâlinde yayılır</text><text x=\"470\" y=\"130\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#4f46e5\">Yalıtım ve düşük ses sağlığı korur</text></svg>"
         },
         {
           "id": "q4",
@@ -64,7 +68,8 @@
             "Tam sol elinin üstüne"
           ],
           "answerIndex": 1,
-          "explanation": "Sol el kullananlarda ışık sağdan gelirse elin gölgesi yazıyı kapatmaz."
+          "explanation": "Sol el kullananlarda ışık sağdan gelirse elin gölgesi yazıyı kapatmaz.",
+          "svgHtml": "<svg viewBox=\"0 0 640 176\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #fde68a;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#fffbeb\"/><stop offset=\"100%\" stop-color=\"#eef2ff\"/></linearGradient></defs><rect width=\"640\" height=\"176\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#92400e\">💡 Doğru Aydınlatma ve Ses Bilimi — Bölüm 1: Işık Kaynakları, Uyg…</text><rect x=\"34\" y=\"52\" width=\"272\" height=\"102\" rx=\"14\" fill=\"#ffffff\" stroke=\"#f59e0b\" stroke-width=\"2\"/><text x=\"170\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#b45309\">☀️ Işık Kaynakları &amp; Aydınlatma</text><text x=\"170\" y=\"108\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Doğal: Güneş, Yıldız, Ateş Böceği</text><text x=\"170\" y=\"130\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#047857\">Işık gözü yormamalı, aşağı yönlendirilmeli</text><rect x=\"334\" y=\"52\" width=\"272\" height=\"102\" rx=\"14\" fill=\"#ffffff\" stroke=\"#6366f1\" stroke-width=\"2\"/><text x=\"470\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#4338ca\">🔊 Ses Dalgaları &amp; Kirlilik</text><text x=\"470\" y=\"108\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Ses her yöne dalgalar hâlinde yayılır</text><text x=\"470\" y=\"130\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#4f46e5\">Yalıtım ve düşük ses sağlığı korur</text></svg>"
         },
         {
           "id": "q5",
@@ -93,7 +98,8 @@
             "maden"
           ],
           "answer": "ışık",
-          "explanation": "Şehir ışık kirliliği teleskop gözlemlerini bozar."
+          "explanation": "Şehir ışık kirliliği teleskop gözlemlerini bozar.",
+          "svgHtml": "<svg viewBox=\"0 0 640 176\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #fde68a;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#fffbeb\"/><stop offset=\"100%\" stop-color=\"#eef2ff\"/></linearGradient></defs><rect width=\"640\" height=\"176\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#92400e\">💡 Doğru Aydınlatma ve Ses Bilimi — Bölüm 1: Işık Kaynakları, Uyg…</text><rect x=\"34\" y=\"52\" width=\"272\" height=\"102\" rx=\"14\" fill=\"#ffffff\" stroke=\"#f59e0b\" stroke-width=\"2\"/><text x=\"170\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#b45309\">☀️ Işık Kaynakları &amp; Aydınlatma</text><text x=\"170\" y=\"108\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Doğal: Güneş, Yıldız, Ateş Böceği</text><text x=\"170\" y=\"130\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#047857\">Işık gözü yormamalı, aşağı yönlendirilmeli</text><rect x=\"334\" y=\"52\" width=\"272\" height=\"102\" rx=\"14\" fill=\"#ffffff\" stroke=\"#6366f1\" stroke-width=\"2\"/><text x=\"470\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#4338ca\">🔊 Ses Dalgaları &amp; Kirlilik</text><text x=\"470\" y=\"108\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Ses her yöne dalgalar hâlinde yayılır</text><text x=\"470\" y=\"130\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#4f46e5\">Yalıtım ve düşük ses sağlığı korur</text></svg>"
         },
         {
           "id": "q7",
@@ -107,7 +113,9 @@
             "Yavru deniz kaplumbağaları"
           ],
           "answerIndex": 3,
-          "explanation": "Yavru deniz kaplumbağaları deniz yerine sahil ışıklarına yönelebilir."
+          "explanation": "Yavru deniz kaplumbağaları deniz yerine sahil ışıklarına yönelebilir.",
+          "image": "assets/img/g4_fen_space_scene.webp",
+          "imageCaption": "Dünya'nın katmanları, Güneş ve Ay ile gece-gündüz oluşumu."
         }
       ]
     },
@@ -126,7 +134,8 @@
             "Termometre"
           ],
           "answerIndex": 0,
-          "explanation": "Telefon sesi uzak mesafelere ileten iletişim aracıdır."
+          "explanation": "Telefon sesi uzak mesafelere ileten iletişim aracıdır.",
+          "svgHtml": "<svg viewBox=\"0 0 640 176\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #fde68a;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#fffbeb\"/><stop offset=\"100%\" stop-color=\"#eef2ff\"/></linearGradient></defs><rect width=\"640\" height=\"176\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#92400e\">💡 Doğru Aydınlatma ve Ses Bilimi — Bölüm 2: Ses Teknolojileri ve…</text><rect x=\"34\" y=\"52\" width=\"272\" height=\"102\" rx=\"14\" fill=\"#ffffff\" stroke=\"#f59e0b\" stroke-width=\"2\"/><text x=\"170\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#b45309\">☀️ Işık Kaynakları &amp; Aydınlatma</text><text x=\"170\" y=\"108\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Doğal: Güneş, Yıldız, Ateş Böceği</text><text x=\"170\" y=\"130\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#047857\">Işık gözü yormamalı, aşağı yönlendirilmeli</text><rect x=\"334\" y=\"52\" width=\"272\" height=\"102\" rx=\"14\" fill=\"#ffffff\" stroke=\"#6366f1\" stroke-width=\"2\"/><text x=\"470\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#4338ca\">🔊 Ses Dalgaları &amp; Kirlilik</text><text x=\"470\" y=\"108\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Ses her yöne dalgalar hâlinde yayılır</text><text x=\"470\" y=\"130\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#4f46e5\">Yalıtım ve düşük ses sağlığı korur</text></svg>"
         },
         {
           "id": "q9",
@@ -140,7 +149,8 @@
             "Megafon"
           ],
           "answerIndex": 1,
-          "explanation": "Stetoskop vücut içindeki düşük şiddetli sesleri net duymayı sağlar."
+          "explanation": "Stetoskop vücut içindeki düşük şiddetli sesleri net duymayı sağlar.",
+          "svgHtml": "<svg viewBox=\"0 0 640 176\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #fde68a;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#fffbeb\"/><stop offset=\"100%\" stop-color=\"#eef2ff\"/></linearGradient></defs><rect width=\"640\" height=\"176\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#92400e\">💡 Doğru Aydınlatma ve Ses Bilimi — Bölüm 2: Ses Teknolojileri ve…</text><rect x=\"34\" y=\"52\" width=\"272\" height=\"102\" rx=\"14\" fill=\"#ffffff\" stroke=\"#f59e0b\" stroke-width=\"2\"/><text x=\"170\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#b45309\">☀️ Işık Kaynakları &amp; Aydınlatma</text><text x=\"170\" y=\"108\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Doğal: Güneş, Yıldız, Ateş Böceği</text><text x=\"170\" y=\"130\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#047857\">Işık gözü yormamalı, aşağı yönlendirilmeli</text><rect x=\"334\" y=\"52\" width=\"272\" height=\"102\" rx=\"14\" fill=\"#ffffff\" stroke=\"#6366f1\" stroke-width=\"2\"/><text x=\"470\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#4338ca\">🔊 Ses Dalgaları &amp; Kirlilik</text><text x=\"470\" y=\"108\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Ses her yöne dalgalar hâlinde yayılır</text><text x=\"470\" y=\"130\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#4f46e5\">Yalıtım ve düşük ses sağlığı korur</text></svg>"
         },
         {
           "id": "q10",
@@ -148,7 +158,8 @@
           "points": 7,
           "prompt": "İnsanları rahatsız eden, yüksek şiddetli ve düzensiz seslere ses kirliliği (gürültü) denir.",
           "answer": true,
-          "explanation": "Doğru! Gürültü fiziksel ve ruhsal sağlığı olumsuz etkiler."
+          "explanation": "Doğru! Gürültü fiziksel ve ruhsal sağlığı olumsuz etkiler.",
+          "svgHtml": "<svg viewBox=\"0 0 640 176\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #fde68a;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#fffbeb\"/><stop offset=\"100%\" stop-color=\"#eef2ff\"/></linearGradient></defs><rect width=\"640\" height=\"176\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#92400e\">💡 Doğru Aydınlatma ve Ses Bilimi — Bölüm 2: Ses Teknolojileri ve…</text><rect x=\"34\" y=\"52\" width=\"272\" height=\"102\" rx=\"14\" fill=\"#ffffff\" stroke=\"#f59e0b\" stroke-width=\"2\"/><text x=\"170\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#b45309\">☀️ Işık Kaynakları &amp; Aydınlatma</text><text x=\"170\" y=\"108\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Doğal: Güneş, Yıldız, Ateş Böceği</text><text x=\"170\" y=\"130\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#047857\">Işık gözü yormamalı, aşağı yönlendirilmeli</text><rect x=\"334\" y=\"52\" width=\"272\" height=\"102\" rx=\"14\" fill=\"#ffffff\" stroke=\"#6366f1\" stroke-width=\"2\"/><text x=\"470\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#4338ca\">🔊 Ses Dalgaları &amp; Kirlilik</text><text x=\"470\" y=\"108\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Ses her yöne dalgalar hâlinde yayılır</text><text x=\"470\" y=\"130\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#4f46e5\">Yalıtım ve düşük ses sağlığı korur</text></svg>"
         },
         {
           "id": "q11",
@@ -162,7 +173,8 @@
             "Televizyonu en yüksek seste açmak"
           ],
           "answerIndex": 2,
-          "explanation": "Çift cam ve ses yalıtımı dış gürültünün içeri girmesini azaltır."
+          "explanation": "Çift cam ve ses yalıtımı dış gürültünün içeri girmesini azaltır.",
+          "svgHtml": "<svg viewBox=\"0 0 640 176\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #fde68a;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#fffbeb\"/><stop offset=\"100%\" stop-color=\"#eef2ff\"/></linearGradient></defs><rect width=\"640\" height=\"176\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#92400e\">💡 Doğru Aydınlatma ve Ses Bilimi — Bölüm 2: Ses Teknolojileri ve…</text><rect x=\"34\" y=\"52\" width=\"272\" height=\"102\" rx=\"14\" fill=\"#ffffff\" stroke=\"#f59e0b\" stroke-width=\"2\"/><text x=\"170\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#b45309\">☀️ Işık Kaynakları &amp; Aydınlatma</text><text x=\"170\" y=\"108\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Doğal: Güneş, Yıldız, Ateş Böceği</text><text x=\"170\" y=\"130\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#047857\">Işık gözü yormamalı, aşağı yönlendirilmeli</text><rect x=\"334\" y=\"52\" width=\"272\" height=\"102\" rx=\"14\" fill=\"#ffffff\" stroke=\"#6366f1\" stroke-width=\"2\"/><text x=\"470\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#4338ca\">🔊 Ses Dalgaları &amp; Kirlilik</text><text x=\"470\" y=\"108\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Ses her yöne dalgalar hâlinde yayılır</text><text x=\"470\" y=\"130\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#4f46e5\">Yalıtım ve düşük ses sağlığı korur</text></svg>"
         },
         {
           "id": "q12",
@@ -170,7 +182,9 @@
           "points": 7,
           "prompt": "Ses teknolojileri yalnızca müzik dinlemek için kullanılır; sağlık alanında hiçbir kullanımı yoktur.",
           "answer": false,
-          "explanation": "Yanlış! Ultrason, stetoskop ve işitme cihazı sağlık alanındaki başlıca ses teknolojileridir."
+          "explanation": "Yanlış! Ultrason, stetoskop ve işitme cihazı sağlık alanındaki başlıca ses teknolojileridir.",
+          "image": "assets/img/g4_fen_healthy_eco_scene.webp",
+          "imageCaption": "Dengeli beslenme ve doğa dostu geri dönüşüm alışkanlıkları."
         },
         {
           "id": "q13",
@@ -184,7 +198,8 @@
             "Thomas Edison"
           ],
           "answerIndex": 3,
-          "explanation": "Thomas Edison hem ampul hem de fonograf üzerinde önemli buluşlar yapmıştır."
+          "explanation": "Thomas Edison hem ampul hem de fonograf üzerinde önemli buluşlar yapmıştır.",
+          "svgHtml": "<svg viewBox=\"0 0 640 176\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #fde68a;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#fffbeb\"/><stop offset=\"100%\" stop-color=\"#eef2ff\"/></linearGradient></defs><rect width=\"640\" height=\"176\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#92400e\">💡 Doğru Aydınlatma ve Ses Bilimi — Bölüm 2: Ses Teknolojileri ve…</text><rect x=\"34\" y=\"52\" width=\"272\" height=\"102\" rx=\"14\" fill=\"#ffffff\" stroke=\"#f59e0b\" stroke-width=\"2\"/><text x=\"170\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#b45309\">☀️ Işık Kaynakları &amp; Aydınlatma</text><text x=\"170\" y=\"108\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Doğal: Güneş, Yıldız, Ateş Böceği</text><text x=\"170\" y=\"130\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#047857\">Işık gözü yormamalı, aşağı yönlendirilmeli</text><rect x=\"334\" y=\"52\" width=\"272\" height=\"102\" rx=\"14\" fill=\"#ffffff\" stroke=\"#6366f1\" stroke-width=\"2\"/><text x=\"470\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#4338ca\">🔊 Ses Dalgaları &amp; Kirlilik</text><text x=\"470\" y=\"108\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Ses her yöne dalgalar hâlinde yayılır</text><text x=\"470\" y=\"130\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#4f46e5\">Yalıtım ve düşük ses sağlığı korur</text></svg>"
         },
         {
           "id": "q14",
@@ -198,7 +213,8 @@
             "İkisi de doğal yaşamı güçlendirir."
           ],
           "answerIndex": 0,
-          "explanation": "Her iki kirlilik türü de canlıların yaşam kalitesini düşürür ve önlenebilir."
+          "explanation": "Her iki kirlilik türü de canlıların yaşam kalitesini düşürür ve önlenebilir.",
+          "svgHtml": "<svg viewBox=\"0 0 640 176\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #fde68a;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#fffbeb\"/><stop offset=\"100%\" stop-color=\"#eef2ff\"/></linearGradient></defs><rect width=\"640\" height=\"176\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#92400e\">💡 Doğru Aydınlatma ve Ses Bilimi — Bölüm 2: Ses Teknolojileri ve…</text><rect x=\"34\" y=\"52\" width=\"272\" height=\"102\" rx=\"14\" fill=\"#ffffff\" stroke=\"#f59e0b\" stroke-width=\"2\"/><text x=\"170\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#b45309\">☀️ Işık Kaynakları &amp; Aydınlatma</text><text x=\"170\" y=\"108\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Doğal: Güneş, Yıldız, Ateş Böceği</text><text x=\"170\" y=\"130\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#047857\">Işık gözü yormamalı, aşağı yönlendirilmeli</text><rect x=\"334\" y=\"52\" width=\"272\" height=\"102\" rx=\"14\" fill=\"#ffffff\" stroke=\"#6366f1\" stroke-width=\"2\"/><text x=\"470\" y=\"82\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#4338ca\">🔊 Ses Dalgaları &amp; Kirlilik</text><text x=\"470\" y=\"108\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Ses her yöne dalgalar hâlinde yayılır</text><text x=\"470\" y=\"130\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#4f46e5\">Yalıtım ve düşük ses sağlığı korur</text></svg>"
         }
       ]
     }
