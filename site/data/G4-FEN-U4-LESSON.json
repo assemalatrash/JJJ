@@ -78,7 +78,8 @@
           }
         ],
         "explanation": "Mantar ve tahta yüzer; demir ve cam bilye batar."
-      }
+      },
+      "svgHtml": "<svg viewBox=\"0 0 660 148\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:660px;height:auto;border-radius:14px;background:#f8fafc;border:1.5px solid #cbd5e1;\"><rect x=\"0\" y=\"0\" width=\"660\" height=\"148\" rx=\"14\" fill=\"#f8fafc\"/><text x=\"330\" y=\"30\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#0f172a\">🗂️ Neden Bazı Cisimler Yüzer, Bazıları Batar?</text><rect x=\"16.0\" y=\"52\" width=\"307.0\" height=\"74\" rx=\"12\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><text x=\"169.5\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#1e3a8a\">Suda Yüzer</text><text x=\"169.5\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#475569\">⬇️ Kartları buraya yerleştir</text><rect x=\"337.0\" y=\"52\" width=\"307.0\" height=\"74\" rx=\"12\" fill=\"#ecfdf5\" stroke=\"#10b981\" stroke-width=\"2.2\"/><text x=\"490.5\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#065f46\">Suda Batar</text><text x=\"490.5\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#475569\">⬇️ Kartları buraya yerleştir</text></svg>"
     },
     {
       "stage": "A",
@@ -301,7 +302,8 @@
           }
         ],
         "explanation": "Erime ve buharlaşmada ısı alınır; donma ve yoğuşmada ısı verilir."
-      }
+      },
+      "svgHtml": "<svg viewBox=\"0 0 660 148\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:660px;height:auto;border-radius:14px;background:#f8fafc;border:1.5px solid #cbd5e1;\"><rect x=\"0\" y=\"0\" width=\"660\" height=\"148\" rx=\"14\" fill=\"#f8fafc\"/><text x=\"330\" y=\"30\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#0f172a\">🗂️ Buharlaşma ve Yoğuşma</text><rect x=\"16.0\" y=\"52\" width=\"307.0\" height=\"74\" rx=\"12\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><text x=\"169.5\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#1e3a8a\">Isı Alır (Erime / Buharlaşma)</text><text x=\"169.5\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#475569\">⬇️ Kartları buraya yerleştir</text><rect x=\"337.0\" y=\"52\" width=\"307.0\" height=\"74\" rx=\"12\" fill=\"#ecfdf5\" stroke=\"#10b981\" stroke-width=\"2.2\"/><text x=\"490.5\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#065f46\">Isı Verir (Donma / Yoğuşma)</text><text x=\"490.5\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#475569\">⬇️ Kartları buraya yerleştir</text></svg>"
     },
     {
       "stage": "B",
@@ -364,7 +366,8 @@
           }
         ],
         "explanation": "Saf maddeler tek tür maddeden, karışımlar birden fazla maddeden oluşur."
-      }
+      },
+      "svgHtml": "<svg viewBox=\"0 0 660 148\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:660px;height:auto;border-radius:14px;background:#f8fafc;border:1.5px solid #cbd5e1;\"><rect x=\"0\" y=\"0\" width=\"660\" height=\"148\" rx=\"14\" fill=\"#f8fafc\"/><text x=\"330\" y=\"30\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#0f172a\">🗂️ Saf Madde ve Karışım</text><rect x=\"16.0\" y=\"52\" width=\"307.0\" height=\"74\" rx=\"12\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><text x=\"169.5\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#1e3a8a\">Saf Madde</text><text x=\"169.5\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#475569\">⬇️ Kartları buraya yerleştir</text><rect x=\"337.0\" y=\"52\" width=\"307.0\" height=\"74\" rx=\"12\" fill=\"#ecfdf5\" stroke=\"#10b981\" stroke-width=\"2.2\"/><text x=\"490.5\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#065f46\">Karışım</text><text x=\"490.5\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#475569\">⬇️ Kartları buraya yerleştir</text></svg>"
     },
     {
       "stage": "B",

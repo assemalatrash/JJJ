@@ -189,7 +189,7 @@
           inputHtml = `
             <p style="margin:0 0 8px;font-size:0.86rem;color:var(--text-muted);">Karta tıkla, ardından yerleştirmek istediğin kutuya tıkla (geri almak için kutudaki karta tekrar tıkla):</p>
             <div class="word-pool" id="pool_${qid}" data-qsb-pool="${qid}">
-              ${items.map((it, idx) => `<button type="button" class="chip" data-qsb="${qid}" data-qchip-idx="${idx}" data-placed-bucket="">${AssemEngine.formatMathHtml(AssemEngine.escapeHtml(it.label))}</button>`).join("")}
+              ${items.map((it, idx) => `<button type="button" class="chip" data-qsb="${qid}" data-qchip-idx="${idx}" data-placed-bucket="">${AssemEngine.formatMathHtml(AssemEngine.escapeHtml(it.label || it.text || it.name || it.title || it.left || ""))}</button>`).join("")}
             </div>
             <div class="bucket-grid">
               ${buckets.map(b => `

@@ -474,36 +474,43 @@
           {
             "id": "d1",
             "text": "cheese",
-            "bucket": "food"
+            "bucket": "food",
+            "label": "cheese"
           },
           {
             "id": "d2",
             "text": "lemonade",
-            "bucket": "drink"
+            "bucket": "drink",
+            "label": "lemonade"
           },
           {
             "id": "d3",
             "text": "olives",
-            "bucket": "food"
+            "bucket": "food",
+            "label": "olives"
           },
           {
             "id": "d4",
             "text": "milk",
-            "bucket": "drink"
+            "bucket": "drink",
+            "label": "milk"
           },
           {
             "id": "d5",
             "text": "salad",
-            "bucket": "food"
+            "bucket": "food",
+            "label": "salad"
           },
           {
             "id": "d6",
             "text": "orange juice",
-            "bucket": "drink"
+            "bucket": "drink",
+            "label": "orange juice"
           }
         ],
         "explanation": "Mükemmel sınıflandırma!"
-      }
+      },
+      "svgHtml": "<svg viewBox=\"0 0 660 148\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:660px;height:auto;border-radius:14px;background:#f8fafc;border:1.5px solid #cbd5e1;\"><rect x=\"0\" y=\"0\" width=\"660\" height=\"148\" rx=\"14\" fill=\"#f8fafc\"/><text x=\"330\" y=\"30\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#0f172a\">🗂️ Sort It Out: Food vs. Drinks!</text><rect x=\"16.0\" y=\"52\" width=\"307.0\" height=\"74\" rx=\"12\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><text x=\"169.5\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#1e3a8a\">🍽️ Food (Yiyecek)</text><text x=\"169.5\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#475569\">⬇️ Kartları buraya yerleştir</text><rect x=\"337.0\" y=\"52\" width=\"307.0\" height=\"74\" rx=\"12\" fill=\"#ecfdf5\" stroke=\"#10b981\" stroke-width=\"2.2\"/><text x=\"490.5\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#065f46\">🥤 Drinks (İçecek)</text><text x=\"490.5\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#475569\">⬇️ Kartları buraya yerleştir</text></svg>"
     },
     {
       "id": "u10-l-15",

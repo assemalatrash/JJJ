@@ -475,36 +475,43 @@
           {
             "id": "q1",
             "text": "tall",
-            "bucket": "is"
+            "bucket": "is",
+            "label": "tall"
           },
           {
             "id": "q2",
             "text": "curly hair",
-            "bucket": "has"
+            "bucket": "has",
+            "label": "curly hair"
           },
           {
             "id": "q3",
             "text": "young",
-            "bucket": "is"
+            "bucket": "is",
+            "label": "young"
           },
           {
             "id": "q4",
             "text": "glasses",
-            "bucket": "has"
+            "bucket": "has",
+            "label": "glasses"
           },
           {
             "id": "q5",
             "text": "slim",
-            "bucket": "is"
+            "bucket": "is",
+            "label": "slim"
           },
           {
             "id": "q6",
             "text": "green eyes",
-            "bucket": "has"
+            "bucket": "has",
+            "label": "green eyes"
           }
         ],
         "explanation": "Mükemmel sınıflandırma! <b>is</b> ve <b>has got</b> ayrımını kusursuz yaptın!"
-      }
+      },
+      "svgHtml": "<svg viewBox=\"0 0 660 148\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:660px;height:auto;border-radius:14px;background:#f8fafc;border:1.5px solid #cbd5e1;\"><rect x=\"0\" y=\"0\" width=\"660\" height=\"148\" rx=\"14\" fill=\"#f8fafc\"/><text x=\"330\" y=\"30\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#0f172a\">🗂️ Sort It Out: &#x27;is&#x27; or &#x27;has got&#x27;?</text><rect x=\"16.0\" y=\"52\" width=\"307.0\" height=\"74\" rx=\"12\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><text x=\"169.5\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#1e3a8a\">📏 He/She is ...</text><text x=\"169.5\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#475569\">⬇️ Kartları buraya yerleştir</text><rect x=\"337.0\" y=\"52\" width=\"307.0\" height=\"74\" rx=\"12\" fill=\"#ecfdf5\" stroke=\"#10b981\" stroke-width=\"2.2\"/><text x=\"490.5\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#065f46\">👀 He/She has got ...</text><text x=\"490.5\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#475569\">⬇️ Kartları buraya yerleştir</text></svg>"
     },
     {
       "id": "u9-l-15",

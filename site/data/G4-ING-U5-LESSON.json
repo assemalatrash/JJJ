@@ -489,36 +489,43 @@
           {
             "id": "r1",
             "text": "wake up",
-            "bucket": "am"
+            "bucket": "am",
+            "label": "wake up"
           },
           {
             "id": "r2",
             "text": "have dinner",
-            "bucket": "pm"
+            "bucket": "pm",
+            "label": "have dinner"
           },
           {
             "id": "r3",
             "text": "have breakfast",
-            "bucket": "am"
+            "bucket": "am",
+            "label": "have breakfast"
           },
           {
             "id": "r4",
             "text": "go to bed",
-            "bucket": "pm"
+            "bucket": "pm",
+            "label": "go to bed"
           },
           {
             "id": "r5",
             "text": "go to school",
-            "bucket": "am"
+            "bucket": "am",
+            "label": "go to school"
           },
           {
             "id": "r6",
             "text": "do evening homework",
-            "bucket": "pm"
+            "bucket": "pm",
+            "label": "do evening homework"
           }
         ],
         "explanation": "Mükemmel! Günlük akışı kusursuz sıraladın!"
-      }
+      },
+      "svgHtml": "<svg viewBox=\"0 0 660 148\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:660px;height:auto;border-radius:14px;background:#f8fafc;border:1.5px solid #cbd5e1;\"><rect x=\"0\" y=\"0\" width=\"660\" height=\"148\" rx=\"14\" fill=\"#f8fafc\"/><text x=\"330\" y=\"30\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#0f172a\">🗂️ Sort It Out: Morning vs. Evening!</text><rect x=\"16.0\" y=\"52\" width=\"307.0\" height=\"74\" rx=\"12\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><text x=\"169.5\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#1e3a8a\">☀️ Morning (Sabah)</text><text x=\"169.5\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#475569\">⬇️ Kartları buraya yerleştir</text><rect x=\"337.0\" y=\"52\" width=\"307.0\" height=\"74\" rx=\"12\" fill=\"#ecfdf5\" stroke=\"#10b981\" stroke-width=\"2.2\"/><text x=\"490.5\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#065f46\">🌙 Evening &amp; Night (Akşam/G…</text><text x=\"490.5\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#475569\">⬇️ Kartları buraya yerleştir</text></svg>"
     },
     {
       "id": "u5-l-15",

@@ -312,7 +312,7 @@
           act.items.forEach(it => {
             const c = document.createElement("button");
             c.className = "chip";
-            c.innerHTML = AssemEngine.formatMathHtml(AssemEngine.escapeHtml(it.label));
+            c.innerHTML = AssemEngine.formatMathHtml(AssemEngine.escapeHtml(it.label || it.text || it.name || it.title || it.left || ""));
             c.dataset.bucket = it.bucket || it.bucketId || "";
             c.onclick = () => {
               pool.querySelectorAll(".chip").forEach(x => x.classList.remove("active"));
