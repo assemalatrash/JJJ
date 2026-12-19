@@ -18,7 +18,7 @@ window.PLATFORM_CONFIG = {
 
   // Google Apps Script Web App URL'si (Code.gs dağıtımından aldığınız URL'yi buraya yapıştırın)
   // Boş bırakılırsa yerel tarayıcı kaydı (localStorage) ile çevrimdışı tam çalışır.
-  API_URL: "",
+  API_URL: "https://script.google.com/macros/s/AKfycbx-VZmezhUfmk4PnMzgP9_v_SmZ8XxErDLMydhRWUuffK_9LPh9QfjRc4RKGMLE8tS8/exec",
 
   // Erişim Politikası (Şu an tüm öğrencilere açık ve ücretsiz; ileride "CODE" yapılarak erişim kodu zorunlu kılınabilir)
   ACCESS_MODE: "FREE", // "FREE" | "CODE"
