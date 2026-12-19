@@ -616,8 +616,8 @@ window.AssemEngine = (function () {
       const tl = String(lang || "en-US").split("-")[0].toLowerCase();
       const piece = chunks[0];
       const urls = [
-        `https://translate.googleapis.com/translate_tts?ie=UTF-8&client=gtx&tl=${encodeURIComponent(tl)}&q=${encodeURIComponent(piece)}`,
-        `https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=${encodeURIComponent(tl)}&q=${encodeURIComponent(piece)}`
+        `https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=${encodeURIComponent(tl)}&q=${encodeURIComponent(piece)}`,
+        `https://translate.google.com/translate_tts?ie=UTF-8&client=gtx&tl=${encodeURIComponent(tl)}&q=${encodeURIComponent(piece)}`
       ];
       if (endpointIdx >= urls.length) {
         // NEVER let an English default voice read Turkish or Arabic!
@@ -629,9 +629,7 @@ window.AssemEngine = (function () {
         return;
       }
       try {
-        const audio = new Audio();
-        audio.referrerPolicy = "no-referrer";
-        audio.src = urls[endpointIdx];
+        const audio = new Audio(urls[endpointIdx]);
         activeAudio = audio;
         audio.playbackRate = Math.max(0.6, Math.min(1.25, Number(rate) || 0.94));
         audio.onended = () => {
