@@ -679,6 +679,88 @@
         ],
         "explanation": "Muhteşem! 7. Ünitenin tüm 32 etkinliğini başarıyla tamamladın!"
       }
+    },
+    {
+      "id": "auto_game_G4-SOS-U7_cp_def",
+      "badge": "🔐 2. Aşama: Tanımdan Şifre Çöz",
+      "title": "Kavram Yapbozu (Tanım Modu)",
+      "funIntro": "1. Bölümde keşfettiğin terimleri şimdi sadece tanımlarından bulup ünitenin gizli şifresini kır!",
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "definition",
+        "title": "Tanımdan Şifre Çöz (Kavram Yapbozu)",
+        "prompt": "Kelime ipucu gizli! Tanımları oku, harfleri doğru dizerek ünitenin gizli şifresini aç:",
+        "items": [
+          {
+            "word": "KITA",
+            "icon": "🌍",
+            "clue": "Yeryüzünü oluşturan Asya, Afrika, Avrupa gibi 7 büyük kara parçasından her biri.",
+            "keyIndex": 0
+          },
+          {
+            "word": "KOMŞU",
+            "icon": "🗺️",
+            "clue": "Ülkemizle ortak kara sınırını paylaşan 8 devletten her biri.",
+            "keyIndex": 0
+          },
+          {
+            "word": "BAŞKENT",
+            "icon": "🏙️",
+            "clue": "Bir devletin yönetim merkezinin bulunduğu şehir (ör. Ankara, Bakü, Astana).",
+            "keyIndex": 0
+          },
+          {
+            "word": "HOŞGÖRÜ",
+            "icon": "🕊️",
+            "clue": "Farklı kültür, dil ve düşüncelere saygı ve anlayışla yaklaşma erdemi.",
+            "keyIndex": 0
+          }
+        ],
+        "hint": "Tanımdaki ipuçlarına ve harf sayısına dikkat et; zorlandığında '💡 1 Harf' butonunu kullanabilirsin.",
+        "solutionSteps": "<ol><li><strong>KITA</strong>: Yeryüzünü oluşturan Asya, Afrika, Avrupa gibi 7 büyük kara parçasından her biri.</li><li><strong>KOMŞU</strong>: Ülkemizle ortak kara sınırını paylaşan 8 devletten her biri.</li><li><strong>BAŞKENT</strong>: Bir devletin yönetim merkezinin bulunduğu şehir (ör. Ankara, Bakü, Astana).</li><li><strong>HOŞGÖRÜ</strong>: Farklı kültür, dil ve düşüncelere saygı ve anlayışla yaklaşma erdemi.</li></ol>",
+        "explanation": "Muhteşem! Tanımlardan tüm kavramları bularak gizli şifreyi kırdın!"
+      }
+    },
+    {
+      "id": "auto_game_G4-SOS-U7_cw_def",
+      "badge": "🧠 2. Aşama: Kavram Avcısı Bulmacası",
+      "title": "Tanımdan Kavramı Bul: Çapraz Bulmaca",
+      "funIntro": "Kelime kutusu artık kapalı! Bakalım tanımlardan tüm kavramları çapraz bulmacaya yerleştirebilecek misin?",
+      "activity": {
+        "type": "crossword",
+        "mode": "definition",
+        "title": "Kavram Avcısı Çapraz Bulmacası (Tanım Modu)",
+        "prompt": "Tanımları oku ve doğru kavramı çapraz bulmacaya yaz (Kelime kutusu kapalıdır!):",
+        "entries": [
+          {
+            "num": 1,
+            "word": "KITA",
+            "icon": "🌍",
+            "clue": "Yeryüzünü oluşturan Asya, Afrika, Avrupa gibi 7 büyük kara parçasından her biri."
+          },
+          {
+            "num": 2,
+            "word": "KOMŞU",
+            "icon": "🗺️",
+            "clue": "Ülkemizle ortak kara sınırını paylaşan 8 devletten her biri."
+          },
+          {
+            "num": 3,
+            "word": "BAŞKENT",
+            "icon": "🏙️",
+            "clue": "Bir devletin yönetim merkezinin bulunduğu şehir (ör. Ankara, Bakü, Astana)."
+          },
+          {
+            "num": 4,
+            "word": "HOŞGÖRÜ",
+            "icon": "🕊️",
+            "clue": "Farklı kültür, dil ve düşüncelere saygı ve anlayışla yaklaşma erdemi."
+          }
+        ],
+        "hint": "Kesişen harfler en büyük ipucundur! İstersen '💡 1 Harf İpucu Aç' butonunu kullanabilirsin.",
+        "solutionSteps": "<ul><li><strong>1. KITA</strong> — Yeryüzünü oluşturan Asya, Afrika, Avrupa gibi 7 büyük kara parçasından her biri.</li><li><strong>2. KOMŞU</strong> — Ülkemizle ortak kara sınırını paylaşan 8 devletten her biri.</li><li><strong>3. BAŞKENT</strong> — Bir devletin yönetim merkezinin bulunduğu şehir (ör. Ankara, Bakü, Astana).</li><li><strong>4. HOŞGÖRÜ</strong> — Farklı kültür, dil ve düşüncelere saygı ve anlayışla yaklaşma erdemi.</li></ul>",
+        "explanation": "Bravo! Ünitenin tüm temel kavramlarını tanımlarından eksiksiz çözdün!"
+      }
     }
   ]
 }

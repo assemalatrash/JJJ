@@ -725,6 +725,104 @@
         "solutionSteps": "<ol><li><b>sandwich</b> içecek değildir.</li></ol>",
         "explanation": "Doğru! <b>sandwich</b>."
       }
+    },
+    {
+      "id": "auto_game_G4-ING-U10_cp_def",
+      "badge": "🔐 2. Aşama: Tanımdan Şifre Çöz",
+      "title": "Kavram Yapbozu (Tanım Modu)",
+      "funIntro": "1. Bölümde keşfettiğin terimleri şimdi sadece tanımlarından bulup ünitenin gizli şifresini kır!",
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "definition",
+        "title": "Tanımdan Şifre Çöz (Kavram Yapbozu)",
+        "prompt": "Kelime ipucu gizli! Tanımları oku, harfleri doğru dizerek ünitenin gizli şifresini aç:",
+        "items": [
+          {
+            "word": "BREAD",
+            "icon": "🍞",
+            "clue": "Ekmek — kahvaltıda ve yemeklerde yediğimiz temel besin.",
+            "tts": {
+              "text": "bread",
+              "lang": "en-US"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "CHEESE",
+            "icon": "🧀",
+            "clue": "Peynir — sütten yapılan besleyici kahvaltılık.",
+            "tts": {
+              "text": "cheese",
+              "lang": "en-US"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "WATER",
+            "icon": "💧",
+            "clue": "Su — susadığımızda içtiğimiz en sağlıklı içecek.",
+            "tts": {
+              "text": "water",
+              "lang": "en-US"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "HONEY",
+            "icon": "🍯",
+            "clue": "Bal — arıların yaptığı tatlı doğal besin.",
+            "tts": {
+              "text": "honey",
+              "lang": "en-US"
+            },
+            "keyIndex": 0
+          }
+        ],
+        "hint": "Tanımdaki ipuçlarına ve harf sayısına dikkat et; zorlandığında '💡 1 Harf' butonunu kullanabilirsin.",
+        "solutionSteps": "<ol><li><strong>BREAD</strong>: Ekmek — kahvaltıda ve yemeklerde yediğimiz temel besin.</li><li><strong>CHEESE</strong>: Peynir — sütten yapılan besleyici kahvaltılık.</li><li><strong>WATER</strong>: Su — susadığımızda içtiğimiz en sağlıklı içecek.</li><li><strong>HONEY</strong>: Bal — arıların yaptığı tatlı doğal besin.</li></ol>",
+        "explanation": "Muhteşem! Tanımlardan tüm kavramları bularak gizli şifreyi kırdın!"
+      }
+    },
+    {
+      "id": "auto_game_G4-ING-U10_cw_def",
+      "badge": "🧠 2. Aşama: Kavram Avcısı Bulmacası",
+      "title": "Tanımdan Kavramı Bul: Çapraz Bulmaca",
+      "funIntro": "Kelime kutusu artık kapalı! Bakalım tanımlardan tüm kavramları çapraz bulmacaya yerleştirebilecek misin?",
+      "activity": {
+        "type": "crossword",
+        "mode": "definition",
+        "title": "Kavram Avcısı Çapraz Bulmacası (Tanım Modu)",
+        "prompt": "Tanımları oku ve doğru kavramı çapraz bulmacaya yaz (Kelime kutusu kapalıdır!):",
+        "entries": [
+          {
+            "num": 1,
+            "word": "BREAD",
+            "icon": "🍞",
+            "clue": "Ekmek — kahvaltıda ve yemeklerde yediğimiz temel besin."
+          },
+          {
+            "num": 2,
+            "word": "CHEESE",
+            "icon": "🧀",
+            "clue": "Peynir — sütten yapılan besleyici kahvaltılık."
+          },
+          {
+            "num": 3,
+            "word": "WATER",
+            "icon": "💧",
+            "clue": "Su — susadığımızda içtiğimiz en sağlıklı içecek."
+          },
+          {
+            "num": 4,
+            "word": "HONEY",
+            "icon": "🍯",
+            "clue": "Bal — arıların yaptığı tatlı doğal besin."
+          }
+        ],
+        "hint": "Kesişen harfler en büyük ipucundur! İstersen '💡 1 Harf İpucu Aç' butonunu kullanabilirsin.",
+        "solutionSteps": "<ul><li><strong>1. BREAD</strong> — Ekmek — kahvaltıda ve yemeklerde yediğimiz temel besin.</li><li><strong>2. CHEESE</strong> — Peynir — sütten yapılan besleyici kahvaltılık.</li><li><strong>3. WATER</strong> — Su — susadığımızda içtiğimiz en sağlıklı içecek.</li><li><strong>4. HONEY</strong> — Bal — arıların yaptığı tatlı doğal besin.</li></ul>",
+        "explanation": "Bravo! Ünitenin tüm temel kavramlarını tanımlarından eksiksiz çözdün!"
+      }
     }
   ]
 }

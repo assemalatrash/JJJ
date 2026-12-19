@@ -89,6 +89,47 @@
       }
     },
     {
+      "id": "auto_game_G4-SOS-U6_cw_disc",
+      "stage": "A",
+      "badge": "🧩 1. Aşama: Keşif Bulmacası",
+      "title": "Yeni Kavramları Keşfet: Çapraz Bulmaca",
+      "curiosityHook": "Ünitede öğreneceğin temel kavramları eğlenceli bulmacayla önceden tanı!",
+      "bodyHtml": "<p>Aşağıdaki <strong>Yeni Kavramlar Kutusundan</strong> kelimeleri incele ve bulmacadaki yerlerine yerleştir. 2. Bölümde aynı kavramları bu kez sadece <em>tanımlarından</em> bulacaksın!</p>",
+      "activity": {
+        "type": "crossword",
+        "mode": "discovery",
+        "title": "Keşif Çapraz Bulmacası (Kelime Kutusu Açık)",
+        "prompt": "Önce bir ipucu satırına tıkla, sonra yukarıdaki kavram kutusundan uygun kelimeyi seç veya harfleri yaz!",
+        "entries": [
+          {
+            "num": 1,
+            "word": "HAK",
+            "icon": "⚖️",
+            "clue": "Eğitim, sağlık ve oyun gibi her çocuğun doğuştan sahip olduğu yasal güvence."
+          },
+          {
+            "num": 2,
+            "word": "SORUMLULUK",
+            "icon": "✅",
+            "clue": "Kişinin kendi davranışlarının sonuçlarını üstlenmesi ve görevlerini yerine getirmesi."
+          },
+          {
+            "num": 3,
+            "word": "EGEMENLİK",
+            "icon": "🏛️",
+            "clue": "Bir milletin kendi kendini özgürce yönetme gücü (23 Nisan)."
+          },
+          {
+            "num": 4,
+            "word": "DEMOKRASİ",
+            "icon": "🗳️",
+            "clue": "Halkın yönetime eşit söz hakkı ve seçimlerle katıldığı yönetim anlayışı."
+          }
+        ],
+        "explanation": "Harika! Ünitenin 4 temel kavramını başarıyla keşfettin!"
+      }
+    },
+    {
       "stage": "B",
       "title": "Birleşmiş Milletler ve İnsan Hakları Tarihi",
       "bodyHtml": "<p>Dünya barışını korumak amacıyla <strong>1945</strong> yılında <strong>Birleşmiş Milletler (BM)</strong> kuruldu. BM, <strong>10 Aralık 1948</strong>'de <strong>İnsan Hakları Evrensel Beyannamesi</strong>'ni kabul ederek tüm insanların doğuştan özgür ve eşit olduğunu ilan etti. Çocukların özel olarak korunması için ise <strong>20 Kasım 1989</strong>'da <strong>Çocuk Haklarına Dair Sözleşme</strong> imzalandı.</p>",
@@ -292,6 +333,46 @@
         "prompt": "15 Temmuz Demokrasi ve Millî Birlik Günü, milletimizin demokrasiye ve özgürlüğüne sahip çıkma kararlılığını simgeler.",
         "answer": true,
         "explanation": "Doğru!"
+      }
+    },
+    {
+      "id": "auto_game_G4-SOS-U6_cp_disc",
+      "stage": "B",
+      "badge": "🎲 1. Aşama: Kavram Keşif Yapbozu",
+      "title": "Kavram Yapbozu ve Altın Şifre",
+      "curiosityHook": "Öğrendiğin kavramların harf taşlarını birleştirerek ünitenin gizli şifresini açmaya hazır mısın?",
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "discovery",
+        "title": "Kavram Keşif Yapbozu",
+        "prompt": "Harf taşlarına sırayla tıklayarak kavramları oluştur ve altın şifreyi aç!",
+        "items": [
+          {
+            "word": "HAK",
+            "icon": "⚖️",
+            "clue": "Eğitim, sağlık ve oyun gibi her çocuğun doğuştan sahip olduğu yasal güvence.",
+            "keyIndex": 0
+          },
+          {
+            "word": "SORUMLULUK",
+            "icon": "✅",
+            "clue": "Kişinin kendi davranışlarının sonuçlarını üstlenmesi ve görevlerini yerine getirmesi.",
+            "keyIndex": 0
+          },
+          {
+            "word": "EGEMENLİK",
+            "icon": "🏛️",
+            "clue": "Bir milletin kendi kendini özgürce yönetme gücü (23 Nisan).",
+            "keyIndex": 0
+          },
+          {
+            "word": "DEMOKRASİ",
+            "icon": "🗳️",
+            "clue": "Halkın yönetime eşit söz hakkı ve seçimlerle katıldığı yönetim anlayışı.",
+            "keyIndex": 0
+          }
+        ],
+        "explanation": "Süper! Tüm kavram yapbozlarını başarıyla tamamladın!"
       }
     },
     {

@@ -202,9 +202,11 @@ window.AssemEngine = (function () {
   }
 
 
-  // 2c. Built-in TTS & Listening Engine (Web Speech API + optional audioSrc)
+  // 2c. Upgraded Neural-First TTS & Listening Engine (Web Speech API + Cloud Audio Fallback)
   const tts = (function () {
     let activeAudio = null;
+    let activeQueue = [];
+    let queueCancelled = false;
     let cachedVoices = [];
 
     function refreshVoices() {
@@ -221,20 +223,97 @@ window.AssemEngine = (function () {
       }
     }
 
+    function cleanTextForSpeech(raw, lang = "en-US") {
+      let s = String(raw || "");
+      // Strip HTML tags
+      s = s.replace(/<[^>]+>/g, " ");
+      // Decode common HTML entities
+      s = s.replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"');
+      // Strip emojis and pictographs so TTS doesn't read "rocket emoji"
+      s = s.replace(/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}\u{FE0F}]/gu, " ");
+      // Replace blanks ___ with a natural pause
+      s = s.replace(/___+/g, " ... ");
+      // Math middle dot -> spoken word
+      const base = String(lang || "tr-TR").toLowerCase().split("-")[0];
+      if (base === "tr") s = s.replace(/\s·\s/g, " çarpı ");
+      else if (base === "en") s = s.replace(/\s·\s/g, " times ");
+      s = s.replace(/\s+/g, " ").trim();
+      return s;
+    }
+
+    function scoreVoice(v, targetLang) {
+      const name = String(v.name || "").toLowerCase();
+      const vlang = String(v.lang || "").toLowerCase().replace("_", "-");
+      const target = String(targetLang || "en-US").toLowerCase().replace("_", "-");
+      const base = target.split("-")[0];
+
+      if (!vlang.startsWith(base)) return -1;
+      let score = vlang === target ? 30 : 15;
+
+      // Strongly prefer Neural / Online Natural / Google / Apple Enhanced voices
+      if (/natural|neural|online/i.test(name)) score += 60;
+      if (/google/i.test(name)) score += 45;
+      if (/enhanced|premium|siri/i.test(name)) score += 35;
+
+      // Language-specific top-tier voices
+      if (base === "tr" && /emel|ahmet|yelda|tolga|filiz|türkçe|turkish/i.test(name)) score += 25;
+      if (base === "ar" && /zariyah|hamed|salma|shakir|maged|laila|tarik|naayf|arabic|العربية/i.test(name)) score += 25;
+      if (base === "en" && /aria|jenny|guy|samantha|daniel|karen|moira|zira|us english|uk english/i.test(name)) score += 25;
+
+      if (v.localService === false) score += 10; // Usually higher-quality cloud neural voices
+      return score;
+    }
+
     function pickVoice(lang) {
       if (!cachedVoices.length) refreshVoices();
       if (!cachedVoices.length) return null;
-      const target = String(lang || "en-US").toLowerCase();
-      const base = target.split("-")[0];
-      const exact = cachedVoices.filter(v => String(v.lang || "").toLowerCase() === target);
-      const family = cachedVoices.filter(v => String(v.lang || "").toLowerCase().startsWith(base));
-      const pool = exact.length ? exact : family;
-      if (!pool.length) return null;
-      const preferred = pool.find(v => /google|natural|samantha|aria|jenny|zira/i.test(v.name || ""));
-      return preferred || pool[0];
+      let best = null;
+      let bestScore = -1;
+      for (const v of cachedVoices) {
+        const sc = scoreVoice(v, lang);
+        if (sc > bestScore) {
+          bestScore = sc;
+          best = v;
+        }
+      }
+      return best;
+    }
+
+    function chunkText(text, maxLen = 170) {
+      const parts = String(text || "").split(/(?<=[.!?؟،;:])\s+/);
+      const chunks = [];
+      let cur = "";
+      for (const p of parts) {
+        if (!p) continue;
+        if ((cur + " " + p).trim().length <= maxLen) {
+          cur = (cur + " " + p).trim();
+        } else {
+          if (cur) chunks.push(cur);
+          if (p.length <= maxLen) {
+            cur = p;
+          } else {
+            // Hard split long phrase on spaces
+            const words = p.split(/\s+/);
+            let wCur = "";
+            for (const w of words) {
+              if ((wCur + " " + w).trim().length <= maxLen) {
+                wCur = (wCur + " " + w).trim();
+              } else {
+                if (wCur) chunks.push(wCur);
+                wCur = w;
+              }
+            }
+            cur = wCur;
+          }
+        }
+      }
+      if (cur) chunks.push(cur);
+      return chunks;
     }
 
     function stop() {
+      queueCancelled = true;
+      activeQueue = [];
       try {
         if (window.speechSynthesis) window.speechSynthesis.cancel();
       } catch (e) {}
@@ -244,31 +323,63 @@ window.AssemEngine = (function () {
       }
     }
 
-    function speak(text, lang = "en-US", rate = 0.92, audioSrc = "") {
+    function playCloudChunks(chunks, lang, rate) {
+      if (queueCancelled || !chunks.length) return;
+      const tl = String(lang || "en-US").split("-")[0].toLowerCase();
+      const piece = chunks.shift();
+      const url = `https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=${encodeURIComponent(tl)}&q=${encodeURIComponent(piece)}`;
+      try {
+        activeAudio = new Audio(url);
+        activeAudio.playbackRate = Math.max(0.6, Math.min(1.25, Number(rate) || 0.94));
+        activeAudio.onended = () => playCloudChunks(chunks, lang, rate);
+        activeAudio.onerror = () => {
+          // Last-resort fallback to browser speechSynthesis without voice pinning
+          speakSpeechChunks([piece, ...chunks], lang, rate, true);
+        };
+        activeAudio.play().catch(() => {
+          speakSpeechChunks([piece, ...chunks], lang, rate, true);
+        });
+      } catch (e) {
+        speakSpeechChunks([piece, ...chunks], lang, rate, true);
+      }
+    }
+
+    function speakSpeechChunks(chunks, lang, rate, forceNoVoiceCheck = false) {
+      if (queueCancelled || !chunks.length) return;
+      try {
+        if (!window.speechSynthesis) return;
+        const v = pickVoice(lang);
+        if (!v && !forceNoVoiceCheck) {
+          // Device has no voice for this language (common for Arabic/Turkish) -> use Cloud TTS audio fallback!
+          playCloudChunks(chunks.slice(), lang, rate);
+          return;
+        }
+        const piece = chunks.shift();
+        const utt = new SpeechSynthesisUtterance(piece);
+        utt.lang = lang || "en-US";
+        utt.rate = Math.max(0.55, Math.min(1.25, Number(rate) || 0.94));
+        utt.pitch = 1.02;
+        if (v) utt.voice = v;
+        utt.onend = () => speakSpeechChunks(chunks, lang, rate, forceNoVoiceCheck);
+        window.speechSynthesis.speak(utt);
+      } catch (e) {}
+    }
+
+    function speak(text, lang = "en-US", rate = 0.94, audioSrc = "") {
       stop();
+      queueCancelled = false;
+      const cleaned = cleanTextForSpeech(text, lang);
       if (audioSrc) {
         try {
           activeAudio = new Audio(audioSrc);
-          activeAudio.playbackRate = Number(rate) || 0.92;
+          activeAudio.playbackRate = Number(rate) || 0.94;
           activeAudio.play().catch(() => {
-            if (text) speakSpeechOnly(text, lang, rate);
+            if (cleaned) speakSpeechChunks(chunkText(cleaned), lang, rate);
           });
           return;
         } catch (e) {}
       }
-      if (text) speakSpeechOnly(text, lang, rate);
-    }
-
-    function speakSpeechOnly(text, lang, rate) {
-      try {
-        if (!window.speechSynthesis) return;
-        const utt = new SpeechSynthesisUtterance(String(text));
-        utt.lang = lang || "en-US";
-        utt.rate = Number(rate) || 0.92;
-        const v = pickVoice(utt.lang);
-        if (v) utt.voice = v;
-        window.speechSynthesis.speak(utt);
-      } catch (e) {}
+      if (cleaned) speakSpeechChunks(chunkText(cleaned), lang, rate);
     }
 
     function normalizeCfg(ttsCfg) {
@@ -292,8 +403,9 @@ window.AssemEngine = (function () {
         <div class="audio-bar" data-tts-cfg="${payload}">
           <span class="audio-bar-label">🎧 ${escapeHtml(cfg.label)}</span>
           <div class="audio-bar-btns">
-            <button type="button" class="btn btn-primary btn-sm" data-tts-rate="0.92">🔊 Listen / Dinle</button>
-            <button type="button" class="btn btn-outline btn-sm" data-tts-rate="0.65">🐢 Slow / Yavaş</button>
+            <button type="button" class="btn btn-primary btn-sm" data-tts-rate="0.94">🔊 Dinle</button>
+            <button type="button" class="btn btn-outline btn-sm" data-tts-rate="0.68">🐢 Yavaş</button>
+            <button type="button" class="btn btn-outline btn-sm" data-tts-stop="1" title="Durdur">⏹️</button>
           </div>
         </div>
       `;
@@ -317,7 +429,13 @@ window.AssemEngine = (function () {
         bar.querySelectorAll("button[data-tts-rate]").forEach(btn => {
           btn.onclick = (ev) => {
             ev.stopPropagation();
-            speak(cfg.text, cfg.lang, Number(btn.dataset.ttsRate || 0.92), cfg.audioSrc);
+            speak(cfg.text, cfg.lang, Number(btn.dataset.ttsRate || 0.94), cfg.audioSrc);
+          };
+        });
+        bar.querySelectorAll("button[data-tts-stop]").forEach(btn => {
+          btn.onclick = (ev) => {
+            ev.stopPropagation();
+            stop();
           };
         });
       });
@@ -330,12 +448,12 @@ window.AssemEngine = (function () {
         btn.onclick = (ev) => {
           ev.stopPropagation();
           ev.preventDefault();
-          speak(cfg.text, cfg.lang, 0.92, cfg.audioSrc);
+          speak(cfg.text, cfg.lang, 0.94, cfg.audioSrc);
         };
       });
     }
 
-    return { speak, stop, renderAudioBar, renderInlineSpeakBtn, bindAudioBars, normalizeCfg };
+    return { speak, stop, cleanTextForSpeech, renderAudioBar, renderInlineSpeakBtn, bindAudioBars, normalizeCfg };
   })();
 
   // Helper: trigger micro-animation cleanly
@@ -727,7 +845,7 @@ window.AssemEngine = (function () {
       const rawEntries = Array.isArray(act.entries) ? act.entries : [];
       if (!rawEntries.length) return false;
 
-      const toUpperTr = s => String(s || "").trim().toLocaleUpperCase("tr-TR").replace(/\s+/g, "");
+      const toUpperTr = s => String(s || "").trim().replace(/[\u064B-\u0652\u0670\u0640\s'-]/g, "").toLocaleUpperCase("tr-TR");
       const entries = rawEntries.map((e, idx) => ({
         num: e.num || (idx + 1),
         word: toUpperTr(e.word),
@@ -739,6 +857,7 @@ window.AssemEngine = (function () {
         clue: e.clue || "",
         tts: e.tts || null
       })).filter(e => e.word.length >= 2);
+      const isArabicCw = entries.some(e => /[\u0600-\u06FF]/.test(e.word));
 
       // Deterministic auto-placer if row/col not provided
       const needsLayout = entries.some(e => e.row === null || e.col === null || !e.dir);
@@ -838,7 +957,7 @@ window.AssemEngine = (function () {
       const wordBankHtml = mode === "discovery" ? `
         <div class="cw-wordbank">
           <div style="width:100%;font-size:0.84rem;font-weight:800;color:var(--primary);">📚 Yeni Kavramlar Kutusu (Seç ve bulmacaya yerleştir):</div>
-          ${shuffleArray(entries).map(e => `<button type="button" class="word-chip" data-cw-bank="${escapeHtml(e.word)}">${e.icon} ${escapeHtml(e.rawWord)}</button>`).join("")}
+          ${shuffleArray(entries).map(e => `<span style="display:inline-flex;align-items:center;gap:4px;"><button type="button" class="word-chip" data-cw-bank="${escapeHtml(e.word)}">${e.icon} ${formatMathHtml(escapeHtml(e.rawWord))}</button>${e.tts ? tts.renderInlineSpeakBtn(e.tts) : ""}</span>`).join("")}
         </div>` : "";
 
       let gridCellsHtml = "";
@@ -882,7 +1001,7 @@ window.AssemEngine = (function () {
           ${wordBankHtml}
           <div class="cw-layout">
             <div class="cw-grid-wrap">
-              <div class="cw-grid" style="grid-template-columns:repeat(${colsCount}, 38px);">${gridCellsHtml}</div>
+              <div class="cw-grid ${isArabicCw ? "ar-rtl" : ""}" ${isArabicCw ? 'dir="rtl"' : ""} style="grid-template-columns:repeat(${colsCount}, 38px);">${gridCellsHtml}</div>
             </div>
             <div class="cw-clues-box">${cluesHtml}</div>
           </div>
@@ -1045,12 +1164,13 @@ window.AssemEngine = (function () {
       const mode = act.mode === "discovery" ? "discovery" : "definition";
       const items = Array.isArray(act.items) ? act.items : [];
       if (!items.length) return false;
-      const toUpperTr = s => String(s || "").trim().toLocaleUpperCase("tr-TR").replace(/\s+/g, "");
+      const toUpperTr = s => String(s || "").trim().replace(/[\u064B-\u0652\u0670\u0640\s'-]/g, "").toLocaleUpperCase("tr-TR");
       const parsedItems = items.map((it, idx) => {
         const w = toUpperTr(it.word);
         const keyIdx = Math.max(0, Math.min(w.length - 1, Number(it.keyIndex || 0)));
-        return { idx, word: w, rawWord: String(it.word || ""), icon: it.icon || "🧩", clue: it.clue || "", keyIdx };
+        return { idx, word: w, rawWord: String(it.word || ""), icon: it.icon || "🧩", clue: it.clue || "", keyIdx, tts: it.tts || null };
       });
+      const isArabicCp = parsedItems.some(it => /[\u0600-\u06FF]/.test(it.word));
       const secretLetters = parsedItems.map(it => it.word[it.keyIdx]);
       const solvedSet = new Set();
 
@@ -1096,8 +1216,8 @@ window.AssemEngine = (function () {
             <div><strong>${item.icon} Kavram ${item.idx + 1}:</strong> ${formatMathHtml(item.clue)}${scaffoldHtml}</div>
             ${mode === "discovery" ? `<button type="button" class="btn btn-outline btn-sm" data-peek="1">👁️ Terimi Gör</button>` : `<button type="button" class="btn btn-outline btn-sm" data-hint="1">💡 1 Harf</button>`}
           </div>
-          <div class="cp-slots" data-slots="1"></div>
-          <div class="word-pool" data-pool="1" style="margin-bottom:4px;"></div>
+          <div class="cp-slots ${isArabicCp ? "ar-rtl" : ""}" ${isArabicCp ? 'dir="rtl"' : ""} data-slots="1"></div>
+          <div class="word-pool ${isArabicCp ? "ar-rtl" : ""}" ${isArabicCp ? 'dir="rtl"' : ""} data-pool="1" style="margin-bottom:4px;"></div>
           <div class="feedback-banner" data-localfb="1"></div>
         `;
         listEl.appendChild(card);

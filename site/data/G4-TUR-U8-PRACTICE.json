@@ -706,6 +706,88 @@
         "prompt": "Türkçemizi doğru, özenli ve saygılı kullanmak hem okul başarımızı hem toplumsal iletişimimizi güçlendirir.",
         "answer": true
       }
+    },
+    {
+      "id": "auto_game_G4-TUR-U8_cp_def",
+      "badge": "🔐 2. Aşama: Tanımdan Şifre Çöz",
+      "title": "Kavram Yapbozu (Tanım Modu)",
+      "funIntro": "1. Bölümde keşfettiğin terimleri şimdi sadece tanımlarından bulup ünitenin gizli şifresini kır!",
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "definition",
+        "title": "Tanımdan Şifre Çöz (Kavram Yapbozu)",
+        "prompt": "Kelime ipucu gizli! Tanımları oku, harfleri doğru dizerek ünitenin gizli şifresini aç:",
+        "items": [
+          {
+            "word": "PARAGRAF",
+            "icon": "📄",
+            "clue": "Tek bir düşünce etrafında toplanmış, satır başıyla başlayan cümleler bütünü.",
+            "keyIndex": 0
+          },
+          {
+            "word": "BROŞÜR",
+            "icon": "📰",
+            "clue": "Bir ürün, yer veya etkinliği kısaca tanıtmak için hazırlanan katlamalı kitapçık.",
+            "keyIndex": 0
+          },
+          {
+            "word": "KILAVUZ",
+            "icon": "📘",
+            "clue": "Bir cihazın nasıl güvenli kullanılacağını adım adım açıklayan kitapçık.",
+            "keyIndex": 0
+          },
+          {
+            "word": "ŞİFRE",
+            "icon": "🔐",
+            "clue": "Dijital hesaplarımızı ve mahremiyetimizi korumak için kullandığımız gizli anahtar.",
+            "keyIndex": 0
+          }
+        ],
+        "hint": "Tanımdaki ipuçlarına ve harf sayısına dikkat et; zorlandığında '💡 1 Harf' butonunu kullanabilirsin.",
+        "solutionSteps": "<ol><li><strong>PARAGRAF</strong>: Tek bir düşünce etrafında toplanmış, satır başıyla başlayan cümleler bütünü.</li><li><strong>BROŞÜR</strong>: Bir ürün, yer veya etkinliği kısaca tanıtmak için hazırlanan katlamalı kitapçık.</li><li><strong>KILAVUZ</strong>: Bir cihazın nasıl güvenli kullanılacağını adım adım açıklayan kitapçık.</li><li><strong>ŞİFRE</strong>: Dijital hesaplarımızı ve mahremiyetimizi korumak için kullandığımız gizli anahtar.</li></ol>",
+        "explanation": "Muhteşem! Tanımlardan tüm kavramları bularak gizli şifreyi kırdın!"
+      }
+    },
+    {
+      "id": "auto_game_G4-TUR-U8_cw_def",
+      "badge": "🧠 2. Aşama: Kavram Avcısı Bulmacası",
+      "title": "Tanımdan Kavramı Bul: Çapraz Bulmaca",
+      "funIntro": "Kelime kutusu artık kapalı! Bakalım tanımlardan tüm kavramları çapraz bulmacaya yerleştirebilecek misin?",
+      "activity": {
+        "type": "crossword",
+        "mode": "definition",
+        "title": "Kavram Avcısı Çapraz Bulmacası (Tanım Modu)",
+        "prompt": "Tanımları oku ve doğru kavramı çapraz bulmacaya yaz (Kelime kutusu kapalıdır!):",
+        "entries": [
+          {
+            "num": 1,
+            "word": "PARAGRAF",
+            "icon": "📄",
+            "clue": "Tek bir düşünce etrafında toplanmış, satır başıyla başlayan cümleler bütünü."
+          },
+          {
+            "num": 2,
+            "word": "BROŞÜR",
+            "icon": "📰",
+            "clue": "Bir ürün, yer veya etkinliği kısaca tanıtmak için hazırlanan katlamalı kitapçık."
+          },
+          {
+            "num": 3,
+            "word": "KILAVUZ",
+            "icon": "📘",
+            "clue": "Bir cihazın nasıl güvenli kullanılacağını adım adım açıklayan kitapçık."
+          },
+          {
+            "num": 4,
+            "word": "ŞİFRE",
+            "icon": "🔐",
+            "clue": "Dijital hesaplarımızı ve mahremiyetimizi korumak için kullandığımız gizli anahtar."
+          }
+        ],
+        "hint": "Kesişen harfler en büyük ipucundur! İstersen '💡 1 Harf İpucu Aç' butonunu kullanabilirsin.",
+        "solutionSteps": "<ul><li><strong>1. PARAGRAF</strong> — Tek bir düşünce etrafında toplanmış, satır başıyla başlayan cümleler bütünü.</li><li><strong>2. BROŞÜR</strong> — Bir ürün, yer veya etkinliği kısaca tanıtmak için hazırlanan katlamalı kitapçık.</li><li><strong>3. KILAVUZ</strong> — Bir cihazın nasıl güvenli kullanılacağını adım adım açıklayan kitapçık.</li><li><strong>4. ŞİFRE</strong> — Dijital hesaplarımızı ve mahremiyetimizi korumak için kullandığımız gizli anahtar.</li></ul>",
+        "explanation": "Bravo! Ünitenin tüm temel kavramlarını tanımlarından eksiksiz çözdün!"
+      }
     }
   ]
 }

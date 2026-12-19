@@ -89,6 +89,47 @@
       }
     },
     {
+      "id": "auto_game_G4-SOS-U4_cw_disc",
+      "stage": "A",
+      "badge": "🧩 1. Aşama: Keşif Bulmacası",
+      "title": "Yeni Kavramları Keşfet: Çapraz Bulmaca",
+      "curiosityHook": "Ünitede öğreneceğin temel kavramları eğlenceli bulmacayla önceden tanı!",
+      "bodyHtml": "<p>Aşağıdaki <strong>Yeni Kavramlar Kutusundan</strong> kelimeleri incele ve bulmacadaki yerlerine yerleştir. 2. Bölümde aynı kavramları bu kez sadece <em>tanımlarından</em> bulacaksın!</p>",
+      "activity": {
+        "type": "crossword",
+        "mode": "discovery",
+        "title": "Keşif Çapraz Bulmacası (Kelime Kutusu Açık)",
+        "prompt": "Önce bir ipucu satırına tıkla, sonra yukarıdaki kavram kutusundan uygun kelimeyi seç veya harfleri yaz!",
+        "entries": [
+          {
+            "num": 1,
+            "word": "MUCİT",
+            "icon": "💡",
+            "clue": "İnsanların hayatını kolaylaştıran yeni bir araç veya yöntem icat eden kişi."
+          },
+          {
+            "num": 2,
+            "word": "TEKNOLOJİ",
+            "icon": "💻",
+            "clue": "Bilimsel bilgilerin günlük yaşamda işe yarayan araç ve gereçlere dönüştürülmesi."
+          },
+          {
+            "num": 3,
+            "word": "TASARIM",
+            "icon": "📐",
+            "clue": "Bir ihtiyacı çözmek için yeni bir ürünün planını ve modelini çizme süreci."
+          },
+          {
+            "num": 4,
+            "word": "BİLİNÇLİ",
+            "icon": "🛡️",
+            "clue": "Teknolojik cihazları sağlığını ve güvenliğini koruyarak dengeli kullanan kişi."
+          }
+        ],
+        "explanation": "Harika! Ünitenin 4 temel kavramını başarıyla keşfettin!"
+      }
+    },
+    {
       "stage": "B",
       "title": "Teknolojinin Kullanım Alanları",
       "bodyHtml": "<p>Teknolojik araçlar altı temel alanda yaşamımızı kolaylaştırır:</p><ul><li><strong>Sağlık:</strong> Röntgen, MR, ultrason, tomografi, diyaliz cihazları.</li><li><strong>İletişim:</strong> Telefon, bilgisayar, internet, televizyon.</li><li><strong>Eğitim:</strong> Akıllı tahta, projeksiyon, dijital kütüphaneler.</li><li><strong>Ulaşım:</strong> Hızlı tren, uçak, elektrikli otomobil.</li><li><strong>Temizlik &amp; Ev:</strong> Çamaşır/bulaşık makinesi, elektrikli süpürge, buzdolabı.</li></ul>",
@@ -308,6 +349,46 @@
         ],
         "answerIndex": 1,
         "explanation": "Prof. Dr. Doğan Cüceloğlu iletişim ve psikoloji alanında önemli eserler bırakmıştır."
+      }
+    },
+    {
+      "id": "auto_game_G4-SOS-U4_cp_disc",
+      "stage": "B",
+      "badge": "🎲 1. Aşama: Kavram Keşif Yapbozu",
+      "title": "Kavram Yapbozu ve Altın Şifre",
+      "curiosityHook": "Öğrendiğin kavramların harf taşlarını birleştirerek ünitenin gizli şifresini açmaya hazır mısın?",
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "discovery",
+        "title": "Kavram Keşif Yapbozu",
+        "prompt": "Harf taşlarına sırayla tıklayarak kavramları oluştur ve altın şifreyi aç!",
+        "items": [
+          {
+            "word": "MUCİT",
+            "icon": "💡",
+            "clue": "İnsanların hayatını kolaylaştıran yeni bir araç veya yöntem icat eden kişi.",
+            "keyIndex": 0
+          },
+          {
+            "word": "TEKNOLOJİ",
+            "icon": "💻",
+            "clue": "Bilimsel bilgilerin günlük yaşamda işe yarayan araç ve gereçlere dönüştürülmesi.",
+            "keyIndex": 0
+          },
+          {
+            "word": "TASARIM",
+            "icon": "📐",
+            "clue": "Bir ihtiyacı çözmek için yeni bir ürünün planını ve modelini çizme süreci.",
+            "keyIndex": 0
+          },
+          {
+            "word": "BİLİNÇLİ",
+            "icon": "🛡️",
+            "clue": "Teknolojik cihazları sağlığını ve güvenliğini koruyarak dengeli kullanan kişi.",
+            "keyIndex": 0
+          }
+        ],
+        "explanation": "Süper! Tüm kavram yapbozlarını başarıyla tamamladın!"
       }
     },
     {

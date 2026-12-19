@@ -159,6 +159,63 @@
       }
     },
     {
+      "id": "auto_game_G4-ING-U2_cw_disc",
+      "stage": "A",
+      "badge": "🧩 1. Aşama: Keşif Bulmacası",
+      "title": "Yeni Kavramları Keşfet: Çapraz Bulmaca",
+      "curiosityHook": "Ünitede öğreneceğin temel kavramları eğlenceli bulmacayla önceden tanı!",
+      "bodyHtml": "<p>Aşağıdaki <strong>Yeni Kavramlar Kutusundan</strong> kelimeleri incele ve bulmacadaki yerlerine yerleştir. 2. Bölümde aynı kavramları bu kez sadece <em>tanımlarından</em> bulacaksın!</p>",
+      "activity": {
+        "type": "crossword",
+        "mode": "discovery",
+        "title": "Keşif Çapraz Bulmacası (Kelime Kutusu Açık)",
+        "prompt": "Önce bir ipucu satırına tıkla, sonra yukarıdaki kavram kutusundan uygun kelimeyi seç veya harfleri yaz!",
+        "entries": [
+          {
+            "num": 1,
+            "word": "TURKEY",
+            "icon": "🇹🇷",
+            "clue": "Türkiye — başkentimiz Ankara'nın bulunduğu ülkemizin İngilizce adı.",
+            "tts": {
+              "text": "Turkey",
+              "lang": "en-US"
+            }
+          },
+          {
+            "num": 2,
+            "word": "JAPAN",
+            "icon": "🇯🇵",
+            "clue": "Japonya — Asya'nın doğusundaki ada ülkesi.",
+            "tts": {
+              "text": "Japan",
+              "lang": "en-US"
+            }
+          },
+          {
+            "num": 3,
+            "word": "NORTH",
+            "icon": "🧭",
+            "clue": "Kuzey — pusulada yukarıyı gösteren ana yön.",
+            "tts": {
+              "text": "north",
+              "lang": "en-US"
+            }
+          },
+          {
+            "num": 4,
+            "word": "EAST",
+            "icon": "🌅",
+            "clue": "Doğu — Güneş'in doğduğu ana yön.",
+            "tts": {
+              "text": "east",
+              "lang": "en-US"
+            }
+          }
+        ],
+        "explanation": "Harika! Ünitenin 4 temel kavramını başarıyla keşfettin!"
+      }
+    },
+    {
       "id": "u2-l-06",
       "stage": "B",
       "badge": "Aşama B • Ders 1/10",
@@ -580,6 +637,62 @@
         "explanation": "Mükemmel! Ülkelerle milliyetleri hiç karıştırmıyorsun!"
       },
       "svgHtml": "<svg viewBox=\"0 0 660 148\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:660px;height:auto;border-radius:14px;background:#f8fafc;border:1.5px solid #cbd5e1;\"><rect x=\"0\" y=\"0\" width=\"660\" height=\"148\" rx=\"14\" fill=\"#f8fafc\"/><text x=\"330\" y=\"30\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#0f172a\">🗂️ Sort It Out: Country or Nationality?</text><rect x=\"16.0\" y=\"52\" width=\"307.0\" height=\"74\" rx=\"12\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><text x=\"169.5\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#1e3a8a\">🗺️ Country (Ülke)</text><text x=\"169.5\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#475569\">⬇️ Kartları buraya yerleştir</text><rect x=\"337.0\" y=\"52\" width=\"307.0\" height=\"74\" rx=\"12\" fill=\"#ecfdf5\" stroke=\"#10b981\" stroke-width=\"2.2\"/><text x=\"490.5\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#065f46\">🏷️ Nationality (Milliyet)</text><text x=\"490.5\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#475569\">⬇️ Kartları buraya yerleştir</text></svg>"
+    },
+    {
+      "id": "auto_game_G4-ING-U2_cp_disc",
+      "stage": "B",
+      "badge": "🎲 1. Aşama: Kavram Keşif Yapbozu",
+      "title": "Kavram Yapbozu ve Altın Şifre",
+      "curiosityHook": "Öğrendiğin kavramların harf taşlarını birleştirerek ünitenin gizli şifresini açmaya hazır mısın?",
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "discovery",
+        "title": "Kavram Keşif Yapbozu",
+        "prompt": "Harf taşlarına sırayla tıklayarak kavramları oluştur ve altın şifreyi aç!",
+        "items": [
+          {
+            "word": "TURKEY",
+            "icon": "🇹🇷",
+            "clue": "Türkiye — başkentimiz Ankara'nın bulunduğu ülkemizin İngilizce adı.",
+            "tts": {
+              "text": "Turkey",
+              "lang": "en-US"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "JAPAN",
+            "icon": "🇯🇵",
+            "clue": "Japonya — Asya'nın doğusundaki ada ülkesi.",
+            "tts": {
+              "text": "Japan",
+              "lang": "en-US"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "NORTH",
+            "icon": "🧭",
+            "clue": "Kuzey — pusulada yukarıyı gösteren ana yön.",
+            "tts": {
+              "text": "north",
+              "lang": "en-US"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "EAST",
+            "icon": "🌅",
+            "clue": "Doğu — Güneş'in doğduğu ana yön.",
+            "tts": {
+              "text": "east",
+              "lang": "en-US"
+            },
+            "keyIndex": 0
+          }
+        ],
+        "explanation": "Süper! Tüm kavram yapbozlarını başarıyla tamamladın!"
+      }
     },
     {
       "id": "u2-l-15",

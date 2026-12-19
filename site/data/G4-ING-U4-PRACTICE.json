@@ -724,6 +724,104 @@
         "solutionSteps": "<ol><li><b>eraser</b> (silgi) hobi değildir.</li></ol>",
         "explanation": "Doğru! <b>eraser</b>."
       }
+    },
+    {
+      "id": "auto_game_G4-ING-U4_cp_def",
+      "badge": "🔐 2. Aşama: Tanımdan Şifre Çöz",
+      "title": "Kavram Yapbozu (Tanım Modu)",
+      "funIntro": "1. Bölümde keşfettiğin terimleri şimdi sadece tanımlarından bulup ünitenin gizli şifresini kır!",
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "definition",
+        "title": "Tanımdan Şifre Çöz (Kavram Yapbozu)",
+        "prompt": "Kelime ipucu gizli! Tanımları oku, harfleri doğru dizerek ünitenin gizli şifresini aç:",
+        "items": [
+          {
+            "word": "CHESS",
+            "icon": "♟️",
+            "clue": "Satranç — iki kişiyle oynanan zekâ ve strateji oyunu.",
+            "tts": {
+              "text": "chess",
+              "lang": "en-US"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "COMICS",
+            "icon": "📚",
+            "clue": "Çizgi roman — 'reading ___' boş zaman etkinliği.",
+            "tts": {
+              "text": "comics",
+              "lang": "en-US"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "SKATE",
+            "icon": "⛸️",
+            "clue": "Paten kaymak — tekerlekli veya buz pateniyle kayma etkinliği.",
+            "tts": {
+              "text": "skate",
+              "lang": "en-US"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "SWIM",
+            "icon": "🏊",
+            "clue": "Yüzmek — havuzda veya denizde yapılan spor.",
+            "tts": {
+              "text": "swim",
+              "lang": "en-US"
+            },
+            "keyIndex": 0
+          }
+        ],
+        "hint": "Tanımdaki ipuçlarına ve harf sayısına dikkat et; zorlandığında '💡 1 Harf' butonunu kullanabilirsin.",
+        "solutionSteps": "<ol><li><strong>CHESS</strong>: Satranç — iki kişiyle oynanan zekâ ve strateji oyunu.</li><li><strong>COMICS</strong>: Çizgi roman — 'reading ___' boş zaman etkinliği.</li><li><strong>SKATE</strong>: Paten kaymak — tekerlekli veya buz pateniyle kayma etkinliği.</li><li><strong>SWIM</strong>: Yüzmek — havuzda veya denizde yapılan spor.</li></ol>",
+        "explanation": "Muhteşem! Tanımlardan tüm kavramları bularak gizli şifreyi kırdın!"
+      }
+    },
+    {
+      "id": "auto_game_G4-ING-U4_cw_def",
+      "badge": "🧠 2. Aşama: Kavram Avcısı Bulmacası",
+      "title": "Tanımdan Kavramı Bul: Çapraz Bulmaca",
+      "funIntro": "Kelime kutusu artık kapalı! Bakalım tanımlardan tüm kavramları çapraz bulmacaya yerleştirebilecek misin?",
+      "activity": {
+        "type": "crossword",
+        "mode": "definition",
+        "title": "Kavram Avcısı Çapraz Bulmacası (Tanım Modu)",
+        "prompt": "Tanımları oku ve doğru kavramı çapraz bulmacaya yaz (Kelime kutusu kapalıdır!):",
+        "entries": [
+          {
+            "num": 1,
+            "word": "CHESS",
+            "icon": "♟️",
+            "clue": "Satranç — iki kişiyle oynanan zekâ ve strateji oyunu."
+          },
+          {
+            "num": 2,
+            "word": "COMICS",
+            "icon": "📚",
+            "clue": "Çizgi roman — 'reading ___' boş zaman etkinliği."
+          },
+          {
+            "num": 3,
+            "word": "SKATE",
+            "icon": "⛸️",
+            "clue": "Paten kaymak — tekerlekli veya buz pateniyle kayma etkinliği."
+          },
+          {
+            "num": 4,
+            "word": "SWIM",
+            "icon": "🏊",
+            "clue": "Yüzmek — havuzda veya denizde yapılan spor."
+          }
+        ],
+        "hint": "Kesişen harfler en büyük ipucundur! İstersen '💡 1 Harf İpucu Aç' butonunu kullanabilirsin.",
+        "solutionSteps": "<ul><li><strong>1. CHESS</strong> — Satranç — iki kişiyle oynanan zekâ ve strateji oyunu.</li><li><strong>2. COMICS</strong> — Çizgi roman — 'reading ___' boş zaman etkinliği.</li><li><strong>3. SKATE</strong> — Paten kaymak — tekerlekli veya buz pateniyle kayma etkinliği.</li><li><strong>4. SWIM</strong> — Yüzmek — havuzda veya denizde yapılan spor.</li></ul>",
+        "explanation": "Bravo! Ünitenin tüm temel kavramlarını tanımlarından eksiksiz çözdün!"
+      }
     }
   ]
 }

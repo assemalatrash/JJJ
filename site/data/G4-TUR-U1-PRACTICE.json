@@ -742,6 +742,88 @@
         "prompt": "Sözlükte ilk harfleri aynı olan kelimeleri sıralarken ikinci harflere, onlar da aynıysa üçüncü harflere bakarız.",
         "answer": true
       }
+    },
+    {
+      "id": "auto_game_G4-TUR-U1_cp_def",
+      "badge": "🔐 2. Aşama: Tanımdan Şifre Çöz",
+      "title": "Kavram Yapbozu (Tanım Modu)",
+      "funIntro": "1. Bölümde keşfettiğin terimleri şimdi sadece tanımlarından bulup ünitenin gizli şifresini kır!",
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "definition",
+        "title": "Tanımdan Şifre Çöz (Kavram Yapbozu)",
+        "prompt": "Kelime ipucu gizli! Tanımları oku, harfleri doğru dizerek ünitenin gizli şifresini aç:",
+        "items": [
+          {
+            "word": "SÖZLÜK",
+            "icon": "📖",
+            "clue": "Kelimelerin anlamlarını alfabetik sıraya göre bulduğumuz başvuru kitabı.",
+            "keyIndex": 0
+          },
+          {
+            "word": "EŞANLAM",
+            "icon": "🔄",
+            "clue": "Yazılışları farklı ama anlamları aynı olan kelimeler (ör. okul–mektep).",
+            "keyIndex": 0
+          },
+          {
+            "word": "ZITANLAM",
+            "icon": "⚖️",
+            "clue": "Anlamca birbirinin tam tersi olan kelimeler (ör. sıcak–soğuk).",
+            "keyIndex": 0
+          },
+          {
+            "word": "ANAFİKİR",
+            "icon": "💡",
+            "clue": "Bir metnin okuyucuya vermek istediği temel mesaj veya ders.",
+            "keyIndex": 0
+          }
+        ],
+        "hint": "Tanımdaki ipuçlarına ve harf sayısına dikkat et; zorlandığında '💡 1 Harf' butonunu kullanabilirsin.",
+        "solutionSteps": "<ol><li><strong>SÖZLÜK</strong>: Kelimelerin anlamlarını alfabetik sıraya göre bulduğumuz başvuru kitabı.</li><li><strong>EŞANLAM</strong>: Yazılışları farklı ama anlamları aynı olan kelimeler (ör. okul–mektep).</li><li><strong>ZITANLAM</strong>: Anlamca birbirinin tam tersi olan kelimeler (ör. sıcak–soğuk).</li><li><strong>ANAFİKİR</strong>: Bir metnin okuyucuya vermek istediği temel mesaj veya ders.</li></ol>",
+        "explanation": "Muhteşem! Tanımlardan tüm kavramları bularak gizli şifreyi kırdın!"
+      }
+    },
+    {
+      "id": "auto_game_G4-TUR-U1_cw_def",
+      "badge": "🧠 2. Aşama: Kavram Avcısı Bulmacası",
+      "title": "Tanımdan Kavramı Bul: Çapraz Bulmaca",
+      "funIntro": "Kelime kutusu artık kapalı! Bakalım tanımlardan tüm kavramları çapraz bulmacaya yerleştirebilecek misin?",
+      "activity": {
+        "type": "crossword",
+        "mode": "definition",
+        "title": "Kavram Avcısı Çapraz Bulmacası (Tanım Modu)",
+        "prompt": "Tanımları oku ve doğru kavramı çapraz bulmacaya yaz (Kelime kutusu kapalıdır!):",
+        "entries": [
+          {
+            "num": 1,
+            "word": "SÖZLÜK",
+            "icon": "📖",
+            "clue": "Kelimelerin anlamlarını alfabetik sıraya göre bulduğumuz başvuru kitabı."
+          },
+          {
+            "num": 2,
+            "word": "EŞANLAM",
+            "icon": "🔄",
+            "clue": "Yazılışları farklı ama anlamları aynı olan kelimeler (ör. okul–mektep)."
+          },
+          {
+            "num": 3,
+            "word": "ZITANLAM",
+            "icon": "⚖️",
+            "clue": "Anlamca birbirinin tam tersi olan kelimeler (ör. sıcak–soğuk)."
+          },
+          {
+            "num": 4,
+            "word": "ANAFİKİR",
+            "icon": "💡",
+            "clue": "Bir metnin okuyucuya vermek istediği temel mesaj veya ders."
+          }
+        ],
+        "hint": "Kesişen harfler en büyük ipucundur! İstersen '💡 1 Harf İpucu Aç' butonunu kullanabilirsin.",
+        "solutionSteps": "<ul><li><strong>1. SÖZLÜK</strong> — Kelimelerin anlamlarını alfabetik sıraya göre bulduğumuz başvuru kitabı.</li><li><strong>2. EŞANLAM</strong> — Yazılışları farklı ama anlamları aynı olan kelimeler (ör. okul–mektep).</li><li><strong>3. ZITANLAM</strong> — Anlamca birbirinin tam tersi olan kelimeler (ör. sıcak–soğuk).</li><li><strong>4. ANAFİKİR</strong> — Bir metnin okuyucuya vermek istediği temel mesaj veya ders.</li></ul>",
+        "explanation": "Bravo! Ünitenin tüm temel kavramlarını tanımlarından eksiksiz çözdün!"
+      }
     }
   ]
 }

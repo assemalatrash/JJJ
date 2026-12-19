@@ -94,6 +94,47 @@
       }
     },
     {
+      "id": "auto_game_G4-TRF-U2_cw_disc",
+      "stage": "A",
+      "badge": "🧩 1. Aşama: Keşif Bulmacası",
+      "title": "Yeni Kavramları Keşfet: Çapraz Bulmaca",
+      "curiosityHook": "Ünitede öğreneceğin temel kavramları eğlenceli bulmacayla önceden tanı!",
+      "bodyHtml": "<p>Aşağıdaki <strong>Yeni Kavramlar Kutusundan</strong> kelimeleri incele ve bulmacadaki yerlerine yerleştir. 2. Bölümde aynı kavramları bu kez sadece <em>tanımlarından</em> bulacaksın!</p>",
+      "activity": {
+        "type": "crossword",
+        "mode": "discovery",
+        "title": "Keşif Çapraz Bulmacası (Kelime Kutusu Açık)",
+        "prompt": "Önce bir ipucu satırına tıkla, sonra yukarıdaki kavram kutusundan uygun kelimeyi seç veya harfleri yaz!",
+        "entries": [
+          {
+            "num": 1,
+            "word": "KEMER",
+            "icon": "🚗",
+            "clue": "Araç içinde kaza anında bizi koltuğa sabitleyerek hayatımızı kurtaran güvenlik bağı."
+          },
+          {
+            "num": 2,
+            "word": "DURAK",
+            "icon": "🚌",
+            "clue": "Otobüs ve toplu taşıma araçlarının yolcu indirip bindirdiği güvenli bekleme yeri."
+          },
+          {
+            "num": 3,
+            "word": "AMBULANS",
+            "icon": "🚑",
+            "clue": "Hasta ve yaralı taşırken trafikte geçiş üstünlüğüne sahip acil sağlık aracı."
+          },
+          {
+            "num": 4,
+            "word": "KASK",
+            "icon": "⛑️",
+            "clue": "Bisiklet ve kaykay kullanırken başımızı darbelerden koruyan koruyucu başlık."
+          }
+        ],
+        "explanation": "Harika! Ünitenin 4 temel kavramını başarıyla keşfettin!"
+      }
+    },
+    {
       "stage": "B",
       "title": "Ulaşım Araçlarının Sınıflandırılması ve Seçim Ölçütleri",
       "bodyHtml": "<p>Ulaşım araçları <strong>kullanım amacına göre</strong> (yük taşıtı, yolcu taşıtı) ve <strong>kullanıldıkları yere göre</strong> (kara, deniz, hava, demir yolu) sınıflandırılır.</p><p><strong>Seçim Ölçütleri:</strong> Hız ve ulaşılabilirlik, güvenlik, ücret, konfor, iklim/yol koşulları ve altyapı. Kısa sürede ulaşmak için uçak/hızlı tren; kısa mesafede otobüs; ekonomik ulaşım için demir yolu; manzara ve gezi için tren/gemi tercih edilir.</p>",
@@ -325,6 +366,46 @@
         ],
         "answerIndex": 1,
         "explanation": "ADAS sistemleri sürücü hatalarını azaltarak kaza riskini düşürür."
+      }
+    },
+    {
+      "id": "auto_game_G4-TRF-U2_cp_disc",
+      "stage": "B",
+      "badge": "🎲 1. Aşama: Kavram Keşif Yapbozu",
+      "title": "Kavram Yapbozu ve Altın Şifre",
+      "curiosityHook": "Öğrendiğin kavramların harf taşlarını birleştirerek ünitenin gizli şifresini açmaya hazır mısın?",
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "discovery",
+        "title": "Kavram Keşif Yapbozu",
+        "prompt": "Harf taşlarına sırayla tıklayarak kavramları oluştur ve altın şifreyi aç!",
+        "items": [
+          {
+            "word": "KEMER",
+            "icon": "🚗",
+            "clue": "Araç içinde kaza anında bizi koltuğa sabitleyerek hayatımızı kurtaran güvenlik bağı.",
+            "keyIndex": 0
+          },
+          {
+            "word": "DURAK",
+            "icon": "🚌",
+            "clue": "Otobüs ve toplu taşıma araçlarının yolcu indirip bindirdiği güvenli bekleme yeri.",
+            "keyIndex": 0
+          },
+          {
+            "word": "AMBULANS",
+            "icon": "🚑",
+            "clue": "Hasta ve yaralı taşırken trafikte geçiş üstünlüğüne sahip acil sağlık aracı.",
+            "keyIndex": 0
+          },
+          {
+            "word": "KASK",
+            "icon": "⛑️",
+            "clue": "Bisiklet ve kaykay kullanırken başımızı darbelerden koruyan koruyucu başlık.",
+            "keyIndex": 0
+          }
+        ],
+        "explanation": "Süper! Tüm kavram yapbozlarını başarıyla tamamladın!"
       }
     },
     {

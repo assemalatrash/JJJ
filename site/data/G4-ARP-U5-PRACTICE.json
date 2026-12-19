@@ -827,6 +827,104 @@
         "answer": true,
         "explanation": "Doğru! 11 → 12 sıralaması budur."
       }
+    },
+    {
+      "id": "auto_game_G4-ARP-U5_cp_def",
+      "badge": "🔐 2. Aşama: Tanımdan Şifre Çöz",
+      "title": "Kavram Yapbozu (Tanım Modu)",
+      "funIntro": "1. Bölümde keşfettiğin terimleri şimdi sadece tanımlarından bulup ünitenin gizli şifresini kır!",
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "definition",
+        "title": "Tanımdan Şifre Çöz (Kavram Yapbozu)",
+        "prompt": "Kelime ipucu gizli! Tanımları oku, harfleri doğru dizerek ünitenin gizli şifresini aç:",
+        "items": [
+          {
+            "word": "طائِر",
+            "icon": "🐦",
+            "clue": "Kuş — Tı (ط) harfiyle başlayan uçan canlı.",
+            "tts": {
+              "text": "طائِر",
+              "lang": "ar-SA"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "ظَرْف",
+            "icon": "✉️",
+            "clue": "Zarf — Zı (ظ) harfiyle başlayan mektup kabı.",
+            "tts": {
+              "text": "ظَرْف",
+              "lang": "ar-SA"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "عَشَر",
+            "icon": "🔟",
+            "clue": "On (10) — Ayn (ع) harfiyle başlayan sayı.",
+            "tts": {
+              "text": "عَشَرَة",
+              "lang": "ar-SA"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "غابَة",
+            "icon": "🌲",
+            "clue": "Orman — Gayn (غ) harfiyle başlayan ağaçlık alan.",
+            "tts": {
+              "text": "غابَة",
+              "lang": "ar-SA"
+            },
+            "keyIndex": 0
+          }
+        ],
+        "hint": "Tanımdaki ipuçlarına ve harf sayısına dikkat et; zorlandığında '💡 1 Harf' butonunu kullanabilirsin.",
+        "solutionSteps": "<ol><li><strong>طائِر</strong>: Kuş — Tı (ط) harfiyle başlayan uçan canlı.</li><li><strong>ظَرْف</strong>: Zarf — Zı (ظ) harfiyle başlayan mektup kabı.</li><li><strong>عَشَر</strong>: On (10) — Ayn (ع) harfiyle başlayan sayı.</li><li><strong>غابَة</strong>: Orman — Gayn (غ) harfiyle başlayan ağaçlık alan.</li></ol>",
+        "explanation": "Muhteşem! Tanımlardan tüm kavramları bularak gizli şifreyi kırdın!"
+      }
+    },
+    {
+      "id": "auto_game_G4-ARP-U5_cw_def",
+      "badge": "🧠 2. Aşama: Kavram Avcısı Bulmacası",
+      "title": "Tanımdan Kavramı Bul: Çapraz Bulmaca",
+      "funIntro": "Kelime kutusu artık kapalı! Bakalım tanımlardan tüm kavramları çapraz bulmacaya yerleştirebilecek misin?",
+      "activity": {
+        "type": "crossword",
+        "mode": "definition",
+        "title": "Kavram Avcısı Çapraz Bulmacası (Tanım Modu)",
+        "prompt": "Tanımları oku ve doğru kavramı çapraz bulmacaya yaz (Kelime kutusu kapalıdır!):",
+        "entries": [
+          {
+            "num": 1,
+            "word": "طائِر",
+            "icon": "🐦",
+            "clue": "Kuş — Tı (ط) harfiyle başlayan uçan canlı."
+          },
+          {
+            "num": 2,
+            "word": "ظَرْف",
+            "icon": "✉️",
+            "clue": "Zarf — Zı (ظ) harfiyle başlayan mektup kabı."
+          },
+          {
+            "num": 3,
+            "word": "عَشَر",
+            "icon": "🔟",
+            "clue": "On (10) — Ayn (ع) harfiyle başlayan sayı."
+          },
+          {
+            "num": 4,
+            "word": "غابَة",
+            "icon": "🌲",
+            "clue": "Orman — Gayn (غ) harfiyle başlayan ağaçlık alan."
+          }
+        ],
+        "hint": "Kesişen harfler en büyük ipucundur! İstersen '💡 1 Harf İpucu Aç' butonunu kullanabilirsin.",
+        "solutionSteps": "<ul><li><strong>1. طائِر</strong> — Kuş — Tı (ط) harfiyle başlayan uçan canlı.</li><li><strong>2. ظَرْف</strong> — Zarf — Zı (ظ) harfiyle başlayan mektup kabı.</li><li><strong>3. عَشَر</strong> — On (10) — Ayn (ع) harfiyle başlayan sayı.</li><li><strong>4. غابَة</strong> — Orman — Gayn (غ) harfiyle başlayan ağaçlık alan.</li></ul>",
+        "explanation": "Bravo! Ünitenin tüm temel kavramlarını tanımlarından eksiksiz çözdün!"
+      }
     }
   ]
 }

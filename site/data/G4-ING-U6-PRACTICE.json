@@ -725,6 +725,104 @@
         "solutionSteps": "<ol><li><b>shake</b> yer edatı değildir.</li></ol>",
         "explanation": "Doğru! <b>shake</b>."
       }
+    },
+    {
+      "id": "auto_game_G4-ING-U6_cp_def",
+      "badge": "🔐 2. Aşama: Tanımdan Şifre Çöz",
+      "title": "Kavram Yapbozu (Tanım Modu)",
+      "funIntro": "1. Bölümde keşfettiğin terimleri şimdi sadece tanımlarından bulup ünitenin gizli şifresini kır!",
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "definition",
+        "title": "Tanımdan Şifre Çöz (Kavram Yapbozu)",
+        "prompt": "Kelime ipucu gizli! Tanımları oku, harfleri doğru dizerek ünitenin gizli şifresini aç:",
+        "items": [
+          {
+            "word": "BRUSH",
+            "icon": "🖌️",
+            "clue": "Fırça — renkleri karıştırmak ve boyamak için kullanılan araç.",
+            "tts": {
+              "text": "brush",
+              "lang": "en-US"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "PLANT",
+            "icon": "🌱",
+            "clue": "Bitki — su ve güneşle büyüyen yeşil canlı.",
+            "tts": {
+              "text": "plant",
+              "lang": "en-US"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "UNDER",
+            "icon": "⬇️",
+            "clue": "Altında — bir eşyanın masanın altındaki konumunu bildirir.",
+            "tts": {
+              "text": "under",
+              "lang": "en-US"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "BEHIND",
+            "icon": "📦",
+            "clue": "Arkasında — bir cismin diğerinin arka tarafında olduğunu bildirir.",
+            "tts": {
+              "text": "behind",
+              "lang": "en-US"
+            },
+            "keyIndex": 0
+          }
+        ],
+        "hint": "Tanımdaki ipuçlarına ve harf sayısına dikkat et; zorlandığında '💡 1 Harf' butonunu kullanabilirsin.",
+        "solutionSteps": "<ol><li><strong>BRUSH</strong>: Fırça — renkleri karıştırmak ve boyamak için kullanılan araç.</li><li><strong>PLANT</strong>: Bitki — su ve güneşle büyüyen yeşil canlı.</li><li><strong>UNDER</strong>: Altında — bir eşyanın masanın altındaki konumunu bildirir.</li><li><strong>BEHIND</strong>: Arkasında — bir cismin diğerinin arka tarafında olduğunu bildirir.</li></ol>",
+        "explanation": "Muhteşem! Tanımlardan tüm kavramları bularak gizli şifreyi kırdın!"
+      }
+    },
+    {
+      "id": "auto_game_G4-ING-U6_cw_def",
+      "badge": "🧠 2. Aşama: Kavram Avcısı Bulmacası",
+      "title": "Tanımdan Kavramı Bul: Çapraz Bulmaca",
+      "funIntro": "Kelime kutusu artık kapalı! Bakalım tanımlardan tüm kavramları çapraz bulmacaya yerleştirebilecek misin?",
+      "activity": {
+        "type": "crossword",
+        "mode": "definition",
+        "title": "Kavram Avcısı Çapraz Bulmacası (Tanım Modu)",
+        "prompt": "Tanımları oku ve doğru kavramı çapraz bulmacaya yaz (Kelime kutusu kapalıdır!):",
+        "entries": [
+          {
+            "num": 1,
+            "word": "BRUSH",
+            "icon": "🖌️",
+            "clue": "Fırça — renkleri karıştırmak ve boyamak için kullanılan araç."
+          },
+          {
+            "num": 2,
+            "word": "PLANT",
+            "icon": "🌱",
+            "clue": "Bitki — su ve güneşle büyüyen yeşil canlı."
+          },
+          {
+            "num": 3,
+            "word": "UNDER",
+            "icon": "⬇️",
+            "clue": "Altında — bir eşyanın masanın altındaki konumunu bildirir."
+          },
+          {
+            "num": 4,
+            "word": "BEHIND",
+            "icon": "📦",
+            "clue": "Arkasında — bir cismin diğerinin arka tarafında olduğunu bildirir."
+          }
+        ],
+        "hint": "Kesişen harfler en büyük ipucundur! İstersen '💡 1 Harf İpucu Aç' butonunu kullanabilirsin.",
+        "solutionSteps": "<ul><li><strong>1. BRUSH</strong> — Fırça — renkleri karıştırmak ve boyamak için kullanılan araç.</li><li><strong>2. PLANT</strong> — Bitki — su ve güneşle büyüyen yeşil canlı.</li><li><strong>3. UNDER</strong> — Altında — bir eşyanın masanın altındaki konumunu bildirir.</li><li><strong>4. BEHIND</strong> — Arkasında — bir cismin diğerinin arka tarafında olduğunu bildirir.</li></ul>",
+        "explanation": "Bravo! Ünitenin tüm temel kavramlarını tanımlarından eksiksiz çözdün!"
+      }
     }
   ]
 }

@@ -671,6 +671,88 @@
         ],
         "explanation": "Tebrikler! 5. Üniteyi başarıyla tamamladın!"
       }
+    },
+    {
+      "id": "auto_game_G4-SOS-U5_cp_def",
+      "badge": "🔐 2. Aşama: Tanımdan Şifre Çöz",
+      "title": "Kavram Yapbozu (Tanım Modu)",
+      "funIntro": "1. Bölümde keşfettiğin terimleri şimdi sadece tanımlarından bulup ünitenin gizli şifresini kır!",
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "definition",
+        "title": "Tanımdan Şifre Çöz (Kavram Yapbozu)",
+        "prompt": "Kelime ipucu gizli! Tanımları oku, harfleri doğru dizerek ünitenin gizli şifresini aç:",
+        "items": [
+          {
+            "word": "İHTİYAÇ",
+            "icon": "🍞",
+            "clue": "Beslenme, barınma ve giyinme gibi yaşamımızı sürdürmek için zorunlu olan gereksinim.",
+            "keyIndex": 0
+          },
+          {
+            "word": "İSTEK",
+            "icon": "🎮",
+            "clue": "Olmadığında da yaşayabileceğimiz ama sahip olunca mutlu eden ek arzu.",
+            "keyIndex": 0
+          },
+          {
+            "word": "BÜTÇE",
+            "icon": "💰",
+            "clue": "Ailenin gelir ve giderlerini dengeli biçimde planladığı hesap tablosu.",
+            "keyIndex": 0
+          },
+          {
+            "word": "ÜRETİM",
+            "icon": "🏭",
+            "clue": "İnsanların ihtiyaç duyduğu mal ve hizmetlerin ortaya çıkarılması aşaması.",
+            "keyIndex": 0
+          }
+        ],
+        "hint": "Tanımdaki ipuçlarına ve harf sayısına dikkat et; zorlandığında '💡 1 Harf' butonunu kullanabilirsin.",
+        "solutionSteps": "<ol><li><strong>İHTİYAÇ</strong>: Beslenme, barınma ve giyinme gibi yaşamımızı sürdürmek için zorunlu olan gereksinim.</li><li><strong>İSTEK</strong>: Olmadığında da yaşayabileceğimiz ama sahip olunca mutlu eden ek arzu.</li><li><strong>BÜTÇE</strong>: Ailenin gelir ve giderlerini dengeli biçimde planladığı hesap tablosu.</li><li><strong>ÜRETİM</strong>: İnsanların ihtiyaç duyduğu mal ve hizmetlerin ortaya çıkarılması aşaması.</li></ol>",
+        "explanation": "Muhteşem! Tanımlardan tüm kavramları bularak gizli şifreyi kırdın!"
+      }
+    },
+    {
+      "id": "auto_game_G4-SOS-U5_cw_def",
+      "badge": "🧠 2. Aşama: Kavram Avcısı Bulmacası",
+      "title": "Tanımdan Kavramı Bul: Çapraz Bulmaca",
+      "funIntro": "Kelime kutusu artık kapalı! Bakalım tanımlardan tüm kavramları çapraz bulmacaya yerleştirebilecek misin?",
+      "activity": {
+        "type": "crossword",
+        "mode": "definition",
+        "title": "Kavram Avcısı Çapraz Bulmacası (Tanım Modu)",
+        "prompt": "Tanımları oku ve doğru kavramı çapraz bulmacaya yaz (Kelime kutusu kapalıdır!):",
+        "entries": [
+          {
+            "num": 1,
+            "word": "İHTİYAÇ",
+            "icon": "🍞",
+            "clue": "Beslenme, barınma ve giyinme gibi yaşamımızı sürdürmek için zorunlu olan gereksinim."
+          },
+          {
+            "num": 2,
+            "word": "İSTEK",
+            "icon": "🎮",
+            "clue": "Olmadığında da yaşayabileceğimiz ama sahip olunca mutlu eden ek arzu."
+          },
+          {
+            "num": 3,
+            "word": "BÜTÇE",
+            "icon": "💰",
+            "clue": "Ailenin gelir ve giderlerini dengeli biçimde planladığı hesap tablosu."
+          },
+          {
+            "num": 4,
+            "word": "ÜRETİM",
+            "icon": "🏭",
+            "clue": "İnsanların ihtiyaç duyduğu mal ve hizmetlerin ortaya çıkarılması aşaması."
+          }
+        ],
+        "hint": "Kesişen harfler en büyük ipucundur! İstersen '💡 1 Harf İpucu Aç' butonunu kullanabilirsin.",
+        "solutionSteps": "<ul><li><strong>1. İHTİYAÇ</strong> — Beslenme, barınma ve giyinme gibi yaşamımızı sürdürmek için zorunlu olan gereksinim.</li><li><strong>2. İSTEK</strong> — Olmadığında da yaşayabileceğimiz ama sahip olunca mutlu eden ek arzu.</li><li><strong>3. BÜTÇE</strong> — Ailenin gelir ve giderlerini dengeli biçimde planladığı hesap tablosu.</li><li><strong>4. ÜRETİM</strong> — İnsanların ihtiyaç duyduğu mal ve hizmetlerin ortaya çıkarılması aşaması.</li></ul>",
+        "explanation": "Bravo! Ünitenin tüm temel kavramlarını tanımlarından eksiksiz çözdün!"
+      }
     }
   ]
 }

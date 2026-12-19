@@ -90,6 +90,47 @@
       }
     },
     {
+      "id": "auto_game_G4-SOS-U7_cw_disc",
+      "stage": "A",
+      "badge": "🧩 1. Aşama: Keşif Bulmacası",
+      "title": "Yeni Kavramları Keşfet: Çapraz Bulmaca",
+      "curiosityHook": "Ünitede öğreneceğin temel kavramları eğlenceli bulmacayla önceden tanı!",
+      "bodyHtml": "<p>Aşağıdaki <strong>Yeni Kavramlar Kutusundan</strong> kelimeleri incele ve bulmacadaki yerlerine yerleştir. 2. Bölümde aynı kavramları bu kez sadece <em>tanımlarından</em> bulacaksın!</p>",
+      "activity": {
+        "type": "crossword",
+        "mode": "discovery",
+        "title": "Keşif Çapraz Bulmacası (Kelime Kutusu Açık)",
+        "prompt": "Önce bir ipucu satırına tıkla, sonra yukarıdaki kavram kutusundan uygun kelimeyi seç veya harfleri yaz!",
+        "entries": [
+          {
+            "num": 1,
+            "word": "KITA",
+            "icon": "🌍",
+            "clue": "Yeryüzünü oluşturan Asya, Afrika, Avrupa gibi 7 büyük kara parçasından her biri."
+          },
+          {
+            "num": 2,
+            "word": "KOMŞU",
+            "icon": "🗺️",
+            "clue": "Ülkemizle ortak kara sınırını paylaşan 8 devletten her biri."
+          },
+          {
+            "num": 3,
+            "word": "BAŞKENT",
+            "icon": "🏙️",
+            "clue": "Bir devletin yönetim merkezinin bulunduğu şehir (ör. Ankara, Bakü, Astana)."
+          },
+          {
+            "num": 4,
+            "word": "HOŞGÖRÜ",
+            "icon": "🕊️",
+            "clue": "Farklı kültür, dil ve düşüncelere saygı ve anlayışla yaklaşma erdemi."
+          }
+        ],
+        "explanation": "Harika! Ünitenin 4 temel kavramını başarıyla keşfettin!"
+      }
+    },
+    {
       "stage": "B",
       "title": "Dünya Ülkelerinden Örnekler — 1 (Afrika ve Asya)",
       "bodyHtml": "<ul><li><strong>Mısır (Afrika):</strong> Başkenti <strong>Kahire</strong>, resmî dili Arapçadır. Dünyanın en uzun nehirlerinden <strong>Nil Nehri</strong> ve ünlü <strong>Piramitleri</strong> ile tanınır.</li><li><strong>Hindistan (Güney Asya):</strong> Başkenti <strong>Yeni Delhi</strong>'dir. Görkemli <strong>Tac Mahal</strong>, kutsal sayılan <strong>Ganj Nehri</strong> ve kuzeyindeki <strong>Himalaya Dağları</strong> ile bilinir.</li></ul>",
@@ -274,6 +315,46 @@
         "prompt": "Küreselleşme sürecinde başka kültürleri tanırken kendi dilimizi ve geleneklerimizi unutmadan korumalıyız.",
         "answer": true,
         "explanation": "Doğru! Kendi kültürümüzü koruyarak dünyayla sağlıklı bağ kurarız."
+      }
+    },
+    {
+      "id": "auto_game_G4-SOS-U7_cp_disc",
+      "stage": "B",
+      "badge": "🎲 1. Aşama: Kavram Keşif Yapbozu",
+      "title": "Kavram Yapbozu ve Altın Şifre",
+      "curiosityHook": "Öğrendiğin kavramların harf taşlarını birleştirerek ünitenin gizli şifresini açmaya hazır mısın?",
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "discovery",
+        "title": "Kavram Keşif Yapbozu",
+        "prompt": "Harf taşlarına sırayla tıklayarak kavramları oluştur ve altın şifreyi aç!",
+        "items": [
+          {
+            "word": "KITA",
+            "icon": "🌍",
+            "clue": "Yeryüzünü oluşturan Asya, Afrika, Avrupa gibi 7 büyük kara parçasından her biri.",
+            "keyIndex": 0
+          },
+          {
+            "word": "KOMŞU",
+            "icon": "🗺️",
+            "clue": "Ülkemizle ortak kara sınırını paylaşan 8 devletten her biri.",
+            "keyIndex": 0
+          },
+          {
+            "word": "BAŞKENT",
+            "icon": "🏙️",
+            "clue": "Bir devletin yönetim merkezinin bulunduğu şehir (ör. Ankara, Bakü, Astana).",
+            "keyIndex": 0
+          },
+          {
+            "word": "HOŞGÖRÜ",
+            "icon": "🕊️",
+            "clue": "Farklı kültür, dil ve düşüncelere saygı ve anlayışla yaklaşma erdemi.",
+            "keyIndex": 0
+          }
+        ],
+        "explanation": "Süper! Tüm kavram yapbozlarını başarıyla tamamladın!"
       }
     },
     {

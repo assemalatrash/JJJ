@@ -709,6 +709,88 @@
         "prompt": "Metindeki ipuçlarını birleştirerek mantıklı yeni bir yargıya ulaşmaya 'sonuç çıkarma' denir.",
         "answer": true
       }
+    },
+    {
+      "id": "auto_game_G4-TUR-U5_cp_def",
+      "badge": "🔐 2. Aşama: Tanımdan Şifre Çöz",
+      "title": "Kavram Yapbozu (Tanım Modu)",
+      "funIntro": "1. Bölümde keşfettiğin terimleri şimdi sadece tanımlarından bulup ünitenin gizli şifresini kır!",
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "definition",
+        "title": "Tanımdan Şifre Çöz (Kavram Yapbozu)",
+        "prompt": "Kelime ipucu gizli! Tanımları oku, harfleri doğru dizerek ünitenin gizli şifresini aç:",
+        "items": [
+          {
+            "word": "ÖZET",
+            "icon": "📝",
+            "clue": "Bir metnin ana noktalarını kendi cümlelerimizle kısa ve öz biçimde aktarma.",
+            "keyIndex": 0
+          },
+          {
+            "word": "HAYALÎ",
+            "icon": "🦄",
+            "clue": "Gerçek hayatta gerçekleşmesi mümkün olmayan, masal ve kurguya özgü öge.",
+            "keyIndex": 0
+          },
+          {
+            "word": "EVREN",
+            "icon": "🌌",
+            "clue": "Dünya, Güneş, yıldızlar ve tüm gök cisimlerini kapsayan sonsuz uzay bütünü.",
+            "keyIndex": 0
+          },
+          {
+            "word": "HARİTA",
+            "icon": "🗺️",
+            "clue": "Yeryüzünün kuş bakışı görünümünün küçültülerek düzleme aktarılması.",
+            "keyIndex": 0
+          }
+        ],
+        "hint": "Tanımdaki ipuçlarına ve harf sayısına dikkat et; zorlandığında '💡 1 Harf' butonunu kullanabilirsin.",
+        "solutionSteps": "<ol><li><strong>ÖZET</strong>: Bir metnin ana noktalarını kendi cümlelerimizle kısa ve öz biçimde aktarma.</li><li><strong>HAYALÎ</strong>: Gerçek hayatta gerçekleşmesi mümkün olmayan, masal ve kurguya özgü öge.</li><li><strong>EVREN</strong>: Dünya, Güneş, yıldızlar ve tüm gök cisimlerini kapsayan sonsuz uzay bütünü.</li><li><strong>HARİTA</strong>: Yeryüzünün kuş bakışı görünümünün küçültülerek düzleme aktarılması.</li></ol>",
+        "explanation": "Muhteşem! Tanımlardan tüm kavramları bularak gizli şifreyi kırdın!"
+      }
+    },
+    {
+      "id": "auto_game_G4-TUR-U5_cw_def",
+      "badge": "🧠 2. Aşama: Kavram Avcısı Bulmacası",
+      "title": "Tanımdan Kavramı Bul: Çapraz Bulmaca",
+      "funIntro": "Kelime kutusu artık kapalı! Bakalım tanımlardan tüm kavramları çapraz bulmacaya yerleştirebilecek misin?",
+      "activity": {
+        "type": "crossword",
+        "mode": "definition",
+        "title": "Kavram Avcısı Çapraz Bulmacası (Tanım Modu)",
+        "prompt": "Tanımları oku ve doğru kavramı çapraz bulmacaya yaz (Kelime kutusu kapalıdır!):",
+        "entries": [
+          {
+            "num": 1,
+            "word": "ÖZET",
+            "icon": "📝",
+            "clue": "Bir metnin ana noktalarını kendi cümlelerimizle kısa ve öz biçimde aktarma."
+          },
+          {
+            "num": 2,
+            "word": "HAYALÎ",
+            "icon": "🦄",
+            "clue": "Gerçek hayatta gerçekleşmesi mümkün olmayan, masal ve kurguya özgü öge."
+          },
+          {
+            "num": 3,
+            "word": "EVREN",
+            "icon": "🌌",
+            "clue": "Dünya, Güneş, yıldızlar ve tüm gök cisimlerini kapsayan sonsuz uzay bütünü."
+          },
+          {
+            "num": 4,
+            "word": "HARİTA",
+            "icon": "🗺️",
+            "clue": "Yeryüzünün kuş bakışı görünümünün küçültülerek düzleme aktarılması."
+          }
+        ],
+        "hint": "Kesişen harfler en büyük ipucundur! İstersen '💡 1 Harf İpucu Aç' butonunu kullanabilirsin.",
+        "solutionSteps": "<ul><li><strong>1. ÖZET</strong> — Bir metnin ana noktalarını kendi cümlelerimizle kısa ve öz biçimde aktarma.</li><li><strong>2. HAYALÎ</strong> — Gerçek hayatta gerçekleşmesi mümkün olmayan, masal ve kurguya özgü öge.</li><li><strong>3. EVREN</strong> — Dünya, Güneş, yıldızlar ve tüm gök cisimlerini kapsayan sonsuz uzay bütünü.</li><li><strong>4. HARİTA</strong> — Yeryüzünün kuş bakışı görünümünün küçültülerek düzleme aktarılması.</li></ul>",
+        "explanation": "Bravo! Ünitenin tüm temel kavramlarını tanımlarından eksiksiz çözdün!"
+      }
     }
   ]
 }

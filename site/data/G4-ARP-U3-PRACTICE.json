@@ -701,6 +701,104 @@
         ],
         "explanation": "Harika bir 3. ünite performansı!"
       }
+    },
+    {
+      "id": "auto_game_G4-ARP-U3_cp_def",
+      "badge": "🔐 2. Aşama: Tanımdan Şifre Çöz",
+      "title": "Kavram Yapbozu (Tanım Modu)",
+      "funIntro": "1. Bölümde keşfettiğin terimleri şimdi sadece tanımlarından bulup ünitenin gizli şifresini kır!",
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "definition",
+        "title": "Tanımdan Şifre Çöz (Kavram Yapbozu)",
+        "prompt": "Kelime ipucu gizli! Tanımları oku, harfleri doğru dizerek ünitenin gizli şifresini aç:",
+        "items": [
+          {
+            "word": "دَرْس",
+            "icon": "📘",
+            "clue": "Ders — Dal (د) harfiyle başlayan okul kelimesi.",
+            "tts": {
+              "text": "دَرْس",
+              "lang": "ar-SA"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "ذَهَب",
+            "icon": "🪙",
+            "clue": "Altın — Zel (ذ) harfiyle başlayan değerli maden.",
+            "tts": {
+              "text": "ذَهَب",
+              "lang": "ar-SA"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "رَسْم",
+            "icon": "🎨",
+            "clue": "Resim çizme — Ra (ر) harfiyle başlayan sevilen hobi.",
+            "tts": {
+              "text": "رَسْم",
+              "lang": "ar-SA"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "زَهْر",
+            "icon": "🌸",
+            "clue": "Çiçek — Ze (ز) harfiyle başlayan güzel bitki.",
+            "tts": {
+              "text": "زَهْر",
+              "lang": "ar-SA"
+            },
+            "keyIndex": 0
+          }
+        ],
+        "hint": "Tanımdaki ipuçlarına ve harf sayısına dikkat et; zorlandığında '💡 1 Harf' butonunu kullanabilirsin.",
+        "solutionSteps": "<ol><li><strong>دَرْس</strong>: Ders — Dal (د) harfiyle başlayan okul kelimesi.</li><li><strong>ذَهَب</strong>: Altın — Zel (ذ) harfiyle başlayan değerli maden.</li><li><strong>رَسْم</strong>: Resim çizme — Ra (ر) harfiyle başlayan sevilen hobi.</li><li><strong>زَهْر</strong>: Çiçek — Ze (ز) harfiyle başlayan güzel bitki.</li></ol>",
+        "explanation": "Muhteşem! Tanımlardan tüm kavramları bularak gizli şifreyi kırdın!"
+      }
+    },
+    {
+      "id": "auto_game_G4-ARP-U3_cw_def",
+      "badge": "🧠 2. Aşama: Kavram Avcısı Bulmacası",
+      "title": "Tanımdan Kavramı Bul: Çapraz Bulmaca",
+      "funIntro": "Kelime kutusu artık kapalı! Bakalım tanımlardan tüm kavramları çapraz bulmacaya yerleştirebilecek misin?",
+      "activity": {
+        "type": "crossword",
+        "mode": "definition",
+        "title": "Kavram Avcısı Çapraz Bulmacası (Tanım Modu)",
+        "prompt": "Tanımları oku ve doğru kavramı çapraz bulmacaya yaz (Kelime kutusu kapalıdır!):",
+        "entries": [
+          {
+            "num": 1,
+            "word": "دَرْس",
+            "icon": "📘",
+            "clue": "Ders — Dal (د) harfiyle başlayan okul kelimesi."
+          },
+          {
+            "num": 2,
+            "word": "ذَهَب",
+            "icon": "🪙",
+            "clue": "Altın — Zel (ذ) harfiyle başlayan değerli maden."
+          },
+          {
+            "num": 3,
+            "word": "رَسْم",
+            "icon": "🎨",
+            "clue": "Resim çizme — Ra (ر) harfiyle başlayan sevilen hobi."
+          },
+          {
+            "num": 4,
+            "word": "زَهْر",
+            "icon": "🌸",
+            "clue": "Çiçek — Ze (ز) harfiyle başlayan güzel bitki."
+          }
+        ],
+        "hint": "Kesişen harfler en büyük ipucundur! İstersen '💡 1 Harf İpucu Aç' butonunu kullanabilirsin.",
+        "solutionSteps": "<ul><li><strong>1. دَرْس</strong> — Ders — Dal (د) harfiyle başlayan okul kelimesi.</li><li><strong>2. ذَهَب</strong> — Altın — Zel (ذ) harfiyle başlayan değerli maden.</li><li><strong>3. رَسْم</strong> — Resim çizme — Ra (ر) harfiyle başlayan sevilen hobi.</li><li><strong>4. زَهْر</strong> — Çiçek — Ze (ز) harfiyle başlayan güzel bitki.</li></ul>",
+        "explanation": "Bravo! Ünitenin tüm temel kavramlarını tanımlarından eksiksiz çözdün!"
+      }
     }
   ]
 }

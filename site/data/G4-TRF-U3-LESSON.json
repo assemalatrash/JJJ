@@ -88,6 +88,47 @@
       }
     },
     {
+      "id": "auto_game_G4-TRF-U3_cw_disc",
+      "stage": "A",
+      "badge": "🧩 1. Aşama: Keşif Bulmacası",
+      "title": "Yeni Kavramları Keşfet: Çapraz Bulmaca",
+      "curiosityHook": "Ünitede öğreneceğin temel kavramları eğlenceli bulmacayla önceden tanı!",
+      "bodyHtml": "<p>Aşağıdaki <strong>Yeni Kavramlar Kutusundan</strong> kelimeleri incele ve bulmacadaki yerlerine yerleştir. 2. Bölümde aynı kavramları bu kez sadece <em>tanımlarından</em> bulacaksın!</p>",
+      "activity": {
+        "type": "crossword",
+        "mode": "discovery",
+        "title": "Keşif Çapraz Bulmacası (Kelime Kutusu Açık)",
+        "prompt": "Önce bir ipucu satırına tıkla, sonra yukarıdaki kavram kutusundan uygun kelimeyi seç veya harfleri yaz!",
+        "entries": [
+          {
+            "num": 1,
+            "word": "SABIR",
+            "icon": "🧘",
+            "clue": "Trafikte acele etmeden, kurallara ve diğer insanlara anlayışla yaklaşma tutumu."
+          },
+          {
+            "num": 2,
+            "word": "RİSK",
+            "icon": "⚠️",
+            "clue": "Kurallara uyulmadığında kaza veya zarar oluşma ihtimali."
+          },
+          {
+            "num": 3,
+            "word": "KURAL",
+            "icon": "📋",
+            "clue": "Trafikte düzeni ve herkesin can güvenliğini sağlamak için uyulması zorunlu ilke."
+          },
+          {
+            "num": 4,
+            "word": "DİKKAT",
+            "icon": "👀",
+            "clue": "Yolda çevremizi, ışıkları ve gelen araçları özenle gözlemleme hâli."
+          }
+        ],
+        "explanation": "Harika! Ünitenin 4 temel kavramını başarıyla keşfettin!"
+      }
+    },
+    {
       "stage": "B",
       "title": "Trafik Kazalarının 4 Temel Nedeni",
       "svgHtml": "<svg viewBox=\"0 0 680 250\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:680px;height:auto;border-radius:14px;background:#fff7ed;\">\n  <rect x=\"0\" y=\"0\" width=\"680\" height=\"250\" rx=\"14\" fill=\"#fff7ed\"/>\n  <text x=\"340\" y=\"34\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"18\" font-weight=\"800\" fill=\"#9a3412\">Trafik Kazalarının 4 Temel Nedeni</text>\n  <g font-family=\"system-ui,sans-serif\" text-anchor=\"middle\">\n    <rect x=\"20\" y=\"56\" width=\"150\" height=\"166\" rx=\"12\" fill=\"#ffffff\" stroke=\"#ef4444\" stroke-width=\"2.5\"/>\n    <text x=\"95\" y=\"86\" font-size=\"13.5\" font-weight=\"800\" fill=\"#b91c1c\">1. İnsan Kaynaklı</text>\n    <text x=\"95\" y=\"114\" font-size=\"11.5\" fill=\"#334155\">Aşırı hız, alkol,</text>\n    <text x=\"95\" y=\"132\" font-size=\"11.5\" fill=\"#334155\">uykusuzluk, hatalı</text>\n    <text x=\"95\" y=\"150\" font-size=\"11.5\" fill=\"#334155\">sollama, telefon,</text>\n    <text x=\"95\" y=\"168\" font-size=\"11.5\" fill=\"#334155\">kemer takmamak</text>\n    <text x=\"95\" y=\"200\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">(En büyük pay!)</text>\n\n    <rect x=\"184\" y=\"56\" width=\"150\" height=\"166\" rx=\"12\" fill=\"#ffffff\" stroke=\"#f59e0b\" stroke-width=\"2\"/>\n    <text x=\"259\" y=\"86\" font-size=\"13.5\" font-weight=\"800\" fill=\"#92400e\">2. Taşıt Kaynaklı</text>\n    <text x=\"259\" y=\"118\" font-size=\"11.5\" fill=\"#334155\">Fren arızası,</text>\n    <text x=\"259\" y=\"138\" font-size=\"11.5\" fill=\"#334155\">lastik patlaması,</text>\n    <text x=\"259\" y=\"158\" font-size=\"11.5\" fill=\"#334155\">mekanik bozukluk</text>\n    <text x=\"259\" y=\"198\" font-size=\"11\" font-weight=\"700\" fill=\"#b45309\">Düzenli bakım şart!</text>\n\n    <rect x=\"348\" y=\"56\" width=\"150\" height=\"166\" rx=\"12\" fill=\"#ffffff\" stroke=\"#0ea5e9\" stroke-width=\"2\"/>\n    <text x=\"423\" y=\"86\" font-size=\"13.5\" font-weight=\"800\" fill=\"#0369a1\">3. Hava Koşulları</text>\n    <text x=\"423\" y=\"118\" font-size=\"11.5\" fill=\"#334155\">Yoğun kar, yağmur,</text>\n    <text x=\"423\" y=\"138\" font-size=\"11.5\" fill=\"#334155\">sis, gizli buzlanma</text>\n    <text x=\"423\" y=\"158\" font-size=\"11.5\" fill=\"#334155\">ve fırtına</text>\n    <text x=\"423\" y=\"198\" font-size=\"11\" font-weight=\"700\" fill=\"#0284c7\">Kış lastiği &amp; dikkat!</text>\n\n    <rect x=\"512\" y=\"56\" width=\"150\" height=\"166\" rx=\"12\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"2\"/>\n    <text x=\"587\" y=\"86\" font-size=\"13.5\" font-weight=\"800\" fill=\"#334155\">4. Yol Kaynaklı</text>\n    <text x=\"587\" y=\"118\" font-size=\"11.5\" fill=\"#334155\">Yetersiz aydınlatma,</text>\n    <text x=\"587\" y=\"138\" font-size=\"11.5\" fill=\"#334155\">eksik trafik levhası,</text>\n    <text x=\"587\" y=\"158\" font-size=\"11.5\" fill=\"#334155\">bozuk yol zemini</text>\n    <text x=\"587\" y=\"198\" font-size=\"11\" font-weight=\"700\" fill=\"#475569\">Altyapı ve denetim!</text>\n  </g>\n</svg>",
@@ -282,6 +323,46 @@
         "prompt": "Öğrenciler de okul panolarına bilgilendirici afişler hazırlayarak ve ailelerine kuralları hatırlatarak trafik bilincinin gelişmesine katkı sağlayabilir.",
         "answer": true,
         "explanation": "Doğru! Trafik güvenliği hepimizin ortak sorumluluğudur."
+      }
+    },
+    {
+      "id": "auto_game_G4-TRF-U3_cp_disc",
+      "stage": "B",
+      "badge": "🎲 1. Aşama: Kavram Keşif Yapbozu",
+      "title": "Kavram Yapbozu ve Altın Şifre",
+      "curiosityHook": "Öğrendiğin kavramların harf taşlarını birleştirerek ünitenin gizli şifresini açmaya hazır mısın?",
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "discovery",
+        "title": "Kavram Keşif Yapbozu",
+        "prompt": "Harf taşlarına sırayla tıklayarak kavramları oluştur ve altın şifreyi aç!",
+        "items": [
+          {
+            "word": "SABIR",
+            "icon": "🧘",
+            "clue": "Trafikte acele etmeden, kurallara ve diğer insanlara anlayışla yaklaşma tutumu.",
+            "keyIndex": 0
+          },
+          {
+            "word": "RİSK",
+            "icon": "⚠️",
+            "clue": "Kurallara uyulmadığında kaza veya zarar oluşma ihtimali.",
+            "keyIndex": 0
+          },
+          {
+            "word": "KURAL",
+            "icon": "📋",
+            "clue": "Trafikte düzeni ve herkesin can güvenliğini sağlamak için uyulması zorunlu ilke.",
+            "keyIndex": 0
+          },
+          {
+            "word": "DİKKAT",
+            "icon": "👀",
+            "clue": "Yolda çevremizi, ışıkları ve gelen araçları özenle gözlemleme hâli.",
+            "keyIndex": 0
+          }
+        ],
+        "explanation": "Süper! Tüm kavram yapbozlarını başarıyla tamamladın!"
       }
     },
     {

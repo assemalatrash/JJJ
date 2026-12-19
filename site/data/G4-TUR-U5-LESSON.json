@@ -100,6 +100,47 @@
       }
     },
     {
+      "id": "auto_game_G4-TUR-U5_cw_disc",
+      "stage": "A",
+      "badge": "🧩 1. Aşama: Keşif Bulmacası",
+      "title": "Yeni Kavramları Keşfet: Çapraz Bulmaca",
+      "curiosityHook": "Ünitede öğreneceğin temel kavramları eğlenceli bulmacayla önceden tanı!",
+      "bodyHtml": "<p>Aşağıdaki <strong>Yeni Kavramlar Kutusundan</strong> kelimeleri incele ve bulmacadaki yerlerine yerleştir. 2. Bölümde aynı kavramları bu kez sadece <em>tanımlarından</em> bulacaksın!</p>",
+      "activity": {
+        "type": "crossword",
+        "mode": "discovery",
+        "title": "Keşif Çapraz Bulmacası (Kelime Kutusu Açık)",
+        "prompt": "Önce bir ipucu satırına tıkla, sonra yukarıdaki kavram kutusundan uygun kelimeyi seç veya harfleri yaz!",
+        "entries": [
+          {
+            "num": 1,
+            "word": "ÖZET",
+            "icon": "📝",
+            "clue": "Bir metnin ana noktalarını kendi cümlelerimizle kısa ve öz biçimde aktarma."
+          },
+          {
+            "num": 2,
+            "word": "HAYALÎ",
+            "icon": "🦄",
+            "clue": "Gerçek hayatta gerçekleşmesi mümkün olmayan, masal ve kurguya özgü öge."
+          },
+          {
+            "num": 3,
+            "word": "EVREN",
+            "icon": "🌌",
+            "clue": "Dünya, Güneş, yıldızlar ve tüm gök cisimlerini kapsayan sonsuz uzay bütünü."
+          },
+          {
+            "num": 4,
+            "word": "HARİTA",
+            "icon": "🗺️",
+            "clue": "Yeryüzünün kuş bakışı görünümünün küçültülerek düzleme aktarılması."
+          }
+        ],
+        "explanation": "Harika! Ünitenin 4 temel kavramını başarıyla keşfettin!"
+      }
+    },
+    {
       "stage": "B",
       "title": "Bölüm 1: Okuma ve Dinleme — Kıyıdaki Martılar",
       "tts": {
@@ -330,6 +371,46 @@
         "title": "Doğru mu, Yanlış mı?",
         "prompt": "Kullanılmayan odaların ışığını kapatmak enerji tasarrufu sağlar.",
         "answer": true
+      }
+    },
+    {
+      "id": "auto_game_G4-TUR-U5_cp_disc",
+      "stage": "B",
+      "badge": "🎲 1. Aşama: Kavram Keşif Yapbozu",
+      "title": "Kavram Yapbozu ve Altın Şifre",
+      "curiosityHook": "Öğrendiğin kavramların harf taşlarını birleştirerek ünitenin gizli şifresini açmaya hazır mısın?",
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "discovery",
+        "title": "Kavram Keşif Yapbozu",
+        "prompt": "Harf taşlarına sırayla tıklayarak kavramları oluştur ve altın şifreyi aç!",
+        "items": [
+          {
+            "word": "ÖZET",
+            "icon": "📝",
+            "clue": "Bir metnin ana noktalarını kendi cümlelerimizle kısa ve öz biçimde aktarma.",
+            "keyIndex": 0
+          },
+          {
+            "word": "HAYALÎ",
+            "icon": "🦄",
+            "clue": "Gerçek hayatta gerçekleşmesi mümkün olmayan, masal ve kurguya özgü öge.",
+            "keyIndex": 0
+          },
+          {
+            "word": "EVREN",
+            "icon": "🌌",
+            "clue": "Dünya, Güneş, yıldızlar ve tüm gök cisimlerini kapsayan sonsuz uzay bütünü.",
+            "keyIndex": 0
+          },
+          {
+            "word": "HARİTA",
+            "icon": "🗺️",
+            "clue": "Yeryüzünün kuş bakışı görünümünün küçültülerek düzleme aktarılması.",
+            "keyIndex": 0
+          }
+        ],
+        "explanation": "Süper! Tüm kavram yapbozlarını başarıyla tamamladın!"
       }
     },
     {

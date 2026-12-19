@@ -718,6 +718,104 @@
         "solutionSteps": "<ol><li><b>Morning</b> farklıdır.</li></ol>",
         "explanation": "Doğru! <b>Morning</b>."
       }
+    },
+    {
+      "id": "auto_game_G4-ING-U5_cp_def",
+      "badge": "🔐 2. Aşama: Tanımdan Şifre Çöz",
+      "title": "Kavram Yapbozu (Tanım Modu)",
+      "funIntro": "1. Bölümde keşfettiğin terimleri şimdi sadece tanımlarından bulup ünitenin gizli şifresini kır!",
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "definition",
+        "title": "Tanımdan Şifre Çöz (Kavram Yapbozu)",
+        "prompt": "Kelime ipucu gizli! Tanımları oku, harfleri doğru dizerek ünitenin gizli şifresini aç:",
+        "items": [
+          {
+            "word": "MORNING",
+            "icon": "🌅",
+            "clue": "Sabah — uyandığımız ve kahvaltı yaptığımız gün bölümü.",
+            "tts": {
+              "text": "morning",
+              "lang": "en-US"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "NOON",
+            "icon": "☀️",
+            "clue": "Öğle — saat 12:00 vakti ('at ___').",
+            "tts": {
+              "text": "noon",
+              "lang": "en-US"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "FRIDAY",
+            "icon": "📅",
+            "clue": "Cuma — haftanın 5. okul günü.",
+            "tts": {
+              "text": "Friday",
+              "lang": "en-US"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "CLOCK",
+            "icon": "🕒",
+            "clue": "Saat — zamanı göstermeye yarayan araç.",
+            "tts": {
+              "text": "clock",
+              "lang": "en-US"
+            },
+            "keyIndex": 0
+          }
+        ],
+        "hint": "Tanımdaki ipuçlarına ve harf sayısına dikkat et; zorlandığında '💡 1 Harf' butonunu kullanabilirsin.",
+        "solutionSteps": "<ol><li><strong>MORNING</strong>: Sabah — uyandığımız ve kahvaltı yaptığımız gün bölümü.</li><li><strong>NOON</strong>: Öğle — saat 12:00 vakti ('at ___').</li><li><strong>FRIDAY</strong>: Cuma — haftanın 5. okul günü.</li><li><strong>CLOCK</strong>: Saat — zamanı göstermeye yarayan araç.</li></ol>",
+        "explanation": "Muhteşem! Tanımlardan tüm kavramları bularak gizli şifreyi kırdın!"
+      }
+    },
+    {
+      "id": "auto_game_G4-ING-U5_cw_def",
+      "badge": "🧠 2. Aşama: Kavram Avcısı Bulmacası",
+      "title": "Tanımdan Kavramı Bul: Çapraz Bulmaca",
+      "funIntro": "Kelime kutusu artık kapalı! Bakalım tanımlardan tüm kavramları çapraz bulmacaya yerleştirebilecek misin?",
+      "activity": {
+        "type": "crossword",
+        "mode": "definition",
+        "title": "Kavram Avcısı Çapraz Bulmacası (Tanım Modu)",
+        "prompt": "Tanımları oku ve doğru kavramı çapraz bulmacaya yaz (Kelime kutusu kapalıdır!):",
+        "entries": [
+          {
+            "num": 1,
+            "word": "MORNING",
+            "icon": "🌅",
+            "clue": "Sabah — uyandığımız ve kahvaltı yaptığımız gün bölümü."
+          },
+          {
+            "num": 2,
+            "word": "NOON",
+            "icon": "☀️",
+            "clue": "Öğle — saat 12:00 vakti ('at ___')."
+          },
+          {
+            "num": 3,
+            "word": "FRIDAY",
+            "icon": "📅",
+            "clue": "Cuma — haftanın 5. okul günü."
+          },
+          {
+            "num": 4,
+            "word": "CLOCK",
+            "icon": "🕒",
+            "clue": "Saat — zamanı göstermeye yarayan araç."
+          }
+        ],
+        "hint": "Kesişen harfler en büyük ipucundur! İstersen '💡 1 Harf İpucu Aç' butonunu kullanabilirsin.",
+        "solutionSteps": "<ul><li><strong>1. MORNING</strong> — Sabah — uyandığımız ve kahvaltı yaptığımız gün bölümü.</li><li><strong>2. NOON</strong> — Öğle — saat 12:00 vakti ('at ___').</li><li><strong>3. FRIDAY</strong> — Cuma — haftanın 5. okul günü.</li><li><strong>4. CLOCK</strong> — Saat — zamanı göstermeye yarayan araç.</li></ul>",
+        "explanation": "Bravo! Ünitenin tüm temel kavramlarını tanımlarından eksiksiz çözdün!"
+      }
     }
   ]
 }

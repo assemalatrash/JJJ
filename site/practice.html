@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>2. Bölüm: Alıştırmalar ve Etkinlikler — JJJ</title>
-  <link rel="stylesheet" href="css/theme.css?v=20261219b" />
+  <link rel="stylesheet" href="css/theme.css?v=20261219c" />
 </head>
 <body>
   <header class="topbar">
@@ -35,9 +35,9 @@
 
   <footer class="site-footer" id="siteFooter"></footer>
 
-  <script src="js/config.js?v=20261219b"></script>
-  <script src="js/engine-core.js?v=20261219b"></script>
-  <script src="js/live-sims.js?v=20261219b"></script>
+  <script src="js/config.js?v=20261219c"></script>
+  <script src="js/engine-core.js?v=20261219c"></script>
+  <script src="js/live-sims.js?v=20261219c"></script>
   <script>
     (async function () {
       const sectionStartedAt = Date.now();
@@ -129,6 +129,9 @@
         }
         if (s.tts) {
           html += AssemEngine.tts.renderAudioBar(s.tts);
+        } else if (data.meta && data.meta.lang === "tr" && (s.funIntro || (s.activity && s.activity.prompt))) {
+          const readText = [s.title, s.funIntro, s.activity && s.activity.prompt].filter(Boolean).join(". ");
+          html += AssemEngine.tts.renderAudioBar({ text: readText, lang: "tr-TR", label: "Etkinliği Sesli Dinle (Türkçe)" });
         }
         if (s.image) {
           html += `<div class="slide-img-box"><img src="${s.image}" alt="${AssemEngine.escapeHtml(s.title)}" />${s.imageCaption ? `<div class="slide-img-caption">${s.imageCaption}</div>` : ""}</div>`;

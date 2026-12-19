@@ -767,6 +767,88 @@
         "answer": 1920,
         "unit": "yılı"
       }
+    },
+    {
+      "id": "auto_game_G4-TUR-U2_cp_def",
+      "badge": "🔐 2. Aşama: Tanımdan Şifre Çöz",
+      "title": "Kavram Yapbozu (Tanım Modu)",
+      "funIntro": "1. Bölümde keşfettiğin terimleri şimdi sadece tanımlarından bulup ünitenin gizli şifresini kır!",
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "definition",
+        "title": "Tanımdan Şifre Çöz (Kavram Yapbozu)",
+        "prompt": "Kelime ipucu gizli! Tanımları oku, harfleri doğru dizerek ünitenin gizli şifresini aç:",
+        "items": [
+          {
+            "word": "MECAZ",
+            "icon": "✨",
+            "clue": "Bir kelimenin gerçek anlamından tamamen uzaklaşarak kazandığı yeni anlam.",
+            "keyIndex": 0
+          },
+          {
+            "word": "TERİM",
+            "icon": "🔬",
+            "clue": "Bilim, sanat veya spor alanlarına özgü özel kavramları karşılayan kelime.",
+            "keyIndex": 0
+          },
+          {
+            "word": "EŞSESLİ",
+            "icon": "🗣️",
+            "clue": "Yazılışları aynı, anlamları tamamen farklı olan kelimeler (ör. yüz, çay).",
+            "keyIndex": 0
+          },
+          {
+            "word": "KESME",
+            "icon": "✒️",
+            "clue": "Özel isimlere gelen çekim eklerini ayırmak için kullanılan noktalama işareti.",
+            "keyIndex": 0
+          }
+        ],
+        "hint": "Tanımdaki ipuçlarına ve harf sayısına dikkat et; zorlandığında '💡 1 Harf' butonunu kullanabilirsin.",
+        "solutionSteps": "<ol><li><strong>MECAZ</strong>: Bir kelimenin gerçek anlamından tamamen uzaklaşarak kazandığı yeni anlam.</li><li><strong>TERİM</strong>: Bilim, sanat veya spor alanlarına özgü özel kavramları karşılayan kelime.</li><li><strong>EŞSESLİ</strong>: Yazılışları aynı, anlamları tamamen farklı olan kelimeler (ör. yüz, çay).</li><li><strong>KESME</strong>: Özel isimlere gelen çekim eklerini ayırmak için kullanılan noktalama işareti.</li></ol>",
+        "explanation": "Muhteşem! Tanımlardan tüm kavramları bularak gizli şifreyi kırdın!"
+      }
+    },
+    {
+      "id": "auto_game_G4-TUR-U2_cw_def",
+      "badge": "🧠 2. Aşama: Kavram Avcısı Bulmacası",
+      "title": "Tanımdan Kavramı Bul: Çapraz Bulmaca",
+      "funIntro": "Kelime kutusu artık kapalı! Bakalım tanımlardan tüm kavramları çapraz bulmacaya yerleştirebilecek misin?",
+      "activity": {
+        "type": "crossword",
+        "mode": "definition",
+        "title": "Kavram Avcısı Çapraz Bulmacası (Tanım Modu)",
+        "prompt": "Tanımları oku ve doğru kavramı çapraz bulmacaya yaz (Kelime kutusu kapalıdır!):",
+        "entries": [
+          {
+            "num": 1,
+            "word": "MECAZ",
+            "icon": "✨",
+            "clue": "Bir kelimenin gerçek anlamından tamamen uzaklaşarak kazandığı yeni anlam."
+          },
+          {
+            "num": 2,
+            "word": "TERİM",
+            "icon": "🔬",
+            "clue": "Bilim, sanat veya spor alanlarına özgü özel kavramları karşılayan kelime."
+          },
+          {
+            "num": 3,
+            "word": "EŞSESLİ",
+            "icon": "🗣️",
+            "clue": "Yazılışları aynı, anlamları tamamen farklı olan kelimeler (ör. yüz, çay)."
+          },
+          {
+            "num": 4,
+            "word": "KESME",
+            "icon": "✒️",
+            "clue": "Özel isimlere gelen çekim eklerini ayırmak için kullanılan noktalama işareti."
+          }
+        ],
+        "hint": "Kesişen harfler en büyük ipucundur! İstersen '💡 1 Harf İpucu Aç' butonunu kullanabilirsin.",
+        "solutionSteps": "<ul><li><strong>1. MECAZ</strong> — Bir kelimenin gerçek anlamından tamamen uzaklaşarak kazandığı yeni anlam.</li><li><strong>2. TERİM</strong> — Bilim, sanat veya spor alanlarına özgü özel kavramları karşılayan kelime.</li><li><strong>3. EŞSESLİ</strong> — Yazılışları aynı, anlamları tamamen farklı olan kelimeler (ör. yüz, çay).</li><li><strong>4. KESME</strong> — Özel isimlere gelen çekim eklerini ayırmak için kullanılan noktalama işareti.</li></ul>",
+        "explanation": "Bravo! Ünitenin tüm temel kavramlarını tanımlarından eksiksiz çözdün!"
+      }
     }
   ]
 }

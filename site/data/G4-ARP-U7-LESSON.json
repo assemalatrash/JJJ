@@ -120,6 +120,63 @@
       }
     },
     {
+      "id": "auto_game_G4-ARP-U7_cw_disc",
+      "stage": "A",
+      "badge": "🧩 1. Aşama: Keşif Bulmacası",
+      "title": "Yeni Kavramları Keşfet: Çapraz Bulmaca",
+      "curiosityHook": "Ünitede öğreneceğin temel kavramları eğlenceli bulmacayla önceden tanı!",
+      "bodyHtml": "<p>Aşağıdaki <strong>Yeni Kavramlar Kutusundan</strong> kelimeleri incele ve bulmacadaki yerlerine yerleştir. 2. Bölümde aynı kavramları bu kez sadece <em>tanımlarından</em> bulacaksın!</p>",
+      "activity": {
+        "type": "crossword",
+        "mode": "discovery",
+        "title": "Keşif Çapraz Bulmacası (Kelime Kutusu Açık)",
+        "prompt": "Önce bir ipucu satırına tıkla, sonra yukarıdaki kavram kutusundan uygun kelimeyi seç veya harfleri yaz!",
+        "entries": [
+          {
+            "num": 1,
+            "word": "لَوْن",
+            "icon": "🎨",
+            "clue": "Renk — Lam (ل) harfiyle başlayan kelime.",
+            "tts": {
+              "text": "لَوْن",
+              "lang": "ar-SA"
+            }
+          },
+          {
+            "num": 2,
+            "word": "مَطار",
+            "icon": "✈️",
+            "clue": "Havalimanı — Mim (م) harfiyle başlayan ulaşım merkezi.",
+            "tts": {
+              "text": "مَطار",
+              "lang": "ar-SA"
+            }
+          },
+          {
+            "num": 3,
+            "word": "نَجْم",
+            "icon": "⭐",
+            "clue": "Yıldız — Nun (ن) harfiyle başlayan gök cismi.",
+            "tts": {
+              "text": "نَجْم",
+              "lang": "ar-SA"
+            }
+          },
+          {
+            "num": 4,
+            "word": "قِطار",
+            "icon": "🚆",
+            "clue": "Tren — raylar üzerinde giden toplu ulaşım aracı.",
+            "tts": {
+              "text": "قِطار",
+              "lang": "ar-SA"
+            }
+          }
+        ],
+        "explanation": "Harika! Ünitenin 4 temel kavramını başarıyla keşfettin!"
+      }
+    },
+    {
       "stage": "B",
       "title": "Lam (ل), Mim (م) ve Nun (ن) Kelime Birleştirme",
       "svgHtml": "<svg viewBox=\"0 0 640 192\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:12px;background:#f0f9ff;\">\n  <text x=\"320\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#0369a1\">حُروفُ الوَحْدَةِ السّابِعَة — 7. Ünite Harfleri (ل، م، ن)</text>\n  <g font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#fff\">\n    <rect x=\"20\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#0284c7\"/><text x=\"75\" y=\"54\">آخر الكلمة (Sonda)</text>\n    <rect x=\"140\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#0d9488\"/><text x=\"195\" y=\"54\">وسط الكلمة (Ortada)</text>\n    <rect x=\"260\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#2563eb\"/><text x=\"315\" y=\"54\">أول الكلمة (Başta)</text>\n    <rect x=\"380\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#7c3aed\"/><text x=\"435\" y=\"54\">منفصل (Tek)</text>\n    <rect x=\"500\" y=\"36\" width=\"120\" height=\"28\" rx=\"6\" fill=\"#0f172a\"/><text x=\"560\" y=\"54\">اسم الحرف</text>\n  </g>\n  <rect x=\"20\" y=\"70\" width=\"600\" height=\"34\" rx=\"6\" fill=\"#ffffff\" stroke=\"#bae6fd\"/>\n  <g font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">\n    <text x=\"75\" y=\"93\">ـل</text>\n    <text x=\"195\" y=\"93\">ـلـ</text>\n    <text x=\"315\" y=\"93\">لـ</text>\n    <text x=\"435\" y=\"93\">ل</text>\n    <text x=\"560\" y=\"92\" font-size=\"14\" fill=\"#0369a1\">لام (Lam)</text>\n  </g>\n  <rect x=\"20\" y=\"110\" width=\"600\" height=\"34\" rx=\"6\" fill=\"#e0f2fe\" stroke=\"#bae6fd\"/>\n  <g font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">\n    <text x=\"75\" y=\"133\">ـم</text>\n    <text x=\"195\" y=\"133\">ـمـ</text>\n    <text x=\"315\" y=\"133\">مـ</text>\n    <text x=\"435\" y=\"133\">م</text>\n    <text x=\"560\" y=\"132\" font-size=\"14\" fill=\"#0369a1\">ميم (Mim)</text>\n  </g>\n  <rect x=\"20\" y=\"150\" width=\"600\" height=\"34\" rx=\"6\" fill=\"#ffffff\" stroke=\"#bae6fd\"/>\n  <g font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">\n    <text x=\"75\" y=\"173\">ـن</text>\n    <text x=\"195\" y=\"173\">ـنـ</text>\n    <text x=\"315\" y=\"173\">نـ</text>\n    <text x=\"435\" y=\"173\">ن</text>\n    <text x=\"560\" y=\"172\" font-size=\"14\" fill=\"#0369a1\">نون (Nun)</text>\n  </g>\n</svg>",
@@ -359,6 +416,62 @@
         "prompt": "'هذِهِ قِطار' cümlesi Arapça dil bilgisine göre doğrudur.",
         "answer": false,
         "explanation": "Yanlış! قِطار sonunda ة olmadığı için 'هذا قِطار' olmalıdır."
+      }
+    },
+    {
+      "id": "auto_game_G4-ARP-U7_cp_disc",
+      "stage": "B",
+      "badge": "🎲 1. Aşama: Kavram Keşif Yapbozu",
+      "title": "Kavram Yapbozu ve Altın Şifre",
+      "curiosityHook": "Öğrendiğin kavramların harf taşlarını birleştirerek ünitenin gizli şifresini açmaya hazır mısın?",
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "discovery",
+        "title": "Kavram Keşif Yapbozu",
+        "prompt": "Harf taşlarına sırayla tıklayarak kavramları oluştur ve altın şifreyi aç!",
+        "items": [
+          {
+            "word": "لَوْن",
+            "icon": "🎨",
+            "clue": "Renk — Lam (ل) harfiyle başlayan kelime.",
+            "tts": {
+              "text": "لَوْن",
+              "lang": "ar-SA"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "مَطار",
+            "icon": "✈️",
+            "clue": "Havalimanı — Mim (م) harfiyle başlayan ulaşım merkezi.",
+            "tts": {
+              "text": "مَطار",
+              "lang": "ar-SA"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "نَجْم",
+            "icon": "⭐",
+            "clue": "Yıldız — Nun (ن) harfiyle başlayan gök cismi.",
+            "tts": {
+              "text": "نَجْم",
+              "lang": "ar-SA"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "قِطار",
+            "icon": "🚆",
+            "clue": "Tren — raylar üzerinde giden toplu ulaşım aracı.",
+            "tts": {
+              "text": "قِطار",
+              "lang": "ar-SA"
+            },
+            "keyIndex": 0
+          }
+        ],
+        "explanation": "Süper! Tüm kavram yapbozlarını başarıyla tamamladın!"
       }
     },
     {

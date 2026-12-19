@@ -724,6 +724,104 @@
         "solutionSteps": "<ol><li><b>hospital</b> meslek değildir.</li></ol>",
         "explanation": "Doğru! <b>hospital</b>."
       }
+    },
+    {
+      "id": "auto_game_G4-ING-U7_cp_def",
+      "badge": "🔐 2. Aşama: Tanımdan Şifre Çöz",
+      "title": "Kavram Yapbozu (Tanım Modu)",
+      "funIntro": "1. Bölümde keşfettiğin terimleri şimdi sadece tanımlarından bulup ünitenin gizli şifresini kır!",
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "definition",
+        "title": "Tanımdan Şifre Çöz (Kavram Yapbozu)",
+        "prompt": "Kelime ipucu gizli! Tanımları oku, harfleri doğru dizerek ünitenin gizli şifresini aç:",
+        "items": [
+          {
+            "word": "DOCTOR",
+            "icon": "🩺",
+            "clue": "Doktor — hastanede hastaları muayene edip iyileştiren meslek.",
+            "tts": {
+              "text": "doctor",
+              "lang": "en-US"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "TEACHER",
+            "icon": "👩‍🏫",
+            "clue": "Öğretmen — okulda öğrencilere ders öğreten meslek.",
+            "tts": {
+              "text": "teacher",
+              "lang": "en-US"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "PILOT",
+            "icon": "✈️",
+            "clue": "Pilot — uçakları güvenle uçuran meslek.",
+            "tts": {
+              "text": "pilot",
+              "lang": "en-US"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "CHEF",
+            "icon": "👨‍🍳",
+            "clue": "Aşçı — restoranda lezzetli yemekler pişiren meslek.",
+            "tts": {
+              "text": "chef",
+              "lang": "en-US"
+            },
+            "keyIndex": 0
+          }
+        ],
+        "hint": "Tanımdaki ipuçlarına ve harf sayısına dikkat et; zorlandığında '💡 1 Harf' butonunu kullanabilirsin.",
+        "solutionSteps": "<ol><li><strong>DOCTOR</strong>: Doktor — hastanede hastaları muayene edip iyileştiren meslek.</li><li><strong>TEACHER</strong>: Öğretmen — okulda öğrencilere ders öğreten meslek.</li><li><strong>PILOT</strong>: Pilot — uçakları güvenle uçuran meslek.</li><li><strong>CHEF</strong>: Aşçı — restoranda lezzetli yemekler pişiren meslek.</li></ol>",
+        "explanation": "Muhteşem! Tanımlardan tüm kavramları bularak gizli şifreyi kırdın!"
+      }
+    },
+    {
+      "id": "auto_game_G4-ING-U7_cw_def",
+      "badge": "🧠 2. Aşama: Kavram Avcısı Bulmacası",
+      "title": "Tanımdan Kavramı Bul: Çapraz Bulmaca",
+      "funIntro": "Kelime kutusu artık kapalı! Bakalım tanımlardan tüm kavramları çapraz bulmacaya yerleştirebilecek misin?",
+      "activity": {
+        "type": "crossword",
+        "mode": "definition",
+        "title": "Kavram Avcısı Çapraz Bulmacası (Tanım Modu)",
+        "prompt": "Tanımları oku ve doğru kavramı çapraz bulmacaya yaz (Kelime kutusu kapalıdır!):",
+        "entries": [
+          {
+            "num": 1,
+            "word": "DOCTOR",
+            "icon": "🩺",
+            "clue": "Doktor — hastanede hastaları muayene edip iyileştiren meslek."
+          },
+          {
+            "num": 2,
+            "word": "TEACHER",
+            "icon": "👩‍🏫",
+            "clue": "Öğretmen — okulda öğrencilere ders öğreten meslek."
+          },
+          {
+            "num": 3,
+            "word": "PILOT",
+            "icon": "✈️",
+            "clue": "Pilot — uçakları güvenle uçuran meslek."
+          },
+          {
+            "num": 4,
+            "word": "CHEF",
+            "icon": "👨‍🍳",
+            "clue": "Aşçı — restoranda lezzetli yemekler pişiren meslek."
+          }
+        ],
+        "hint": "Kesişen harfler en büyük ipucundur! İstersen '💡 1 Harf İpucu Aç' butonunu kullanabilirsin.",
+        "solutionSteps": "<ul><li><strong>1. DOCTOR</strong> — Doktor — hastanede hastaları muayene edip iyileştiren meslek.</li><li><strong>2. TEACHER</strong> — Öğretmen — okulda öğrencilere ders öğreten meslek.</li><li><strong>3. PILOT</strong> — Pilot — uçakları güvenle uçuran meslek.</li><li><strong>4. CHEF</strong> — Aşçı — restoranda lezzetli yemekler pişiren meslek.</li></ul>",
+        "explanation": "Bravo! Ünitenin tüm temel kavramlarını tanımlarından eksiksiz çözdün!"
+      }
     }
   ]
 }

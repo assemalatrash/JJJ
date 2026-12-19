@@ -736,6 +736,104 @@
         ],
         "explanation": "2. ünitenin tamamı başarıyla pekişti!"
       }
+    },
+    {
+      "id": "auto_game_G4-ARP-U2_cp_def",
+      "badge": "🔐 2. Aşama: Tanımdan Şifre Çöz",
+      "title": "Kavram Yapbozu (Tanım Modu)",
+      "funIntro": "1. Bölümde keşfettiğin terimleri şimdi sadece tanımlarından bulup ünitenin gizli şifresini kır!",
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "definition",
+        "title": "Tanımdan Şifre Çöz (Kavram Yapbozu)",
+        "prompt": "Kelime ipucu gizli! Tanımları oku, harfleri doğru dizerek ünitenin gizli şifresini aç:",
+        "items": [
+          {
+            "word": "جَمَل",
+            "icon": "🐪",
+            "clue": "Deve — Cim (ج) harfiyle başlayan çöl hayvanı.",
+            "tts": {
+              "text": "جَمَل",
+              "lang": "ar-SA"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "حَقْل",
+            "icon": "🌾",
+            "clue": "Tarla — Ha (ح) harfiyle başlayan ekim alanı.",
+            "tts": {
+              "text": "حَقْل",
+              "lang": "ar-SA"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "خُبْز",
+            "icon": "🍞",
+            "clue": "Ekmek — Hı (خ) harfiyle başlayan temel yiyecek.",
+            "tts": {
+              "text": "خُبْز",
+              "lang": "ar-SA"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "اِسْم",
+            "icon": "🪪",
+            "clue": "İsim / Ad — kendimizi tanıtırken kullandığımız kelime.",
+            "tts": {
+              "text": "اِسْم",
+              "lang": "ar-SA"
+            },
+            "keyIndex": 0
+          }
+        ],
+        "hint": "Tanımdaki ipuçlarına ve harf sayısına dikkat et; zorlandığında '💡 1 Harf' butonunu kullanabilirsin.",
+        "solutionSteps": "<ol><li><strong>جَمَل</strong>: Deve — Cim (ج) harfiyle başlayan çöl hayvanı.</li><li><strong>حَقْل</strong>: Tarla — Ha (ح) harfiyle başlayan ekim alanı.</li><li><strong>خُبْز</strong>: Ekmek — Hı (خ) harfiyle başlayan temel yiyecek.</li><li><strong>اِسْم</strong>: İsim / Ad — kendimizi tanıtırken kullandığımız kelime.</li></ol>",
+        "explanation": "Muhteşem! Tanımlardan tüm kavramları bularak gizli şifreyi kırdın!"
+      }
+    },
+    {
+      "id": "auto_game_G4-ARP-U2_cw_def",
+      "badge": "🧠 2. Aşama: Kavram Avcısı Bulmacası",
+      "title": "Tanımdan Kavramı Bul: Çapraz Bulmaca",
+      "funIntro": "Kelime kutusu artık kapalı! Bakalım tanımlardan tüm kavramları çapraz bulmacaya yerleştirebilecek misin?",
+      "activity": {
+        "type": "crossword",
+        "mode": "definition",
+        "title": "Kavram Avcısı Çapraz Bulmacası (Tanım Modu)",
+        "prompt": "Tanımları oku ve doğru kavramı çapraz bulmacaya yaz (Kelime kutusu kapalıdır!):",
+        "entries": [
+          {
+            "num": 1,
+            "word": "جَمَل",
+            "icon": "🐪",
+            "clue": "Deve — Cim (ج) harfiyle başlayan çöl hayvanı."
+          },
+          {
+            "num": 2,
+            "word": "حَقْل",
+            "icon": "🌾",
+            "clue": "Tarla — Ha (ح) harfiyle başlayan ekim alanı."
+          },
+          {
+            "num": 3,
+            "word": "خُبْز",
+            "icon": "🍞",
+            "clue": "Ekmek — Hı (خ) harfiyle başlayan temel yiyecek."
+          },
+          {
+            "num": 4,
+            "word": "اِسْم",
+            "icon": "🪪",
+            "clue": "İsim / Ad — kendimizi tanıtırken kullandığımız kelime."
+          }
+        ],
+        "hint": "Kesişen harfler en büyük ipucundur! İstersen '💡 1 Harf İpucu Aç' butonunu kullanabilirsin.",
+        "solutionSteps": "<ul><li><strong>1. جَمَل</strong> — Deve — Cim (ج) harfiyle başlayan çöl hayvanı.</li><li><strong>2. حَقْل</strong> — Tarla — Ha (ح) harfiyle başlayan ekim alanı.</li><li><strong>3. خُبْز</strong> — Ekmek — Hı (خ) harfiyle başlayan temel yiyecek.</li><li><strong>4. اِسْم</strong> — İsim / Ad — kendimizi tanıtırken kullandığımız kelime.</li></ul>",
+        "explanation": "Bravo! Ünitenin tüm temel kavramlarını tanımlarından eksiksiz çözdün!"
+      }
     }
   ]
 }

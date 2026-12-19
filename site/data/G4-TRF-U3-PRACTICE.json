@@ -646,6 +646,88 @@
         "answerIndex": 0,
         "explanation": "Gerçek trafik kültürü bilinç, saygı, sabır ve sorumluluk bütünüdür."
       }
+    },
+    {
+      "id": "auto_game_G4-TRF-U3_cp_def",
+      "badge": "🔐 2. Aşama: Tanımdan Şifre Çöz",
+      "title": "Kavram Yapbozu (Tanım Modu)",
+      "funIntro": "1. Bölümde keşfettiğin terimleri şimdi sadece tanımlarından bulup ünitenin gizli şifresini kır!",
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "definition",
+        "title": "Tanımdan Şifre Çöz (Kavram Yapbozu)",
+        "prompt": "Kelime ipucu gizli! Tanımları oku, harfleri doğru dizerek ünitenin gizli şifresini aç:",
+        "items": [
+          {
+            "word": "SABIR",
+            "icon": "🧘",
+            "clue": "Trafikte acele etmeden, kurallara ve diğer insanlara anlayışla yaklaşma tutumu.",
+            "keyIndex": 0
+          },
+          {
+            "word": "RİSK",
+            "icon": "⚠️",
+            "clue": "Kurallara uyulmadığında kaza veya zarar oluşma ihtimali.",
+            "keyIndex": 0
+          },
+          {
+            "word": "KURAL",
+            "icon": "📋",
+            "clue": "Trafikte düzeni ve herkesin can güvenliğini sağlamak için uyulması zorunlu ilke.",
+            "keyIndex": 0
+          },
+          {
+            "word": "DİKKAT",
+            "icon": "👀",
+            "clue": "Yolda çevremizi, ışıkları ve gelen araçları özenle gözlemleme hâli.",
+            "keyIndex": 0
+          }
+        ],
+        "hint": "Tanımdaki ipuçlarına ve harf sayısına dikkat et; zorlandığında '💡 1 Harf' butonunu kullanabilirsin.",
+        "solutionSteps": "<ol><li><strong>SABIR</strong>: Trafikte acele etmeden, kurallara ve diğer insanlara anlayışla yaklaşma tutumu.</li><li><strong>RİSK</strong>: Kurallara uyulmadığında kaza veya zarar oluşma ihtimali.</li><li><strong>KURAL</strong>: Trafikte düzeni ve herkesin can güvenliğini sağlamak için uyulması zorunlu ilke.</li><li><strong>DİKKAT</strong>: Yolda çevremizi, ışıkları ve gelen araçları özenle gözlemleme hâli.</li></ol>",
+        "explanation": "Muhteşem! Tanımlardan tüm kavramları bularak gizli şifreyi kırdın!"
+      }
+    },
+    {
+      "id": "auto_game_G4-TRF-U3_cw_def",
+      "badge": "🧠 2. Aşama: Kavram Avcısı Bulmacası",
+      "title": "Tanımdan Kavramı Bul: Çapraz Bulmaca",
+      "funIntro": "Kelime kutusu artık kapalı! Bakalım tanımlardan tüm kavramları çapraz bulmacaya yerleştirebilecek misin?",
+      "activity": {
+        "type": "crossword",
+        "mode": "definition",
+        "title": "Kavram Avcısı Çapraz Bulmacası (Tanım Modu)",
+        "prompt": "Tanımları oku ve doğru kavramı çapraz bulmacaya yaz (Kelime kutusu kapalıdır!):",
+        "entries": [
+          {
+            "num": 1,
+            "word": "SABIR",
+            "icon": "🧘",
+            "clue": "Trafikte acele etmeden, kurallara ve diğer insanlara anlayışla yaklaşma tutumu."
+          },
+          {
+            "num": 2,
+            "word": "RİSK",
+            "icon": "⚠️",
+            "clue": "Kurallara uyulmadığında kaza veya zarar oluşma ihtimali."
+          },
+          {
+            "num": 3,
+            "word": "KURAL",
+            "icon": "📋",
+            "clue": "Trafikte düzeni ve herkesin can güvenliğini sağlamak için uyulması zorunlu ilke."
+          },
+          {
+            "num": 4,
+            "word": "DİKKAT",
+            "icon": "👀",
+            "clue": "Yolda çevremizi, ışıkları ve gelen araçları özenle gözlemleme hâli."
+          }
+        ],
+        "hint": "Kesişen harfler en büyük ipucundur! İstersen '💡 1 Harf İpucu Aç' butonunu kullanabilirsin.",
+        "solutionSteps": "<ul><li><strong>1. SABIR</strong> — Trafikte acele etmeden, kurallara ve diğer insanlara anlayışla yaklaşma tutumu.</li><li><strong>2. RİSK</strong> — Kurallara uyulmadığında kaza veya zarar oluşma ihtimali.</li><li><strong>3. KURAL</strong> — Trafikte düzeni ve herkesin can güvenliğini sağlamak için uyulması zorunlu ilke.</li><li><strong>4. DİKKAT</strong> — Yolda çevremizi, ışıkları ve gelen araçları özenle gözlemleme hâli.</li></ul>",
+        "explanation": "Bravo! Ünitenin tüm temel kavramlarını tanımlarından eksiksiz çözdün!"
+      }
     }
   ]
 }

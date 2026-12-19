@@ -94,6 +94,47 @@
       }
     },
     {
+      "id": "auto_game_G4-TRF-U1_cw_disc",
+      "stage": "A",
+      "badge": "🧩 1. Aşama: Keşif Bulmacası",
+      "title": "Yeni Kavramları Keşfet: Çapraz Bulmaca",
+      "curiosityHook": "Ünitede öğreneceğin temel kavramları eğlenceli bulmacayla önceden tanı!",
+      "bodyHtml": "<p>Aşağıdaki <strong>Yeni Kavramlar Kutusundan</strong> kelimeleri incele ve bulmacadaki yerlerine yerleştir. 2. Bölümde aynı kavramları bu kez sadece <em>tanımlarından</em> bulacaksın!</p>",
+      "activity": {
+        "type": "crossword",
+        "mode": "discovery",
+        "title": "Keşif Çapraz Bulmacası (Kelime Kutusu Açık)",
+        "prompt": "Önce bir ipucu satırına tıkla, sonra yukarıdaki kavram kutusundan uygun kelimeyi seç veya harfleri yaz!",
+        "entries": [
+          {
+            "num": 1,
+            "word": "YAYA",
+            "icon": "🚶",
+            "clue": "Trafikte herhangi bir araç kullanmadan yürüyerek ilerleyen kişi."
+          },
+          {
+            "num": 2,
+            "word": "KALDIRIM",
+            "icon": "🛣️",
+            "clue": "Yol kenarında yalnızca yayaların güvenli yürümesi için ayrılmış yüksek bölüm."
+          },
+          {
+            "num": 3,
+            "word": "LEVHA",
+            "icon": "🚸",
+            "clue": "Trafik kurallarını, uyarıları ve yönleri sembollerle gösteren işaret tabelası."
+          },
+          {
+            "num": 4,
+            "word": "GEÇİT",
+            "icon": "🦓",
+            "clue": "Yayaların karşıdan karşıya güvenle geçmesi için çizilmiş veya üstten yapılmış alan."
+          }
+        ],
+        "explanation": "Harika! Ünitenin 4 temel kavramını başarıyla keşfettin!"
+      }
+    },
+    {
       "stage": "B",
       "title": "Trafikle İlgili Temel Kavramlar — 1",
       "bodyHtml": "<div class='info-card'><ul><li><strong>Yaya:</strong> Kara yolunda hareket eden veya hareketsiz duran insanlardır. Sürücü ve yolcular araçtan indiklerinde yaya olurlar.</li><li><strong>Taşıt:</strong> İnsan, hayvan ve yük taşıyan motorlu veya motorsuz araçlardır.</li><li><strong>Yaya Kaldırımı:</strong> Kara yollarında yalnızca yayaların yürümek için kullandığı, taşıt yolundan yüksek alanlardır.</li><li><strong>Banket:</strong> Yaya kaldırımı olmayan kara yollarının iki tarafında yayaların yürümesi ve taşıtların durabilmesi için ayrılan çakıl veya toprak yoldur.</li></ul></div>",
@@ -278,6 +319,46 @@
         ],
         "answer": "reflektör",
         "explanation": "Reflektör ışığı yansıtarak görünürlüğü artırır."
+      }
+    },
+    {
+      "id": "auto_game_G4-TRF-U1_cp_disc",
+      "stage": "B",
+      "badge": "🎲 1. Aşama: Kavram Keşif Yapbozu",
+      "title": "Kavram Yapbozu ve Altın Şifre",
+      "curiosityHook": "Öğrendiğin kavramların harf taşlarını birleştirerek ünitenin gizli şifresini açmaya hazır mısın?",
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "discovery",
+        "title": "Kavram Keşif Yapbozu",
+        "prompt": "Harf taşlarına sırayla tıklayarak kavramları oluştur ve altın şifreyi aç!",
+        "items": [
+          {
+            "word": "YAYA",
+            "icon": "🚶",
+            "clue": "Trafikte herhangi bir araç kullanmadan yürüyerek ilerleyen kişi.",
+            "keyIndex": 0
+          },
+          {
+            "word": "KALDIRIM",
+            "icon": "🛣️",
+            "clue": "Yol kenarında yalnızca yayaların güvenli yürümesi için ayrılmış yüksek bölüm.",
+            "keyIndex": 0
+          },
+          {
+            "word": "LEVHA",
+            "icon": "🚸",
+            "clue": "Trafik kurallarını, uyarıları ve yönleri sembollerle gösteren işaret tabelası.",
+            "keyIndex": 0
+          },
+          {
+            "word": "GEÇİT",
+            "icon": "🦓",
+            "clue": "Yayaların karşıdan karşıya güvenle geçmesi için çizilmiş veya üstten yapılmış alan.",
+            "keyIndex": 0
+          }
+        ],
+        "explanation": "Süper! Tüm kavram yapbozlarını başarıyla tamamladın!"
       }
     },
     {

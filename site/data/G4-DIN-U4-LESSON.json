@@ -89,6 +89,47 @@
       }
     },
     {
+      "id": "auto_game_G4-DIN-U4_cw_disc",
+      "stage": "A",
+      "badge": "🧩 1. Aşama: Keşif Bulmacası",
+      "title": "Yeni Kavramları Keşfet: Çapraz Bulmaca",
+      "curiosityHook": "Ünitede öğreneceğin temel kavramları eğlenceli bulmacayla önceden tanı!",
+      "bodyHtml": "<p>Aşağıdaki <strong>Yeni Kavramlar Kutusundan</strong> kelimeleri incele ve bulmacadaki yerlerine yerleştir. 2. Bölümde aynı kavramları bu kez sadece <em>tanımlarından</em> bulacaksın!</p>",
+      "activity": {
+        "type": "crossword",
+        "mode": "discovery",
+        "title": "Keşif Çapraz Bulmacası (Kelime Kutusu Açık)",
+        "prompt": "Önce bir ipucu satırına tıkla, sonra yukarıdaki kavram kutusundan uygun kelimeyi seç veya harfleri yaz!",
+        "entries": [
+          {
+            "num": 1,
+            "word": "MEKKE",
+            "icon": "🕋",
+            "clue": "Peygamberimiz Hz. Muhammed'in (s.a.v.) 571 yılında doğduğu kutsal şehir."
+          },
+          {
+            "num": 2,
+            "word": "MEDİNE",
+            "icon": "🕌",
+            "clue": "Hicret sonrasında Peygamberimizin yerleştiği ve Mescid-i Nebevî'nin bulunduğu şehir."
+          },
+          {
+            "num": 3,
+            "word": "HİCRET",
+            "icon": "🐪",
+            "clue": "Müslümanların 622 yılında Mekke'den Medine'ye gerçekleştirdiği kutlu göç."
+          },
+          {
+            "num": 4,
+            "word": "EMİN",
+            "icon": "💎",
+            "clue": "Peygamberimize dürüstlüğü ve güvenilirliği sebebiyle verilen 'Muhammedü'l-___' lakabı."
+          }
+        ],
+        "explanation": "Harika! Ünitenin 4 temel kavramını başarıyla keşfettin!"
+      }
+    },
+    {
       "stage": "B",
       "title": "Doğduğu Çevre: Cahiliye Dönemi",
       "bodyHtml": "<p>İslam'dan önceki karanlık döneme <strong>Cahiliye Dönemi</strong> denir. <strong>Sosyal durum:</strong> Kabilecilik, kan davaları, kölelik ve kız çocuklarına değer verilmemesi yaygındı. Şehirlerde yerleşik yaşayanlara <strong>hadari</strong>, çölde göçebe yaşayanlara <strong>bedevi</strong> denirdi. Buna karşın şiir, hitabet ve misafirperverlik gelişmişti.</p><p><strong>Dinî durum:</strong> Çoğunluk putlara tapıyordu (Kâbe'de ~360 put vardı; Allah'a ortak koşmaya <strong>şirk</strong>, bunu yapanlara <strong>müşrik</strong> denir). Ancak Hz. İbrahim'in tek Allah inancını koruyan <strong>Hanifler</strong> de vardı.</p>",
@@ -295,6 +336,46 @@
         "prompt": "Veda Hutbesi'nde insanların ırk ve renk bakımından üstün olmadığı, üstünlüğün yalnızca güzel ahlak ve takvada olduğu vurgulanmıştır.",
         "answer": true,
         "explanation": "Doğru! Veda Hutbesi insan hakları ve eşitliğin zirvesidir."
+      }
+    },
+    {
+      "id": "auto_game_G4-DIN-U4_cp_disc",
+      "stage": "B",
+      "badge": "🎲 1. Aşama: Kavram Keşif Yapbozu",
+      "title": "Kavram Yapbozu ve Altın Şifre",
+      "curiosityHook": "Öğrendiğin kavramların harf taşlarını birleştirerek ünitenin gizli şifresini açmaya hazır mısın?",
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "discovery",
+        "title": "Kavram Keşif Yapbozu",
+        "prompt": "Harf taşlarına sırayla tıklayarak kavramları oluştur ve altın şifreyi aç!",
+        "items": [
+          {
+            "word": "MEKKE",
+            "icon": "🕋",
+            "clue": "Peygamberimiz Hz. Muhammed'in (s.a.v.) 571 yılında doğduğu kutsal şehir.",
+            "keyIndex": 0
+          },
+          {
+            "word": "MEDİNE",
+            "icon": "🕌",
+            "clue": "Hicret sonrasında Peygamberimizin yerleştiği ve Mescid-i Nebevî'nin bulunduğu şehir.",
+            "keyIndex": 0
+          },
+          {
+            "word": "HİCRET",
+            "icon": "🐪",
+            "clue": "Müslümanların 622 yılında Mekke'den Medine'ye gerçekleştirdiği kutlu göç.",
+            "keyIndex": 0
+          },
+          {
+            "word": "EMİN",
+            "icon": "💎",
+            "clue": "Peygamberimize dürüstlüğü ve güvenilirliği sebebiyle verilen 'Muhammedü'l-___' lakabı.",
+            "keyIndex": 0
+          }
+        ],
+        "explanation": "Süper! Tüm kavram yapbozlarını başarıyla tamamladın!"
       }
     },
     {

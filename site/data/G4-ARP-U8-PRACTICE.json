@@ -815,6 +815,104 @@
         "answer": true,
         "explanation": "Tebrikler! 4. Sınıf Arapça yolculuğunu başarıyla tamamladın!"
       }
+    },
+    {
+      "id": "auto_game_G4-ARP-U8_cp_def",
+      "badge": "🔐 2. Aşama: Tanımdan Şifre Çöz",
+      "title": "Kavram Yapbozu (Tanım Modu)",
+      "funIntro": "1. Bölümde keşfettiğin terimleri şimdi sadece tanımlarından bulup ünitenin gizli şifresini kır!",
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "definition",
+        "title": "Tanımdan Şifre Çöz (Kavram Yapbozu)",
+        "prompt": "Kelime ipucu gizli! Tanımları oku, harfleri doğru dizerek ünitenin gizli şifresini aç:",
+        "items": [
+          {
+            "word": "هِلال",
+            "icon": "🌙",
+            "clue": "Hilal — He (هـ) harfiyle başlayan bayrağımızdaki simge.",
+            "tts": {
+              "text": "هِلال",
+              "lang": "ar-SA"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "وَطَن",
+            "icon": "🇹🇷",
+            "clue": "Vatan — Vav (و) harfiyle başlayan, üzerinde yaşadığımız yurt.",
+            "tts": {
+              "text": "وَطَن",
+              "lang": "ar-SA"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "يَوْم",
+            "icon": "📅",
+            "clue": "Gün — Ye (ي) harfiyle başlayan zaman birimi.",
+            "tts": {
+              "text": "يَوْم",
+              "lang": "ar-SA"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "بَحْر",
+            "icon": "🌊",
+            "clue": "Deniz — ülkemizi üç yandan çevreleyen büyük su kütlesi.",
+            "tts": {
+              "text": "بَحْر",
+              "lang": "ar-SA"
+            },
+            "keyIndex": 0
+          }
+        ],
+        "hint": "Tanımdaki ipuçlarına ve harf sayısına dikkat et; zorlandığında '💡 1 Harf' butonunu kullanabilirsin.",
+        "solutionSteps": "<ol><li><strong>هِلال</strong>: Hilal — He (هـ) harfiyle başlayan bayrağımızdaki simge.</li><li><strong>وَطَن</strong>: Vatan — Vav (و) harfiyle başlayan, üzerinde yaşadığımız yurt.</li><li><strong>يَوْم</strong>: Gün — Ye (ي) harfiyle başlayan zaman birimi.</li><li><strong>بَحْر</strong>: Deniz — ülkemizi üç yandan çevreleyen büyük su kütlesi.</li></ol>",
+        "explanation": "Muhteşem! Tanımlardan tüm kavramları bularak gizli şifreyi kırdın!"
+      }
+    },
+    {
+      "id": "auto_game_G4-ARP-U8_cw_def",
+      "badge": "🧠 2. Aşama: Kavram Avcısı Bulmacası",
+      "title": "Tanımdan Kavramı Bul: Çapraz Bulmaca",
+      "funIntro": "Kelime kutusu artık kapalı! Bakalım tanımlardan tüm kavramları çapraz bulmacaya yerleştirebilecek misin?",
+      "activity": {
+        "type": "crossword",
+        "mode": "definition",
+        "title": "Kavram Avcısı Çapraz Bulmacası (Tanım Modu)",
+        "prompt": "Tanımları oku ve doğru kavramı çapraz bulmacaya yaz (Kelime kutusu kapalıdır!):",
+        "entries": [
+          {
+            "num": 1,
+            "word": "هِلال",
+            "icon": "🌙",
+            "clue": "Hilal — He (هـ) harfiyle başlayan bayrağımızdaki simge."
+          },
+          {
+            "num": 2,
+            "word": "وَطَن",
+            "icon": "🇹🇷",
+            "clue": "Vatan — Vav (و) harfiyle başlayan, üzerinde yaşadığımız yurt."
+          },
+          {
+            "num": 3,
+            "word": "يَوْم",
+            "icon": "📅",
+            "clue": "Gün — Ye (ي) harfiyle başlayan zaman birimi."
+          },
+          {
+            "num": 4,
+            "word": "بَحْر",
+            "icon": "🌊",
+            "clue": "Deniz — ülkemizi üç yandan çevreleyen büyük su kütlesi."
+          }
+        ],
+        "hint": "Kesişen harfler en büyük ipucundur! İstersen '💡 1 Harf İpucu Aç' butonunu kullanabilirsin.",
+        "solutionSteps": "<ul><li><strong>1. هِلال</strong> — Hilal — He (هـ) harfiyle başlayan bayrağımızdaki simge.</li><li><strong>2. وَطَن</strong> — Vatan — Vav (و) harfiyle başlayan, üzerinde yaşadığımız yurt.</li><li><strong>3. يَوْم</strong> — Gün — Ye (ي) harfiyle başlayan zaman birimi.</li><li><strong>4. بَحْر</strong> — Deniz — ülkemizi üç yandan çevreleyen büyük su kütlesi.</li></ul>",
+        "explanation": "Bravo! Ünitenin tüm temel kavramlarını tanımlarından eksiksiz çözdün!"
+      }
     }
   ]
 }

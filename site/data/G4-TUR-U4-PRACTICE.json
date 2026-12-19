@@ -719,6 +719,88 @@
         "answer": 2,
         "unit": "istisna"
       }
+    },
+    {
+      "id": "auto_game_G4-TUR-U4_cp_def",
+      "badge": "🔐 2. Aşama: Tanımdan Şifre Çöz",
+      "title": "Kavram Yapbozu (Tanım Modu)",
+      "funIntro": "1. Bölümde keşfettiğin terimleri şimdi sadece tanımlarından bulup ünitenin gizli şifresini kır!",
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "definition",
+        "title": "Tanımdan Şifre Çöz (Kavram Yapbozu)",
+        "prompt": "Kelime ipucu gizli! Tanımları oku, harfleri doğru dizerek ünitenin gizli şifresini aç:",
+        "items": [
+          {
+            "word": "KÜLTÜR",
+            "icon": "🏺",
+            "clue": "Bir toplumun tarih boyunca oluşturduğu dil, gelenek, yemek ve sanat mirası.",
+            "keyIndex": 0
+          },
+          {
+            "word": "MEKTUP",
+            "icon": "✉️",
+            "clue": "Uzaktaki kişilere duygu ve haber iletmek için yazılan, zarfa konulan yazı türü.",
+            "keyIndex": 0
+          },
+          {
+            "word": "BAĞLAÇ",
+            "icon": "🔗",
+            "clue": "Cümleleri veya kelimeleri birbirine bağlayan ve her zaman ayrı yazılan 'de / ki' türü sözcük.",
+            "keyIndex": 0
+          },
+          {
+            "word": "ÖZDEYİŞ",
+            "icon": "🖋️",
+            "clue": "Söyleyeni belli olan, derin anlamlı ve yol gösterici kısa söz.",
+            "keyIndex": 0
+          }
+        ],
+        "hint": "Tanımdaki ipuçlarına ve harf sayısına dikkat et; zorlandığında '💡 1 Harf' butonunu kullanabilirsin.",
+        "solutionSteps": "<ol><li><strong>KÜLTÜR</strong>: Bir toplumun tarih boyunca oluşturduğu dil, gelenek, yemek ve sanat mirası.</li><li><strong>MEKTUP</strong>: Uzaktaki kişilere duygu ve haber iletmek için yazılan, zarfa konulan yazı türü.</li><li><strong>BAĞLAÇ</strong>: Cümleleri veya kelimeleri birbirine bağlayan ve her zaman ayrı yazılan 'de / ki' türü sözcük.</li><li><strong>ÖZDEYİŞ</strong>: Söyleyeni belli olan, derin anlamlı ve yol gösterici kısa söz.</li></ol>",
+        "explanation": "Muhteşem! Tanımlardan tüm kavramları bularak gizli şifreyi kırdın!"
+      }
+    },
+    {
+      "id": "auto_game_G4-TUR-U4_cw_def",
+      "badge": "🧠 2. Aşama: Kavram Avcısı Bulmacası",
+      "title": "Tanımdan Kavramı Bul: Çapraz Bulmaca",
+      "funIntro": "Kelime kutusu artık kapalı! Bakalım tanımlardan tüm kavramları çapraz bulmacaya yerleştirebilecek misin?",
+      "activity": {
+        "type": "crossword",
+        "mode": "definition",
+        "title": "Kavram Avcısı Çapraz Bulmacası (Tanım Modu)",
+        "prompt": "Tanımları oku ve doğru kavramı çapraz bulmacaya yaz (Kelime kutusu kapalıdır!):",
+        "entries": [
+          {
+            "num": 1,
+            "word": "KÜLTÜR",
+            "icon": "🏺",
+            "clue": "Bir toplumun tarih boyunca oluşturduğu dil, gelenek, yemek ve sanat mirası."
+          },
+          {
+            "num": 2,
+            "word": "MEKTUP",
+            "icon": "✉️",
+            "clue": "Uzaktaki kişilere duygu ve haber iletmek için yazılan, zarfa konulan yazı türü."
+          },
+          {
+            "num": 3,
+            "word": "BAĞLAÇ",
+            "icon": "🔗",
+            "clue": "Cümleleri veya kelimeleri birbirine bağlayan ve her zaman ayrı yazılan 'de / ki' türü sözcük."
+          },
+          {
+            "num": 4,
+            "word": "ÖZDEYİŞ",
+            "icon": "🖋️",
+            "clue": "Söyleyeni belli olan, derin anlamlı ve yol gösterici kısa söz."
+          }
+        ],
+        "hint": "Kesişen harfler en büyük ipucundur! İstersen '💡 1 Harf İpucu Aç' butonunu kullanabilirsin.",
+        "solutionSteps": "<ul><li><strong>1. KÜLTÜR</strong> — Bir toplumun tarih boyunca oluşturduğu dil, gelenek, yemek ve sanat mirası.</li><li><strong>2. MEKTUP</strong> — Uzaktaki kişilere duygu ve haber iletmek için yazılan, zarfa konulan yazı türü.</li><li><strong>3. BAĞLAÇ</strong> — Cümleleri veya kelimeleri birbirine bağlayan ve her zaman ayrı yazılan 'de / ki' türü sözcük.</li><li><strong>4. ÖZDEYİŞ</strong> — Söyleyeni belli olan, derin anlamlı ve yol gösterici kısa söz.</li></ul>",
+        "explanation": "Bravo! Ünitenin tüm temel kavramlarını tanımlarından eksiksiz çözdün!"
+      }
     }
   ]
 }

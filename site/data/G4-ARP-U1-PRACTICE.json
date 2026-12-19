@@ -753,6 +753,104 @@
         ],
         "explanation": "1. ünitenin tüm hedeflerini başardın!"
       }
+    },
+    {
+      "id": "auto_game_G4-ARP-U1_cp_def",
+      "badge": "🔐 2. Aşama: Tanımdan Şifre Çöz",
+      "title": "Kavram Yapbozu (Tanım Modu)",
+      "funIntro": "1. Bölümde keşfettiğin terimleri şimdi sadece tanımlarından bulup ünitenin gizli şifresini kır!",
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "definition",
+        "title": "Tanımdan Şifre Çöz (Kavram Yapbozu)",
+        "prompt": "Kelime ipucu gizli! Tanımları oku, harfleri doğru dizerek ünitenin gizli şifresini aç:",
+        "items": [
+          {
+            "word": "أَسَد",
+            "icon": "🦁",
+            "clue": "Aslan — Elif (أ) harfiyle başlayan ormanlar kralı.",
+            "tts": {
+              "text": "أَسَد",
+              "lang": "ar-SA"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "بَيْت",
+            "icon": "🏠",
+            "clue": "Ev — Be (ب) harfiyle başlayan yaşam alanımız.",
+            "tts": {
+              "text": "بَيْت",
+              "lang": "ar-SA"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "تَمْر",
+            "icon": "🌴",
+            "clue": "Hurma — Te (ت) harfiyle başlayan tatlı meyve.",
+            "tts": {
+              "text": "تَمْر",
+              "lang": "ar-SA"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "ثَلْج",
+            "icon": "❄️",
+            "clue": "Kar — Peltek Se (ث) harfiyle başlayan kış yağışı.",
+            "tts": {
+              "text": "ثَلْج",
+              "lang": "ar-SA"
+            },
+            "keyIndex": 0
+          }
+        ],
+        "hint": "Tanımdaki ipuçlarına ve harf sayısına dikkat et; zorlandığında '💡 1 Harf' butonunu kullanabilirsin.",
+        "solutionSteps": "<ol><li><strong>أَسَد</strong>: Aslan — Elif (أ) harfiyle başlayan ormanlar kralı.</li><li><strong>بَيْت</strong>: Ev — Be (ب) harfiyle başlayan yaşam alanımız.</li><li><strong>تَمْر</strong>: Hurma — Te (ت) harfiyle başlayan tatlı meyve.</li><li><strong>ثَلْج</strong>: Kar — Peltek Se (ث) harfiyle başlayan kış yağışı.</li></ol>",
+        "explanation": "Muhteşem! Tanımlardan tüm kavramları bularak gizli şifreyi kırdın!"
+      }
+    },
+    {
+      "id": "auto_game_G4-ARP-U1_cw_def",
+      "badge": "🧠 2. Aşama: Kavram Avcısı Bulmacası",
+      "title": "Tanımdan Kavramı Bul: Çapraz Bulmaca",
+      "funIntro": "Kelime kutusu artık kapalı! Bakalım tanımlardan tüm kavramları çapraz bulmacaya yerleştirebilecek misin?",
+      "activity": {
+        "type": "crossword",
+        "mode": "definition",
+        "title": "Kavram Avcısı Çapraz Bulmacası (Tanım Modu)",
+        "prompt": "Tanımları oku ve doğru kavramı çapraz bulmacaya yaz (Kelime kutusu kapalıdır!):",
+        "entries": [
+          {
+            "num": 1,
+            "word": "أَسَد",
+            "icon": "🦁",
+            "clue": "Aslan — Elif (أ) harfiyle başlayan ormanlar kralı."
+          },
+          {
+            "num": 2,
+            "word": "بَيْت",
+            "icon": "🏠",
+            "clue": "Ev — Be (ب) harfiyle başlayan yaşam alanımız."
+          },
+          {
+            "num": 3,
+            "word": "تَمْر",
+            "icon": "🌴",
+            "clue": "Hurma — Te (ت) harfiyle başlayan tatlı meyve."
+          },
+          {
+            "num": 4,
+            "word": "ثَلْج",
+            "icon": "❄️",
+            "clue": "Kar — Peltek Se (ث) harfiyle başlayan kış yağışı."
+          }
+        ],
+        "hint": "Kesişen harfler en büyük ipucundur! İstersen '💡 1 Harf İpucu Aç' butonunu kullanabilirsin.",
+        "solutionSteps": "<ul><li><strong>1. أَسَد</strong> — Aslan — Elif (أ) harfiyle başlayan ormanlar kralı.</li><li><strong>2. بَيْت</strong> — Ev — Be (ب) harfiyle başlayan yaşam alanımız.</li><li><strong>3. تَمْر</strong> — Hurma — Te (ت) harfiyle başlayan tatlı meyve.</li><li><strong>4. ثَلْج</strong> — Kar — Peltek Se (ث) harfiyle başlayan kış yağışı.</li></ul>",
+        "explanation": "Bravo! Ünitenin tüm temel kavramlarını tanımlarından eksiksiz çözdün!"
+      }
     }
   ]
 }

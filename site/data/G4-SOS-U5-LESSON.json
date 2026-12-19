@@ -123,6 +123,47 @@
       }
     },
     {
+      "id": "auto_game_G4-SOS-U5_cw_disc",
+      "stage": "A",
+      "badge": "🧩 1. Aşama: Keşif Bulmacası",
+      "title": "Yeni Kavramları Keşfet: Çapraz Bulmaca",
+      "curiosityHook": "Ünitede öğreneceğin temel kavramları eğlenceli bulmacayla önceden tanı!",
+      "bodyHtml": "<p>Aşağıdaki <strong>Yeni Kavramlar Kutusundan</strong> kelimeleri incele ve bulmacadaki yerlerine yerleştir. 2. Bölümde aynı kavramları bu kez sadece <em>tanımlarından</em> bulacaksın!</p>",
+      "activity": {
+        "type": "crossword",
+        "mode": "discovery",
+        "title": "Keşif Çapraz Bulmacası (Kelime Kutusu Açık)",
+        "prompt": "Önce bir ipucu satırına tıkla, sonra yukarıdaki kavram kutusundan uygun kelimeyi seç veya harfleri yaz!",
+        "entries": [
+          {
+            "num": 1,
+            "word": "İHTİYAÇ",
+            "icon": "🍞",
+            "clue": "Beslenme, barınma ve giyinme gibi yaşamımızı sürdürmek için zorunlu olan gereksinim."
+          },
+          {
+            "num": 2,
+            "word": "İSTEK",
+            "icon": "🎮",
+            "clue": "Olmadığında da yaşayabileceğimiz ama sahip olunca mutlu eden ek arzu."
+          },
+          {
+            "num": 3,
+            "word": "BÜTÇE",
+            "icon": "💰",
+            "clue": "Ailenin gelir ve giderlerini dengeli biçimde planladığı hesap tablosu."
+          },
+          {
+            "num": 4,
+            "word": "ÜRETİM",
+            "icon": "🏭",
+            "clue": "İnsanların ihtiyaç duyduğu mal ve hizmetlerin ortaya çıkarılması aşaması."
+          }
+        ],
+        "explanation": "Harika! Ünitenin 4 temel kavramını başarıyla keşfettin!"
+      }
+    },
+    {
       "stage": "B",
       "title": "İhtiyaçları Önceliklendirme ve Bilinçli Seçim",
       "bodyHtml": "<p>Aile bütçemiz sınırlı olduğu için harcamalarımızı <strong>öncelik sırasına</strong> koymalıyız: Önce kira, fatura, gıda, sağlık ve eğitim gibi <strong>temel ihtiyaçlar</strong> karşılanır; sonra bütçe uygunsa sinema, oyuncak veya tatil gibi <strong>isteklere</strong> yer verilir.</p>",
@@ -317,6 +358,46 @@
         "prompt": "Bayatlayan ekmekleri çorba kıtırı veya köfte harcı olarak değerlendirmek gıda israfını önleyen harika bir davranıştır.",
         "answer": true,
         "explanation": "Doğru! Her gün milyonlarca ekmek israf edilmekten kurtarılabilir."
+      }
+    },
+    {
+      "id": "auto_game_G4-SOS-U5_cp_disc",
+      "stage": "B",
+      "badge": "🎲 1. Aşama: Kavram Keşif Yapbozu",
+      "title": "Kavram Yapbozu ve Altın Şifre",
+      "curiosityHook": "Öğrendiğin kavramların harf taşlarını birleştirerek ünitenin gizli şifresini açmaya hazır mısın?",
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "discovery",
+        "title": "Kavram Keşif Yapbozu",
+        "prompt": "Harf taşlarına sırayla tıklayarak kavramları oluştur ve altın şifreyi aç!",
+        "items": [
+          {
+            "word": "İHTİYAÇ",
+            "icon": "🍞",
+            "clue": "Beslenme, barınma ve giyinme gibi yaşamımızı sürdürmek için zorunlu olan gereksinim.",
+            "keyIndex": 0
+          },
+          {
+            "word": "İSTEK",
+            "icon": "🎮",
+            "clue": "Olmadığında da yaşayabileceğimiz ama sahip olunca mutlu eden ek arzu.",
+            "keyIndex": 0
+          },
+          {
+            "word": "BÜTÇE",
+            "icon": "💰",
+            "clue": "Ailenin gelir ve giderlerini dengeli biçimde planladığı hesap tablosu.",
+            "keyIndex": 0
+          },
+          {
+            "word": "ÜRETİM",
+            "icon": "🏭",
+            "clue": "İnsanların ihtiyaç duyduğu mal ve hizmetlerin ortaya çıkarılması aşaması.",
+            "keyIndex": 0
+          }
+        ],
+        "explanation": "Süper! Tüm kavram yapbozlarını başarıyla tamamladın!"
       }
     },
     {

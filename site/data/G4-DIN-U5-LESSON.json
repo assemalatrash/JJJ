@@ -89,6 +89,47 @@
       }
     },
     {
+      "id": "auto_game_G4-DIN-U5_cw_disc",
+      "stage": "A",
+      "badge": "🧩 1. Aşama: Keşif Bulmacası",
+      "title": "Yeni Kavramları Keşfet: Çapraz Bulmaca",
+      "curiosityHook": "Ünitede öğreneceğin temel kavramları eğlenceli bulmacayla önceden tanı!",
+      "bodyHtml": "<p>Aşağıdaki <strong>Yeni Kavramlar Kutusundan</strong> kelimeleri incele ve bulmacadaki yerlerine yerleştir. 2. Bölümde aynı kavramları bu kez sadece <em>tanımlarından</em> bulacaksın!</p>",
+      "activity": {
+        "type": "crossword",
+        "mode": "discovery",
+        "title": "Keşif Çapraz Bulmacası (Kelime Kutusu Açık)",
+        "prompt": "Önce bir ipucu satırına tıkla, sonra yukarıdaki kavram kutusundan uygun kelimeyi seç veya harfleri yaz!",
+        "entries": [
+          {
+            "num": 1,
+            "word": "ABDEST",
+            "icon": "💧",
+            "clue": "Namaz kılmadan önce belli uzuvları usulüne uygun yıkayarak yapılan temizlik."
+          },
+          {
+            "num": 2,
+            "word": "TEMİZLİK",
+            "icon": "✨",
+            "clue": "Bedenimizi, giysilerimizi, çevremizi ve kalbimizi arındırma bilinci."
+          },
+          {
+            "num": 3,
+            "word": "ÇEVRE",
+            "icon": "🌿",
+            "clue": "İnsanların ve tüm canlıların birlikte yaşadığı, korumakla sorumlu olduğumuz doğa."
+          },
+          {
+            "num": 4,
+            "word": "SAĞLIK",
+            "icon": "💚",
+            "clue": "Düzenli bakım ve temizlikle korunan bedensel ve ruhsal iyilik hâli."
+          }
+        ],
+        "explanation": "Harika! Ünitenin 4 temel kavramını başarıyla keşfettin!"
+      }
+    },
+    {
       "stage": "B",
       "title": "Maddi ve Manevi Temizlik (Taharet)",
       "svgHtml": "<svg viewBox=\"0 0 680 250\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:680px;height:auto;border-radius:14px;background:#f0fdfa;\">\n  <rect x=\"0\" y=\"0\" width=\"680\" height=\"250\" rx=\"14\" fill=\"#f0fdfa\"/>\n  <text x=\"340\" y=\"34\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"18\" font-weight=\"800\" fill=\"#115e59\">İslam'da Temizliğin İki Boyutu (Taharet)</text>\n  <g font-family=\"system-ui,sans-serif\">\n    <rect x=\"28\" y=\"56\" width=\"300\" height=\"170\" rx=\"14\" fill=\"#ffffff\" stroke=\"#0d9488\" stroke-width=\"2.5\"/>\n    <text x=\"178\" y=\"88\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"800\" fill=\"#0f766e\">Maddi (Dış) Temizlik</text>\n    <text x=\"50\" y=\"118\" font-size=\"12.5\" fill=\"#334155\">• Beden temizliği (el, diş, banyo, abdest)</text>\n    <text x=\"50\" y=\"144\" font-size=\"12.5\" fill=\"#334155\">• Giysi ve ayakkabı temizliği</text>\n    <text x=\"50\" y=\"170\" font-size=\"12.5\" fill=\"#334155\">• Ev, oda ve okul temizliği</text>\n    <text x=\"50\" y=\"196\" font-size=\"12.5\" fill=\"#334155\">• Sokak, park ve doğayı koruma</text>\n\n    <rect x=\"352\" y=\"56\" width=\"300\" height=\"170\" rx=\"14\" fill=\"#ffffff\" stroke=\"#8b5cf6\" stroke-width=\"2.5\"/>\n    <text x=\"502\" y=\"88\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"800\" fill=\"#6d28d9\">Manevi (İç / Kalp) Temizlik</text>\n    <text x=\"374\" y=\"118\" font-size=\"12.5\" fill=\"#334155\">• Yalan, gıybet ve iftiradan kaçınmak</text>\n    <text x=\"374\" y=\"144\" font-size=\"12.5\" fill=\"#334155\">• Kin, kıskançlık ve öfkeden arınmak</text>\n    <text x=\"374\" y=\"170\" font-size=\"12.5\" fill=\"#334155\">• Dürüst, merhametli ve adil olmak</text>\n    <text x=\"374\" y=\"196\" font-size=\"12.5\" fill=\"#334155\">• Kul hakkına ve mahremiyete saygı</text>\n  </g>\n</svg>",
@@ -289,6 +330,46 @@
         ],
         "answerIndex": 3,
         "explanation": "Hadis, ağaç dikmenin ve doğayı korumanın ne kadar büyük bir iyilik olduğunu anlatır."
+      }
+    },
+    {
+      "id": "auto_game_G4-DIN-U5_cp_disc",
+      "stage": "B",
+      "badge": "🎲 1. Aşama: Kavram Keşif Yapbozu",
+      "title": "Kavram Yapbozu ve Altın Şifre",
+      "curiosityHook": "Öğrendiğin kavramların harf taşlarını birleştirerek ünitenin gizli şifresini açmaya hazır mısın?",
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "discovery",
+        "title": "Kavram Keşif Yapbozu",
+        "prompt": "Harf taşlarına sırayla tıklayarak kavramları oluştur ve altın şifreyi aç!",
+        "items": [
+          {
+            "word": "ABDEST",
+            "icon": "💧",
+            "clue": "Namaz kılmadan önce belli uzuvları usulüne uygun yıkayarak yapılan temizlik.",
+            "keyIndex": 0
+          },
+          {
+            "word": "TEMİZLİK",
+            "icon": "✨",
+            "clue": "Bedenimizi, giysilerimizi, çevremizi ve kalbimizi arındırma bilinci.",
+            "keyIndex": 0
+          },
+          {
+            "word": "ÇEVRE",
+            "icon": "🌿",
+            "clue": "İnsanların ve tüm canlıların birlikte yaşadığı, korumakla sorumlu olduğumuz doğa.",
+            "keyIndex": 0
+          },
+          {
+            "word": "SAĞLIK",
+            "icon": "💚",
+            "clue": "Düzenli bakım ve temizlikle korunan bedensel ve ruhsal iyilik hâli.",
+            "keyIndex": 0
+          }
+        ],
+        "explanation": "Süper! Tüm kavram yapbozlarını başarıyla tamamladın!"
       }
     },
     {

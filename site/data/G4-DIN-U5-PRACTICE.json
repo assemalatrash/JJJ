@@ -674,6 +674,88 @@
         "answerIndex": 2,
         "explanation": "İslam hem maddi hem manevi temizliği bir bütün olarak öğütler."
       }
+    },
+    {
+      "id": "auto_game_G4-DIN-U5_cp_def",
+      "badge": "🔐 2. Aşama: Tanımdan Şifre Çöz",
+      "title": "Kavram Yapbozu (Tanım Modu)",
+      "funIntro": "1. Bölümde keşfettiğin terimleri şimdi sadece tanımlarından bulup ünitenin gizli şifresini kır!",
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "definition",
+        "title": "Tanımdan Şifre Çöz (Kavram Yapbozu)",
+        "prompt": "Kelime ipucu gizli! Tanımları oku, harfleri doğru dizerek ünitenin gizli şifresini aç:",
+        "items": [
+          {
+            "word": "ABDEST",
+            "icon": "💧",
+            "clue": "Namaz kılmadan önce belli uzuvları usulüne uygun yıkayarak yapılan temizlik.",
+            "keyIndex": 0
+          },
+          {
+            "word": "TEMİZLİK",
+            "icon": "✨",
+            "clue": "Bedenimizi, giysilerimizi, çevremizi ve kalbimizi arındırma bilinci.",
+            "keyIndex": 0
+          },
+          {
+            "word": "ÇEVRE",
+            "icon": "🌿",
+            "clue": "İnsanların ve tüm canlıların birlikte yaşadığı, korumakla sorumlu olduğumuz doğa.",
+            "keyIndex": 0
+          },
+          {
+            "word": "SAĞLIK",
+            "icon": "💚",
+            "clue": "Düzenli bakım ve temizlikle korunan bedensel ve ruhsal iyilik hâli.",
+            "keyIndex": 0
+          }
+        ],
+        "hint": "Tanımdaki ipuçlarına ve harf sayısına dikkat et; zorlandığında '💡 1 Harf' butonunu kullanabilirsin.",
+        "solutionSteps": "<ol><li><strong>ABDEST</strong>: Namaz kılmadan önce belli uzuvları usulüne uygun yıkayarak yapılan temizlik.</li><li><strong>TEMİZLİK</strong>: Bedenimizi, giysilerimizi, çevremizi ve kalbimizi arındırma bilinci.</li><li><strong>ÇEVRE</strong>: İnsanların ve tüm canlıların birlikte yaşadığı, korumakla sorumlu olduğumuz doğa.</li><li><strong>SAĞLIK</strong>: Düzenli bakım ve temizlikle korunan bedensel ve ruhsal iyilik hâli.</li></ol>",
+        "explanation": "Muhteşem! Tanımlardan tüm kavramları bularak gizli şifreyi kırdın!"
+      }
+    },
+    {
+      "id": "auto_game_G4-DIN-U5_cw_def",
+      "badge": "🧠 2. Aşama: Kavram Avcısı Bulmacası",
+      "title": "Tanımdan Kavramı Bul: Çapraz Bulmaca",
+      "funIntro": "Kelime kutusu artık kapalı! Bakalım tanımlardan tüm kavramları çapraz bulmacaya yerleştirebilecek misin?",
+      "activity": {
+        "type": "crossword",
+        "mode": "definition",
+        "title": "Kavram Avcısı Çapraz Bulmacası (Tanım Modu)",
+        "prompt": "Tanımları oku ve doğru kavramı çapraz bulmacaya yaz (Kelime kutusu kapalıdır!):",
+        "entries": [
+          {
+            "num": 1,
+            "word": "ABDEST",
+            "icon": "💧",
+            "clue": "Namaz kılmadan önce belli uzuvları usulüne uygun yıkayarak yapılan temizlik."
+          },
+          {
+            "num": 2,
+            "word": "TEMİZLİK",
+            "icon": "✨",
+            "clue": "Bedenimizi, giysilerimizi, çevremizi ve kalbimizi arındırma bilinci."
+          },
+          {
+            "num": 3,
+            "word": "ÇEVRE",
+            "icon": "🌿",
+            "clue": "İnsanların ve tüm canlıların birlikte yaşadığı, korumakla sorumlu olduğumuz doğa."
+          },
+          {
+            "num": 4,
+            "word": "SAĞLIK",
+            "icon": "💚",
+            "clue": "Düzenli bakım ve temizlikle korunan bedensel ve ruhsal iyilik hâli."
+          }
+        ],
+        "hint": "Kesişen harfler en büyük ipucundur! İstersen '💡 1 Harf İpucu Aç' butonunu kullanabilirsin.",
+        "solutionSteps": "<ul><li><strong>1. ABDEST</strong> — Namaz kılmadan önce belli uzuvları usulüne uygun yıkayarak yapılan temizlik.</li><li><strong>2. TEMİZLİK</strong> — Bedenimizi, giysilerimizi, çevremizi ve kalbimizi arındırma bilinci.</li><li><strong>3. ÇEVRE</strong> — İnsanların ve tüm canlıların birlikte yaşadığı, korumakla sorumlu olduğumuz doğa.</li><li><strong>4. SAĞLIK</strong> — Düzenli bakım ve temizlikle korunan bedensel ve ruhsal iyilik hâli.</li></ul>",
+        "explanation": "Bravo! Ünitenin tüm temel kavramlarını tanımlarından eksiksiz çözdün!"
+      }
     }
   ]
 }

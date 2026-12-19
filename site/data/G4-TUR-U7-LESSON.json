@@ -100,6 +100,47 @@
       }
     },
     {
+      "id": "auto_game_G4-TUR-U7_cw_disc",
+      "stage": "A",
+      "badge": "🧩 1. Aşama: Keşif Bulmacası",
+      "title": "Yeni Kavramları Keşfet: Çapraz Bulmaca",
+      "curiosityHook": "Ünitede öğreneceğin temel kavramları eğlenceli bulmacayla önceden tanı!",
+      "bodyHtml": "<p>Aşağıdaki <strong>Yeni Kavramlar Kutusundan</strong> kelimeleri incele ve bulmacadaki yerlerine yerleştir. 2. Bölümde aynı kavramları bu kez sadece <em>tanımlarından</em> bulacaksın!</p>",
+      "activity": {
+        "type": "crossword",
+        "mode": "discovery",
+        "title": "Keşif Çapraz Bulmacası (Kelime Kutusu Açık)",
+        "prompt": "Önce bir ipucu satırına tıkla, sonra yukarıdaki kavram kutusundan uygun kelimeyi seç veya harfleri yaz!",
+        "entries": [
+          {
+            "num": 1,
+            "word": "İLETİŞİM",
+            "icon": "🤝",
+            "clue": "İnsanların duygu, düşünce ve bilgilerini konuşma veya yazıyla paylaşma süreci."
+          },
+          {
+            "num": 2,
+            "word": "DUYURU",
+            "icon": "📣",
+            "clue": "Bir haberi veya etkinliği topluluğa bildirmek için yazılan kısa bilgilendirme metni."
+          },
+          {
+            "num": 3,
+            "word": "TEBRİK",
+            "icon": "🎉",
+            "clue": "Bir kişinin başarısını veya bayramını kutlamak amacıyla gönderilen nazik mesaj."
+          },
+          {
+            "num": 4,
+            "word": "NEDEN",
+            "icon": "🔍",
+            "clue": "Bir olayın ortaya çıkmasına yol açan gerekçe veya sebep."
+          }
+        ],
+        "explanation": "Harika! Ünitenin 4 temel kavramını başarıyla keşfettin!"
+      }
+    },
+    {
       "stage": "B",
       "title": "Bölüm 1: Okuma ve Dinleme — Mahalle Fırınının Sırrı",
       "tts": {
@@ -325,6 +366,46 @@
         "title": "Doğru mu, Yanlış mı?",
         "prompt": "Empati kurmak, başkalarının duygularını ve bakış açısını anlamaya çalışmaktır.",
         "answer": true
+      }
+    },
+    {
+      "id": "auto_game_G4-TUR-U7_cp_disc",
+      "stage": "B",
+      "badge": "🎲 1. Aşama: Kavram Keşif Yapbozu",
+      "title": "Kavram Yapbozu ve Altın Şifre",
+      "curiosityHook": "Öğrendiğin kavramların harf taşlarını birleştirerek ünitenin gizli şifresini açmaya hazır mısın?",
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "discovery",
+        "title": "Kavram Keşif Yapbozu",
+        "prompt": "Harf taşlarına sırayla tıklayarak kavramları oluştur ve altın şifreyi aç!",
+        "items": [
+          {
+            "word": "İLETİŞİM",
+            "icon": "🤝",
+            "clue": "İnsanların duygu, düşünce ve bilgilerini konuşma veya yazıyla paylaşma süreci.",
+            "keyIndex": 0
+          },
+          {
+            "word": "DUYURU",
+            "icon": "📣",
+            "clue": "Bir haberi veya etkinliği topluluğa bildirmek için yazılan kısa bilgilendirme metni.",
+            "keyIndex": 0
+          },
+          {
+            "word": "TEBRİK",
+            "icon": "🎉",
+            "clue": "Bir kişinin başarısını veya bayramını kutlamak amacıyla gönderilen nazik mesaj.",
+            "keyIndex": 0
+          },
+          {
+            "word": "NEDEN",
+            "icon": "🔍",
+            "clue": "Bir olayın ortaya çıkmasına yol açan gerekçe veya sebep.",
+            "keyIndex": 0
+          }
+        ],
+        "explanation": "Süper! Tüm kavram yapbozlarını başarıyla tamamladın!"
       }
     },
     {

@@ -752,6 +752,88 @@
         "prompt": "İyi bir başlık kısa, ilgi çekici ve metnin konusuyla uyumlu olmalıdır.",
         "answer": true
       }
+    },
+    {
+      "id": "auto_game_G4-TUR-U3_cp_def",
+      "badge": "🔐 2. Aşama: Tanımdan Şifre Çöz",
+      "title": "Kavram Yapbozu (Tanım Modu)",
+      "funIntro": "1. Bölümde keşfettiğin terimleri şimdi sadece tanımlarından bulup ünitenin gizli şifresini kır!",
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "definition",
+        "title": "Tanımdan Şifre Çöz (Kavram Yapbozu)",
+        "prompt": "Kelime ipucu gizli! Tanımları oku, harfleri doğru dizerek ünitenin gizli şifresini aç:",
+        "items": [
+          {
+            "word": "DEYİM",
+            "icon": "💬",
+            "clue": "Bir durumu etkileyici anlatmak için kullanılan kalıplaşmış söz grubu (ör. etekleri zil çalmak).",
+            "keyIndex": 0
+          },
+          {
+            "word": "ATASÖZÜ",
+            "icon": "📜",
+            "clue": "Atalarımızın deneyimlerinden süzülüp gelen, öğüt veren kalıplaşmış özlü söz.",
+            "keyIndex": 0
+          },
+          {
+            "word": "HİKÂYE",
+            "icon": "📚",
+            "clue": "Olay, yer, zaman ve kahraman unsurlarıyla kurgulanan anlatı türü.",
+            "keyIndex": 0
+          },
+          {
+            "word": "ERDEM",
+            "icon": "🌟",
+            "clue": "Dürüstlük, yardımseverlik ve adalet gibi insanı yücelten güzel ahlaki değer.",
+            "keyIndex": 0
+          }
+        ],
+        "hint": "Tanımdaki ipuçlarına ve harf sayısına dikkat et; zorlandığında '💡 1 Harf' butonunu kullanabilirsin.",
+        "solutionSteps": "<ol><li><strong>DEYİM</strong>: Bir durumu etkileyici anlatmak için kullanılan kalıplaşmış söz grubu (ör. etekleri zil çalmak).</li><li><strong>ATASÖZÜ</strong>: Atalarımızın deneyimlerinden süzülüp gelen, öğüt veren kalıplaşmış özlü söz.</li><li><strong>HİKÂYE</strong>: Olay, yer, zaman ve kahraman unsurlarıyla kurgulanan anlatı türü.</li><li><strong>ERDEM</strong>: Dürüstlük, yardımseverlik ve adalet gibi insanı yücelten güzel ahlaki değer.</li></ol>",
+        "explanation": "Muhteşem! Tanımlardan tüm kavramları bularak gizli şifreyi kırdın!"
+      }
+    },
+    {
+      "id": "auto_game_G4-TUR-U3_cw_def",
+      "badge": "🧠 2. Aşama: Kavram Avcısı Bulmacası",
+      "title": "Tanımdan Kavramı Bul: Çapraz Bulmaca",
+      "funIntro": "Kelime kutusu artık kapalı! Bakalım tanımlardan tüm kavramları çapraz bulmacaya yerleştirebilecek misin?",
+      "activity": {
+        "type": "crossword",
+        "mode": "definition",
+        "title": "Kavram Avcısı Çapraz Bulmacası (Tanım Modu)",
+        "prompt": "Tanımları oku ve doğru kavramı çapraz bulmacaya yaz (Kelime kutusu kapalıdır!):",
+        "entries": [
+          {
+            "num": 1,
+            "word": "DEYİM",
+            "icon": "💬",
+            "clue": "Bir durumu etkileyici anlatmak için kullanılan kalıplaşmış söz grubu (ör. etekleri zil çalmak)."
+          },
+          {
+            "num": 2,
+            "word": "ATASÖZÜ",
+            "icon": "📜",
+            "clue": "Atalarımızın deneyimlerinden süzülüp gelen, öğüt veren kalıplaşmış özlü söz."
+          },
+          {
+            "num": 3,
+            "word": "HİKÂYE",
+            "icon": "📚",
+            "clue": "Olay, yer, zaman ve kahraman unsurlarıyla kurgulanan anlatı türü."
+          },
+          {
+            "num": 4,
+            "word": "ERDEM",
+            "icon": "🌟",
+            "clue": "Dürüstlük, yardımseverlik ve adalet gibi insanı yücelten güzel ahlaki değer."
+          }
+        ],
+        "hint": "Kesişen harfler en büyük ipucundur! İstersen '💡 1 Harf İpucu Aç' butonunu kullanabilirsin.",
+        "solutionSteps": "<ul><li><strong>1. DEYİM</strong> — Bir durumu etkileyici anlatmak için kullanılan kalıplaşmış söz grubu (ör. etekleri zil çalmak).</li><li><strong>2. ATASÖZÜ</strong> — Atalarımızın deneyimlerinden süzülüp gelen, öğüt veren kalıplaşmış özlü söz.</li><li><strong>3. HİKÂYE</strong> — Olay, yer, zaman ve kahraman unsurlarıyla kurgulanan anlatı türü.</li><li><strong>4. ERDEM</strong> — Dürüstlük, yardımseverlik ve adalet gibi insanı yücelten güzel ahlaki değer.</li></ul>",
+        "explanation": "Bravo! Ünitenin tüm temel kavramlarını tanımlarından eksiksiz çözdün!"
+      }
     }
   ]
 }

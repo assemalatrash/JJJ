@@ -648,6 +648,88 @@
         "answerIndex": 1,
         "explanation": "Tüm bu davranışlar bilinçli ve duyarlı bir yolcuyu gösterir."
       }
+    },
+    {
+      "id": "auto_game_G4-TRF-U2_cp_def",
+      "badge": "🔐 2. Aşama: Tanımdan Şifre Çöz",
+      "title": "Kavram Yapbozu (Tanım Modu)",
+      "funIntro": "1. Bölümde keşfettiğin terimleri şimdi sadece tanımlarından bulup ünitenin gizli şifresini kır!",
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "definition",
+        "title": "Tanımdan Şifre Çöz (Kavram Yapbozu)",
+        "prompt": "Kelime ipucu gizli! Tanımları oku, harfleri doğru dizerek ünitenin gizli şifresini aç:",
+        "items": [
+          {
+            "word": "KEMER",
+            "icon": "🚗",
+            "clue": "Araç içinde kaza anında bizi koltuğa sabitleyerek hayatımızı kurtaran güvenlik bağı.",
+            "keyIndex": 0
+          },
+          {
+            "word": "DURAK",
+            "icon": "🚌",
+            "clue": "Otobüs ve toplu taşıma araçlarının yolcu indirip bindirdiği güvenli bekleme yeri.",
+            "keyIndex": 0
+          },
+          {
+            "word": "AMBULANS",
+            "icon": "🚑",
+            "clue": "Hasta ve yaralı taşırken trafikte geçiş üstünlüğüne sahip acil sağlık aracı.",
+            "keyIndex": 0
+          },
+          {
+            "word": "KASK",
+            "icon": "⛑️",
+            "clue": "Bisiklet ve kaykay kullanırken başımızı darbelerden koruyan koruyucu başlık.",
+            "keyIndex": 0
+          }
+        ],
+        "hint": "Tanımdaki ipuçlarına ve harf sayısına dikkat et; zorlandığında '💡 1 Harf' butonunu kullanabilirsin.",
+        "solutionSteps": "<ol><li><strong>KEMER</strong>: Araç içinde kaza anında bizi koltuğa sabitleyerek hayatımızı kurtaran güvenlik bağı.</li><li><strong>DURAK</strong>: Otobüs ve toplu taşıma araçlarının yolcu indirip bindirdiği güvenli bekleme yeri.</li><li><strong>AMBULANS</strong>: Hasta ve yaralı taşırken trafikte geçiş üstünlüğüne sahip acil sağlık aracı.</li><li><strong>KASK</strong>: Bisiklet ve kaykay kullanırken başımızı darbelerden koruyan koruyucu başlık.</li></ol>",
+        "explanation": "Muhteşem! Tanımlardan tüm kavramları bularak gizli şifreyi kırdın!"
+      }
+    },
+    {
+      "id": "auto_game_G4-TRF-U2_cw_def",
+      "badge": "🧠 2. Aşama: Kavram Avcısı Bulmacası",
+      "title": "Tanımdan Kavramı Bul: Çapraz Bulmaca",
+      "funIntro": "Kelime kutusu artık kapalı! Bakalım tanımlardan tüm kavramları çapraz bulmacaya yerleştirebilecek misin?",
+      "activity": {
+        "type": "crossword",
+        "mode": "definition",
+        "title": "Kavram Avcısı Çapraz Bulmacası (Tanım Modu)",
+        "prompt": "Tanımları oku ve doğru kavramı çapraz bulmacaya yaz (Kelime kutusu kapalıdır!):",
+        "entries": [
+          {
+            "num": 1,
+            "word": "KEMER",
+            "icon": "🚗",
+            "clue": "Araç içinde kaza anında bizi koltuğa sabitleyerek hayatımızı kurtaran güvenlik bağı."
+          },
+          {
+            "num": 2,
+            "word": "DURAK",
+            "icon": "🚌",
+            "clue": "Otobüs ve toplu taşıma araçlarının yolcu indirip bindirdiği güvenli bekleme yeri."
+          },
+          {
+            "num": 3,
+            "word": "AMBULANS",
+            "icon": "🚑",
+            "clue": "Hasta ve yaralı taşırken trafikte geçiş üstünlüğüne sahip acil sağlık aracı."
+          },
+          {
+            "num": 4,
+            "word": "KASK",
+            "icon": "⛑️",
+            "clue": "Bisiklet ve kaykay kullanırken başımızı darbelerden koruyan koruyucu başlık."
+          }
+        ],
+        "hint": "Kesişen harfler en büyük ipucundur! İstersen '💡 1 Harf İpucu Aç' butonunu kullanabilirsin.",
+        "solutionSteps": "<ul><li><strong>1. KEMER</strong> — Araç içinde kaza anında bizi koltuğa sabitleyerek hayatımızı kurtaran güvenlik bağı.</li><li><strong>2. DURAK</strong> — Otobüs ve toplu taşıma araçlarının yolcu indirip bindirdiği güvenli bekleme yeri.</li><li><strong>3. AMBULANS</strong> — Hasta ve yaralı taşırken trafikte geçiş üstünlüğüne sahip acil sağlık aracı.</li><li><strong>4. KASK</strong> — Bisiklet ve kaykay kullanırken başımızı darbelerden koruyan koruyucu başlık.</li></ul>",
+        "explanation": "Bravo! Ünitenin tüm temel kavramlarını tanımlarından eksiksiz çözdün!"
+      }
     }
   ]
 }

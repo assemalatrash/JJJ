@@ -94,6 +94,47 @@
       }
     },
     {
+      "id": "auto_game_G4-SOS-U2_cw_disc",
+      "stage": "A",
+      "badge": "🧩 1. Aşama: Keşif Bulmacası",
+      "title": "Yeni Kavramları Keşfet: Çapraz Bulmaca",
+      "curiosityHook": "Ünitede öğreneceğin temel kavramları eğlenceli bulmacayla önceden tanı!",
+      "bodyHtml": "<p>Aşağıdaki <strong>Yeni Kavramlar Kutusundan</strong> kelimeleri incele ve bulmacadaki yerlerine yerleştir. 2. Bölümde aynı kavramları bu kez sadece <em>tanımlarından</em> bulacaksın!</p>",
+      "activity": {
+        "type": "crossword",
+        "mode": "discovery",
+        "title": "Keşif Çapraz Bulmacası (Kelime Kutusu Açık)",
+        "prompt": "Önce bir ipucu satırına tıkla, sonra yukarıdaki kavram kutusundan uygun kelimeyi seç veya harfleri yaz!",
+        "entries": [
+          {
+            "num": 1,
+            "word": "MİRAS",
+            "icon": "🏛️",
+            "clue": "Geçmiş kuşaklardan bize kalan tarihî eserler, gelenekler ve ortak değerler."
+          },
+          {
+            "num": 2,
+            "word": "CEPHE",
+            "icon": "🛡️",
+            "clue": "Kurtuluş Savaşı'nda vatanın savunulduğu Doğu, Güney ve Batı mücadele alanları."
+          },
+          {
+            "num": 3,
+            "word": "CUMHURİYET",
+            "icon": "🇹🇷",
+            "clue": "29 Ekim 1923'te ilan edilen, egemenliğin millete ait olduğu yönetim biçimi."
+          },
+          {
+            "num": 4,
+            "word": "SÖZLÜ",
+            "icon": "🎙️",
+            "clue": "Aile büyükleriyle görüşerek geçmiş olayları kaydettiğimiz tarih araştırma yöntemi."
+          }
+        ],
+        "explanation": "Harika! Ünitenin 4 temel kavramını başarıyla keşfettin!"
+      }
+    },
+    {
       "stage": "B",
       "title": "Sözlü Tarih Nasıl Yapılır?",
       "bodyHtml": "<p><strong>Sözlü tarih</strong>, bir olayı yaşamış veya tanık olmuş kişilerle görüşme yaparak geçmişi öğrenme yöntemidir. Başarılı bir sözlü tarih çalışmasının adımları:</p><ol><li>Görüşülecek kişiyi belirlemek ve önceden <strong>randevu almak</strong>.</li><li>Açık ve anlaşılır <strong>sorular hazırlamak</strong>.</li><li>Görüşme sırasında izin alarak not tutmak veya ses/video kaydı almak.</li><li>Elde edilen bilgileri yazılı, görsel kaynaklarla karşılaştırıp düzenlemek.</li></ol>",
@@ -299,6 +340,46 @@
         ],
         "answerIndex": 1,
         "explanation": "Lozan Barış Antlaşması bağımsız Türkiye'nin tapu senedidir."
+      }
+    },
+    {
+      "id": "auto_game_G4-SOS-U2_cp_disc",
+      "stage": "B",
+      "badge": "🎲 1. Aşama: Kavram Keşif Yapbozu",
+      "title": "Kavram Yapbozu ve Altın Şifre",
+      "curiosityHook": "Öğrendiğin kavramların harf taşlarını birleştirerek ünitenin gizli şifresini açmaya hazır mısın?",
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "discovery",
+        "title": "Kavram Keşif Yapbozu",
+        "prompt": "Harf taşlarına sırayla tıklayarak kavramları oluştur ve altın şifreyi aç!",
+        "items": [
+          {
+            "word": "MİRAS",
+            "icon": "🏛️",
+            "clue": "Geçmiş kuşaklardan bize kalan tarihî eserler, gelenekler ve ortak değerler.",
+            "keyIndex": 0
+          },
+          {
+            "word": "CEPHE",
+            "icon": "🛡️",
+            "clue": "Kurtuluş Savaşı'nda vatanın savunulduğu Doğu, Güney ve Batı mücadele alanları.",
+            "keyIndex": 0
+          },
+          {
+            "word": "CUMHURİYET",
+            "icon": "🇹🇷",
+            "clue": "29 Ekim 1923'te ilan edilen, egemenliğin millete ait olduğu yönetim biçimi.",
+            "keyIndex": 0
+          },
+          {
+            "word": "SÖZLÜ",
+            "icon": "🎙️",
+            "clue": "Aile büyükleriyle görüşerek geçmiş olayları kaydettiğimiz tarih araştırma yöntemi.",
+            "keyIndex": 0
+          }
+        ],
+        "explanation": "Süper! Tüm kavram yapbozlarını başarıyla tamamladın!"
       }
     },
     {

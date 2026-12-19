@@ -83,6 +83,47 @@
       }
     },
     {
+      "id": "auto_game_G4-TRF-U4_cw_disc",
+      "stage": "A",
+      "badge": "🧩 1. Aşama: Keşif Bulmacası",
+      "title": "Yeni Kavramları Keşfet: Çapraz Bulmaca",
+      "curiosityHook": "Ünitede öğreneceğin temel kavramları eğlenceli bulmacayla önceden tanı!",
+      "bodyHtml": "<p>Aşağıdaki <strong>Yeni Kavramlar Kutusundan</strong> kelimeleri incele ve bulmacadaki yerlerine yerleştir. 2. Bölümde aynı kavramları bu kez sadece <em>tanımlarından</em> bulacaksın!</p>",
+      "activity": {
+        "type": "crossword",
+        "mode": "discovery",
+        "title": "Keşif Çapraz Bulmacası (Kelime Kutusu Açık)",
+        "prompt": "Önce bir ipucu satırına tıkla, sonra yukarıdaki kavram kutusundan uygun kelimeyi seç veya harfleri yaz!",
+        "entries": [
+          {
+            "num": 1,
+            "word": "ACİL",
+            "icon": "📞",
+            "clue": "Sağlık, yangın veya kaza anında 112'yi arayarak bildirdiğimiz ivedi durum."
+          },
+          {
+            "num": 2,
+            "word": "SARGI",
+            "icon": "🩹",
+            "clue": "İlk yardım çantasında yarayı kapatmak veya sabitlemek için bulunan bez."
+          },
+          {
+            "num": 3,
+            "word": "TIKANMA",
+            "icon": "🫁",
+            "clue": "Solunum yolunun yabancı bir cisimle kısmen veya tamamen kapanması durumu."
+          },
+          {
+            "num": 4,
+            "word": "İLAÇSIZ",
+            "icon": "🩺",
+            "clue": "Olay yerindeki mevcut araçlarla yapılan ilk yardımın temel niteliği."
+          }
+        ],
+        "explanation": "Harika! Ünitenin 4 temel kavramını başarıyla keşfettin!"
+      }
+    },
+    {
       "stage": "B",
       "title": "İlk Yardım Çantası Malzemeleri — 1 (Sargı ve Pansuman)",
       "svgHtml": "<svg viewBox=\"0 0 680 285\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:680px;height:auto;border-radius:14px;background:#fef2f2;\">\n  <rect x=\"0\" y=\"0\" width=\"680\" height=\"285\" rx=\"14\" fill=\"#fef2f2\"/>\n  <text x=\"340\" y=\"32\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"18\" font-weight=\"800\" fill=\"#991b1b\">Motorlu Taşıtlarda Bulunması Zorunlu İlk Yardım Malzemeleri</text>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"12\">\n    <rect x=\"24\" y=\"48\" width=\"306\" height=\"216\" rx=\"12\" fill=\"#ffffff\" stroke=\"#ef4444\" stroke-width=\"2\"/>\n    <text x=\"42\" y=\"74\" font-weight=\"700\" fill=\"#1e293b\">1. Büyük Sargı Bezi (2 adet)</text>\n    <text x=\"42\" y=\"100\" font-weight=\"700\" fill=\"#1e293b\">2. Hidrofil Gaz Steril / Gazlı Bez (1 kutu)</text>\n    <text x=\"42\" y=\"126\" font-weight=\"700\" fill=\"#1e293b\">3. Üçgen Sargı Bezi (3 adet)</text>\n    <text x=\"42\" y=\"152\" font-weight=\"700\" fill=\"#1e293b\">4. Antiseptik Solüsyon (1 adet)</text>\n    <text x=\"42\" y=\"178\" font-weight=\"700\" fill=\"#1e293b\">5. Flaster / Plaster (1 adet)</text>\n    <text x=\"42\" y=\"204\" font-weight=\"700\" fill=\"#1e293b\">6. Çengelli İğne (10 adet)</text>\n    <text x=\"42\" y=\"230\" font-weight=\"700\" fill=\"#1e293b\">7. Paslanmaz Küçük Makas (1 adet)</text>\n\n    <rect x=\"350\" y=\"48\" width=\"306\" height=\"216\" rx=\"12\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n    <text x=\"368\" y=\"74\" font-weight=\"700\" fill=\"#1e293b\">8. Esmark Bandajı (1 adet — 20 dk gevşet)</text>\n    <text x=\"368\" y=\"100\" font-weight=\"700\" fill=\"#1e293b\">9. Turnike (1 adet — 15-20 dk gevşet)</text>\n    <text x=\"368\" y=\"126\" font-weight=\"700\" fill=\"#1e293b\">10. Yara Bandı (10 adet)</text>\n    <text x=\"368\" y=\"152\" font-weight=\"700\" fill=\"#1e293b\">11. Alüminyum Yanık Örtüsü (1 adet)</text>\n    <text x=\"368\" y=\"178\" font-weight=\"700\" fill=\"#1e293b\">12. Tıbbi Eldiven (2 çift)</text>\n    <text x=\"368\" y=\"204\" font-weight=\"700\" fill=\"#1e293b\">13. El Feneri (1 adet)</text>\n    <text x=\"368\" y=\"242\" font-size=\"11\" font-weight=\"800\" fill=\"#b91c1c\">Kolay ulaşılır yerde ve güncel tutulmalıdır!</text>\n  </g>\n</svg>",
@@ -282,6 +323,46 @@
         "prompt": "112 Acil Çağrı Merkezinin tek numara olması, sağlık, polis, jandarma ve itfaiye ekiplerinin olay yerine daha hızlı ve koordineli ulaşmasını sağlar.",
         "answer": true,
         "explanation": "Doğru!"
+      }
+    },
+    {
+      "id": "auto_game_G4-TRF-U4_cp_disc",
+      "stage": "B",
+      "badge": "🎲 1. Aşama: Kavram Keşif Yapbozu",
+      "title": "Kavram Yapbozu ve Altın Şifre",
+      "curiosityHook": "Öğrendiğin kavramların harf taşlarını birleştirerek ünitenin gizli şifresini açmaya hazır mısın?",
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "discovery",
+        "title": "Kavram Keşif Yapbozu",
+        "prompt": "Harf taşlarına sırayla tıklayarak kavramları oluştur ve altın şifreyi aç!",
+        "items": [
+          {
+            "word": "ACİL",
+            "icon": "📞",
+            "clue": "Sağlık, yangın veya kaza anında 112'yi arayarak bildirdiğimiz ivedi durum.",
+            "keyIndex": 0
+          },
+          {
+            "word": "SARGI",
+            "icon": "🩹",
+            "clue": "İlk yardım çantasında yarayı kapatmak veya sabitlemek için bulunan bez.",
+            "keyIndex": 0
+          },
+          {
+            "word": "TIKANMA",
+            "icon": "🫁",
+            "clue": "Solunum yolunun yabancı bir cisimle kısmen veya tamamen kapanması durumu.",
+            "keyIndex": 0
+          },
+          {
+            "word": "İLAÇSIZ",
+            "icon": "🩺",
+            "clue": "Olay yerindeki mevcut araçlarla yapılan ilk yardımın temel niteliği.",
+            "keyIndex": 0
+          }
+        ],
+        "explanation": "Süper! Tüm kavram yapbozlarını başarıyla tamamladın!"
       }
     },
     {

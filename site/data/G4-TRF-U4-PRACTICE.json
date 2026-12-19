@@ -638,6 +638,88 @@
         "answerIndex": 3,
         "explanation": "Soğukkanlılık, güvenlik ve doğru 112 bildirimi hayat kurtarır."
       }
+    },
+    {
+      "id": "auto_game_G4-TRF-U4_cp_def",
+      "badge": "🔐 2. Aşama: Tanımdan Şifre Çöz",
+      "title": "Kavram Yapbozu (Tanım Modu)",
+      "funIntro": "1. Bölümde keşfettiğin terimleri şimdi sadece tanımlarından bulup ünitenin gizli şifresini kır!",
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "definition",
+        "title": "Tanımdan Şifre Çöz (Kavram Yapbozu)",
+        "prompt": "Kelime ipucu gizli! Tanımları oku, harfleri doğru dizerek ünitenin gizli şifresini aç:",
+        "items": [
+          {
+            "word": "ACİL",
+            "icon": "📞",
+            "clue": "Sağlık, yangın veya kaza anında 112'yi arayarak bildirdiğimiz ivedi durum.",
+            "keyIndex": 0
+          },
+          {
+            "word": "SARGI",
+            "icon": "🩹",
+            "clue": "İlk yardım çantasında yarayı kapatmak veya sabitlemek için bulunan bez.",
+            "keyIndex": 0
+          },
+          {
+            "word": "TIKANMA",
+            "icon": "🫁",
+            "clue": "Solunum yolunun yabancı bir cisimle kısmen veya tamamen kapanması durumu.",
+            "keyIndex": 0
+          },
+          {
+            "word": "İLAÇSIZ",
+            "icon": "🩺",
+            "clue": "Olay yerindeki mevcut araçlarla yapılan ilk yardımın temel niteliği.",
+            "keyIndex": 0
+          }
+        ],
+        "hint": "Tanımdaki ipuçlarına ve harf sayısına dikkat et; zorlandığında '💡 1 Harf' butonunu kullanabilirsin.",
+        "solutionSteps": "<ol><li><strong>ACİL</strong>: Sağlık, yangın veya kaza anında 112'yi arayarak bildirdiğimiz ivedi durum.</li><li><strong>SARGI</strong>: İlk yardım çantasında yarayı kapatmak veya sabitlemek için bulunan bez.</li><li><strong>TIKANMA</strong>: Solunum yolunun yabancı bir cisimle kısmen veya tamamen kapanması durumu.</li><li><strong>İLAÇSIZ</strong>: Olay yerindeki mevcut araçlarla yapılan ilk yardımın temel niteliği.</li></ol>",
+        "explanation": "Muhteşem! Tanımlardan tüm kavramları bularak gizli şifreyi kırdın!"
+      }
+    },
+    {
+      "id": "auto_game_G4-TRF-U4_cw_def",
+      "badge": "🧠 2. Aşama: Kavram Avcısı Bulmacası",
+      "title": "Tanımdan Kavramı Bul: Çapraz Bulmaca",
+      "funIntro": "Kelime kutusu artık kapalı! Bakalım tanımlardan tüm kavramları çapraz bulmacaya yerleştirebilecek misin?",
+      "activity": {
+        "type": "crossword",
+        "mode": "definition",
+        "title": "Kavram Avcısı Çapraz Bulmacası (Tanım Modu)",
+        "prompt": "Tanımları oku ve doğru kavramı çapraz bulmacaya yaz (Kelime kutusu kapalıdır!):",
+        "entries": [
+          {
+            "num": 1,
+            "word": "ACİL",
+            "icon": "📞",
+            "clue": "Sağlık, yangın veya kaza anında 112'yi arayarak bildirdiğimiz ivedi durum."
+          },
+          {
+            "num": 2,
+            "word": "SARGI",
+            "icon": "🩹",
+            "clue": "İlk yardım çantasında yarayı kapatmak veya sabitlemek için bulunan bez."
+          },
+          {
+            "num": 3,
+            "word": "TIKANMA",
+            "icon": "🫁",
+            "clue": "Solunum yolunun yabancı bir cisimle kısmen veya tamamen kapanması durumu."
+          },
+          {
+            "num": 4,
+            "word": "İLAÇSIZ",
+            "icon": "🩺",
+            "clue": "Olay yerindeki mevcut araçlarla yapılan ilk yardımın temel niteliği."
+          }
+        ],
+        "hint": "Kesişen harfler en büyük ipucundur! İstersen '💡 1 Harf İpucu Aç' butonunu kullanabilirsin.",
+        "solutionSteps": "<ul><li><strong>1. ACİL</strong> — Sağlık, yangın veya kaza anında 112'yi arayarak bildirdiğimiz ivedi durum.</li><li><strong>2. SARGI</strong> — İlk yardım çantasında yarayı kapatmak veya sabitlemek için bulunan bez.</li><li><strong>3. TIKANMA</strong> — Solunum yolunun yabancı bir cisimle kısmen veya tamamen kapanması durumu.</li><li><strong>4. İLAÇSIZ</strong> — Olay yerindeki mevcut araçlarla yapılan ilk yardımın temel niteliği.</li></ul>",
+        "explanation": "Bravo! Ünitenin tüm temel kavramlarını tanımlarından eksiksiz çözdün!"
+      }
     }
   ]
 }

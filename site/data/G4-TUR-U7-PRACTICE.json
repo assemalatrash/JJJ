@@ -745,6 +745,88 @@
         "prompt": "'Tebrik mesajları' özel günlerde ve başarılarda sevdiklerimize yazdığımız içten kutlama yazılarıdır.",
         "answer": true
       }
+    },
+    {
+      "id": "auto_game_G4-TUR-U7_cp_def",
+      "badge": "🔐 2. Aşama: Tanımdan Şifre Çöz",
+      "title": "Kavram Yapbozu (Tanım Modu)",
+      "funIntro": "1. Bölümde keşfettiğin terimleri şimdi sadece tanımlarından bulup ünitenin gizli şifresini kır!",
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "definition",
+        "title": "Tanımdan Şifre Çöz (Kavram Yapbozu)",
+        "prompt": "Kelime ipucu gizli! Tanımları oku, harfleri doğru dizerek ünitenin gizli şifresini aç:",
+        "items": [
+          {
+            "word": "İLETİŞİM",
+            "icon": "🤝",
+            "clue": "İnsanların duygu, düşünce ve bilgilerini konuşma veya yazıyla paylaşma süreci.",
+            "keyIndex": 0
+          },
+          {
+            "word": "DUYURU",
+            "icon": "📣",
+            "clue": "Bir haberi veya etkinliği topluluğa bildirmek için yazılan kısa bilgilendirme metni.",
+            "keyIndex": 0
+          },
+          {
+            "word": "TEBRİK",
+            "icon": "🎉",
+            "clue": "Bir kişinin başarısını veya bayramını kutlamak amacıyla gönderilen nazik mesaj.",
+            "keyIndex": 0
+          },
+          {
+            "word": "NEDEN",
+            "icon": "🔍",
+            "clue": "Bir olayın ortaya çıkmasına yol açan gerekçe veya sebep.",
+            "keyIndex": 0
+          }
+        ],
+        "hint": "Tanımdaki ipuçlarına ve harf sayısına dikkat et; zorlandığında '💡 1 Harf' butonunu kullanabilirsin.",
+        "solutionSteps": "<ol><li><strong>İLETİŞİM</strong>: İnsanların duygu, düşünce ve bilgilerini konuşma veya yazıyla paylaşma süreci.</li><li><strong>DUYURU</strong>: Bir haberi veya etkinliği topluluğa bildirmek için yazılan kısa bilgilendirme metni.</li><li><strong>TEBRİK</strong>: Bir kişinin başarısını veya bayramını kutlamak amacıyla gönderilen nazik mesaj.</li><li><strong>NEDEN</strong>: Bir olayın ortaya çıkmasına yol açan gerekçe veya sebep.</li></ol>",
+        "explanation": "Muhteşem! Tanımlardan tüm kavramları bularak gizli şifreyi kırdın!"
+      }
+    },
+    {
+      "id": "auto_game_G4-TUR-U7_cw_def",
+      "badge": "🧠 2. Aşama: Kavram Avcısı Bulmacası",
+      "title": "Tanımdan Kavramı Bul: Çapraz Bulmaca",
+      "funIntro": "Kelime kutusu artık kapalı! Bakalım tanımlardan tüm kavramları çapraz bulmacaya yerleştirebilecek misin?",
+      "activity": {
+        "type": "crossword",
+        "mode": "definition",
+        "title": "Kavram Avcısı Çapraz Bulmacası (Tanım Modu)",
+        "prompt": "Tanımları oku ve doğru kavramı çapraz bulmacaya yaz (Kelime kutusu kapalıdır!):",
+        "entries": [
+          {
+            "num": 1,
+            "word": "İLETİŞİM",
+            "icon": "🤝",
+            "clue": "İnsanların duygu, düşünce ve bilgilerini konuşma veya yazıyla paylaşma süreci."
+          },
+          {
+            "num": 2,
+            "word": "DUYURU",
+            "icon": "📣",
+            "clue": "Bir haberi veya etkinliği topluluğa bildirmek için yazılan kısa bilgilendirme metni."
+          },
+          {
+            "num": 3,
+            "word": "TEBRİK",
+            "icon": "🎉",
+            "clue": "Bir kişinin başarısını veya bayramını kutlamak amacıyla gönderilen nazik mesaj."
+          },
+          {
+            "num": 4,
+            "word": "NEDEN",
+            "icon": "🔍",
+            "clue": "Bir olayın ortaya çıkmasına yol açan gerekçe veya sebep."
+          }
+        ],
+        "hint": "Kesişen harfler en büyük ipucundur! İstersen '💡 1 Harf İpucu Aç' butonunu kullanabilirsin.",
+        "solutionSteps": "<ul><li><strong>1. İLETİŞİM</strong> — İnsanların duygu, düşünce ve bilgilerini konuşma veya yazıyla paylaşma süreci.</li><li><strong>2. DUYURU</strong> — Bir haberi veya etkinliği topluluğa bildirmek için yazılan kısa bilgilendirme metni.</li><li><strong>3. TEBRİK</strong> — Bir kişinin başarısını veya bayramını kutlamak amacıyla gönderilen nazik mesaj.</li><li><strong>4. NEDEN</strong> — Bir olayın ortaya çıkmasına yol açan gerekçe veya sebep.</li></ul>",
+        "explanation": "Bravo! Ünitenin tüm temel kavramlarını tanımlarından eksiksiz çözdün!"
+      }
     }
   ]
 }

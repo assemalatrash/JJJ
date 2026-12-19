@@ -120,6 +120,63 @@
       }
     },
     {
+      "id": "auto_game_G4-ARP-U4_cw_disc",
+      "stage": "A",
+      "badge": "🧩 1. Aşama: Keşif Bulmacası",
+      "title": "Yeni Kavramları Keşfet: Çapraz Bulmaca",
+      "curiosityHook": "Ünitede öğreneceğin temel kavramları eğlenceli bulmacayla önceden tanı!",
+      "bodyHtml": "<p>Aşağıdaki <strong>Yeni Kavramlar Kutusundan</strong> kelimeleri incele ve bulmacadaki yerlerine yerleştir. 2. Bölümde aynı kavramları bu kez sadece <em>tanımlarından</em> bulacaksın!</p>",
+      "activity": {
+        "type": "crossword",
+        "mode": "discovery",
+        "title": "Keşif Çapraz Bulmacası (Kelime Kutusu Açık)",
+        "prompt": "Önce bir ipucu satırına tıkla, sonra yukarıdaki kavram kutusundan uygun kelimeyi seç veya harfleri yaz!",
+        "entries": [
+          {
+            "num": 1,
+            "word": "ساعَة",
+            "icon": "⌚",
+            "clue": "Saat — Sin (س) harfiyle başlayan zaman göstergesi.",
+            "tts": {
+              "text": "ساعَة",
+              "lang": "ar-SA"
+            }
+          },
+          {
+            "num": 2,
+            "word": "شَمْس",
+            "icon": "☀️",
+            "clue": "Güneş — Şın (ش) harfiyle başlayan ısı ve ışık kaynağımız.",
+            "tts": {
+              "text": "شَمْس",
+              "lang": "ar-SA"
+            }
+          },
+          {
+            "num": 3,
+            "word": "صَباح",
+            "icon": "🌅",
+            "clue": "Sabah — Sad (ص) harfiyle başlayan günün ilk vakti.",
+            "tts": {
+              "text": "صَباح",
+              "lang": "ar-SA"
+            }
+          },
+          {
+            "num": 4,
+            "word": "ضَوْء",
+            "icon": "💡",
+            "clue": "Işık — Dad (ض) harfiyle başlayan aydınlık kavramı.",
+            "tts": {
+              "text": "ضَوْء",
+              "lang": "ar-SA"
+            }
+          }
+        ],
+        "explanation": "Harika! Ünitenin 4 temel kavramını başarıyla keşfettin!"
+      }
+    },
+    {
       "stage": "B",
       "title": "Sin (س) ve Şın (ش) Harfleri",
       "svgHtml": "<svg viewBox=\"0 0 640 232\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:12px;background:#f0f9ff;\">\n  <text x=\"320\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#0369a1\">حُروفُ الوَحْدَةِ الرّابِعَة — 4. Ünite Harfleri (س، ش، ص، ض)</text>\n  <g font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#fff\">\n    <rect x=\"20\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#0284c7\"/><text x=\"75\" y=\"54\">آخر الكلمة (Sonda)</text>\n    <rect x=\"140\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#0d9488\"/><text x=\"195\" y=\"54\">وسط الكلمة (Ortada)</text>\n    <rect x=\"260\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#2563eb\"/><text x=\"315\" y=\"54\">أول الكلمة (Başta)</text>\n    <rect x=\"380\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#7c3aed\"/><text x=\"435\" y=\"54\">منفصل (Tek)</text>\n    <rect x=\"500\" y=\"36\" width=\"120\" height=\"28\" rx=\"6\" fill=\"#0f172a\"/><text x=\"560\" y=\"54\">اسم الحرف</text>\n  </g>\n  <rect x=\"20\" y=\"70\" width=\"600\" height=\"34\" rx=\"6\" fill=\"#ffffff\" stroke=\"#bae6fd\"/>\n  <g font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">\n    <text x=\"75\" y=\"93\">ـس</text>\n    <text x=\"195\" y=\"93\">ـسـ</text>\n    <text x=\"315\" y=\"93\">سـ</text>\n    <text x=\"435\" y=\"93\">س</text>\n    <text x=\"560\" y=\"92\" font-size=\"14\" fill=\"#0369a1\">سين (Sin)</text>\n  </g>\n  <rect x=\"20\" y=\"110\" width=\"600\" height=\"34\" rx=\"6\" fill=\"#e0f2fe\" stroke=\"#bae6fd\"/>\n  <g font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">\n    <text x=\"75\" y=\"133\">ـش</text>\n    <text x=\"195\" y=\"133\">ـشـ</text>\n    <text x=\"315\" y=\"133\">شـ</text>\n    <text x=\"435\" y=\"133\">ش</text>\n    <text x=\"560\" y=\"132\" font-size=\"14\" fill=\"#0369a1\">شين (Şın)</text>\n  </g>\n  <rect x=\"20\" y=\"150\" width=\"600\" height=\"34\" rx=\"6\" fill=\"#ffffff\" stroke=\"#bae6fd\"/>\n  <g font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">\n    <text x=\"75\" y=\"173\">ـص</text>\n    <text x=\"195\" y=\"173\">ـصـ</text>\n    <text x=\"315\" y=\"173\">صـ</text>\n    <text x=\"435\" y=\"173\">ص</text>\n    <text x=\"560\" y=\"172\" font-size=\"14\" fill=\"#0369a1\">صاد (Sad)</text>\n  </g>\n  <rect x=\"20\" y=\"190\" width=\"600\" height=\"34\" rx=\"6\" fill=\"#e0f2fe\" stroke=\"#bae6fd\"/>\n  <g font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">\n    <text x=\"75\" y=\"213\">ـض</text>\n    <text x=\"195\" y=\"213\">ـضـ</text>\n    <text x=\"315\" y=\"213\">ضـ</text>\n    <text x=\"435\" y=\"213\">ض</text>\n    <text x=\"560\" y=\"212\" font-size=\"14\" fill=\"#0369a1\">ضاد (Dad)</text>\n  </g>\n</svg>",
@@ -350,6 +407,62 @@
         "prompt": "'قَميص' (gömlek) kelimesinin son harfi ص (Sad) harfidir.",
         "answer": true,
         "explanation": "Doğru! قَميص kelimesi ص ile biter."
+      }
+    },
+    {
+      "id": "auto_game_G4-ARP-U4_cp_disc",
+      "stage": "B",
+      "badge": "🎲 1. Aşama: Kavram Keşif Yapbozu",
+      "title": "Kavram Yapbozu ve Altın Şifre",
+      "curiosityHook": "Öğrendiğin kavramların harf taşlarını birleştirerek ünitenin gizli şifresini açmaya hazır mısın?",
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "discovery",
+        "title": "Kavram Keşif Yapbozu",
+        "prompt": "Harf taşlarına sırayla tıklayarak kavramları oluştur ve altın şifreyi aç!",
+        "items": [
+          {
+            "word": "ساعَة",
+            "icon": "⌚",
+            "clue": "Saat — Sin (س) harfiyle başlayan zaman göstergesi.",
+            "tts": {
+              "text": "ساعَة",
+              "lang": "ar-SA"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "شَمْس",
+            "icon": "☀️",
+            "clue": "Güneş — Şın (ش) harfiyle başlayan ısı ve ışık kaynağımız.",
+            "tts": {
+              "text": "شَمْس",
+              "lang": "ar-SA"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "صَباح",
+            "icon": "🌅",
+            "clue": "Sabah — Sad (ص) harfiyle başlayan günün ilk vakti.",
+            "tts": {
+              "text": "صَباح",
+              "lang": "ar-SA"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "ضَوْء",
+            "icon": "💡",
+            "clue": "Işık — Dad (ض) harfiyle başlayan aydınlık kavramı.",
+            "tts": {
+              "text": "ضَوْء",
+              "lang": "ar-SA"
+            },
+            "keyIndex": 0
+          }
+        ],
+        "explanation": "Süper! Tüm kavram yapbozlarını başarıyla tamamladın!"
       }
     },
     {

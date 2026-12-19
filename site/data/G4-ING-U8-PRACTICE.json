@@ -724,6 +724,104 @@
         "solutionSteps": "<ol><li><b>windy</b> kıyafet değildir.</li></ol>",
         "explanation": "Doğru! <b>windy</b>."
       }
+    },
+    {
+      "id": "auto_game_G4-ING-U8_cp_def",
+      "badge": "🔐 2. Aşama: Tanımdan Şifre Çöz",
+      "title": "Kavram Yapbozu (Tanım Modu)",
+      "funIntro": "1. Bölümde keşfettiğin terimleri şimdi sadece tanımlarından bulup ünitenin gizli şifresini kır!",
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "definition",
+        "title": "Tanımdan Şifre Çöz (Kavram Yapbozu)",
+        "prompt": "Kelime ipucu gizli! Tanımları oku, harfleri doğru dizerek ünitenin gizli şifresini aç:",
+        "items": [
+          {
+            "word": "SUNNY",
+            "icon": "☀️",
+            "clue": "Güneşli — gökyüzünün açık ve sıcak olduğu hava durumu.",
+            "tts": {
+              "text": "sunny",
+              "lang": "en-US"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "WINTER",
+            "icon": "❄️",
+            "clue": "Kış — kar yağan ve mont giyilen soğuk mevsim.",
+            "tts": {
+              "text": "winter",
+              "lang": "en-US"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "JACKET",
+            "icon": "🧥",
+            "clue": "Ceket — serin havalarda giydiğimiz dış kıyafet.",
+            "tts": {
+              "text": "jacket",
+              "lang": "en-US"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "BOOTS",
+            "icon": "🥾",
+            "clue": "Bot / Çizme — yağmurlu ve karlı havalarda giyilen ayakkabı.",
+            "tts": {
+              "text": "boots",
+              "lang": "en-US"
+            },
+            "keyIndex": 0
+          }
+        ],
+        "hint": "Tanımdaki ipuçlarına ve harf sayısına dikkat et; zorlandığında '💡 1 Harf' butonunu kullanabilirsin.",
+        "solutionSteps": "<ol><li><strong>SUNNY</strong>: Güneşli — gökyüzünün açık ve sıcak olduğu hava durumu.</li><li><strong>WINTER</strong>: Kış — kar yağan ve mont giyilen soğuk mevsim.</li><li><strong>JACKET</strong>: Ceket — serin havalarda giydiğimiz dış kıyafet.</li><li><strong>BOOTS</strong>: Bot / Çizme — yağmurlu ve karlı havalarda giyilen ayakkabı.</li></ol>",
+        "explanation": "Muhteşem! Tanımlardan tüm kavramları bularak gizli şifreyi kırdın!"
+      }
+    },
+    {
+      "id": "auto_game_G4-ING-U8_cw_def",
+      "badge": "🧠 2. Aşama: Kavram Avcısı Bulmacası",
+      "title": "Tanımdan Kavramı Bul: Çapraz Bulmaca",
+      "funIntro": "Kelime kutusu artık kapalı! Bakalım tanımlardan tüm kavramları çapraz bulmacaya yerleştirebilecek misin?",
+      "activity": {
+        "type": "crossword",
+        "mode": "definition",
+        "title": "Kavram Avcısı Çapraz Bulmacası (Tanım Modu)",
+        "prompt": "Tanımları oku ve doğru kavramı çapraz bulmacaya yaz (Kelime kutusu kapalıdır!):",
+        "entries": [
+          {
+            "num": 1,
+            "word": "SUNNY",
+            "icon": "☀️",
+            "clue": "Güneşli — gökyüzünün açık ve sıcak olduğu hava durumu."
+          },
+          {
+            "num": 2,
+            "word": "WINTER",
+            "icon": "❄️",
+            "clue": "Kış — kar yağan ve mont giyilen soğuk mevsim."
+          },
+          {
+            "num": 3,
+            "word": "JACKET",
+            "icon": "🧥",
+            "clue": "Ceket — serin havalarda giydiğimiz dış kıyafet."
+          },
+          {
+            "num": 4,
+            "word": "BOOTS",
+            "icon": "🥾",
+            "clue": "Bot / Çizme — yağmurlu ve karlı havalarda giyilen ayakkabı."
+          }
+        ],
+        "hint": "Kesişen harfler en büyük ipucundur! İstersen '💡 1 Harf İpucu Aç' butonunu kullanabilirsin.",
+        "solutionSteps": "<ul><li><strong>1. SUNNY</strong> — Güneşli — gökyüzünün açık ve sıcak olduğu hava durumu.</li><li><strong>2. WINTER</strong> — Kış — kar yağan ve mont giyilen soğuk mevsim.</li><li><strong>3. JACKET</strong> — Ceket — serin havalarda giydiğimiz dış kıyafet.</li><li><strong>4. BOOTS</strong> — Bot / Çizme — yağmurlu ve karlı havalarda giyilen ayakkabı.</li></ul>",
+        "explanation": "Bravo! Ünitenin tüm temel kavramlarını tanımlarından eksiksiz çözdün!"
+      }
     }
   ]
 }

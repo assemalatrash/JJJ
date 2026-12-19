@@ -89,6 +89,47 @@
       }
     },
     {
+      "id": "auto_game_G4-DIN-U2_cw_disc",
+      "stage": "A",
+      "badge": "🧩 1. Aşama: Keşif Bulmacası",
+      "title": "Yeni Kavramları Keşfet: Çapraz Bulmaca",
+      "curiosityHook": "Ünitede öğreneceğin temel kavramları eğlenceli bulmacayla önceden tanı!",
+      "bodyHtml": "<p>Aşağıdaki <strong>Yeni Kavramlar Kutusundan</strong> kelimeleri incele ve bulmacadaki yerlerine yerleştir. 2. Bölümde aynı kavramları bu kez sadece <em>tanımlarından</em> bulacaksın!</p>",
+      "activity": {
+        "type": "crossword",
+        "mode": "discovery",
+        "title": "Keşif Çapraz Bulmacası (Kelime Kutusu Açık)",
+        "prompt": "Önce bir ipucu satırına tıkla, sonra yukarıdaki kavram kutusundan uygun kelimeyi seç veya harfleri yaz!",
+        "entries": [
+          {
+            "num": 1,
+            "word": "İMAN",
+            "icon": "💖",
+            "clue": "Allah'ın varlığına, birliğine ve altı temel inanç esasına kalpten inanma."
+          },
+          {
+            "num": 2,
+            "word": "NAMAZ",
+            "icon": "🕌",
+            "clue": "Günde beş vakit kılınan ve dinin direği sayılan temel ibadet."
+          },
+          {
+            "num": 3,
+            "word": "ORUÇ",
+            "icon": "🌙",
+            "clue": "Ramazan ayında imsaktan iftara kadar yeme-içmeden uzak durarak yapılan ibadet."
+          },
+          {
+            "num": 4,
+            "word": "ZEKÂT",
+            "icon": "🤲",
+            "clue": "Dinî açıdan zengin Müslümanların yılda bir kez ihtiyaç sahipleriyle paylaşımı."
+          }
+        ],
+        "explanation": "Harika! Ünitenin 4 temel kavramını başarıyla keşfettin!"
+      }
+    },
+    {
       "stage": "B",
       "title": "İmanın 6 Şartı: Bir Bütündür",
       "svgHtml": "<svg viewBox=\"0 0 680 300\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:680px;height:auto;border-radius:14px;background:#f0f9ff;\">\n  <rect x=\"0\" y=\"0\" width=\"680\" height=\"300\" rx=\"14\" fill=\"#f0f9ff\"/>\n  <text x=\"340\" y=\"34\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"18\" font-weight=\"800\" fill=\"#0c4a6e\">İmanın 6 Şartı (Amentü Esasları)</text>\n  <g font-family=\"system-ui,sans-serif\">\n    <rect x=\"24\" y=\"54\" width=\"200\" height=\"100\" rx=\"12\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"2\"/>\n    <text x=\"124\" y=\"84\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#0369a1\">1. Allah'a İman</text>\n    <text x=\"124\" y=\"110\" text-anchor=\"middle\" font-size=\"12\" fill=\"#334155\">Varlığına ve birliğine</text>\n    <text x=\"124\" y=\"128\" text-anchor=\"middle\" font-size=\"12\" fill=\"#334155\">kalpten inanmak</text>\n\n    <rect x=\"240\" y=\"54\" width=\"200\" height=\"100\" rx=\"12\" fill=\"#ede9fe\" stroke=\"#7c3aed\" stroke-width=\"2\"/>\n    <text x=\"340\" y=\"84\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#5b21b6\">2. Meleklere İman</text>\n    <text x=\"340\" y=\"110\" text-anchor=\"middle\" font-size=\"12\" fill=\"#334155\">Cebrail, Mikâil,</text>\n    <text x=\"340\" y=\"128\" text-anchor=\"middle\" font-size=\"12\" fill=\"#334155\">İsrafil, Azrail ve tüm melekler</text>\n\n    <rect x=\"456\" y=\"54\" width=\"200\" height=\"100\" rx=\"12\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"2\"/>\n    <text x=\"556\" y=\"84\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#166534\">3. Kitaplara İman</text>\n    <text x=\"556\" y=\"110\" text-anchor=\"middle\" font-size=\"12\" fill=\"#334155\">Tevrat, Zebur, İncil ve</text>\n    <text x=\"556\" y=\"128\" text-anchor=\"middle\" font-size=\"12\" fill=\"#334155\">Kur'an-ı Kerim</text>\n\n    <rect x=\"24\" y=\"174\" width=\"200\" height=\"100\" rx=\"12\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2\"/>\n    <text x=\"124\" y=\"204\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#92400e\">4. Peygamberlere İman</text>\n    <text x=\"124\" y=\"230\" text-anchor=\"middle\" font-size=\"12\" fill=\"#334155\">Hz. Âdem'den son peygamber</text>\n    <text x=\"124\" y=\"248\" text-anchor=\"middle\" font-size=\"12\" fill=\"#334155\">Hz. Muhammed'e (sav) kadar</text>\n\n    <rect x=\"240\" y=\"174\" width=\"200\" height=\"100\" rx=\"12\" fill=\"#fce7f3\" stroke=\"#db2777\" stroke-width=\"2\"/>\n    <text x=\"340\" y=\"204\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#9d174d\">5. Ahirete İman</text>\n    <text x=\"340\" y=\"230\" text-anchor=\"middle\" font-size=\"12\" fill=\"#334155\">Ölümden sonra diriliş,</text>\n    <text x=\"340\" y=\"248\" text-anchor=\"middle\" font-size=\"12\" fill=\"#334155\">hesap ve ebedî hayat</text>\n\n    <rect x=\"456\" y=\"174\" width=\"200\" height=\"100\" rx=\"12\" fill=\"#ccfbf1\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n    <text x=\"556\" y=\"204\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#115e59\">6. Kader ve Kazaya İman</text>\n    <text x=\"556\" y=\"230\" text-anchor=\"middle\" font-size=\"12\" fill=\"#334155\">Hayır ve şerrin Allah'ın</text>\n    <text x=\"556\" y=\"248\" text-anchor=\"middle\" font-size=\"12\" fill=\"#334155\">bilgi ve takdiriyle olması</text>\n  </g>\n</svg>",
@@ -291,6 +332,46 @@
         "prompt": "Amentü duası hem imanın 6 şartını hem de kelimeişehadeti içinde barındırır.",
         "answer": true,
         "explanation": "Doğru! Amentü inanç esaslarımızın özüdür."
+      }
+    },
+    {
+      "id": "auto_game_G4-DIN-U2_cp_disc",
+      "stage": "B",
+      "badge": "🎲 1. Aşama: Kavram Keşif Yapbozu",
+      "title": "Kavram Yapbozu ve Altın Şifre",
+      "curiosityHook": "Öğrendiğin kavramların harf taşlarını birleştirerek ünitenin gizli şifresini açmaya hazır mısın?",
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "discovery",
+        "title": "Kavram Keşif Yapbozu",
+        "prompt": "Harf taşlarına sırayla tıklayarak kavramları oluştur ve altın şifreyi aç!",
+        "items": [
+          {
+            "word": "İMAN",
+            "icon": "💖",
+            "clue": "Allah'ın varlığına, birliğine ve altı temel inanç esasına kalpten inanma.",
+            "keyIndex": 0
+          },
+          {
+            "word": "NAMAZ",
+            "icon": "🕌",
+            "clue": "Günde beş vakit kılınan ve dinin direği sayılan temel ibadet.",
+            "keyIndex": 0
+          },
+          {
+            "word": "ORUÇ",
+            "icon": "🌙",
+            "clue": "Ramazan ayında imsaktan iftara kadar yeme-içmeden uzak durarak yapılan ibadet.",
+            "keyIndex": 0
+          },
+          {
+            "word": "ZEKÂT",
+            "icon": "🤲",
+            "clue": "Dinî açıdan zengin Müslümanların yılda bir kez ihtiyaç sahipleriyle paylaşımı.",
+            "keyIndex": 0
+          }
+        ],
+        "explanation": "Süper! Tüm kavram yapbozlarını başarıyla tamamladın!"
       }
     },
     {

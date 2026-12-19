@@ -149,6 +149,63 @@
       }
     },
     {
+      "id": "auto_game_G4-ING-U6_cw_disc",
+      "stage": "A",
+      "badge": "🧩 1. Aşama: Keşif Bulmacası",
+      "title": "Yeni Kavramları Keşfet: Çapraz Bulmaca",
+      "curiosityHook": "Ünitede öğreneceğin temel kavramları eğlenceli bulmacayla önceden tanı!",
+      "bodyHtml": "<p>Aşağıdaki <strong>Yeni Kavramlar Kutusundan</strong> kelimeleri incele ve bulmacadaki yerlerine yerleştir. 2. Bölümde aynı kavramları bu kez sadece <em>tanımlarından</em> bulacaksın!</p>",
+      "activity": {
+        "type": "crossword",
+        "mode": "discovery",
+        "title": "Keşif Çapraz Bulmacası (Kelime Kutusu Açık)",
+        "prompt": "Önce bir ipucu satırına tıkla, sonra yukarıdaki kavram kutusundan uygun kelimeyi seç veya harfleri yaz!",
+        "entries": [
+          {
+            "num": 1,
+            "word": "BRUSH",
+            "icon": "🖌️",
+            "clue": "Fırça — renkleri karıştırmak ve boyamak için kullanılan araç.",
+            "tts": {
+              "text": "brush",
+              "lang": "en-US"
+            }
+          },
+          {
+            "num": 2,
+            "word": "PLANT",
+            "icon": "🌱",
+            "clue": "Bitki — su ve güneşle büyüyen yeşil canlı.",
+            "tts": {
+              "text": "plant",
+              "lang": "en-US"
+            }
+          },
+          {
+            "num": 3,
+            "word": "UNDER",
+            "icon": "⬇️",
+            "clue": "Altında — bir eşyanın masanın altındaki konumunu bildirir.",
+            "tts": {
+              "text": "under",
+              "lang": "en-US"
+            }
+          },
+          {
+            "num": 4,
+            "word": "BEHIND",
+            "icon": "📦",
+            "clue": "Arkasında — bir cismin diğerinin arka tarafında olduğunu bildirir.",
+            "tts": {
+              "text": "behind",
+              "lang": "en-US"
+            }
+          }
+        ],
+        "explanation": "Harika! Ünitenin 4 temel kavramını başarıyla keşfettin!"
+      }
+    },
+    {
       "id": "u6-l-06",
       "stage": "B",
       "badge": "Aşama B • Ders 1/10",
@@ -557,6 +614,62 @@
         "explanation": "Mükemmel sınıflandırma!"
       },
       "svgHtml": "<svg viewBox=\"0 0 660 148\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:660px;height:auto;border-radius:14px;background:#f8fafc;border:1.5px solid #cbd5e1;\"><rect x=\"0\" y=\"0\" width=\"660\" height=\"148\" rx=\"14\" fill=\"#f8fafc\"/><text x=\"330\" y=\"30\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#0f172a\">🗂️ Sort It Out: Science Tool or Action?</text><rect x=\"16.0\" y=\"52\" width=\"307.0\" height=\"74\" rx=\"12\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><text x=\"169.5\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#1e3a8a\">🔬 Lab Tools (Araçlar)</text><text x=\"169.5\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#475569\">⬇️ Kartları buraya yerleştir</text><rect x=\"337.0\" y=\"52\" width=\"307.0\" height=\"74\" rx=\"12\" fill=\"#ecfdf5\" stroke=\"#10b981\" stroke-width=\"2.2\"/><text x=\"490.5\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#065f46\">⚡ Science Actions (Eylemler)</text><text x=\"490.5\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#475569\">⬇️ Kartları buraya yerleştir</text></svg>"
+    },
+    {
+      "id": "auto_game_G4-ING-U6_cp_disc",
+      "stage": "B",
+      "badge": "🎲 1. Aşama: Kavram Keşif Yapbozu",
+      "title": "Kavram Yapbozu ve Altın Şifre",
+      "curiosityHook": "Öğrendiğin kavramların harf taşlarını birleştirerek ünitenin gizli şifresini açmaya hazır mısın?",
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "discovery",
+        "title": "Kavram Keşif Yapbozu",
+        "prompt": "Harf taşlarına sırayla tıklayarak kavramları oluştur ve altın şifreyi aç!",
+        "items": [
+          {
+            "word": "BRUSH",
+            "icon": "🖌️",
+            "clue": "Fırça — renkleri karıştırmak ve boyamak için kullanılan araç.",
+            "tts": {
+              "text": "brush",
+              "lang": "en-US"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "PLANT",
+            "icon": "🌱",
+            "clue": "Bitki — su ve güneşle büyüyen yeşil canlı.",
+            "tts": {
+              "text": "plant",
+              "lang": "en-US"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "UNDER",
+            "icon": "⬇️",
+            "clue": "Altında — bir eşyanın masanın altındaki konumunu bildirir.",
+            "tts": {
+              "text": "under",
+              "lang": "en-US"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "BEHIND",
+            "icon": "📦",
+            "clue": "Arkasında — bir cismin diğerinin arka tarafında olduğunu bildirir.",
+            "tts": {
+              "text": "behind",
+              "lang": "en-US"
+            },
+            "keyIndex": 0
+          }
+        ],
+        "explanation": "Süper! Tüm kavram yapbozlarını başarıyla tamamladın!"
+      }
     },
     {
       "id": "u6-l-15",

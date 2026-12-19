@@ -121,6 +121,63 @@
       }
     },
     {
+      "id": "auto_game_G4-ARP-U2_cw_disc",
+      "stage": "A",
+      "badge": "🧩 1. Aşama: Keşif Bulmacası",
+      "title": "Yeni Kavramları Keşfet: Çapraz Bulmaca",
+      "curiosityHook": "Ünitede öğreneceğin temel kavramları eğlenceli bulmacayla önceden tanı!",
+      "bodyHtml": "<p>Aşağıdaki <strong>Yeni Kavramlar Kutusundan</strong> kelimeleri incele ve bulmacadaki yerlerine yerleştir. 2. Bölümde aynı kavramları bu kez sadece <em>tanımlarından</em> bulacaksın!</p>",
+      "activity": {
+        "type": "crossword",
+        "mode": "discovery",
+        "title": "Keşif Çapraz Bulmacası (Kelime Kutusu Açık)",
+        "prompt": "Önce bir ipucu satırına tıkla, sonra yukarıdaki kavram kutusundan uygun kelimeyi seç veya harfleri yaz!",
+        "entries": [
+          {
+            "num": 1,
+            "word": "جَمَل",
+            "icon": "🐪",
+            "clue": "Deve — Cim (ج) harfiyle başlayan çöl hayvanı.",
+            "tts": {
+              "text": "جَمَل",
+              "lang": "ar-SA"
+            }
+          },
+          {
+            "num": 2,
+            "word": "حَقْل",
+            "icon": "🌾",
+            "clue": "Tarla — Ha (ح) harfiyle başlayan ekim alanı.",
+            "tts": {
+              "text": "حَقْل",
+              "lang": "ar-SA"
+            }
+          },
+          {
+            "num": 3,
+            "word": "خُبْز",
+            "icon": "🍞",
+            "clue": "Ekmek — Hı (خ) harfiyle başlayan temel yiyecek.",
+            "tts": {
+              "text": "خُبْز",
+              "lang": "ar-SA"
+            }
+          },
+          {
+            "num": 4,
+            "word": "اِسْم",
+            "icon": "🪪",
+            "clue": "İsim / Ad — kendimizi tanıtırken kullandığımız kelime.",
+            "tts": {
+              "text": "اِسْم",
+              "lang": "ar-SA"
+            }
+          }
+        ],
+        "explanation": "Harika! Ünitenin 4 temel kavramını başarıyla keşfettin!"
+      }
+    },
+    {
       "stage": "B",
       "title": "Cim Harfi (ج) ve Harekeleri",
       "svgHtml": "<svg viewBox=\"0 0 640 192\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:12px;background:#f0f9ff;\">\n  <text x=\"320\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#0369a1\">حُروفُ الوَحْدَةِ الثّانِيَة — 2. Ünite Harfleri (ج، ح، خ)</text>\n  <g font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#fff\">\n    <rect x=\"20\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#0284c7\"/><text x=\"75\" y=\"54\">آخر الكلمة (Sonda)</text>\n    <rect x=\"140\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#0d9488\"/><text x=\"195\" y=\"54\">وسط الكلمة (Ortada)</text>\n    <rect x=\"260\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#2563eb\"/><text x=\"315\" y=\"54\">أول الكلمة (Başta)</text>\n    <rect x=\"380\" y=\"36\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#7c3aed\"/><text x=\"435\" y=\"54\">منفصل (Tek)</text>\n    <rect x=\"500\" y=\"36\" width=\"120\" height=\"28\" rx=\"6\" fill=\"#0f172a\"/><text x=\"560\" y=\"54\">اسم الحرف</text>\n  </g>\n  <rect x=\"20\" y=\"70\" width=\"600\" height=\"34\" rx=\"6\" fill=\"#ffffff\" stroke=\"#bae6fd\"/>\n  <g font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">\n    <text x=\"75\" y=\"93\">ـج</text>\n    <text x=\"195\" y=\"93\">ـجـ</text>\n    <text x=\"315\" y=\"93\">جـ</text>\n    <text x=\"435\" y=\"93\">ج</text>\n    <text x=\"560\" y=\"92\" font-size=\"14\" fill=\"#0369a1\">جيم (Cim)</text>\n  </g>\n  <rect x=\"20\" y=\"110\" width=\"600\" height=\"34\" rx=\"6\" fill=\"#e0f2fe\" stroke=\"#bae6fd\"/>\n  <g font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">\n    <text x=\"75\" y=\"133\">ـح</text>\n    <text x=\"195\" y=\"133\">ـحـ</text>\n    <text x=\"315\" y=\"133\">حـ</text>\n    <text x=\"435\" y=\"133\">ح</text>\n    <text x=\"560\" y=\"132\" font-size=\"14\" fill=\"#0369a1\">حاء (Ha)</text>\n  </g>\n  <rect x=\"20\" y=\"150\" width=\"600\" height=\"34\" rx=\"6\" fill=\"#ffffff\" stroke=\"#bae6fd\"/>\n  <g font-family=\"sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">\n    <text x=\"75\" y=\"173\">ـخ</text>\n    <text x=\"195\" y=\"173\">ـخـ</text>\n    <text x=\"315\" y=\"173\">خـ</text>\n    <text x=\"435\" y=\"173\">خ</text>\n    <text x=\"560\" y=\"172\" font-size=\"14\" fill=\"#0369a1\">خاء (Hı)</text>\n  </g>\n</svg>",
@@ -361,6 +418,62 @@
           }
         ],
         "explanation": "Kendini tanıtma kalıplarını eksiksiz öğrendin!"
+      }
+    },
+    {
+      "id": "auto_game_G4-ARP-U2_cp_disc",
+      "stage": "B",
+      "badge": "🎲 1. Aşama: Kavram Keşif Yapbozu",
+      "title": "Kavram Yapbozu ve Altın Şifre",
+      "curiosityHook": "Öğrendiğin kavramların harf taşlarını birleştirerek ünitenin gizli şifresini açmaya hazır mısın?",
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "discovery",
+        "title": "Kavram Keşif Yapbozu",
+        "prompt": "Harf taşlarına sırayla tıklayarak kavramları oluştur ve altın şifreyi aç!",
+        "items": [
+          {
+            "word": "جَمَل",
+            "icon": "🐪",
+            "clue": "Deve — Cim (ج) harfiyle başlayan çöl hayvanı.",
+            "tts": {
+              "text": "جَمَل",
+              "lang": "ar-SA"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "حَقْل",
+            "icon": "🌾",
+            "clue": "Tarla — Ha (ح) harfiyle başlayan ekim alanı.",
+            "tts": {
+              "text": "حَقْل",
+              "lang": "ar-SA"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "خُبْز",
+            "icon": "🍞",
+            "clue": "Ekmek — Hı (خ) harfiyle başlayan temel yiyecek.",
+            "tts": {
+              "text": "خُبْز",
+              "lang": "ar-SA"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "اِسْم",
+            "icon": "🪪",
+            "clue": "İsim / Ad — kendimizi tanıtırken kullandığımız kelime.",
+            "tts": {
+              "text": "اِسْم",
+              "lang": "ar-SA"
+            },
+            "keyIndex": 0
+          }
+        ],
+        "explanation": "Süper! Tüm kavram yapbozlarını başarıyla tamamladın!"
       }
     },
     {

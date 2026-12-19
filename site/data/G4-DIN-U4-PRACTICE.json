@@ -667,6 +667,88 @@
         ],
         "explanation": "Siyer kronolojisini kusursuz eşleştirdin!"
       }
+    },
+    {
+      "id": "auto_game_G4-DIN-U4_cp_def",
+      "badge": "🔐 2. Aşama: Tanımdan Şifre Çöz",
+      "title": "Kavram Yapbozu (Tanım Modu)",
+      "funIntro": "1. Bölümde keşfettiğin terimleri şimdi sadece tanımlarından bulup ünitenin gizli şifresini kır!",
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "definition",
+        "title": "Tanımdan Şifre Çöz (Kavram Yapbozu)",
+        "prompt": "Kelime ipucu gizli! Tanımları oku, harfleri doğru dizerek ünitenin gizli şifresini aç:",
+        "items": [
+          {
+            "word": "MEKKE",
+            "icon": "🕋",
+            "clue": "Peygamberimiz Hz. Muhammed'in (s.a.v.) 571 yılında doğduğu kutsal şehir.",
+            "keyIndex": 0
+          },
+          {
+            "word": "MEDİNE",
+            "icon": "🕌",
+            "clue": "Hicret sonrasında Peygamberimizin yerleştiği ve Mescid-i Nebevî'nin bulunduğu şehir.",
+            "keyIndex": 0
+          },
+          {
+            "word": "HİCRET",
+            "icon": "🐪",
+            "clue": "Müslümanların 622 yılında Mekke'den Medine'ye gerçekleştirdiği kutlu göç.",
+            "keyIndex": 0
+          },
+          {
+            "word": "EMİN",
+            "icon": "💎",
+            "clue": "Peygamberimize dürüstlüğü ve güvenilirliği sebebiyle verilen 'Muhammedü'l-___' lakabı.",
+            "keyIndex": 0
+          }
+        ],
+        "hint": "Tanımdaki ipuçlarına ve harf sayısına dikkat et; zorlandığında '💡 1 Harf' butonunu kullanabilirsin.",
+        "solutionSteps": "<ol><li><strong>MEKKE</strong>: Peygamberimiz Hz. Muhammed'in (s.a.v.) 571 yılında doğduğu kutsal şehir.</li><li><strong>MEDİNE</strong>: Hicret sonrasında Peygamberimizin yerleştiği ve Mescid-i Nebevî'nin bulunduğu şehir.</li><li><strong>HİCRET</strong>: Müslümanların 622 yılında Mekke'den Medine'ye gerçekleştirdiği kutlu göç.</li><li><strong>EMİN</strong>: Peygamberimize dürüstlüğü ve güvenilirliği sebebiyle verilen 'Muhammedü'l-___' lakabı.</li></ol>",
+        "explanation": "Muhteşem! Tanımlardan tüm kavramları bularak gizli şifreyi kırdın!"
+      }
+    },
+    {
+      "id": "auto_game_G4-DIN-U4_cw_def",
+      "badge": "🧠 2. Aşama: Kavram Avcısı Bulmacası",
+      "title": "Tanımdan Kavramı Bul: Çapraz Bulmaca",
+      "funIntro": "Kelime kutusu artık kapalı! Bakalım tanımlardan tüm kavramları çapraz bulmacaya yerleştirebilecek misin?",
+      "activity": {
+        "type": "crossword",
+        "mode": "definition",
+        "title": "Kavram Avcısı Çapraz Bulmacası (Tanım Modu)",
+        "prompt": "Tanımları oku ve doğru kavramı çapraz bulmacaya yaz (Kelime kutusu kapalıdır!):",
+        "entries": [
+          {
+            "num": 1,
+            "word": "MEKKE",
+            "icon": "🕋",
+            "clue": "Peygamberimiz Hz. Muhammed'in (s.a.v.) 571 yılında doğduğu kutsal şehir."
+          },
+          {
+            "num": 2,
+            "word": "MEDİNE",
+            "icon": "🕌",
+            "clue": "Hicret sonrasında Peygamberimizin yerleştiği ve Mescid-i Nebevî'nin bulunduğu şehir."
+          },
+          {
+            "num": 3,
+            "word": "HİCRET",
+            "icon": "🐪",
+            "clue": "Müslümanların 622 yılında Mekke'den Medine'ye gerçekleştirdiği kutlu göç."
+          },
+          {
+            "num": 4,
+            "word": "EMİN",
+            "icon": "💎",
+            "clue": "Peygamberimize dürüstlüğü ve güvenilirliği sebebiyle verilen 'Muhammedü'l-___' lakabı."
+          }
+        ],
+        "hint": "Kesişen harfler en büyük ipucundur! İstersen '💡 1 Harf İpucu Aç' butonunu kullanabilirsin.",
+        "solutionSteps": "<ul><li><strong>1. MEKKE</strong> — Peygamberimiz Hz. Muhammed'in (s.a.v.) 571 yılında doğduğu kutsal şehir.</li><li><strong>2. MEDİNE</strong> — Hicret sonrasında Peygamberimizin yerleştiği ve Mescid-i Nebevî'nin bulunduğu şehir.</li><li><strong>3. HİCRET</strong> — Müslümanların 622 yılında Mekke'den Medine'ye gerçekleştirdiği kutlu göç.</li><li><strong>4. EMİN</strong> — Peygamberimize dürüstlüğü ve güvenilirliği sebebiyle verilen 'Muhammedü'l-___' lakabı.</li></ul>",
+        "explanation": "Bravo! Ünitenin tüm temel kavramlarını tanımlarından eksiksiz çözdün!"
+      }
     }
   ]
 }

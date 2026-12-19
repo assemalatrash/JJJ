@@ -824,6 +824,104 @@
         "answer": true,
         "explanation": "Doğru! أُساعِدُ = yardım ederim, الكِبار = büyükler."
       }
+    },
+    {
+      "id": "auto_game_G4-ARP-U7_cp_def",
+      "badge": "🔐 2. Aşama: Tanımdan Şifre Çöz",
+      "title": "Kavram Yapbozu (Tanım Modu)",
+      "funIntro": "1. Bölümde keşfettiğin terimleri şimdi sadece tanımlarından bulup ünitenin gizli şifresini kır!",
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "definition",
+        "title": "Tanımdan Şifre Çöz (Kavram Yapbozu)",
+        "prompt": "Kelime ipucu gizli! Tanımları oku, harfleri doğru dizerek ünitenin gizli şifresini aç:",
+        "items": [
+          {
+            "word": "لَوْن",
+            "icon": "🎨",
+            "clue": "Renk — Lam (ل) harfiyle başlayan kelime.",
+            "tts": {
+              "text": "لَوْن",
+              "lang": "ar-SA"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "مَطار",
+            "icon": "✈️",
+            "clue": "Havalimanı — Mim (م) harfiyle başlayan ulaşım merkezi.",
+            "tts": {
+              "text": "مَطار",
+              "lang": "ar-SA"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "نَجْم",
+            "icon": "⭐",
+            "clue": "Yıldız — Nun (ن) harfiyle başlayan gök cismi.",
+            "tts": {
+              "text": "نَجْم",
+              "lang": "ar-SA"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "قِطار",
+            "icon": "🚆",
+            "clue": "Tren — raylar üzerinde giden toplu ulaşım aracı.",
+            "tts": {
+              "text": "قِطار",
+              "lang": "ar-SA"
+            },
+            "keyIndex": 0
+          }
+        ],
+        "hint": "Tanımdaki ipuçlarına ve harf sayısına dikkat et; zorlandığında '💡 1 Harf' butonunu kullanabilirsin.",
+        "solutionSteps": "<ol><li><strong>لَوْن</strong>: Renk — Lam (ل) harfiyle başlayan kelime.</li><li><strong>مَطار</strong>: Havalimanı — Mim (م) harfiyle başlayan ulaşım merkezi.</li><li><strong>نَجْم</strong>: Yıldız — Nun (ن) harfiyle başlayan gök cismi.</li><li><strong>قِطار</strong>: Tren — raylar üzerinde giden toplu ulaşım aracı.</li></ol>",
+        "explanation": "Muhteşem! Tanımlardan tüm kavramları bularak gizli şifreyi kırdın!"
+      }
+    },
+    {
+      "id": "auto_game_G4-ARP-U7_cw_def",
+      "badge": "🧠 2. Aşama: Kavram Avcısı Bulmacası",
+      "title": "Tanımdan Kavramı Bul: Çapraz Bulmaca",
+      "funIntro": "Kelime kutusu artık kapalı! Bakalım tanımlardan tüm kavramları çapraz bulmacaya yerleştirebilecek misin?",
+      "activity": {
+        "type": "crossword",
+        "mode": "definition",
+        "title": "Kavram Avcısı Çapraz Bulmacası (Tanım Modu)",
+        "prompt": "Tanımları oku ve doğru kavramı çapraz bulmacaya yaz (Kelime kutusu kapalıdır!):",
+        "entries": [
+          {
+            "num": 1,
+            "word": "لَوْن",
+            "icon": "🎨",
+            "clue": "Renk — Lam (ل) harfiyle başlayan kelime."
+          },
+          {
+            "num": 2,
+            "word": "مَطار",
+            "icon": "✈️",
+            "clue": "Havalimanı — Mim (م) harfiyle başlayan ulaşım merkezi."
+          },
+          {
+            "num": 3,
+            "word": "نَجْم",
+            "icon": "⭐",
+            "clue": "Yıldız — Nun (ن) harfiyle başlayan gök cismi."
+          },
+          {
+            "num": 4,
+            "word": "قِطار",
+            "icon": "🚆",
+            "clue": "Tren — raylar üzerinde giden toplu ulaşım aracı."
+          }
+        ],
+        "hint": "Kesişen harfler en büyük ipucundur! İstersen '💡 1 Harf İpucu Aç' butonunu kullanabilirsin.",
+        "solutionSteps": "<ul><li><strong>1. لَوْن</strong> — Renk — Lam (ل) harfiyle başlayan kelime.</li><li><strong>2. مَطار</strong> — Havalimanı — Mim (م) harfiyle başlayan ulaşım merkezi.</li><li><strong>3. نَجْم</strong> — Yıldız — Nun (ن) harfiyle başlayan gök cismi.</li><li><strong>4. قِطار</strong> — Tren — raylar üzerinde giden toplu ulaşım aracı.</li></ul>",
+        "explanation": "Bravo! Ünitenin tüm temel kavramlarını tanımlarından eksiksiz çözdün!"
+      }
     }
   ]
 }

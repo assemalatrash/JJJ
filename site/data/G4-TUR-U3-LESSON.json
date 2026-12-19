@@ -100,6 +100,47 @@
       }
     },
     {
+      "id": "auto_game_G4-TUR-U3_cw_disc",
+      "stage": "A",
+      "badge": "🧩 1. Aşama: Keşif Bulmacası",
+      "title": "Yeni Kavramları Keşfet: Çapraz Bulmaca",
+      "curiosityHook": "Ünitede öğreneceğin temel kavramları eğlenceli bulmacayla önceden tanı!",
+      "bodyHtml": "<p>Aşağıdaki <strong>Yeni Kavramlar Kutusundan</strong> kelimeleri incele ve bulmacadaki yerlerine yerleştir. 2. Bölümde aynı kavramları bu kez sadece <em>tanımlarından</em> bulacaksın!</p>",
+      "activity": {
+        "type": "crossword",
+        "mode": "discovery",
+        "title": "Keşif Çapraz Bulmacası (Kelime Kutusu Açık)",
+        "prompt": "Önce bir ipucu satırına tıkla, sonra yukarıdaki kavram kutusundan uygun kelimeyi seç veya harfleri yaz!",
+        "entries": [
+          {
+            "num": 1,
+            "word": "DEYİM",
+            "icon": "💬",
+            "clue": "Bir durumu etkileyici anlatmak için kullanılan kalıplaşmış söz grubu (ör. etekleri zil çalmak)."
+          },
+          {
+            "num": 2,
+            "word": "ATASÖZÜ",
+            "icon": "📜",
+            "clue": "Atalarımızın deneyimlerinden süzülüp gelen, öğüt veren kalıplaşmış özlü söz."
+          },
+          {
+            "num": 3,
+            "word": "HİKÂYE",
+            "icon": "📚",
+            "clue": "Olay, yer, zaman ve kahraman unsurlarıyla kurgulanan anlatı türü."
+          },
+          {
+            "num": 4,
+            "word": "ERDEM",
+            "icon": "🌟",
+            "clue": "Dürüstlük, yardımseverlik ve adalet gibi insanı yücelten güzel ahlaki değer."
+          }
+        ],
+        "explanation": "Harika! Ünitenin 4 temel kavramını başarıyla keşfettin!"
+      }
+    },
+    {
       "stage": "B",
       "title": "Bölüm 1: Deyimler — Kalıplaşmış Anlatım Gücü",
       "svgHtml": "<svg viewBox=\"0 0 680 155\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:680px;height:auto;border-radius:14px;background:#fdf2f8;border:1px solid #f1f5f9;\"><text x=\"340.0\" y=\"29\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1e293b\">Sevilen Deyimlerimiz</text><rect x=\"20\" y=\"48\" width=\"204\" height=\"86\" rx=\"12\" fill=\"#ffffff\" stroke=\"#ec4899\" stroke-width=\"2\"/><text x=\"122.0\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#ec4899\">Kulak kesilmek</text><text x=\"122.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Çok dikkatli dinlemek</text><rect x=\"238\" y=\"48\" width=\"204\" height=\"86\" rx=\"12\" fill=\"#ffffff\" stroke=\"#ec4899\" stroke-width=\"2\"/><text x=\"340.0\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#ec4899\">Gözüne girmek</text><text x=\"340.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Sevgi ve güven kazanmak</text><rect x=\"456\" y=\"48\" width=\"204\" height=\"86\" rx=\"12\" fill=\"#ffffff\" stroke=\"#ec4899\" stroke-width=\"2\"/><text x=\"558.0\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#ec4899\">Etekleri zil çalmak</text><text x=\"558.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Çok sevinmek</text></svg>",
@@ -318,6 +359,46 @@
             "right": "Çevreyi temiz tutma uyarısı"
           }
         ]
+      }
+    },
+    {
+      "id": "auto_game_G4-TUR-U3_cp_disc",
+      "stage": "B",
+      "badge": "🎲 1. Aşama: Kavram Keşif Yapbozu",
+      "title": "Kavram Yapbozu ve Altın Şifre",
+      "curiosityHook": "Öğrendiğin kavramların harf taşlarını birleştirerek ünitenin gizli şifresini açmaya hazır mısın?",
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "discovery",
+        "title": "Kavram Keşif Yapbozu",
+        "prompt": "Harf taşlarına sırayla tıklayarak kavramları oluştur ve altın şifreyi aç!",
+        "items": [
+          {
+            "word": "DEYİM",
+            "icon": "💬",
+            "clue": "Bir durumu etkileyici anlatmak için kullanılan kalıplaşmış söz grubu (ör. etekleri zil çalmak).",
+            "keyIndex": 0
+          },
+          {
+            "word": "ATASÖZÜ",
+            "icon": "📜",
+            "clue": "Atalarımızın deneyimlerinden süzülüp gelen, öğüt veren kalıplaşmış özlü söz.",
+            "keyIndex": 0
+          },
+          {
+            "word": "HİKÂYE",
+            "icon": "📚",
+            "clue": "Olay, yer, zaman ve kahraman unsurlarıyla kurgulanan anlatı türü.",
+            "keyIndex": 0
+          },
+          {
+            "word": "ERDEM",
+            "icon": "🌟",
+            "clue": "Dürüstlük, yardımseverlik ve adalet gibi insanı yücelten güzel ahlaki değer.",
+            "keyIndex": 0
+          }
+        ],
+        "explanation": "Süper! Tüm kavram yapbozlarını başarıyla tamamladın!"
       }
     },
     {

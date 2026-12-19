@@ -767,6 +767,104 @@
         ],
         "explanation": "4. üniteyi mükemmel tamamladın!"
       }
+    },
+    {
+      "id": "auto_game_G4-ARP-U4_cp_def",
+      "badge": "🔐 2. Aşama: Tanımdan Şifre Çöz",
+      "title": "Kavram Yapbozu (Tanım Modu)",
+      "funIntro": "1. Bölümde keşfettiğin terimleri şimdi sadece tanımlarından bulup ünitenin gizli şifresini kır!",
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "definition",
+        "title": "Tanımdan Şifre Çöz (Kavram Yapbozu)",
+        "prompt": "Kelime ipucu gizli! Tanımları oku, harfleri doğru dizerek ünitenin gizli şifresini aç:",
+        "items": [
+          {
+            "word": "ساعَة",
+            "icon": "⌚",
+            "clue": "Saat — Sin (س) harfiyle başlayan zaman göstergesi.",
+            "tts": {
+              "text": "ساعَة",
+              "lang": "ar-SA"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "شَمْس",
+            "icon": "☀️",
+            "clue": "Güneş — Şın (ش) harfiyle başlayan ısı ve ışık kaynağımız.",
+            "tts": {
+              "text": "شَمْس",
+              "lang": "ar-SA"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "صَباح",
+            "icon": "🌅",
+            "clue": "Sabah — Sad (ص) harfiyle başlayan günün ilk vakti.",
+            "tts": {
+              "text": "صَباح",
+              "lang": "ar-SA"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "ضَوْء",
+            "icon": "💡",
+            "clue": "Işık — Dad (ض) harfiyle başlayan aydınlık kavramı.",
+            "tts": {
+              "text": "ضَوْء",
+              "lang": "ar-SA"
+            },
+            "keyIndex": 0
+          }
+        ],
+        "hint": "Tanımdaki ipuçlarına ve harf sayısına dikkat et; zorlandığında '💡 1 Harf' butonunu kullanabilirsin.",
+        "solutionSteps": "<ol><li><strong>ساعَة</strong>: Saat — Sin (س) harfiyle başlayan zaman göstergesi.</li><li><strong>شَمْس</strong>: Güneş — Şın (ش) harfiyle başlayan ısı ve ışık kaynağımız.</li><li><strong>صَباح</strong>: Sabah — Sad (ص) harfiyle başlayan günün ilk vakti.</li><li><strong>ضَوْء</strong>: Işık — Dad (ض) harfiyle başlayan aydınlık kavramı.</li></ol>",
+        "explanation": "Muhteşem! Tanımlardan tüm kavramları bularak gizli şifreyi kırdın!"
+      }
+    },
+    {
+      "id": "auto_game_G4-ARP-U4_cw_def",
+      "badge": "🧠 2. Aşama: Kavram Avcısı Bulmacası",
+      "title": "Tanımdan Kavramı Bul: Çapraz Bulmaca",
+      "funIntro": "Kelime kutusu artık kapalı! Bakalım tanımlardan tüm kavramları çapraz bulmacaya yerleştirebilecek misin?",
+      "activity": {
+        "type": "crossword",
+        "mode": "definition",
+        "title": "Kavram Avcısı Çapraz Bulmacası (Tanım Modu)",
+        "prompt": "Tanımları oku ve doğru kavramı çapraz bulmacaya yaz (Kelime kutusu kapalıdır!):",
+        "entries": [
+          {
+            "num": 1,
+            "word": "ساعَة",
+            "icon": "⌚",
+            "clue": "Saat — Sin (س) harfiyle başlayan zaman göstergesi."
+          },
+          {
+            "num": 2,
+            "word": "شَمْس",
+            "icon": "☀️",
+            "clue": "Güneş — Şın (ش) harfiyle başlayan ısı ve ışık kaynağımız."
+          },
+          {
+            "num": 3,
+            "word": "صَباح",
+            "icon": "🌅",
+            "clue": "Sabah — Sad (ص) harfiyle başlayan günün ilk vakti."
+          },
+          {
+            "num": 4,
+            "word": "ضَوْء",
+            "icon": "💡",
+            "clue": "Işık — Dad (ض) harfiyle başlayan aydınlık kavramı."
+          }
+        ],
+        "hint": "Kesişen harfler en büyük ipucundur! İstersen '💡 1 Harf İpucu Aç' butonunu kullanabilirsin.",
+        "solutionSteps": "<ul><li><strong>1. ساعَة</strong> — Saat — Sin (س) harfiyle başlayan zaman göstergesi.</li><li><strong>2. شَمْس</strong> — Güneş — Şın (ش) harfiyle başlayan ısı ve ışık kaynağımız.</li><li><strong>3. صَباح</strong> — Sabah — Sad (ص) harfiyle başlayan günün ilk vakti.</li><li><strong>4. ضَوْء</strong> — Işık — Dad (ض) harfiyle başlayan aydınlık kavramı.</li></ul>",
+        "explanation": "Bravo! Ünitenin tüm temel kavramlarını tanımlarından eksiksiz çözdün!"
+      }
     }
   ]
 }

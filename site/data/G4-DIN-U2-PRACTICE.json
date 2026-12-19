@@ -658,6 +658,88 @@
         "answerIndex": 3,
         "explanation": "6 iman şartı, 5 İslam şartı ve 114 sure tamamen doğrudur."
       }
+    },
+    {
+      "id": "auto_game_G4-DIN-U2_cp_def",
+      "badge": "🔐 2. Aşama: Tanımdan Şifre Çöz",
+      "title": "Kavram Yapbozu (Tanım Modu)",
+      "funIntro": "1. Bölümde keşfettiğin terimleri şimdi sadece tanımlarından bulup ünitenin gizli şifresini kır!",
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "definition",
+        "title": "Tanımdan Şifre Çöz (Kavram Yapbozu)",
+        "prompt": "Kelime ipucu gizli! Tanımları oku, harfleri doğru dizerek ünitenin gizli şifresini aç:",
+        "items": [
+          {
+            "word": "İMAN",
+            "icon": "💖",
+            "clue": "Allah'ın varlığına, birliğine ve altı temel inanç esasına kalpten inanma.",
+            "keyIndex": 0
+          },
+          {
+            "word": "NAMAZ",
+            "icon": "🕌",
+            "clue": "Günde beş vakit kılınan ve dinin direği sayılan temel ibadet.",
+            "keyIndex": 0
+          },
+          {
+            "word": "ORUÇ",
+            "icon": "🌙",
+            "clue": "Ramazan ayında imsaktan iftara kadar yeme-içmeden uzak durarak yapılan ibadet.",
+            "keyIndex": 0
+          },
+          {
+            "word": "ZEKÂT",
+            "icon": "🤲",
+            "clue": "Dinî açıdan zengin Müslümanların yılda bir kez ihtiyaç sahipleriyle paylaşımı.",
+            "keyIndex": 0
+          }
+        ],
+        "hint": "Tanımdaki ipuçlarına ve harf sayısına dikkat et; zorlandığında '💡 1 Harf' butonunu kullanabilirsin.",
+        "solutionSteps": "<ol><li><strong>İMAN</strong>: Allah'ın varlığına, birliğine ve altı temel inanç esasına kalpten inanma.</li><li><strong>NAMAZ</strong>: Günde beş vakit kılınan ve dinin direği sayılan temel ibadet.</li><li><strong>ORUÇ</strong>: Ramazan ayında imsaktan iftara kadar yeme-içmeden uzak durarak yapılan ibadet.</li><li><strong>ZEKÂT</strong>: Dinî açıdan zengin Müslümanların yılda bir kez ihtiyaç sahipleriyle paylaşımı.</li></ol>",
+        "explanation": "Muhteşem! Tanımlardan tüm kavramları bularak gizli şifreyi kırdın!"
+      }
+    },
+    {
+      "id": "auto_game_G4-DIN-U2_cw_def",
+      "badge": "🧠 2. Aşama: Kavram Avcısı Bulmacası",
+      "title": "Tanımdan Kavramı Bul: Çapraz Bulmaca",
+      "funIntro": "Kelime kutusu artık kapalı! Bakalım tanımlardan tüm kavramları çapraz bulmacaya yerleştirebilecek misin?",
+      "activity": {
+        "type": "crossword",
+        "mode": "definition",
+        "title": "Kavram Avcısı Çapraz Bulmacası (Tanım Modu)",
+        "prompt": "Tanımları oku ve doğru kavramı çapraz bulmacaya yaz (Kelime kutusu kapalıdır!):",
+        "entries": [
+          {
+            "num": 1,
+            "word": "İMAN",
+            "icon": "💖",
+            "clue": "Allah'ın varlığına, birliğine ve altı temel inanç esasına kalpten inanma."
+          },
+          {
+            "num": 2,
+            "word": "NAMAZ",
+            "icon": "🕌",
+            "clue": "Günde beş vakit kılınan ve dinin direği sayılan temel ibadet."
+          },
+          {
+            "num": 3,
+            "word": "ORUÇ",
+            "icon": "🌙",
+            "clue": "Ramazan ayında imsaktan iftara kadar yeme-içmeden uzak durarak yapılan ibadet."
+          },
+          {
+            "num": 4,
+            "word": "ZEKÂT",
+            "icon": "🤲",
+            "clue": "Dinî açıdan zengin Müslümanların yılda bir kez ihtiyaç sahipleriyle paylaşımı."
+          }
+        ],
+        "hint": "Kesişen harfler en büyük ipucundur! İstersen '💡 1 Harf İpucu Aç' butonunu kullanabilirsin.",
+        "solutionSteps": "<ul><li><strong>1. İMAN</strong> — Allah'ın varlığına, birliğine ve altı temel inanç esasına kalpten inanma.</li><li><strong>2. NAMAZ</strong> — Günde beş vakit kılınan ve dinin direği sayılan temel ibadet.</li><li><strong>3. ORUÇ</strong> — Ramazan ayında imsaktan iftara kadar yeme-içmeden uzak durarak yapılan ibadet.</li><li><strong>4. ZEKÂT</strong> — Dinî açıdan zengin Müslümanların yılda bir kez ihtiyaç sahipleriyle paylaşımı.</li></ul>",
+        "explanation": "Bravo! Ünitenin tüm temel kavramlarını tanımlarından eksiksiz çözdün!"
+      }
     }
   ]
 }

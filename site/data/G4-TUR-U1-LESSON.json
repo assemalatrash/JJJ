@@ -101,6 +101,47 @@
       }
     },
     {
+      "id": "auto_game_G4-TUR-U1_cw_disc",
+      "stage": "A",
+      "badge": "🧩 1. Aşama: Keşif Bulmacası",
+      "title": "Yeni Kavramları Keşfet: Çapraz Bulmaca",
+      "curiosityHook": "Ünitede öğreneceğin temel kavramları eğlenceli bulmacayla önceden tanı!",
+      "bodyHtml": "<p>Aşağıdaki <strong>Yeni Kavramlar Kutusundan</strong> kelimeleri incele ve bulmacadaki yerlerine yerleştir. 2. Bölümde aynı kavramları bu kez sadece <em>tanımlarından</em> bulacaksın!</p>",
+      "activity": {
+        "type": "crossword",
+        "mode": "discovery",
+        "title": "Keşif Çapraz Bulmacası (Kelime Kutusu Açık)",
+        "prompt": "Önce bir ipucu satırına tıkla, sonra yukarıdaki kavram kutusundan uygun kelimeyi seç veya harfleri yaz!",
+        "entries": [
+          {
+            "num": 1,
+            "word": "SÖZLÜK",
+            "icon": "📖",
+            "clue": "Kelimelerin anlamlarını alfabetik sıraya göre bulduğumuz başvuru kitabı."
+          },
+          {
+            "num": 2,
+            "word": "EŞANLAM",
+            "icon": "🔄",
+            "clue": "Yazılışları farklı ama anlamları aynı olan kelimeler (ör. okul–mektep)."
+          },
+          {
+            "num": 3,
+            "word": "ZITANLAM",
+            "icon": "⚖️",
+            "clue": "Anlamca birbirinin tam tersi olan kelimeler (ör. sıcak–soğuk)."
+          },
+          {
+            "num": 4,
+            "word": "ANAFİKİR",
+            "icon": "💡",
+            "clue": "Bir metnin okuyucuya vermek istediği temel mesaj veya ders."
+          }
+        ],
+        "explanation": "Harika! Ünitenin 4 temel kavramını başarıyla keşfettin!"
+      }
+    },
+    {
       "stage": "B",
       "title": "Bölüm 1: Sözlük Sırası ve Bağlamdan Anlam Tahmini",
       "svgHtml": "<svg viewBox=\"0 0 680 155\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:680px;height:auto;border-radius:14px;background:#fdf2f8;border:1px solid #f1f5f9;\"><text x=\"340.0\" y=\"29\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#1e293b\">Örnek Alfabetik Sıralama</text><rect x=\"20\" y=\"48\" width=\"149\" height=\"86\" rx=\"12\" fill=\"#ffffff\" stroke=\"#db2777\" stroke-width=\"2\"/><text x=\"94.5\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#db2777\">1. sıra</text><text x=\"94.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">bahçe</text><rect x=\"183\" y=\"48\" width=\"149\" height=\"86\" rx=\"12\" fill=\"#ffffff\" stroke=\"#db2777\" stroke-width=\"2\"/><text x=\"257.5\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#db2777\">2. sıra</text><text x=\"257.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">balon</text><rect x=\"346\" y=\"48\" width=\"149\" height=\"86\" rx=\"12\" fill=\"#ffffff\" stroke=\"#db2777\" stroke-width=\"2\"/><text x=\"420.5\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#db2777\">3. sıra</text><text x=\"420.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">bayrak</text><rect x=\"509\" y=\"48\" width=\"149\" height=\"86\" rx=\"12\" fill=\"#ffffff\" stroke=\"#db2777\" stroke-width=\"2\"/><text x=\"583.5\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#db2777\">4. sıra</text><text x=\"583.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">bulut</text></svg>",
@@ -345,6 +386,46 @@
           "!"
         ],
         "answerIndex": 3
+      }
+    },
+    {
+      "id": "auto_game_G4-TUR-U1_cp_disc",
+      "stage": "B",
+      "badge": "🎲 1. Aşama: Kavram Keşif Yapbozu",
+      "title": "Kavram Yapbozu ve Altın Şifre",
+      "curiosityHook": "Öğrendiğin kavramların harf taşlarını birleştirerek ünitenin gizli şifresini açmaya hazır mısın?",
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "discovery",
+        "title": "Kavram Keşif Yapbozu",
+        "prompt": "Harf taşlarına sırayla tıklayarak kavramları oluştur ve altın şifreyi aç!",
+        "items": [
+          {
+            "word": "SÖZLÜK",
+            "icon": "📖",
+            "clue": "Kelimelerin anlamlarını alfabetik sıraya göre bulduğumuz başvuru kitabı.",
+            "keyIndex": 0
+          },
+          {
+            "word": "EŞANLAM",
+            "icon": "🔄",
+            "clue": "Yazılışları farklı ama anlamları aynı olan kelimeler (ör. okul–mektep).",
+            "keyIndex": 0
+          },
+          {
+            "word": "ZITANLAM",
+            "icon": "⚖️",
+            "clue": "Anlamca birbirinin tam tersi olan kelimeler (ör. sıcak–soğuk).",
+            "keyIndex": 0
+          },
+          {
+            "word": "ANAFİKİR",
+            "icon": "💡",
+            "clue": "Bir metnin okuyucuya vermek istediği temel mesaj veya ders.",
+            "keyIndex": 0
+          }
+        ],
+        "explanation": "Süper! Tüm kavram yapbozlarını başarıyla tamamladın!"
       }
     },
     {

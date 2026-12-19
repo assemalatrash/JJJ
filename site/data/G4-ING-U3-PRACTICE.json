@@ -726,6 +726,104 @@
         "solutionSteps": "<ol><li><b>football</b> müzik aleti değildir.</li></ol>",
         "explanation": "Süper! <b>football</b>."
       }
+    },
+    {
+      "id": "auto_game_G4-ING-U3_cp_def",
+      "badge": "🔐 2. Aşama: Tanımdan Şifre Çöz",
+      "title": "Kavram Yapbozu (Tanım Modu)",
+      "funIntro": "1. Bölümde keşfettiğin terimleri şimdi sadece tanımlarından bulup ünitenin gizli şifresini kır!",
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "definition",
+        "title": "Tanımdan Şifre Çöz (Kavram Yapbozu)",
+        "prompt": "Kelime ipucu gizli! Tanımları oku, harfleri doğru dizerek ünitenin gizli şifresini aç:",
+        "items": [
+          {
+            "word": "CLIMB",
+            "icon": "🧗",
+            "clue": "Tırmanmak — 'He can ___ a tree!' cümlesindeki yetenek.",
+            "tts": {
+              "text": "climb",
+              "lang": "en-US"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "DRIVE",
+            "icon": "🚗",
+            "clue": "Araba sürmek — 'She can ___ a car!' eylemi.",
+            "tts": {
+              "text": "drive",
+              "lang": "en-US"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "JUMP",
+            "icon": "🦘",
+            "clue": "Zıplamak — yükseğe sıçrama yeteneği.",
+            "tts": {
+              "text": "jump",
+              "lang": "en-US"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "GUITAR",
+            "icon": "🎸",
+            "clue": "Gitar — 'I can play the ___' cümlesindeki müzik aleti.",
+            "tts": {
+              "text": "guitar",
+              "lang": "en-US"
+            },
+            "keyIndex": 0
+          }
+        ],
+        "hint": "Tanımdaki ipuçlarına ve harf sayısına dikkat et; zorlandığında '💡 1 Harf' butonunu kullanabilirsin.",
+        "solutionSteps": "<ol><li><strong>CLIMB</strong>: Tırmanmak — 'He can ___ a tree!' cümlesindeki yetenek.</li><li><strong>DRIVE</strong>: Araba sürmek — 'She can ___ a car!' eylemi.</li><li><strong>JUMP</strong>: Zıplamak — yükseğe sıçrama yeteneği.</li><li><strong>GUITAR</strong>: Gitar — 'I can play the ___' cümlesindeki müzik aleti.</li></ol>",
+        "explanation": "Muhteşem! Tanımlardan tüm kavramları bularak gizli şifreyi kırdın!"
+      }
+    },
+    {
+      "id": "auto_game_G4-ING-U3_cw_def",
+      "badge": "🧠 2. Aşama: Kavram Avcısı Bulmacası",
+      "title": "Tanımdan Kavramı Bul: Çapraz Bulmaca",
+      "funIntro": "Kelime kutusu artık kapalı! Bakalım tanımlardan tüm kavramları çapraz bulmacaya yerleştirebilecek misin?",
+      "activity": {
+        "type": "crossword",
+        "mode": "definition",
+        "title": "Kavram Avcısı Çapraz Bulmacası (Tanım Modu)",
+        "prompt": "Tanımları oku ve doğru kavramı çapraz bulmacaya yaz (Kelime kutusu kapalıdır!):",
+        "entries": [
+          {
+            "num": 1,
+            "word": "CLIMB",
+            "icon": "🧗",
+            "clue": "Tırmanmak — 'He can ___ a tree!' cümlesindeki yetenek."
+          },
+          {
+            "num": 2,
+            "word": "DRIVE",
+            "icon": "🚗",
+            "clue": "Araba sürmek — 'She can ___ a car!' eylemi."
+          },
+          {
+            "num": 3,
+            "word": "JUMP",
+            "icon": "🦘",
+            "clue": "Zıplamak — yükseğe sıçrama yeteneği."
+          },
+          {
+            "num": 4,
+            "word": "GUITAR",
+            "icon": "🎸",
+            "clue": "Gitar — 'I can play the ___' cümlesindeki müzik aleti."
+          }
+        ],
+        "hint": "Kesişen harfler en büyük ipucundur! İstersen '💡 1 Harf İpucu Aç' butonunu kullanabilirsin.",
+        "solutionSteps": "<ul><li><strong>1. CLIMB</strong> — Tırmanmak — 'He can ___ a tree!' cümlesindeki yetenek.</li><li><strong>2. DRIVE</strong> — Araba sürmek — 'She can ___ a car!' eylemi.</li><li><strong>3. JUMP</strong> — Zıplamak — yükseğe sıçrama yeteneği.</li><li><strong>4. GUITAR</strong> — Gitar — 'I can play the ___' cümlesindeki müzik aleti.</li></ul>",
+        "explanation": "Bravo! Ünitenin tüm temel kavramlarını tanımlarından eksiksiz çözdün!"
+      }
     }
   ]
 }

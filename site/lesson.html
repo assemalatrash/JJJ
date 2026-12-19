@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>1. Bölüm: Hazırlık ve Ders — JJJ</title>
-  <link rel="stylesheet" href="css/theme.css?v=20261219b" />
+  <link rel="stylesheet" href="css/theme.css?v=20261219c" />
 </head>
 <body>
   <header class="topbar">
@@ -46,9 +46,9 @@
 
   <footer class="site-footer" id="siteFooter"></footer>
 
-  <script src="js/config.js?v=20261219b"></script>
-  <script src="js/engine-core.js?v=20261219b"></script>
-  <script src="js/live-sims.js?v=20261219b"></script>
+  <script src="js/config.js?v=20261219c"></script>
+  <script src="js/engine-core.js?v=20261219c"></script>
+  <script src="js/live-sims.js?v=20261219c"></script>
   <script>
     (async function () {
       const sectionStartedAt = Date.now();
@@ -126,6 +126,9 @@
         }
         if (s.tts) {
           html += AssemEngine.tts.renderAudioBar(s.tts);
+        } else if (data.meta && data.meta.lang === "tr" && (s.bodyHtml || s.curiosityHook)) {
+          const readText = [s.title, s.curiosityHook, s.bodyHtml].filter(Boolean).join(". ");
+          html += AssemEngine.tts.renderAudioBar({ text: readText, lang: "tr-TR", label: "Slaytı Sesli Dinle (Türkçe)" });
         }
         if (s.bodyHtml) {
           html += `<div style="font-size:1.02rem;">${AssemEngine.formatMathHtml(s.bodyHtml)}</div>`;

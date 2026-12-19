@@ -89,6 +89,47 @@
       }
     },
     {
+      "id": "auto_game_G4-SOS-U1_cw_disc",
+      "stage": "A",
+      "badge": "🧩 1. Aşama: Keşif Bulmacası",
+      "title": "Yeni Kavramları Keşfet: Çapraz Bulmaca",
+      "curiosityHook": "Ünitede öğreneceğin temel kavramları eğlenceli bulmacayla önceden tanı!",
+      "bodyHtml": "<p>Aşağıdaki <strong>Yeni Kavramlar Kutusundan</strong> kelimeleri incele ve bulmacadaki yerlerine yerleştir. 2. Bölümde aynı kavramları bu kez sadece <em>tanımlarından</em> bulacaksın!</p>",
+      "activity": {
+        "type": "crossword",
+        "mode": "discovery",
+        "title": "Keşif Çapraz Bulmacası (Kelime Kutusu Açık)",
+        "prompt": "Önce bir ipucu satırına tıkla, sonra yukarıdaki kavram kutusundan uygun kelimeyi seç veya harfleri yaz!",
+        "entries": [
+          {
+            "num": 1,
+            "word": "KİMLİK",
+            "icon": "🪪",
+            "clue": "Türkiye Cumhuriyeti vatandaşlığımızı ve kişisel bilgilerimizi gösteren resmî belge."
+          },
+          {
+            "num": 2,
+            "word": "EMPATİ",
+            "icon": "💛",
+            "clue": "Kendimizi karşımızdaki kişinin yerine koyarak onun duygularını anlamaya çalışma."
+          },
+          {
+            "num": 3,
+            "word": "YETENEK",
+            "icon": "🌟",
+            "clue": "Bir kişinin müzik, spor veya resim gibi bir alanda gösterdiği doğal beceri."
+          },
+          {
+            "num": 4,
+            "word": "KRONOLOJİ",
+            "icon": "⏳",
+            "clue": "Yaşamımızdaki veya tarihteki olayların oluş sırasına göre dizilmesi."
+          }
+        ],
+        "explanation": "Harika! Ünitenin 4 temel kavramını başarıyla keşfettin!"
+      }
+    },
+    {
       "stage": "B",
       "title": "T.C. Kimlik Kartının Ön ve Arka Yüzü",
       "svgHtml": "<svg viewBox=\"0 0 640 240\" width=\"100%\" style=\"max-width:640px;display:block;margin:12px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"15\" width=\"295\" height=\"205\" rx=\"14\" fill=\"#ecfdf5\" stroke=\"#10b981\" stroke-width=\"2.5\"/><rect x=\"10\" y=\"15\" width=\"295\" height=\"36\" rx=\"12\" fill=\"#059669\"/><text x=\"157\" y=\"38\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"13\" font-weight=\"bold\" font-family=\"sans-serif\">ÖN YÜZ — KİMLİK KARTI</text><rect x=\"26\" y=\"66\" width=\"68\" height=\"84\" rx=\"8\" fill=\"#d1fae5\" stroke=\"#059669\" stroke-width=\"1.5\"/><circle cx=\"60\" cy=\"95\" r=\"15\" fill=\"#10b981\"/><path d=\"M38 138 Q60 116 82 138\" fill=\"#10b981\"/><text x=\"60\" y=\"165\" text-anchor=\"middle\" fill=\"#065f46\" font-size=\"10\" font-family=\"sans-serif\">15 yaşta fotoğraf</text><text x=\"108\" y=\"80\" fill=\"#064e3b\" font-size=\"11\" font-weight=\"bold\" font-family=\"sans-serif\">• T.C. Kimlik No (11 Rakam)</text><text x=\"108\" y=\"102\" fill=\"#064e3b\" font-size=\"11\" font-family=\"sans-serif\">• Adı ve Soyadı</text><text x=\"108\" y=\"124\" fill=\"#064e3b\" font-size=\"11\" font-family=\"sans-serif\">• Doğum Tarihi &amp; Cinsiyet</text><text x=\"108\" y=\"146\" fill=\"#064e3b\" font-size=\"11\" font-family=\"sans-serif\">• Seri No &amp; Son Geçerlilik</text><text x=\"108\" y=\"168\" fill=\"#064e3b\" font-size=\"11\" font-family=\"sans-serif\">• Uyruk (T.C. / TUR)</text><text x=\"157\" y=\"202\" text-anchor=\"middle\" fill=\"#047857\" font-size=\"11\" font-weight=\"bold\" font-family=\"sans-serif\">Parmak izi gibi benzersiz numara!</text><rect x=\"335\" y=\"15\" width=\"295\" height=\"205\" rx=\"14\" fill=\"#f0fdf4\" stroke=\"#0d9488\" stroke-width=\"2.5\"/><rect x=\"335\" y=\"15\" width=\"295\" height=\"36\" rx=\"12\" fill=\"#0d9488\"/><text x=\"482\" y=\"38\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"13\" font-weight=\"bold\" font-family=\"sans-serif\">ARKA YÜZ — ÇİP VE BARKOD</text><rect x=\"355\" y=\"70\" width=\"54\" height=\"42\" rx=\"6\" fill=\"#fbbf24\" stroke=\"#b45309\" stroke-width=\"2\"/><line x1=\"355\" y1=\"84\" x2=\"409\" y2=\"84\" stroke=\"#b45309\" stroke-width=\"1.5\"/><line x1=\"355\" y1=\"98\" x2=\"409\" y2=\"98\" stroke=\"#b45309\" stroke-width=\"1.5\"/><line x1=\"373\" y1=\"70\" x2=\"373\" y2=\"112\" stroke=\"#b45309\" stroke-width=\"1.5\"/><line x1=\"391\" y1=\"70\" x2=\"391\" y2=\"112\" stroke=\"#b45309\" stroke-width=\"1.5\"/><text x=\"382\" y=\"128\" text-anchor=\"middle\" fill=\"#92400e\" font-size=\"10\" font-weight=\"bold\" font-family=\"sans-serif\">Akıllı Çip</text><text x=\"424\" y=\"84\" fill=\"#134e4a\" font-size=\"11\" font-weight=\"bold\" font-family=\"sans-serif\">• Anne ve Baba Adı</text><text x=\"424\" y=\"106\" fill=\"#134e4a\" font-size=\"11\" font-family=\"sans-serif\">• Veren Makam (İçişleri Bak.)</text><text x=\"424\" y=\"128\" fill=\"#134e4a\" font-size=\"11\" font-family=\"sans-serif\">• Kimliğe Özgü Barkod</text><text x=\"424\" y=\"150\" fill=\"#134e4a\" font-size=\"11\" font-family=\"sans-serif\">• Çipte: Kan grubu, il/ilçe</text><rect x=\"355\" y=\"168\" width=\"255\" height=\"34\" rx=\"6\" fill=\"#ccfbf1\" stroke=\"#0d9488\"/><text x=\"482\" y=\"189\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"11\" font-weight=\"bold\" font-family=\"sans-serif\">Güvenli • Dayanıklı • 10 Yıl Geçerli</text></svg>",
@@ -309,6 +350,46 @@
         ],
         "answerIndex": 0,
         "explanation": "Farklı görüşleri saygıyla dinleyip ortak karara uymak birlik duygusunu korur."
+      }
+    },
+    {
+      "id": "auto_game_G4-SOS-U1_cp_disc",
+      "stage": "B",
+      "badge": "🎲 1. Aşama: Kavram Keşif Yapbozu",
+      "title": "Kavram Yapbozu ve Altın Şifre",
+      "curiosityHook": "Öğrendiğin kavramların harf taşlarını birleştirerek ünitenin gizli şifresini açmaya hazır mısın?",
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "discovery",
+        "title": "Kavram Keşif Yapbozu",
+        "prompt": "Harf taşlarına sırayla tıklayarak kavramları oluştur ve altın şifreyi aç!",
+        "items": [
+          {
+            "word": "KİMLİK",
+            "icon": "🪪",
+            "clue": "Türkiye Cumhuriyeti vatandaşlığımızı ve kişisel bilgilerimizi gösteren resmî belge.",
+            "keyIndex": 0
+          },
+          {
+            "word": "EMPATİ",
+            "icon": "💛",
+            "clue": "Kendimizi karşımızdaki kişinin yerine koyarak onun duygularını anlamaya çalışma.",
+            "keyIndex": 0
+          },
+          {
+            "word": "YETENEK",
+            "icon": "🌟",
+            "clue": "Bir kişinin müzik, spor veya resim gibi bir alanda gösterdiği doğal beceri.",
+            "keyIndex": 0
+          },
+          {
+            "word": "KRONOLOJİ",
+            "icon": "⏳",
+            "clue": "Yaşamımızdaki veya tarihteki olayların oluş sırasına göre dizilmesi.",
+            "keyIndex": 0
+          }
+        ],
+        "explanation": "Süper! Tüm kavram yapbozlarını başarıyla tamamladın!"
       }
     },
     {

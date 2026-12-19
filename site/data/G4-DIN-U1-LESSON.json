@@ -94,6 +94,47 @@
       }
     },
     {
+      "id": "auto_game_G4-DIN-U1_cw_disc",
+      "stage": "A",
+      "badge": "🧩 1. Aşama: Keşif Bulmacası",
+      "title": "Yeni Kavramları Keşfet: Çapraz Bulmaca",
+      "curiosityHook": "Ünitede öğreneceğin temel kavramları eğlenceli bulmacayla önceden tanı!",
+      "bodyHtml": "<p>Aşağıdaki <strong>Yeni Kavramlar Kutusundan</strong> kelimeleri incele ve bulmacadaki yerlerine yerleştir. 2. Bölümde aynı kavramları bu kez sadece <em>tanımlarından</em> bulacaksın!</p>",
+      "activity": {
+        "type": "crossword",
+        "mode": "discovery",
+        "title": "Keşif Çapraz Bulmacası (Kelime Kutusu Açık)",
+        "prompt": "Önce bir ipucu satırına tıkla, sonra yukarıdaki kavram kutusundan uygun kelimeyi seç veya harfleri yaz!",
+        "entries": [
+          {
+            "num": 1,
+            "word": "BESMELE",
+            "icon": "✨",
+            "clue": "İyi ve güzel her işe başlarken söylediğimiz 'Bismillahirrahmanirrahim' ifadesi."
+          },
+          {
+            "num": 2,
+            "word": "ŞÜKÜR",
+            "icon": "🤲",
+            "clue": "Allah'ın bize verdiği nimetlere karşı gönülden teşekkür etme."
+          },
+          {
+            "num": 3,
+            "word": "SELAM",
+            "icon": "🤝",
+            "clue": "Karşılaştığımız insanlara barış ve esenlik dileme ifadesi."
+          },
+          {
+            "num": 4,
+            "word": "TEKBİR",
+            "icon": "🕌",
+            "clue": "'Allahü ekber' diyerek Allah'ın yüceliğini anma ifadesi."
+          }
+        ],
+        "explanation": "Harika! Ünitenin 4 temel kavramını başarıyla keşfettin!"
+      }
+    },
+    {
       "stage": "B",
       "title": "Din, Allah ve Peygamber Kavramları",
       "bodyHtml": "<div class='info-card'><p><strong>Din:</strong> Allah tarafından peygamberler aracılığıyla insanlara gönderilen, onları dünyada ve ahirette mutluluğa ulaştıran kurallar bütünüdür. Bizim dinimiz <strong>İslam</strong>, bu dine inanan kişi <strong>Müslüman</strong>dır.</p><p><strong>Allah (cc):</strong> Evreni yaratan, tek olan, her şeyi bilen, gören, işiten ve affedici olandır. <em>cc (Cellecelalüh)</em> 'Şanı yüce olan' demektir.</p><p><strong>Peygamber:</strong> Allah'ın mesajlarını insanlara ulaştıran elçidir. İlk insan ve ilk peygamber <strong>Hz. Âdem (as)</strong>, son peygamber <strong>Hz. Muhammed (sav)</strong>'dir. Kur'an'da 25 peygamberin adı geçer.</p></div>",
@@ -316,6 +357,46 @@
         ],
         "answerIndex": 0,
         "explanation": "'Ve celle senâük' cümlesi yalnızca cenaze namazında eklenir."
+      }
+    },
+    {
+      "id": "auto_game_G4-DIN-U1_cp_disc",
+      "stage": "B",
+      "badge": "🎲 1. Aşama: Kavram Keşif Yapbozu",
+      "title": "Kavram Yapbozu ve Altın Şifre",
+      "curiosityHook": "Öğrendiğin kavramların harf taşlarını birleştirerek ünitenin gizli şifresini açmaya hazır mısın?",
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "discovery",
+        "title": "Kavram Keşif Yapbozu",
+        "prompt": "Harf taşlarına sırayla tıklayarak kavramları oluştur ve altın şifreyi aç!",
+        "items": [
+          {
+            "word": "BESMELE",
+            "icon": "✨",
+            "clue": "İyi ve güzel her işe başlarken söylediğimiz 'Bismillahirrahmanirrahim' ifadesi.",
+            "keyIndex": 0
+          },
+          {
+            "word": "ŞÜKÜR",
+            "icon": "🤲",
+            "clue": "Allah'ın bize verdiği nimetlere karşı gönülden teşekkür etme.",
+            "keyIndex": 0
+          },
+          {
+            "word": "SELAM",
+            "icon": "🤝",
+            "clue": "Karşılaştığımız insanlara barış ve esenlik dileme ifadesi.",
+            "keyIndex": 0
+          },
+          {
+            "word": "TEKBİR",
+            "icon": "🕌",
+            "clue": "'Allahü ekber' diyerek Allah'ın yüceliğini anma ifadesi.",
+            "keyIndex": 0
+          }
+        ],
+        "explanation": "Süper! Tüm kavram yapbozlarını başarıyla tamamladın!"
       }
     },
     {

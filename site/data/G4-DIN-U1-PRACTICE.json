@@ -661,6 +661,88 @@
         "answerIndex": 0,
         "explanation": "Başlarken besmele, bitirince şükür, vedalaşırken emanet duası söylenir."
       }
+    },
+    {
+      "id": "auto_game_G4-DIN-U1_cp_def",
+      "badge": "🔐 2. Aşama: Tanımdan Şifre Çöz",
+      "title": "Kavram Yapbozu (Tanım Modu)",
+      "funIntro": "1. Bölümde keşfettiğin terimleri şimdi sadece tanımlarından bulup ünitenin gizli şifresini kır!",
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "definition",
+        "title": "Tanımdan Şifre Çöz (Kavram Yapbozu)",
+        "prompt": "Kelime ipucu gizli! Tanımları oku, harfleri doğru dizerek ünitenin gizli şifresini aç:",
+        "items": [
+          {
+            "word": "BESMELE",
+            "icon": "✨",
+            "clue": "İyi ve güzel her işe başlarken söylediğimiz 'Bismillahirrahmanirrahim' ifadesi.",
+            "keyIndex": 0
+          },
+          {
+            "word": "ŞÜKÜR",
+            "icon": "🤲",
+            "clue": "Allah'ın bize verdiği nimetlere karşı gönülden teşekkür etme.",
+            "keyIndex": 0
+          },
+          {
+            "word": "SELAM",
+            "icon": "🤝",
+            "clue": "Karşılaştığımız insanlara barış ve esenlik dileme ifadesi.",
+            "keyIndex": 0
+          },
+          {
+            "word": "TEKBİR",
+            "icon": "🕌",
+            "clue": "'Allahü ekber' diyerek Allah'ın yüceliğini anma ifadesi.",
+            "keyIndex": 0
+          }
+        ],
+        "hint": "Tanımdaki ipuçlarına ve harf sayısına dikkat et; zorlandığında '💡 1 Harf' butonunu kullanabilirsin.",
+        "solutionSteps": "<ol><li><strong>BESMELE</strong>: İyi ve güzel her işe başlarken söylediğimiz 'Bismillahirrahmanirrahim' ifadesi.</li><li><strong>ŞÜKÜR</strong>: Allah'ın bize verdiği nimetlere karşı gönülden teşekkür etme.</li><li><strong>SELAM</strong>: Karşılaştığımız insanlara barış ve esenlik dileme ifadesi.</li><li><strong>TEKBİR</strong>: 'Allahü ekber' diyerek Allah'ın yüceliğini anma ifadesi.</li></ol>",
+        "explanation": "Muhteşem! Tanımlardan tüm kavramları bularak gizli şifreyi kırdın!"
+      }
+    },
+    {
+      "id": "auto_game_G4-DIN-U1_cw_def",
+      "badge": "🧠 2. Aşama: Kavram Avcısı Bulmacası",
+      "title": "Tanımdan Kavramı Bul: Çapraz Bulmaca",
+      "funIntro": "Kelime kutusu artık kapalı! Bakalım tanımlardan tüm kavramları çapraz bulmacaya yerleştirebilecek misin?",
+      "activity": {
+        "type": "crossword",
+        "mode": "definition",
+        "title": "Kavram Avcısı Çapraz Bulmacası (Tanım Modu)",
+        "prompt": "Tanımları oku ve doğru kavramı çapraz bulmacaya yaz (Kelime kutusu kapalıdır!):",
+        "entries": [
+          {
+            "num": 1,
+            "word": "BESMELE",
+            "icon": "✨",
+            "clue": "İyi ve güzel her işe başlarken söylediğimiz 'Bismillahirrahmanirrahim' ifadesi."
+          },
+          {
+            "num": 2,
+            "word": "ŞÜKÜR",
+            "icon": "🤲",
+            "clue": "Allah'ın bize verdiği nimetlere karşı gönülden teşekkür etme."
+          },
+          {
+            "num": 3,
+            "word": "SELAM",
+            "icon": "🤝",
+            "clue": "Karşılaştığımız insanlara barış ve esenlik dileme ifadesi."
+          },
+          {
+            "num": 4,
+            "word": "TEKBİR",
+            "icon": "🕌",
+            "clue": "'Allahü ekber' diyerek Allah'ın yüceliğini anma ifadesi."
+          }
+        ],
+        "hint": "Kesişen harfler en büyük ipucundur! İstersen '💡 1 Harf İpucu Aç' butonunu kullanabilirsin.",
+        "solutionSteps": "<ul><li><strong>1. BESMELE</strong> — İyi ve güzel her işe başlarken söylediğimiz 'Bismillahirrahmanirrahim' ifadesi.</li><li><strong>2. ŞÜKÜR</strong> — Allah'ın bize verdiği nimetlere karşı gönülden teşekkür etme.</li><li><strong>3. SELAM</strong> — Karşılaştığımız insanlara barış ve esenlik dileme ifadesi.</li><li><strong>4. TEKBİR</strong> — 'Allahü ekber' diyerek Allah'ın yüceliğini anma ifadesi.</li></ul>",
+        "explanation": "Bravo! Ünitenin tüm temel kavramlarını tanımlarından eksiksiz çözdün!"
+      }
     }
   ]
 }

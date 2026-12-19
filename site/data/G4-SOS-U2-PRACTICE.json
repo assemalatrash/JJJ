@@ -654,6 +654,88 @@
         ],
         "explanation": "Harika bir performans! 2. Ünite tamamlandı!"
       }
+    },
+    {
+      "id": "auto_game_G4-SOS-U2_cp_def",
+      "badge": "🔐 2. Aşama: Tanımdan Şifre Çöz",
+      "title": "Kavram Yapbozu (Tanım Modu)",
+      "funIntro": "1. Bölümde keşfettiğin terimleri şimdi sadece tanımlarından bulup ünitenin gizli şifresini kır!",
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "definition",
+        "title": "Tanımdan Şifre Çöz (Kavram Yapbozu)",
+        "prompt": "Kelime ipucu gizli! Tanımları oku, harfleri doğru dizerek ünitenin gizli şifresini aç:",
+        "items": [
+          {
+            "word": "MİRAS",
+            "icon": "🏛️",
+            "clue": "Geçmiş kuşaklardan bize kalan tarihî eserler, gelenekler ve ortak değerler.",
+            "keyIndex": 0
+          },
+          {
+            "word": "CEPHE",
+            "icon": "🛡️",
+            "clue": "Kurtuluş Savaşı'nda vatanın savunulduğu Doğu, Güney ve Batı mücadele alanları.",
+            "keyIndex": 0
+          },
+          {
+            "word": "CUMHURİYET",
+            "icon": "🇹🇷",
+            "clue": "29 Ekim 1923'te ilan edilen, egemenliğin millete ait olduğu yönetim biçimi.",
+            "keyIndex": 0
+          },
+          {
+            "word": "SÖZLÜ",
+            "icon": "🎙️",
+            "clue": "Aile büyükleriyle görüşerek geçmiş olayları kaydettiğimiz tarih araştırma yöntemi.",
+            "keyIndex": 0
+          }
+        ],
+        "hint": "Tanımdaki ipuçlarına ve harf sayısına dikkat et; zorlandığında '💡 1 Harf' butonunu kullanabilirsin.",
+        "solutionSteps": "<ol><li><strong>MİRAS</strong>: Geçmiş kuşaklardan bize kalan tarihî eserler, gelenekler ve ortak değerler.</li><li><strong>CEPHE</strong>: Kurtuluş Savaşı'nda vatanın savunulduğu Doğu, Güney ve Batı mücadele alanları.</li><li><strong>CUMHURİYET</strong>: 29 Ekim 1923'te ilan edilen, egemenliğin millete ait olduğu yönetim biçimi.</li><li><strong>SÖZLÜ</strong>: Aile büyükleriyle görüşerek geçmiş olayları kaydettiğimiz tarih araştırma yöntemi.</li></ol>",
+        "explanation": "Muhteşem! Tanımlardan tüm kavramları bularak gizli şifreyi kırdın!"
+      }
+    },
+    {
+      "id": "auto_game_G4-SOS-U2_cw_def",
+      "badge": "🧠 2. Aşama: Kavram Avcısı Bulmacası",
+      "title": "Tanımdan Kavramı Bul: Çapraz Bulmaca",
+      "funIntro": "Kelime kutusu artık kapalı! Bakalım tanımlardan tüm kavramları çapraz bulmacaya yerleştirebilecek misin?",
+      "activity": {
+        "type": "crossword",
+        "mode": "definition",
+        "title": "Kavram Avcısı Çapraz Bulmacası (Tanım Modu)",
+        "prompt": "Tanımları oku ve doğru kavramı çapraz bulmacaya yaz (Kelime kutusu kapalıdır!):",
+        "entries": [
+          {
+            "num": 1,
+            "word": "MİRAS",
+            "icon": "🏛️",
+            "clue": "Geçmiş kuşaklardan bize kalan tarihî eserler, gelenekler ve ortak değerler."
+          },
+          {
+            "num": 2,
+            "word": "CEPHE",
+            "icon": "🛡️",
+            "clue": "Kurtuluş Savaşı'nda vatanın savunulduğu Doğu, Güney ve Batı mücadele alanları."
+          },
+          {
+            "num": 3,
+            "word": "CUMHURİYET",
+            "icon": "🇹🇷",
+            "clue": "29 Ekim 1923'te ilan edilen, egemenliğin millete ait olduğu yönetim biçimi."
+          },
+          {
+            "num": 4,
+            "word": "SÖZLÜ",
+            "icon": "🎙️",
+            "clue": "Aile büyükleriyle görüşerek geçmiş olayları kaydettiğimiz tarih araştırma yöntemi."
+          }
+        ],
+        "hint": "Kesişen harfler en büyük ipucundur! İstersen '💡 1 Harf İpucu Aç' butonunu kullanabilirsin.",
+        "solutionSteps": "<ul><li><strong>1. MİRAS</strong> — Geçmiş kuşaklardan bize kalan tarihî eserler, gelenekler ve ortak değerler.</li><li><strong>2. CEPHE</strong> — Kurtuluş Savaşı'nda vatanın savunulduğu Doğu, Güney ve Batı mücadele alanları.</li><li><strong>3. CUMHURİYET</strong> — 29 Ekim 1923'te ilan edilen, egemenliğin millete ait olduğu yönetim biçimi.</li><li><strong>4. SÖZLÜ</strong> — Aile büyükleriyle görüşerek geçmiş olayları kaydettiğimiz tarih araştırma yöntemi.</li></ul>",
+        "explanation": "Bravo! Ünitenin tüm temel kavramlarını tanımlarından eksiksiz çözdün!"
+      }
     }
   ]
 }

@@ -615,6 +615,88 @@
         ],
         "explanation": "Harika! 6. Üniteyi başarıyla tamamladın!"
       }
+    },
+    {
+      "id": "auto_game_G4-SOS-U6_cp_def",
+      "badge": "🔐 2. Aşama: Tanımdan Şifre Çöz",
+      "title": "Kavram Yapbozu (Tanım Modu)",
+      "funIntro": "1. Bölümde keşfettiğin terimleri şimdi sadece tanımlarından bulup ünitenin gizli şifresini kır!",
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "definition",
+        "title": "Tanımdan Şifre Çöz (Kavram Yapbozu)",
+        "prompt": "Kelime ipucu gizli! Tanımları oku, harfleri doğru dizerek ünitenin gizli şifresini aç:",
+        "items": [
+          {
+            "word": "HAK",
+            "icon": "⚖️",
+            "clue": "Eğitim, sağlık ve oyun gibi her çocuğun doğuştan sahip olduğu yasal güvence.",
+            "keyIndex": 0
+          },
+          {
+            "word": "SORUMLULUK",
+            "icon": "✅",
+            "clue": "Kişinin kendi davranışlarının sonuçlarını üstlenmesi ve görevlerini yerine getirmesi.",
+            "keyIndex": 0
+          },
+          {
+            "word": "EGEMENLİK",
+            "icon": "🏛️",
+            "clue": "Bir milletin kendi kendini özgürce yönetme gücü (23 Nisan).",
+            "keyIndex": 0
+          },
+          {
+            "word": "DEMOKRASİ",
+            "icon": "🗳️",
+            "clue": "Halkın yönetime eşit söz hakkı ve seçimlerle katıldığı yönetim anlayışı.",
+            "keyIndex": 0
+          }
+        ],
+        "hint": "Tanımdaki ipuçlarına ve harf sayısına dikkat et; zorlandığında '💡 1 Harf' butonunu kullanabilirsin.",
+        "solutionSteps": "<ol><li><strong>HAK</strong>: Eğitim, sağlık ve oyun gibi her çocuğun doğuştan sahip olduğu yasal güvence.</li><li><strong>SORUMLULUK</strong>: Kişinin kendi davranışlarının sonuçlarını üstlenmesi ve görevlerini yerine getirmesi.</li><li><strong>EGEMENLİK</strong>: Bir milletin kendi kendini özgürce yönetme gücü (23 Nisan).</li><li><strong>DEMOKRASİ</strong>: Halkın yönetime eşit söz hakkı ve seçimlerle katıldığı yönetim anlayışı.</li></ol>",
+        "explanation": "Muhteşem! Tanımlardan tüm kavramları bularak gizli şifreyi kırdın!"
+      }
+    },
+    {
+      "id": "auto_game_G4-SOS-U6_cw_def",
+      "badge": "🧠 2. Aşama: Kavram Avcısı Bulmacası",
+      "title": "Tanımdan Kavramı Bul: Çapraz Bulmaca",
+      "funIntro": "Kelime kutusu artık kapalı! Bakalım tanımlardan tüm kavramları çapraz bulmacaya yerleştirebilecek misin?",
+      "activity": {
+        "type": "crossword",
+        "mode": "definition",
+        "title": "Kavram Avcısı Çapraz Bulmacası (Tanım Modu)",
+        "prompt": "Tanımları oku ve doğru kavramı çapraz bulmacaya yaz (Kelime kutusu kapalıdır!):",
+        "entries": [
+          {
+            "num": 1,
+            "word": "HAK",
+            "icon": "⚖️",
+            "clue": "Eğitim, sağlık ve oyun gibi her çocuğun doğuştan sahip olduğu yasal güvence."
+          },
+          {
+            "num": 2,
+            "word": "SORUMLULUK",
+            "icon": "✅",
+            "clue": "Kişinin kendi davranışlarının sonuçlarını üstlenmesi ve görevlerini yerine getirmesi."
+          },
+          {
+            "num": 3,
+            "word": "EGEMENLİK",
+            "icon": "🏛️",
+            "clue": "Bir milletin kendi kendini özgürce yönetme gücü (23 Nisan)."
+          },
+          {
+            "num": 4,
+            "word": "DEMOKRASİ",
+            "icon": "🗳️",
+            "clue": "Halkın yönetime eşit söz hakkı ve seçimlerle katıldığı yönetim anlayışı."
+          }
+        ],
+        "hint": "Kesişen harfler en büyük ipucundur! İstersen '💡 1 Harf İpucu Aç' butonunu kullanabilirsin.",
+        "solutionSteps": "<ul><li><strong>1. HAK</strong> — Eğitim, sağlık ve oyun gibi her çocuğun doğuştan sahip olduğu yasal güvence.</li><li><strong>2. SORUMLULUK</strong> — Kişinin kendi davranışlarının sonuçlarını üstlenmesi ve görevlerini yerine getirmesi.</li><li><strong>3. EGEMENLİK</strong> — Bir milletin kendi kendini özgürce yönetme gücü (23 Nisan).</li><li><strong>4. DEMOKRASİ</strong> — Halkın yönetime eşit söz hakkı ve seçimlerle katıldığı yönetim anlayışı.</li></ul>",
+        "explanation": "Bravo! Ünitenin tüm temel kavramlarını tanımlarından eksiksiz çözdün!"
+      }
     }
   ]
 }

@@ -799,6 +799,104 @@
         "solutionSteps": "<ol><li><b>listen</b> (dinlemek) bir fiildir.</li></ol>",
         "explanation": "Harika! <b>listen</b> farklıdır."
       }
+    },
+    {
+      "id": "auto_game_G4-ING-U1_cp_def",
+      "badge": "🔐 2. Aşama: Tanımdan Şifre Çöz",
+      "title": "Kavram Yapbozu (Tanım Modu)",
+      "funIntro": "1. Bölümde keşfettiğin terimleri şimdi sadece tanımlarından bulup ünitenin gizli şifresini kır!",
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "definition",
+        "title": "Tanımdan Şifre Çöz (Kavram Yapbozu)",
+        "prompt": "Kelime ipucu gizli! Tanımları oku, harfleri doğru dizerek ünitenin gizli şifresini aç:",
+        "items": [
+          {
+            "word": "RULER",
+            "icon": "📏",
+            "clue": "Cetvel — çizgi çizmek ve ölçmek için kullandığımız sınıf eşyası.",
+            "tts": {
+              "text": "ruler",
+              "lang": "en-US"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "ERASER",
+            "icon": "🧽",
+            "clue": "Silgi — defterdeki kalem hatalarını temizleyen eşya.",
+            "tts": {
+              "text": "eraser",
+              "lang": "en-US"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "BOARD",
+            "icon": "📋",
+            "clue": "Yazı tahtası — 'Clean the ___!' komutunda geçen sınıf eşyası.",
+            "tts": {
+              "text": "board",
+              "lang": "en-US"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "QUIET",
+            "icon": "🤫",
+            "clue": "Sessiz — sınıfta 'Be ___!' dediğimizde kullandığımız kelime.",
+            "tts": {
+              "text": "quiet",
+              "lang": "en-US"
+            },
+            "keyIndex": 0
+          }
+        ],
+        "hint": "Tanımdaki ipuçlarına ve harf sayısına dikkat et; zorlandığında '💡 1 Harf' butonunu kullanabilirsin.",
+        "solutionSteps": "<ol><li><strong>RULER</strong>: Cetvel — çizgi çizmek ve ölçmek için kullandığımız sınıf eşyası.</li><li><strong>ERASER</strong>: Silgi — defterdeki kalem hatalarını temizleyen eşya.</li><li><strong>BOARD</strong>: Yazı tahtası — 'Clean the ___!' komutunda geçen sınıf eşyası.</li><li><strong>QUIET</strong>: Sessiz — sınıfta 'Be ___!' dediğimizde kullandığımız kelime.</li></ol>",
+        "explanation": "Muhteşem! Tanımlardan tüm kavramları bularak gizli şifreyi kırdın!"
+      }
+    },
+    {
+      "id": "auto_game_G4-ING-U1_cw_def",
+      "badge": "🧠 2. Aşama: Kavram Avcısı Bulmacası",
+      "title": "Tanımdan Kavramı Bul: Çapraz Bulmaca",
+      "funIntro": "Kelime kutusu artık kapalı! Bakalım tanımlardan tüm kavramları çapraz bulmacaya yerleştirebilecek misin?",
+      "activity": {
+        "type": "crossword",
+        "mode": "definition",
+        "title": "Kavram Avcısı Çapraz Bulmacası (Tanım Modu)",
+        "prompt": "Tanımları oku ve doğru kavramı çapraz bulmacaya yaz (Kelime kutusu kapalıdır!):",
+        "entries": [
+          {
+            "num": 1,
+            "word": "RULER",
+            "icon": "📏",
+            "clue": "Cetvel — çizgi çizmek ve ölçmek için kullandığımız sınıf eşyası."
+          },
+          {
+            "num": 2,
+            "word": "ERASER",
+            "icon": "🧽",
+            "clue": "Silgi — defterdeki kalem hatalarını temizleyen eşya."
+          },
+          {
+            "num": 3,
+            "word": "BOARD",
+            "icon": "📋",
+            "clue": "Yazı tahtası — 'Clean the ___!' komutunda geçen sınıf eşyası."
+          },
+          {
+            "num": 4,
+            "word": "QUIET",
+            "icon": "🤫",
+            "clue": "Sessiz — sınıfta 'Be ___!' dediğimizde kullandığımız kelime."
+          }
+        ],
+        "hint": "Kesişen harfler en büyük ipucundur! İstersen '💡 1 Harf İpucu Aç' butonunu kullanabilirsin.",
+        "solutionSteps": "<ul><li><strong>1. RULER</strong> — Cetvel — çizgi çizmek ve ölçmek için kullandığımız sınıf eşyası.</li><li><strong>2. ERASER</strong> — Silgi — defterdeki kalem hatalarını temizleyen eşya.</li><li><strong>3. BOARD</strong> — Yazı tahtası — 'Clean the ___!' komutunda geçen sınıf eşyası.</li><li><strong>4. QUIET</strong> — Sessiz — sınıfta 'Be ___!' dediğimizde kullandığımız kelime.</li></ul>",
+        "explanation": "Bravo! Ünitenin tüm temel kavramlarını tanımlarından eksiksiz çözdün!"
+      }
     }
   ]
 }

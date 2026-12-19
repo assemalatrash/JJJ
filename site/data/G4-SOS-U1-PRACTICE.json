@@ -663,6 +663,88 @@
         ],
         "explanation": "Tebrikler! 1. Ünitenin tüm 32 etkinliğini tamamladın!"
       }
+    },
+    {
+      "id": "auto_game_G4-SOS-U1_cp_def",
+      "badge": "🔐 2. Aşama: Tanımdan Şifre Çöz",
+      "title": "Kavram Yapbozu (Tanım Modu)",
+      "funIntro": "1. Bölümde keşfettiğin terimleri şimdi sadece tanımlarından bulup ünitenin gizli şifresini kır!",
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "definition",
+        "title": "Tanımdan Şifre Çöz (Kavram Yapbozu)",
+        "prompt": "Kelime ipucu gizli! Tanımları oku, harfleri doğru dizerek ünitenin gizli şifresini aç:",
+        "items": [
+          {
+            "word": "KİMLİK",
+            "icon": "🪪",
+            "clue": "Türkiye Cumhuriyeti vatandaşlığımızı ve kişisel bilgilerimizi gösteren resmî belge.",
+            "keyIndex": 0
+          },
+          {
+            "word": "EMPATİ",
+            "icon": "💛",
+            "clue": "Kendimizi karşımızdaki kişinin yerine koyarak onun duygularını anlamaya çalışma.",
+            "keyIndex": 0
+          },
+          {
+            "word": "YETENEK",
+            "icon": "🌟",
+            "clue": "Bir kişinin müzik, spor veya resim gibi bir alanda gösterdiği doğal beceri.",
+            "keyIndex": 0
+          },
+          {
+            "word": "KRONOLOJİ",
+            "icon": "⏳",
+            "clue": "Yaşamımızdaki veya tarihteki olayların oluş sırasına göre dizilmesi.",
+            "keyIndex": 0
+          }
+        ],
+        "hint": "Tanımdaki ipuçlarına ve harf sayısına dikkat et; zorlandığında '💡 1 Harf' butonunu kullanabilirsin.",
+        "solutionSteps": "<ol><li><strong>KİMLİK</strong>: Türkiye Cumhuriyeti vatandaşlığımızı ve kişisel bilgilerimizi gösteren resmî belge.</li><li><strong>EMPATİ</strong>: Kendimizi karşımızdaki kişinin yerine koyarak onun duygularını anlamaya çalışma.</li><li><strong>YETENEK</strong>: Bir kişinin müzik, spor veya resim gibi bir alanda gösterdiği doğal beceri.</li><li><strong>KRONOLOJİ</strong>: Yaşamımızdaki veya tarihteki olayların oluş sırasına göre dizilmesi.</li></ol>",
+        "explanation": "Muhteşem! Tanımlardan tüm kavramları bularak gizli şifreyi kırdın!"
+      }
+    },
+    {
+      "id": "auto_game_G4-SOS-U1_cw_def",
+      "badge": "🧠 2. Aşama: Kavram Avcısı Bulmacası",
+      "title": "Tanımdan Kavramı Bul: Çapraz Bulmaca",
+      "funIntro": "Kelime kutusu artık kapalı! Bakalım tanımlardan tüm kavramları çapraz bulmacaya yerleştirebilecek misin?",
+      "activity": {
+        "type": "crossword",
+        "mode": "definition",
+        "title": "Kavram Avcısı Çapraz Bulmacası (Tanım Modu)",
+        "prompt": "Tanımları oku ve doğru kavramı çapraz bulmacaya yaz (Kelime kutusu kapalıdır!):",
+        "entries": [
+          {
+            "num": 1,
+            "word": "KİMLİK",
+            "icon": "🪪",
+            "clue": "Türkiye Cumhuriyeti vatandaşlığımızı ve kişisel bilgilerimizi gösteren resmî belge."
+          },
+          {
+            "num": 2,
+            "word": "EMPATİ",
+            "icon": "💛",
+            "clue": "Kendimizi karşımızdaki kişinin yerine koyarak onun duygularını anlamaya çalışma."
+          },
+          {
+            "num": 3,
+            "word": "YETENEK",
+            "icon": "🌟",
+            "clue": "Bir kişinin müzik, spor veya resim gibi bir alanda gösterdiği doğal beceri."
+          },
+          {
+            "num": 4,
+            "word": "KRONOLOJİ",
+            "icon": "⏳",
+            "clue": "Yaşamımızdaki veya tarihteki olayların oluş sırasına göre dizilmesi."
+          }
+        ],
+        "hint": "Kesişen harfler en büyük ipucundur! İstersen '💡 1 Harf İpucu Aç' butonunu kullanabilirsin.",
+        "solutionSteps": "<ul><li><strong>1. KİMLİK</strong> — Türkiye Cumhuriyeti vatandaşlığımızı ve kişisel bilgilerimizi gösteren resmî belge.</li><li><strong>2. EMPATİ</strong> — Kendimizi karşımızdaki kişinin yerine koyarak onun duygularını anlamaya çalışma.</li><li><strong>3. YETENEK</strong> — Bir kişinin müzik, spor veya resim gibi bir alanda gösterdiği doğal beceri.</li><li><strong>4. KRONOLOJİ</strong> — Yaşamımızdaki veya tarihteki olayların oluş sırasına göre dizilmesi.</li></ul>",
+        "explanation": "Bravo! Ünitenin tüm temel kavramlarını tanımlarından eksiksiz çözdün!"
+      }
     }
   ]
 }

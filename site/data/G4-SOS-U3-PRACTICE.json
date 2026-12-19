@@ -697,6 +697,88 @@
         ],
         "explanation": "Süpersin! 3. Ünite tamamlandı!"
       }
+    },
+    {
+      "id": "auto_game_G4-SOS-U3_cp_def",
+      "badge": "🔐 2. Aşama: Tanımdan Şifre Çöz",
+      "title": "Kavram Yapbozu (Tanım Modu)",
+      "funIntro": "1. Bölümde keşfettiğin terimleri şimdi sadece tanımlarından bulup ünitenin gizli şifresini kır!",
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "definition",
+        "title": "Tanımdan Şifre Çöz (Kavram Yapbozu)",
+        "prompt": "Kelime ipucu gizli! Tanımları oku, harfleri doğru dizerek ünitenin gizli şifresini aç:",
+        "items": [
+          {
+            "word": "KROKİ",
+            "icon": "✏️",
+            "clue": "Bir yerin kuş bakışı görünümünün ölçeksiz ve kabataslak çizimi.",
+            "keyIndex": 0
+          },
+          {
+            "word": "PUSULA",
+            "icon": "🧭",
+            "clue": "İbresi her zaman kuzeyi göstererek yön bulmamızı sağlayan araç.",
+            "keyIndex": 0
+          },
+          {
+            "word": "BEŞERÎ",
+            "icon": "🌉",
+            "clue": "Köprü, bina ve baraj gibi insanlar tarafından yapılmış çevre unsuru.",
+            "keyIndex": 0
+          },
+          {
+            "word": "DEPREM",
+            "icon": "⚠️",
+            "clue": "Yer kabuğundaki kırılmalar sonucu oluşan ve önceden hazırlık gerektiren doğal afet.",
+            "keyIndex": 0
+          }
+        ],
+        "hint": "Tanımdaki ipuçlarına ve harf sayısına dikkat et; zorlandığında '💡 1 Harf' butonunu kullanabilirsin.",
+        "solutionSteps": "<ol><li><strong>KROKİ</strong>: Bir yerin kuş bakışı görünümünün ölçeksiz ve kabataslak çizimi.</li><li><strong>PUSULA</strong>: İbresi her zaman kuzeyi göstererek yön bulmamızı sağlayan araç.</li><li><strong>BEŞERÎ</strong>: Köprü, bina ve baraj gibi insanlar tarafından yapılmış çevre unsuru.</li><li><strong>DEPREM</strong>: Yer kabuğundaki kırılmalar sonucu oluşan ve önceden hazırlık gerektiren doğal afet.</li></ol>",
+        "explanation": "Muhteşem! Tanımlardan tüm kavramları bularak gizli şifreyi kırdın!"
+      }
+    },
+    {
+      "id": "auto_game_G4-SOS-U3_cw_def",
+      "badge": "🧠 2. Aşama: Kavram Avcısı Bulmacası",
+      "title": "Tanımdan Kavramı Bul: Çapraz Bulmaca",
+      "funIntro": "Kelime kutusu artık kapalı! Bakalım tanımlardan tüm kavramları çapraz bulmacaya yerleştirebilecek misin?",
+      "activity": {
+        "type": "crossword",
+        "mode": "definition",
+        "title": "Kavram Avcısı Çapraz Bulmacası (Tanım Modu)",
+        "prompt": "Tanımları oku ve doğru kavramı çapraz bulmacaya yaz (Kelime kutusu kapalıdır!):",
+        "entries": [
+          {
+            "num": 1,
+            "word": "KROKİ",
+            "icon": "✏️",
+            "clue": "Bir yerin kuş bakışı görünümünün ölçeksiz ve kabataslak çizimi."
+          },
+          {
+            "num": 2,
+            "word": "PUSULA",
+            "icon": "🧭",
+            "clue": "İbresi her zaman kuzeyi göstererek yön bulmamızı sağlayan araç."
+          },
+          {
+            "num": 3,
+            "word": "BEŞERÎ",
+            "icon": "🌉",
+            "clue": "Köprü, bina ve baraj gibi insanlar tarafından yapılmış çevre unsuru."
+          },
+          {
+            "num": 4,
+            "word": "DEPREM",
+            "icon": "⚠️",
+            "clue": "Yer kabuğundaki kırılmalar sonucu oluşan ve önceden hazırlık gerektiren doğal afet."
+          }
+        ],
+        "hint": "Kesişen harfler en büyük ipucundur! İstersen '💡 1 Harf İpucu Aç' butonunu kullanabilirsin.",
+        "solutionSteps": "<ul><li><strong>1. KROKİ</strong> — Bir yerin kuş bakışı görünümünün ölçeksiz ve kabataslak çizimi.</li><li><strong>2. PUSULA</strong> — İbresi her zaman kuzeyi göstererek yön bulmamızı sağlayan araç.</li><li><strong>3. BEŞERÎ</strong> — Köprü, bina ve baraj gibi insanlar tarafından yapılmış çevre unsuru.</li><li><strong>4. DEPREM</strong> — Yer kabuğundaki kırılmalar sonucu oluşan ve önceden hazırlık gerektiren doğal afet.</li></ul>",
+        "explanation": "Bravo! Ünitenin tüm temel kavramlarını tanımlarından eksiksiz çözdün!"
+      }
     }
   ]
 }

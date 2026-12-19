@@ -762,6 +762,104 @@
         "solutionSteps": "<ol><li><b>French</b> (Fransız) yön değildir.</li></ol>",
         "explanation": "Doğru! <b>French</b>."
       }
+    },
+    {
+      "id": "auto_game_G4-ING-U2_cp_def",
+      "badge": "🔐 2. Aşama: Tanımdan Şifre Çöz",
+      "title": "Kavram Yapbozu (Tanım Modu)",
+      "funIntro": "1. Bölümde keşfettiğin terimleri şimdi sadece tanımlarından bulup ünitenin gizli şifresini kır!",
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "definition",
+        "title": "Tanımdan Şifre Çöz (Kavram Yapbozu)",
+        "prompt": "Kelime ipucu gizli! Tanımları oku, harfleri doğru dizerek ünitenin gizli şifresini aç:",
+        "items": [
+          {
+            "word": "TURKEY",
+            "icon": "🇹🇷",
+            "clue": "Türkiye — başkentimiz Ankara'nın bulunduğu ülkemizin İngilizce adı.",
+            "tts": {
+              "text": "Turkey",
+              "lang": "en-US"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "JAPAN",
+            "icon": "🇯🇵",
+            "clue": "Japonya — Asya'nın doğusundaki ada ülkesi.",
+            "tts": {
+              "text": "Japan",
+              "lang": "en-US"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "NORTH",
+            "icon": "🧭",
+            "clue": "Kuzey — pusulada yukarıyı gösteren ana yön.",
+            "tts": {
+              "text": "north",
+              "lang": "en-US"
+            },
+            "keyIndex": 0
+          },
+          {
+            "word": "EAST",
+            "icon": "🌅",
+            "clue": "Doğu — Güneş'in doğduğu ana yön.",
+            "tts": {
+              "text": "east",
+              "lang": "en-US"
+            },
+            "keyIndex": 0
+          }
+        ],
+        "hint": "Tanımdaki ipuçlarına ve harf sayısına dikkat et; zorlandığında '💡 1 Harf' butonunu kullanabilirsin.",
+        "solutionSteps": "<ol><li><strong>TURKEY</strong>: Türkiye — başkentimiz Ankara'nın bulunduğu ülkemizin İngilizce adı.</li><li><strong>JAPAN</strong>: Japonya — Asya'nın doğusundaki ada ülkesi.</li><li><strong>NORTH</strong>: Kuzey — pusulada yukarıyı gösteren ana yön.</li><li><strong>EAST</strong>: Doğu — Güneş'in doğduğu ana yön.</li></ol>",
+        "explanation": "Muhteşem! Tanımlardan tüm kavramları bularak gizli şifreyi kırdın!"
+      }
+    },
+    {
+      "id": "auto_game_G4-ING-U2_cw_def",
+      "badge": "🧠 2. Aşama: Kavram Avcısı Bulmacası",
+      "title": "Tanımdan Kavramı Bul: Çapraz Bulmaca",
+      "funIntro": "Kelime kutusu artık kapalı! Bakalım tanımlardan tüm kavramları çapraz bulmacaya yerleştirebilecek misin?",
+      "activity": {
+        "type": "crossword",
+        "mode": "definition",
+        "title": "Kavram Avcısı Çapraz Bulmacası (Tanım Modu)",
+        "prompt": "Tanımları oku ve doğru kavramı çapraz bulmacaya yaz (Kelime kutusu kapalıdır!):",
+        "entries": [
+          {
+            "num": 1,
+            "word": "TURKEY",
+            "icon": "🇹🇷",
+            "clue": "Türkiye — başkentimiz Ankara'nın bulunduğu ülkemizin İngilizce adı."
+          },
+          {
+            "num": 2,
+            "word": "JAPAN",
+            "icon": "🇯🇵",
+            "clue": "Japonya — Asya'nın doğusundaki ada ülkesi."
+          },
+          {
+            "num": 3,
+            "word": "NORTH",
+            "icon": "🧭",
+            "clue": "Kuzey — pusulada yukarıyı gösteren ana yön."
+          },
+          {
+            "num": 4,
+            "word": "EAST",
+            "icon": "🌅",
+            "clue": "Doğu — Güneş'in doğduğu ana yön."
+          }
+        ],
+        "hint": "Kesişen harfler en büyük ipucundur! İstersen '💡 1 Harf İpucu Aç' butonunu kullanabilirsin.",
+        "solutionSteps": "<ul><li><strong>1. TURKEY</strong> — Türkiye — başkentimiz Ankara'nın bulunduğu ülkemizin İngilizce adı.</li><li><strong>2. JAPAN</strong> — Japonya — Asya'nın doğusundaki ada ülkesi.</li><li><strong>3. NORTH</strong> — Kuzey — pusulada yukarıyı gösteren ana yön.</li><li><strong>4. EAST</strong> — Doğu — Güneş'in doğduğu ana yön.</li></ul>",
+        "explanation": "Bravo! Ünitenin tüm temel kavramlarını tanımlarından eksiksiz çözdün!"
+      }
     }
   ]
 }
