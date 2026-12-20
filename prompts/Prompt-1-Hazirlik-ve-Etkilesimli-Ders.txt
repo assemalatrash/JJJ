@@ -49,4 +49,17 @@ TELİF VE MARKA KURALI (KESİN):
 - Ders kitabından hiçbir metin, diyalog, sayı, isim veya görsel birebir kopyalanmaz; tüm içerik özgün üretilir.
 - Telif ibaresi: © 2026 Assem Alatrassh. Tüm hakları saklıdır.
 
-ÇIKTI: Yalnızca geçerli UTF-8 JSON üret.
+ÇIKTI VE EŞLİK EDEN DOSYA PAKETİ (ZORUNLU):
+Yalnızca geçerli UTF-8 JSON üret ve JSON kökünde `"assetManifest"` nesnesini EKLE; böylece Gemini yalnızca JSON'u değil, ona eşlik edecek TÜM varlıkların üretim tarifini de tek seferde verir:
+```json
+"assetManifest": {
+  "manifestEntry": { "unitKey": "...", "grade": "...", "subjectId": "...", "subjectName": "...", "unit": 1, "lang": "tr", "title": "...", "description": "...", "coverImage": "assets/img/...webp", "modules": { "lesson": "data/...-LESSON.json", "practice": "data/...-PRACTICE.json", "quiz": "data/...-QUIZ.json" }, "weeks": [1, 4], "edition": "2026-2027 Güncel Ders Kitabı" },
+  "images": [
+    { "path": "assets/img/<dosya>.webp", "ratio": "16:9", "nanoBananaPrompt": "Bright 3D Pixar-inspired storybook educational scene of ..., 100% TEXT-FREE (zero letters, zero numbers, zero watermarks)" }
+  ],
+  "audioScripts": [
+    { "slideId": "...", "lang": "tr-TR|en-US|ar-SA", "text": "...", "sfxCue": "click|snap|runLab|correct|celebrate" }
+  ],
+  "interactiveElements": ["liveSim sahneleri", "externalLabs linkleri", "svgHtml diyagramları", "crossword / conceptPuzzle"]
+}
+```

@@ -31,4 +31,5 @@ TELİF VE MARKA KURALI (KESİN):
 - Hiçbir soru kitaptan veya dış kaynaklardan birebir kopyalanmaz; tüm sorular, diyaloglar, tablolar ve görseller %100 özgündür.
 - Telif ibaresi: © 2026 Assem Alatrassh. Tüm hakları saklıdır.
 
-ÇIKTI: Yalnızca geçerli UTF-8 JSON üret.
+ÇIKTI VE EŞLİK EDEN DOSYA PAKETİ (ZORUNLU):
+Yalnızca geçerli UTF-8 JSON üret ve JSON kökünde `"assetManifest"` nesnesini EKLE (sınav sorularında kullanılan tüm `.webp` görseller için `%100 metinsiz` Nano Banana istemleri, `svgHtml` şekil/grafik listesi, `tableHtml` tabloları ve `tts` dinleme metinleri dâhil).

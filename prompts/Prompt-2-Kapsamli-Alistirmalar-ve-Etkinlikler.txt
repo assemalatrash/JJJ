@@ -38,4 +38,5 @@ ETKİLEŞİM, PEDAGOJİ VE TELİF KURALLARI:
 - %100 GÖRSEL KAPSAMA (ZORUNLU): HİÇBİR etkinlik slaydı görselsiz bırakılamaz! Her slaytta etkinliğin bağlamına, sayılarına veya kelimelerine birebir uyan %100 metinsiz özgün Nano Banana WebP illüstrasyonu (`image: "assets/img/<dosya>.webp"` + `imageCaption`), konuya özel çizilmiş renkli `svgHtml` vektörel şeması, `tableHtml` veya görev modlu `liveSim` sanal laboratuvarı BULUNMAK ZORUNDADIR (`sortBuckets` dahil tüm etkinliklerde görsel destek şarttır).
 - TELİF KURALI (KESİN): Kitaptaki hiçbir cümle, soru kökü, sayı, isim veya şekil birebir kopyalanmaz; soru mantığı %100 korunur, kurgu %100 özgünleştirilir. Platform adı "JJJ"dir; resmi kurum/yayınevi/marka adı kullanılmaz. Telif ibaresi: © 2026 Assem Alatrassh. Tüm hakları saklıdır.
 
-ÇIKTI: Yalnızca geçerli UTF-8 JSON üret.
+ÇIKTI VE EŞLİK EDEN DOSYA PAKETİ (ZORUNLU):
+Yalnızca geçerli UTF-8 JSON üret ve JSON kökünde `"assetManifest"` nesnesini EKLE (üretilecek tüm yeni `.webp` görseller için `%100 metinsiz` Nano Banana istemleri, `svgHtml` diyagram listesi, `tts` seslendirme metinleri, `sfxCue` ses efektleri ve görev modlu `liveSim` / `externalLabs` özetleri dâhil).
