@@ -52,10 +52,8 @@ window.JJJChallenge = (function () {
   }
 
   function generateRoomCode() {
-    const chars = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
-    let code = "";
-    for (let i = 0; i < 6; i++) code += chars[Math.floor(Math.random() * chars.length)];
-    return code;
+    // Kahoot tarzı 5 haneli sayısal yarışma kodu (10000–99999)
+    return String(Math.floor(10000 + Math.random() * 90000));
   }
 
   // XSS ve geçersiz parametre korumalı oda yapılandırma doğrulayıcısı
@@ -89,10 +87,35 @@ window.JJJChallenge = (function () {
     }
   }
 
-  // 6 haneli oda kodunu yerel + Firebase + Google Sheets üzerine kaydeder
+  // 5 haneli benzersiz yarışma kodunu yerel + Firebase + Google Sheets üzerine kaydeder (çakışma korumalı)
   async function persistRoomConfig(roomCfg) {
     const clean = sanitizeRoomConfig(roomCfg);
-    if (!clean) return false;
+    if (!clean) return "";
+
+    // Önce yerel depoda çakışma varsa yeni 5 haneli kod üret
+    for (let t = 0; t < 25; t++) {
+      try {
+        const ex = JSON.parse(localStorage.getItem(`jjj_roomcfg_${clean.roomCode}`) || "null");
+        if (!ex || (Date.now() - Number(ex.ts || 0) > 86400000)) break;
+        clean.roomCode = generateRoomCode();
+      } catch (e) { break; }
+    }
+
+    // Google Sheets sunucusu LockService altında benzersizliğini %100 garantiler
+    if (cfg.API_URL) {
+      try {
+        const r = await fetch(cfg.API_URL, {
+          method: "POST",
+          headers: { "Content-Type": "text/plain;charset=utf-8" },
+          body: JSON.stringify({ action: "saveRoomConfig", roomCode: clean.roomCode, config: clean })
+        });
+        const d = await r.json();
+        if (d && d.ok && /^\d{5}$/.test(String(d.roomCode || ""))) {
+          clean.roomCode = String(d.roomCode);
+        }
+      } catch (e) {}
+    }
+
     try {
       localStorage.setItem(`jjj_roomcfg_${clean.roomCode}`, JSON.stringify({ cfg: clean, ts: Date.now() }));
     } catch (e) {}
@@ -109,16 +132,7 @@ window.JJJChallenge = (function () {
       } catch (e) {}
     }
 
-    if (cfg.API_URL) {
-      try {
-        fetch(cfg.API_URL, {
-          method: "POST",
-          headers: { "Content-Type": "text/plain;charset=utf-8" },
-          body: JSON.stringify({ action: "saveRoomConfig", roomCode: clean.roomCode, config: clean })
-        }).catch(() => {});
-      } catch (e) {}
-    }
-    return true;
+    return clean.roomCode;
   }
 
   // Hem tam davet linkini, hem Base64 tokenı, hem de 6 haneli kısa Oda Kodunu çözer

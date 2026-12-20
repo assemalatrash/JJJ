@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;700;800;900&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/theme.css?v=20261220d" />
+  <link rel="stylesheet" href="css/theme.css?v=20261220e" />
 </head>
 <body class="arcade-student">
   <header class="topbar">
@@ -31,6 +31,25 @@
         </div>
         <div id="backendBadge" class="tag amber">🔗 Asenkron + Liderlik Tablosu Hazır</div>
       </div>
+    </section>
+
+    <!-- Kahoot-Style 5-Digit Competition PIN Join Card -->
+    <section class="card pin-join-card" id="quickPinSection">
+      <h2 style="margin:0 0 4px;">🔢 5 Haneli Yarışma Kodu ile Katıl!</h2>
+      <p style="margin:0;color:var(--text-muted);font-size:0.92rem;">WhatsApp veya link gerekmez! Arkadaşından veya öğretmeninden aldığın <strong>5 rakamlı kodu</strong> kutulara yaz:</p>
+      <div class="pin-digit-row" id="pinDigitRow">
+        <input type="text" inputmode="numeric" maxlength="1" class="pin-box-inp" data-pin-idx="0" aria-label="1. rakam" />
+        <input type="text" inputmode="numeric" maxlength="1" class="pin-box-inp" data-pin-idx="1" aria-label="2. rakam" />
+        <input type="text" inputmode="numeric" maxlength="1" class="pin-box-inp" data-pin-idx="2" aria-label="3. rakam" />
+        <input type="text" inputmode="numeric" maxlength="1" class="pin-box-inp" data-pin-idx="3" aria-label="4. rakam" />
+        <input type="text" inputmode="numeric" maxlength="1" class="pin-box-inp" data-pin-idx="4" aria-label="5. rakam" />
+      </div>
+      <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;align-items:center;">
+        <button type="button" class="btn btn-success" id="btnJoinPin5">🚀 Yarışmaya Katıl!</button>
+        <input type="text" id="inpJoinCode" class="text-input" placeholder="veya davet linkini yapıştır..." style="min-width:210px;" />
+        <button type="button" class="btn btn-outline btn-sm" id="btnJoinRoom">🔑 Link ile Katıl</button>
+      </div>
+      <div id="pinJoinMsg" class="feedback-banner" style="margin-top:10px;"></div>
     </section>
 
     <!-- Lobby / Room Creator -->
@@ -90,11 +109,7 @@
 
       <div id="setupMsg" class="feedback-banner" style="margin-bottom:12px;"></div>
       <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
-        <button type="button" class="btn btn-primary" id="btnCreateRoom">🚀 Oda Kur ve Başlat</button>
-        <div style="display:flex;gap:8px;align-items:center;margin-left:auto;flex-wrap:wrap;">
-          <input type="text" id="inpJoinCode" class="text-input" placeholder="Oda linki veya kodu yapıştır..." style="min-width:220px;" />
-          <button type="button" class="btn btn-outline" id="btnJoinRoom">🔑 Odaya Katıl</button>
-        </div>
+        <button type="button" class="btn btn-primary" id="btnCreateRoom">🚀 5 Haneli Yarışma Kodu Üret &amp; Başlat</button>
       </div>
     </section>
 
@@ -107,9 +122,9 @@
 
   <footer class="site-footer" id="siteFooter"></footer>
 
-  <script src="js/config.js?v=20261220d"></script>
-  <script src="js/engine-core.js?v=20261220d"></script>
-  <script src="js/challenge-engine.js?v=20261220d"></script>
+  <script src="js/config.js?v=20261220e"></script>
+  <script src="js/engine-core.js?v=20261220e"></script>
+  <script src="js/challenge-engine.js?v=20261220e"></script>
   <script>
     (async function () {
       AssemEngine.renderTopbarHUD();
@@ -182,6 +197,8 @@
         }
 
         document.getElementById("setupSection").style.display = "none";
+        const qpSec = document.getElementById("quickPinSection");
+        if (qpSec) qpSec.style.display = "none";
         const arena = document.getElementById("arenaSection");
         const boardEl = document.getElementById("boardSection");
         arena.style.display = "";
@@ -260,17 +277,24 @@
 
           const hasCloudSync = Boolean((window.PLATFORM_CONFIG && window.PLATFORM_CONFIG.API_URL) || JJJChallenge.hasFirebaseConfig());
 
+          const pinTilesHtml = String(roomCfg.roomCode).split("").map(ch => `<span class="pin-display-tile">${AssemEngine.escapeHtml(ch)}</span>`).join("");
+
           arena.innerHTML = `
             <div style="text-align:center;padding:18px 8px;">
               <div style="font-size:3rem;">🏆</div>
               <h2 style="margin:6px 0;">${reason || "Meydan Okuma Tamamlandı!"}</h2>
-              <p style="color:var(--text-muted);margin:0 0 10px;">
+              <div style="margin:10px 0;">
+                <div style="font-size:0.84rem;font-weight:800;color:var(--text-muted);margin-bottom:4px;">🔢 Arkadaşların bu 5 haneli kodla aynı yarışmaya katılabilir:</div>
+                <div class="pin-display-strip">${pinTilesHtml}</div>
+                <div><button type="button" class="btn btn-outline btn-sm" id="btnCopyPinOnly">📋 Sadece Kodu Kopyala (${AssemEngine.escapeHtml(roomCfg.roomCode)})</button></div>
+              </div>
+              <p style="color:var(--text-muted);margin:8px 0 10px;">
                 <strong>${AssemEngine.escapeHtml(nick)}</strong> • Puan: <strong>${score}</strong> • Doğru: <strong>${correctCount}/${qs.length}</strong> • Süre: <strong>${elapsedSec} sn</strong>
               </p>
               ${coopBanner}
               <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:14px;">
                 <button type="button" class="btn btn-accent" id="btnShareChallenge">📤 Veliye Gönder &amp; Paylaş (+40 🪙 Bonus)</button>
-                <button type="button" class="btn btn-primary" id="btnCopyInvite">🔗 Skorlu Meydan Okuma Linkini Kopyala</button>
+                <button type="button" class="btn btn-primary" id="btnCopyInvite">🔗 Skorlu Linki Kopyala (İsteğe Bağlı)</button>
                 <a href="honor-board.html?unit=${encodeURIComponent(roomCfg.unitKey)}&section=${encodeURIComponent(roomCfg.section)}" class="btn btn-purple">🏆 Onur Panosu</a>
                 <a href="challenge.html" class="btn btn-outline">🔄 Yeni Oda Kur</a>
               </div>
@@ -278,6 +302,17 @@
               <div class="feedback-banner" id="copyFb" style="margin-top:10px;"></div>
             </div>
           `;
+
+          const cpPinBtn = document.getElementById("btnCopyPinOnly");
+          if (cpPinBtn) {
+            cpPinBtn.onclick = async () => {
+              try { await navigator.clipboard.writeText(String(roomCfg.roomCode)); } catch (e) {}
+              AssemEngine.sfx.snap();
+              const fb = document.getElementById("copyFb");
+              fb.className = "feedback-banner show ok";
+              fb.textContent = `✅ 5 haneli kod kopyalandı: ${roomCfg.roomCode} — Arkadaşların WhatsApp olmadan bu kodu yazıp katılabilir!`;
+            };
+          }
 
           document.getElementById("btnCopyInvite").onclick = async () => {
             try { await navigator.clipboard.writeText(activeShareLink); } catch (e) {}
@@ -366,10 +401,18 @@
           const timerHtml = (roomCfg.mode === "time_attack" || roomCfg.mode === "live_timer")
             ? `<span class="tag amber" id="arenaTimer">⏱️ ${roomCfg.mode === "time_attack" ? totalTimeLeft : qTimeLeft} sn</span>` : "";
 
+          const activePinHtml = String(roomCfg.roomCode).split("").map(c => `<span class="pin-display-tile" style="width:32px;height:36px;font-size:1.15rem;border-radius:10px;">${AssemEngine.escapeHtml(c)}</span>`).join("");
           arena.innerHTML = `
+            <div class="pin-banner-bar">
+              <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+                <strong style="font-size:0.9rem;">🎮 Yarışma Kodu:</strong>
+                <div style="display:inline-flex;gap:5px;">${activePinHtml}</div>
+              </div>
+              <button type="button" class="btn btn-outline btn-sm" id="btnCopyLivePin">📋 Kodu Kopyala</button>
+            </div>
             <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:12px;">
               <div>
-                <span class="tag purple">Oda: ${AssemEngine.escapeHtml(roomCfg.roomCode)}</span>
+                <span class="tag purple">PIN: ${AssemEngine.escapeHtml(roomCfg.roomCode)}</span>
                 <span class="tag">${qIdx + 1} / ${qs.length}</span>
                 ${heartsHtml}
               </div>
@@ -394,6 +437,16 @@
           `;
 
           AssemEngine.tts.bindAudioBars(arena);
+          const cpLivePin = document.getElementById("btnCopyLivePin");
+          if (cpLivePin) {
+            cpLivePin.onclick = async () => {
+              try { await navigator.clipboard.writeText(String(roomCfg.roomCode)); } catch (e) {}
+              AssemEngine.sfx.snap();
+              const fb = document.getElementById("arenaFb");
+              fb.className = "feedback-banner show ok";
+              fb.textContent = `✅ 5 haneli yarışma kodu kopyalandı: ${roomCfg.roomCode}`;
+            };
+          }
           document.getElementById("btnCopyRoomTop").onclick = async () => {
             try { await navigator.clipboard.writeText(roomLink); } catch (e) {}
             const fb = document.getElementById("arenaFb");
@@ -495,11 +548,14 @@
       document.getElementById("btnCreateRoom").onclick = async () => {
         const unitKey = selUnit.value;
         const setupMsg = document.getElementById("setupMsg");
+        const btn = document.getElementById("btnCreateRoom");
         if (!unitKey) {
           setupMsg.className = "feedback-banner show err";
           setupMsg.textContent = "Önce site/data/ klasörüne en az bir ünite eklemelisiniz.";
           return;
         }
+        btn.disabled = true;
+        btn.textContent = "⏳ Benzersiz 5 haneli kod üretiliyor...";
         const roomCfg = {
           roomCode: JJJChallenge.generateRoomCode(),
           mode: selectedMode,
@@ -510,18 +566,78 @@
           timerSec: Number(document.getElementById("selTimer").value),
           goalPts: Number(document.getElementById("selGoal").value)
         };
-        await JJJChallenge.persistRoomConfig(roomCfg);
+        const finalCode = await JJJChallenge.persistRoomConfig(roomCfg);
+        if (finalCode) roomCfg.roomCode = finalCode;
+        btn.disabled = false;
+        btn.textContent = "🚀 5 Haneli Yarışma Kodu Üret & Başlat";
+        AssemEngine.sfx.runLab();
         startRoom(roomCfg);
       };
 
+      // 5 Haneli Kahoot-tarzı PIN kutularının otomatik ilerleme / yapıştırma desteği
+      const pinInputs = Array.from(document.querySelectorAll(".pin-box-inp"));
+      const getPinVal = () => pinInputs.map(i => i.value.replace(/\D/g, "")).join("");
+      const joinByPin = async (codeStr) => {
+        const msg = document.getElementById("pinJoinMsg");
+        const cleanCode = String(codeStr || "").replace(/\D/g, "");
+        if (!/^\d{5}$/.test(cleanCode)) {
+          msg.className = "feedback-banner show err";
+          msg.textContent = "Lütfen eksiksiz 5 rakamlı yarışma kodunu girin (Örn: 48291).";
+          AssemEngine.sfx.tryAgain();
+          return;
+        }
+        msg.className = "feedback-banner show ok";
+        msg.textContent = `⏳ ${cleanCode} numaralı yarışma aranıyor...`;
+        const decoded = await JJJChallenge.resolveRoomInput(cleanCode);
+        if (!decoded || !decoded.unitKey) {
+          msg.className = "feedback-banner show err";
+          msg.textContent = `❌ ${cleanCode} kodlu aktif bir yarışma bulunamadı (24 saatlik süresi dolmuş olabilir).`;
+          AssemEngine.sfx.tryAgain();
+          return;
+        }
+        AssemEngine.sfx.snap();
+        startRoom(decoded);
+      };
+
+      pinInputs.forEach((inp, idx) => {
+        inp.addEventListener("input", () => {
+          const digits = inp.value.replace(/\D/g, "");
+          if (digits.length > 1) {
+            digits.slice(0, 5).split("").forEach((d, k) => { if (pinInputs[k]) pinInputs[k].value = d; });
+            AssemEngine.sfx.snap();
+            return;
+          }
+          inp.value = digits.slice(0, 1);
+          if (inp.value) {
+            AssemEngine.sfx.click();
+            if (idx < 4) pinInputs[idx + 1].focus();
+          }
+        });
+        inp.addEventListener("keydown", (e) => {
+          if (e.key === "Backspace" && !inp.value && idx > 0) pinInputs[idx - 1].focus();
+          if (e.key === "Enter") joinByPin(getPinVal());
+        });
+        inp.addEventListener("paste", (e) => {
+          const txt = (e.clipboardData || window.clipboardData).getData("text").replace(/\D/g, "");
+          if (txt.length >= 5) {
+            e.preventDefault();
+            txt.slice(0, 5).split("").forEach((d, k) => { if (pinInputs[k]) pinInputs[k].value = d; });
+            AssemEngine.sfx.snap();
+            pinInputs[4].focus();
+          }
+        });
+      });
+
+      document.getElementById("btnJoinPin5").onclick = () => joinByPin(getPinVal());
+
       document.getElementById("btnJoinRoom").onclick = async () => {
         const raw = document.getElementById("inpJoinCode").value.trim();
-        const setupMsg = document.getElementById("setupMsg");
+        const setupMsg = document.getElementById("pinJoinMsg");
         if (!raw) return;
         const decoded = await JJJChallenge.resolveRoomInput(raw);
         if (!decoded || !decoded.unitKey) {
           setupMsg.className = "feedback-banner show err";
-          setupMsg.textContent = "Oda kodu veya davet linki bulunamadı. Lütfen tam davet linkini veya geçerli 6 haneli oda kodunu kontrol edin.";
+          setupMsg.textContent = "Oda kodu veya davet linki bulunamadı. Lütfen geçerli 5 haneli kodu veya davet linkini kontrol edin.";
           return;
         }
         startRoom(decoded);

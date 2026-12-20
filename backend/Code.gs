@@ -536,13 +536,27 @@ function doPost(e) {
 
     if (action === "saveRoomConfig") {
       purgeExpiredChallengeData_(ss);
-      const roomCode = String(body.roomCode || "").trim().toUpperCase();
-      if (!/^[A-Z0-9]{4,10}$/.test(roomCode)) {
-        return jsonOut_({ ok: false, error: "Geçersiz oda kodu." });
-      }
       const sh = ss.getSheetByName(SHEET_ROOMS);
-      sh.appendRow([Date.now(), roomCode, sanitizeCell_(JSON.stringify(body.config || {}).slice(0, 1500))]);
-      return jsonOut_({ ok: true, savedAt: now });
+      const activeRows = sh.getDataRange().getValues().slice(1);
+      const usedCodes = {};
+      for (let i = 0; i < activeRows.length; i++) {
+        usedCodes[String(activeRows[i][1] || "").trim().toUpperCase()] = true;
+      }
+      // Her aktif yarışma için benzersiz 5 haneli sayısal PIN üret (çakışma korumalı)
+      let finalCode = String(body.roomCode || "").replace(/\D/g, "");
+      if (!/^\d{5}$/.test(finalCode) || usedCodes[finalCode]) {
+        for (let tries = 0; tries < 500; tries++) {
+          const cand = String(Math.floor(10000 + Math.random() * 90000));
+          if (!usedCodes[cand]) {
+            finalCode = cand;
+            break;
+          }
+        }
+      }
+      const cfgObj = (body.config && typeof body.config === "object") ? body.config : {};
+      cfgObj.roomCode = finalCode;
+      sh.appendRow([Date.now(), finalCode, sanitizeCell_(JSON.stringify(cfgObj).slice(0, 1500))]);
+      return jsonOut_({ ok: true, roomCode: finalCode, savedAt: now });
     }
 
     if (action === "saveChallengeScore") {

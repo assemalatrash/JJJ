@@ -2292,6 +2292,73 @@ body.arcade-student .slide-enter {
   border-color: var(--primary) !important;
 }
 
+/* Kahoot-Style 5-Digit Competition PIN Boxes */
+.pin-join-card {
+  background: linear-gradient(135deg, rgba(124, 58, 237, 0.10), rgba(37, 99, 235, 0.10));
+  border: 2.5px solid #818cf8 !important;
+  text-align: center;
+}
+.pin-digit-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 12px 0;
+}
+.pin-box-inp {
+  width: 54px;
+  height: 62px;
+  border-radius: 16px;
+  border: 3px solid #6366f1;
+  background: var(--surface);
+  color: var(--text);
+  font-family: var(--font-display, var(--font));
+  font-size: 1.85rem;
+  font-weight: 900;
+  text-align: center;
+  outline: none;
+  box-shadow: 0 5px 0 #4f46e5;
+  transition: transform 0.2s var(--rubber-ease, ease), box-shadow 0.15s ease, border-color 0.15s ease;
+}
+.pin-box-inp:focus {
+  border-color: #38bdf8;
+  box-shadow: 0 0 0 4px rgba(56, 189, 248, 0.30), 0 5px 0 #0284c7;
+  transform: translateY(-3px) scale(1.05);
+}
+.pin-display-strip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 8px auto;
+}
+.pin-display-tile {
+  width: 48px;
+  height: 54px;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #4f46e5, #7c3aed);
+  color: #fff;
+  font-family: var(--font-display, var(--font));
+  font-size: 1.75rem;
+  font-weight: 900;
+  box-shadow: 0 5px 0 #312e81;
+  letter-spacing: 0.02em;
+}
+.pin-banner-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 10px 14px;
+  margin-bottom: 14px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, rgba(79, 70, 229, 0.12), rgba(56, 189, 248, 0.12));
+  border: 2px dashed #6366f1;
+}
+
 /* ==========================================================================
    JJJ v5.2 — Akıllı İpucu Panelleri, Sakin Hareketli Arka Plan & Mikro-Parıltılar
    ========================================================================== */
