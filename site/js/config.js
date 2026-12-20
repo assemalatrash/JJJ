@@ -26,7 +26,8 @@ window.PLATFORM_CONFIG = {
 
   // Aktif Sınıf Kapsamı (Yalnızca içeriği mevcut olan aktif sınıflar gösterilir)
   GRADES: [
-    { id: "4", label: "4. Sınıf", level: "İlkokul (2026–2027 Güncel Müfredat)", icon: "🚀", badge: "8 Ders • 56 Ünite Aktif" }
+    { id: "4", label: "4. Sınıf", level: "İlkokul (2026–2027 Güncel Müfredat)", icon: "🚀", badge: "8 Ders • 56 Ünite Aktif" },
+    { id: "9", label: "9. Sınıf", level: "Lise (Türkiye Yüzyılı Maarif Modeli)", icon: "🎓", badge: "Matematik • 1. Tema Aktif" }
   ],
 
   // Dersler (Yalnızca içeriği mevcut aktif dersler; İngilizce ve Arapça kendi dil ve ses motorunu destekler)
@@ -40,6 +41,9 @@ window.PLATFORM_CONFIG = {
       { id: "ARP", name: "Arapça", icon: "🖋️", color: "#0ea5e9", lang: "ar" },
       { id: "DIN", name: "Din Kültürü ve Ahlak Bilgisi", icon: "🌙", color: "#8b5cf6", lang: "tr" },
       { id: "TRF", name: "Trafik Güvenliği", icon: "🚦", color: "#ef4444", lang: "tr" }
+    ],
+    "9": [
+      { id: "MAT", name: "Matematik", icon: "🧮", color: "#f59e0b", lang: "tr" }
     ]
   },
 
