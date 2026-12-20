@@ -2034,78 +2034,235 @@ window.AssemEngine = (function () {
     });
   }
 
-  // Real Parabolic Jump Avatar with Elastic Rubber Squash-and-Stretch (Web Animations API)
+  // Full Articulated Expressive Game-Road Avatar (Arms, Legs, Body + 6 Facial Emotions!)
+  const AVATAR_PALETTES = {
+    av_astronaut: { body: "#f8fafc", trim: "#2563eb", accent: "#f59e0b", visor: "#0f172a", eye: "#38bdf8", hat: "antenna" },
+    av_robot:     { body: "#e2e8f0", trim: "#0891b2", accent: "#10b981", visor: "#0f172a", eye: "#22d3ee", hat: "bolt" },
+    av_guardian:  { body: "#fef3c7", trim: "#7c3aed", accent: "#f59e0b", visor: "#1e1b4b", eye: "#c084fc", hat: "star" },
+    av_inventor:  { body: "#fde68a", trim: "#0f766e", accent: "#f59e0b", visor: "#1e293b", eye: "#7dd3fc", hat: "goggles" },
+    av_pilot:     { body: "#ecfdf5", trim: "#059669", accent: "#f43f5e", visor: "#0f172a", eye: "#34d399", hat: "scarf" },
+    av_mecha:     { body: "#fdf2f8", trim: "#be185d", accent: "#fde047", visor: "#1e293b", eye: "#fb7185", hat: "ears" }
+  };
+
+  function buildFaceMarkup(mood, eyeColor) {
+    if (mood === "excited") {
+      return `<text x="24" y="29" font-size="8" text-anchor="middle" fill="#fde047">★</text><text x="40" y="29" font-size="8" text-anchor="middle" fill="#fde047">★</text><path d="M27 32 Q32 37 37 32 Z" fill="#fde047"/>`;
+    }
+    if (mood === "wink") {
+      return `<circle cx="25" cy="26" r="2.7" fill="${eyeColor}"/><path d="M36 26 Q39 23 42 26" stroke="${eyeColor}" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M28 32 Q32 35.5 36 32" stroke="${eyeColor}" stroke-width="1.8" fill="none" stroke-linecap="round"/>`;
+    }
+    if (mood === "surprised") {
+      return `<circle cx="25" cy="25.5" r="3" fill="${eyeColor}"/><circle cx="39" cy="25.5" r="3" fill="${eyeColor}"/><ellipse cx="32" cy="33" rx="3.2" ry="4" fill="#fde047"/>`;
+    }
+    if (mood === "dizzy") {
+      return `<path d="M22 23 L27 28 M27 23 L22 28" stroke="#facc15" stroke-width="2" stroke-linecap="round"/><path d="M37 23 L42 28 M42 23 L37 28" stroke="#facc15" stroke-width="2" stroke-linecap="round"/><path d="M27 33 Q29.5 31 32 33 T37 33" stroke="#fde047" stroke-width="1.8" fill="none" stroke-linecap="round"/>`;
+    }
+    if (mood === "determined") {
+      return `<path d="M22 24 L28 26" stroke="${eyeColor}" stroke-width="2" stroke-linecap="round"/><path d="M42 24 L36 26" stroke="${eyeColor}" stroke-width="2" stroke-linecap="round"/><circle cx="25" cy="27.5" r="2.3" fill="${eyeColor}"/><circle cx="39" cy="27.5" r="2.3" fill="${eyeColor}"/><line x1="28" y1="33" x2="36" y2="32" stroke="${eyeColor}" stroke-width="1.8" stroke-linecap="round"/>`;
+    }
+    // default "happy"
+    return `<circle cx="25.5" cy="26" r="2.6" fill="${eyeColor}"/><circle cx="38.5" cy="26" r="2.6" fill="${eyeColor}"/><path d="M27 31.5 Q32 35.5 37 31.5" stroke="${eyeColor}" stroke-width="1.9" fill="none" stroke-linecap="round"/>`;
+  }
+
+  function getArticulatedAvatarSvg(avatarId, sizePx = 50, mood = "happy") {
+    const mapLegacy = { av_scientist: "av_inventor", av_owl: "av_guardian", av_fox: "av_pilot", av_star: "av_mecha" };
+    const id = mapLegacy[avatarId] || avatarId;
+    const p = AVATAR_PALETTES[id] || AVATAR_PALETTES.av_astronaut;
+    const hatSvg = p.hat === "star"
+      ? `<polygon points="32,3 34.5,8.5 40,9 35.8,12.5 37,18 32,15 27,18 28.2,12.5 24,9 29.5,8.5" fill="${p.accent}"/>`
+      : p.hat === "ears"
+        ? `<polygon points="18,19 23,6 28,18" fill="${p.accent}"/><polygon points="46,19 41,6 36,18" fill="${p.accent}"/>`
+        : `<line x1="32" y1="6" x2="32" y2="14" stroke="${p.accent}" stroke-width="3" stroke-linecap="round"/><circle cx="32" cy="5.5" r="3.4" fill="${p.accent}"/>`;
+    const scarf = p.hat === "scarf" ? `<path d="M22 40 Q32 45 42 40 L44 45 Q32 49 20 45 Z" fill="${p.accent}"/>` : "";
+    return `<span class="jjj-svg-avatar jjj-hero-rig" style="width:${sizePx}px;height:${sizePx}px;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;">
+      <svg viewBox="0 0 64 68" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg" overflow="visible">
+        <g class="av-leg-l" style="transform-origin:26px 53px;"><rect x="22" y="52" width="7.5" height="12" rx="3.8" fill="${p.trim}"/><ellipse cx="25.5" cy="64" rx="5" ry="2.8" fill="${p.accent}"/></g>
+        <g class="av-leg-r" style="transform-origin:38px 53px;"><rect x="34.5" y="52" width="7.5" height="12" rx="3.8" fill="${p.trim}"/><ellipse cx="38.5" cy="64" rx="5" ry="2.8" fill="${p.accent}"/></g>
+        <g class="av-arm-l" style="transform-origin:19px 43px;"><rect x="9" y="40" width="11" height="6.8" rx="3.4" fill="${p.trim}"/><circle cx="9.5" cy="43.4" r="3.4" fill="${p.accent}"/></g>
+        <g class="av-arm-r" style="transform-origin:45px 43px;"><rect x="44" y="40" width="11" height="6.8" rx="3.4" fill="${p.trim}"/><circle cx="54.5" cy="43.4" r="3.4" fill="${p.accent}"/></g>
+        <rect x="20" y="38" width="24" height="17" rx="8" fill="${p.body}" stroke="${p.trim}" stroke-width="2.5"/>
+        <circle cx="32" cy="47" r="3.5" fill="${p.accent}"/>
+        ${scarf}
+        ${hatSvg}
+        <rect x="16" y="13" width="32" height="26" rx="13" fill="${p.body}" stroke="${p.trim}" stroke-width="2.5"/>
+        <rect x="20" y="18" width="24" height="17" rx="7.5" fill="${p.visor}"/>
+        <g class="av-face">${buildFaceMarkup(mood, p.eye)}</g>
+      </svg>
+    </span>`;
+  }
+
+  // Expressive Game Progress Road Avatar (Step Walks, Flips, Waves & Chaotic Big Jumps!)
   let prevPillIdx = null;
   let lastJumperX = null;
   let lastJumperY = null;
+  let walkCycleCount = 0;
+
+  function spawnTrailPuff(container, x, y, emojiChar) {
+    const puff = document.createElement("span");
+    puff.className = "pill-trail-puff";
+    puff.textContent = emojiChar;
+    puff.style.left = `${x}px`;
+    puff.style.top = `${y}px`;
+    container.appendChild(puff);
+    setTimeout(() => puff.remove(), 650);
+  }
 
   function updateSlideStripAvatar(dotsEl, activeIdx) {
     if (!dotsEl) return;
     dotsEl.classList.add("pill-strip");
+
+    // Continuous Game Adventure Road Bar behind the numbered stepping stones
+    let roadLine = dotsEl.querySelector(".game-road-track");
+    if (!roadLine) {
+      roadLine = document.createElement("div");
+      roadLine.className = "game-road-track";
+      dotsEl.prepend(roadLine);
+    }
+
     const activePill = dotsEl.querySelector(`.slide-dot[data-jump="${activeIdx}"]`);
     if (!activePill) return;
 
-    let jumper = dotsEl.querySelector(".pill-jumper-avatar");
     const p = loadProfile();
+    const hasPrev = (prevPillIdx !== null && lastJumperX !== null && lastJumperY !== null && prevPillIdx !== activeIdx);
+    const stepDelta = hasPrev ? Math.abs(activeIdx - prevPillIdx) : 0;
+    const isBigJump = hasPrev && stepDelta >= 2;
+
+    // Pick expressive mood & movement style!
+    const stepMoods = ["happy", "excited", "wink", "determined"];
+    const stepMood = isBigJump ? "surprised" : stepMoods[walkCycleCount % stepMoods.length];
+    const moveKind = isBigJump ? "chaos" : (walkCycleCount % 4); // 0=walk, 1=hop+wave, 2=flip, 3=dash
+
+    let jumper = dotsEl.querySelector(".pill-jumper-avatar");
     if (!jumper) {
       jumper = document.createElement("div");
       jumper.className = "pill-jumper-avatar";
-      jumper.innerHTML = `<span class="jumper-body">${getAvatarSvg(p.avatarId, 44)}</span>`;
       jumper.title = "Avatarı değiştirmek için tıkla";
       jumper.onclick = () => openAvatarModal();
       dotsEl.appendChild(jumper);
-    } else {
-      jumper.innerHTML = `<span class="jumper-body">${getAvatarSvg(p.avatarId, 44)}</span>`;
     }
+    jumper.innerHTML = `<span class="jumper-body">${getArticulatedAvatarSvg(p.avatarId, 52, stepMood)}</span>`;
 
-    const targetX = activePill.offsetLeft + activePill.offsetWidth / 2 - 22;
-    const targetY = Math.max(2, activePill.offsetTop - 46);
-
-    // Module-level coordinates survive dotsEl.innerHTML re-renders!
-    const hasPrev = (prevPillIdx !== null && lastJumperX !== null && lastJumperY !== null && prevPillIdx !== activeIdx);
+    const targetX = activePill.offsetLeft + activePill.offsetWidth / 2 - 26;
+    const targetY = Math.max(2, activePill.offsetTop - 52);
     const dx = hasPrev ? (targetX - lastJumperX) : 0;
     const dy = hasPrev ? (targetY - lastJumperY) : 0;
 
     jumper.style.left = `${targetX}px`;
     jumper.style.top = `${targetY}px`;
-    jumper.style.transformOrigin = "50% 95%"; // Pivot at feet for authentic rubber squash & stretch!
+    jumper.style.transformOrigin = "50% 92%";
 
     lastJumperX = targetX;
     lastJumperY = targetY;
     prevPillIdx = activeIdx;
 
     if (hasPrev && (Math.abs(dx) > 2 || Math.abs(dy) > 2) && typeof jumper.animate === "function") {
-      const dist = Math.hypot(dx, dy);
-      const apex = Math.min(58, Math.max(30, dist * 0.28));
-      const tilt = dx >= 0 ? 15 : -15;
+      walkCycleCount += 1;
       const bodyEl = jumper.querySelector(".jumper-body");
+      const rigEl = jumper.querySelector(".jjj-hero-rig");
+      const dir = dx >= 0 ? 1 : -1;
       if (bodyEl) bodyEl.style.animation = "none";
 
-      const anim = jumper.animate([
-        { transform: `translate(${-dx}px, ${-dy}px) scale(1.28, 0.72) rotate(0deg)`, offset: 0 },
-        { transform: `translate(${-dx * 0.86}px, ${-dy * 0.86 - apex * 0.56}px) scale(0.76, 1.32) rotate(${tilt}deg)`, offset: 0.16 },
-        { transform: `translate(${-dx * 0.44}px, ${-dy * 0.44 - apex}px) scale(1.06, 0.94) rotate(${tilt * 0.45}deg)`, offset: 0.48 },
-        { transform: `translate(${-dx * 0.08}px, ${-apex * 0.18}px) scale(0.80, 1.26) rotate(${-tilt * 0.35}deg)`, offset: 0.76 },
-        { transform: `translate(0px, 5px) scale(1.34, 0.68) rotate(0deg)`, offset: 0.87 },
-        { transform: `translate(0px, -4px) scale(0.90, 1.12) rotate(0deg)`, offset: 0.94 },
-        { transform: `translate(0px, 0px) scale(1, 1) rotate(0deg)`, offset: 1 }
-      ], {
-        duration: 620,
-        easing: "cubic-bezier(0.22, 1, 0.36, 1)"
-      });
+      let frames = [];
+      let dur = 580;
 
-      // Landing elastic ripple ring on the target pill!
+      if (isBigJump) {
+        // PLAYFUL CHAOTIC BIG JUMP (|delta| >= 2): wild soaring arc, double spin, trail puffs & dizzy landing!
+        dur = 820;
+        const apex = Math.min(82, Math.max(46, Math.hypot(dx, dy) * 0.34));
+        const wob = (Math.random() > 0.5 ? 1 : -1) * 18;
+        if (rigEl) rigEl.classList.add("pose-chaos");
+        frames = [
+          { transform: `translate(${-dx}px, ${-dy}px) scale(1.36, 0.66) rotate(${-10 * dir}deg)`, offset: 0 },
+          { transform: `translate(${-dx * 0.82}px, ${-dy * 0.82 - apex * 0.72}px) scale(0.74, 1.34) rotate(${180 * dir + wob}deg)`, offset: 0.22 },
+          { transform: `translate(${-dx * 0.54}px, ${-dy * 0.54 - apex * 1.06}px) scale(1.12, 0.88) rotate(${360 * dir - wob}deg)`, offset: 0.45 },
+          { transform: `translate(${-dx * 0.25}px, ${-dy * 0.25 - apex * 0.68}px) scale(0.82, 1.24) rotate(${540 * dir + wob * 0.5}deg)`, offset: 0.68 },
+          { transform: `translate(${-dx * 0.05}px, -12px) scale(0.78, 1.28) rotate(${720 * dir}deg)`, offset: 0.82 },
+          { transform: `translate(0px, 7px) scale(1.38, 0.62) rotate(${8 * dir}deg)`, offset: 0.89 },
+          { transform: `translate(0px, -6px) scale(0.88, 1.16) rotate(${-5 * dir}deg)`, offset: 0.95 },
+          { transform: `translate(0px, 0px) scale(1, 1) rotate(0deg)`, offset: 1 }
+        ];
+        // Spawn fun mid-air dust/star puffs along the chaotic jump path!
+        const puffs = ["💨", "✨", "⭐", "💫"];
+        [0.2, 0.42, 0.64, 0.84].forEach((f, pi) => {
+          setTimeout(() => {
+            const px = targetX + 26 - dx * (1 - f) + (Math.random() - 0.5) * 16;
+            const py = targetY + 26 - dy * (1 - f) - apex * Math.sin(f * Math.PI) * 0.8;
+            spawnTrailPuff(dotsEl, px, py, puffs[pi % puffs.length]);
+          }, pi * 120);
+        });
+      } else if (moveKind === 2) {
+        // SOMERSAULT FLIP (360°)
+        dur = 660;
+        const apex = 44;
+        if (rigEl) rigEl.classList.add("pose-wave");
+        frames = [
+          { transform: `translate(${-dx}px, ${-dy}px) scale(1.24, 0.76) rotate(0deg)`, offset: 0 },
+          { transform: `translate(${-dx * 0.72}px, ${-dy * 0.72 - apex * 0.75}px) scale(0.84, 1.22) rotate(${120 * dir}deg)`, offset: 0.28 },
+          { transform: `translate(${-dx * 0.36}px, ${-dy * 0.36 - apex}px) scale(1.02, 0.98) rotate(${240 * dir}deg)`, offset: 0.58 },
+          { transform: `translate(0px, 4px) scale(1.30, 0.70) rotate(${360 * dir}deg)`, offset: 0.86 },
+          { transform: `translate(0px, -4px) scale(0.92, 1.10) rotate(${360 * dir}deg)`, offset: 0.94 },
+          { transform: `translate(0px, 0px) scale(1, 1) rotate(${360 * dir}deg)`, offset: 1 }
+        ];
+      } else if (moveKind === 1) {
+        // JOYFUL HOP & ARM WAVE
+        dur = 590;
+        if (rigEl) rigEl.classList.add("pose-wave");
+        frames = [
+          { transform: `translate(${-dx}px, ${-dy}px) scale(1.22, 0.78)`, offset: 0 },
+          { transform: `translate(${-dx * 0.55}px, ${-dy * 0.55 - 32}px) scale(0.82, 1.24) rotate(${10 * dir}deg)`, offset: 0.42 },
+          { transform: `translate(0px, 5px) scale(1.28, 0.72)`, offset: 0.84 },
+          { transform: `translate(0px, -3px) scale(0.92, 1.10)`, offset: 0.93 },
+          { transform: `translate(0px, 0px) scale(1, 1)`, offset: 1 }
+        ];
+      } else if (moveKind === 3) {
+        // SUPERHERO DASH
+        dur = 520;
+        if (rigEl) rigEl.classList.add("pose-walk");
+        frames = [
+          { transform: `translate(${-dx}px, ${-dy}px) scale(1.26, 0.74) skewX(${-12 * dir}deg)`, offset: 0 },
+          { transform: `translate(${-dx * 0.48}px, ${-dy * 0.48 - 16}px) scale(1.12, 0.92) skewX(${-18 * dir}deg)`, offset: 0.45 },
+          { transform: `translate(0px, 3px) scale(1.26, 0.74) skewX(${8 * dir}deg)`, offset: 0.84 },
+          { transform: `translate(0px, 0px) scale(1, 1) skewX(0deg)`, offset: 1 }
+        ];
+      } else {
+        // BOUNCY MARCH WALK (arms & legs swinging!)
+        dur = 600;
+        if (rigEl) rigEl.classList.add("pose-walk");
+        frames = [
+          { transform: `translate(${-dx}px, ${-dy}px) scale(1.10, 0.90)`, offset: 0 },
+          { transform: `translate(${-dx * 0.72}px, ${-dy * 0.72 - 12}px) scale(0.94, 1.08) rotate(${-6 * dir}deg)`, offset: 0.25 },
+          { transform: `translate(${-dx * 0.46}px, ${-dy * 0.46 - 4}px) scale(1.06, 0.94) rotate(${6 * dir}deg)`, offset: 0.50 },
+          { transform: `translate(${-dx * 0.20}px, ${-dy * 0.20 - 12}px) scale(0.94, 1.08) rotate(${-5 * dir}deg)`, offset: 0.75 },
+          { transform: `translate(0px, 4px) scale(1.22, 0.78)`, offset: 0.88 },
+          { transform: `translate(0px, 0px) scale(1, 1)`, offset: 1 }
+        ];
+      }
+
+      const anim = jumper.animate(frames, { duration: dur, easing: "cubic-bezier(0.22, 1, 0.36, 1)" });
+
+      // Landing elastic ripple ring on target stepping stone
       setTimeout(() => {
         const ring = document.createElement("span");
         ring.className = "pill-land-ring";
         ring.style.left = `${activePill.offsetLeft + activePill.offsetWidth / 2}px`;
-        ring.style.top = `${activePill.offsetTop + 2}px`;
+        ring.style.top = `${activePill.offsetTop + 4}px`;
         dotsEl.appendChild(ring);
-        setTimeout(() => ring.remove(), 420);
-      }, 520);
+        setTimeout(() => ring.remove(), 460);
+      }, Math.max(200, dur - 110));
 
       anim.onfinish = () => {
-        if (bodyEl) bodyEl.style.animation = "";
+        if (rigEl) rigEl.classList.remove("pose-walk", "pose-wave", "pose-chaos");
+        if (isBigJump) {
+          // Brief funny dizzy face after a chaotic big jump, then relax back to smiling happy!
+          jumper.innerHTML = `<span class="jumper-body">${getArticulatedAvatarSvg(p.avatarId, 52, "dizzy")}</span>`;
+          setTimeout(() => {
+            if (dotsEl.contains(jumper)) {
+              jumper.innerHTML = `<span class="jumper-body">${getArticulatedAvatarSvg(p.avatarId, 52, "happy")}</span>`;
+            }
+          }, 950);
+        } else if (bodyEl) {
+          bodyEl.style.animation = "";
+        }
       };
     }
   }
@@ -4003,6 +4160,20 @@ window.AssemEngine = (function () {
       }
     }, true);
     document.body.addEventListener("click", (e) => {
+      const btn = e.target && e.target.closest && e.target.closest(".btn, .option-btn, .slide-dot, .chip, .word-chip, .lt-btn, .match-card");
+      if (btn && document.body.classList.contains("arcade-student")) {
+        const rect = btn.getBoundingClientRect();
+        const rip = document.createElement("span");
+        rip.className = "jjj-ripple";
+        const sz = Math.max(rect.width, rect.height) * 1.1;
+        rip.style.width = `${sz}px`;
+        rip.style.height = `${sz}px`;
+        rip.style.left = `${(e.clientX ? e.clientX - rect.left : rect.width / 2) - sz / 2}px`;
+        rip.style.top = `${(e.clientY ? e.clientY - rect.top : rect.height / 2) - sz / 2}px`;
+        btn.classList.add("ripple-host");
+        btn.appendChild(rip);
+        setTimeout(() => rip.remove(), 520);
+      }
       const t = e.target && e.target.closest && e.target.closest(".option-btn.correct, .btn-primary, .btn-success, .btn-accent, .btn-purple");
       if (t) spawnSparkleBurst(e);
     });

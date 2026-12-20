@@ -2070,19 +2070,131 @@ body.arcade-student .option-btn.selected {
 }
 .jjj-svg-avatar svg { display: block; width: 100%; height: 100%; }
 
-/* Parabolic Jump Avatar above Slide Progress Pill Strip (NO left/top CSS transition so WAAPI jump is crisp!) */
+/* ==========================================================================
+   Game Adventure Road Progress Track + Expressive Articulated Character
+   ========================================================================== */
 .slide-dots.pill-strip {
   position: relative;
-  padding-top: 66px !important;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px 14px;
+  padding: 72px 18px 18px !important;
+  border-radius: 22px;
+  background: linear-gradient(180deg, rgba(226, 232, 240, 0.35), rgba(219, 234, 254, 0.55));
+  border: 2px solid #cbd5e1;
   overflow: visible;
 }
+html[data-theme="dark"] .slide-dots.pill-strip,
+body.theme-dark .slide-dots.pill-strip,
+body.theme-space .slide-dots.pill-strip {
+  background: linear-gradient(180deg, rgba(15, 23, 42, 0.65), rgba(30, 41, 66, 0.85));
+  border-color: #33466e;
+}
+.game-road-track {
+  position: absolute;
+  left: 22px;
+  right: 22px;
+  bottom: 29px;
+  height: 10px;
+  border-radius: 999px;
+  background: repeating-linear-gradient(90deg, #94a3b8 0 12px, transparent 12px 22px);
+  opacity: 0.45;
+  z-index: 0;
+  pointer-events: none;
+}
+body.arcade-student .slide-dot {
+  position: relative;
+  z-index: 2;
+  width: 34px;
+  height: 34px;
+  border-radius: 12px;
+  font-weight: 900;
+  border: 2.5px solid #cbd5e1;
+  background: #ffffff;
+  color: #334155;
+  box-shadow: 0 4px 0 #cbd5e1;
+}
+html[data-theme="dark"] body.arcade-student .slide-dot,
+body.theme-dark .slide-dot {
+  background: #1e2942;
+  border-color: #475569;
+  color: #e2e8f0;
+  box-shadow: 0 4px 0 #090e1a;
+}
+body.arcade-student .slide-dot.done {
+  background: linear-gradient(135deg, #10b981, #059669);
+  border-color: #059669;
+  color: #fff;
+  box-shadow: 0 4px 0 #047857;
+}
+@keyframes activeStoneGlow {
+  0%, 100% { box-shadow: 0 4px 0 #b45309, 0 0 0 0 rgba(245, 158, 11, 0.55); }
+  50%      { box-shadow: 0 4px 0 #b45309, 0 0 18px 4px rgba(245, 158, 11, 0.72); }
+}
+body.arcade-student .slide-dot.active {
+  background: linear-gradient(135deg, #fbbf24, #f59e0b);
+  border-color: #d97706;
+  color: #0f172a;
+  animation: activeStoneGlow 1.9s ease-in-out infinite;
+  transform: scale(1.18, 0.90);
+}
+
+/* Articulated Arms & Legs Walking / Waving / Chaos Animations */
+@keyframes avLegL { 0%, 100% { transform: rotate(-28deg); } 50% { transform: rotate(28deg); } }
+@keyframes avLegR { 0%, 100% { transform: rotate(28deg); } 50% { transform: rotate(-28deg); } }
+@keyframes avArmL { 0%, 100% { transform: rotate(26deg); } 50% { transform: rotate(-30deg); } }
+@keyframes avArmR { 0%, 100% { transform: rotate(-26deg); } 50% { transform: rotate(30deg); } }
+@keyframes avWaveR { 0%, 100% { transform: rotate(-68deg); } 50% { transform: rotate(-25deg); } }
+@keyframes avChaosLimb { 0%, 100% { transform: rotate(-55deg); } 50% { transform: rotate(55deg); } }
+
+.jjj-hero-rig.pose-walk .av-leg-l { animation: avLegL 0.24s ease-in-out infinite; }
+.jjj-hero-rig.pose-walk .av-leg-r { animation: avLegR 0.24s ease-in-out infinite; }
+.jjj-hero-rig.pose-walk .av-arm-l { animation: avArmL 0.24s ease-in-out infinite; }
+.jjj-hero-rig.pose-walk .av-arm-r { animation: avArmR 0.24s ease-in-out infinite; }
+.jjj-hero-rig.pose-wave .av-arm-r { animation: avWaveR 0.26s ease-in-out infinite; }
+.jjj-hero-rig.pose-wave .av-leg-l { animation: avLegL 0.3s ease-in-out infinite; }
+.jjj-hero-rig.pose-chaos .av-leg-l,
+.jjj-hero-rig.pose-chaos .av-arm-r { animation: avChaosLimb 0.16s linear infinite; }
+.jjj-hero-rig.pose-chaos .av-leg-r,
+.jjj-hero-rig.pose-chaos .av-arm-l { animation: avChaosLimb 0.16s linear infinite reverse; }
+
+@keyframes trailPuffFade {
+  0%   { opacity: 0.95; transform: translate(-50%, -50%) scale(0.7); }
+  100% { opacity: 0; transform: translate(-50%, -90%) scale(1.6); }
+}
+.pill-trail-puff {
+  position: absolute;
+  font-size: 1.05rem;
+  pointer-events: none;
+  z-index: 4;
+  animation: trailPuffFade 620ms ease-out forwards;
+}
+
+/* Soft Expanding Click Ripple Wave & Luminous Hover Sheen */
+.ripple-host {
+  position: relative;
+  overflow: hidden;
+}
+@keyframes jjjRippleWave {
+  0%   { opacity: 0.5; transform: scale(0.08); }
+  100% { opacity: 0; transform: scale(1.45); }
+}
+.jjj-ripple {
+  position: absolute;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.72) 0%, rgba(56, 189, 248, 0.35) 55%, transparent 75%);
+  pointer-events: none;
+  animation: jjjRippleWave 500ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
 .pill-jumper-avatar {
   position: absolute;
-  width: 44px;
-  height: 44px;
+  width: 52px;
+  height: 52px;
   z-index: 6;
   cursor: pointer;
-  transform-origin: 50% 95%;
+  transform-origin: 50% 92%;
   filter: drop-shadow(0 6px 8px rgba(15, 23, 42, 0.28));
   will-change: transform;
 }
