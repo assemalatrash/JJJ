@@ -2034,8 +2034,11 @@ window.AssemEngine = (function () {
     });
   }
 
-  // Real Parabolic Jump Avatar above the Slide Progress Pill Strip (Web Animations API)
+  // Real Parabolic Jump Avatar with Elastic Rubber Squash-and-Stretch (Web Animations API)
   let prevPillIdx = null;
+  let lastJumperX = null;
+  let lastJumperY = null;
+
   function updateSlideStripAvatar(dotsEl, activeIdx) {
     if (!dotsEl) return;
     dotsEl.classList.add("pill-strip");
@@ -2047,35 +2050,64 @@ window.AssemEngine = (function () {
     if (!jumper) {
       jumper = document.createElement("div");
       jumper.className = "pill-jumper-avatar";
-      jumper.innerHTML = getAvatarSvg(p.avatarId, 44);
+      jumper.innerHTML = `<span class="jumper-body">${getAvatarSvg(p.avatarId, 44)}</span>`;
       jumper.title = "Avatarı değiştirmek için tıkla";
       jumper.onclick = () => openAvatarModal();
       dotsEl.appendChild(jumper);
     } else {
-      jumper.innerHTML = getAvatarSvg(p.avatarId, 44);
+      jumper.innerHTML = `<span class="jumper-body">${getAvatarSvg(p.avatarId, 44)}</span>`;
     }
 
     const targetX = activePill.offsetLeft + activePill.offsetWidth / 2 - 22;
     const targetY = Math.max(2, activePill.offsetTop - 46);
-    const oldLeft = parseFloat(jumper.dataset.x || String(targetX));
-    const dx = targetX - oldLeft;
+
+    // Module-level coordinates survive dotsEl.innerHTML re-renders!
+    const hasPrev = (prevPillIdx !== null && lastJumperX !== null && lastJumperY !== null && prevPillIdx !== activeIdx);
+    const dx = hasPrev ? (targetX - lastJumperX) : 0;
+    const dy = hasPrev ? (targetY - lastJumperY) : 0;
 
     jumper.style.left = `${targetX}px`;
     jumper.style.top = `${targetY}px`;
-    jumper.dataset.x = String(targetX);
+    jumper.style.transformOrigin = "50% 95%"; // Pivot at feet for authentic rubber squash & stretch!
 
-    if (prevPillIdx !== null && prevPillIdx !== activeIdx && Math.abs(dx) > 4 && typeof jumper.animate === "function") {
-      const apex = Math.min(48, Math.max(20, Math.abs(dx) * 0.22));
-      const tilt = dx >= 0 ? 12 : -12;
-      jumper.animate([
-        { transform: `translate(${-dx}px, 0px) scale(1.14, 0.86) rotate(0deg)`, offset: 0 },
-        { transform: `translate(${-dx * 0.65}px, ${-apex * 0.88}px) scale(0.92, 1.12) rotate(${tilt}deg)`, offset: 0.35 },
-        { transform: `translate(${-dx * 0.28}px, ${-apex}px) scale(1, 1) rotate(${tilt * 0.4}deg)`, offset: 0.6 },
-        { transform: `translate(0px, 2px) scale(1.16, 0.84) rotate(0deg)`, offset: 0.86 },
-        { transform: `translate(0px, 0px) scale(1, 1) rotate(0deg)`, offset: 1 }
-      ], { duration: 480, easing: "cubic-bezier(0.22, 1, 0.36, 1)" });
-    }
+    lastJumperX = targetX;
+    lastJumperY = targetY;
     prevPillIdx = activeIdx;
+
+    if (hasPrev && (Math.abs(dx) > 2 || Math.abs(dy) > 2) && typeof jumper.animate === "function") {
+      const dist = Math.hypot(dx, dy);
+      const apex = Math.min(58, Math.max(30, dist * 0.28));
+      const tilt = dx >= 0 ? 15 : -15;
+      const bodyEl = jumper.querySelector(".jumper-body");
+      if (bodyEl) bodyEl.style.animation = "none";
+
+      const anim = jumper.animate([
+        { transform: `translate(${-dx}px, ${-dy}px) scale(1.28, 0.72) rotate(0deg)`, offset: 0 },
+        { transform: `translate(${-dx * 0.86}px, ${-dy * 0.86 - apex * 0.56}px) scale(0.76, 1.32) rotate(${tilt}deg)`, offset: 0.16 },
+        { transform: `translate(${-dx * 0.44}px, ${-dy * 0.44 - apex}px) scale(1.06, 0.94) rotate(${tilt * 0.45}deg)`, offset: 0.48 },
+        { transform: `translate(${-dx * 0.08}px, ${-apex * 0.18}px) scale(0.80, 1.26) rotate(${-tilt * 0.35}deg)`, offset: 0.76 },
+        { transform: `translate(0px, 5px) scale(1.34, 0.68) rotate(0deg)`, offset: 0.87 },
+        { transform: `translate(0px, -4px) scale(0.90, 1.12) rotate(0deg)`, offset: 0.94 },
+        { transform: `translate(0px, 0px) scale(1, 1) rotate(0deg)`, offset: 1 }
+      ], {
+        duration: 620,
+        easing: "cubic-bezier(0.22, 1, 0.36, 1)"
+      });
+
+      // Landing elastic ripple ring on the target pill!
+      setTimeout(() => {
+        const ring = document.createElement("span");
+        ring.className = "pill-land-ring";
+        ring.style.left = `${activePill.offsetLeft + activePill.offsetWidth / 2}px`;
+        ring.style.top = `${activePill.offsetTop + 2}px`;
+        dotsEl.appendChild(ring);
+        setTimeout(() => ring.remove(), 420);
+      }, 520);
+
+      anim.onfinish = () => {
+        if (bodyEl) bodyEl.style.animation = "";
+      };
+    }
   }
 
   function updateThemeButtons() {
