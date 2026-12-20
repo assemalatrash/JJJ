@@ -151,6 +151,7 @@ window.AssemEngine = (function () {
   }
 
   let lastHoverSfxAt = 0;
+  let lastTickSfxAt = 0;
   let ambientGlowBoost = 0;
 
   const sfx = {
@@ -160,6 +161,29 @@ window.AssemEngine = (function () {
       if (nowMs - lastHoverSfxAt < 135) return;
       lastHoverSfxAt = nowMs;
       playAcousticNote({ freq: 520, endFreq: 640, dur: 0.022, vol: 0.016, harmonicAmt: 0.04, lpFreq: 1600 });
+    },
+    // Soft throttled slider tick (~55ms) for interactive lab range controls
+    tick: () => {
+      const nowMs = Date.now();
+      if (nowMs - lastTickSfxAt < 55) return;
+      lastTickSfxAt = nowMs;
+      playAcousticNote({ freq: 620, endFreq: 480, dur: 0.024, vol: 0.04, harmonicAmt: 0.05, lpFreq: 2100 });
+    },
+    // Dual-tone magnetic pickup / placement snap (slots, chips, matching, ± toggle)
+    snap: () => {
+      playAcousticNote({ freq: 392.00, endFreq: 523.25, dur: 0.055, vol: 0.075, harmonicAmt: 0.14, lpFreq: 2600 });
+      playAcousticNote({ freq: 783.99, dur: 0.085, vol: 0.065, delay: 0.032, harmonicAmt: 0.18, lpFreq: 3200 });
+    },
+    // Welcoming chime when switching avatar
+    avatar: () => {
+      [523.25, 659.25, 1046.50].forEach((f, i) => {
+        playAcousticNote({ freq: f, dur: 0.24, vol: 0.085, delay: i * 0.06, pan: (i - 1) * 0.15, harmonicAmt: 0.16, lpFreq: 3400, sendEcho: true });
+      });
+    },
+    // Gentle rising sci-fi turbine sweep when launching a simulation lab
+    runLab: () => {
+      playAcousticNote({ freq: 180, endFreq: 680, dur: 0.34, vol: 0.075, harmonicRatio: 1.5, harmonicAmt: 0.18, lpFreq: 2800, sendEcho: true });
+      playAcousticNote({ freq: 523.25, dur: 0.22, vol: 0.065, delay: 0.24, harmonicAmt: 0.15, lpFreq: 3200 });
     },
     // Soft page/card glide for slide navigation & 3D flashcard flips
     flip: () => {
@@ -182,24 +206,30 @@ window.AssemEngine = (function () {
         playAcousticNote({ freq: 260, endFreq: 165, dur: 0.026, vol: 0.045, harmonicAmt: 0.06, lpFreq: 1400 });
       }
     },
-    // Musical, uplifting, zero-fatigue reward chime tailored to selected pack
-    correct: () => {
-      comboCount = Math.min(6, comboCount + 1);
+    // Musical 3-note ascending reward chime (escalates pitch with streak + combo shimmer at >= 3!)
+    correct: (explicitStreak) => {
+      if (typeof explicitStreak === "number" && explicitStreak > 0) comboCount = Math.min(8, explicitStreak);
+      else comboCount = Math.min(8, comboCount + 1);
       ambientGlowBoost = 1.0;
       const semi = Math.pow(2, ((comboCount - 1) * 0.5) / 12);
-      if (sfxPack === "zen") {
-        // Soothing lo-fi water-kalimba fifth (D5 -> A5)
-        playAcousticNote({ freq: 587.33 * semi, dur: 0.26, vol: 0.10, delay: 0, pan: -0.1, harmonicRatio: 3, harmonicAmt: 0.1, lpFreq: 2100, sendEcho: true });
-        playAcousticNote({ freq: 880.00 * semi, dur: 0.42, vol: 0.12, delay: 0.085, pan: 0.1, harmonicRatio: 2, harmonicAmt: 0.12, lpFreq: 2400, sendEcho: true });
-      } else if (sfxPack === "arcade") {
-        // Crisp crystal 3-note grace triad (E5 -> G5 -> C6)
-        [659.25, 783.99, 1046.50].forEach((f, i) => {
-          playAcousticNote({ freq: f * semi, dur: i === 2 ? 0.38 : 0.18, vol: i === 2 ? 0.12 : 0.09, delay: i * 0.055, pan: (i - 1) * 0.15, harmonicAmt: 0.2, lpFreq: 3800, sendEcho: true });
+      const trio = sfxPack === "zen"
+        ? [587.33, 739.99, 880.00]
+        : (sfxPack === "arcade" ? [659.25, 783.99, 1046.50] : [523.25, 659.25, 783.99]);
+      trio.forEach((f, i) => {
+        playAcousticNote({
+          freq: f * semi,
+          dur: i === 2 ? 0.42 : 0.18,
+          vol: i === 2 ? 0.125 : 0.095,
+          delay: i * 0.06,
+          pan: (i - 1) * 0.14,
+          harmonicAmt: 0.18,
+          lpFreq: sfxPack === "zen" ? 2400 : 3500,
+          sendEcho: true
         });
-      } else {
-        // Default "piano": Warm felt-piano & harp major-fourth/octave bloom (F5 -> C6)
-        playAcousticNote({ freq: 523.25 * semi, dur: 0.26, vol: 0.11, delay: 0, pan: -0.12, harmonicAmt: 0.18, lpFreq: 2800, sendEcho: true });
-        playAcousticNote({ freq: 783.99 * semi, dur: 0.44, vol: 0.13, delay: 0.085, pan: 0.12, harmonicAmt: 0.20, lpFreq: 3200, sendEcho: true });
+      });
+      if (comboCount >= 3) {
+        // Extra joyful Combo sparkle octave!
+        playAcousticNote({ freq: 1174.66 * semi, dur: 0.34, vol: 0.085, delay: 0.21, pan: 0.18, harmonicAmt: 0.22, lpFreq: 4200, sendEcho: true });
       }
     },
     // Soft, encouraging muted wooden kalimba double-pluck (zero harsh buzz)
@@ -208,11 +238,13 @@ window.AssemEngine = (function () {
       playAcousticNote({ freq: 293.66, dur: 0.15, vol: 0.085, delay: 0, harmonicAmt: 0.05, lpFreq: 750 });
       playAcousticNote({ freq: 246.94, dur: 0.24, vol: 0.09, delay: 0.11, harmonicAmt: 0.04, lpFreq: 650 });
     },
+    tryAgain: () => sfx.wrong(),
     // Pure celesta gold bell (warm & musical)
     coin: () => {
       playAcousticNote({ freq: 987.77, dur: 0.16, vol: 0.09, delay: 0, pan: -0.1, harmonicAmt: 0.18, lpFreq: 3600, sendEcho: true });
       playAcousticNote({ freq: 1318.51, dur: 0.36, vol: 0.11, delay: 0.07, pan: 0.1, harmonicAmt: 0.2, lpFreq: 4000, sendEcho: true });
     },
+    xp: () => sfx.coin(),
     // Warm acoustic harp & piano victory glissando (C4 bass + C5-E5-G5-D6-E6 add9 chord)
     fanfare: () => {
       playAcousticNote({ freq: 261.63, dur: 0.85, vol: 0.10, delay: 0, harmonicAmt: 0.15, lpFreq: 1400 });
@@ -230,12 +262,14 @@ window.AssemEngine = (function () {
         });
       });
     },
+    celebrate: () => { sfx.fanfare(); fireConfetti(75); },
     toggle: () => { cycleSfxPack(); return sfxEnabled; },
     setPack: setSfxPack,
     getPack: () => sfxPack,
     getPackMeta: () => SFX_PACKS.find(p => p.id === sfxPack) || SFX_PACKS[0],
     isEnabled: () => sfxEnabled
   };
+  if (typeof window !== "undefined") window.SoundFX = sfx;
 
   // 2. Physics-Grade Confetti, Star Bursts, Floating +XP/+Coin Badges & Mascot Cheers
   function fireConfetti(count = 75) {
@@ -1921,11 +1955,134 @@ window.AssemEngine = (function () {
     return getDarkMode();
   }
 
+  // 6 x 100% Original Copyright-Safe Vector SVG Avatars (Rounded Sci-Fi Lab Heroes)
+  const SVG_AVATARS = [
+    {
+      id: "av_astronaut", name: "Yıldız Kâşifi", bg: "linear-gradient(135deg,#3b82f6,#1d4ed8)",
+      svg: `<svg viewBox="0 0 64 64" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg"><circle cx="32" cy="32" r="30" fill="#2563eb"/><line x1="32" y1="7" x2="32" y2="14" stroke="#fde047" stroke-width="3" stroke-linecap="round"/><circle cx="32" cy="6" r="3" fill="#fde047"/><rect x="16" y="16" width="32" height="28" rx="14" fill="#f8fafc" stroke="#93c5fd" stroke-width="2"/><rect x="21" y="22" width="22" height="16" rx="8" fill="#0f172a"/><circle cx="28" cy="30" r="2.6" fill="#38bdf8"/><circle cx="36" cy="30" r="2.6" fill="#38bdf8"/><path d="M26 25 Q32 23 38 25" stroke="#7dd3fc" stroke-width="1.5" fill="none" stroke-linecap="round"/><rect x="20" y="44" width="24" height="14" rx="7" fill="#e2e8f0"/><circle cx="32" cy="51" r="3.5" fill="#f59e0b"/></svg>`
+    },
+    {
+      id: "av_robot", name: "Akıllı Robot", bg: "linear-gradient(135deg,#06b6d4,#0e7490)",
+      svg: `<svg viewBox="0 0 64 64" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg"><circle cx="32" cy="32" r="30" fill="#0891b2"/><line x1="32" y1="6" x2="32" y2="14" stroke="#a5f3fc" stroke-width="3" stroke-linecap="round"/><circle cx="32" cy="6" r="3.5" fill="#38bdf8"/><rect x="15" y="15" width="34" height="28" rx="10" fill="#f1f5f9" stroke="#67e8f9" stroke-width="2"/><rect x="20" y="21" width="24" height="14" rx="6" fill="#0f172a"/><circle cx="27" cy="28" r="3" fill="#22d3ee"/><circle cx="37" cy="28" r="3" fill="#22d3ee"/><rect x="26" y="38" width="12" height="3" rx="1.5" fill="#0284c7"/><rect x="21" y="45" width="22" height="13" rx="6" fill="#cbd5e1"/><circle cx="32" cy="51.5" r="3" fill="#10b981"/></svg>`
+    },
+    {
+      id: "av_guardian", name: "Işık Muhafızı", bg: "linear-gradient(135deg,#8b5cf6,#6d28d9)",
+      svg: `<svg viewBox="0 0 64 64" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg"><circle cx="32" cy="32" r="30" fill="#7c3aed"/><path d="M18 28 Q32 8 46 28 L44 43 Q32 49 20 43 Z" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/><polygon points="32,14 35,20 41,21 36,25 37,31 32,28 27,31 28,25 23,21 29,20" fill="#f59e0b"/><rect x="21" y="28" width="22" height="10" rx="5" fill="#1e1b4b"/><circle cx="27.5" cy="33" r="2.2" fill="#c084fc"/><circle cx="36.5" cy="33" r="2.2" fill="#c084fc"/><path d="M18 46 Q32 42 46 46 L48 58 L16 58 Z" fill="#5b21b6"/></svg>`
+    },
+    {
+      id: "av_inventor", name: "Mucit Mühendis", bg: "linear-gradient(135deg,#f59e0b,#d97706)",
+      svg: `<svg viewBox="0 0 64 64" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg"><circle cx="32" cy="32" r="30" fill="#d97706"/><circle cx="32" cy="31" r="15" fill="#fde68a"/><path d="M17 27 Q32 10 47 27 Z" fill="#78350f"/><rect x="17" y="25" width="30" height="8" rx="4" fill="#92400e"/><circle cx="25" cy="29" r="5" fill="#bae6fd" stroke="#fbbf24" stroke-width="2"/><circle cx="39" cy="29" r="5" fill="#bae6fd" stroke="#fbbf24" stroke-width="2"/><path d="M27 39 Q32 43 37 39" stroke="#78350f" stroke-width="2" fill="none" stroke-linecap="round"/><rect x="20" y="45" width="24" height="13" rx="6" fill="#0f766e"/><circle cx="32" cy="51.5" r="2.8" fill="#fde047"/></svg>`
+    },
+    {
+      id: "av_pilot", name: "Gökyüzü Pilotu", bg: "linear-gradient(135deg,#10b981,#047857)",
+      svg: `<svg viewBox="0 0 64 64" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg"><circle cx="32" cy="32" r="30" fill="#059669"/><rect x="16" y="16" width="32" height="27" rx="13" fill="#0f172a" stroke="#6ee7b7" stroke-width="2"/><path d="M18 27 Q32 20 46 27 L45 34 Q32 39 19 34 Z" fill="#34d399"/><path d="M22 28 Q32 24 42 28" stroke="#ecfdf5" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M20 44 Q32 50 44 44 L48 56 L16 56 Z" fill="#1e293b"/><path d="M20 44 Q32 50 44 44 L46 49 Q32 54 18 49 Z" fill="#f43f5e"/></svg>`
+    },
+    {
+      id: "av_mecha", name: "Nova Meka", bg: "linear-gradient(135deg,#ec4899,#be185d)",
+      svg: `<svg viewBox="0 0 64 64" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg"><circle cx="32" cy="32" r="30" fill="#be185d"/><polygon points="16,22 24,10 28,22" fill="#fde047"/><polygon points="48,22 40,10 36,22" fill="#fde047"/><polygon points="16,24 48,24 44,44 32,48 20,44" fill="#f8fafc" stroke="#f9a8d4" stroke-width="2"/><rect x="21" y="29" width="22" height="9" rx="4" fill="#1e293b"/><polygon points="24,33 30,31 30,35" fill="#fb7185"/><polygon points="40,33 34,31 34,35" fill="#fb7185"/><rect x="21" y="46" width="22" height="12" rx="5" fill="#334155"/><circle cx="32" cy="52" r="3" fill="#38bdf8"/></svg>`
+    }
+  ];
+
+  function getAvatarSvg(avatarId, sizePx = 32) {
+    const mapLegacy = { av_scientist: "av_inventor", av_owl: "av_guardian", av_fox: "av_pilot", av_star: "av_mecha" };
+    const id = mapLegacy[avatarId] || avatarId;
+    const found = SVG_AVATARS.find(a => a.id === id) || SVG_AVATARS[0];
+    return `<span class="jjj-svg-avatar" style="width:${sizePx}px;height:${sizePx}px;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;">${found.svg}</span>`;
+  }
+
+  function openAvatarModal() {
+    const p = loadProfile();
+    const existing = document.getElementById("jjjAvatarModal");
+    if (existing) existing.remove();
+    const backdrop = document.createElement("div");
+    backdrop.id = "jjjAvatarModal";
+    backdrop.className = "modal-backdrop open";
+    backdrop.style.zIndex = "9999";
+    backdrop.innerHTML = `
+      <div class="modal-box" style="max-width:480px;text-align:center;">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+          <h3 style="margin:0;">🧑‍🚀 Kahraman Avatarını Seç</h3>
+          <button type="button" class="btn btn-outline btn-sm" id="avModalClose">✕</button>
+        </div>
+        <p style="margin:0 0 12px;font-size:0.86rem;color:var(--text-muted);">6 özgün karakterden birini seç; şerit üzerinde seninle zıplasın!</p>
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;">
+          ${SVG_AVATARS.map(av => {
+            const active = p.avatarId === av.id;
+            return `<button type="button" class="card av-pick-card ${active ? "active" : ""}" data-pick-av="${av.id}" style="margin:0;padding:12px 8px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:6px;border:2.5px solid ${active ? "var(--primary)" : "var(--border)"};">
+              ${getAvatarSvg(av.id, 54)}
+              <span style="font-weight:800;font-size:0.82rem;color:var(--text);">${escapeHtml(av.name)}</span>
+            </button>`;
+          }).join("")}
+        </div>
+      </div>
+    `;
+    document.body.appendChild(backdrop);
+    backdrop.querySelector("#avModalClose").onclick = () => backdrop.remove();
+    backdrop.onclick = (e) => { if (e.target === backdrop) backdrop.remove(); };
+    backdrop.querySelectorAll("[data-pick-av]").forEach(btn => {
+      btn.onclick = () => {
+        const prof = loadProfile();
+        prof.avatarId = btn.dataset.pickAv;
+        saveProfile(prof);
+        sfx.avatar();
+        renderTopbarHUD();
+        // Refresh jumping avatar on slide strip if present
+        const jumper = document.querySelector(".pill-jumper-avatar");
+        if (jumper) jumper.innerHTML = getAvatarSvg(prof.avatarId, 44);
+        backdrop.remove();
+      };
+    });
+  }
+
+  // Real Parabolic Jump Avatar above the Slide Progress Pill Strip (Web Animations API)
+  let prevPillIdx = null;
+  function updateSlideStripAvatar(dotsEl, activeIdx) {
+    if (!dotsEl) return;
+    dotsEl.classList.add("pill-strip");
+    const activePill = dotsEl.querySelector(`.slide-dot[data-jump="${activeIdx}"]`);
+    if (!activePill) return;
+
+    let jumper = dotsEl.querySelector(".pill-jumper-avatar");
+    const p = loadProfile();
+    if (!jumper) {
+      jumper = document.createElement("div");
+      jumper.className = "pill-jumper-avatar";
+      jumper.innerHTML = getAvatarSvg(p.avatarId, 44);
+      jumper.title = "Avatarı değiştirmek için tıkla";
+      jumper.onclick = () => openAvatarModal();
+      dotsEl.appendChild(jumper);
+    } else {
+      jumper.innerHTML = getAvatarSvg(p.avatarId, 44);
+    }
+
+    const targetX = activePill.offsetLeft + activePill.offsetWidth / 2 - 22;
+    const targetY = Math.max(2, activePill.offsetTop - 46);
+    const oldLeft = parseFloat(jumper.dataset.x || String(targetX));
+    const dx = targetX - oldLeft;
+
+    jumper.style.left = `${targetX}px`;
+    jumper.style.top = `${targetY}px`;
+    jumper.dataset.x = String(targetX);
+
+    if (prevPillIdx !== null && prevPillIdx !== activeIdx && Math.abs(dx) > 4 && typeof jumper.animate === "function") {
+      const apex = Math.min(48, Math.max(20, Math.abs(dx) * 0.22));
+      const tilt = dx >= 0 ? 12 : -12;
+      jumper.animate([
+        { transform: `translate(${-dx}px, 0px) scale(1.14, 0.86) rotate(0deg)`, offset: 0 },
+        { transform: `translate(${-dx * 0.65}px, ${-apex * 0.88}px) scale(0.92, 1.12) rotate(${tilt}deg)`, offset: 0.35 },
+        { transform: `translate(${-dx * 0.28}px, ${-apex}px) scale(1, 1) rotate(${tilt * 0.4}deg)`, offset: 0.6 },
+        { transform: `translate(0px, 2px) scale(1.16, 0.84) rotate(0deg)`, offset: 0.86 },
+        { transform: `translate(0px, 0px) scale(1, 1) rotate(0deg)`, offset: 1 }
+      ], { duration: 480, easing: "cubic-bezier(0.22, 1, 0.36, 1)" });
+    }
+    prevPillIdx = activeIdx;
+  }
+
   function updateThemeButtons() {
     const isDark = getDarkMode();
     document.querySelectorAll("[data-jjj-theme-toggle]").forEach(btn => {
-      btn.textContent = isDark ? "☀️ Açık" : "🌙 Koyu";
-      btn.title = isDark ? "Açık temaya geç" : "Koyu temaya geç";
+      btn.textContent = isDark ? "🚀 Arena" : "☀️ Lab";
+      btn.title = isDark ? "Gündüz Lab Moduna Geç" : "Karanlık Arena Moduna Geç";
     });
   }
 
@@ -2010,18 +2167,20 @@ window.AssemEngine = (function () {
     const packMeta = sfx.getPackMeta();
     const isPro = getUiStyle() === "pro";
     el.innerHTML = `
-      <span class="hud-pill" title="${escapeHtml(lv.rank)} — Sonraki seviyeye %${100 - lv.pct}">
-        <span class="avatar-mini" style="background:${av.bg};${frameStyle}">${av.emoji}</span>
+      <button type="button" class="hud-pill hud-profile-btn" id="btnHudAvatar" title="Avatarını değiştirmek için tıkla">
+        ${getAvatarSvg(p.avatarId, 28)}
         <span>${p.name ? escapeHtml(p.name) : "Kâşif"}${title ? ` <small style="color:var(--accent)">(${escapeHtml(title)})</small>` : ""} ${comp}</span>
         <span class="hud-lv-badge">Sv.${lv.level}</span>
-      </span>
-      <span class="hud-pill" title="Günlük Çalışma Serisi" style="border-color:#f97316;color:#ea580c;">🔥 ${p.streakDays || 1}G</span>
+      </button>
+      <span class="hud-pill ${(p.streakDays || 1) >= 3 ? "streak-hot" : ""}" title="Günlük Çalışma Serisi" style="border-color:#f97316;color:#ea580c;">🔥 ${p.streakDays || 1}G</span>
       <span class="hud-pill xp" title="Seviye ${lv.level} (${lv.inLevelXp}/${lv.step} XP)">⚡ ${p.xp || 0} XP</span>
       <span class="hud-pill coins" title="Ödül Altını">🪙 ${p.coins || 0}</span>
       <button class="theme-toggle-btn" id="btnToggleUiStyle" type="button" title="Görünüm Stili: Macera (İlkokul/Ortaokul) veya Akademik Pro (Ortaokul/Lise)">${isPro ? "🎓 Pro" : "🚀 Macera"}</button>
-      <button class="theme-toggle-btn" id="btnToggleTheme" data-jjj-theme-toggle="1" type="button">${getDarkMode() ? "☀️ Açık" : "🌙 Koyu"}</button>
+      <button class="theme-toggle-btn" id="btnToggleTheme" data-jjj-theme-toggle="1" type="button">${getDarkMode() ? "🚀 Arena" : "☀️ Lab"}</button>
       <button class="btn btn-outline btn-sm" id="btnToggleSfx" title="${escapeHtml(packMeta.title)} — Değiştirmek için tıkla">${packMeta.label}</button>
     `;
+    const avBtn = document.getElementById("btnHudAvatar");
+    if (avBtn) avBtn.onclick = () => { sfx.click(); openAvatarModal(); };
     const uBtn = document.getElementById("btnToggleUiStyle");
     if (uBtn) uBtn.onclick = () => { toggleUiStyle(); sfx.click(); renderTopbarHUD(containerId); };
     const tBtn = document.getElementById("btnToggleTheme");
@@ -3821,6 +3980,7 @@ window.AssemEngine = (function () {
     sfx,
     fireConfetti,
     fireFireworks,
+    showMascotCheer,
     celebrateStep,
     celebrateStage,
     renderExternalLabHtml,
@@ -3838,6 +3998,10 @@ window.AssemEngine = (function () {
     applyTheme,
     addRewards,
     getAvatarObj,
+    getAvatarSvg,
+    openAvatarModal,
+    updateSlideStripAvatar,
+    SVG_AVATARS,
     getEquippedFrameStyle,
     getEquippedTitle,
     getEquippedCompanion,

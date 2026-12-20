@@ -5,9 +5,12 @@
   <meta name="referrer" content="no-referrer" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>1. Bölüm: Hazırlık ve Ders — JJJ</title>
-  <link rel="stylesheet" href="css/theme.css?v=20261220a" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/theme.css?v=20261220b" />
 </head>
-<body>
+<body class="arcade-student">
   <header class="topbar">
     <div class="topbar-inner">
       <div class="brand">
@@ -48,9 +51,9 @@
 
   <footer class="site-footer" id="siteFooter"></footer>
 
-  <script src="js/config.js?v=20261220a"></script>
-  <script src="js/engine-core.js?v=20261220a"></script>
-  <script src="js/live-sims.js?v=20261220a"></script>
+  <script src="js/config.js?v=20261220b"></script>
+  <script src="js/engine-core.js?v=20261220b"></script>
+  <script src="js/live-sims.js?v=20261220b"></script>
   <script>
     (async function () {
       const sectionStartedAt = Date.now();
@@ -111,8 +114,9 @@
             return `<button type="button" class="slide-dot ${isDone ? "done" : ""} ${isCur ? "active" : ""}" data-jump="${di}" title="Slayt ${di + 1}">${isDone ? "✓" : (di + 1)}</button>`;
           }).join("");
           dotsEl.querySelectorAll("[data-jump]").forEach(db => {
-            db.onclick = () => { AssemEngine.tts.stop(); idx = Number(db.dataset.jump); AssemEngine.sfx.click(); renderSlide(); window.scrollTo(0, 0); };
+            db.onclick = () => { AssemEngine.tts.stop(); idx = Number(db.dataset.jump); AssemEngine.sfx.flip(); renderSlide(); window.scrollTo(0, 0); };
           });
+          requestAnimationFrame(() => AssemEngine.updateSlideStripAvatar(dotsEl, idx));
         }
         document.getElementById("slideMeta").innerHTML = `
           <div><span class="tag">${s.badge || "Ders"}</span> <span class="tag purple">${data.meta.grade}. Sınıf • ${data.meta.subject}</span></div>

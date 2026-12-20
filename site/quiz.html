@@ -5,9 +5,12 @@
   <meta name="referrer" content="no-referrer" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>3. Bölüm: Değerlendirme Sınavı — JJJ</title>
-  <link rel="stylesheet" href="css/theme.css?v=20261220a" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/theme.css?v=20261220b" />
 </head>
-<body>
+<body class="arcade-student">
   <header class="topbar">
     <div class="topbar-inner">
       <div class="brand">
@@ -37,8 +40,8 @@
 
   <footer class="site-footer" id="siteFooter"></footer>
 
-  <script src="js/config.js?v=20261220a"></script>
-  <script src="js/engine-core.js?v=20261220a"></script>
+  <script src="js/config.js?v=20261220b"></script>
+  <script src="js/engine-core.js?v=20261220b"></script>
   <script>
     (async function () {
       const quizStartedAt = Date.now();
@@ -316,8 +319,10 @@
             ch.classList.remove("active");
             ch.dataset.placedBucket = bid;
             bCard.querySelector(".bucket-items").appendChild(ch);
+            ch.classList.add("slot-pop");
+            setTimeout(() => ch.classList.remove("slot-pop"), 300);
             selectedChipByQ[qid] = null;
-            AssemEngine.sfx.click();
+            AssemEngine.sfx.snap();
           };
         });
 

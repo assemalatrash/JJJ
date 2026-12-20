@@ -79,6 +79,19 @@ window.AssemLiveSims = (function () {
     }
 
     initFn({ ctx, canvas, controls, readout, simCfg, mission, completeMission });
+    // Throttled tactile slider tick & rising turbine sound when interacting with lab controls
+    if (controls && window.AssemEngine && window.AssemEngine.sfx) {
+      controls.addEventListener("input", (e) => {
+        if (e.target && e.target.type === "range" && window.AssemEngine.sfx.tick) {
+          window.AssemEngine.sfx.tick();
+        }
+      });
+      controls.addEventListener("click", (e) => {
+        if (e.target && e.target.matches("button") && window.AssemEngine.sfx.runLab) {
+          window.AssemEngine.sfx.runLab();
+        }
+      });
+    }
   }
 
   function drawArrow(ctx, x1, y1, x2, y2, label) {

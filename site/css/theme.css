@@ -1932,6 +1932,166 @@ body.ui-pro .mascot-cheer-toast {
 }
 
 /* ==========================================================================
+   JJJ v6.0 — Sci-Fi Arcade Lab UI Hybrid (☀️ Lab / 🚀 Arena Dual Theme)
+   Applies to student pages (body.arcade-student) — Parent/Legal stay clean!
+   ========================================================================== */
+body.arcade-student {
+  --font-display: "Fredoka", "Nunito", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font: "Nunito", "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", Arial, sans-serif;
+  background-color: #f4f7fe;
+  background-image: radial-gradient(rgba(37, 99, 235, 0.11) 1.3px, transparent 1.3px);
+  background-size: 24px 24px;
+}
+body.arcade-student h1,
+body.arcade-student h2,
+body.arcade-student h3,
+body.arcade-student .brand,
+body.arcade-student .btn,
+body.arcade-student .tag {
+  font-family: var(--font-display);
+  letter-spacing: 0.01em;
+}
+body.arcade-student .card:not(.card-hero) {
+  border: 2.5px solid #dbe4f3;
+  border-radius: 20px;
+  box-shadow: 0 7px 0 #dbe4f3, 0 14px 28px -14px rgba(15, 23, 42, 0.14);
+}
+body.arcade-student .btn-primary {
+  box-shadow: 0 4px 0 #1e40af, 0 8px 16px rgba(37, 99, 235, 0.22);
+}
+body.arcade-student .btn-success {
+  box-shadow: 0 4px 0 #047857, 0 8px 16px rgba(16, 185, 129, 0.22);
+}
+body.arcade-student .btn-accent {
+  box-shadow: 0 4px 0 #b45309, 0 8px 16px rgba(245, 158, 11, 0.24);
+}
+body.arcade-student .btn-purple {
+  box-shadow: 0 4px 0 #5b21b6, 0 8px 16px rgba(124, 58, 237, 0.22);
+}
+body.arcade-student .btn-outline {
+  border-width: 2px;
+  box-shadow: 0 3px 0 #cbd5e1;
+}
+body.arcade-student .btn:active:not(:disabled) {
+  transform: translateY(4px) !important;
+  box-shadow: 0 1px 0 rgba(15, 23, 42, 0.22) !important;
+}
+
+/* 🚀 Arena Mode (Dark Cosmic Dot-Grid + Gradient Slate 3D Cards) */
+html[data-theme="dark"] body.arcade-student,
+body.arcade-student.theme-dark,
+body.arcade-student.theme-space {
+  background-color: #0d1425 !important;
+  background-image: radial-gradient(rgba(56, 189, 248, 0.16) 1.3px, transparent 1.3px) !important;
+  background-size: 26px 26px !important;
+}
+html[data-theme="dark"] body.arcade-student .card:not(.card-hero),
+body.arcade-student.theme-dark .card:not(.card-hero),
+body.arcade-student.theme-space .card:not(.card-hero) {
+  background: linear-gradient(180deg, #1e2942 0%, #151e32 100%) !important;
+  border: 3px solid #33466e !important;
+  box-shadow: 0 8px 0 #090e1a, 0 16px 32px rgba(0, 0, 0, 0.4) !important;
+}
+html[data-theme="dark"] body.arcade-student .btn-outline,
+body.arcade-student.theme-dark .btn-outline {
+  border-color: #3b5280;
+  box-shadow: 0 3px 0 #090e1a;
+}
+/* Keep bright clear backgrounds inside SVG diagram boxes in Arena dark mode */
+html[data-theme="dark"] body.arcade-student .svg-scene-wrap svg,
+body.arcade-student.theme-dark .svg-scene-wrap svg {
+  background: #f8fafc;
+  border-radius: 14px;
+}
+
+/* 3D Tactile Option Cards (.option-btn) */
+body.arcade-student .option-btn {
+  border: 2.5px solid #dbe4f3;
+  border-radius: 16px;
+  box-shadow: 0 4px 0 #dbe4f3;
+  font-weight: 700;
+}
+html[data-theme="dark"] body.arcade-student .option-btn,
+body.arcade-student.theme-dark .option-btn {
+  border-color: #33466e;
+  box-shadow: 0 4px 0 #090e1a;
+}
+body.arcade-student .option-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  border-color: #38bdf8;
+}
+body.arcade-student .option-btn:active:not(:disabled) {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 #cbd5e1;
+}
+body.arcade-student .option-btn.selected {
+  border-color: #38bdf8 !important;
+  box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.28), 0 4px 0 #0284c7 !important;
+}
+
+/* Magnetic Slot Pop & Shake Animations */
+@keyframes slotPopBounce {
+  0%   { transform: scale(0.86); }
+  55%  { transform: scale(1.09); }
+  100% { transform: scale(1); }
+}
+.slot-pop { animation: slotPopBounce 260ms cubic-bezier(0.34, 1.56, 0.64, 1); }
+
+@keyframes shakeGentle {
+  0%, 100% { transform: translateX(0); }
+  20%      { transform: translateX(-6px); }
+  40%      { transform: translateX(6px); }
+  60%      { transform: translateX(-4px); }
+  80%      { transform: translateX(4px); }
+}
+.animate-shake { animation: shakeGentle 340ms ease-in-out; }
+
+/* Streak Hot Glow (>= 3 consecutive correct!) */
+@keyframes streakHotPulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(249, 115, 22, 0.55); border-color: #f97316; }
+  50%      { box-shadow: 0 0 16px 3px rgba(249, 115, 22, 0.72); border-color: #fbbf24; }
+}
+.streak-hot {
+  background: linear-gradient(135deg, #f97316, #ef4444) !important;
+  color: #fff !important;
+  animation: streakHotPulse 1.3s ease-in-out infinite;
+}
+
+/* HUD Profile Clickable Avatar Button */
+.hud-profile-btn {
+  cursor: pointer;
+  font-family: inherit;
+  color: var(--text);
+  transition: transform 0.16s ease, border-color 0.16s ease;
+}
+.hud-profile-btn:hover {
+  transform: translateY(-1px);
+  border-color: var(--primary);
+}
+.jjj-svg-avatar svg { display: block; width: 100%; height: 100%; }
+
+/* Parabolic Jump Avatar above Slide Progress Pill Strip */
+.slide-dots.pill-strip {
+  position: relative;
+  padding-top: 58px !important;
+  overflow: visible;
+}
+.pill-jumper-avatar {
+  position: absolute;
+  width: 44px;
+  height: 44px;
+  z-index: 6;
+  cursor: pointer;
+  filter: drop-shadow(0 6px 8px rgba(15, 23, 42, 0.28));
+  transition: left 0.45s cubic-bezier(0.22, 1, 0.36, 1), top 0.25s ease;
+  will-change: transform, left, top;
+}
+.av-pick-card:hover {
+  transform: translateY(-3px) scale(1.03);
+  border-color: var(--primary) !important;
+}
+
+/* ==========================================================================
    JJJ v5.2 — Akıllı İpucu Panelleri, Sakin Hareketli Arka Plan & Mikro-Parıltılar
    ========================================================================== */
 .jjj-ambient-canvas {
