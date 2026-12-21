@@ -2,10 +2,10 @@
   "platform": "JJJ",
   "schemaVersion": "3-module-v2",
   "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
-  "totalGrades": 1,
+  "totalGrades": 2,
   "totalSubjects": 8,
-  "totalUnits": 56,
-  "totalModuleFiles": 168,
+  "totalUnits": 57,
+  "totalModuleFiles": 171,
   "files": [
     "data/G4-MAT-U1-LESSON.json",
     "data/G4-MAT-U1-PRACTICE.json",
@@ -174,7 +174,10 @@
     "data/G4-TRF-U3-QUIZ.json",
     "data/G4-TRF-U4-LESSON.json",
     "data/G4-TRF-U4-PRACTICE.json",
-    "data/G4-TRF-U4-QUIZ.json"
+    "data/G4-TRF-U4-QUIZ.json",
+    "data/G9-MAT-U1-LESSON.json",
+    "data/G9-MAT-U1-PRACTICE.json",
+    "data/G9-MAT-U1-QUIZ.json"
   ],
   "units": [
     {
@@ -1361,7 +1364,7 @@
       "unit": 1,
       "lang": "tr",
       "title": "1. Tema: Sayılar",
-      "description": "Üslü ve Köklü Gösterimler • Gerçek Sayı Aralıkları • Kümeler • Mantık ve Özdeşlikler",
+      "description": "Üslü ve köklü gösterimler, bilimsel gösterim, gerçek sayı aralıkları, küme işlemleri, sayı kümelerinin özellikleri, mantık bağlaçları ve cebirsel özdeşlikler.",
       "coverImage": "assets/img/g9_mat_u1_scales.webp",
       "modules": {
         "lesson": "data/G9-MAT-U1-LESSON.json",
@@ -1370,7 +1373,7 @@
       },
       "weeks": [
         1,
-        8
+        7
       ],
       "edition": "2026-2027 Güncel Ders Kitabı"
     }

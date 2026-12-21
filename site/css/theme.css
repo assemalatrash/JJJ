@@ -2188,6 +2188,60 @@ body.arcade-student .slide-dot.active {
   animation: jjjRippleWave 500ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
 }
 
+/* ==========================================================================
+   Mobile UX: Unpin Topbar + Hide Extra HUD During Study + Keyboard-Safe Layout
+   ========================================================================== */
+html, body {
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
+@media (max-width: 768px) {
+  .topbar {
+    position: static !important;
+    padding: 8px 12px;
+  }
+  .topbar-inner {
+    gap: 8px;
+  }
+  .hud-group {
+    gap: 6px;
+    max-width: 100%;
+  }
+  .hud-pill {
+    padding: 4px 9px;
+    font-size: 0.78rem;
+  }
+  /* Hide non-essential topbar clutter on mobile during active study/quiz/challenge */
+  body.study-mode-page .topbar {
+    display: none !important;
+  }
+  .mobile-study-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 8px 12px;
+    background: var(--surface);
+    border-bottom: 1.5px solid var(--border);
+  }
+}
+@media (min-width: 769px) {
+  .mobile-study-bar {
+    display: none !important;
+  }
+}
+
+/* When mobile virtual keyboard is open, hide floating bottom buttons & give extra scroll room */
+body.kb-open .jjj-feedback-fab,
+body.kb-open .mystery-chest-fab,
+body.kb-open .mascot-cheer-toast {
+  display: none !important;
+}
+body.kb-open {
+  padding-bottom: 42vh;
+}
+
 .pill-jumper-avatar {
   position: absolute;
   width: 52px;

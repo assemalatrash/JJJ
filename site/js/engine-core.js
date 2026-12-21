@@ -4145,10 +4145,64 @@ window.AssemEngine = (function () {
     }
   }
 
+  function setupMobileUX() {
+    if (typeof window === "undefined" || typeof document === "undefined") return;
+    const file = (window.location.pathname.split("/").pop() || "").toLowerCase();
+    const isStudyPage = /lesson|practice|quiz|challenge/.test(file);
+    if (isStudyPage) {
+      document.body.classList.add("study-mode-page");
+      if (!document.getElementById("jjjMobileStudyBar")) {
+        const bar = document.createElement("div");
+        bar.id = "jjjMobileStudyBar";
+        bar.className = "mobile-study-bar no-print";
+        bar.innerHTML = `
+          <a href="index.html" class="btn btn-outline btn-sm" style="padding:5px 10px;">← Ana Sayfa</a>
+          <div style="display:flex;gap:6px;align-items:center;">
+            <button type="button" class="theme-toggle-btn" data-jjj-theme-toggle="1" style="padding:4px 9px;font-size:0.78rem;">${getDarkMode() ? "🚀 Arena" : "☀️ Lab"}</button>
+            <button type="button" class="btn btn-outline btn-sm" id="mobSfxBtn" style="padding:4px 9px;font-size:0.78rem;">${sfx.getPackMeta().label}</button>
+          </div>
+        `;
+        document.body.prepend(bar);
+        const tBtn = bar.querySelector("[data-jjj-theme-toggle]");
+        if (tBtn) tBtn.onclick = () => { toggleDarkMode(); sfx.click(); };
+        const sBtn = bar.querySelector("#mobSfxBtn");
+        if (sBtn) sBtn.onclick = () => { sfx.toggle(); sBtn.textContent = sfx.getPackMeta().label; };
+      }
+    }
+
+    // Mobile Virtual Keyboard Helper: keeps focused input & submit button visible above keyboard
+    let kbBlurTimer = null;
+    document.addEventListener("focusin", (e) => {
+      const el = e.target;
+      if (!el || !el.matches || !el.matches("input, textarea, select")) return;
+      if (el.type === "checkbox" || el.type === "radio" || el.type === "range" || el.type === "button") return;
+      if (kbBlurTimer) { clearTimeout(kbBlurTimer); kbBlurTimer = null; }
+      document.body.classList.add("kb-open");
+      setTimeout(() => {
+        try {
+          el.scrollIntoView({ behavior: "smooth", block: "center" });
+        } catch (err) {}
+      }, 240);
+    });
+    document.addEventListener("focusout", () => {
+      kbBlurTimer = setTimeout(() => {
+        document.body.classList.remove("kb-open");
+      }, 180);
+    });
+    if (window.visualViewport) {
+      const baseH = window.innerHeight;
+      window.visualViewport.addEventListener("resize", () => {
+        const isSmall = window.visualViewport.height < baseH * 0.78;
+        document.body.classList.toggle("kb-open", isSmall);
+      });
+    }
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
     updateDailyStreak();
     applyTheme();
     injectFooter();
+    setupMobileUX();
     mountAmbientBackground();
     trackPageActivity("VISIT");
 

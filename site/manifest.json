@@ -1,0 +1,27 @@
+{
+  "platform": "JJJ",
+  "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+  "units": [
+    {
+      "unitKey": "G9-MAT-U1",
+      "grade": "9",
+      "subjectId": "MAT",
+      "subjectName": "Matematik",
+      "unit": 1,
+      "lang": "tr",
+      "title": "1. Tema: Sayılar",
+      "description": "Üslü ve köklü gösterimler, bilimsel gösterim, gerçek sayı aralıkları, küme işlemleri, sayı kümelerinin özellikleri, mantık bağlaçları ve cebirsel özdeşlikler.",
+      "coverImage": "assets/img/g9_mat_u1_scales.webp",
+      "modules": {
+        "lesson": "data/G9-MAT-U1-LESSON.json",
+        "practice": "data/G9-MAT-U1-PRACTICE.json",
+        "quiz": "data/G9-MAT-U1-QUIZ.json"
+      },
+      "weeks": [
+        1,
+        7
+      ],
+      "edition": "2026-2027 Güncel Ders Kitabı"
+    }
+  ]
+}
