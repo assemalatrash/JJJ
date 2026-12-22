@@ -197,7 +197,26 @@
         "url": "https://phet.colorado.edu/tr/simulations/fractions-equality",
         "embedUrl": "https://phet.colorado.edu/sims/html/fractions-equality/latest/fractions-equality_all.html?locale=tr",
         "embeddable": true,
-        "prompt": "Farklı kesirlerin nasıl aynı büyüklüğü (denk kesir) gösterdiğini keşfet!"
+        "prompt": "Farklı kesirlerin nasıl aynı büyüklüğü (denk kesir) gösterdiğini keşfet!",
+        "missions": [
+          {
+            "type": "mcq",
+            "prompt": "Kesirler: Eşitlik laboratuvarında sol tarafa $\\frac{1}{2}$ kesrini kur. Sağ tarafta paydası 4 olan hangi kesir eşit terazi dengesini sağlar?",
+            "options": [
+              "$\\frac{1}{4}$",
+              "$\\frac{2}{4}$",
+              "$\\frac{3}{4}$",
+              "$\\frac{4}{4}$"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "numeric",
+            "prompt": "Laboratuvarda $\\frac{2}{3}$ kesrine denk olan ve paydası 6 olan kesrin payı kaçtır?",
+            "answer": 4,
+            "tolerance": 0
+          }
+        ]
       },
       "svgHtml": "<svg viewBox=\"0 0 600 120\" width=\"100%\" style=\"max-width:600px;background:#f8fafc;border-radius:12px;border:1px solid #e2e8f0;\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"300\" y=\"26\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#0f172a\">Sayı Doğrusunda 2/4 = 1/2</text><line x1=\"40\" y1=\"68\" x2=\"560\" y2=\"68\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"565,68 553,62 553,74\" fill=\"#334155\"/><polygon points=\"35,68 47,62 47,74\" fill=\"#334155\"/><line x1=\"60.0\" y1=\"58\" x2=\"60.0\" y2=\"78\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"60.0\" cy=\"68\" r=\"5\" fill=\"#2563eb\"/><text x=\"60.0\" y=\"100\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#0f172a\">0</text><line x1=\"180.0\" y1=\"58\" x2=\"180.0\" y2=\"78\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"180.0\" cy=\"68\" r=\"5\" fill=\"#2563eb\"/><text x=\"180.0\" y=\"100\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#0f172a\">1/4</text><line x1=\"300.0\" y1=\"58\" x2=\"300.0\" y2=\"78\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"300.0\" cy=\"68\" r=\"7\" fill=\"#ef4444\"/><text x=\"300.0\" y=\"100\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#b91c1c\">2/4</text><line x1=\"420.0\" y1=\"58\" x2=\"420.0\" y2=\"78\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"420.0\" cy=\"68\" r=\"5\" fill=\"#2563eb\"/><text x=\"420.0\" y=\"100\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#0f172a\">3/4</text><line x1=\"540.0\" y1=\"58\" x2=\"540.0\" y2=\"78\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"540.0\" cy=\"68\" r=\"5\" fill=\"#2563eb\"/><text x=\"540.0\" y=\"100\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#0f172a\">1</text></svg>",
       "bodyHtml": "<p>Sayı doğrusunda 0 ile 1 arasını payda kadar eş parçaya bölüp pay kadar ilerleriz. <strong>2/4</strong> ile <strong>1/2</strong> aynı noktayı gösterir, yani <strong>denk kesirlerdir</strong>!</p>",

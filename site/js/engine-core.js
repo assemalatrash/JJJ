@@ -465,11 +465,21 @@ window.AssemEngine = (function () {
   function renderExternalLabHtml(labOrList) {
     if (!labOrList) return "";
     const list = Array.isArray(labOrList) ? labOrList : [labOrList];
-    return list.filter(lab => lab && lab.url).map(lab => {
+    return list.filter(lab => lab && lab.url).map((lab, labIdx) => {
       const iframeHtml = lab.embeddable === true ? `
         <div style="border-radius:14px;overflow:hidden;border:2px solid var(--border);background:#0f172a;margin-top:10px;">
           <iframe src="${escapeHtml(lab.embedUrl || lab.url)}" title="${escapeHtml(lab.title || "Etkileşimli Laboratuvar")}"
             style="width:100%;height:420px;border:none;display:block;" allowfullscreen loading="lazy"></iframe>
+        </div>` : "";
+      const missions = Array.isArray(lab.missions) ? lab.missions : [];
+      const missionsHtml = missions.length ? `
+        <div class="lab-missions-panel" data-lab-missions="${escapeHtml(JSON.stringify(missions))}" data-lab-idx="${labIdx}">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+            <strong>🎯 Laboratuvar Görev Kartı (Lab Mission Checklist)</strong>
+            <span class="tag amber" data-lab-progress="1">0 / ${missions.length} Görev</span>
+          </div>
+          <div data-lab-mission-list="1"></div>
+          <div class="feedback-banner" data-lab-fb="1"></div>
         </div>` : "";
       return `
         <div class="card" style="background:linear-gradient(135deg,rgba(6,182,212,0.08),rgba(37,99,235,0.08));border:2px solid #38bdf8;margin:14px 0;padding:16px;">
@@ -482,9 +492,118 @@ window.AssemEngine = (function () {
           </div>
           ${lab.prompt ? `<p style="margin:8px 0 4px;font-size:0.93rem;color:var(--text-muted);">${formatMathHtml(lab.prompt)}</p>` : ""}
           ${iframeHtml}
+          ${missionsHtml}
         </div>
       `;
     }).join("");
+  }
+
+  function bindExternalLabMissions(rootEl, onAllComplete) {
+    const root = rootEl || document;
+    root.querySelectorAll(".lab-missions-panel[data-lab-missions]").forEach(panel => {
+      if (panel.dataset.bound === "1") return;
+      panel.dataset.bound = "1";
+      let missions = [];
+      try { missions = JSON.parse(panel.dataset.labMissions || "[]"); } catch (e) {}
+      const listEl = panel.querySelector("[data-lab-mission-list]");
+      const progEl = panel.querySelector("[data-lab-progress]");
+      const fbEl = panel.querySelector("[data-lab-fb]");
+      if (!listEl || !missions.length) return;
+
+      const doneSet = new Set();
+      let allAwarded = false;
+
+      function updateProg() {
+        if (progEl) progEl.textContent = `${doneSet.size} / ${missions.length} Görev`;
+        if (doneSet.size === missions.length && !allAwarded) {
+          allAwarded = true;
+          if (progEl) progEl.className = "tag green";
+          if (fbEl) {
+            fbEl.className = "feedback-banner show ok";
+            fbEl.textContent = "🎉 Harika! Tüm laboratuvar görevlerini başarıyla doğruladın! (+35 XP • +20 🪙)";
+          }
+          addRewards(35, 20);
+          celebrateStep();
+          if (onAllComplete) onAllComplete();
+        }
+      }
+
+      missions.forEach((m, mi) => {
+        const item = document.createElement("div");
+        item.className = "lab-mission-item";
+        const mType = m.type || (Array.isArray(m.options) ? "mcq" : (m.answer !== undefined ? "numeric" : "confirm"));
+
+        if (mType === "mcq" && Array.isArray(m.options)) {
+          item.innerHTML = `
+            <div style="font-weight:800;margin-bottom:6px;">Görev ${mi + 1}: ${formatMathHtml(m.prompt || m.task || "")}</div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;" data-mopts="1"></div>
+          `;
+          const optWrap = item.querySelector("[data-mopts]");
+          m.options.forEach((opt, oi) => {
+            const b = document.createElement("button");
+            b.type = "button";
+            b.className = "btn btn-outline btn-sm";
+            b.innerHTML = formatMathHtml(opt);
+            b.onclick = () => {
+              if (oi === Number(m.answerIndex || 0)) {
+                item.classList.add("done");
+                b.className = "btn btn-success btn-sm";
+                doneSet.add(mi);
+                sfx.correct();
+                updateProg();
+              } else {
+                pulseEl(b, "anim-shake");
+                sfx.wrong();
+              }
+            };
+            optWrap.appendChild(b);
+          });
+        } else if (mType === "numeric" && m.answer !== undefined) {
+          item.innerHTML = `
+            <div style="font-weight:800;margin-bottom:6px;">Görev ${mi + 1}: ${formatMathHtml(m.prompt || m.task || "")}</div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+              <input type="text" class="text-input" style="max-width:170px;" placeholder="Gözlemlediğin değer..." />
+              <button type="button" class="btn btn-primary btn-sm">Doğrula</button>
+            </div>
+          `;
+          const inp = item.querySelector("input");
+          const btn = item.querySelector("button");
+          btn.onclick = () => {
+            const ok = typeof isNumericMatch === "function"
+              ? isNumericMatch(inp.value, m.answer, m.tolerance || 0.05)
+              : (String(inp.value).trim() === String(m.answer).trim());
+            if (ok) {
+              item.classList.add("done");
+              btn.className = "btn btn-success btn-sm";
+              btn.textContent = "✅ Doğrulandı";
+              doneSet.add(mi);
+              sfx.correct();
+              updateProg();
+            } else {
+              pulseEl(inp, "anim-shake");
+              sfx.wrong();
+            }
+          };
+        } else {
+          item.innerHTML = `
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;">
+              <div><strong>Görev ${mi + 1}:</strong> ${formatMathHtml(m.prompt || m.task || "Laboratuvarda deneyi gözlemle.")}</div>
+              <button type="button" class="btn btn-outline btn-sm">⬜ Gözlemledim</button>
+            </div>
+          `;
+          const btn = item.querySelector("button");
+          btn.onclick = () => {
+            item.classList.add("done");
+            btn.className = "btn btn-success btn-sm";
+            btn.textContent = "✅ Tamamlandı";
+            doneSet.add(mi);
+            sfx.correct();
+            updateProg();
+          };
+        }
+        listEl.appendChild(item);
+      });
+    });
   }
 
 
@@ -918,49 +1037,151 @@ window.AssemEngine = (function () {
       return true;
     }
 
+    if (act.type === "sandboxGame") {
+      const gameId = "sbx_" + Math.random().toString(36).slice(2, 9);
+      const heightPx = Number(act.height || 540);
+      const xpReward = Number(act.xp || 40);
+      const coinReward = Number(act.coins || 25);
+      el.innerHTML = `
+        <div class="sandbox-game-wrap" id="${gameId}">
+          <div class="sandbox-game-head">
+            <div>
+              <strong style="font-size:1.05rem;">🎮 ${escapeHtml(act.title || "Etkileşimli Oyun & Laboratuvar")}</strong>
+              ${act.subtitle ? `<div style="font-size:0.84rem;color:var(--text-muted);">${formatMathHtml(act.subtitle)}</div>` : ""}
+            </div>
+            <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+              <span class="tag amber" id="${gameId}_prog">🎯 Görevler Hazır</span>
+              <span class="tag green">+${xpReward} XP • +${coinReward} 🪙</span>
+              <button type="button" class="btn btn-outline btn-sm" id="${gameId}_reset" title="Oyunu Sıfırla">🔄 Sıfırla</button>
+            </div>
+          </div>
+          <iframe class="sandbox-game-iframe" id="${gameId}_frame" sandbox="allow-scripts" style="height:${heightPx}px;" title="${escapeHtml(act.title || "Sandbox Game")}"></iframe>
+          <div class="feedback-banner" id="${gameId}_fb" style="margin:10px 14px;"></div>
+        </div>
+      `;
+      const frame = el.querySelector(`#${gameId}_frame`);
+      const progPill = el.querySelector(`#${gameId}_prog`);
+      const fb = el.querySelector(`#${gameId}_fb`);
+      const resetBtn = el.querySelector(`#${gameId}_reset`);
+
+      function mountIframe() {
+        if (act.src) frame.src = act.src;
+        else if (act.html) frame.srcdoc = act.html;
+      }
+      mountIframe();
+      if (resetBtn) resetBtn.onclick = () => { sfx.click(); mountIframe(); };
+
+      let completedOnce = false;
+      function onMsg(ev) {
+        if (!frame || !frame.contentWindow || ev.source !== frame.contentWindow) return;
+        const msg = ev.data;
+        if (!msg || typeof msg !== "object") return;
+        if (msg.type === "JJJ_MISSION_STEP") {
+          const step = Number(msg.stepIndex || 1);
+          const total = Number(msg.totalSteps || 3);
+          if (progPill) progPill.textContent = `🎯 Görev ${step} / ${total}`;
+          sfx.correct();
+        } else if (msg.type === "JJJ_MISSION_COMPLETE") {
+          if (progPill) {
+            progPill.className = "tag green";
+            progPill.textContent = "✅ Tüm Görevler Tamamlandı!";
+          }
+          if (fb) {
+            fb.className = "feedback-banner show ok";
+            fb.innerHTML = `${okPrefix} ${formatMathHtml(act.explanation || "Harika! Etkileşimli görevlerin tamamını başardın!")}`;
+          }
+          if (!completedOnce) {
+            completedOnce = true;
+            addRewards(Number(msg.xp || xpReward), Number(msg.coins || coinReward));
+            onCorrect();
+          }
+        }
+      }
+      if (window._jjjSandboxMsgHandler) window.removeEventListener("message", window._jjjSandboxMsgHandler);
+      window._jjjSandboxMsgHandler = onMsg;
+      window.addEventListener("message", onMsg);
+      if (afterRender) afterRender(el.querySelector(".sandbox-game-wrap"), act);
+      return true;
+    }
+
     if (act.type === "matchPairs") {
       const pairs = act.pairs || [];
-      const rightShuffled = shuffleArray(pairs);
+      function derangementShuffle(arr) {
+        if (arr.length < 2) return arr.slice();
+        for (let attempt = 0; attempt < 40; attempt++) {
+          const cand = shuffleArray(arr);
+          if (cand.every((item, idx) => item.id !== arr[idx].id)) return cand;
+        }
+        return arr.slice(1).concat(arr[0]);
+      }
+      const rightShuffled = derangementShuffle(pairs);
+      const lineColors = ["#2563eb", "#10b981", "#f59e0b", "#7c3aed", "#ec4899", "#06b6d4", "#ea580c"];
+
       el.innerHTML = `
         <div class="activity-box">
           <div class="activity-header">
-            <div class="activity-title">🔗 ${escapeHtml(act.title || "Eşleştirme Oyunu")}</div>
+            <div class="activity-title">🔗 ${escapeHtml(act.title || "Görsel Eşleştirme Oyunu")}</div>
             <span class="tag green">${escapeHtml(rewardLabel)}</span>
           </div>
           ${act.tts ? tts.renderAudioBar(act.tts) : ""}
-          <p style="margin:0 0 8px;font-weight:700;">${formatMathHtml(act.prompt || "Soldaki kartı seç, sonra sağdaki eşine tıkla:")}</p>
-          <div class="match-grid">
-            <div class="match-col" id="matchLeft"></div>
-            <div class="match-col" id="matchRight"></div>
+          <p style="margin:0 0 8px;font-weight:700;">${formatMathHtml(act.prompt || "Soldaki kartı sağdaki eşinin üzerine sürükle veya tıklayarak çizgiyle birleştir:")}</p>
+          <div class="match-stage" id="matchStage">
+            <svg class="match-svg-lines" id="matchSvg"></svg>
+            <div class="match-grid">
+              <div class="match-col" id="matchLeft"></div>
+              <div class="match-col" id="matchRight"></div>
+            </div>
           </div>
           <div class="feedback-banner" id="fbBox"></div>
         </div>
       `;
       const box = el.querySelector(".activity-box");
+      const stage = el.querySelector("#matchStage");
+      const svgEl = el.querySelector("#matchSvg");
       const leftCol = el.querySelector("#matchLeft");
       const rightCol = el.querySelector("#matchRight");
       const fb = el.querySelector("#fbBox");
       let selectedLeft = null;
       let selectedRight = null;
       let matchedCount = 0;
+      const connectedPairs = [];
 
-      function tryMatchPair() {
-        if (!selectedLeft || !selectedRight) return;
-        const lCard = selectedLeft;
-        const rCard = selectedRight;
+      function redrawLines() {
+        if (!stage || !svgEl) return;
+        const sr = stage.getBoundingClientRect();
+        svgEl.setAttribute("viewBox", `0 0 ${Math.max(1, sr.width)} ${Math.max(1, sr.height)}`);
+        svgEl.innerHTML = connectedPairs.map(cp => {
+          const lr = cp.lCard.getBoundingClientRect();
+          const rr = cp.rCard.getBoundingClientRect();
+          const x1 = lr.right - sr.left;
+          const y1 = lr.top + lr.height / 2 - sr.top;
+          const x2 = rr.left - sr.left;
+          const y2 = rr.top + rr.height / 2 - sr.top;
+          const cx = (x1 + x2) / 2;
+          return `
+            <path d="M ${x1} ${y1} C ${cx} ${y1}, ${cx} ${y2}, ${x2} ${y2}" fill="none" stroke="${cp.color}" stroke-width="4" stroke-linecap="round" opacity="0.9"/>
+            <circle cx="${x1}" cy="${y1}" r="5" fill="${cp.color}"/>
+            <circle cx="${x2}" cy="${y2}" r="5" fill="${cp.color}"/>
+          `;
+        }).join("");
+      }
+
+      function connectCards(lCard, rCard) {
+        if (!lCard || !rCard || lCard.disabled || rCard.disabled) return;
         if (lCard.dataset.pid === rCard.dataset.pid) {
+          const col = lineColors[matchedCount % lineColors.length];
           lCard.classList.remove("selected");
           rCard.classList.remove("selected");
           lCard.classList.add("matched");
           rCard.classList.add("matched");
+          lCard.style.borderColor = col;
+          rCard.style.borderColor = col;
           lCard.disabled = true;
           rCard.disabled = true;
-          if (!rCard.querySelector(".match-badge-ok")) {
-            const okTag = document.createElement("span");
-            okTag.className = "match-badge-ok";
-            okTag.textContent = "✅";
-            rCard.appendChild(okTag);
-          }
+          lCard.draggable = false;
+          rCard.draggable = false;
+          connectedPairs.push({ lCard, rCard, color: col });
+          redrawLines();
           pulseEl(lCard, "anim-pop");
           pulseEl(rCard, "anim-pop");
           selectedLeft = null;
@@ -976,14 +1197,8 @@ window.AssemEngine = (function () {
         } else {
           lCard.classList.remove("selected");
           rCard.classList.remove("selected");
-          lCard.classList.add("wrong-flash");
-          rCard.classList.add("wrong-flash");
           pulseEl(lCard, "anim-shake");
           pulseEl(rCard, "anim-shake");
-          setTimeout(() => {
-            lCard.classList.remove("wrong-flash");
-            rCard.classList.remove("wrong-flash");
-          }, 550);
           selectedLeft = null;
           selectedRight = null;
           fb.className = "feedback-banner show err";
@@ -996,22 +1211,21 @@ window.AssemEngine = (function () {
         const card = document.createElement("button");
         card.type = "button";
         card.className = "match-card";
+        card.draggable = true;
         card.dataset.pid = p.id;
         card.innerHTML = `<span>${formatMathHtml(p.left)}</span>${p.tts ? tts.renderInlineSpeakBtn(p.tts) : ""}`;
         card.onclick = () => {
           if (card.disabled) return;
-          if (selectedLeft === card) {
-            card.classList.remove("selected");
-            selectedLeft = null;
-            sfx.click();
-            return;
-          }
           leftCol.querySelectorAll(".match-card").forEach(c => c.classList.remove("selected"));
           card.classList.add("selected");
           selectedLeft = card;
           sfx.click();
-          tryMatchPair();
+          if (selectedRight) connectCards(selectedLeft, selectedRight);
         };
+        card.ondragstart = (ev) => { if (!card.disabled) { selectedLeft = card; ev.dataTransfer.setData("text/plain", "L:" + p.id); } };
+        card.ondragover = (ev) => { if (!card.disabled) { ev.preventDefault(); card.classList.add("drag-over"); } };
+        card.ondragleave = () => card.classList.remove("drag-over");
+        card.ondrop = (ev) => { ev.preventDefault(); card.classList.remove("drag-over"); if (selectedRight) connectCards(card, selectedRight); };
         leftCol.appendChild(card);
       });
 
@@ -1019,25 +1233,25 @@ window.AssemEngine = (function () {
         const card = document.createElement("button");
         card.type = "button";
         card.className = "match-card";
+        card.draggable = true;
         card.dataset.pid = p.id;
         card.innerHTML = `<span>${formatMathHtml(p.right)}</span>`;
         card.onclick = () => {
           if (card.disabled) return;
-          if (selectedRight === card) {
-            card.classList.remove("selected");
-            selectedRight = null;
-            sfx.click();
-            return;
-          }
           rightCol.querySelectorAll(".match-card").forEach(c => c.classList.remove("selected"));
           card.classList.add("selected");
           selectedRight = card;
           sfx.click();
-          tryMatchPair();
+          if (selectedLeft) connectCards(selectedLeft, selectedRight);
         };
+        card.ondragstart = (ev) => { if (!card.disabled) { selectedRight = card; ev.dataTransfer.setData("text/plain", "R:" + p.id); } };
+        card.ondragover = (ev) => { if (!card.disabled) { ev.preventDefault(); card.classList.add("drag-over"); } };
+        card.ondragleave = () => card.classList.remove("drag-over");
+        card.ondrop = (ev) => { ev.preventDefault(); card.classList.remove("drag-over"); if (selectedLeft) connectCards(selectedLeft, card); };
         rightCol.appendChild(card);
       });
 
+      window.addEventListener("resize", redrawLines);
       tts.bindAudioBars(el);
       if (afterRender) afterRender(box, act);
       return true;
@@ -1785,22 +1999,39 @@ window.AssemEngine = (function () {
   }
 
   // Unicode-safe Math/Physics & Arabic BiDi Formatter
+  function renderKatexSafe(tex, displayMode = false) {
+    if (typeof window !== "undefined" && window.katex && typeof window.katex.renderToString === "function") {
+      try {
+        return window.katex.renderToString(String(tex).trim(), {
+          displayMode: !!displayMode,
+          throwOnError: false,
+          strict: false
+        });
+      } catch (e) {}
+    }
+    return escapeHtml(tex);
+  }
+
   function formatMathHtml(raw) {
     if (!raw) return "";
     let s = String(raw);
-    // Inline markdown backticks -> <code>
     s = s.replace(/`([^`<]+)`/g, "<code>$1</code>");
-    // Replace simple fractions like [1/2] with stacked fraction
-    s = s.replace(/\[(\d+)\/(\d+)\]/g, '<span class="math-frac"><span>$1</span><span>$2</span></span>');
-    // Subscripts like F_net, v_0, ω_0 safely without \b before Greek
-    s = s.replace(/(^|[^A-Za-z0-9_ωθαμΔτ])([A-Za-zωθαμΔτ])_([A-Za-z0-9]+)/g, "$1$2<sub>$3</sub>");
-    // Superscripts like m^2, s^2
-    s = s.replace(/([A-Za-z0-9\)])\^([A-Za-z0-9\-]+)/g, "$1<sup>$2</sup>");
-    // Wrap inline Arabic runs & convert fractions (a/b and [a/b]) outside HTML tags and SVGs
-    const parts = s.split(/(<svg[\s\S]*?<\/svg>|<bdi[\s\S]*?<\/bdi>|<[^>]+>)/gi);
+    s = s.replace(/\$\$([\s\S]+?)\$\$/g, (_, tex) => renderKatexSafe(tex, true));
+    s = s.replace(/\\\(([\s\S]+?)\\\)/g, (_, tex) => renderKatexSafe(tex, false));
+    s = s.replace(/(?<!\\)\$([^$\n<>]+?)\$/g, (_, tex) => renderKatexSafe(tex, false));
+
+    const parts = s.split(/(<span class="katex[\s\S]*?<\/span>|<svg[\s\S]*?<\/svg>|<bdi[\s\S]*?<\/bdi>|<code[\s\S]*?<\/code>|<[^>]+>)/gi);
     s = parts.map(part => {
       if (!part || part.startsWith("<")) return part;
-      let out = part.replace(/(^|[^\/\dA-Za-z_])(\d{1,2})\/(\d{1,2})(?![\/\dA-Za-z_])/g, '$1<span class="math-frac"><span>$2</span><span>$3</span></span>');
+      let out = part;
+      out = out.replace(/sqrt\[(\d+)\]\(([^)]+)\)/gi, (_, n, expr) => renderKatexSafe(`\\sqrt[${n}]{${expr}}`, false));
+      out = out.replace(/(?:sqrt|√)\(([^)]+)\)/gi, (_, expr) => renderKatexSafe(`\\sqrt{${expr}}`, false));
+      out = out.replace(/√([A-Za-z0-9]+)/g, (_, expr) => renderKatexSafe(`\\sqrt{${expr}}`, false));
+      out = out.replace(/\[(\d+)\/(\d+)\]/g, (_, a, b) => renderKatexSafe(`\\frac{${a}}{${b}}`, false));
+      out = out.replace(/(^|[^\/\dA-Za-z_])(\d{1,2})\/(\d{1,2})(?![\/\dA-Za-z_])/g, (_, pre, a, b) => `${pre}${renderKatexSafe(`\\frac{${a}}{${b}}`, false)}`);
+      out = out.replace(/([A-Za-z0-9\)]+)\^\{([^}]+)\}/g, (_, base, exp) => renderKatexSafe(`${base}^{${exp}}`, false));
+      out = out.replace(/([A-Za-z0-9\)]+)\^(-?[A-Za-z0-9]+)/g, (_, base, exp) => renderKatexSafe(`${base}^{${exp}}`, false));
+      out = out.replace(/(^|[^A-Za-z0-9_ωθαμΔτ])([A-Za-zωθαμΔτ])_([A-Za-z0-9]+)/g, "$1$2<sub>$3</sub>");
       out = out.replace(/(?:___+\s*)?[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF](?:[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\u064B-\u0652\u0670\u0640\s،؛؟ـ]|___+)*(?:\s*___+)?/g, m => {
         const leadSpace = m.match(/^\s*/)[0];
         const trailSpace = m.match(/\s*$/)[0];
@@ -2555,15 +2786,59 @@ window.AssemEngine = (function () {
   function resumeKey(unitKey, section) {
     return `jjj_resume_${unitKey}_${section}`;
   }
+  const _cloudResumeTimers = {};
+
   function saveResumeState(unitKey, section, state) {
+    const payload = {
+      slideIdx: Number(state.slideIdx || 0),
+      doneSlides: Array.isArray(state.doneSlides) ? state.doneSlides : [],
+      totalSlides: Number(state.totalSlides || 0),
+      savedAt: new Date().toISOString()
+    };
     try {
-      localStorage.setItem(resumeKey(unitKey, section), JSON.stringify({
-        slideIdx: Number(state.slideIdx || 0),
-        doneSlides: Array.isArray(state.doneSlides) ? state.doneSlides : [],
-        totalSlides: Number(state.totalSlides || 0),
-        savedAt: new Date().toISOString()
-      }));
+      localStorage.setItem(resumeKey(unitKey, section), JSON.stringify(payload));
     } catch (e) {}
+
+    const cfg = window.PLATFORM_CONFIG || {};
+    if (cfg.API_URL && unitKey && section) {
+      const tKey = `${unitKey}_${section}`;
+      if (_cloudResumeTimers[tKey]) clearTimeout(_cloudResumeTimers[tKey]);
+      _cloudResumeTimers[tKey] = setTimeout(() => {
+        const p = loadProfile();
+        syncToBackend("saveSlideProgress", {
+          studentId: p.studentId,
+          studentName: p.name || "Misafir Öğrenci",
+          grade: p.grade || "4",
+          unitKey,
+          section,
+          slideIdx: payload.slideIdx,
+          doneSlides: payload.doneSlides,
+          totalSlides: payload.totalSlides
+        });
+      }, 2000);
+    }
+  }
+
+  async function fetchCloudResumeState(unitKey, section) {
+    const local = loadResumeState(unitKey, section);
+    const cfg = window.PLATFORM_CONFIG || {};
+    if (!cfg.API_URL) return local;
+    try {
+      const p = loadProfile();
+      const qs = new URLSearchParams({ action: "getResumeState", studentId: p.studentId, unitKey, section });
+      const r = await fetch(`${cfg.API_URL}?${qs.toString()}`);
+      const d = await r.json();
+      if (d && d.ok && d.state) {
+        const cloud = d.state;
+        const localTime = local && local.savedAt ? Date.parse(local.savedAt) : 0;
+        const cloudTime = cloud.savedAt ? Date.parse(cloud.savedAt) : 0;
+        if (cloudTime >= localTime) {
+          try { localStorage.setItem(resumeKey(unitKey, section), JSON.stringify(cloud)); } catch (e) {}
+          return cloud;
+        }
+      }
+    } catch (e) {}
+    return local;
   }
   function loadResumeState(unitKey, section) {
     try {
@@ -4241,6 +4516,8 @@ window.AssemEngine = (function () {
     celebrateStep,
     celebrateStage,
     renderExternalLabHtml,
+    bindExternalLabMissions,
+    renderKatexSafe,
     tts,
     pulseEl,
     mountExtraActivity,
@@ -4275,6 +4552,7 @@ window.AssemEngine = (function () {
     saveResumeState,
     loadResumeState,
     clearResumeState,
+    fetchCloudResumeState,
     getCurrentSchoolWeek,
     isCurrentWeekUnit,
     parentalGate,

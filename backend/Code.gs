@@ -15,6 +15,7 @@ const SHEET_SHOP = "Shop_Inventory";
 const SHEET_FEEDBACK = "Feedback_Log";
 const SHEET_CHALLENGE = "Challenge_Scores";
 const SHEET_HONOR = "Honor_Board";
+const SHEET_SLIDE_PROGRESS = "Slide_Progress";
 const SHEET_ROOMS = "Challenge_Rooms";
 const SHEET_LAB_GAMES = "Lab_Game_Activity";
 const SHEET_SUBSCRIBERS = "Active_Subscribers";
@@ -112,6 +113,9 @@ function initSheets_() {
   getOrCreateSheet_(ss, SHEET_HONOR, [
     "TimestampMS", "Grade", "UnitKey", "Section", "Nickname", "Avatar", "Score", "DoneCount", "ElapsedSec", "LegendaryItem", "Kind"
   ]);
+  getOrCreateSheet_(ss, SHEET_SLIDE_PROGRESS, [
+    "StudentID", "StudentName", "Grade", "UnitKey", "Section", "SlideIdx", "DoneSlidesJSON", "TotalSlides", "LastUpdatedISO"
+  ]);
   getOrCreateSheet_(ss, SHEET_ROOMS, [
     "TimestampMS", "RoomCode", "ConfigJSON"
   ]);
@@ -208,6 +212,13 @@ function purgeExpiredChallengeData_(ss) {
   });
 }
 
+// Tek tıkla yeni bir Google E-Tablo çalışma kitabını tüm JJJ sekmeleriyle hazırlar
+function setupNewSpreadsheet() {
+  const ss = initSheets_();
+  Logger.log("JJJ Platformu tüm sekmeleri başarıyla oluşturuldu: " + ss.getName());
+  return { ok: true, spreadsheetName: ss.getName(), url: ss.getUrl() };
+}
+
 function computeHmacCode_(studentName, unitKey, scorePct) {
   const msg = String(studentName) + "|" + String(unitKey) + "|" + String(scorePct);
   const sig = Utilities.computeHmacSha256Signature(msg, getSecretSalt_());
@@ -236,7 +247,43 @@ function doGet(e) {
 
     const ss = initSheets_();
 
-    if (action === "getHonorBoard") {
+    if (action === "getResumeState") {
+    const sid = String(params.studentId || "").trim();
+    const uk = String(params.unitKey || "").trim().toUpperCase();
+    const sec = String(params.section || "").trim().toUpperCase();
+    const sh = ss.getSheetByName(SHEET_SLIDE_PROGRESS);
+    const rows = sh.getDataRange().getValues().slice(1);
+    if (uk && sec) {
+      for (let i = rows.length - 1; i >= 0; i--) {
+        if (String(rows[i][0]) === sid && String(rows[i][3]).toUpperCase() === uk && String(rows[i][4]).toUpperCase() === sec) {
+          let doneArr = [];
+          try { doneArr = JSON.parse(rows[i][6] || "[]"); } catch (e) {}
+          return jsonOut_({
+            ok: true,
+            state: {
+              slideIdx: Number(rows[i][5] || 0),
+              doneSlides: Array.isArray(doneArr) ? doneArr : [],
+              totalSlides: Number(rows[i][7] || 0),
+              savedAt: String(rows[i][8] || "")
+            }
+          });
+        }
+      }
+      return jsonOut_({ ok: true, state: null });
+    }
+    const allStates = rows.filter(r => String(r[0]) === sid).map(r => {
+      let doneArr = [];
+      try { doneArr = JSON.parse(r[6] || "[]"); } catch (e) {}
+      return {
+        unitKey: String(r[3]), section: String(r[4]),
+        slideIdx: Number(r[5] || 0), doneSlides: doneArr,
+        totalSlides: Number(r[7] || 0), savedAt: String(r[8] || "")
+      };
+    });
+    return jsonOut_({ ok: true, states: allStates });
+  }
+
+  if (action === "getHonorBoard") {
       const sh = ss.getSheetByName(SHEET_HONOR);
       const grade = String(params.grade || "").trim();
       const unitKey = String(params.unitKey || "").trim().toUpperCase();
@@ -513,6 +560,33 @@ function doPost(e) {
         sanitizeCell_(String(body.itemName || "").slice(0, 60)),
         clampNum_(body.price, 0, 100000, 0)
       ]);
+      return jsonOut_({ ok: true, savedAt: now });
+    }
+
+    if (action === "saveSlideProgress") {
+      const sid = String(body.studentId || "").trim();
+      const uk = String(body.unitKey || "").trim().toUpperCase();
+      const sec = String(body.section || "").trim().toUpperCase();
+      if (!sid || !uk || !sec) return jsonOut_({ ok: false, error: "studentId, unitKey ve section zorunludur." });
+      const sh = ss.getSheetByName(SHEET_SLIDE_PROGRESS);
+      const data = sh.getDataRange().getValues();
+      const doneJson = JSON.stringify(Array.isArray(body.doneSlides) ? body.doneSlides : []);
+      const rowVals = [
+        sid, String(body.studentName || "Misafir Öğrenci").slice(0, 40), String(body.grade || "4"),
+        uk, sec, Number(body.slideIdx || 0), doneJson, Number(body.totalSlides || 0), now
+      ];
+      let foundRow = -1;
+      for (let i = 1; i < data.length; i++) {
+        if (String(data[i][0]) === sid && String(data[i][3]).toUpperCase() === uk && String(data[i][4]).toUpperCase() === sec) {
+          foundRow = i + 1;
+          break;
+        }
+      }
+      if (foundRow > 0) {
+        sh.getRange(foundRow, 1, 1, 9).setValues([rowVals]);
+      } else {
+        sh.appendRow(rowVals);
+      }
       return jsonOut_({ ok: true, savedAt: now });
     }
 

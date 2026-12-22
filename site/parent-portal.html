@@ -21,7 +21,7 @@
 
   <main class="container" id="parentMain" style="display:none;">
     <section class="card card-hero">
-      <h1 style="margin:0 0 6px;font-size:1.65rem;">Veli Takip ve Gelişim Portalı</h1>
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:8px;"><h1 style="margin:0;font-size:1.65rem;">Veli Takip ve Gelişim Portalı</h1><button type="button" class="btn btn-accent" id="btnOpenProgressMap">🗺️ Sınıf İlerleme Haritası</button></div>
       <p style="margin:0;">Öğrencinizin <strong>1. Hazırlık ve Ders</strong>, <strong>2. Alıştırmalar ve Etkinlikler</strong> ve <strong>3. Değerlendirme Sınavı</strong> (deneme sayılarıyla birlikte) performansını KVKK güvenli <strong>Öğrenci ID + Veli PIN</strong> korumasıyla izleyin ve başarı sertifikalarını doğrulayın.</p>
     </section>
 
@@ -114,6 +114,169 @@
   <script>
     (function () {
       const cfg = window.PLATFORM_CONFIG;
+
+      // Visual Class Progress Map ("Sınıf İlerleme Haritası")
+      let cloudProgressByUnit = {};
+      async function renderVisualProgressMap() {
+        const mount = document.getElementById("progressMapMount");
+        const detailMount = document.getElementById("mapUnitDetailMount");
+        const gradeSel = document.getElementById("mapGradeFilter");
+        if (!mount) return;
+        const targetGrade = String((gradeSel && gradeSel.value) || p.grade || "4");
+        mount.innerHTML = `<p style="color:var(--text-muted);">Harita yükleniyor...</p>`;
+
+        let manifest = { units: [] };
+        try {
+          const r = await fetch("data/manifest.json", { cache: "no-store" });
+          if (r.ok) manifest = await r.json();
+        } catch (e) {}
+
+        // Merge cloud data if API_URL is connected
+        if (cfg.API_URL && p.studentId && !Object.keys(cloudProgressByUnit).length) {
+          try {
+            const cr = await fetch(`${cfg.API_URL}?action=getStudentReport&query=${encodeURIComponent(p.studentId)}`);
+            const cd = await cr.json();
+            if (cd && cd.ok && Array.isArray(cd.progress)) {
+              cd.progress.forEach(item => {
+                cloudProgressByUnit[item.unitKey] = {
+                  LESSON: item.lessonAttempts ? { bestScore: item.lessonBestPct, attempts: item.lessonAttempts } : null,
+                  PRACTICE: item.practiceAttempts ? { bestScore: item.practiceBestPct, attempts: item.practiceAttempts } : null,
+                  QUIZ: item.quizAttempts ? { bestScore: item.quizBestPct, attempts: item.quizAttempts } : null
+                };
+              });
+            }
+          } catch (e) {}
+        }
+
+        const units = (manifest.units || []).filter(u => String(u.grade) === targetGrade);
+        if (!units.length) {
+          mount.innerHTML = `<p style="color:var(--text-muted);">Bu sınıf için henüz ünite bulunamadı.</p>`;
+          return;
+        }
+
+        // Group by subject
+        const bySubj = {};
+        units.forEach(u => {
+          const sk = u.subjectName || u.subjectId || "Genel";
+          if (!bySubj[sk]) bySubj[sk] = [];
+          bySubj[sk].push(u);
+        });
+
+        function getUnitMergedProg(uk) {
+          const loc = (p.progress && p.progress[uk]) || {};
+          const cld = cloudProgressByUnit[uk] || {};
+          const pick = (k) => {
+            const a = loc[k], b = cld[k];
+            if (!a) return b || null;
+            if (!b) return a;
+            return (Number(b.bestScore || 0) >= Number(a.bestScore || 0)) ? b : a;
+          };
+          const l = pick("LESSON"), pr = pick("PRACTICE"), q = pick("QUIZ");
+          const doneStages = [l, pr, q].filter(Boolean).length;
+          // Also check local auto-resume if partially in progress
+          const resL = AssemEngine.loadResumeState(uk, "LESSON");
+          const resP = AssemEngine.loadResumeState(uk, "PRACTICE");
+          const hasResume = !!(resL || resP);
+          let pct = Math.round((doneStages / 3) * 100);
+          if (pct === 0 && hasResume) {
+            const doneS = ((resL && resL.doneSlides) ? resL.doneSlides.length : 0) + ((resP && resP.doneSlides) ? resP.doneSlides.length : 0);
+            pct = Math.max(10, Math.min(30, doneS * 5));
+          }
+          const status = doneStages === 3 ? "done" : (doneStages > 0 || hasResume ? "progress" : "none");
+          return { LESSON: l, PRACTICE: pr, QUIZ: q, doneStages, pct, status, resL, resP };
+        }
+
+        mount.innerHTML = Object.keys(bySubj).map(subjName => {
+          const list = bySubj[subjName];
+          const stations = list.map((u, idx) => {
+            const mp = getUnitMergedProg(u.unitKey);
+            const bg = mp.status === "done" ? "rgba(16,185,129,0.16)" : (mp.status === "progress" ? "rgba(245,158,11,0.16)" : "var(--surface-2)");
+            const bd = mp.status === "done" ? "#10b981" : (mp.status === "progress" ? "#f59e0b" : "var(--border)");
+            const icon = mp.status === "done" ? "🟢" : (mp.status === "progress" ? "🟡" : "⚪");
+            const lbl = mp.status === "done" ? "Tamamlandı" : (mp.status === "progress" ? `Devam Ediyor (%${mp.pct})` : "Başlanmadı");
+            return `
+              <button type="button" class="map-station-btn" data-uk="${AssemEngine.escapeHtml(u.unitKey)}"
+                style="text-align:left;padding:12px 14px;border-radius:14px;border:2px solid ${bd};background:${bg};cursor:pointer;min-width:190px;flex:1;color:var(--text);">
+                <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;margin-bottom:4px;">
+                  <span style="font-weight:900;font-size:0.84rem;">${icon} ${lbl}</span>
+                  <span class="tag">${u.unitKey.split("-").pop()}</span>
+                </div>
+                <div style="font-weight:800;font-size:0.93rem;">${AssemEngine.escapeHtml(u.title)}</div>
+              </button>
+            `;
+          }).join("");
+          return `
+            <div style="margin-bottom:18px;">
+              <h3 style="margin:0 0 8px;font-size:1.05rem;color:var(--primary);">📚 ${AssemEngine.escapeHtml(subjName)}</h3>
+              <div style="display:flex;gap:10px;flex-wrap:wrap;">${stations}</div>
+            </div>
+          `;
+        }).join("");
+
+        mount.querySelectorAll(".map-station-btn").forEach(btn => {
+          btn.onclick = () => {
+            const uk = btn.dataset.uk;
+            const u = units.find(x => x.unitKey === uk);
+            const mp = getUnitMergedProg(uk);
+            const stageBox = (title, rec, isQuiz, res) => {
+              if (rec) {
+                return `<div style="padding:10px 12px;border-radius:12px;border:1.5px solid #10b981;background:rgba(16,185,129,0.1);">
+                  <div style="font-weight:800;">✅ ${title}</div>
+                  <div style="font-size:0.9rem;margin-top:4px;">Puan: <strong>${isQuiz ? rec.bestScore + " / 100" : "%" + rec.bestScore}</strong> • Deneme: <strong>${rec.attempts || 1}</strong></div>
+                </div>`;
+              }
+              if (res) {
+                return `<div style="padding:10px 12px;border-radius:12px;border:1.5px solid #f59e0b;background:rgba(245,158,11,0.1);">
+                  <div style="font-weight:800;">🟡 ${title}</div>
+                  <div style="font-size:0.9rem;margin-top:4px;">Devam Ediyor — Slayt ${(res.slideIdx || 0) + 1} / ${res.totalSlides || "?"} (${(res.doneSlides || []).length} görev tamamlandı)</div>
+                </div>`;
+              }
+              return `<div style="padding:10px 12px;border-radius:12px;border:1.5px solid var(--border);background:var(--surface-2);">
+                <div style="font-weight:800;color:var(--text-muted);">⚪ ${title}</div>
+                <div style="font-size:0.88rem;color:var(--text-muted);margin-top:4px;">Henüz başlanmadı</div>
+              </div>`;
+            };
+            detailMount.innerHTML = `
+              <div class="card" style="background:var(--surface-2);border:2px solid var(--primary);margin:0;">
+                <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+                  <div>
+                    <span class="tag purple">${AssemEngine.escapeHtml(u.subjectName || "")} • ${AssemEngine.escapeHtml(uk)}</span>
+                    <h3 style="margin:6px 0 0;">${AssemEngine.escapeHtml(u.title)}</h3>
+                  </div>
+                  <button type="button" class="btn btn-outline btn-sm" id="btnCloseMapDetail">✕ Kapat</button>
+                </div>
+                <div class="grid-3">
+                  ${stageBox("1. Ders", mp.LESSON, false, mp.resL)}
+                  ${stageBox("2. Alıştırmalar", mp.PRACTICE, false, mp.resP)}
+                  ${stageBox("3. Sınav", mp.QUIZ, true, null)}
+                </div>
+              </div>
+            `;
+            const cb = document.getElementById("btnCloseMapDetail");
+            if (cb) cb.onclick = () => { detailMount.innerHTML = ""; };
+            detailMount.scrollIntoView({ behavior: "smooth", block: "nearest" });
+          };
+        });
+      }
+
+      const btnMap = document.getElementById("btnOpenProgressMap");
+      const mapSec = document.getElementById("progressMapSection");
+      const mapGrade = document.getElementById("mapGradeFilter");
+      if (mapGrade) {
+        mapGrade.value = p.grade || "4";
+        mapGrade.onchange = renderVisualProgressMap;
+      }
+      if (btnMap && mapSec) {
+        btnMap.onclick = () => {
+          const isHidden = mapSec.style.display === "none";
+          mapSec.style.display = isHidden ? "" : "none";
+          if (isHidden) {
+            renderVisualProgressMap();
+            mapSec.scrollIntoView({ behavior: "smooth" });
+          }
+        };
+      }
+
       let unlocked = false;
 
       function renderUnlockedDashboard() {

@@ -1,35 +1,22 @@
-JJJ PLATFORMU — BÖLÜM 3: DEĞERLENDİRME SINAVI (QUIZ) JSON ÜRETİM İSTEMİ
+JJJ PLATFORMU — PROMPT 3: DEĞERLENDİRME SINAVI (QUIZ) JSON ÜRETİM İSTEMİ (1–12. SINIFLAR)
+برومبت 3: توليد الاختبار التقييمي الشامل (QUIZ) — الصفوف من 1 إلى 12
 © 2026 Assem Alatrassh. Tüm hakları saklıdır.
 
-GÖREV:
-Verilen ünite için güncel Türkiye eğitim müfredatı değerlendirme ilkelerine uygun, çok yönlü, yeni nesil ve toplam puanı KESİNLİKLE 100 olan özgün bir `*-QUIZ.json` dosyası üret.
+=====================================================================
+1) GÖREV / المهمة:
+=====================================================================
+[TR] Verilen sınıf (1–12), ders ve ünite için Türkiye güncel müfredatına uyumlu, toplam puanı KESİNLİKLE 100 olan, yeni nesil ve özgün bir `*-QUIZ.json` dosyası üret.
+[AR] أنتج ملف اختبار `*-QUIZ.json` أصيل ومطابق للمنهج التركي للصف المحدد (1–12) بمجموع نقاط يساوي 100 بدقة تامة.
 
-ZORUNLU SINAV KURALLARI:
-1. TOPLAM PUAN: Tüm soruların `points` değerlerinin toplamı KESİNLİKLE 100 olmalıdır (ör. 10 soru × 10 puan veya ağırlıklı dağılım = 100).
-2. DENEME VE GÜVENLİK: `maxAttempts: 4`. Motor yanlış cevapta doğru cevabı öğrenciye sızdırmaz; buna rağmen soru metinlerinde cevabı ele veren ipucu bırakma.
-3. SORU TÜRLERİ VE ZENGİN MEDYA DESTEĞİ:
-   - Sorular `sections: [{ title, subtitle?, questions: [...] }]` yapısı altında gruplanmalıdır.
-   - Desteklenen soru türleri: `mcq`, `tf`, `numeric`, `fillBlank` (tek `___` boşluklu ve `wordBank` destekli), `matchPairs`, `sortBuckets` (`items[].bucket`), `listeningMcq`, `wordOrder` (`answer` alanı zorunlu), `problem3line`.
-   - %100 GÖRSEL KAPSAMA (ZORUNLU): Sınavdaki HER soruda (`questions[]`) cevabı doğrudan sızdırmadan sorunun bağlamını somutlaştıran bir görsel destek (`q.image` Nano Banana `.webp`, konuya özel `q.svgHtml` vektörel çizim veya `q.tableHtml` veri tablosu) BULUNMAK ZORUNDADIR:
-     * `q.image` ve `q.imageCaption` (görsel yorumlama soruları için %100 metinsiz özgün WebP görsel: `assets/img/<dosya>.webp` — yalnızca `.webp`)
-     * `q.svgHtml` (harita, saat, kesir, açı, şekil, grafik, trafik levhası, yön pusulası, dil kartı veya deney düzeneği için bağlama özel inline SVG)
-     * `q.tableHtml` (tablo, haftalık program, menü veya deney verisi yorumlama)
-     * `q.tts` (yabancı dil sınavlarında dinleme-anlama soruları için `{ text, lang: "en-US"|"ar-SA", label: "Listen / Dinle" }`)
-
-DERSLERE GÖRE ÖZEL SINAV ÖLÇÜTLERİ:
-- Matematik / Fen Bilimleri / Genel Dersler:
-  * Çoktan seçmeli (`mcq`), Doğru/Yanlış (`tf`), Sayısal Hesaplama (`numeric`), Tablo/Deney Yorumlama (`tableHtml`/`svgHtml`) ve 3 Adımlı Yeni Nesil Senaryo Problemi (`problem3line`) dengeli dağıtılır.
-  * Çarpma işareti olarak `·` kullan; dil tamamen akıcı Türkçe olmalıdır.
-- 4. Sınıf İngilizce (A1.3 — 2025 Bütünsel Müfredat Uyumu):
-  * 4 temel beceri (Dinleme-Anlama `q.tts`, Okuma-Anlama, Diyalog/Konuşma Tepkisi, Yazılı Kalıp Seçimi) ve 3 destekleyici beceri (Bağlam İçi Kullanım, Kelime, Telaffuz/Anlam Eşleştirme) dengeli ölçülür.
-  * En az 2–3 soru `q.tts` destekli dinleme-anlama sorusu, en az 2–3 soru görsel/SVG veya tablo yorumlama sorusu, en az 2 soru günlük hayat diyaloğu tamamlama ve 1 soru "Yanlış tepkiyi seç (Choose the wrong answer)" veya bağlamsal çıkarım sorusu olmalıdır.
-  * AÇIK DİLBİLGİSİ TERİMİ VE FONETİK SEMBOL KESİNLİKLE YASAKTIR; tüm sorular bağlam içi kalıpları (Language Chunks) ölçer.
-  * Mümkün olan sorularda millî/kültürel değerler ve günlük yaşam bağlamları doğal biçimde kullanılır.
-
-TELİF VE MARKA KURALI (KESİN):
-- Platform adı "JJJ"dir. Resmi kurum kısaltmaları, yayınevi adları veya telifli karakter/marka adları KESİNLİKLE kullanılmaz.
-- Hiçbir soru kitaptan veya dış kaynaklardan birebir kopyalanmaz; tüm sorular, diyaloglar, tablolar ve görseller %100 özgündür.
-- Telif ibaresi: © 2026 Assem Alatrassh. Tüm hakları saklıdır.
-
-ÇIKTI VE EŞLİK EDEN DOSYA PAKETİ (ZORUNLU):
-Yalnızca geçerli UTF-8 JSON üret ve JSON kökünde `"assetManifest"` nesnesini EKLE (sınav sorularında kullanılan tüm `.webp` görseller için `%100 metinsiz` Nano Banana istemleri, `svgHtml` şekil/grafik listesi, `tableHtml` tabloları ve `tts` dinleme metinleri dâhil).
+=====================================================================
+2) ZORUNLU SINAV, KaTeX VE GÖRSEL KURALLARI:
+=====================================================================
+- TOPLAM PUAN = 100 (`maxAttempts: 4`). Yanlış cevapta doğru cevap sızdırılmaz.
+- Desteklenen türler: `mcq`, `tf`, `numeric`, `problem3line` + zengin medya (`q.image`, `q.imageCaption`, `q.svgHtml`, `q.tableHtml`, yabancı dil için `q.tts`).
+- MATEMATİK (KaTeX): Tüm üsler (`$x^2$`), kökler (`$\sqrt{x+1}$`, `$\sqrt[3]{27}$`) ve kesirler (`$\frac{3}{4}$`) mutlaka LaTeX formatında yazılır.
+- GÖRSEL STİL (%100 metinsiz, 16:9, `.webp` — `assets/img/<dosya>.webp`):
+  * 1–4. Sınıflar: **Modern Flat Vector**
+  * 5–12. Sınıflar: **Modern Isometric 2.5D EdTech**
+- 4. Sınıf İngilizce (A1.3): 4 temel + 3 destekleyici beceri, en az 2–3 `q.tts` dinleme sorusu; açık dilbilgisi terimi ve fonetik sembol YASAKTIR.
+- TELİF: Platform adı "JJJ"dir; resmi kurum/yayınevi/telifli marka adı kullanılmaz; tüm sorular %100 özgündür. © 2026 Assem Alatrassh. Tüm hakları saklıdır.
+- ÇIKTI: Yalnızca geçerli UTF-8 JSON üret.

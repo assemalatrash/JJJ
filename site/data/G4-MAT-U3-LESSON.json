@@ -191,7 +191,26 @@
         "url": "https://phet.colorado.edu/tr/simulations/area-model-multiplication",
         "embedUrl": "https://phet.colorado.edu/sims/html/area-model-multiplication/latest/area-model-multiplication_all.html?locale=tr",
         "embeddable": true,
-        "prompt": "Büyük çarpma işlemlerini onluk ve birlik parçalara ayırarak keşfet!"
+        "prompt": "Büyük çarpma işlemlerini onluk ve birlik parçalara ayırarak keşfet!",
+        "missions": [
+          {
+            "type": "numeric",
+            "prompt": "Alan Modeli laboratuvarında 14 × 12 dikdörtgenini parçalara ayırarak (10+4) × (10+2) oluştur ve toplam alanı yaz:",
+            "answer": 168,
+            "tolerance": 0
+          },
+          {
+            "type": "mcq",
+            "prompt": "Alan modelinde 20 × 15 işlemini (20 × 10) + (20 × 5) şeklinde ayırdığında elde ettiğin iki kısmi alan hangisidir?",
+            "options": [
+              "200 ve 100",
+              "20 ve 15",
+              "100 ve 50",
+              "200 ve 50"
+            ],
+            "answerIndex": 0
+          }
+        ]
       },
       "bodyHtml": "<p>Çarpımı tahmin ederken çarpanları en yakın <strong>onluğa</strong> yuvarlayıp çarparız. Örnek: <code>48 · 21</code> → <code>50 · 20 = 1 000</code>.</p>",
       "activity": {

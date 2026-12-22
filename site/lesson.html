@@ -54,9 +54,7 @@
   <script src="js/config.js?v=20261222b"></script>
   <script src="js/engine-core.js?v=20261222b"></script>
   <script src="js/live-sims.js?v=20261222b"></script>
-  <script src="js/live-sims-g9-mat-term1.js?v=20261222a"></script>
-  <script src="js/live-sims-g9-mat-term1.js?v=20261222a"></script>
-  <script>
+<script>
     (async function () {
       const sectionStartedAt = Date.now();
       const rawUnit = (new URLSearchParams(location.search).get("unit") || "G4-FEN-U3").trim().toUpperCase();
@@ -174,6 +172,7 @@
           });
         }
         AssemEngine.tts.bindAudioBars(document.getElementById("slideMount"));
+        AssemEngine.bindExternalLabMissions(document.getElementById("slideMount"), () => { completed[idx] = true; AssemEngine.saveResumeState(unitKey, "LESSON", { slideIdx: idx, doneSlides: Object.keys(completed).map(Number), totalSlides: data.slides.length }); });
         mountActivity(document.getElementById("activityMount"), s.activity, idx);
 
         document.getElementById("btnPrev").disabled = idx === 0;
@@ -456,7 +455,7 @@
       };
 
       let hasResumeBanner = false;
-      const savedRes = AssemEngine.loadResumeState(unitKey, "LESSON");
+      const savedRes = await AssemEngine.fetchCloudResumeState(unitKey, "LESSON");
       if (savedRes && (savedRes.slideIdx > 0 || (savedRes.doneSlides && savedRes.doneSlides.length > 0)) && savedRes.slideIdx < data.slides.length) {
         hasResumeBanner = true;
         (savedRes.doneSlides || []).forEach(i => { completed[i] = true; });

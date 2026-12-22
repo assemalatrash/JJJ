@@ -2537,3 +2537,94 @@ body.theme-space .smart-sol-panel {
 
 
 
+
+
+/* ==========================================================================
+   JJJ v4.0 — KaTeX, Drag&Drop SVG MatchPairs, SandboxGame & Lab Missions
+   ========================================================================== */
+.katex { font-size: 1.08em; }
+.katex-display { margin: 0.6em 0; overflow-x: auto; overflow-y: hidden; }
+html[data-theme="dark"] .katex { color: #f1f5f9; }
+
+.match-stage {
+  position: relative;
+  margin: 10px 0;
+}
+.match-svg-lines {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 2;
+  overflow: visible;
+}
+.match-stage .match-grid {
+  position: relative;
+  z-index: 3;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 36px;
+}
+@media (max-width: 600px) {
+  .match-stage .match-grid { gap: 18px; }
+}
+.match-card.drag-over {
+  border-color: var(--accent) !important;
+  box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.35);
+  transform: scale(1.02);
+}
+.match-card[draggable="true"] {
+  cursor: grab;
+}
+.match-card[draggable="true"]:active {
+  cursor: grabbing;
+}
+
+.sandbox-game-wrap {
+  border: 2px solid var(--primary);
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: var(--surface);
+  margin: 12px 0;
+  box-shadow: var(--shadow);
+}
+.sandbox-game-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 10px 14px;
+  background: linear-gradient(135deg, rgba(37,99,235,0.12), rgba(124,58,237,0.12));
+  border-bottom: 1.5px solid var(--border);
+}
+.sandbox-game-iframe {
+  width: 100%;
+  height: 540px;
+  border: none;
+  display: block;
+  background: #f8fafc;
+}
+@media (max-width: 640px) {
+  .sandbox-game-iframe { height: 590px; }
+}
+
+.lab-missions-panel {
+  margin-top: 12px;
+  padding: 14px;
+  border-radius: 12px;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+}
+.lab-mission-item {
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1.5px solid var(--border);
+  background: var(--surface-2);
+  margin-bottom: 10px;
+}
+.lab-mission-item.done {
+  border-color: var(--success);
+  background: rgba(16, 185, 129, 0.1);
+}
