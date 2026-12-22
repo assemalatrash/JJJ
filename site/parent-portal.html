@@ -1,612 +1,205 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Veli Takip Portalı — JJJ</title>
-  <link rel="stylesheet" href="css/theme.css?v=20261222b" />
-  <link rel="stylesheet" href="vendor/katex/katex.min.css" />
-  <script src="vendor/katex/katex.min.js"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JJJ — Veli Portalı & Sınıf İlerleme Haritası</title>
+  <link rel="stylesheet" href="css/theme.css">
 </head>
 <body>
-  <header class="topbar no-print">
-    <div class="topbar-inner">
-      <div class="brand">
-        <a href="index.html" class="btn btn-outline btn-sm">← Öğrenci Ana Sayfası</a>
-        <span style="font-weight:800;">👨‍👩‍👧 Veli Takip Portalı</span>
-      </div>
-      <div class="hud-group">
-        <button class="btn btn-primary btn-sm" onclick="window.print()">🖨️ Raporu Yazdır / PDF</button>
-      </div>
-    </div>
+  <header class="jjj-header">
+    <a class="jjj-brand" href="index.html">
+      <span class="jjj-brand-badge">JJJ</span>
+      <span>👨‍👩‍👧 Veli Portalı</span>
+    </a>
+    <nav class="jjj-nav">
+      <a href="index.html">← Ana Sayfa</a>
+      <a href="kvkk.html">KVKK Metni</a>
+    </nav>
   </header>
 
-  <main class="container" id="parentMain" style="display:none;">
-    <section class="card card-hero">
-      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:8px;">
-        <h1 style="margin:0;font-size:1.65rem;">Veli Takip ve Gelişim Portalı</h1>
-        <button type="button" class="btn btn-accent" id="btnOpenJourneyMap" style="font-weight:800;font-size:0.98rem;">🗺️ Sınıf İlerleme Haritasını Aç</button>
-      </div>
-      <p style="margin:0;">Öğrencinizin <strong>1. Hazırlık ve Ders</strong>, <strong>2. Alıştırmalar ve Etkinlikler</strong> ve <strong>3. Değerlendirme Sınavı</strong> (deneme sayılarıyla birlikte) performansını KVKK güvenli <strong>Öğrenci ID + Veli PIN</strong> korumasıyla izleyin ve başarı sertifikalarını doğrulayın.</p>
+  <main class="jjj-container">
+    <!-- KVKK Veli Onay Kapısı -->
+    <section id="kvkk-gate" class="jjj-card">
+      <h1 style="margin-top:0;">Veli Portalı — KVKK Bilgilendirme ve Onay</h1>
+      <p>
+        Çocuğunuzun ünite ilerlemesini, alıştırma durumunu ve sınav sonuçlarını görüntülemeden önce
+        <a href="kvkk.html" target="_blank">KVKK Aydınlatma Metni</a>'ni okuduğunuzu onaylayın.
+      </p>
+      <label style="display:flex;align-items:center;gap:10px;margin:14px 0;cursor:pointer;">
+        <input type="checkbox" id="kvkk-check">
+        <span>Veli olarak KVKK bilgilendirmesini okudum ve onaylıyorum.</span>
+      </label>
+      <button type="button" class="btn btn-primary" id="btn-kvkk-enter">Veli Portalına Giriş Yap</button>
     </section>
 
-    <!-- Local Device Summary (Rendered ONLY after Adult/PIN Unlock) -->
-    <section class="card">
-      <h2 style="margin:0 0 10px;">📊 Bu Cihazdaki Öğrenci Özeti</h2>
-      <div id="localSummary"></div>
-    </section>
-
-    <!-- Parent PIN Security Management -->
-    <section class="card no-print">
-      <h2 style="margin:0 0 8px;">🔐 KVKK Veli Erişim Anahtarı (StudentID + PIN)</h2>
-      <p style="margin:0 0 12px;color:var(--text-muted);font-size:0.92rem;">Başka bir cihazdan öğrencinizin bulut raporuna erişmek için aşağıdaki <strong>Öğrenci ID</strong> ve <strong>4 Haneli Veli PIN</strong> kodunu kullanabilirsiniz. Gerçek ad-soyad asla gerekmez.</p>
-      <div id="pinCredentialsBox" style="margin-bottom:12px;"></div>
-      <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
-        <input type="password" inputmode="numeric" maxlength="4" id="inpNewPin" class="text-input" placeholder="Yeni 4 haneli PIN (Örn: 4829)" style="width:230px;" />
-        <button type="button" class="btn btn-outline btn-sm" id="btnUpdatePin">🔑 Veli PIN Kodunu Güncelle</button>
-      </div>
-      <div class="feedback-banner" id="pinStatus"></div>
-    </section>
-
-    <!-- Cloud Google Sheets Lookup (StudentID + PIN) -->
-    <section class="card no-print">
-      <h2 style="margin:0 0 8px;">☁️ Bulut Kayıt Sorgulama (Öğrenci ID + Veli PIN)</h2>
-      <p style="margin:0 0 12px;color:var(--text-muted);font-size:0.93rem;">KVKK çocuk gizliliği gereği isimle arama kapalıdır. Kayıtları yalnızca tam <strong>Öğrenci ID</strong> ve <strong>4 Haneli Veli PIN</strong> ile sorgulayabilirsiniz.</p>
-      <div style="display:flex;gap:10px;flex-wrap:wrap;">
-        <input type="text" id="inpSearchStudentId" class="text-input" style="flex:1;min-width:190px;" placeholder="Öğrenci ID (Örn: STD-8K4M2P)" />
-        <input type="password" inputmode="numeric" maxlength="4" id="inpSearchPin" class="text-input" style="width:180px;" placeholder="4 Haneli Veli PIN" />
-        <button class="btn btn-primary" id="btnCloudSearch">🔍 Kayıtları Getir</button>
-      </div>
-      <div id="cloudResult" style="margin-top:14px;"></div>
-    </section>
-
-    <!-- Certificate HMAC Verifier -->
-    <section class="card no-print">
-      <h2 style="margin:0 0 8px;">🛡️ Sertifika Doğrulama (HMAC-SHA256)</h2>
-      <div style="display:flex;gap:10px;flex-wrap:wrap;">
-        <input type="text" id="inpCertCode" class="text-input" style="flex:1;min-width:220px;" placeholder="Doğrulama kodu (Örn: AA-4F91C2B810 veya LCL-...)" />
-        <button class="btn btn-success" id="btnVerifyCert">✅ Doğrula</button>
-      </div>
-      <div id="certResult" style="margin-top:12px;"></div>
-    </section>
-
-    <!-- Live Platform & Contestant Monitor (KVKK Anonim İstatistikler) -->
-    <section class="card no-print">
-      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:10px;">
-        <h2 style="margin:0;">📊 Canlı Yarışmacı &amp; Abone Kontrol Paneli</h2>
-        <div style="display:flex;gap:8px;flex-wrap:wrap;">
-          <button type="button" class="btn btn-primary btn-sm" id="btnRefreshLiveStats">🔄 İstatistikleri Yenile</button>
-          <a href="https://docs.google.com/spreadsheets/d/1rmC-_PHerhX1lZJjVIhnN2nNVY4tZpRTo6xHjMiEViY/edit" target="_blank" rel="noopener" class="btn btn-success btn-sm">📑 Google Sheet Kontrol Tablosunu Aç</a>
+    <!-- Veli Ana Paneli -->
+    <section id="parent-dashboard" style="display:none;">
+      <div class="jjj-card" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;">
+        <div>
+          <h2 style="margin:0;">Öğrenci İlerleme Özeti</h2>
+          <p style="margin:4px 0 0;color:var(--muted);">Öğrenci Kodu: <strong id="parent-student-id"></strong></p>
         </div>
+        <button type="button" class="btn btn-primary" id="btn-open-map">🗺️ Sınıf İlerleme Haritası</button>
       </div>
-      <div id="liveStatsGrid" class="grid-4">
-        <div class="bento-tile"><small>Toplam Abone</small><strong id="stSubs">—</strong></div>
-        <div class="bento-tile"><small>Bugün Aktif</small><strong id="stToday">—</strong></div>
-        <div class="bento-tile"><small>Son 24s Yarışmacı</small><strong id="stCont">—</strong></div>
-        <div class="bento-tile"><small>Aktif Yarışma Odası</small><strong id="stRooms">—</strong></div>
-      </div>
-      <div id="liveStatsNote" style="margin-top:8px;font-size:0.84rem;color:var(--text-muted);"></div>
-    </section>
 
-    <!-- Parent Feedback -->
-    <section class="card no-print">
-      <h2 style="margin:0 0 8px;">💬 Veli Görüş ve Öneri Formu</h2>
-      <p style="margin:0 0 10px;font-size:0.9rem;color:var(--text-muted);">Görüşlerinizi aşağıdaki formdan veya doğrudan <a href="mailto:assem.atrash.aa@gmail.com"><strong>assem.atrash.aa@gmail.com</strong></a> e-posta adresimizden iletebilirsiniz.</p>
-      <div style="display:grid;gap:10px;max-width:620px;">
-        <input type="text" id="fbName" class="text-input" placeholder="Veli / Öğretmen Rumuzu (İsteğe Bağlı)" />
-        <textarea id="fbMsg" class="text-input" rows="3" placeholder="Platform veya ders içerikleri hakkındaki görüşünüz..."></textarea>
-        <div style="display:flex;gap:10px;flex-wrap:wrap;">
-          <button class="btn btn-accent" id="btnSendFb">📩 Görüşü Gönder</button>
-          <a class="btn btn-outline" id="btnMailFb" href="mailto:assem.atrash.aa@gmail.com?subject=JJJ%20Platformu%20Veli%20G%C3%B6r%C3%BC%C5%9F%C3%BC">✉️ E-posta ile Gönder</a>
+      <!-- Sınıf İlerleme Haritası (Yalnızca Veli Portalında ve Türkçe) -->
+      <div id="progress-map-section" class="jjj-card" style="display:none;">
+        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;">
+          <h2 style="margin:0;">🗺️ Sınıf İlerleme Haritası</h2>
+          <div style="display:flex;gap:10px;font-size:0.88rem;font-weight:700;">
+            <span>🟢 Tamamlandı</span>
+            <span>🟡 Devam Ediyor</span>
+            <span>⚪ Başlanmadı</span>
+          </div>
         </div>
-        <div class="feedback-banner" id="fbStatus"></div>
+        <div class="grade-bar" id="parent-grade-bar"></div>
+        <div id="progress-map-grid" class="progress-map-grid"></div>
       </div>
     </section>
   </main>
 
-  <div id="parentGateNotice" class="container" style="text-align:center;padding:60px 18px;">
-    <div class="card" style="max-width:480px;margin:0 auto;">
-      <div style="font-size:2.6rem;margin-bottom:8px;">👨‍👩‍👧</div>
-      <h2 style="margin:0 0 8px;">Veli / Öğretmen Giriş Doğrulaması</h2>
-      <p style="color:var(--text-muted);font-size:0.93rem;">Çocuk güvenliği (KVKK) gereği Veli Portalına giriş için yetişkin doğrulaması gereklidir.</p>
-      <button type="button" class="btn btn-primary" id="btnUnlockParent">🔓 Doğrulamayı Aç</button>
-    </div>
-  </div>
-  
-  <!-- Görsel Sınıf İlerleme Haritası (Veli Özel) -->
-  <div class="journey-map-modal no-print" id="journeyMapModal" aria-hidden="true">
-    <div class="journey-map-sheet">
-      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;border-bottom:1.5px solid var(--border);padding-bottom:12px;">
-        <div>
-          <h2 style="margin:0;font-size:1.4rem;">🗺️ Sınıf İlerleme ve Başarı Haritası</h2>
-          <p id="jmSubtitle" style="margin:4px 0 0;color:var(--text-muted);font-size:0.9rem;">Öğrencinizin sınıfındaki tüm ders ve ünitelerin canlı ilerleme durumu</p>
-        </div>
-        <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
-          <button type="button" class="btn btn-outline btn-sm" id="btnJmRefreshCloud">☁️ Buluttan Güncelle</button>
-          <button type="button" class="btn btn-primary btn-sm" id="btnCloseJourneyMap">✕ Kapat</button>
-        </div>
+  <!-- Ünite 3 Aşama Detay Penceresi -->
+  <div id="unit-detail-modal" class="jjj-modal-backdrop">
+    <div class="jjj-modal">
+      <h3 id="modal-unit-title" style="margin-top:0;">Ünite Detayları</h3>
+      <div id="modal-unit-body"></div>
+      <div style="text-align:right;margin-top:16px;">
+        <button type="button" class="btn btn-primary" id="modal-unit-close">Kapat</button>
       </div>
-
-      <div id="jmSummaryStats" class="grid-4" style="margin-top:14px;"></div>
-
-      <div class="jm-legend">
-        <span class="jm-pill done">🟢 Tamamlandı (%100)</span>
-        <span class="jm-pill prog">🟡 Devam Ediyor</span>
-        <span class="jm-pill todo">⚪ Başlanmadı</span>
-        <span style="font-size:0.84rem;color:var(--text-muted);margin-left:auto;">💡 Ayrıntıları görmek için herhangi bir ünite kartına tıklayın.</span>
-      </div>
-
-      <div id="jmDetailMount"></div>
-      <div id="jmTracksMount"></div>
     </div>
   </div>
 
-  <footer class="site-footer" id="siteFooter"></footer>
+  <footer class="jjj-footer">
+    <div>© 2026 Assem Alatrassh. Tüm hakları saklıdır.</div>
+  </footer>
 
-  <script src="js/config.js?v=20261222b"></script>
-  <script src="js/engine-core.js?v=20261222b"></script>
+  <script src="js/config.js"></script>
+  <script src="js/engine-core.js"></script>
   <script>
     (function () {
-      const cfg = window.PLATFORM_CONFIG;
-      let unlocked = false;
+      "use strict";
+      let manifestData = { units: [] };
+      let mergedProgress = {};
+      let selectedGrade = 5;
 
-      function renderUnlockedDashboard() {
-        const p = AssemEngine.loadProfile();
-        const av = AssemEngine.getAvatarObj(p.avatarId);
-        const progKeys = Object.keys(p.progress || {});
-
-        const fmtCell = (rec, isQuiz) => {
-          if (!rec) return "—";
-          const score = isQuiz ? `${rec.bestScore} / 100` : `%${rec.bestScore}`;
-          const att = rec.attempts || 1;
-          const note = att > 1
-            ? `<br><small style="color:var(--accent);font-weight:700;">(${att}. denemede — tekrar denedi)</small>`
-            : `<br><small style="color:var(--success);font-weight:700;">(1. denemede)</small>`;
-          return `<strong>${score}</strong>${note}`;
-        };
-
-        const rows = progKeys.map(k => {
-          const u = p.progress[k];
-          return `
-            <tr>
-              <td><strong>${AssemEngine.escapeHtml(k)}</strong></td>
-              <td>${fmtCell(u.LESSON, false)}</td>
-              <td>${fmtCell(u.PRACTICE, false)}</td>
-              <td>${fmtCell(u.QUIZ, true)}</td>
-            </tr>
-          `;
-        }).join("");
-
-        document.getElementById("localSummary").innerHTML = `
-          <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin-bottom:14px;">
-            <div class="avatar-mini" style="width:50px;height:50px;font-size:1.7rem;background:${av.bg};">${av.emoji}</div>
-            <div>
-              <div style="font-weight:900;font-size:1.15rem;">${AssemEngine.escapeHtml(p.name || "Misafir Öğrenci")}</div>
-              <div style="color:var(--text-muted);font-size:0.9rem;">Öğrenci ID: <code>${AssemEngine.escapeHtml(p.studentId)}</code> • ${AssemEngine.escapeHtml(p.grade)}. Sınıf • 📅 Yıllık Plan: ${AssemEngine.getCurrentSchoolWeek()}. Hafta • ⚡ ${p.xp} XP • 🪙 ${p.coins} Altın</div>
-            </div>
-          </div>
-          ${progKeys.length ? `
-            <table class="data-table">
-              <thead><tr><th>Ünite Kodu</th><th>1. Hazırlık ve Ders</th><th>2. Alıştırmalar ve Etkinlikler</th><th>3. Değerlendirme Sınavı</th></tr></thead>
-              <tbody>${rows}</tbody>
-            </table>
-          ` : `<p style="color:var(--text-muted);">Bu cihazda henüz tamamlanmış bir ünite bulunmuyor.</p>`}
-        `;
-
-        const credBox = document.getElementById("pinCredentialsBox");
-        credBox.innerHTML = `
-          <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;padding:12px 14px;border-radius:12px;background:var(--surface-2);border:1.5px solid var(--border);">
-            <span>🆔 <strong>Öğrenci ID:</strong> <code>${AssemEngine.escapeHtml(p.studentId)}</code></span>
-            <span>🔑 <strong>Veli PIN:</strong> <code id="pinMaskCode">${p.pinCustom ? "•••• (Özel PIN Aktif)" : AssemEngine.escapeHtml(p.pin)}</code></span>
-            <button type="button" class="btn btn-outline btn-sm" id="btnCopyCreds">📋 ID + PIN Kopyala</button>
-          </div>
-        `;
-        document.getElementById("btnCopyCreds").onclick = async () => {
-          const cur = AssemEngine.loadProfile();
-          try { await navigator.clipboard.writeText(`Öğrenci ID: ${cur.studentId} | Veli PIN: ${cur.pin}`); } catch (e) {}
-          const ps = document.getElementById("pinStatus");
-          ps.className = "feedback-banner show ok";
-          ps.textContent = "✅ Öğrenci ID ve Veli PIN panoya kopyalandı!";
-        };
-
-        const idInp = document.getElementById("inpSearchStudentId");
-        if (idInp && !idInp.value) idInp.value = p.studentId;
-      }
+      const gate = document.getElementById("kvkk-gate");
+      const dash = document.getElementById("parent-dashboard");
+      const mapSec = document.getElementById("progress-map-section");
 
       function unlockPortal() {
-        unlocked = true;
-        const pm = document.getElementById("parentMain");
-        const pn = document.getElementById("parentGateNotice");
-        if (pm) pm.style.display = "";
-        if (pn) pn.style.display = "none";
-        renderUnlockedDashboard();
+        gate.style.display = "none";
+        dash.style.display = "block";
+        document.getElementById("parent-student-id").textContent = JJJEngine.getStudentId();
       }
 
-      function promptPinOrAdultGate() {
-        const p = AssemEngine.loadProfile();
-        if (p.pinCustom && /^\d{4}$/.test(String(p.pin || ""))) {
-          const backdrop = document.createElement("div");
-          backdrop.className = "modal-backdrop open";
-          backdrop.style.zIndex = "9999";
-          backdrop.innerHTML = `
-            <div class="modal-box" style="max-width:420px;">
-              <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
-                <h3 style="margin:0;">🔐 Veli PIN Doğrulaması</h3>
-                <button type="button" class="btn btn-outline btn-sm" id="pinGateClose">✕</button>
-              </div>
-              <p style="margin:0 0 12px;color:var(--text-muted);font-size:0.92rem;">Belirlediğiniz 4 haneli Veli PIN kodunu girin:</p>
-              <div style="display:flex;gap:8px;">
-                <input type="password" inputmode="numeric" maxlength="4" id="pinGateInp" class="text-input" placeholder="••••" style="flex:1;text-align:center;letter-spacing:6px;font-size:1.2rem;" />
-                <button type="button" class="btn btn-primary" id="pinGateBtn">Giriş</button>
-              </div>
-              <div class="feedback-banner" id="pinGateErr" style="margin-top:10px;"></div>
-            </div>
-          `;
-          document.body.appendChild(backdrop);
-          const inp = backdrop.querySelector("#pinGateInp");
-          const err = backdrop.querySelector("#pinGateErr");
-          backdrop.querySelector("#pinGateClose").onclick = () => backdrop.remove();
-          const check = () => {
-            if (inp.value.trim() === String(p.pin)) {
-              backdrop.remove();
-              AssemEngine.sfx.correct();
-              unlockPortal();
-            } else {
-              err.className = "feedback-banner show err";
-              err.textContent = "Hatalı Veli PIN kodu.";
-              AssemEngine.sfx.wrong();
-            }
-          };
-          backdrop.querySelector("#pinGateBtn").onclick = check;
-          inp.onkeydown = e => { if (e.key === "Enter") check(); };
-          setTimeout(() => inp.focus(), 60);
-          return;
-        }
-        AssemEngine.parentalGate(unlockPortal, {
-          title: "👨‍👩‍👧 Veli / Öğretmen Portalı",
-          desc: "Devam etmek için yetişkin doğrulamasını tamamlayın (giriş yaptıktan sonra özel 4 haneli Veli PIN belirleyebilirsiniz):"
-        });
+      if (localStorage.getItem(JJJ_CONFIG.STORAGE_KEYS.KVKK_PARENT_OK) === "1") {
+        unlockPortal();
       }
 
-      const uBtn = document.getElementById("btnUnlockParent");
-      if (uBtn) uBtn.onclick = promptPinOrAdultGate;
-      setTimeout(promptPinOrAdultGate, 180);
-
-      document.getElementById("btnUpdatePin").onclick = async () => {
-        if (!unlocked) return;
-        const newPin = document.getElementById("inpNewPin").value.trim();
-        const st = document.getElementById("pinStatus");
-        if (!/^\d{4}$/.test(newPin)) {
-          st.className = "feedback-banner show err";
-          st.textContent = "Lütfen yalnızca 4 rakamdan oluşan bir PIN girin (Örn: 4829).";
+      document.getElementById("btn-kvkk-enter").addEventListener("click", function () {
+        if (!document.getElementById("kvkk-check").checked) {
+          JJJEngine.showMascotCheer("Devam etmek için KVKK onay kutusunu işaretleyin.");
           return;
         }
-        const p = AssemEngine.loadProfile();
-        const oldPin = p.pin;
-        p.pin = newPin;
-        p.pinCustom = true;
-        AssemEngine.saveProfile(p);
-        await AssemEngine.syncToBackend("updateParentPin", { studentId: p.studentId, oldPin, newPin });
-        document.getElementById("inpNewPin").value = "";
-        renderUnlockedDashboard();
-        st.className = "feedback-banner show ok";
-        st.textContent = "✅ Yeni 4 haneli Veli PIN kodunuz kaydedildi! Artık Veli Portalı bu PIN ile korunmaktadır.";
-      };
+        localStorage.setItem(JJJ_CONFIG.STORAGE_KEYS.KVKK_PARENT_OK, "1");
+        unlockPortal();
+      });
 
-      document.getElementById("btnCloudSearch").onclick = async () => {
-        if (!unlocked) return;
-        const sid = document.getElementById("inpSearchStudentId").value.trim().toUpperCase();
-        const pin = document.getElementById("inpSearchPin").value.trim();
-        const out = document.getElementById("cloudResult");
-        if (!/^STD-[A-Z0-9]{4,12}$/.test(sid) || !/^\d{4}$/.test(pin)) {
-          out.innerHTML = `<div class="feedback-banner show err">Lütfen geçerli bir <strong>Öğrenci ID</strong> (Örn: STD-8K4M2P) ve <strong>4 haneli Veli PIN</strong> girin.</div>`;
-          return;
-        }
-        if (!cfg.API_URL) {
-          out.innerHTML = `<div class="feedback-banner show err">Bulut senkronizasyonu henüz bağlı değil (<code>config.js</code> içindeki <code>API_URL</code> boş). Yerel cihaz özeti yukarıda gösterilmektedir.</div>`;
-          return;
-        }
-        out.innerHTML = "Yükleniyor...";
-        try {
-          const qs = new URLSearchParams({ action: "getStudentReport", studentId: sid, pin });
-          const r = await fetch(`${cfg.API_URL}?${qs.toString()}`);
-          const d = await r.json();
-          if (!d.ok) {
-            out.innerHTML = `<div class="feedback-banner show err">${AssemEngine.escapeHtml(d.error || "Sorgulama başarısız.")}</div>`;
-            return;
-          }
-          if (!d.progress || !d.progress.length) {
-            out.innerHTML = `<div class="feedback-banner show err">Bu Öğrenci ID için henüz buluta gönderilmiş ünite kaydı bulunamadı.</div>`;
-            return;
-          }
-          out.innerHTML = `
-            <table class="data-table">
-              <thead><tr><th>Kahraman Adı</th><th>Sınıf</th><th>Ünite</th><th>1. Hazırlık ve Ders</th><th>2. Alıştırmalar</th><th>3. Sınav</th></tr></thead>
-              <tbody>${d.progress.map(x => `<tr><td>${AssemEngine.escapeHtml(x.studentName)}</td><td>${AssemEngine.escapeHtml(x.grade)}</td><td>${AssemEngine.escapeHtml(x.unitKey)}</td><td>%${Number(x.lessonBestPct)||0} <small>(${Number(x.lessonAttempts)||0} deneme)</small></td><td>%${Number(x.practiceBestPct)||0} <small>(${Number(x.practiceAttempts)||0} deneme)</small></td><td>${Number(x.quizBestPct)||0}/100 <small>(${Number(x.quizAttempts)||0} deneme)</small></td></tr>`).join("")}</tbody>
-            </table>
-          `;
-        } catch (err) {
-          out.innerHTML = `<div class="feedback-banner show err">Bağlantı hatası: ${AssemEngine.escapeHtml(String(err))}</div>`;
-        }
-      };
+      document.getElementById("btn-open-map").addEventListener("click", function () {
+        mapSec.style.display = "block";
+        loadMapData();
+      });
 
-      document.getElementById("btnVerifyCert").onclick = async () => {
-        if (!unlocked) return;
-        const code = document.getElementById("inpCertCode").value.trim().toUpperCase();
-        const out = document.getElementById("certResult");
-        if (!code) return;
+      document.getElementById("modal-unit-close").addEventListener("click", function () {
+        document.getElementById("unit-detail-modal").classList.remove("open");
+      });
 
-        const isCloudFormat = /^AA-[0-9A-F]{8,10}$/.test(code);
-        const isLocalFormat = /^LCL-[0-9A-F]{8,10}$/.test(code);
-        if (!isCloudFormat && !isLocalFormat) {
-          out.innerHTML = `<div class="feedback-banner show err">❌ Geçersiz doğrulama kodu formatı. Sertifika kodları <code>AA-XXXXXXXXXX</code> veya <code>LCL-XXXXXXXXXX</code> biçimindedir.</div>`;
-          return;
-        }
-
-        if (isLocalFormat) {
-          const p = AssemEngine.loadProfile();
-          const stName = p.name || "Öğrenci";
-          for (const uk of Object.keys(p.progress || {})) {
-            const qRec = p.progress[uk] && p.progress[uk].QUIZ;
-            if (qRec) {
-              const cand1 = await AssemEngine.generateVerificationCode(stName, uk, qRec.score);
-              const cand2 = await AssemEngine.generateVerificationCode(stName, uk, qRec.bestScore);
-              if (code === cand1 || code === cand2) {
-                const matchedScore = code === cand1 ? qRec.score : qRec.bestScore;
-                out.innerHTML = `<div class="feedback-banner show ok">✅ BU CİHAZDA DOĞRULANDI (Çevrimdışı Sertifika) — ${AssemEngine.escapeHtml(stName)} (${AssemEngine.escapeHtml(uk)}) — Puan: ${matchedScore}/100</div>`;
-                return;
-              }
-            }
-          }
-          out.innerHTML = `<div class="feedback-banner show err">ℹ️ Bu çevrimdışı kod (<code>${AssemEngine.escapeHtml(code)}</code>) bu cihazdaki mevcut kayıtlarla eşleşmedi. Sertifika farklı bir cihazda üretilmiş olabilir.</div>`;
-          return;
-        }
-
-        if (!cfg.API_URL) {
-          out.innerHTML = `<div class="feedback-banner show err">ℹ️ Bulut imzalı kod formatı geçerli (<code>${AssemEngine.escapeHtml(code)}</code>), ancak çevrimiçi veritabanı doğrulaması için <code>config.js</code> içinde <code>API_URL</code> aktif edilmelidir.</div>`;
-          return;
-        }
-        try {
-          const r = await fetch(`${cfg.API_URL}?action=verifyCertificate&code=${encodeURIComponent(code)}`);
-          const d = await r.json();
-          if (d.valid) {
-            out.innerHTML = `<div class="feedback-banner show ok">✅ GEÇERLİ BULUT SERTİFİKASI — ${AssemEngine.escapeHtml(d.studentName)} (${AssemEngine.escapeHtml(d.grade)}. Sınıf • ${AssemEngine.escapeHtml(d.unitKey)}) — Puan: ${Number(d.scorePct)||0}/100</div>`;
-          } else {
-            out.innerHTML = `<div class="feedback-banner show err">❌ Bu kod sistem kayıtlarında bulunamadı.</div>`;
-          }
-        } catch (err) {
-          out.innerHTML = `<div class="feedback-banner show err">Doğrulama hatası: ${AssemEngine.escapeHtml(String(err))}</div>`;
-        }
-      };
-
-      async function loadLivePlatformStats() {
-        const note = document.getElementById("liveStatsNote");
-        if (!cfg.API_URL) {
-          if (note) note.innerHTML = "ℹ️ Canlı sayıları görmek için <code>site/js/config.js?v=20261222b";
-          return;
-        }
-        try {
-          const r = await fetch(`${cfg.API_URL}?action=getStats`);
-          const d = await r.json();
-          if (d.ok) {
-            document.getElementById("stSubs").textContent = d.totalSubscribers ?? 0;
-            document.getElementById("stToday").textContent = d.activeToday ?? 0;
-            document.getElementById("stCont").textContent = d.totalContestants24h ?? 0;
-            document.getElementById("stRooms").textContent = d.activeChallengeRooms ?? 0;
-            if (note) note.textContent = `✅ Son güncelleme: ${new Date().toLocaleTimeString("tr-TR")} • Tamamlanan Bölüm: ${d.totalResults || 0} • Geri Bildirim: ${d.totalFeedback || 0}`;
-          }
-        } catch (err) {
-          if (note) note.textContent = "Bağlantı kurulamadı: " + String(err);
-        }
-      }
-      const btnRefStats = document.getElementById("btnRefreshLiveStats");
-      if (btnRefStats) btnRefStats.onclick = () => { AssemEngine.sfx.click(); loadLivePlatformStats(); };
-      loadLivePlatformStats();
-
-      document.getElementById("btnSendFb").onclick = async () => {
-        if (!unlocked) return;
-        const name = document.getElementById("fbName").value.trim();
-        const message = document.getElementById("fbMsg").value.trim();
-        const st = document.getElementById("fbStatus");
-        if (!message) return;
-        const p = AssemEngine.loadProfile();
-        const res = await AssemEngine.syncToBackend("submitFeedback", { name: name || "Veli", studentId: p.studentId, topic: "Veli Portalı", message });
-        if (res.mode === "local_only" || !res.ok) {
-          try {
-            const q = JSON.parse(localStorage.getItem("jjj_local_feedback_queue") || "[]");
-            q.push({ ts: new Date().toISOString(), name: name || "Veli", studentId: p.studentId, message });
-            localStorage.setItem("jjj_local_feedback_queue", JSON.stringify(q.slice(-30)));
-          } catch (e) {}
-          const mailHref = `mailto:assem.atrash.aa@gmail.com?subject=${encodeURIComponent("JJJ Veli Görüşü (" + p.studentId + ")")}&body=${encodeURIComponent((name ? "Gönderen: " + name + "\n\n" : "") + message)}`;
-          document.getElementById("btnMailFb").href = mailHref;
-          st.className = "feedback-banner show ok";
-          st.innerHTML = `📌 Görüşünüz bu cihaza kaydedildi. Bulut bağlantısı şu an kapalı olduğu için doğrudan iletmek üzere <strong>"✉️ E-posta ile Gönder"</strong> butonuna tıklayabilirsiniz (<a href="${mailHref}">assem.atrash.aa@gmail.com</a>).`;
-        } else {
-          st.className = "feedback-banner show ok";
-          st.textContent = "✅ Görüşünüz bulut sistemine kaydedildi, teşekkür ederiz!";
-          document.getElementById("fbMsg").value = "";
-        }
-      };
-
-      // === Görsel Sınıf İlerleme Haritası (Sadece Veli Portalında, Türkçe) ===
-      let _cachedManifest = null;
-      let _cachedCloudReport = null;
-
-      async function getManifestForMap() {
-        if (_cachedManifest) return _cachedManifest;
-        const res = await fetch("data/manifest.json", { cache: "no-cache" });
-        _cachedManifest = await res.json();
-        return _cachedManifest;
+      function computeUnitStatus(uProg) {
+        const l = (uProg && uProg.lesson && uProg.lesson.percent) || 0;
+        const p = (uProg && uProg.practice && uProg.practice.percent) || 0;
+        const qDone = Boolean(uProg && uProg.quiz && uProg.quiz.completed);
+        const qPct = qDone ? 100 : (uProg && uProg.quiz && uProg.quiz.score != null ? Math.min(99, uProg.quiz.score) : 0);
+        const avg = Math.round((l + p + qPct) / 3);
+        if (l >= 100 && p >= 100 && qDone) return { cls: "status-done", icon: "🟢", label: "Tamamlandı", pct: 100 };
+        if (avg > 0) return { cls: "status-progress", icon: "🟡", label: "Devam Ediyor %" + avg, pct: avg };
+        return { cls: "status-none", icon: "⚪", label: "Başlanmadı", pct: 0 };
       }
 
-      async function fetchCloudForMap(p) {
-        try {
-          if (!cfg.API_URL || cfg.API_URL.includes("BURAYA_")) return null;
-          if (!p.studentId || !p.pin) return null;
-          const qs = new URLSearchParams({ action: "getStudentReport", studentId: p.studentId, pin: p.pin });
-          const r = await fetch(`${cfg.API_URL}?${qs.toString()}`);
-          if (!r.ok) return null;
-          const d = await r.json();
-          if (d && d.ok) { _cachedCloudReport = d; return d; }
-        } catch (e) {}
-        return null;
+      function openUnitModal(unit, uProg) {
+        const l = (uProg && uProg.lesson) || {};
+        const p = (uProg && uProg.practice) || {};
+        const q = (uProg && uProg.quiz) || {};
+        document.getElementById("modal-unit-title").textContent = unit.title + " (" + unit.subject + ")";
+        document.getElementById("modal-unit-body").innerHTML =
+          '<div style="display:grid;gap:10px;">' +
+          '<div class="jjj-card" style="margin:0;padding:12px;"><strong>1. Ders:</strong> %' + (l.percent || 0) + (l.completed ? " (Tamamlandı)" : "") + "</div>" +
+          '<div class="jjj-card" style="margin:0;padding:12px;"><strong>2. Alıştırmalar:</strong> %' + (p.percent || 0) + (p.completed ? " (Tamamlandı)" : "") + "</div>" +
+          '<div class="jjj-card" style="margin:0;padding:12px;"><strong>3. Sınav:</strong> ' +
+            (q.score != null ? q.score + " / 100 Puan (Deneme: " + (q.attempts || 1) + ")" : "Henüz girilmedi") +
+          "</div>" +
+          "</div>";
+        document.getElementById("unit-detail-modal").classList.add("open");
       }
 
-      function computeUnitMapState(unitKey, localProfile, cloudRep) {
-        const uk = String(unitKey || "").toUpperCase();
-        const lp = (localProfile.progress && localProfile.progress[uk]) || {};
-        const cloudProg = cloudRep && Array.isArray(cloudRep.progress)
-          ? cloudRep.progress.find(r => String(r.unitKey || "").toUpperCase() === uk)
-          : null;
-        const cloudSlides = cloudRep && Array.isArray(cloudRep.slideProgress)
-          ? cloudRep.slideProgress.filter(r => String(r.unitKey || "").toUpperCase() === uk)
-          : [];
-
-        function stageInfo(secKey, cloudBestField, cloudAttField) {
-          const rec = lp[secKey];
-          let best = rec ? Number(rec.bestScore || 0) : 0;
-          let attempts = rec ? Number(rec.attempts || 0) : 0;
-          if (cloudProg) {
-            best = Math.max(best, Number(cloudProg[cloudBestField] || 0));
-            attempts = Math.max(attempts, Number(cloudProg[cloudAttField] || 0));
-          }
-          // Check partial slide resume (local + cloud)
-          let partialPct = 0;
-          try {
-            const locRes = AssemEngine.loadResumeState(uk, secKey);
-            if (locRes && locRes.totalSlides > 0) {
-              partialPct = Math.max(partialPct, Math.round(((locRes.doneSlides || []).length / locRes.totalSlides) * 100));
-            }
-          } catch (e) {}
-          const cs = cloudSlides.find(s => s.sectionType === secKey);
-          if (cs) partialPct = Math.max(partialPct, Number(cs.progressPct || 0));
-
-          const completed = attempts > 0 && best >= 50;
-          const pct = completed ? 100 : Math.min(99, Math.max(best, partialPct));
-          return { completed, best, attempts, pct };
-        }
-
-        const lesson = stageInfo("LESSON", "lessonBestPct", "lessonAttempts");
-        const practice = stageInfo("PRACTICE", "practiceBestPct", "practiceAttempts");
-        const quiz = stageInfo("QUIZ", "quizBestPct", "quizAttempts");
-        const overallPct = Math.round((lesson.pct + practice.pct + quiz.pct) / 3);
-        const status = (lesson.completed && practice.completed && quiz.completed)
-          ? "done"
-          : (overallPct > 0 ? "prog" : "todo");
-        return { lesson, practice, quiz, overallPct, status };
-      }
-
-      async function renderJourneyMap(forceCloud) {
-        const modal = document.getElementById("journeyMapModal");
-        const tracksMount = document.getElementById("jmTracksMount");
-        const detailMount = document.getElementById("jmDetailMount");
-        const statsMount = document.getElementById("jmSummaryStats");
-        const subEl = document.getElementById("jmSubtitle");
-        if (!modal || !tracksMount) return;
-
-        modal.classList.add("open");
-        modal.setAttribute("aria-hidden", "false");
-        tracksMount.innerHTML = `<p style="color:var(--text-muted);">Harita hazırlanıyor...</p>`;
-        detailMount.innerHTML = "";
-
-        const p = AssemEngine.loadProfile();
-        const manifest = await getManifestForMap();
-        if (forceCloud || !_cachedCloudReport) {
-          await fetchCloudForMap(p);
-        }
-
-        const gradeStr = String(p.grade || "4");
-        const units = (manifest.units || []).filter(u => String(u.grade) === gradeStr);
-        subEl.textContent = `${p.name || "Öğrenci"} (${p.studentId}) • ${gradeStr}. Sınıf • Toplam ${units.length} Ünite`;
-
-        let doneUnits = 0, progUnits = 0, todoUnits = 0, sumPct = 0;
-        const bySubject = {};
-        units.forEach(u => {
-          const st = computeUnitMapState(u.unitKey, p, _cachedCloudReport);
-          if (st.status === "done") doneUnits++;
-          else if (st.status === "prog") progUnits++;
-          else todoUnits++;
-          sumPct += st.overallPct;
-          const sKey = u.subjectName || u.subjectId || "Ders";
-          if (!bySubject[sKey]) bySubject[sKey] = [];
-          bySubject[sKey].push({ unit: u, state: st });
-        });
-
-        const avgPct = units.length ? Math.round(sumPct / units.length) : 0;
-        statsMount.innerHTML = `
-          <div class="bento-tile"><small>Genel İlerleme</small><strong style="color:#0ea5e9;">%${avgPct}</strong></div>
-          <div class="bento-tile"><small>Tamamlanan Ünite</small><strong style="color:#10b981;">${doneUnits} / ${units.length}</strong></div>
-          <div class="bento-tile"><small>Devam Eden</small><strong style="color:#f59e0b;">${progUnits}</strong></div>
-          <div class="bento-tile"><small>Başlanmayan</small><strong style="color:#64748b;">${todoUnits}</strong></div>
-        `;
-
-        tracksMount.innerHTML = Object.keys(bySubject).map(subjName => {
-          const items = bySubject[subjName];
-          const sAvg = Math.round(items.reduce((a, x) => a + x.state.overallPct, 0) / Math.max(1, items.length));
-          const sDone = items.filter(x => x.state.status === "done").length;
-          return `
-            <div class="jm-subject-card">
-              <div class="jm-subject-head">
-                <div>
-                  <strong style="font-size:1.08rem;">📚 ${AssemEngine.escapeHtml(subjName)}</strong>
-                  <span style="margin-left:8px;font-size:0.85rem;color:var(--text-muted);">${sDone} / ${items.length} Ünite Tamamlandı</span>
-                </div>
-                <span class="tag ${sAvg === 100 ? "green" : (sAvg > 0 ? "amber" : "")}">%${sAvg} Tamamlandı</span>
-              </div>
-              <div class="jm-track">
-                ${items.map(({ unit, state }) => {
-                  const icon = state.status === "done" ? "🟢" : (state.status === "prog" ? "🟡" : "⚪");
-                  const barColor = state.status === "done" ? "#10b981" : (state.status === "prog" ? "#f59e0b" : "#cbd5e1");
-                  return `
-                    <button type="button" class="jm-node status-${state.status}" data-jm-uk="${AssemEngine.escapeHtml(unit.unitKey)}">
-                      <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;width:100%;">
-                        <span style="font-size:0.78rem;font-weight:800;color:var(--text-muted);">${unit.unit}. Ünite</span>
-                        <span>${icon}</span>
-                      </div>
-                      <div style="font-weight:800;font-size:0.9rem;line-height:1.3;color:var(--text);">${AssemEngine.escapeHtml(unit.title || unit.unitKey)}</div>
-                      <div style="font-size:0.78rem;color:var(--text-muted);">İlerleme: <strong>%${state.overallPct}</strong></div>
-                      <div class="jm-node-bar"><span style="width:${state.overallPct}%;background:${barColor};"></span></div>
-                    </button>`;
-                }).join("")}
-              </div>
-            </div>`;
+      function renderGradeBar() {
+        const bar = document.getElementById("parent-grade-bar");
+        bar.innerHTML = JJJ_CONFIG.GRADES.map(function (g) {
+          return '<button type="button" class="grade-pill' + (g.grade === selectedGrade ? " active" : "") + '" data-grade="' + g.grade + '">' + g.label + "</button>";
         }).join("");
-
-        tracksMount.querySelectorAll("[data-jm-uk]").forEach(btn => {
-          btn.onclick = () => {
-            const uk = btn.dataset.jmUk;
-            const u = units.find(x => x.unitKey === uk);
-            if (!u) return;
-            const st = computeUnitMapState(uk, p, _cachedCloudReport);
-            const fmtSt = (s, isQuiz) => s.completed
-              ? `<span class="tag green">✅ Tamamlandı (${isQuiz ? s.best + "/100" : "%" + s.best} • ${s.attempts} deneme)</span>`
-              : (s.pct > 0 ? `<span class="tag amber">⏳ Devam Ediyor (%${s.pct})</span>` : `<span class="tag">⚪ Başlanmadı</span>`);
-            detailMount.innerHTML = `
-              <div class="jm-detail-box">
-                <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
-                  <strong>📌 ${AssemEngine.escapeHtml(u.subjectName)} — ${u.unit}. Ünite: ${AssemEngine.escapeHtml(u.title)}</strong>
-                  <span class="tag">${AssemEngine.escapeHtml(uk)}</span>
-                </div>
-                <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;">
-                  <div class="bento-tile"><small>1. Hazırlık ve Ders</small><div style="margin-top:6px;">${fmtSt(st.lesson, false)}</div></div>
-                  <div class="bento-tile"><small>2. Alıştırmalar &amp; Laboratuvar</small><div style="margin-top:6px;">${fmtSt(st.practice, false)}</div></div>
-                  <div class="bento-tile"><small>3. Değerlendirme Sınavı</small><div style="margin-top:6px;">${fmtSt(st.quiz, true)}</div></div>
-                </div>
-              </div>`;
-            detailMount.scrollIntoView({ behavior: "smooth", block: "nearest" });
-          };
+        bar.querySelectorAll(".grade-pill").forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            selectedGrade = parseInt(btn.getAttribute("data-grade"), 10);
+            renderGradeBar();
+            renderMapGrid();
+          });
         });
       }
 
-      const btnOpenMap = document.getElementById("btnOpenJourneyMap");
-      const btnCloseMap = document.getElementById("btnCloseJourneyMap");
-      const btnRefreshMap = document.getElementById("btnJmRefreshCloud");
-      const jmModal = document.getElementById("journeyMapModal");
-      if (btnOpenMap) btnOpenMap.onclick = () => renderJourneyMap(false);
-      if (btnRefreshMap) btnRefreshMap.onclick = () => renderJourneyMap(true);
-      if (btnCloseMap && jmModal) btnCloseMap.onclick = () => { jmModal.classList.remove("open"); jmModal.setAttribute("aria-hidden", "true"); };
-      if (jmModal) jmModal.onclick = (e) => { if (e.target === jmModal) { jmModal.classList.remove("open"); jmModal.setAttribute("aria-hidden", "true"); } };
+      function renderMapGrid() {
+        const grid = document.getElementById("progress-map-grid");
+        const units = (manifestData.units || []).filter(function (u) { return u.grade === selectedGrade; });
+        if (!units.length) {
+          grid.innerHTML = '<p style="color:var(--muted);">Bu sınıf için henüz kayıtlı ünite bulunmuyor.</p>';
+          return;
+        }
+        grid.innerHTML = "";
+        units.forEach(function (u) {
+          const st = computeUnitStatus(mergedProgress[u.id]);
+          const card = document.createElement("div");
+          card.className = "map-node " + st.cls;
+          card.innerHTML =
+            '<div style="font-size:0.82rem;font-weight:700;color:var(--muted);">' + JJJEngine.escapeHtml(u.subject) + "</div>" +
+            '<h4 style="margin:6px 0;">' + JJJEngine.escapeHtml(u.title) + "</h4>" +
+            '<div style="font-weight:700;">' + st.icon + " " + st.label + "</div>";
+          card.addEventListener("click", function () { openUnitModal(u, mergedProgress[u.id]); });
+          grid.appendChild(card);
+        });
+      }
 
+      function loadMapData() {
+        mergedProgress = JJJEngine.readLocalProgress();
+        fetch("data/manifest.json")
+          .then(function (r) { return r.json(); })
+          .then(function (m) {
+            manifestData = m || { units: [] };
+            if (manifestData.units.length > 0) selectedGrade = manifestData.units[0].grade || 5;
+            return JJJEngine.fetchCloudResumeState("", "");
+          })
+          .then(function (cloudAll) {
+            if (cloudAll && typeof cloudAll === "object" && !Array.isArray(cloudAll)) {
+              Object.keys(cloudAll).forEach(function (uid) {
+                mergedProgress[uid] = Object.assign({}, mergedProgress[uid] || {}, cloudAll[uid]);
+              });
+            }
+            renderGradeBar();
+            renderMapGrid();
+          })
+          .catch(function () {
+            renderGradeBar();
+            renderMapGrid();
+          });
+      }
     })();
   </script>
 </body>

@@ -1,204 +1,56 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Onur Panosu — JJJ</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;700;800;900&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/theme.css?v=20261222b" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JJJ — Onur Tablosu</title>
+  <link rel="stylesheet" href="css/theme.css">
 </head>
-<body class="arcade-student">
-  <header class="topbar">
-    <div class="topbar-inner">
-      <div class="brand">
-        <a href="index.html" class="btn btn-outline btn-sm">← Ana Sayfa</a>
-        <span style="font-weight:900;">🏆 JJJ Onur Panosu</span>
-      </div>
-      <div class="hud-group" id="hudMount"></div>
-    </div>
+<body>
+  <header class="jjj-header">
+    <a class="jjj-brand" href="index.html">
+      <span class="jjj-brand-badge">JJJ</span>
+      <span>🌟 Onur Tablosu</span>
+    </a>
+    <nav class="jjj-nav">
+      <a href="index.html">← Ana Sayfa</a>
+    </nav>
   </header>
 
-  <main class="container">
-    <section class="card card-hero">
-      <div style="display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;">
-        <div>
-          <span class="tag" style="background:rgba(255,255,255,0.2);color:#fff;">🛡️ KVKK Güvenli • Yalnızca Takma Ad ve Avatar</span>
-          <h1 style="margin:8px 0 6px;font-size:1.75rem;">Şampiyonlar Duvarı ve Efsanevi Koleksiyoncular</h1>
-          <p style="margin:0;opacity:0.95;">Her bölümde emeğin, hızın, başarının ve çalışma azmiyle kazanılan <strong>Efsanevi Ödüllerin</strong> kutlandığı genel onur panosu!</p>
-        </div>
-        <a href="challenge.html" class="btn btn-accent">⚔️ Arkadaşla Meydan Oku (+25% 🪙)</a>
+  <main class="jjj-container">
+    <section class="jjj-card">
+      <h1 style="margin-top:0;">Haftanın Başarılı Öğrencileri</h1>
+      <p style="color:var(--muted);">Tamamlanan dersler, sanal laboratuvar görevleri ve yüksek sınav puanlarıyla kazanılan XP sıralaması.</p>
+      <div class="slide-table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Sıra</th>
+              <th>Öğrenci Kodu</th>
+              <th>Toplam XP</th>
+              <th>Jeton (🪙)</th>
+            </tr>
+          </thead>
+          <tbody id="honor-tbody"></tbody>
+        </table>
       </div>
-    </section>
-
-    <!-- Legendary Ticker -->
-    <div id="legendaryTicker" class="honor-ticker" style="display:none;"></div>
-
-    <!-- Filters -->
-    <section class="card">
-      <div class="grid-4" style="margin-bottom:14px;">
-        <div>
-          <label style="display:block;font-weight:700;margin-bottom:4px;">Sınıf:</label>
-          <select id="fltGrade" class="text-input" style="width:100%;">
-            <option value="">Tüm Aktif Sınıflar</option>
-            <option value="4" selected>4. Sınıf</option>
-          </select>
-        </div>
-        <div>
-          <label style="display:block;font-weight:700;margin-bottom:4px;">Zaman Aralığı:</label>
-          <select id="fltTime" class="text-input" style="width:100%;">
-            <option value="week" selected>📅 Bu Hafta</option>
-            <option value="all">🌟 Tüm Zamanlar</option>
-          </select>
-        </div>
-        <div>
-          <label style="display:block;font-weight:700;margin-bottom:4px;">Bölüm:</label>
-          <select id="fltSection" class="text-input" style="width:100%;">
-            <option value="">Tüm Bölümler</option>
-            <option value="LESSON">1. Hazırlık ve Ders</option>
-            <option value="PRACTICE">2. Alıştırmalar ve Etkinlikler</option>
-            <option value="QUIZ">3. Değerlendirme Sınavı</option>
-          </select>
-        </div>
-        <div>
-          <label style="display:block;font-weight:700;margin-bottom:4px;">Ünite Kodu (Opsiyonel):</label>
-          <input type="text" id="fltUnit" class="text-input" style="width:100%;" placeholder="Örn: G4-ING-U1" />
-        </div>
-      </div>
-
-      <!-- 4 Pedagogical Tabs -->
-      <div class="honor-tabs" id="honorTabs">
-        <button type="button" class="btn btn-primary btn-sm" data-tab="champions">🥇 Bölüm Şampiyonları</button>
-        <button type="button" class="btn btn-outline btn-sm" data-tab="persistence">🔥 Azim Yıldızları</button>
-        <button type="button" class="btn btn-outline btn-sm" data-tab="speed">⚡ Hız Ustaları</button>
-        <button type="button" class="btn btn-outline btn-sm" data-tab="legendary">👑 Efsanevi Koleksiyon</button>
-      </div>
-
-      <div id="honorTableMount"></div>
-      <p style="margin:14px 0 0;font-size:0.84rem;color:var(--text-muted);">
-        🛡️ <strong>Gizlilik Notu:</strong> Bu panoda hiçbir öğrencinin gerçek adı veya kişisel bilgisi yer almaz. İstediğiniz zaman Ana Sayfadaki profil ayarından panoda görünmeyi kapatabilirsiniz.
-      </p>
     </section>
   </main>
 
-  <footer class="site-footer" id="siteFooter"></footer>
+  <footer class="jjj-footer">
+    <div>© 2026 Assem Alatrassh. Tüm hakları saklıdır.</div>
+  </footer>
 
-  <script src="js/config.js?v=20261222b"></script>
-  <script src="js/engine-core.js?v=20261222b"></script>
-  <script src="js/challenge-engine.js?v=20261222b"></script>
+  <script src="js/config.js"></script>
+  <script src="js/engine-core.js"></script>
   <script>
-    (async function () {
-      AssemEngine.renderTopbarHUD();
-      await JJJChallenge.initFirebaseIfConfigured();
-
-      const params = new URLSearchParams(window.location.search);
-      const prof = AssemEngine.loadProfile();
-      const fltGrade = document.getElementById("fltGrade");
-      const fltTime = document.getElementById("fltTime");
-      const fltSection = document.getElementById("fltSection");
-      const fltUnit = document.getElementById("fltUnit");
-
-      fltGrade.value = params.get("grade") || prof.grade || "4";
-      if (params.get("section")) fltSection.value = params.get("section");
-      if (params.get("unit")) fltUnit.value = params.get("unit");
-
-      let activeTab = params.get("tab") || "champions";
-
-      function secLabel(s) {
-        if (s === "LESSON") return "1. Hazırlık & Ders";
-        if (s === "PRACTICE") return "2. Alıştırmalar";
-        if (s === "QUIZ") return "3. Sınav";
-        if (s === "SHOP") return "👑 Mağaza";
-        return s || "—";
-      }
-
-      async function renderBoard() {
-        const mount = document.getElementById("honorTableMount");
-        mount.innerHTML = `<p style="color:var(--text-muted);">Yükleniyor...</p>`;
-
-        const rows = await AssemEngine.fetchHonorBoard({
-          grade: fltGrade.value,
-          timeframe: fltTime.value,
-          section: activeTab === "legendary" ? "" : fltSection.value,
-          unitKey: activeTab === "legendary" ? "" : fltUnit.value.trim().toUpperCase()
-        });
-
-        // Legendary Ticker
-        const legAll = rows.filter(r => r.legendaryItem);
-        const ticker = document.getElementById("legendaryTicker");
-        if (legAll.length) {
-          const top = legAll[0];
-          ticker.style.display = "";
-          ticker.innerHTML = `🎉 <span><strong>${AssemEngine.escapeHtml(top.avatar)} ${AssemEngine.escapeHtml(top.nickname)}</strong> çalışma azmiyle <strong>${AssemEngine.escapeHtml(top.legendaryItem)}</strong> ödülünü kazandı!</span>`;
-        } else {
-          ticker.style.display = "none";
-        }
-
-        let sorted = [];
-        let cols = [];
-        if (activeTab === "champions") {
-          sorted = rows.filter(r => r.kind !== "LEGENDARY").sort((a, b) => (b.score - a.score) || (a.elapsedSec - b.elapsedSec)).slice(0, 30);
-          cols = ["#", "Kahraman", "Ünite & Bölüm", "Başarı", "Süre"];
-        } else if (activeTab === "persistence") {
-          sorted = rows.filter(r => r.kind !== "LEGENDARY").sort((a, b) => (b.doneCount - a.doneCount) || (b.score - a.score)).slice(0, 30);
-          cols = ["#", "Kahraman", "Ünite & Bölüm", "Tamamlanan Görev", "Başarı"];
-        } else if (activeTab === "speed") {
-          sorted = rows.filter(r => r.kind !== "LEGENDARY" && Number(r.score || 0) >= 70).sort((a, b) => (a.elapsedSec - b.elapsedSec) || (b.score - a.score)).slice(0, 30);
-          cols = ["#", "Kahraman", "Ünite & Bölüm", "Süre", "Doğruluk"];
-        } else {
-          sorted = rows.filter(r => r.legendaryItem).slice(0, 30);
-          cols = ["#", "Kahraman", "Sınıf", "Efsanevi Ödül", "Durum"];
-        }
-
-        if (!sorted.length) {
-          mount.innerHTML = `
-            <div style="text-align:center;padding:28px 12px;color:var(--text-muted);">
-              <div style="font-size:2.4rem;margin-bottom:6px;">🌟</div>
-              <strong>Bu kategoride henüz kayıt yok — ilk kahraman sen ol!</strong>
-              <p style="margin:6px 0 0;font-size:0.9rem;">Bir ders, alıştırma veya sınav tamamladığında ya da mağazadan Efsanevi bir ödül açtığında adın burada parlayacak.</p>
-            </div>
-          `;
-          return;
-        }
-
-        const medal = i => i === 0 ? "🥇" : i === 1 ? "🥈" : i === 2 ? "🥉" : (i + 1);
-        const bodyRows = sorted.map((r, i) => {
-          const hero = `${AssemEngine.escapeHtml(r.avatar || "🚀")} <strong>${AssemEngine.escapeHtml(r.nickname)}</strong> ${r.legendaryItem ? `<span class="legendary-badge">${AssemEngine.escapeHtml(r.legendaryItem)}</span>` : ""}`;
-          if (activeTab === "champions") {
-            return `<tr><td><strong>${medal(i)}</strong></td><td>${hero}</td><td>${AssemEngine.escapeHtml(r.unitKey || "—")} • <small>${secLabel(r.section)}</small></td><td><strong>${r.section === "QUIZ" ? r.score + "/100" : "%" + r.score}</strong></td><td>${r.elapsedSec} sn</td></tr>`;
-          }
-          if (activeTab === "persistence") {
-            return `<tr><td><strong>${medal(i)}</strong></td><td>${hero}</td><td>${AssemEngine.escapeHtml(r.unitKey || "—")} • <small>${secLabel(r.section)}</small></td><td><strong>🔥 ${r.doneCount} görev</strong></td><td>%${r.score}</td></tr>`;
-          }
-          if (activeTab === "speed") {
-            return `<tr><td><strong>${medal(i)}</strong></td><td>${hero}</td><td>${AssemEngine.escapeHtml(r.unitKey || "—")} • <small>${secLabel(r.section)}</small></td><td><strong>⚡ ${r.elapsedSec} sn</strong></td><td>%${r.score}</td></tr>`;
-          }
-          return `<tr><td><strong>${medal(i)}</strong></td><td>${hero}</td><td>${AssemEngine.escapeHtml(r.grade)}. Sınıf</td><td><span class="legendary-badge">${AssemEngine.escapeHtml(r.legendaryItem)}</span></td><td>✨ Efsanevi Kulüp</td></tr>`;
-        }).join("");
-
-        mount.innerHTML = `
-          <table class="data-table">
-            <thead><tr>${cols.map(c => `<th>${c}</th>`).join("")}</tr></thead>
-            <tbody>${bodyRows}</tbody>
-          </table>
-        `;
-      }
-
-      document.querySelectorAll("#honorTabs [data-tab]").forEach(btn => {
-        btn.onclick = () => {
-          activeTab = btn.dataset.tab;
-          document.querySelectorAll("#honorTabs [data-tab]").forEach(b => {
-            b.className = b.dataset.tab === activeTab ? "btn btn-primary btn-sm" : "btn btn-outline btn-sm";
-          });
-          AssemEngine.sfx.click();
-          renderBoard();
-        };
-      });
-      [fltGrade, fltTime, fltSection].forEach(el => el.onchange = renderBoard);
-      fltUnit.oninput = renderBoard;
-
-      renderBoard();
+    (function () {
+      "use strict";
+      const sid = JJJEngine.getStudentId();
+      const xp = parseInt(localStorage.getItem(JJJ_CONFIG.STORAGE_KEYS.XP) || "0", 10);
+      const coins = parseInt(localStorage.getItem(JJJ_CONFIG.STORAGE_KEYS.COINS) || "0", 10);
+      document.getElementById("honor-tbody").innerHTML =
+        "<tr><td>🥇 1</td><td>" + JJJEngine.escapeHtml(sid) + " (Sen)</td><td>" + xp + " XP</td><td>" + coins + " 🪙</td></tr>";
     })();
   </script>
 </body>

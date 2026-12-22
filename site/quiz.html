@@ -1,543 +1,148 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="referrer" content="no-referrer" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, interactive-widget=resizes-content" />
-  <title>3. Bölüm: Değerlendirme Sınavı — JJJ</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;700;800;900&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/theme.css?v=20261222b" />
-  <link rel="stylesheet" href="vendor/katex/katex.min.css" />
-  <script src="vendor/katex/katex.min.js"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JJJ — Değerlendirme Sınavı</title>
+  <link rel="stylesheet" href="vendor/katex/katex.min.css">
+  <link rel="stylesheet" href="css/theme.css">
 </head>
-<body class="arcade-student">
-  <header class="topbar">
-    <div class="topbar-inner">
-      <div class="brand">
-        <a href="index.html" class="btn btn-outline btn-sm">← Ana Sayfa</a>
-        <span id="pageTitle" style="font-weight:800;">Değerlendirme Sınavı</span>
-      </div>
-      <div class="hud-group">
-        <span class="hud-pill" id="timerPill">⏱️ 25:00</span>
-        <span class="hud-pill" id="attemptPill">🎯 Deneme: 1 / 4</span>
-        <div class="hud-group" id="hudMount"></div>
-      </div>
+<body>
+  <header class="jjj-header">
+    <a class="jjj-brand" href="index.html">
+      <span class="jjj-brand-badge">JJJ</span>
+      <span id="quiz-header-title">Değerlendirme Sınavı</span>
+    </a>
+    <nav class="jjj-nav">
+      <a href="index.html">← Ana Sayfa</a>
+    </nav>
+    <div class="jjj-hud">
+      <span class="hud-pill">🎯 Toplam: 100 Puan</span>
+      <span class="hud-pill" id="quiz-attempt-pill">Deneme: 1 / 4</span>
     </div>
   </header>
 
-  <main class="container">
-    <section class="card card-hero" id="quizHeaderCard" style="padding:18px 22px;"></section>
-    <div id="quickChallengeBarMount"></div>
-    <div id="quizBody"></div>
-
-    <div class="card" id="submitBar" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;">
-      <div id="quizStatusText" style="font-weight:700;color:var(--text-muted);">Tüm soruları yanıtladıktan sonra sınavı değerlendir.</div>
-      <button class="btn btn-success" id="btnSubmitQuiz">✅ Sınavı Değerlendir ve Gönder</button>
+  <main class="jjj-container">
+    <div id="quiz-stage" class="jjj-card">
+      <p style="color:var(--muted);">Sınav yükleniyor...</p>
     </div>
-
-    <div id="resultMount"></div>
   </main>
 
-  <footer class="site-footer" id="siteFooter"></footer>
+  <footer class="jjj-footer">
+    <div>© 2026 Assem Alatrassh. Tüm hakları saklıdır.</div>
+  </footer>
 
-  <script src="js/config.js?v=20261222b"></script>
-  <script src="js/engine-core.js?v=20261222b"></script>
+  <script src="vendor/katex/katex.min.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/engine-core.js"></script>
   <script>
-    (async function () {
-      const quizStartedAt = Date.now();
-      const rawUnit = (new URLSearchParams(location.search).get("unit") || "G4-FEN-U3").trim().toUpperCase();
-      const unitKey = /^G\d+-[A-Z]+-U\d+$/.test(rawUnit) ? rawUnit : "G4-FEN-U3";
-      AssemEngine.renderTopbarHUD();
+    (function () {
+      "use strict";
+      const params = new URLSearchParams(window.location.search);
+      const unitId = params.get("unit") || "";
+      let quizData = null;
+      let answers = {};
+      let attemptsUsed = 0;
 
-      let data;
-      try {
-        data = await AssemEngine.loadLessonJson(`${unitKey}-QUIZ.json`);
-      } catch (e) {
-        document.getElementById("quizBody").innerHTML = `<div class="card"><h2>Hata</h2><p>${AssemEngine.escapeHtml(e.message)}</p><a href="index.html" class="btn btn-primary">Ana Sayfaya Dön</a></div>`;
-        document.getElementById("submitBar").style.display = "none";
-        return;
-      }
-
-      const MAX_ATTEMPTS = data.meta.maxAttempts || 4;
-      let attempts = 0;
-      let bestSessionPct = 0;
-      let bestHonorPct = -1;
-      let secondsLeft = (data.meta.durationMinutes || 25) * 60;
-      let timerId = null;
-      let quizFinished = false;
-
-      function shuffleCopy(arr) {
-        const a = (arr || []).slice();
-        for (let i = a.length - 1; i > 0; i--) {
-          const j = Math.floor(Math.random() * (i + 1));
-          [a[i], a[j]] = [a[j], a[i]];
+      function renderQuiz() {
+        const stage = document.getElementById("quiz-stage");
+        if (!quizData || !Array.isArray(quizData.questions)) {
+          stage.innerHTML = '<h2>Sınav Bulunamadı</h2><p><a href="index.html">Ana Sayfa</a>\'ya dönüp bir ünite seçin.</p>';
+          return;
         }
-        return a;
-      }
+        const maxAttempts = quizData.maxAttempts || JJJ_CONFIG.QUIZ_DEFAULT_MAX_ATTEMPTS;
+        document.getElementById("quiz-attempt-pill").textContent = "Deneme: " + Math.min(attemptsUsed + 1, maxAttempts) + " / " + maxAttempts;
 
-      const qcBar = document.getElementById("quickChallengeBarMount");
-      if (qcBar) {
-        qcBar.innerHTML = `<div class="quick-challenge-bar"><span>⚔️ <strong>Bu sınavda arkadaşına veya sınıfına meydan oku!</strong> <small style="color:var(--text-muted);">(+25% bonus altın 🪙)</small></span><a class="btn btn-purple btn-sm" href="${AssemEngine.getQuickChallengeUrl(unitKey, "QUIZ")}">🚀 Sınavda Meydan Oku</a></div>`;
-      }
-      document.getElementById("pageTitle").textContent = `3. Bölüm: ${data.meta.title}`;
-      document.getElementById("quizHeaderCard").innerHTML = `
-        <span class="tag" style="background:rgba(255,255,255,0.2);color:#fff;">Sınav Simülasyonu • Toplam 100 Puan</span>
-        <h1 style="margin:8px 0 6px;font-size:1.6rem;">${AssemEngine.formatMathHtml(AssemEngine.escapeHtml(data.meta.title))}</h1>
-        <p style="margin:0;">${AssemEngine.escapeHtml(data.meta.instructions || "Her soruyu dikkatlice oku. Yanlış yaptığın sorular işaretlenir ama doğru cevap gizli kalır; en fazla 4 denemede puanını yükseltebilirsin!")}</p>
-      `;
+        let html = '<h2 style="margin-top:0;">' + JJJEngine.escapeHtml(quizData.title || "Ünite Değerlendirme Sınavı") + "</h2>";
+        html += quizData.questions.map(function (q, qi) {
+          let media = "";
+          if (q.image) media += '<figure class="slide-media"><img src="' + JJJEngine.escapeHtml(q.image) + '" alt="' + JJJEngine.escapeHtml(q.imageCaption || "") + '"></figure>';
+          if (q.svgHtml) media += '<div class="slide-svg-wrap">' + q.svgHtml + "</div>";
+          if (q.tableHtml) media += '<div class="slide-table-wrap">' + JJJEngine.formatMathHtml(q.tableHtml) + "</div>";
 
-      // Countdown Timer with automatic submission on timeout
-      function startTimer() {
-        const pill = document.getElementById("timerPill");
-        timerId = setInterval(() => {
-          if (quizFinished) {
-            clearInterval(timerId);
+          let inputHtml = "";
+          if (q.type === "numeric") {
+            inputHtml = '<input type="text" class="q-num" data-qi="' + qi + '" placeholder="Sayısal cevabın..." style="padding:10px;border:1.5px solid var(--border);border-radius:10px;width:220px;">';
+          } else {
+            const opts = q.type === "tf" ? ["Doğru", "Yanlış"] : (q.options || []);
+            inputHtml = '<div style="display:grid;gap:8px;">' + opts.map(function (o, oi) {
+              return '<label style="display:flex;align-items:center;gap:10px;padding:10px;border:1.5px solid var(--border);border-radius:10px;cursor:pointer;">' +
+                '<input type="radio" name="q_' + qi + '" value="' + oi + '"> ' + JJJEngine.formatMathHtml(o) + "</label>";
+            }).join("") + "</div>";
+          }
+
+          return (
+            '<div style="border-bottom:1px solid var(--border);padding:16px 0;">' +
+            '<div style="display:flex;justify-content:space-between;"><strong>Soru ' + (qi + 1) + '</strong><span style="color:var(--primary-dark);font-weight:700;">' + (q.points || 0) + " Puan</span></div>" +
+            '<div style="margin:8px 0 12px;">' + JJJEngine.formatMathHtml(q.prompt || "") + "</div>" +
+            media + inputHtml +
+            '<div class="q-fb" id="q-fb-' + qi + '" style="margin-top:8px;font-size:0.9rem;"></div>' +
+            "</div>"
+          );
+        }).join("");
+
+        html += '<div style="margin-top:18px;display:flex;align-items:center;gap:12px;">' +
+          '<button type="button" class="btn btn-primary" id="btn-submit-quiz">Sınavı Değerlendir</button>' +
+          '<span id="quiz-score-out" style="font-weight:800;font-size:1.1rem;"></span>' +
+          "</div>";
+
+        stage.innerHTML = html;
+
+        document.getElementById("btn-submit-quiz").addEventListener("click", function () {
+          if (attemptsUsed >= maxAttempts) {
+            JJJEngine.showMascotCheer("Maksimum deneme hakkına ulaşıldı (" + maxAttempts + ").");
             return;
           }
-          if (secondsLeft > 0) {
-            secondsLeft--;
-            const m = String(Math.floor(secondsLeft / 60)).padStart(2, "0");
-            const s = String(secondsLeft % 60).padStart(2, "0");
-            pill.textContent = `⏱️ ${m}:${s}`;
-            if (secondsLeft <= 60) pill.style.borderColor = "var(--danger)";
-          }
-          if (secondsLeft <= 0 && !quizFinished) {
-            clearInterval(timerId);
-            pill.textContent = "⏱️ 00:00 (Süre Doldu)";
-            evaluateQuiz(true);
-          }
-        }, 1000);
-      }
-      startTimer();
-
-      // Render Sections & Questions
-      const bodyEl = document.getElementById("quizBody");
-      const allQuestions = [];
-      const sectionsList = Array.isArray(data.sections)
-        ? data.sections
-        : [{ title: "Değerlendirme Soruları", questions: data.questions || [] }];
-
-      bodyEl.innerHTML = sectionsList.map((sec, sIdx) => {
-        const qsHtml = (sec.questions || []).map((q, qIdx) => {
-          const qid = String(q.id || `q_${sIdx}_${qIdx}`).replace(/[^A-Za-z0-9_-]/g, "_");
-          allQuestions.push({ ...q, _qid: qid });
-          return renderQuestionCard(q, qid, allQuestions.length);
-        }).join("");
-        return `
-          <section class="card">
-            <h2 style="margin:0 0 4px;color:var(--primary);">${AssemEngine.formatMathHtml(AssemEngine.escapeHtml(sec.title || "Bölüm"))}</h2>
-            ${sec.subtitle ? `<p style="margin:0 0 14px;color:var(--text-muted);">${AssemEngine.formatMathHtml(AssemEngine.escapeHtml(sec.subtitle))}</p>` : ""}
-            ${qsHtml}
-          </section>
-        `;
-      }).join("");
-      AssemEngine.tts.bindAudioBars(bodyEl);
-      bindInteractiveQuizWidgets(bodyEl);
-      AssemEngine.mountAmbientBackground(data.meta && data.meta.subjectId);
-      allQuestions.forEach(q => {
-        if (data.meta && data.meta.subjectId === "MAT" && q.type === "numeric") {
-          AssemEngine.renderVerticalMathPad(
-            bodyEl.querySelector(`[data-qvmath="${q._qid}"]`),
-            q.prompt || "",
-            bodyEl.querySelector(`#inp_${q._qid}`)
-          );
-        }
-        AssemEngine.renderSmartHintControls(
-          bodyEl.querySelector(`[data-qhint="${q._qid}"]`),
-          q,
-          null,
-          { mode: "quiz", subjectId: (data.meta && data.meta.subjectId) || "" }
-        );
-      });
-
-      function renderQuestionCard(q, qid, num) {
-        let inputHtml = "";
-        let promptHtml = AssemEngine.formatMathHtml(q.prompt || "");
-
-        if (q.type === "mcq" || q.type === "tf" || q.type === "listeningMcq" || q.type === "predict") {
-          const opts = q.type === "tf" ? ["Doğru", "Yanlış"] : (q.options || []);
-          inputHtml = opts.map((opt, i) => {
-            const sp = q.speakOptions ? AssemEngine.tts.renderInlineSpeakBtn({ text: opt, lang: (q.tts && q.tts.lang) || "en-US" }) : "";
-            return `
-            <div class="option-row">
-              <label class="option-btn" style="cursor:pointer;">
-                <input type="radio" name="${qid}" value="${i}" />
-                <span><strong>${String.fromCharCode(65 + i)})</strong> ${AssemEngine.formatMathHtml(opt)}</span>
-              </label>
-              ${sp}
-            </div>`;
-          }).join("");
-        } else if (q.type === "numeric") {
-          inputHtml = `
-            <div data-qvmath="${qid}"></div>
-            <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;">
-              <input type="text" class="num-input" id="inp_${qid}" placeholder="Sayısal cevabını yaz..." />
-              ${q.unit ? `<span class="tag">${AssemEngine.escapeHtml(q.unit)}</span>` : ""}
-            </div>
-          `;
-        } else if (q.type === "fillBlank") {
-          promptHtml = promptHtml.replace(/___+/g, `<span class="blank-highlight" data-qblank="${qid}">___</span>`);
-          const bankBtns = (Array.isArray(q.wordBank) && q.wordBank.length)
-            ? `<div class="word-pool" data-qbank="${qid}">` + q.wordBank.map(w =>
-                `<button type="button" class="word-chip" data-word="${AssemEngine.escapeHtml(w)}">${AssemEngine.formatMathHtml(AssemEngine.escapeHtml(w))}</button>`
-              ).join("") + `</div>`
-            : "";
-          inputHtml = `
-            ${bankBtns}
-            <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;">
-              <input type="text" class="text-input" id="inp_${qid}" data-qblank-inp="${qid}" placeholder="Cevabı yaz veya yukarıdan seç..." style="min-width:220px;" />
-            </div>
-          `;
-        } else if (q.type === "matchPairs") {
-          const pairs = q.pairs || [];
-          const shuffledRight = shuffleCopy(pairs);
-          inputHtml = `
-            <div style="display:grid;gap:8px;">
-              ${pairs.map(p => `
-                <div class="p3-line" style="justify-content:space-between;">
-                  <span style="font-weight:700;">${AssemEngine.formatMathHtml(p.left)} ${p.tts ? AssemEngine.tts.renderInlineSpeakBtn(p.tts) : ""}</span>
-                  <select class="select-input" data-qmp="${qid}" data-pid="${AssemEngine.escapeHtml(String(p.id))}" style="min-width:190px;">
-                    <option value="">Eşini seç...</option>
-                    ${shuffledRight.map(r => `<option value="${AssemEngine.escapeHtml(String(r.id))}">${AssemEngine.escapeHtml(r.right)}</option>`).join("")}
-                  </select>
-                </div>
-              `).join("")}
-            </div>
-          `;
-        } else if (q.type === "sortBuckets") {
-          const buckets = q.buckets || [];
-          const items = q.items || [];
-          inputHtml = `
-            <p style="margin:0 0 8px;font-size:0.86rem;color:var(--text-muted);">Karta tıkla, ardından yerleştirmek istediğin kutuya tıkla (geri almak için kutudaki karta tekrar tıkla):</p>
-            <div class="word-pool" id="pool_${qid}" data-qsb-pool="${qid}">
-              ${items.map((it, idx) => `<button type="button" class="chip" data-qsb="${qid}" data-qchip-idx="${idx}" data-placed-bucket="">${AssemEngine.formatMathHtml(AssemEngine.escapeHtml(it.label || it.text || it.name || it.title || it.left || ""))}</button>`).join("")}
-            </div>
-            <div class="bucket-grid">
-              ${buckets.map(b => `
-                <div class="bucket-card" data-qsb-bucket="${qid}" data-bid="${AssemEngine.escapeHtml(String(b.id))}" style="cursor:pointer;">
-                  <div style="font-weight:800;margin-bottom:8px;color:var(--primary);">${AssemEngine.formatMathHtml(AssemEngine.escapeHtml(b.label))}</div>
-                  <div class="bucket-items"></div>
-                </div>
-              `).join("")}
-            </div>
-          `;
-        } else if (q.type === "wordOrder") {
-          const words = shuffleCopy((q.words || []).map((w, wi) => ({ id: `${qid}_w_${wi}`, text: w })));
-          inputHtml = `
-            <div class="word-tray" id="tray_${qid}" data-qwo-tray="${qid}"><span style="color:var(--text-muted);font-size:0.9rem;">Kelimelere sırayla tıkla...</span></div>
-            <div class="word-pool" id="wpool_${qid}" data-qwo-pool="${qid}">
-              ${words.map(w => `<button type="button" class="word-chip" data-qwo-btn="${qid}" data-wid="${w.id}" data-wtext="${AssemEngine.escapeHtml(w.text)}">${AssemEngine.formatMathHtml(AssemEngine.escapeHtml(w.text))}</button>`).join("")}
-            </div>
-          `;
-        } else if (q.type === "problem3line" && q.line3 && Array.isArray(q.line3.unitOptions)) {
-          inputHtml = `
-            <div class="p3-wrap">
-              <div class="p3-line"><span class="p3-step-tag">1. Kural</span> ${renderP3Tokens(q.line1 || [], qid)}</div>
-              <div class="p3-line"><span class="p3-step-tag">2. Yerleştirme</span> ${renderP3Tokens(q.line2 || [], qid)}</div>
-              <div class="p3-line">
-                <span class="p3-step-tag">3. Sonuç</span>
-                <strong>${AssemEngine.formatMathHtml(q.line3.label || "")}</strong>
-                <input type="text" class="p3-input" id="p3v_${qid}" style="width:110px;" placeholder="?" />
-                <select class="select-input" id="p3u_${qid}">
-                  <option value="">Birim...</option>
-                  ${q.line3.unitOptions.map(u => `<option value="${AssemEngine.escapeHtml(u)}">${AssemEngine.escapeHtml(u)}</option>`).join("")}
-                </select>
-              </div>
-            </div>
-          `;
-        }
-
-        return `
-          <div class="card" id="card_${qid}" style="background:var(--surface-2);margin-bottom:14px;">
-            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
-              <strong>Soru ${num}</strong>
-              <span class="tag amber">${q.points} Puan</span>
-            </div>
-            ${q.image ? `<div class="slide-img-box"><img src="${AssemEngine.escapeHtml(q.image)}" alt="Soru ${num}" />${q.imageCaption ? `<div class="slide-img-caption">${AssemEngine.escapeHtml(q.imageCaption)}</div>` : ""}</div>` : ""}
-            ${q.svgHtml ? `<div class="svg-scene-wrap">${q.svgHtml}</div>` : ""}
-            ${q.tts ? AssemEngine.tts.renderAudioBar(q.tts) : ""}
-            ${q.tableHtml ? `<div style="overflow-x:auto;margin-bottom:10px;">${q.tableHtml}</div>` : ""}
-            <p style="margin:0 0 12px;font-weight:700;">${promptHtml}</p>
-            ${inputHtml}
-            <div data-qhint="${qid}"></div>
-            <div class="feedback-banner" id="fb_${qid}"></div>
-          </div>
-        `;
-      }
-
-      function bindInteractiveQuizWidgets(root) {
-        // 1. fillBlank wordBank & preview sync
-        root.querySelectorAll("[data-qblank-inp]").forEach(inp => {
-          const qid = inp.dataset.qblankInp;
-          const blanks = root.querySelectorAll(`[data-qblank="${qid}"]`);
-          const sync = () => {
-            const txt = inp.value.trim() || "___";
-            blanks.forEach(b => { b.textContent = txt; });
-          };
-          inp.oninput = sync;
-          const bank = root.querySelector(`[data-qbank="${qid}"]`);
-          if (bank) {
-            bank.querySelectorAll("[data-word]").forEach(btn => {
-              btn.onclick = () => {
-                inp.value = btn.dataset.word;
-                sync();
-                AssemEngine.sfx.click();
-              };
-            });
-          }
-        });
-
-        // 2. sortBuckets interactive placement (re-clickable to unplace, zero answer leakage)
-        const selectedChipByQ = {};
-        root.querySelectorAll("[data-qsb]").forEach(chip => {
-          const qid = chip.dataset.qsb;
-          const pool = root.querySelector(`[data-qsb-pool="${qid}"]`);
-          chip.onclick = (ev) => {
-            ev.stopPropagation();
-            if (quizFinished) return;
-            if (chip.dataset.placedBucket) {
-              chip.dataset.placedBucket = "";
-              chip.classList.remove("active");
-              pool.appendChild(chip);
-              selectedChipByQ[qid] = null;
-              AssemEngine.sfx.click();
-              return;
-            }
-            root.querySelectorAll(`[data-qsb="${qid}"]`).forEach(c => c.classList.remove("active"));
-            chip.classList.add("active");
-            selectedChipByQ[qid] = chip;
-            AssemEngine.sfx.click();
-          };
-        });
-        root.querySelectorAll("[data-qsb-bucket]").forEach(bCard => {
-          const qid = bCard.dataset.qsbBucket;
-          const bid = bCard.dataset.bid;
-          bCard.onclick = () => {
-            if (quizFinished) return;
-            const ch = selectedChipByQ[qid];
-            if (!ch) return;
-            ch.classList.remove("active");
-            ch.dataset.placedBucket = bid;
-            bCard.querySelector(".bucket-items").appendChild(ch);
-            ch.classList.add("slot-pop");
-            setTimeout(() => ch.classList.remove("slot-pop"), 300);
-            selectedChipByQ[qid] = null;
-            AssemEngine.sfx.snap();
-          };
-        });
-
-        // 3. wordOrder interactive tray
-        const trayStateByQ = {};
-        root.querySelectorAll("[data-qwo-btn]").forEach(btn => {
-          const qid = btn.dataset.qwoBtn;
-          if (!trayStateByQ[qid]) trayStateByQ[qid] = [];
-          const tray = root.querySelector(`[data-qwo-tray="${qid}"]`);
-          const renderTray = () => {
-            const arr = trayStateByQ[qid];
-            tray.dataset.builtSentence = arr.map(x => x.text).join(" ");
-            if (!arr.length) {
-              tray.innerHTML = `<span style="color:var(--text-muted);font-size:0.9rem;">Kelimelere sırayla tıkla...</span>`;
+          attemptsUsed++;
+          let score = 0;
+          quizData.questions.forEach(function (q, qi) {
+            const fb = document.getElementById("q-fb-" + qi);
+            let ok = false;
+            if (q.type === "numeric") {
+              const inp = stage.querySelector('.q-num[data-qi="' + qi + '"]');
+              ok = inp && JJJEngine.isNumericMatch(inp.value, q.answer, q.tolerance);
             } else {
-              tray.innerHTML = "";
-              arr.forEach(item => {
-                const tb = document.createElement("button");
-                tb.type = "button";
-                tb.className = "word-chip in-tray";
-                tb.innerHTML = AssemEngine.formatMathHtml(AssemEngine.escapeHtml(item.text));
-                tb.onclick = () => {
-                  if (quizFinished) return;
-                  trayStateByQ[qid] = trayStateByQ[qid].filter(x => x.id !== item.id);
-                  const orig = root.querySelector(`[data-qwo-btn="${qid}"][data-wid="${item.id}"]`);
-                  if (orig) orig.disabled = false;
-                  AssemEngine.sfx.click();
-                  renderTray();
-                };
-                tray.appendChild(tb);
-              });
+              const checked = stage.querySelector('input[name="q_' + qi + '"]:checked');
+              const expected = q.type === "tf" ? (q.answer ? 0 : 1) : q.answerIndex;
+              ok = checked && parseInt(checked.value, 10) === expected;
             }
-          };
-          btn.onclick = () => {
-            if (quizFinished || btn.disabled) return;
-            btn.disabled = true;
-            trayStateByQ[qid].push({ id: btn.dataset.wid, text: btn.dataset.wtext });
-            AssemEngine.sfx.click();
-            renderTray();
-          };
-        });
-      }
-
-      function renderP3Tokens(tokens, qid) {
-        return tokens.map(tok => {
-          if (tok.t === "text") return `<span>${AssemEngine.formatMathHtml(tok.v)}</span>`;
-          if (tok.t === "slot") {
-            return `<select class="select-input" data-q="${qid}" data-tid="${AssemEngine.escapeHtml(tok.id)}"><option value="">Seç...</option>${(tok.options || []).map(o => `<option value="${AssemEngine.escapeHtml(o)}">${AssemEngine.escapeHtml(o)}</option>`).join("")}</select>`;
-          }
-          if (tok.t === "input") {
-            return `<input type="text" class="p3-input" data-q="${qid}" data-tid="${AssemEngine.escapeHtml(tok.id)}" style="width:86px;" placeholder="?" />`;
-          }
-          return "";
-        }).join(" ");
-      }
-
-      async function evaluateQuiz(isTimeout = false) {
-        AssemEngine.tts.stop();
-        if (quizFinished || attempts >= MAX_ATTEMPTS) return;
-        attempts++;
-        document.getElementById("attemptPill").textContent = `🎯 Deneme: ${attempts} / ${MAX_ATTEMPTS}`;
-
-        let earned = 0;
-        let totalPoints = 0;
-        let wrongCount = 0;
-
-        allQuestions.forEach(q => {
-          totalPoints += Number(q.points || 0);
-          const qid = q._qid;
-          const fb = document.getElementById(`fb_${qid}`);
-          const card = document.getElementById(`card_${qid}`);
-          let ok = false;
-
-          if (q.type === "mcq" || q.type === "tf" || q.type === "listeningMcq" || q.type === "predict") {
-            const checked = document.querySelector(`input[name="${qid}"]:checked`);
-            if (checked) {
-              const idx = Number(checked.value);
-              ok = q.type === "tf"
-                ? ((idx === 0 && q.answer === true) || (idx === 1 && q.answer === false))
-                : (idx === q.answerIndex);
+            if (ok) {
+              score += (q.points || 0);
+              fb.innerHTML = '<span style="color:#15803d;font-weight:700;">✅ Doğru!</span> ' + JJJEngine.formatMathHtml(q.explanation || "");
+            } else {
+              fb.innerHTML = '<span style="color:#dc2626;font-weight:700;">❌ Yanlış.</span> ' + JJJEngine.formatMathHtml(q.explanation || "");
             }
-          } else if (q.type === "numeric") {
-            const inp = document.getElementById(`inp_${qid}`);
-            ok = inp ? AssemEngine.isNumericMatch(inp.value, q.answer, q.tolerance || 0.01) : false;
-          } else if (q.type === "fillBlank") {
-            const inp = document.getElementById(`inp_${qid}`);
-            ok = inp ? AssemEngine.checkFillBlankAnswer(inp.value, q) : false;
-          } else if (q.type === "matchPairs") {
-            const pairs = q.pairs || [];
-            ok = pairs.length > 0 && pairs.every(p => {
-              const sel = card.querySelector(`[data-qmp="${qid}"][data-pid="${CSS.escape(String(p.id))}"]`);
-              return sel && sel.value === String(p.id);
-            });
-          } else if (q.type === "sortBuckets") {
-            const items = q.items || [];
-            ok = items.length > 0 && items.every((it, idx) => {
-              const ch = card.querySelector(`[data-qchip-idx="${idx}"]`);
-              const targetB = String(it.bucket || it.bucketId || "");
-              return ch && ch.dataset.placedBucket === targetB;
-            });
-          } else if (q.type === "wordOrder") {
-            const tray = document.getElementById(`tray_${qid}`);
-            const built = String((tray && tray.dataset.builtSentence) || "").trim().replace(/\s+/g, " ").toLocaleLowerCase("tr-TR");
-            const target = String(q.answer || (q.words || []).join(" ")).trim().replace(/\s+/g, " ").toLocaleLowerCase("tr-TR");
-            ok = !!(built && target && built === target);
-          } else if (q.type === "problem3line" && q.line3) {
-            ok = true;
-            [...(q.line1 || []), ...(q.line2 || [])].forEach(tok => {
-              const el = document.querySelector(`[data-q="${qid}"][data-tid="${tok.id}"]`);
-              if (tok.t === "slot" && (!el || el.value !== tok.answer)) ok = false;
-              if (tok.t === "input" && !AssemEngine.isNumericMatch(el ? el.value : "", tok.answer, 0.01)) ok = false;
-            });
-            const fvEl = document.getElementById(`p3v_${qid}`);
-            const fuEl = document.getElementById(`p3u_${qid}`);
-            if (!fvEl || !AssemEngine.isNumericMatch(fvEl.value, q.line3.answer, q.line3.tolerance || 0.01)) ok = false;
-            if (!fuEl || fuEl.value !== q.line3.unit) ok = false;
-          }
-
-          if (ok) {
-            earned += Number(q.points || 0);
-            card.style.borderColor = "var(--success)";
-            fb.className = "feedback-banner show ok";
-            fb.textContent = "✅ Doğru! (+ " + q.points + " puan)";
-          } else {
-            wrongCount++;
-            card.style.borderColor = "var(--danger)";
-            fb.className = "feedback-banner show err";
-            fb.textContent = "❌ Bu soruyu tekrar gözden geçir! (Doğru cevap gizlidir; yeniden deneyebilirsin.)";
-          }
-        });
-
-        const scorePct = totalPoints > 0 ? Math.round((earned / totalPoints) * 100) : 0;
-        const profile = AssemEngine.loadProfile();
-        // Yalnızca puan artış farkı (delta) kadar ödül verilir — tekrar gönderimle haksız altın/XP biriktirilemez
-        const deltaPct = Math.max(0, scorePct - bestSessionPct);
-        bestSessionPct = Math.max(bestSessionPct, scorePct);
-        const xpGain = Math.round(deltaPct * 0.8);
-        const coinGain = Math.round(deltaPct * 0.5);
-        if (xpGain > 0 || coinGain > 0) {
-          AssemEngine.addRewards(xpGain, coinGain);
-        }
-
-        const correctCount = Math.max(0, allQuestions.length - wrongCount);
-        AssemEngine.markQuestDone("q_section");
-        if (scorePct > bestHonorPct && correctCount > 0) {
-          bestHonorPct = scorePct;
-          AssemEngine.submitHonorEntry({
-            grade: data.meta.grade,
-            unitKey,
-            section: "QUIZ",
-            score: scorePct,
-            doneCount: correctCount,
-            elapsedSec: Math.max(1, Math.round((Date.now() - quizStartedAt) / 1000))
           });
-        }
-        const { syncRes } = await AssemEngine.saveSectionProgress(unitKey, "QUIZ", scorePct, {
-          attempts, earned, totalPoints, wrongCount, isTimeout
+
+          document.getElementById("quiz-score-out").textContent = "Puanın: " + score + " / 100";
+          document.getElementById("quiz-attempt-pill").textContent = "Deneme: " + attemptsUsed + " / " + maxAttempts;
+          JJJEngine.addRewards(score, Math.round(score / 2));
+          JJJEngine.showMascotCheer("Sınav tamamlandı: " + score + " / 100!");
+          if (unitId) {
+            JJJEngine.saveResumeState(unitId, "quiz", quizData.questions.length - 1, quizData.questions.length, {
+              score: score,
+              attempts: attemptsUsed,
+              completed: score >= 60
+            });
+          }
         });
-
-        const vCode = (syncRes && syncRes.verificationCode)
-          ? syncRes.verificationCode
-          : await AssemEngine.generateVerificationCode(profile.name || "Öğrenci", unitKey, scorePct);
-
-        if (scorePct >= 70) {
-          AssemEngine.celebrateStage();
-        } else {
-          AssemEngine.sfx.wrong();
-        }
-
-        const certUrl = AssemEngine.generateCertificateDataUrl({
-          studentName: profile.name || "Değerli Öğrenci",
-          grade: data.meta.grade,
-          subjectName: data.meta.subject,
-          unitTitle: data.meta.title,
-          scorePct,
-          verificationCode: vCode,
-          avatarEmoji: AssemEngine.getAvatarObj(profile.avatarId).emoji
-        });
-
-        if (isTimeout || attempts >= MAX_ATTEMPTS || wrongCount === 0) {
-          quizFinished = true;
-          document.getElementById("btnSubmitQuiz").disabled = true;
-          clearInterval(timerId);
-        }
-
-        document.getElementById("resultMount").innerHTML = `
-          <section class="card" style="text-align:center;border:2.5px solid ${scorePct >= 70 ? "var(--success)" : "var(--accent)"};">
-            <h2 style="margin:0 0 8px;">${isTimeout ? "⏱️ Süre Doldu — " : ""}Sınav Sonucun: ${scorePct} / 100</h2>
-            <p style="margin:0 0 12px;color:var(--text-muted);">
-              Doğru Soru: <strong>${correctCount}/${allQuestions.length}</strong> (${earned}/${totalPoints} Puan) • Kazanılan: <strong>+${xpGain} XP</strong> ve <strong>+${coinGain} 🪙</strong> • Doğrulama Kodu: <code>${AssemEngine.escapeHtml(vCode)}</code>
-            </p>
-            ${!quizFinished && attempts < MAX_ATTEMPTS && wrongCount > 0 ? `<p style="color:var(--primary);font-weight:700;">Kalan deneme hakkın: ${MAX_ATTEMPTS - attempts}. Kırmızı işaretli soruları düzeltip tekrar gönderebilirsin!</p>` : ""}
-            <div style="margin:16px auto;max-width:680px;">
-              <img src="${certUrl}" alt="Başarı Sertifikası" style="width:100%;border-radius:14px;border:2px solid var(--border);box-shadow:var(--shadow);" />
-            </div>
-            <div style="display:flex;justify-content:center;gap:12px;flex-wrap:wrap;">
-              <a href="${certUrl}" download="Sertifika-${unitKey}-${vCode}.png" class="btn btn-success">📥 Sertifikayı İndir (WhatsApp PNG)</a>
-              <a href="${AssemEngine.getQuickChallengeUrl(unitKey, "QUIZ")}" class="btn btn-purple">⚔️ Bu Sınavı Arkadaşla Yarış</a>
-              <a href="honor-board.html?unit=${encodeURIComponent(unitKey)}&section=QUIZ&grade=${encodeURIComponent(data.meta.grade)}" class="btn btn-primary">🏆 Onur Panosunu Gör</a>
-              <button type="button" class="btn btn-accent" id="btnShareQuiz">📤 Veliye Gönder &amp; Paylaş (+40 🪙 Bonus)</button>
-              <a href="parent-portal.html" class="btn btn-primary">👨‍👩‍👧 Veli Portalında Görüntüle</a>
-              <a href="index.html" class="btn btn-outline">🏠 Ana Sayfaya Dön</a>
-            </div>
-            <div style="margin-top:12px;font-size:0.88rem;font-weight:700;color:var(--accent);">🎁 İpucu: Sınav sonucunu velinle paylaştığında +50 XP ve +40 Altın 🪙 ek bakiye kazanırsın!</div>
-          </section>
-        `;
-
-        const sq = document.getElementById("btnShareQuiz");
-        if (sq) sq.onclick = () => AssemEngine.openShareModal({ bonusKey: `${unitKey}_QUIZ`, unitTitle: data.meta.title, scoreText: `${scorePct} / 100`, badgeText: "SINAV TAMAMLANDI!" });
-        document.getElementById("resultMount").scrollIntoView({ behavior: "smooth" });
       }
 
-      document.getElementById("btnSubmitQuiz").onclick = () => evaluateQuiz(false);
+      fetch("data/manifest.json")
+        .then(function (r) { return r.json(); })
+        .then(function (m) {
+          const unit = (m.units || []).find(function (u) { return u.id === unitId; });
+          if (!unit || !unit.files || !unit.files.quiz) throw new Error("not found");
+          document.getElementById("quiz-header-title").textContent = unit.title + " — Sınav";
+          return fetch(unit.files.quiz).then(function (r) { return r.json(); });
+        })
+        .then(function (qJson) {
+          quizData = qJson;
+          renderQuiz();
+        })
+        .catch(function () {
+          renderQuiz();
+        });
     })();
   </script>
 </body>
