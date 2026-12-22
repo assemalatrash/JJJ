@@ -4,8 +4,8 @@
   "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
   "totalGrades": 2,
   "totalSubjects": 8,
-  "totalUnits": 57,
-  "totalModuleFiles": 171,
+  "totalUnits": 61,
+  "totalModuleFiles": 183,
   "files": [
     "data/G4-MAT-U1-LESSON.json",
     "data/G4-MAT-U1-PRACTICE.json",
@@ -177,7 +177,19 @@
     "data/G4-TRF-U4-QUIZ.json",
     "data/G9-MAT-U1-LESSON.json",
     "data/G9-MAT-U1-PRACTICE.json",
-    "data/G9-MAT-U1-QUIZ.json"
+    "data/G9-MAT-U1-QUIZ.json",
+    "data/G9-MAT-U2-LESSON.json",
+    "data/G9-MAT-U2-PRACTICE.json",
+    "data/G9-MAT-U2-QUIZ.json",
+    "data/G9-MAT-U3-LESSON.json",
+    "data/G9-MAT-U3-PRACTICE.json",
+    "data/G9-MAT-U3-QUIZ.json",
+    "data/G9-MAT-U4-LESSON.json",
+    "data/G9-MAT-U4-PRACTICE.json",
+    "data/G9-MAT-U4-QUIZ.json",
+    "data/G9-MAT-U5-LESSON.json",
+    "data/G9-MAT-U5-PRACTICE.json",
+    "data/G9-MAT-U5-QUIZ.json"
   ],
   "units": [
     {
@@ -1363,8 +1375,8 @@
       "subjectName": "Matematik",
       "unit": 1,
       "lang": "tr",
-      "title": "1. Tema: Sayılar",
-      "description": "Üslü ve köklü gösterimler, bilimsel gösterim, gerçek sayı aralıkları, küme işlemleri, sayı kümelerinin özellikleri, mantık bağlaçları ve cebirsel özdeşlikler.",
+      "title": "1. Tema (Bölüm 1): Üslü-Köklü İfadeler ve Sayı Aralıkları",
+      "description": "Üslü ve köklü gösterimler, bilimsel gösterim ve gerçek sayı aralıkları.",
       "coverImage": "assets/img/g9_mat_u1_scales.webp",
       "modules": {
         "lesson": "data/G9-MAT-U1-LESSON.json",
@@ -1373,7 +1385,91 @@
       },
       "weeks": [
         1,
-        7
+        4
+      ],
+      "edition": "2026-2027 Güncel Ders Kitabı"
+    },
+    {
+      "unitKey": "G9-MAT-U2",
+      "grade": "9",
+      "subjectId": "MAT",
+      "subjectName": "Matematik",
+      "unit": 2,
+      "lang": "tr",
+      "title": "1. Tema (Bölüm 2): Sayı Kümeleri, Mantık ve Özdeşlikler",
+      "description": "Sayı kümelerinin özellikleri, mantık bağlaçları ve cebirsel özdeşlikler.",
+      "coverImage": "assets/img/g9_mat_u2_cover.webp",
+      "modules": {
+        "lesson": "data/G9-MAT-U2-LESSON.json",
+        "practice": "data/G9-MAT-U2-PRACTICE.json",
+        "quiz": "data/G9-MAT-U2-QUIZ.json"
+      },
+      "weeks": [
+        5,
+        8
+      ],
+      "edition": "2026-2027 Güncel Ders Kitabı"
+    },
+    {
+      "unitKey": "G9-MAT-U3",
+      "grade": "9",
+      "subjectId": "MAT",
+      "subjectName": "Matematik",
+      "unit": 3,
+      "lang": "tr",
+      "title": "2. Tema (Bölüm 1): Doğrusal Fonksiyonlar",
+      "description": "Doğrusal fonksiyon kavramı, grafik gösterimi ve gerçek yaşam problemleri.",
+      "coverImage": "assets/img/g9_mat_u3_cover.webp",
+      "modules": {
+        "lesson": "data/G9-MAT-U3-LESSON.json",
+        "practice": "data/G9-MAT-U3-PRACTICE.json",
+        "quiz": "data/G9-MAT-U3-QUIZ.json"
+      },
+      "weeks": [
+        9,
+        12
+      ],
+      "edition": "2026-2027 Güncel Ders Kitabı"
+    },
+    {
+      "unitKey": "G9-MAT-U4",
+      "grade": "9",
+      "subjectId": "MAT",
+      "subjectName": "Matematik",
+      "unit": 4,
+      "lang": "tr",
+      "title": "2. Tema (Bölüm 2): Mutlak Değer Fonksiyonu ve Eşitsizlikler",
+      "description": "Mutlak değer fonksiyonu, özellikleri ve eşitsizlik çözümleri.",
+      "coverImage": "assets/img/g9_mat_u4_cover.webp",
+      "modules": {
+        "lesson": "data/G9-MAT-U4-LESSON.json",
+        "practice": "data/G9-MAT-U4-PRACTICE.json",
+        "quiz": "data/G9-MAT-U4-QUIZ.json"
+      },
+      "weeks": [
+        13,
+        16
+      ],
+      "edition": "2026-2027 Güncel Ders Kitabı"
+    },
+    {
+      "unitKey": "G9-MAT-U5",
+      "grade": "9",
+      "subjectId": "MAT",
+      "subjectName": "Matematik",
+      "unit": 5,
+      "lang": "tr",
+      "title": "3. Tema: Geometrik Şekiller (Üçgende Açı-Kenar)",
+      "description": "Üçgende açı-kenar bağıntıları ve temel geometrik şekil özellikleri.",
+      "coverImage": "assets/img/g9_mat_u5_cover.webp",
+      "modules": {
+        "lesson": "data/G9-MAT-U5-LESSON.json",
+        "practice": "data/G9-MAT-U5-PRACTICE.json",
+        "quiz": "data/G9-MAT-U5-QUIZ.json"
+      },
+      "weeks": [
+        17,
+        18
       ],
       "edition": "2026-2027 Güncel Ders Kitabı"
     }

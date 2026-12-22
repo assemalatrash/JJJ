@@ -1,0 +1,212 @@
+{
+  "meta": {
+    "title": "1. Tema (Bölüm 2) Değerlendirme Sınavı",
+    "grade": "9",
+    "subject": "Matematik",
+    "subjectId": "MAT",
+    "lang": "tr",
+    "unitKey": "G9-MAT-U2",
+    "theme": "1. Tema — Sayılar",
+    "outcomes": [
+      "MAT.9.1.3",
+      "MAT.9.1.4"
+    ],
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "maxAttempts": 4,
+    "durationMinutes": 30,
+    "instructions": "Toplam 100 puanlık 10 soru. Sayı kümeleri, mantık ve özdeşlik bilgini test et."
+  },
+  "sections": [
+    {
+      "title": "Bölüm A: Sayı Kümeleri ve İspat (MAT.9.1.3)",
+      "subtitle": "50 Puan — 5 Soru",
+      "questions": [
+        {
+          "id": "u2_q1",
+          "type": "mcq",
+          "points": 10,
+          "prompt": "Aşağıdaki sayılardan hangisi `ℚ'` (irrasyonel sayılar) kümesinin bir elemanıdır?",
+          "svgHtml": "<svg viewBox=\"0 0 640 236\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:14px;background:#0f172a;display:block;margin:0 auto;\">\n    <text x=\"320\" y=\"30\" fill=\"#f8fafc\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\">Gerçek Sayılar (ℝ) Hiyerarşisi</text>\n    <rect x=\"32\" y=\"46\" width=\"576\" height=\"176\" rx=\"18\" fill=\"#1e293b\" stroke=\"#f59e0b\" stroke-width=\"2.5\"/>\n    <text x=\"582\" y=\"72\" fill=\"#f59e0b\" font-size=\"16\" font-weight=\"800\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\">ℝ (Gerçek Sayılar)</text>\n    <rect x=\"50\" y=\"64\" width=\"350\" height=\"142\" rx=\"16\" fill=\"rgba(56,189,248,0.14)\" stroke=\"#38bdf8\" stroke-width=\"2\"/>\n    <text x=\"386\" y=\"88\" fill=\"#38bdf8\" font-size=\"15\" font-weight=\"700\" text-anchor=\"end\">ℚ (Rasyonel)</text>\n    <rect x=\"70\" y=\"84\" width=\"230\" height=\"106\" rx=\"14\" fill=\"rgba(16,185,129,0.18)\" stroke=\"#10b981\" stroke-width=\"2\"/>\n    <text x=\"286\" y=\"106\" fill=\"#10b981\" font-size=\"14\" font-weight=\"700\" text-anchor=\"end\">ℤ (Tam)</text>\n    <rect x=\"90\" y=\"108\" width=\"130\" height=\"66\" rx=\"12\" fill=\"rgba(168,85,247,0.28)\" stroke=\"#c084fc\" stroke-width=\"2\"/>\n    <text x=\"155\" y=\"136\" fill=\"#f3e8ff\" font-size=\"15\" font-weight=\"800\" text-anchor=\"middle\">ℕ (Doğal)</text>\n    <text x=\"155\" y=\"158\" fill=\"#e9d5ff\" font-size=\"12\" text-anchor=\"middle\">0, 1, 2, 3…</text>\n    <text x=\"255\" y=\"152\" fill=\"#a7f3d0\" font-size=\"13\" text-anchor=\"middle\">−3, −1</text>\n    <text x=\"350\" y=\"152\" fill=\"#bae6fd\" font-size=\"13\" text-anchor=\"middle\">3/4, −0,5</text>\n    <rect x=\"418\" y=\"84\" width=\"170\" height=\"122\" rx=\"16\" fill=\"rgba(244,63,94,0.18)\" stroke=\"#f43f5e\" stroke-width=\"2\"/>\n    <text x=\"503\" y=\"114\" fill=\"#fda4af\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\">ℚ' (İrrasyonel)</text>\n    <text x=\"503\" y=\"148\" fill=\"#ffe4e6\" font-size=\"15\" text-anchor=\"middle\">√2, √5, π, −√7</text>\n    <text x=\"503\" y=\"180\" fill=\"#fda4af\" font-size=\"12\" text-anchor=\"middle\">ℚ ∩ ℚ' = ∅ | ℚ ∪ ℚ' = ℝ</text>\n    </svg>",
+          "options": [
+            "`√64`",
+            "`−5/3`",
+            "`√20`",
+            "`0,125`"
+          ],
+          "answerIndex": 2,
+          "hint": "20 tam kare olmadığı için `√20 = 2√5` irrasyoneldir.",
+          "explanation": "`√20 = 2√5` iki tam sayının oranı biçiminde yazılamaz."
+        },
+        {
+          "id": "u2_q2",
+          "type": "tf",
+          "points": 10,
+          "prompt": "Rasyonel sayılar kümesi (`ℚ`) ile irrasyonel sayılar kümesinin (`ℚ'`) kesişimi boş kümedir (`∅`).",
+          "image": "assets/img/g9_mat_u2_hero.webp",
+          "imageCaption": "Bir sayı aynı anda hem rasyonel hem irrasyonel olamaz.",
+          "answer": true,
+          "hint": "`ℚ ∩ ℚ'` ifadesini düşün.",
+          "explanation": "Doğru! Hiçbir gerçek sayı aynı anda hem rasyonel hem irrasyonel olamaz."
+        },
+        {
+          "id": "u2_q3",
+          "type": "mcq",
+          "points": 10,
+          "prompt": "'Her asal sayı tektir.' önermesini çürütmek için verilebilecek tek **karşıt örnek** hangisidir?",
+          "tableHtml": "<table class='jjj-table'><thead><tr><th>İddia</th><th>Yöntem</th></tr></thead><tbody><tr><td>'Her asal sayı tektir.'</td><td>Karşıt Örnek</td></tr></tbody></table>",
+          "options": [
+            "`1`",
+            "`2`",
+            "`3`",
+            "`9`"
+          ],
+          "answerIndex": 1,
+          "hint": "Hem asal hem de çift olan tek sayıyı seç.",
+          "explanation": "2 sayısı asal olduğu hâlde çift olduğundan iddiayı çürüten kesin karşıt örnektir."
+        },
+        {
+          "id": "u2_q4",
+          "type": "mcq",
+          "points": 10,
+          "prompt": "Aşağıdaki kümelerden hangisi bölme işlemine (sıfır hariç) göre **kapalı değildir**?",
+          "svgHtml": "<svg viewBox=\"0 0 640 236\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:14px;background:#0f172a;display:block;margin:0 auto;\">\n    <text x=\"320\" y=\"30\" fill=\"#f8fafc\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\">Gerçek Sayılar (ℝ) Hiyerarşisi</text>\n    <rect x=\"32\" y=\"46\" width=\"576\" height=\"176\" rx=\"18\" fill=\"#1e293b\" stroke=\"#f59e0b\" stroke-width=\"2.5\"/>\n    <text x=\"582\" y=\"72\" fill=\"#f59e0b\" font-size=\"16\" font-weight=\"800\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\">ℝ (Gerçek Sayılar)</text>\n    <rect x=\"50\" y=\"64\" width=\"350\" height=\"142\" rx=\"16\" fill=\"rgba(56,189,248,0.14)\" stroke=\"#38bdf8\" stroke-width=\"2\"/>\n    <text x=\"386\" y=\"88\" fill=\"#38bdf8\" font-size=\"15\" font-weight=\"700\" text-anchor=\"end\">ℚ (Rasyonel)</text>\n    <rect x=\"70\" y=\"84\" width=\"230\" height=\"106\" rx=\"14\" fill=\"rgba(16,185,129,0.18)\" stroke=\"#10b981\" stroke-width=\"2\"/>\n    <text x=\"286\" y=\"106\" fill=\"#10b981\" font-size=\"14\" font-weight=\"700\" text-anchor=\"end\">ℤ (Tam)</text>\n    <rect x=\"90\" y=\"108\" width=\"130\" height=\"66\" rx=\"12\" fill=\"rgba(168,85,247,0.28)\" stroke=\"#c084fc\" stroke-width=\"2\"/>\n    <text x=\"155\" y=\"136\" fill=\"#f3e8ff\" font-size=\"15\" font-weight=\"800\" text-anchor=\"middle\">ℕ (Doğal)</text>\n    <text x=\"155\" y=\"158\" fill=\"#e9d5ff\" font-size=\"12\" text-anchor=\"middle\">0, 1, 2, 3…</text>\n    <text x=\"255\" y=\"152\" fill=\"#a7f3d0\" font-size=\"13\" text-anchor=\"middle\">−3, −1</text>\n    <text x=\"350\" y=\"152\" fill=\"#bae6fd\" font-size=\"13\" text-anchor=\"middle\">3/4, −0,5</text>\n    <rect x=\"418\" y=\"84\" width=\"170\" height=\"122\" rx=\"16\" fill=\"rgba(244,63,94,0.18)\" stroke=\"#f43f5e\" stroke-width=\"2\"/>\n    <text x=\"503\" y=\"114\" fill=\"#fda4af\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\">ℚ' (İrrasyonel)</text>\n    <text x=\"503\" y=\"148\" fill=\"#ffe4e6\" font-size=\"15\" text-anchor=\"middle\">√2, √5, π, −√7</text>\n    <text x=\"503\" y=\"180\" fill=\"#fda4af\" font-size=\"12\" text-anchor=\"middle\">ℚ ∩ ℚ' = ∅ | ℚ ∪ ℚ' = ℝ</text>\n    </svg>",
+          "options": [
+            "`ℚ`",
+            "`ℝ`",
+            "`ℤ`",
+            "`ℚ \\ {0}`"
+          ],
+          "answerIndex": 2,
+          "hint": "İki tam sayının bölümü her zaman tam sayı mıdır?",
+          "explanation": "`3 ∈ ℤ` ve `2 ∈ ℤ` iken `3/2 ∉ ℤ` olduğundan tam sayılar bölmeye göre kapalı değildir."
+        },
+        {
+          "id": "u2_q5",
+          "type": "mcq",
+          "points": 10,
+          "prompt": "`1/3` ile `1/2` rasyonel sayıları arasında kaç tane gerçek sayı bulunur?",
+          "svgHtml": "<svg viewBox=\"0 0 640 200\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:14px;background:#0f172a;display:block;margin:0 auto;\"><text x=\"320\" y=\"36\" fill=\"#f8fafc\" font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\">0 ile 1 Arasındaki Gerçek Sayılar</text><line x1=\"40\" y1=\"140\" x2=\"600\" y2=\"140\" stroke=\"#64748b\" stroke-width=\"3\"/><polygon points=\"602,140 590,134 590,146\" fill=\"#64748b\"/><polygon points=\"38,140 50,134 50,146\" fill=\"#64748b\"/><line x1=\"64\" y1=\"133\" x2=\"64\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"64\" y=\"166\" fill=\"#cbd5e1\" font-size=\"12\" text-anchor=\"middle\" font-family=\"monospace\">-8</text><line x1=\"96\" y1=\"133\" x2=\"96\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"128\" y1=\"133\" x2=\"128\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"128\" y=\"166\" fill=\"#cbd5e1\" font-size=\"12\" text-anchor=\"middle\" font-family=\"monospace\">-6</text><line x1=\"160\" y1=\"133\" x2=\"160\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"192\" y1=\"133\" x2=\"192\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"192\" y=\"166\" fill=\"#cbd5e1\" font-size=\"12\" text-anchor=\"middle\" font-family=\"monospace\">-4</text><line x1=\"224\" y1=\"133\" x2=\"224\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"256\" y1=\"133\" x2=\"256\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"256\" y=\"166\" fill=\"#cbd5e1\" font-size=\"12\" text-anchor=\"middle\" font-family=\"monospace\">-2</text><line x1=\"288\" y1=\"133\" x2=\"288\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"320\" y1=\"133\" x2=\"320\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"320\" y=\"166\" fill=\"#cbd5e1\" font-size=\"12\" text-anchor=\"middle\" font-family=\"monospace\">0</text><line x1=\"352\" y1=\"133\" x2=\"352\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"352\" y=\"166\" fill=\"#cbd5e1\" font-size=\"12\" text-anchor=\"middle\" font-family=\"monospace\">1</text><line x1=\"384\" y1=\"133\" x2=\"384\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"384\" y=\"166\" fill=\"#cbd5e1\" font-size=\"12\" text-anchor=\"middle\" font-family=\"monospace\">2</text><line x1=\"416\" y1=\"133\" x2=\"416\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"448\" y1=\"133\" x2=\"448\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"448\" y=\"166\" fill=\"#cbd5e1\" font-size=\"12\" text-anchor=\"middle\" font-family=\"monospace\">4</text><line x1=\"480\" y1=\"133\" x2=\"480\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"512\" y1=\"133\" x2=\"512\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"512\" y=\"166\" fill=\"#cbd5e1\" font-size=\"12\" text-anchor=\"middle\" font-family=\"monospace\">6</text><line x1=\"544\" y1=\"133\" x2=\"544\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"576\" y1=\"133\" x2=\"576\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"576\" y=\"166\" fill=\"#cbd5e1\" font-size=\"12\" text-anchor=\"middle\" font-family=\"monospace\">8</text><rect x=\"320\" y=\"122\" width=\"32\" height=\"36\" fill=\"#f59e0b\" fill-opacity=\"0.22\" rx=\"6\"/><line x1=\"320\" y1=\"140\" x2=\"352\" y2=\"140\" stroke=\"#f59e0b\" stroke-width=\"6\"/><circle cx=\"320\" cy=\"140\" r=\"8\" fill=\"#f59e0b\" stroke=\"#f59e0b\" stroke-width=\"3\"/><circle cx=\"352\" cy=\"140\" r=\"8\" fill=\"#f59e0b\" stroke=\"#f59e0b\" stroke-width=\"3\"/></svg>",
+          "options": [
+            "Hiç yoktur",
+            "Yalnızca 1 tane",
+            "10 tane",
+            "Sonsuz tane"
+          ],
+          "answerIndex": 3,
+          "hint": "Gerçek sayıların arada olma (yoğunluk) özelliğini hatırla.",
+          "explanation": "Her iki farklı gerçek sayı arasında sonsuz tane gerçek sayı bulunur."
+        }
+      ]
+    },
+    {
+      "title": "Bölüm B: Mantık ve Cebirsel Özdeşlikler (MAT.9.1.4)",
+      "subtitle": "50 Puan — 5 Soru",
+      "questions": [
+        {
+          "id": "u2_q6",
+          "type": "mcq",
+          "points": 10,
+          "prompt": "`p ≡ 0` ve `q ≡ 1` için `(p ⇒ q) ∧ (q ⊻ p)` bileşik önermesinin doğruluk değeri kaçtır?",
+          "tableHtml": "<table class='jjj-table'><thead><tr><th>p</th><th>q</th><th>p ⇒ q</th><th>q ⊻ p</th></tr></thead><tbody><tr><td>0</td><td>1</td><td>?</td><td>?</td></tr></tbody></table>",
+          "options": [
+            "`0`",
+            "`1`",
+            "Belirsiz",
+            "`p'` ile zıt"
+          ],
+          "answerIndex": 1,
+          "hint": "`0 ⇒ 1 ≡ 1` ve `1 ⊻ 0 ≡ 1`.",
+          "explanation": "`1 ∧ 1 ≡ 1` bulunur."
+        },
+        {
+          "id": "u2_q7",
+          "type": "mcq",
+          "points": 10,
+          "prompt": "`∃x ∈ ℝ, x^2 = −1` önermesinin değili aşağıdakilerden hangisidir?",
+          "tableHtml": "<table class='jjj-table'><thead><tr><th>Sembol</th><th>Değili</th></tr></thead><tbody><tr><td>`∃`</td><td>`∀`</td></tr><tr><td>`=`</td><td>`≠`</td></tr></tbody></table>",
+          "options": [
+            "`∀x ∈ ℝ, x^2 ≠ −1`",
+            "`∃x ∈ ℝ, x^2 ≠ −1`",
+            "`∀x ∈ ℝ, x^2 = −1`",
+            "`∀x ∈ ℝ, x^2 > −1`"
+          ],
+          "answerIndex": 0,
+          "hint": "`∃` yerine `∀`, `=` yerine `≠` yazılır.",
+          "explanation": "Doğru değil `∀x ∈ ℝ, x^2 ≠ −1` şeklindedir."
+        },
+        {
+          "id": "u2_q8",
+          "type": "numeric",
+          "points": 10,
+          "prompt": "`64^2 − 36^2` işleminin sonucu kaçtır?",
+          "image": "assets/img/g9_mat_u2_logic_tiles.webp",
+          "imageCaption": "İki kare farkı özdeşliğini kullanarak hızlıca hesapla.",
+          "answer": 2800,
+          "tolerance": 0,
+          "hint": "`(64 − 36) · (64 + 36) = 28 · 100`.",
+          "explanation": "`28 · 100 = 2800`."
+        },
+        {
+          "id": "u2_q9",
+          "type": "mcq",
+          "points": 10,
+          "prompt": "`(3x − 2y)^2` özdeşliğinin açılımı hangisidir?",
+          "svgHtml": "<svg viewBox=\"0 0 640 240\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:14px;background:#0f172a;display:block;margin:0 auto;\">\n    <text x=\"320\" y=\"30\" fill=\"#f8fafc\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\">Tam Kare Özdeşliği</text>\n    <rect x=\"90\" y=\"54\" width=\"120\" height=\"120\" fill=\"#0284c7\" rx=\"4\"/>\n    <rect x=\"214\" y=\"54\" width=\"60\" height=\"120\" fill=\"#10b981\" rx=\"4\"/>\n    <rect x=\"90\" y=\"178\" width=\"120\" height=\"44\" fill=\"#10b981\" rx=\"4\"/>\n    <rect x=\"214\" y=\"178\" width=\"60\" height=\"44\" fill=\"#f59e0b\" rx=\"4\"/>\n    <text x=\"150\" y=\"120\" fill=\"#fff\" font-size=\"18\" font-weight=\"800\" text-anchor=\"middle\">3x²</text>\n    <text x=\"244\" y=\"120\" fill=\"#fff\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\">3x·2y</text>\n    <text x=\"150\" y=\"206\" fill=\"#fff\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\">3x·2y</text>\n    <text x=\"244\" y=\"206\" fill=\"#0f172a\" font-size=\"15\" font-weight=\"800\" text-anchor=\"middle\">2y²</text>\n    <text x=\"320\" y=\"102\" fill=\"#38bdf8\" font-size=\"16\" font-weight=\"700\" font-family=\"system-ui,sans-serif\">Büyük karenin kenarı: (3x + 2y)</text>\n    <text x=\"320\" y=\"138\" fill=\"#f8fafc\" font-size=\"16\" font-family=\"monospace\">Alan = 3x² + 3x·2y + 3x·2y + 2y²</text>\n    <text x=\"320\" y=\"174\" fill=\"#f59e0b\" font-size=\"18\" font-weight=\"800\" font-family=\"monospace\">= 3x² + 2·3x·2y + 2y²</text>\n    </svg>",
+          "options": [
+            "`9x^2 − 4y^2`",
+            "`9x^2 − 6xy + 4y^2`",
+            "`9x^2 − 12xy + 4y^2`",
+            "`3x^2 − 12xy + 2y^2`"
+          ],
+          "answerIndex": 2,
+          "hint": "Orta terim `−2 · (3x) · (2y) = −12xy`.",
+          "explanation": "`(3x)^2 − 2(3x)(2y) + (2y)^2 = 9x^2 − 12xy + 4y^2`."
+        },
+        {
+          "id": "u2_q10",
+          "type": "numeric",
+          "points": 10,
+          "prompt": "`x − y = 6` ve `x · y = 8` olduğuna göre `x^2 + y^2` değeri kaçtır?",
+          "svgHtml": "<svg viewBox=\"0 0 640 240\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:14px;background:#0f172a;display:block;margin:0 auto;\">\n    <text x=\"320\" y=\"30\" fill=\"#f8fafc\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\">(x − y)² = x² − 2xy + y²</text>\n    <rect x=\"90\" y=\"54\" width=\"120\" height=\"120\" fill=\"#0284c7\" rx=\"4\"/>\n    <rect x=\"214\" y=\"54\" width=\"60\" height=\"120\" fill=\"#10b981\" rx=\"4\"/>\n    <rect x=\"90\" y=\"178\" width=\"120\" height=\"44\" fill=\"#10b981\" rx=\"4\"/>\n    <rect x=\"214\" y=\"178\" width=\"60\" height=\"44\" fill=\"#f59e0b\" rx=\"4\"/>\n    <text x=\"150\" y=\"120\" fill=\"#fff\" font-size=\"18\" font-weight=\"800\" text-anchor=\"middle\">x²</text>\n    <text x=\"244\" y=\"120\" fill=\"#fff\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\">x·y</text>\n    <text x=\"150\" y=\"206\" fill=\"#fff\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\">x·y</text>\n    <text x=\"244\" y=\"206\" fill=\"#0f172a\" font-size=\"15\" font-weight=\"800\" text-anchor=\"middle\">y²</text>\n    <text x=\"320\" y=\"102\" fill=\"#38bdf8\" font-size=\"16\" font-weight=\"700\" font-family=\"system-ui,sans-serif\">Büyük karenin kenarı: (x + y)</text>\n    <text x=\"320\" y=\"138\" fill=\"#f8fafc\" font-size=\"16\" font-family=\"monospace\">Alan = x² + x·y + x·y + y²</text>\n    <text x=\"320\" y=\"174\" fill=\"#f59e0b\" font-size=\"18\" font-weight=\"800\" font-family=\"monospace\">= x² + 2·x·y + y²</text>\n    </svg>",
+          "answer": 52,
+          "tolerance": 0,
+          "hint": "`(x − y)^2 = x^2 − 2xy + y^2` eşitliğinde verilenleri yerine yaz.",
+          "explanation": "`6^2 = x^2 + y^2 − 2·8` → `36 + 16 = 52`."
+        }
+      ]
+    }
+  ],
+  "assetManifest": {
+    "manifestEntry": {
+      "unitKey": "G9-MAT-U2",
+      "title": "1. Tema (Bölüm 2): Sayı Kümeleri, Mantık ve Özdeşlikler",
+      "weeks": [
+        5,
+        8
+      ],
+      "lessonFile": "data/G9-MAT-U2-LESSON.json",
+      "practiceFile": "data/G9-MAT-U2-PRACTICE.json",
+      "quizFile": "data/G9-MAT-U2-QUIZ.json"
+    },
+    "images": [
+      {
+        "file": "assets/img/g9_mat_u2_hero.webp",
+        "ratio": "16:9",
+        "textFree": true,
+        "nanoBananaPrompt": "Five concentric translucent glowing glass domes on slate pedestal symbolizing nested number sets, 3D art, no text"
+      },
+      {
+        "file": "assets/img/g9_mat_u2_logic_tiles.webp",
+        "ratio": "16:9",
+        "textFree": true,
+        "nanoBananaPrompt": "Translucent frosted glass square and rectangular tiles arranged into a larger square on drafting table, 3D art, no text"
+      }
+    ],
+    "audioScripts": [],
+    "interactiveElements": [
+      "g9_identity_tiles",
+      "crossword:discovery",
+      "GeoGebra"
+    ]
+  }
+}

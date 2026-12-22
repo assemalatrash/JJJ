@@ -1,0 +1,246 @@
+{
+  "meta": {
+    "title": "2. Tema (Bölüm 1): Doğrusal Fonksiyonlar ve Nitel Özellikleri",
+    "grade": "9",
+    "subject": "Matematik",
+    "subjectId": "MAT",
+    "lang": "tr",
+    "unitKey": "G9-MAT-U3",
+    "theme": "2. Tema — Nicelikler ve Değişimler",
+    "outcomes": [
+      "MAT.9.2.1"
+    ],
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır."
+  },
+  "externalLabs": [
+    {
+      "provider": "PhET",
+      "title": "Doğru Grafiği Çizme (Graphing Lines)",
+      "url": "https://phet.colorado.edu/sims/html/graphing-lines/latest/graphing-lines_tr.html",
+      "embedUrl": "https://phet.colorado.edu/sims/html/graphing-lines/latest/graphing-lines_tr.html",
+      "embeddable": true,
+      "prompt": "Eğim-kesim noktasını değiştirerek doğrunun dikliğini ve eksenleri kestiği noktaları canlı incele."
+    }
+  ],
+  "slides": [
+    {
+      "id": "u3_l1",
+      "phase": "prep",
+      "type": "story",
+      "title": "Sabit Hızın Geometrisi: Doğrusal Değişim",
+      "curiosityHook": "Saatte 240 km sabit hızla giden bir elektrikli trenin aldığı yol her saat aynı miktarda artar. Grafiği neden kıvrılmadan dümdüz bir çizgi olur?",
+      "body": "Bir nicelik diğerine bağlı olarak **sabit bir değişim oranıyla** artıyor veya azalıyorsa bu ilişkiyi **doğrusal fonksiyonla** (`g(x) = a·x + b`) modelleriz!",
+      "image": "assets/img/g9_mat_u3_hero.webp",
+      "imageCaption": "Sabit hızla hareket eden trenlerde yol-zaman ilişkisi tam bir doğrusal fonksiyondur."
+    },
+    {
+      "id": "u3_l2",
+      "phase": "prep",
+      "type": "activity",
+      "title": "Hızlı Tahmin: Teleferik ve Sıcaklık",
+      "funIntro": "Dağa doğru yükseldikçe hava düzenli olarak soğur!",
+      "image": "assets/img/g9_mat_u3_mountain_temp.webp",
+      "imageCaption": "Yükseklik arttıkça sıcaklığın sabit oranda düşmesi azalan doğrusal fonksiyona örnektir.",
+      "activity": {
+        "type": "predict",
+        "prompt": "Vadide sıcaklık 20 °C ve her 200 metre yükseldikçe 1 °C düşüyorsa, 1000 metre yükseklikte sıcaklık kaç °C olur?",
+        "options": [
+          "18 °C",
+          "15 °C",
+          "12 °C",
+          "10 °C"
+        ],
+        "answerIndex": 1,
+        "hint": "1000 metrede `1000 / 200 = 5` kez 1 °C düşüş yaşanır.",
+        "explanation": "`20 − 5 = 15` °C olur. Fonksiyon modeli: `T(h) = 20 − 0,005·h`."
+      }
+    },
+    {
+      "id": "u3_l3",
+      "phase": "prep",
+      "type": "story",
+      "title": "Referans Doğru: f(x) = x",
+      "curiosityHook": "Tüm doğrusal fonksiyonların 'ana şablonu' tek bir basit doğru olabilir mi?",
+      "body": "Evet! `f(x) = x` doğrusal referans fonksiyonu (birim fonksiyon) orijinden geçen 45°'lik doğrudur. Onu dikleştirerek (`a`), sağa-sola kaydırarak (`±r`) veya yukarı-aşağı taşıyarak (`±k`) dünyadaki tüm doğrusal fonksiyonları üretiriz.",
+      "svgHtml": "<svg viewBox=\"0 0 640 232\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:14px;background:#0f172a;display:block;margin:0 auto;\">\n    <defs><clipPath id=\"gclip\"><rect x=\"65\" y=\"40\" width=\"290\" height=\"175\"/></clipPath></defs>\n    <text x=\"320\" y=\"28\" fill=\"#f8fafc\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\">Referans Doğrusal Fonksiyon: f(x) = x</text>\n    <rect x=\"65\" y=\"40\" width=\"290\" height=\"175\" fill=\"#1e293b\" rx=\"8\"/>\n    <line x1=\"65\" y1=\"125\" x2=\"355\" y2=\"125\" stroke=\"#94a3b8\" stroke-width=\"1.8\"/>\n    <line x1=\"210\" y1=\"40\" x2=\"210\" y2=\"215\" stroke=\"#94a3b8\" stroke-width=\"1.8\"/>\n    <g clip-path=\"url(#gclip)\">\n      <line x1=\"78\" y1=\"257\" x2=\"342\" y2=\"-7\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/>\n      <line x1=\"78.0\" y1=\"257.0\" x2=\"342.0\" y2=\"-7.0\" stroke=\"#38bdf8\" stroke-width=\"3.5\"/>\n    </g>\n    <circle cx=\"210\" cy=\"125.0\" r=\"5.5\" fill=\"#38bdf8\"/>\n    <circle cx=\"210.0\" cy=\"125\" r=\"6\" fill=\"#10b981\"/>\n    <text x=\"382\" y=\"82\" fill=\"#f59e0b\" font-size=\"15\" font-weight=\"700\" font-family=\"system-ui,sans-serif\">• Eğim: m = 1</text>\n    <text x=\"382\" y=\"114\" fill=\"#38bdf8\" font-size=\"15\" font-family=\"system-ui,sans-serif\">• y-kesimi: (0, 0)</text>\n    <text x=\"382\" y=\"146\" fill=\"#10b981\" font-size=\"15\" font-family=\"system-ui,sans-serif\">• Sıfırı: x = 0</text>\n    <text x=\"382\" y=\"178\" fill=\"#cbd5e1\" font-size=\"14\" font-family=\"system-ui,sans-serif\">• Yön: Artan (m > 0)</text>\n    </svg>"
+    },
+    {
+      "id": "u3_l4",
+      "phase": "prep",
+      "type": "activity",
+      "title": "Ön Sezgi: Artan mı, Azalan mı?",
+      "funIntro": "Grafiğe soldan sağa baktığında çizgi yukarı tırmanıyorsa fonksiyon artandır!",
+      "svgHtml": "<svg viewBox=\"0 0 640 232\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:14px;background:#0f172a;display:block;margin:0 auto;\">\n    <defs><clipPath id=\"gclip\"><rect x=\"65\" y=\"40\" width=\"290\" height=\"175\"/></clipPath></defs>\n    <text x=\"320\" y=\"28\" fill=\"#f8fafc\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\">g(x) = −2x + 4 Grafiği</text>\n    <rect x=\"65\" y=\"40\" width=\"290\" height=\"175\" fill=\"#1e293b\" rx=\"8\"/>\n    <line x1=\"65\" y1=\"125\" x2=\"355\" y2=\"125\" stroke=\"#94a3b8\" stroke-width=\"1.8\"/>\n    <line x1=\"210\" y1=\"40\" x2=\"210\" y2=\"215\" stroke=\"#94a3b8\" stroke-width=\"1.8\"/>\n    <g clip-path=\"url(#gclip)\">\n      <line x1=\"78\" y1=\"257\" x2=\"342\" y2=\"-7\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/>\n      <line x1=\"78.0\" y1=\"-227.0\" x2=\"342.0\" y2=\"301.0\" stroke=\"#f43f5e\" stroke-width=\"3.5\"/>\n    </g>\n    <circle cx=\"210\" cy=\"37.0\" r=\"5.5\" fill=\"#38bdf8\"/>\n    <circle cx=\"254.0\" cy=\"125\" r=\"6\" fill=\"#10b981\"/>\n    <text x=\"382\" y=\"82\" fill=\"#f59e0b\" font-size=\"15\" font-weight=\"700\" font-family=\"system-ui,sans-serif\">• Eğim: m = -2</text>\n    <text x=\"382\" y=\"114\" fill=\"#38bdf8\" font-size=\"15\" font-family=\"system-ui,sans-serif\">• y-kesimi: (0, 4)</text>\n    <text x=\"382\" y=\"146\" fill=\"#10b981\" font-size=\"15\" font-family=\"system-ui,sans-serif\">• Sıfırı: x = 2</text>\n    <text x=\"382\" y=\"178\" fill=\"#cbd5e1\" font-size=\"14\" font-family=\"system-ui,sans-serif\">• Yön: Azalan (m < 0)</text>\n    </svg>",
+      "activity": {
+        "type": "tf",
+        "prompt": "`g(x) = −2x + 4` fonksiyonu `x` büyüdükçe değeri küçüldüğü için **azalan** bir fonksiyondur.",
+        "answer": true,
+        "hint": "Eğim katsayısı `a = −2 < 0` olduğuna dikkat et.",
+        "explanation": "Doğru! `a < 0` olduğundan soldan sağa doğru grafik aşağı iner, yani fonksiyon azalandır."
+      }
+    },
+    {
+      "id": "u3_l5",
+      "phase": "prep",
+      "type": "activity",
+      "title": "Keşif Bulmacası: Fonksiyonların Dili",
+      "funIntro": "Doğrusal fonksiyonların nitel özelliklerini anlatan 5 terimi bulalım!",
+      "image": "assets/img/g9_mat_u3_hero.webp",
+      "imageCaption": "Tanım kümesi, eğim ve sıfır noktası her grafiği okumayı kolaylaştırır.",
+      "activity": {
+        "type": "crossword",
+        "mode": "discovery",
+        "prompt": "5 anahtar fonksiyon terimini keşfet.",
+        "entries": [
+          {
+            "num": 1,
+            "word": "EGIM",
+            "icon": "📐",
+            "clue": "Doğrunun yatay eksene göre dikliğini ve değişim hızını gösteren katsayı (`a`)"
+          },
+          {
+            "num": 2,
+            "word": "SIFIR",
+            "icon": "🎯",
+            "clue": "`g(x) = 0` yapan, yani grafiğin x-eksenini kestiği `x` değeri"
+          },
+          {
+            "num": 3,
+            "word": "ARTAN",
+            "icon": "📈",
+            "clue": "`x` büyüdükçe `g(x)` değerinin de büyüdüğü fonksiyon özelliği"
+          },
+          {
+            "num": 4,
+            "word": "SABIT",
+            "icon": "➖",
+            "clue": "Eğimi 0 olan ve her girdi için aynı çıktıyı veren fonksiyon (`g(x) = c`)"
+          },
+          {
+            "num": 5,
+            "word": "TANIM",
+            "icon": "🚪",
+            "clue": "Fonksiyona girebilen tüm geçerli `x` değerlerinin oluşturduğu küme"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u3_l6",
+      "phase": "lesson",
+      "type": "concept",
+      "title": "Doğrusal Dönüşümler: g(x) = a · f(x ± r) ± k",
+      "body": "Referans `f(x) = x` fonksiyonuna uygulanan her parametre grafiği öngörülebilir biçimde dönüştürür:",
+      "tableHtml": "<table class='jjj-table'><thead><tr><th>Parametre</th><th>Grafik Etkisi</th><th>Örnek</th></tr></thead><tbody><tr><td>`a > 0`</td><td>Artan doğru (`|a|` büyüdükçe dikleşir)</td><td>`g(x) = 3x`</td></tr><tr><td>`a < 0`</td><td>x-eksenine göre yansır, azalan olur</td><td>`g(x) = −2x`</td></tr><tr><td>`a = 0`</td><td>Yatay sabit fonksiyon</td><td>`g(x) = 5`</td></tr><tr><td>`± k`</td><td>Grafiği `k` birim yukarı (`+`) veya aşağı (`−`) öteler</td><td>`g(x) = x + 4`</td></tr></tbody></table>",
+      "formulaBoxHtml": "<strong>Genel Doğrusal Biçim:</strong> `g(x) = a·x + b` (`a ≠ 0`). y-eksenini `(0, b)` noktasında, x-eksenini `(−b/a, 0)` noktasında keser."
+    },
+    {
+      "id": "u3_l7",
+      "phase": "lesson",
+      "type": "concept",
+      "title": "Nitel Özellikler: Sıfır, İşaret ve Bire Birlik",
+      "body": "`g(x) = a·x + b` (`a ≠ 0`) fonksiyonunun grafiği x-eksenini tam **bir noktada** (`x_0 = −b/a`) keser. Bu noktaya fonksiyonun **sıfırı** denir. Grafik x-ekseninin üstündeyken `g(x) > 0` (pozitif), altındayken `g(x) < 0` (negatif) işaretlidir.",
+      "svgHtml": "<svg viewBox=\"0 0 640 232\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:14px;background:#0f172a;display:block;margin:0 auto;\">\n    <defs><clipPath id=\"gclip\"><rect x=\"65\" y=\"40\" width=\"290\" height=\"175\"/></clipPath></defs>\n    <text x=\"320\" y=\"28\" fill=\"#f8fafc\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\">g(x) = 2x − 4: Sıfırı x = 2, İşareti (− / +)</text>\n    <rect x=\"65\" y=\"40\" width=\"290\" height=\"175\" fill=\"#1e293b\" rx=\"8\"/>\n    <line x1=\"65\" y1=\"125\" x2=\"355\" y2=\"125\" stroke=\"#94a3b8\" stroke-width=\"1.8\"/>\n    <line x1=\"210\" y1=\"40\" x2=\"210\" y2=\"215\" stroke=\"#94a3b8\" stroke-width=\"1.8\"/>\n    <g clip-path=\"url(#gclip)\">\n      <line x1=\"78\" y1=\"257\" x2=\"342\" y2=\"-7\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/>\n      <line x1=\"78.0\" y1=\"477.0\" x2=\"342.0\" y2=\"-51.0\" stroke=\"#f59e0b\" stroke-width=\"3.5\"/>\n    </g>\n    <circle cx=\"210\" cy=\"213.0\" r=\"5.5\" fill=\"#38bdf8\"/>\n    <circle cx=\"254.0\" cy=\"125\" r=\"6\" fill=\"#10b981\"/>\n    <text x=\"382\" y=\"82\" fill=\"#f59e0b\" font-size=\"15\" font-weight=\"700\" font-family=\"system-ui,sans-serif\">• Eğim: m = 2</text>\n    <text x=\"382\" y=\"114\" fill=\"#38bdf8\" font-size=\"15\" font-family=\"system-ui,sans-serif\">• y-kesimi: (0, -4)</text>\n    <text x=\"382\" y=\"146\" fill=\"#10b981\" font-size=\"15\" font-family=\"system-ui,sans-serif\">• Sıfırı: x = 2</text>\n    <text x=\"382\" y=\"178\" fill=\"#cbd5e1\" font-size=\"14\" font-family=\"system-ui,sans-serif\">• Yön: Artan (m > 0)</text>\n    </svg>",
+      "ideaCards": [
+        {
+          "icon": "🎯",
+          "title": "Bire Birlik",
+          "text": "`a ≠ 0` olan her doğrusal fonksiyon bire birdir (farklı x'ler farklı y'lere gider). Sabit fonksiyon (`a=0`) bire bir değildir!"
+        },
+        {
+          "icon": "🏔️",
+          "title": "Maksimum / Minimum",
+          "text": "Tanım kümesi tüm `ℝ` ise doğrusal fonksiyonun en büyük/en küçük değeri yoktur; ancak `[m, n]` kapalı aralığında sınır uçlarda maks ve min oluşur!"
+        }
+      ]
+    },
+    {
+      "id": "u3_l8",
+      "phase": "lesson",
+      "type": "concept",
+      "title": "İşaret Tablosu ve Parçalı Gösterim",
+      "body": "Doğrusal bir fonksiyonun hangi aralıkta pozitif, hangi aralıkta negatif olduğunu **işaret tablosu** ile özetleriz. Gerçek yaşamda kademeli elektrik/su tarifeleri gibi durumlar ise **parçalı doğrusal fonksiyonla** yazılır.",
+      "tableHtml": "<table class='jjj-table'><thead><tr><th>`x` Aralığı</th><th>`(−∞, 2)`</th><th>`x = 2`</th><th>`(2, ∞)`</th></tr></thead><tbody><tr><td>`g(x) = 2x − 4` İşareti</td><td>`−` (Negatif)</td><td>`0` (Sıfır)</td><td>`+` (Pozitif)</td></tr></tbody></table>",
+      "formulaBoxHtml": "<strong>İpucu:</strong> `x_0` kökünün sağında daima `a` (eğim) ile aynı işaret, solunda ise zıt işaret bulunur!"
+    },
+    {
+      "id": "u3_l9",
+      "phase": "lesson",
+      "type": "liveSim",
+      "title": "Sanal Laboratuvar: Doğrusal Fonksiyon Kaşifi",
+      "body": "Eğim (`a`) ve dikey kayma (`b`) sürgülerini kullanarak referans `f(x) = x` doğrusunu hedef doğruya dönüştür!",
+      "liveSim": {
+        "scene": "g9_linear_explorer",
+        "title": "Doğrusal Fonksiyon Dönüşüm Laboratuvarı",
+        "mission": {
+          "targetSlope": -2,
+          "targetIntercept": 4,
+          "prompt": "g(x) = −2x + 4 azalan doğrusunu kur (a = −2, b = 4) ve sıfırının x = 2 olduğunu gözlemle."
+        }
+      }
+    },
+    {
+      "id": "u3_l10",
+      "phase": "lesson",
+      "type": "activity",
+      "title": "Anında Kontrol: Kapalı Aralıkta Maksimum ve Minimum",
+      "funIntro": "Artan fonksiyonda en büyük değer sağ uçta, azalan fonksiyonda sol uçta çıkar!",
+      "svgHtml": "<svg viewBox=\"0 0 640 232\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:14px;background:#0f172a;display:block;margin:0 auto;\">\n    <defs><clipPath id=\"gclip\"><rect x=\"65\" y=\"40\" width=\"290\" height=\"175\"/></clipPath></defs>\n    <text x=\"320\" y=\"28\" fill=\"#f8fafc\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\">g(x) = 3x − 1, Tanım Kümesi: [−1, 4]</text>\n    <rect x=\"65\" y=\"40\" width=\"290\" height=\"175\" fill=\"#1e293b\" rx=\"8\"/>\n    <line x1=\"65\" y1=\"125\" x2=\"355\" y2=\"125\" stroke=\"#94a3b8\" stroke-width=\"1.8\"/>\n    <line x1=\"210\" y1=\"40\" x2=\"210\" y2=\"215\" stroke=\"#94a3b8\" stroke-width=\"1.8\"/>\n    <g clip-path=\"url(#gclip)\">\n      <line x1=\"78\" y1=\"257\" x2=\"342\" y2=\"-7\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/>\n      <line x1=\"78.0\" y1=\"543.0\" x2=\"342.0\" y2=\"-249.0\" stroke=\"#f59e0b\" stroke-width=\"3.5\"/>\n    </g>\n    <circle cx=\"210\" cy=\"147.0\" r=\"5.5\" fill=\"#38bdf8\"/>\n    <circle cx=\"217.3\" cy=\"125\" r=\"6\" fill=\"#10b981\"/>\n    <text x=\"382\" y=\"82\" fill=\"#f59e0b\" font-size=\"15\" font-weight=\"700\" font-family=\"system-ui,sans-serif\">• Eğim: m = 3</text>\n    <text x=\"382\" y=\"114\" fill=\"#38bdf8\" font-size=\"15\" font-family=\"system-ui,sans-serif\">• y-kesimi: (0, -1)</text>\n    <text x=\"382\" y=\"146\" fill=\"#10b981\" font-size=\"15\" font-family=\"system-ui,sans-serif\">• Sıfırı: x = 0.333333</text>\n    <text x=\"382\" y=\"178\" fill=\"#cbd5e1\" font-size=\"14\" font-family=\"system-ui,sans-serif\">• Yön: Artan (m > 0)</text>\n    </svg>",
+      "activity": {
+        "type": "numeric",
+        "prompt": "`g: [−1, 4] → ℝ`, `g(x) = 3x − 1` fonksiyonunun alabileceği **en büyük (maksimum)** değer kaçtır?",
+        "answer": 11,
+        "tolerance": 0,
+        "hint": "Fonksiyon artan olduğu için en büyük değer `x = 4` uç noktasında elde edilir.",
+        "solutionSteps": [
+          "`a = 3 > 0` → fonksiyon artandır.",
+          "Maksimum değer `g(4) = 3·4 − 1 = 11` olur."
+        ],
+        "explanation": "Artan doğrusal fonksiyonun `[−1, 4]` aralığındaki görüntü kümesi `[−4, 11]`, maksimum değeri `11` olur."
+      }
+    },
+    {
+      "id": "u3_l11",
+      "phase": "lesson",
+      "type": "summary",
+      "title": "Özet Kartı: Doğrusal Fonksiyonlar",
+      "body": "Artık bir doğrusal fonksiyonun formülüne bakıp grafiğini ve tüm nitel özelliklerini saniyeler içinde okuyabilirsin.",
+      "image": "assets/img/g9_mat_u3_mountain_temp.webp",
+      "imageCaption": "Doğrusal fonksiyonlar fizik, ekonomi ve günlük yaşam değişimlerinin temel modelidir.",
+      "cheatSheetHtml": "<ul><li><strong>Referans:</strong> `f(x) = x` → Dönüşüm: `g(x) = a·x + b`.</li><li><strong>Sıfır:</strong> `g(x) = 0 ⇒ x = −b/a`.</li><li><strong>Yön:</strong> `a > 0` artan, `a < 0` azalan, `a = 0` sabit.</li><li><strong>İşaret:</strong> Sıfırın sağında `a`'nın işareti, solunda zıt işaret.</li></ul>"
+    }
+  ],
+  "assetManifest": {
+    "manifestEntry": {
+      "unitKey": "G9-MAT-U3",
+      "title": "2. Tema (Bölüm 1): Doğrusal Fonksiyonlar",
+      "weeks": [
+        9,
+        12
+      ],
+      "lessonFile": "data/G9-MAT-U3-LESSON.json",
+      "practiceFile": "data/G9-MAT-U3-PRACTICE.json",
+      "quizFile": "data/G9-MAT-U3-QUIZ.json"
+    },
+    "images": [
+      {
+        "file": "assets/img/g9_mat_u3_hero.webp",
+        "ratio": "16:9",
+        "textFree": true,
+        "nanoBananaPrompt": "Sleek electric high-speed train gliding across sunlit coastal viaduct bridge, 3D illustration, no text"
+      },
+      {
+        "file": "assets/img/g9_mat_u3_mountain_temp.webp",
+        "ratio": "16:9",
+        "textFree": true,
+        "nanoBananaPrompt": "Scenic mountain slope from green valley to snowy peak with red cable car ascending straight line, 3D art, no text"
+      }
+    ],
+    "audioScripts": [],
+    "interactiveElements": [
+      "g9_linear_explorer",
+      "crossword:discovery",
+      "PhET"
+    ]
+  }
+}

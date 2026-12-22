@@ -1,0 +1,445 @@
+{
+  "meta": {
+    "title": "2. Tema (Bölüm 2) Alıştırmalar: Mutlak Değer ve Eşitsizlikler",
+    "grade": "9",
+    "subject": "Matematik",
+    "subjectId": "MAT",
+    "lang": "tr",
+    "unitKey": "G9-MAT-U4",
+    "theme": "2. Tema — Nicelikler ve Değişimler",
+    "outcomes": [
+      "MAT.9.2.2",
+      "MAT.9.2.3"
+    ],
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır."
+  },
+  "slides": [
+    {
+      "id": "u4_p1",
+      "type": "activity",
+      "title": "Tepe Noktası Bulma",
+      "funIntro": "V grafiğinin kırıldığı tam koordinatı bulalım!",
+      "svgHtml": "<svg viewBox=\"0 0 640 232\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:14px;background:#0f172a;display:block;margin:0 auto;\">\n    <defs><clipPath id=\"aclip\"><rect x=\"65\" y=\"40\" width=\"290\" height=\"175\"/></clipPath></defs>\n    <text x=\"320\" y=\"28\" fill=\"#f8fafc\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\">m(x) = |x + 3| + 4</text>\n    <rect x=\"65\" y=\"40\" width=\"290\" height=\"175\" fill=\"#1e293b\" rx=\"8\"/>\n    <line x1=\"65\" y1=\"142\" x2=\"355\" y2=\"142\" stroke=\"#94a3b8\" stroke-width=\"1.8\"/>\n    <line x1=\"210\" y1=\"40\" x2=\"210\" y2=\"215\" stroke=\"#94a3b8\" stroke-width=\"1.8\"/>\n    <g clip-path=\"url(#aclip)\">\n      \n      <polyline points=\"78.0,-12.0 144.0,54.0 342.0,-144.0\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"3.5\"/>\n    </g>\n    <circle cx=\"144.0\" cy=\"54.0\" r=\"6\" fill=\"#f43f5e\"/>\n    <text x=\"382\" y=\"84\" fill=\"#f43f5e\" font-size=\"15\" font-weight=\"700\" font-family=\"system-ui,sans-serif\">• Tepe Noktası: T(-3, 4)</text>\n    <text x=\"382\" y=\"116\" fill=\"#cbd5e1\" font-size=\"15\" font-family=\"system-ui,sans-serif\">• Simetri Ekseni: x = -3</text>\n    <text x=\"382\" y=\"148\" fill=\"#10b981\" font-size=\"15\" font-family=\"system-ui,sans-serif\">• Görüntü: [4, ∞)</text>\n    <text x=\"382\" y=\"180\" fill=\"#38bdf8\" font-size=\"14\" font-family=\"system-ui,sans-serif\">• Minimum değer: 4</text>\n    </svg>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "`m(x) = |x + 3| + 4` fonksiyonunun tepe noktası aşağıdakilerden hangisidir?",
+        "options": [
+          "`(3, 4)`",
+          "`(−3, 4)`",
+          "`(−3, −4)`",
+          "`(4, −3)`"
+        ],
+        "answerIndex": 1,
+        "hint": "Mutlak değerin içini 0 yapan `x` değerini bul: `x + 3 = 0 ⇒ x = −3`.",
+        "solutionSteps": [
+          "`x = −3` için `m(−3) = 0 + 4 = 4`.",
+          "Tepe noktası `T(−3, 4)`."
+        ],
+        "explanation": "Kırılma noktası `x = −3`, minimum değer `4` olduğundan `T(−3, 4)` olur."
+      }
+    },
+    {
+      "id": "u4_p2",
+      "type": "activity",
+      "title": "Mutlak Değerli Denklem Kökleri Toplamı",
+      "funIntro": "İki kökü bul ve topla!",
+      "svgHtml": "<svg viewBox=\"0 0 640 232\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:14px;background:#0f172a;display:block;margin:0 auto;\">\n    <defs><clipPath id=\"aclip\"><rect x=\"65\" y=\"40\" width=\"290\" height=\"175\"/></clipPath></defs>\n    <text x=\"320\" y=\"28\" fill=\"#f8fafc\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\">|x − 4| = 5</text>\n    <rect x=\"65\" y=\"40\" width=\"290\" height=\"175\" fill=\"#1e293b\" rx=\"8\"/>\n    <line x1=\"65\" y1=\"142\" x2=\"355\" y2=\"142\" stroke=\"#94a3b8\" stroke-width=\"1.8\"/>\n    <line x1=\"210\" y1=\"40\" x2=\"210\" y2=\"215\" stroke=\"#94a3b8\" stroke-width=\"1.8\"/>\n    <g clip-path=\"url(#aclip)\">\n      <line x1=\"65\" y1=\"32.0\" x2=\"355\" y2=\"32.0\" stroke=\"#38bdf8\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/>\n      <polyline points=\"78.0,-78.0 298.0,142.0 342.0,98.0\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"3.5\"/>\n    </g>\n    <circle cx=\"298.0\" cy=\"142.0\" r=\"6\" fill=\"#f43f5e\"/>\n    <text x=\"382\" y=\"84\" fill=\"#f43f5e\" font-size=\"15\" font-weight=\"700\" font-family=\"system-ui,sans-serif\">• Tepe Noktası: T(4, 0)</text>\n    <text x=\"382\" y=\"116\" fill=\"#cbd5e1\" font-size=\"15\" font-family=\"system-ui,sans-serif\">• Simetri Ekseni: x = 4</text>\n    <text x=\"382\" y=\"148\" fill=\"#10b981\" font-size=\"15\" font-family=\"system-ui,sans-serif\">• Görüntü: [0, ∞)</text>\n    <text x=\"382\" y=\"180\" fill=\"#38bdf8\" font-size=\"14\" font-family=\"system-ui,sans-serif\">• Minimum değer: 0</text>\n    </svg>",
+      "activity": {
+        "type": "numeric",
+        "prompt": "`|2x − 6| = 10` denkleminin köklerinin toplamı kaçtır?",
+        "answer": 6,
+        "tolerance": 0,
+        "hint": "`2x − 6 = 10` ve `2x − 6 = −10` denklemlerini ayrı ayrı çöz.",
+        "solutionSteps": [
+          "`2x − 6 = 10 ⇒ x_1 = 8`.",
+          "`2x − 6 = −10 ⇒ x_2 = −2`.",
+          "Toplam: `8 + (−2) = 6`."
+        ],
+        "explanation": "Kökler `8` ve `−2`, toplamları `6` olur (simetri ekseni `x = 3`'ün iki katı!)."
+      }
+    },
+    {
+      "id": "u4_p3",
+      "type": "activity",
+      "title": "Ters V Grafiği: Maksimum Değer",
+      "funIntro": "Mutlak değerin önündeki eksi işareti V'yi ters çevirir!",
+      "svgHtml": "<svg viewBox=\"0 0 640 232\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:14px;background:#0f172a;display:block;margin:0 auto;\">\n    <defs><clipPath id=\"aclip\"><rect x=\"65\" y=\"40\" width=\"290\" height=\"175\"/></clipPath></defs>\n    <text x=\"320\" y=\"28\" fill=\"#f8fafc\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\">m(x) = −|x − 1| + 5</text>\n    <rect x=\"65\" y=\"40\" width=\"290\" height=\"175\" fill=\"#1e293b\" rx=\"8\"/>\n    <line x1=\"65\" y1=\"142\" x2=\"355\" y2=\"142\" stroke=\"#94a3b8\" stroke-width=\"1.8\"/>\n    <line x1=\"210\" y1=\"40\" x2=\"210\" y2=\"215\" stroke=\"#94a3b8\" stroke-width=\"1.8\"/>\n    <g clip-path=\"url(#aclip)\">\n      \n      <polyline points=\"78.0,186.0 232.0,32.0 342.0,142.0\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"3.5\"/>\n    </g>\n    <circle cx=\"232.0\" cy=\"32.0\" r=\"6\" fill=\"#f43f5e\"/>\n    <text x=\"382\" y=\"84\" fill=\"#f43f5e\" font-size=\"15\" font-weight=\"700\" font-family=\"system-ui,sans-serif\">• Tepe Noktası: T(1, 5)</text>\n    <text x=\"382\" y=\"116\" fill=\"#cbd5e1\" font-size=\"15\" font-family=\"system-ui,sans-serif\">• Simetri Ekseni: x = 1</text>\n    <text x=\"382\" y=\"148\" fill=\"#10b981\" font-size=\"15\" font-family=\"system-ui,sans-serif\">• Görüntü: (-∞, 5]</text>\n    <text x=\"382\" y=\"180\" fill=\"#38bdf8\" font-size=\"14\" font-family=\"system-ui,sans-serif\">• Maksimum değer: 5</text>\n    </svg>",
+      "activity": {
+        "type": "numeric",
+        "prompt": "`m(x) = −|x − 1| + 5` fonksiyonunun alabileceği **en büyük (maksimum)** değer kaçtır?",
+        "answer": 5,
+        "tolerance": 0,
+        "hint": "`−|x − 1|` en fazla `0` olabilir.",
+        "solutionSteps": [
+          "`x = 1` için `m(1) = 0 + 5 = 5`."
+        ],
+        "explanation": "Görüntü kümesi `(−∞, 5]` olduğundan maksimum değer `5` olur."
+      }
+    },
+    {
+      "id": "u4_p4",
+      "type": "activity",
+      "title": "Eşitsizlik Çözüm Kümesi",
+      "funIntro": "Küçük eşit (`≤`) olunca iki sınırın arasında kalırız!",
+      "svgHtml": "<svg viewBox=\"0 0 640 200\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:14px;background:#0f172a;display:block;margin:0 auto;\"><text x=\"320\" y=\"36\" fill=\"#f8fafc\" font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\">|x − 2| ≤ 4 Çözüm Aralığı</text><line x1=\"40\" y1=\"140\" x2=\"600\" y2=\"140\" stroke=\"#64748b\" stroke-width=\"3\"/><polygon points=\"602,140 590,134 590,146\" fill=\"#64748b\"/><polygon points=\"38,140 50,134 50,146\" fill=\"#64748b\"/><line x1=\"64\" y1=\"133\" x2=\"64\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"64\" y=\"166\" fill=\"#cbd5e1\" font-size=\"12\" text-anchor=\"middle\" font-family=\"monospace\">-8</text><line x1=\"96\" y1=\"133\" x2=\"96\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"128\" y1=\"133\" x2=\"128\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"128\" y=\"166\" fill=\"#cbd5e1\" font-size=\"12\" text-anchor=\"middle\" font-family=\"monospace\">-6</text><line x1=\"160\" y1=\"133\" x2=\"160\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"192\" y1=\"133\" x2=\"192\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"192\" y=\"166\" fill=\"#cbd5e1\" font-size=\"12\" text-anchor=\"middle\" font-family=\"monospace\">-4</text><line x1=\"224\" y1=\"133\" x2=\"224\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"256\" y1=\"133\" x2=\"256\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"256\" y=\"166\" fill=\"#cbd5e1\" font-size=\"12\" text-anchor=\"middle\" font-family=\"monospace\">-2</text><line x1=\"288\" y1=\"133\" x2=\"288\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"320\" y1=\"133\" x2=\"320\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"320\" y=\"166\" fill=\"#cbd5e1\" font-size=\"12\" text-anchor=\"middle\" font-family=\"monospace\">0</text><line x1=\"352\" y1=\"133\" x2=\"352\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"384\" y1=\"133\" x2=\"384\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"384\" y=\"166\" fill=\"#cbd5e1\" font-size=\"12\" text-anchor=\"middle\" font-family=\"monospace\">2</text><line x1=\"416\" y1=\"133\" x2=\"416\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"448\" y1=\"133\" x2=\"448\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"448\" y=\"166\" fill=\"#cbd5e1\" font-size=\"12\" text-anchor=\"middle\" font-family=\"monospace\">4</text><line x1=\"480\" y1=\"133\" x2=\"480\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"512\" y1=\"133\" x2=\"512\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"512\" y=\"166\" fill=\"#cbd5e1\" font-size=\"12\" text-anchor=\"middle\" font-family=\"monospace\">6</text><line x1=\"544\" y1=\"133\" x2=\"544\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"576\" y1=\"133\" x2=\"576\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"576\" y=\"166\" fill=\"#cbd5e1\" font-size=\"12\" text-anchor=\"middle\" font-family=\"monospace\">8</text><rect x=\"256\" y=\"122\" width=\"256\" height=\"36\" fill=\"#f59e0b\" fill-opacity=\"0.22\" rx=\"6\"/><line x1=\"256\" y1=\"140\" x2=\"512\" y2=\"140\" stroke=\"#f59e0b\" stroke-width=\"6\"/><circle cx=\"256\" cy=\"140\" r=\"8\" fill=\"#f59e0b\" stroke=\"#f59e0b\" stroke-width=\"3\"/><circle cx=\"512\" cy=\"140\" r=\"8\" fill=\"#f59e0b\" stroke=\"#f59e0b\" stroke-width=\"3\"/><line x1=\"384\" y1=\"96\" x2=\"384\" y2=\"140\" stroke=\"#38bdf8\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><text x=\"384\" y=\"90\" fill=\"#38bdf8\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\">Merkez: 2</text></svg>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "`|2x − 4| ≤ 8` eşitsizliğinin çözüm kümesi hangisidir?",
+        "options": [
+          "`[−2, 6]`",
+          "`(−2, 6)`",
+          "`[−4, 4]`",
+          "`[−6, 2]`"
+        ],
+        "answerIndex": 0,
+        "hint": "`−8 ≤ 2x − 4 ≤ 8` eşitsizliğine 4 ekleyip 2'ye böl.",
+        "solutionSteps": [
+          "`−4 ≤ 2x ≤ 12`",
+          "`−2 ≤ x ≤ 6` → `[−2, 6]`."
+        ],
+        "explanation": "Çözüm kümesi `[−2, 6]` kapalı aralığıdır."
+      }
+    },
+    {
+      "id": "u4_p5",
+      "type": "activity",
+      "title": "Denklem Çözüm Sayısı Sınıflandırması",
+      "funIntro": "Her denklemin kaç gerçek kökü var? Doğru kutuya yerleştir!",
+      "image": "assets/img/g9_mat_u4_hero.webp",
+      "imageCaption": "Yatay doğrunun V grafiğini kaç noktada kestiğini düşün!",
+      "activity": {
+        "type": "sortBuckets",
+        "prompt": "Denklemleri gerçek kök sayısına göre ayır.",
+        "buckets": [
+          {
+            "id": "iki",
+            "label": "2 Kök"
+          },
+          {
+            "id": "bir",
+            "label": "1 Kök"
+          },
+          {
+            "id": "yok",
+            "label": "Çözüm Yok (∅)"
+          }
+        ],
+        "items": [
+          {
+            "label": "`|x − 2| = 5`",
+            "bucket": "iki",
+            "bucketId": "iki"
+          },
+          {
+            "label": "`|3x + 1| = 0`",
+            "bucket": "bir",
+            "bucketId": "bir"
+          },
+          {
+            "label": "`|x + 4| = −2`",
+            "bucket": "yok",
+            "bucketId": "yok"
+          },
+          {
+            "label": "`|x| − 3 = 1`",
+            "bucket": "iki",
+            "bucketId": "iki"
+          },
+          {
+            "label": "`|2x − 8| + 5 = 2`",
+            "bucket": "yok",
+            "bucketId": "yok"
+          },
+          {
+            "label": "`|5 − x| = 0`",
+            "bucket": "bir",
+            "bucketId": "bir"
+          }
+        ],
+        "hint": "`|2x − 8| + 5 = 2 ⇒ |2x − 8| = −3` olur!",
+        "solutionSteps": [
+          "Sağ taraf `>0` ise 2 kök, `=0` ise 1 kök, `<0` ise çözüm yok."
+        ],
+        "explanation": "Mutlak değer yalnız bırakıldıktan sonra sağ tarafın işareti kök sayısını belirler."
+      }
+    },
+    {
+      "id": "u4_p6",
+      "type": "activity",
+      "title": "3 Satırlı Problem: Kalite Kontrol Toleransı",
+      "funIntro": "Bir fabrikada üretilen metal millerin çapı 50 mm ± 0,4 mm toleransla onaylanıyor!",
+      "image": "assets/img/g9_mat_u4_billiards.webp",
+      "imageCaption": "Endüstriyel tolerans sınırları mutlak değerli eşitsizliklerle yazılır.",
+      "activity": {
+        "type": "problem3line",
+        "prompt": "Hedef ağırlığı `500` g olan bir pakette en fazla `15` g sapmaya izin veriliyor (`|x − 500| ≤ 15`). İzin verilen **en ağır** paket kaç gramdır?",
+        "line1": [
+          {
+            "t": "text",
+            "v": "−15 ≤ x − "
+          },
+          {
+            "t": "slot",
+            "id": "s1",
+            "options": [
+              "500",
+              "15",
+              "485"
+            ],
+            "answer": "500"
+          },
+          {
+            "t": "text",
+            "v": " ≤ "
+          },
+          {
+            "t": "slot",
+            "id": "s2",
+            "options": [
+              "15",
+              "500",
+              "30"
+            ],
+            "answer": "15"
+          }
+        ],
+        "line2": [
+          {
+            "t": "text",
+            "v": "485 ≤ x ≤ "
+          },
+          {
+            "t": "input",
+            "id": "i1",
+            "answer": "515"
+          }
+        ],
+        "line3": {
+          "label": "En Ağır Geçerli Paket:",
+          "answer": 515,
+          "tolerance": 0,
+          "unit": "g",
+          "unitOptions": [
+            "g",
+            "kg",
+            "cm",
+            "L"
+          ]
+        },
+        "hint": "`500 + 15 = 515` üst sınırdır.",
+        "solutionSteps": [
+          "`|x − 500| ≤ 15 ⇒ 485 ≤ x ≤ 515`.",
+          "En ağır paket `515` g."
+        ],
+        "explanation": "Üst sınır `500 + 15 = 515` gramdır."
+      }
+    },
+    {
+      "id": "u4_p7",
+      "type": "activity",
+      "title": "Doğrusal Eşitsizlik Karşılaştırması",
+      "funIntro": "Hangi aşamada A planı B planından daha ekonomik olur?",
+      "tableHtml": "<table class='jjj-table'><thead><tr><th>Plan</th><th>Maliyet Fonksiyonu</th></tr></thead><tbody><tr><td>Plan A</td><td>`A(x) = 40 + 5x`</td></tr><tr><td>Plan B</td><td>`B(x) = 100 + 2x`</td></tr></tbody></table>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "`A(x) < B(x)` eşitsizliğini sağlayan `x` değerleri aşağıdakilerden hangisidir?",
+        "options": [
+          "`x < 20`",
+          "`x > 20`",
+          "`x < 30`",
+          "`x > 15`"
+        ],
+        "answerIndex": 0,
+        "hint": "`40 + 5x < 100 + 2x ⇒ 3x < 60`.",
+        "solutionSteps": [
+          "`5x − 2x < 100 − 40`",
+          "`3x < 60 ⇒ x < 20`."
+        ],
+        "explanation": "`x < 20` için Plan A daha ekonomiktir."
+      }
+    },
+    {
+      "id": "u4_p8",
+      "type": "activity",
+      "title": "Doğru mu Yanlış mı: Simetri Ekseni",
+      "funIntro": "Simetri eksenine eşit uzaklıktaki noktaların görüntüleri daima eşittir!",
+      "svgHtml": "<svg viewBox=\"0 0 640 232\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:14px;background:#0f172a;display:block;margin:0 auto;\">\n    <defs><clipPath id=\"aclip\"><rect x=\"65\" y=\"40\" width=\"290\" height=\"175\"/></clipPath></defs>\n    <text x=\"320\" y=\"28\" fill=\"#f8fafc\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\">m(x) = |x − 3| − 2 (Simetri: x = 3)</text>\n    <rect x=\"65\" y=\"40\" width=\"290\" height=\"175\" fill=\"#1e293b\" rx=\"8\"/>\n    <line x1=\"65\" y1=\"142\" x2=\"355\" y2=\"142\" stroke=\"#94a3b8\" stroke-width=\"1.8\"/>\n    <line x1=\"210\" y1=\"40\" x2=\"210\" y2=\"215\" stroke=\"#94a3b8\" stroke-width=\"1.8\"/>\n    <g clip-path=\"url(#aclip)\">\n      \n      <polyline points=\"78.0,-12.0 276.0,186.0 342.0,120.0\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"3.5\"/>\n    </g>\n    <circle cx=\"276.0\" cy=\"186.0\" r=\"6\" fill=\"#f43f5e\"/>\n    <text x=\"382\" y=\"84\" fill=\"#f43f5e\" font-size=\"15\" font-weight=\"700\" font-family=\"system-ui,sans-serif\">• Tepe Noktası: T(3, -2)</text>\n    <text x=\"382\" y=\"116\" fill=\"#cbd5e1\" font-size=\"15\" font-family=\"system-ui,sans-serif\">• Simetri Ekseni: x = 3</text>\n    <text x=\"382\" y=\"148\" fill=\"#10b981\" font-size=\"15\" font-family=\"system-ui,sans-serif\">• Görüntü: [-2, ∞)</text>\n    <text x=\"382\" y=\"180\" fill=\"#38bdf8\" font-size=\"14\" font-family=\"system-ui,sans-serif\">• Minimum değer: -2</text>\n    </svg>",
+      "activity": {
+        "type": "tf",
+        "prompt": "`m(x) = |x − 3| − 2` fonksiyonunda `m(1) = m(5)` eşitliği doğrudur.",
+        "answer": true,
+        "hint": "1 ve 5 sayılarının simetri ekseni `x = 3`'e uzaklığına bak (ikisi de 2 birim!).",
+        "solutionSteps": [
+          "`m(1) = |−2| − 2 = 0`.",
+          "`m(5) = |2| − 2 = 0`."
+        ],
+        "explanation": "Doğru! 1 ve 5, `x = 3` eksenine göre simetrik olduğundan görüntüleri eşittir."
+      }
+    },
+    {
+      "id": "u4_p9",
+      "type": "activity",
+      "title": "Eşleştirme: Mutlak Değerli Özellikler",
+      "funIntro": "Fonksiyonları doğru görüntü kümeleriyle eşleştir!",
+      "image": "assets/img/g9_mat_u4_hero.webp",
+      "imageCaption": "Yukarı bakan V `[c, ∞)`, ters V `(−∞, c]` görüntü kümesine sahiptir.",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Her mutlak değer fonksiyonunu görüntü kümesiyle eşleştir.",
+        "pairs": [
+          {
+            "id": "a1",
+            "left": "`|x − 2| + 3`",
+            "right": "`[3, ∞)`"
+          },
+          {
+            "id": "a2",
+            "left": "`|x + 5| − 1`",
+            "right": "`[−1, ∞)`"
+          },
+          {
+            "id": "a3",
+            "left": "`−|x| + 4`",
+            "right": "`(−∞, 4]`"
+          },
+          {
+            "id": "a4",
+            "left": "`−|x − 1| − 2`",
+            "right": "`(−∞, −2]`"
+          }
+        ],
+        "hint": "Önündeki işaret `+` ise `[c, ∞)`, `−` ise `(−∞, c]` olur.",
+        "solutionSteps": [
+          "Sabit terim `c` en küçük veya en büyük sınırı belirler."
+        ],
+        "explanation": "Her fonksiyonun görüntü kümesi tepe noktasının ordinatıyla belirlenir."
+      }
+    },
+    {
+      "id": "u4_p10",
+      "type": "liveSim",
+      "title": "Laboratuvar Görevi: Tek Kök (Teğet) Durumu",
+      "funIntro": "Yatay doğruyu tam tepe noktasından geçirerek tek kök durumunu bizzat oluştur!",
+      "liveSim": {
+        "scene": "g9_abs_value_lab",
+        "title": "Mutlak Değer Laboratuvarı — Tek Kök Görevi",
+        "mission": {
+          "targetH": -1,
+          "targetC": 2,
+          "targetK": 2,
+          "prompt": "m(x) = |x + 1| + 2 fonksiyonunu y = 2 doğrusuyla tepe noktasında buluştur (h = −1, c = 2, k = 2)."
+        }
+      }
+    },
+    {
+      "id": "u4_p11",
+      "type": "activity",
+      "title": "Tanım Bulmacası: 2. Tema Final Kavramları",
+      "funIntro": "Tanımlardan kavramlara ulaş!",
+      "svgHtml": "<svg viewBox=\"0 0 640 232\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:14px;background:#0f172a;display:block;margin:0 auto;\">\n    <defs><clipPath id=\"aclip\"><rect x=\"65\" y=\"40\" width=\"290\" height=\"175\"/></clipPath></defs>\n    <text x=\"320\" y=\"28\" fill=\"#f8fafc\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\">Tanım Ustası: MAT.9.2.2 & 9.2.3</text>\n    <rect x=\"65\" y=\"40\" width=\"290\" height=\"175\" fill=\"#1e293b\" rx=\"8\"/>\n    <line x1=\"65\" y1=\"142\" x2=\"355\" y2=\"142\" stroke=\"#94a3b8\" stroke-width=\"1.8\"/>\n    <line x1=\"210\" y1=\"40\" x2=\"210\" y2=\"215\" stroke=\"#94a3b8\" stroke-width=\"1.8\"/>\n    <g clip-path=\"url(#aclip)\">\n      <line x1=\"65\" y1=\"98.0\" x2=\"355\" y2=\"98.0\" stroke=\"#38bdf8\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/>\n      <polyline points=\"78.0,10.0 210.0,142.0 342.0,10.0\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"3.5\"/>\n    </g>\n    <circle cx=\"210.0\" cy=\"142.0\" r=\"6\" fill=\"#f43f5e\"/>\n    <text x=\"382\" y=\"84\" fill=\"#f43f5e\" font-size=\"15\" font-weight=\"700\" font-family=\"system-ui,sans-serif\">• Tepe Noktası: T(0, 0)</text>\n    <text x=\"382\" y=\"116\" fill=\"#cbd5e1\" font-size=\"15\" font-family=\"system-ui,sans-serif\">• Simetri Ekseni: x = 0</text>\n    <text x=\"382\" y=\"148\" fill=\"#10b981\" font-size=\"15\" font-family=\"system-ui,sans-serif\">• Görüntü: [0, ∞)</text>\n    <text x=\"382\" y=\"180\" fill=\"#38bdf8\" font-size=\"14\" font-family=\"system-ui,sans-serif\">• Minimum değer: 0</text>\n    </svg>",
+      "activity": {
+        "type": "crossword",
+        "mode": "definition",
+        "prompt": "4 kavramı akademik tanımlarına göre yaz.",
+        "entries": [
+          {
+            "num": 1,
+            "word": "MINIMUM",
+            "icon": "⬇️",
+            "clue": "`m(x) = |x − h| + c` fonksiyonunun tepe noktasında aldığı en küçük değer"
+          },
+          {
+            "num": 2,
+            "word": "MAKSIMUM",
+            "icon": "⬆️",
+            "clue": "`m(x) = −|x − h| + c` fonksiyonunun tepe noktasında aldığı en büyük değer"
+          },
+          {
+            "num": 3,
+            "word": "TOLERANS",
+            "icon": "🎯",
+            "clue": "Üretimde `|x − a| ≤ b` ile gösterilen izin verilen sapma payı"
+          },
+          {
+            "num": 4,
+            "word": "KESISIM",
+            "icon": "✖️",
+            "clue": "`f(x) = g(x)` denkleminin grafikteki ortak noktası"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u4_p12",
+      "type": "activity",
+      "title": "Kavram Şifresi: 2. Tema Tamamlanıyor",
+      "funIntro": "Son 4 kavramı çöz ve 2. Tema rozetini kazan!",
+      "image": "assets/img/g9_mat_u4_billiards.webp",
+      "imageCaption": "Doğrusal ve mutlak değer fonksiyonları artık tamamen sende!",
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "definition",
+        "prompt": "4 temel terimi tamamla.",
+        "items": [
+          {
+            "word": "MUTLAK",
+            "icon": "📍",
+            "clue": "Sıfıra olan uzaklığı veren ve V-grafiği oluşturan fonksiyon",
+            "keyIndex": 0
+          },
+          {
+            "word": "TEPE",
+            "icon": "⛰️",
+            "clue": "V-grafiğinin kırılma noktası",
+            "keyIndex": 0
+          },
+          {
+            "word": "DENKLEM",
+            "icon": "⚖️",
+            "clue": "İki cebirsel ifadenin eşitliğinden bilinmeyeni bulma",
+            "keyIndex": 0
+          },
+          {
+            "word": "SIMETRI",
+            "icon": "🪞",
+            "clue": "Grafiği iki eş yarıya ayıran `x = h` doğrusu",
+            "keyIndex": 0
+          }
+        ]
+      }
+    }
+  ],
+  "assetManifest": {
+    "manifestEntry": {
+      "unitKey": "G9-MAT-U4",
+      "title": "2. Tema (Bölüm 2): Mutlak Değer Fonksiyonu ve Eşitsizlikler",
+      "weeks": [
+        13,
+        16
+      ],
+      "lessonFile": "data/G9-MAT-U4-LESSON.json",
+      "practiceFile": "data/G9-MAT-U4-PRACTICE.json",
+      "quizFile": "data/G9-MAT-U4-QUIZ.json"
+    },
+    "images": [
+      {
+        "file": "assets/img/g9_mat_u4_hero.webp",
+        "ratio": "16:9",
+        "textFree": true,
+        "nanoBananaPrompt": "Cyan laser beam reflecting off polished mirror in dark optical lab forming V shape, 3D art, no text"
+      },
+      {
+        "file": "assets/img/g9_mat_u4_billiards.webp",
+        "ratio": "16:9",
+        "textFree": true,
+        "nanoBananaPrompt": "Teal billiard table with white cue ball rebounding in glowing amber V trajectory, 3D art, no text"
+      }
+    ],
+    "audioScripts": [],
+    "interactiveElements": [
+      "g9_abs_value_lab",
+      "crossword:discovery",
+      "GeoGebra"
+    ]
+  }
+}

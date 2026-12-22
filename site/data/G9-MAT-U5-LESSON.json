@@ -1,0 +1,246 @@
+{
+  "meta": {
+    "title": "3. Tema: Geometrik Şekiller — Üçgende Açı ve Kenar Bağıntıları",
+    "grade": "9",
+    "subject": "Matematik",
+    "subjectId": "MAT",
+    "lang": "tr",
+    "unitKey": "G9-MAT-U5",
+    "theme": "3. Tema — Geometrik Şekiller",
+    "outcomes": [
+      "MAT.9.3.1"
+    ],
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır."
+  },
+  "externalLabs": [
+    {
+      "provider": "GeoGebra",
+      "title": "Üçgende İç Açılar Toplamı ve Üçgen Eşitsizliği",
+      "url": "https://www.geogebra.org/m/p6v8t3rk",
+      "embedUrl": "https://www.geogebra.org/material/iframe/id/p6v8t3rk",
+      "embeddable": true,
+      "prompt": "Üçgenin köşelerini sürükleyerek iç açılar toplamının her zaman 180° kaldığını ve en uzun kenarın en büyük açının karşısında olduğunu gözlemle."
+    }
+  ],
+  "slides": [
+    {
+      "id": "u5_l1",
+      "phase": "prep",
+      "type": "story",
+      "title": "Mühendisliğin En Güçlü Şekli: Üçgen",
+      "curiosityHook": "Köprülerde, vinç kulelerinde ve dev çatılarda neden dikdörtgen yerine hep üçgen kafesler kullanılır?",
+      "body": "Üçgen, kenar uzunlukları sabit kaldığı sürece şeklini değiştiremeyen tek çokgendir! Bu yüzden mimarlık ve mühendisliğin omurgası **üçgenin açı ve kenar bağıntılarına** dayanır.",
+      "image": "assets/img/g9_mat_u5_hero.webp",
+      "imageCaption": "Çelik kafes köprüler yükü üçgen geometrisinin kararlılığı sayesinde güvenle taşır."
+    },
+    {
+      "id": "u5_l2",
+      "phase": "prep",
+      "type": "activity",
+      "title": "Hızlı Tahmin: Her 3 Çubukla Üçgen Olur mu?",
+      "funIntro": "Elinde 3 cm, 4 cm ve 9 cm uzunluğunda üç çubuk var. Uç uca birleştirip kapalı bir üçgen yapabilir misin?",
+      "image": "assets/img/g9_mat_u5_surveyor.webp",
+      "imageCaption": "Cetvel ve pergelle çizim yaparken kenar uzunlukları katı bir kurala uymak zorundadır.",
+      "activity": {
+        "type": "predict",
+        "prompt": "Kenar uzunlukları `3 cm`, `4 cm` ve `9 cm` olan bir üçgen çizilebilir mi?",
+        "options": [
+          "Evet, dar açılı olur",
+          "Evet, geniş açılı olur",
+          "Hayır, kısa iki çubuk birbirine yetişmez",
+          "Yalnızca dik açılı olur"
+        ],
+        "answerIndex": 2,
+        "hint": "Kısa iki çubuğun toplamı `3 + 4 = 7 cm`, ama taban `9 cm`!",
+        "explanation": "`3 + 4 = 7 < 9` olduğundan iki kısa kenar uç uca yetişemez; üçgen oluşmaz."
+      }
+    },
+    {
+      "id": "u5_l3",
+      "phase": "prep",
+      "type": "story",
+      "title": "Bilim Tarihi: Atatürk'ün Geometri Kitabı",
+      "curiosityHook": "Bugün her gün kullandığımız 'üçgen', 'açı', 'kenar', 'boyut', 'dik' gibi Türkçe terimleri kim kazandırdı?",
+      "body": "Mustafa Kemal Atatürk, 1936–1937 yıllarında bizzat kaleme aldığı **Geometri** kitabıyla *müselles* yerine **üçgen**, *zaviye* yerine **açı**, *dılı* yerine **kenar** gibi anlaşılır Türkçe terimleri matematik eğitimimize kazandırmıştır.",
+      "image": "assets/img/g9_mat_u5_surveyor.webp",
+      "imageCaption": "Anlaşılır matematik dili, geometrik düşünmeyi herkes için erişilebilir kılar."
+    },
+    {
+      "id": "u5_l4",
+      "phase": "prep",
+      "type": "activity",
+      "title": "Ön Bilgi: Dış Açı İlişkisi",
+      "funIntro": "Üçgenin bir köşesindeki dış açı, içerideki komşusuyla 180°'yi tamamlar.",
+      "svgHtml": "<svg viewBox=\"0 0 640 232\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:14px;background:#0f172a;display:block;margin:0 auto;\">\n    <text x=\"320\" y=\"28\" fill=\"#f8fafc\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\">Dış Açı = Komşu Olmayan İki İç Açı Toplamı</text>\n    <polygon points=\"180,62 90,196 340,196\" fill=\"rgba(56,189,248,0.16)\" stroke=\"#38bdf8\" stroke-width=\"3.5\"/>\n    \n        <line x1=\"340\" y1=\"196\" x2=\"430\" y2=\"196\" stroke=\"#f59e0b\" stroke-width=\"3\" stroke-dasharray=\"5 4\"/>\n        <text x=\"378\" y=\"182\" fill=\"#f59e0b\" font-size=\"15\" font-weight=\"800\">110°</text>\n        \n    <text x=\"180\" y=\"50\" fill=\"#fbbf24\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\">50°</text>\n    <text x=\"72\" y=\"212\" fill=\"#fbbf24\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\">60°</text>\n    <text x=\"342\" y=\"216\" fill=\"#fbbf24\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\">70°</text>\n    <text x=\"215\" y=\"216\" fill=\"#10b981\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\">a</text>\n    <text x=\"275\" y=\"122\" fill=\"#10b981\" font-size=\"15\" font-weight=\"700\">b</text>\n    <text x=\"118\" y=\"122\" fill=\"#10b981\" font-size=\"15\" font-weight=\"700\" text-anchor=\"end\">c</text>\n    <rect x=\"445\" y=\"66\" width=\"170\" height=\"126\" rx=\"12\" fill=\"#1e293b\" stroke=\"#475569\"/>\n    <text x=\"530\" y=\"96\" fill=\"#f8fafc\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\">Altın Kurallar</text>\n    <text x=\"530\" y=\"124\" fill=\"#38bdf8\" font-size=\"13\" text-anchor=\"middle\">m(Â)+m(B̂)+m(Ĉ)=180°</text>\n    <text x=\"530\" y=\"150\" fill=\"#10b981\" font-size=\"13\" text-anchor=\"middle\">|b − c| &lt; a &lt; b + c</text>\n    <text x=\"530\" y=\"176\" fill=\"#f59e0b\" font-size=\"12\" text-anchor=\"middle\">Büyük açı ↔ Uzun kenar</text>\n    </svg>",
+      "activity": {
+        "type": "tf",
+        "prompt": "Bir üçgende herhangi bir dış açının ölçüsü, kendisine komşu olmayan iki iç açının ölçüleri toplamına eşittir.",
+        "answer": true,
+        "hint": "`50° + 60° = 110°` ve `180° − 70° = 110°`.",
+        "explanation": "Doğru! İç açılar toplamı 180° ve doğru açı 180° olduğundan dış açı her zaman komşu olmayan iki iç açının toplamına eşittir."
+      }
+    },
+    {
+      "id": "u5_l5",
+      "phase": "prep",
+      "type": "activity",
+      "title": "Keşif Bulmacası: Üçgen Geometrisi Terimleri",
+      "funIntro": "Üçgenin temel yapı taşlarını bulmacada keşfedelim!",
+      "svgHtml": "<svg viewBox=\"0 0 640 232\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:14px;background:#0f172a;display:block;margin:0 auto;\">\n    <text x=\"320\" y=\"28\" fill=\"#f8fafc\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\">Üçgende Açı ve Kenar İlişkisi</text>\n    <polygon points=\"180,62 90,196 340,196\" fill=\"rgba(56,189,248,0.16)\" stroke=\"#38bdf8\" stroke-width=\"3.5\"/>\n    \n    <text x=\"180\" y=\"50\" fill=\"#fbbf24\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\">A</text>\n    <text x=\"72\" y=\"212\" fill=\"#fbbf24\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\">B</text>\n    <text x=\"342\" y=\"216\" fill=\"#fbbf24\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\">C</text>\n    <text x=\"215\" y=\"216\" fill=\"#10b981\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\">a</text>\n    <text x=\"275\" y=\"122\" fill=\"#10b981\" font-size=\"15\" font-weight=\"700\">b</text>\n    <text x=\"118\" y=\"122\" fill=\"#10b981\" font-size=\"15\" font-weight=\"700\" text-anchor=\"end\">c</text>\n    <rect x=\"445\" y=\"66\" width=\"170\" height=\"126\" rx=\"12\" fill=\"#1e293b\" stroke=\"#475569\"/>\n    <text x=\"530\" y=\"96\" fill=\"#f8fafc\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\">Altın Kurallar</text>\n    <text x=\"530\" y=\"124\" fill=\"#38bdf8\" font-size=\"13\" text-anchor=\"middle\">m(Â)+m(B̂)+m(Ĉ)=180°</text>\n    <text x=\"530\" y=\"150\" fill=\"#10b981\" font-size=\"13\" text-anchor=\"middle\">|b − c| &lt; a &lt; b + c</text>\n    <text x=\"530\" y=\"176\" fill=\"#f59e0b\" font-size=\"12\" text-anchor=\"middle\">Büyük açı ↔ Uzun kenar</text>\n    </svg>",
+      "activity": {
+        "type": "crossword",
+        "mode": "discovery",
+        "prompt": "Üçgen geometrisinin 5 temel terimini bul.",
+        "entries": [
+          {
+            "num": 1,
+            "word": "UCGEN",
+            "icon": "🔺",
+            "clue": "Doğrusal olmayan üç noktanın birleşimiyle oluşan en kararlı çokgen"
+          },
+          {
+            "num": 2,
+            "word": "KENAR",
+            "icon": "📏",
+            "clue": "Üçgenin iki köşesini birleştiren doğru parçası"
+          },
+          {
+            "num": 3,
+            "word": "DISACI",
+            "icon": "📐",
+            "clue": "Bir iç açıyı 180°'ye tamamlayan bütünler açı"
+          },
+          {
+            "num": 4,
+            "word": "PARALEL",
+            "icon": "🟰",
+            "clue": "İç açılar toplamının 180° olduğunu ispatlarken tabana çizilen yardımcı doğru"
+          },
+          {
+            "num": 5,
+            "word": "ESKENAR",
+            "icon": "⚖️",
+            "clue": "Üç kenarı ve üç iç açısı (60°) birbirine eşit olan üçgen"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u5_l6",
+      "phase": "lesson",
+      "type": "concept",
+      "title": "İç Açılar (180°) ve Dış Açılar (360°) İspatı",
+      "body": "ABC üçgeninin A köşesinden BC kenarına paralel bir doğru çizildiğinde **iç ters açılar** sayesinde B ve C açıları A köşesinin iki yanına taşınır ve bir doğru açı (`180°`) oluşturur! Üç köşedeki tüm doğru açıların toplamı `3 · 180° = 540°` olduğundan dış açılar toplamı `540° − 180° = 360°` çıkar.",
+      "svgHtml": "<svg viewBox=\"0 0 640 232\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:14px;background:#0f172a;display:block;margin:0 auto;\">\n    <text x=\"320\" y=\"28\" fill=\"#f8fafc\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\">İç ve Dış Açı Teoremleri</text>\n    <polygon points=\"180,62 90,196 340,196\" fill=\"rgba(56,189,248,0.16)\" stroke=\"#38bdf8\" stroke-width=\"3.5\"/>\n    \n        <line x1=\"340\" y1=\"196\" x2=\"430\" y2=\"196\" stroke=\"#f59e0b\" stroke-width=\"3\" stroke-dasharray=\"5 4\"/>\n        <text x=\"378\" y=\"182\" fill=\"#f59e0b\" font-size=\"15\" font-weight=\"800\">m(Â)+m(B̂)</text>\n        \n    <text x=\"180\" y=\"50\" fill=\"#fbbf24\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\">m(Â)</text>\n    <text x=\"72\" y=\"212\" fill=\"#fbbf24\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\">m(B̂)</text>\n    <text x=\"342\" y=\"216\" fill=\"#fbbf24\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\">m(Ĉ)</text>\n    <text x=\"215\" y=\"216\" fill=\"#10b981\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\">a</text>\n    <text x=\"275\" y=\"122\" fill=\"#10b981\" font-size=\"15\" font-weight=\"700\">b</text>\n    <text x=\"118\" y=\"122\" fill=\"#10b981\" font-size=\"15\" font-weight=\"700\" text-anchor=\"end\">c</text>\n    <rect x=\"445\" y=\"66\" width=\"170\" height=\"126\" rx=\"12\" fill=\"#1e293b\" stroke=\"#475569\"/>\n    <text x=\"530\" y=\"96\" fill=\"#f8fafc\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\">Altın Kurallar</text>\n    <text x=\"530\" y=\"124\" fill=\"#38bdf8\" font-size=\"13\" text-anchor=\"middle\">m(Â)+m(B̂)+m(Ĉ)=180°</text>\n    <text x=\"530\" y=\"150\" fill=\"#10b981\" font-size=\"13\" text-anchor=\"middle\">|b − c| &lt; a &lt; b + c</text>\n    <text x=\"530\" y=\"176\" fill=\"#f59e0b\" font-size=\"12\" text-anchor=\"middle\">Büyük açı ↔ Uzun kenar</text>\n    </svg>",
+      "formulaBoxHtml": "<strong>3 Temel Açı Teoremi:</strong><br>1) `m(Â) + m(B̂) + m(Ĉ) = 180°`<br>2) Dış açılar toplamı = `360°`<br>3) Bir dış açı = Komşu olmayan iki iç açının toplamı"
+    },
+    {
+      "id": "u5_l7",
+      "phase": "lesson",
+      "type": "concept",
+      "title": "Açı–Kenar Bağıntısı: Büyük Açı Karşısında Uzun Kenar",
+      "body": "Bir üçgende açılar büyüdükçe karşılarındaki kenarlar da büyür. Eşit açıların karşısında eşit kenarlar bulunur (ikizkenar / eşkenar üçgen).",
+      "tableHtml": "<table class='jjj-table'><thead><tr><th>Açı Sıralaması</th><th>Kenar Sıralaması</th></tr></thead><tbody><tr><td>`m(Â) > m(B̂) > m(Ĉ)`</td><td>`a > b > c`</td></tr><tr><td>`m(Â) = m(B̂)`</td><td>`a = b` (İkizkenar)</td></tr><tr><td>`m(Â) = 90°` (Dik Üçgen)</td><td>En uzun kenar hipotenüs `a`</td></tr></tbody></table>",
+      "ideaCards": [
+        {
+          "icon": "🔎",
+          "title": "Geniş Açılı Üçgen İpucu",
+          "text": "Bir üçgende en fazla bir geniş açı (`> 90°`) olabilir ve o açının karşısındaki kenar daima üçgenin **en uzun** kenarıdır!"
+        }
+      ]
+    },
+    {
+      "id": "u5_l8",
+      "phase": "lesson",
+      "type": "concept",
+      "title": "Üçgen Eşitsizliği: |b − c| < a < b + c",
+      "body": "İki nokta arasındaki en kısa yol doğru parçası olduğundan, bir üçgende herhangi bir kenarın uzunluğu diğer iki kenarın **toplamından küçük**, **farkının mutlak değerinden büyüktür**.",
+      "svgHtml": "<svg viewBox=\"0 0 640 232\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:14px;background:#0f172a;display:block;margin:0 auto;\">\n    <text x=\"320\" y=\"28\" fill=\"#f8fafc\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\">|9 − 5| < a < 9 + 5  ⇒  4 < a < 14</text>\n    <polygon points=\"180,62 90,196 340,196\" fill=\"rgba(56,189,248,0.16)\" stroke=\"#38bdf8\" stroke-width=\"3.5\"/>\n    \n    <text x=\"180\" y=\"50\" fill=\"#fbbf24\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\">A</text>\n    <text x=\"72\" y=\"212\" fill=\"#fbbf24\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\">B</text>\n    <text x=\"342\" y=\"216\" fill=\"#fbbf24\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\">C</text>\n    <text x=\"215\" y=\"216\" fill=\"#10b981\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\">a = ?</text>\n    <text x=\"275\" y=\"122\" fill=\"#10b981\" font-size=\"15\" font-weight=\"700\">b = 9</text>\n    <text x=\"118\" y=\"122\" fill=\"#10b981\" font-size=\"15\" font-weight=\"700\" text-anchor=\"end\">c = 5</text>\n    <rect x=\"445\" y=\"66\" width=\"170\" height=\"126\" rx=\"12\" fill=\"#1e293b\" stroke=\"#475569\"/>\n    <text x=\"530\" y=\"96\" fill=\"#f8fafc\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\">Altın Kurallar</text>\n    <text x=\"530\" y=\"124\" fill=\"#38bdf8\" font-size=\"13\" text-anchor=\"middle\">m(Â)+m(B̂)+m(Ĉ)=180°</text>\n    <text x=\"530\" y=\"150\" fill=\"#10b981\" font-size=\"13\" text-anchor=\"middle\">|b − c| &lt; a &lt; b + c</text>\n    <text x=\"530\" y=\"176\" fill=\"#f59e0b\" font-size=\"12\" text-anchor=\"middle\">Büyük açı ↔ Uzun kenar</text>\n    </svg>",
+      "formulaBoxHtml": "<strong>Üçgen Eşitsizliği:</strong> `|b − c| < a < b + c` (aynı kural `b` ve `c` için de geçerlidir)."
+    },
+    {
+      "id": "u5_l9",
+      "phase": "lesson",
+      "type": "liveSim",
+      "title": "Sanal Laboratuvar: Üçgen Eşitsizliği ve Açı-Kenar Makinesi",
+      "body": "Üç çubuğun uzunluğunu (`a, b, c`) sürgülerle değiştir! Eşitsizlik sağlanmadığında çubukların nasıl kavuşmadığını, sağlandığında ise açıların kenarlarla nasıl uyumlu değiştiğini canlı gör.",
+      "liveSim": {
+        "scene": "g9_triangle_inequality",
+        "title": "Üçgen Eşitsizliği Laboratuvarı",
+        "mission": {
+          "targetA": 7,
+          "targetB": 5,
+          "targetC": 4,
+          "prompt": "a = 7, b = 5, c = 4 kenarlarını ayarlayarak geçerli üçgeni kur ve en büyük açının 7 birimlik tabanın karşısında olduğunu doğrula."
+        }
+      }
+    },
+    {
+      "id": "u5_l10",
+      "phase": "lesson",
+      "type": "activity",
+      "title": "Anında Kontrol: Çeşitkenar Üçgen Sınırı",
+      "funIntro": "Üçgen eşitsizliği aralığını bul, ama 'çeşitkenar' şartını unutma!",
+      "svgHtml": "<svg viewBox=\"0 0 640 232\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:14px;background:#0f172a;display:block;margin:0 auto;\">\n    <text x=\"320\" y=\"28\" fill=\"#f8fafc\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\">3 < x < 13</text>\n    <polygon points=\"180,62 90,196 340,196\" fill=\"rgba(56,189,248,0.16)\" stroke=\"#38bdf8\" stroke-width=\"3.5\"/>\n    \n    <text x=\"180\" y=\"50\" fill=\"#fbbf24\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\">A</text>\n    <text x=\"72\" y=\"212\" fill=\"#fbbf24\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\">B</text>\n    <text x=\"342\" y=\"216\" fill=\"#fbbf24\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\">C</text>\n    <text x=\"215\" y=\"216\" fill=\"#10b981\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\">x</text>\n    <text x=\"275\" y=\"122\" fill=\"#10b981\" font-size=\"15\" font-weight=\"700\">8</text>\n    <text x=\"118\" y=\"122\" fill=\"#10b981\" font-size=\"15\" font-weight=\"700\" text-anchor=\"end\">5</text>\n    <rect x=\"445\" y=\"66\" width=\"170\" height=\"126\" rx=\"12\" fill=\"#1e293b\" stroke=\"#475569\"/>\n    <text x=\"530\" y=\"96\" fill=\"#f8fafc\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\">Altın Kurallar</text>\n    <text x=\"530\" y=\"124\" fill=\"#38bdf8\" font-size=\"13\" text-anchor=\"middle\">m(Â)+m(B̂)+m(Ĉ)=180°</text>\n    <text x=\"530\" y=\"150\" fill=\"#10b981\" font-size=\"13\" text-anchor=\"middle\">|b − c| &lt; a &lt; b + c</text>\n    <text x=\"530\" y=\"176\" fill=\"#f59e0b\" font-size=\"12\" text-anchor=\"middle\">Büyük açı ↔ Uzun kenar</text>\n    </svg>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "İki kenarı `5 cm` ve `8 cm` olan bir üçgenin üçüncü kenarı `x` tam sayı ise `x`'in alabileceği **en büyük** değer kaçtır?",
+        "options": [
+          "`11`",
+          "`12`",
+          "`13`",
+          "`14`"
+        ],
+        "answerIndex": 1,
+        "hint": "`8 − 5 < x < 8 + 5 ⇒ 3 < x < 13`.",
+        "solutionSteps": [
+          "`3 < x < 13` aralığındaki en büyük tam sayı `12`'dir."
+        ],
+        "explanation": "`x < 13` olduğundan alabileceği en büyük tam sayı değeri `12` olur."
+      }
+    },
+    {
+      "id": "u5_l11",
+      "phase": "lesson",
+      "type": "summary",
+      "title": "Özet Kartı: 3. Tema Cep Rehberi",
+      "body": "Üçgende açı toplamı, dış açı, açı-kenar sıralaması ve üçgen eşitsizliği artık tamamen kontrolünde!",
+      "image": "assets/img/g9_mat_u5_hero.webp",
+      "imageCaption": "Üçgenin geometrik kuralları 1. Dönemin görsel finalini oluşturur.",
+      "cheatSheetHtml": "<ul><li><strong>İç/Dış Açılar:</strong> İç toplam `180°`, dış toplam `360°`, 1 dış açı = komşu olmayan 2 iç açı toplamı.</li><li><strong>Açı-Kenar:</strong> `m(Â) > m(B̂) > m(Ĉ) ⟺ a > b > c`.</li><li><strong>Üçgen Eşitsizliği:</strong> `|b − c| < a < b + c`.</li><li><strong>Bilim Tarihi:</strong> Atatürk'ün *Geometri* kitabı Türkçe geometri terimlerinin temelidir.</li></ul>"
+    }
+  ],
+  "assetManifest": {
+    "manifestEntry": {
+      "unitKey": "G9-MAT-U5",
+      "title": "3. Tema: Geometrik Şekiller (Üçgende Açı-Kenar)",
+      "weeks": [
+        17,
+        18
+      ],
+      "lessonFile": "data/G9-MAT-U5-LESSON.json",
+      "practiceFile": "data/G9-MAT-U5-PRACTICE.json",
+      "quizFile": "data/G9-MAT-U5-QUIZ.json"
+    },
+    "images": [
+      {
+        "file": "assets/img/g9_mat_u5_hero.webp",
+        "ratio": "16:9",
+        "textFree": true,
+        "nanoBananaPrompt": "Steel truss bridge made of glowing geometric triangles spanning river at golden hour, 3D architectural art, no text"
+      },
+      {
+        "file": "assets/img/g9_mat_u5_surveyor.webp",
+        "ratio": "16:9",
+        "textFree": true,
+        "nanoBananaPrompt": "Architect wooden drafting table with brass compass, transparent set-square triangles, wooden ruler, 3D art, no text"
+      }
+    ],
+    "audioScripts": [],
+    "interactiveElements": [
+      "g9_triangle_inequality",
+      "crossword:discovery",
+      "GeoGebra"
+    ]
+  }
+}

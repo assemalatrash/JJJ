@@ -1,0 +1,285 @@
+{
+  "meta": {
+    "title": "1. Tema (Bölüm 2): Sayı Kümeleri, Mantık ve Cebirsel Özdeşlikler",
+    "grade": "9",
+    "subject": "Matematik",
+    "subjectId": "MAT",
+    "lang": "tr",
+    "unitKey": "G9-MAT-U2",
+    "theme": "1. Tema — Sayılar",
+    "outcomes": [
+      "MAT.9.1.3",
+      "MAT.9.1.4"
+    ],
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır."
+  },
+  "externalLabs": [
+    {
+      "provider": "GeoGebra",
+      "title": "Özdeşliklerin Geometrik Alan İspatı",
+      "url": "https://www.geogebra.org/m/m9k2q4xp",
+      "embedUrl": "https://www.geogebra.org/material/iframe/id/m9k2q4xp",
+      "embeddable": true,
+      "prompt": "a ve b kenarlarını değiştirerek `(a + b)^2` ve `a^2 − b^2` alan parçalanmalarını etkileşimli incele."
+    }
+  ],
+  "slides": [
+    {
+      "id": "u2_l1",
+      "phase": "prep",
+      "type": "story",
+      "title": "İç İçe Cam Kubbeler: Sayı Kümeleri",
+      "curiosityHook": "Doğal sayılarla başladık, borçları göstermek için tam sayılara, parçaları ölçmek için rasyonel sayılara geçtik. Peki `√2` nereye sığar?",
+      "body": "Sayı kümeleri tıpkı iç içe geçmiş şeffaf kubbeler gibidir: `ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ`. İrrasyonel sayılar (`ℚ'`) rasyonel sayılarla hiç kesişmez ama birleşince gerçek sayıları (`ℝ`) tamamlar!",
+      "image": "assets/img/g9_mat_u2_hero.webp",
+      "imageCaption": "Her yeni sayı kümesi önceki kümenin çözemediği bir ihtiyacı karşılar."
+    },
+    {
+      "id": "u2_l2",
+      "phase": "prep",
+      "type": "activity",
+      "title": "Hızlı Tahmin: İrrasyonel Avı",
+      "funIntro": "Aşağıdaki sayılardan hangisi iki tam sayının oranı (`a/b`) olarak yazılamaz?",
+      "svgHtml": "<svg viewBox=\"0 0 640 236\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:14px;background:#0f172a;display:block;margin:0 auto;\">\n    <text x=\"320\" y=\"30\" fill=\"#f8fafc\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\">Gerçek Sayılar (ℝ) Hiyerarşisi</text>\n    <rect x=\"32\" y=\"46\" width=\"576\" height=\"176\" rx=\"18\" fill=\"#1e293b\" stroke=\"#f59e0b\" stroke-width=\"2.5\"/>\n    <text x=\"582\" y=\"72\" fill=\"#f59e0b\" font-size=\"16\" font-weight=\"800\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\">ℝ (Gerçek Sayılar)</text>\n    <rect x=\"50\" y=\"64\" width=\"350\" height=\"142\" rx=\"16\" fill=\"rgba(56,189,248,0.14)\" stroke=\"#38bdf8\" stroke-width=\"2\"/>\n    <text x=\"386\" y=\"88\" fill=\"#38bdf8\" font-size=\"15\" font-weight=\"700\" text-anchor=\"end\">ℚ (Rasyonel)</text>\n    <rect x=\"70\" y=\"84\" width=\"230\" height=\"106\" rx=\"14\" fill=\"rgba(16,185,129,0.18)\" stroke=\"#10b981\" stroke-width=\"2\"/>\n    <text x=\"286\" y=\"106\" fill=\"#10b981\" font-size=\"14\" font-weight=\"700\" text-anchor=\"end\">ℤ (Tam)</text>\n    <rect x=\"90\" y=\"108\" width=\"130\" height=\"66\" rx=\"12\" fill=\"rgba(168,85,247,0.28)\" stroke=\"#c084fc\" stroke-width=\"2\"/>\n    <text x=\"155\" y=\"136\" fill=\"#f3e8ff\" font-size=\"15\" font-weight=\"800\" text-anchor=\"middle\">ℕ (Doğal)</text>\n    <text x=\"155\" y=\"158\" fill=\"#e9d5ff\" font-size=\"12\" text-anchor=\"middle\">0, 1, 2, 3…</text>\n    <text x=\"255\" y=\"152\" fill=\"#a7f3d0\" font-size=\"13\" text-anchor=\"middle\">−3, −1</text>\n    <text x=\"350\" y=\"152\" fill=\"#bae6fd\" font-size=\"13\" text-anchor=\"middle\">3/4, −0,5</text>\n    <rect x=\"418\" y=\"84\" width=\"170\" height=\"122\" rx=\"16\" fill=\"rgba(244,63,94,0.18)\" stroke=\"#f43f5e\" stroke-width=\"2\"/>\n    <text x=\"503\" y=\"114\" fill=\"#fda4af\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\">ℚ' (İrrasyonel)</text>\n    <text x=\"503\" y=\"148\" fill=\"#ffe4e6\" font-size=\"15\" text-anchor=\"middle\">√2, √5, π, −√7</text>\n    <text x=\"503\" y=\"180\" fill=\"#fda4af\" font-size=\"12\" text-anchor=\"middle\">ℚ ∩ ℚ' = ∅ | ℚ ∪ ℚ' = ℝ</text>\n    </svg>",
+      "activity": {
+        "type": "predict",
+        "prompt": "Aşağıdaki sayılardan hangisi **irrasyonel** (`ℚ'`) bir sayıdır?",
+        "options": [
+          "`√36`",
+          "`−7/4`",
+          "`√11`",
+          "`0,25`"
+        ],
+        "answerIndex": 2,
+        "hint": "Tam kare olmayan pozitif tam sayıların karekökü devirsiz sonsuz ondalık açılıma sahiptir.",
+        "explanation": "`√36 = 6`, `−7/4` ve `0,25 = 1/4` rasyoneldir; ancak `√11` irrasyoneldir."
+      }
+    },
+    {
+      "id": "u2_l3",
+      "phase": "prep",
+      "type": "story",
+      "title": "Geometrik Karolarla Cebirsel Sihir",
+      "curiosityHook": "Bir bahçenin kenarını 2 metre uzatınca alan neden sadece `a^2 + 4` değil de `a^2 + 4a + 4` oluyor?",
+      "body": "Cebirsel özdeşlikler ezberlenecek soyut satırlar değil, gerçek **alan eşitlikleridir**! Cam karoları yan yana dizdiğimizde `(a + b)^2` karesinin içinde iki tane `a·b` dikdörtgeni saklandığını gözümüzle görürüz.",
+      "image": "assets/img/g9_mat_u2_logic_tiles.webp",
+      "imageCaption": "Kare ve dikdörtgen karolar cebirsel özdeşliklerin görsel ispatıdır."
+    },
+    {
+      "id": "u2_l4",
+      "phase": "prep",
+      "type": "activity",
+      "title": "Karşıt Örnek Gücü",
+      "funIntro": "Bir iddiayı çürütmek için tek bir karşıt örnek yeterlidir!",
+      "svgHtml": "<svg viewBox=\"0 0 640 236\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:14px;background:#0f172a;display:block;margin:0 auto;\">\n    <text x=\"320\" y=\"30\" fill=\"#f8fafc\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\">Gerçek Sayılar (ℝ) Hiyerarşisi</text>\n    <rect x=\"32\" y=\"46\" width=\"576\" height=\"176\" rx=\"18\" fill=\"#1e293b\" stroke=\"#f59e0b\" stroke-width=\"2.5\"/>\n    <text x=\"582\" y=\"72\" fill=\"#f59e0b\" font-size=\"16\" font-weight=\"800\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\">ℝ (Gerçek Sayılar)</text>\n    <rect x=\"50\" y=\"64\" width=\"350\" height=\"142\" rx=\"16\" fill=\"rgba(56,189,248,0.14)\" stroke=\"#38bdf8\" stroke-width=\"2\"/>\n    <text x=\"386\" y=\"88\" fill=\"#38bdf8\" font-size=\"15\" font-weight=\"700\" text-anchor=\"end\">ℚ (Rasyonel)</text>\n    <rect x=\"70\" y=\"84\" width=\"230\" height=\"106\" rx=\"14\" fill=\"rgba(16,185,129,0.18)\" stroke=\"#10b981\" stroke-width=\"2\"/>\n    <text x=\"286\" y=\"106\" fill=\"#10b981\" font-size=\"14\" font-weight=\"700\" text-anchor=\"end\">ℤ (Tam)</text>\n    <rect x=\"90\" y=\"108\" width=\"130\" height=\"66\" rx=\"12\" fill=\"rgba(168,85,247,0.28)\" stroke=\"#c084fc\" stroke-width=\"2\"/>\n    <text x=\"155\" y=\"136\" fill=\"#f3e8ff\" font-size=\"15\" font-weight=\"800\" text-anchor=\"middle\">ℕ (Doğal)</text>\n    <text x=\"155\" y=\"158\" fill=\"#e9d5ff\" font-size=\"12\" text-anchor=\"middle\">0, 1, 2, 3…</text>\n    <text x=\"255\" y=\"152\" fill=\"#a7f3d0\" font-size=\"13\" text-anchor=\"middle\">−3, −1</text>\n    <text x=\"350\" y=\"152\" fill=\"#bae6fd\" font-size=\"13\" text-anchor=\"middle\">3/4, −0,5</text>\n    <rect x=\"418\" y=\"84\" width=\"170\" height=\"122\" rx=\"16\" fill=\"rgba(244,63,94,0.18)\" stroke=\"#f43f5e\" stroke-width=\"2\"/>\n    <text x=\"503\" y=\"114\" fill=\"#fda4af\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\">ℚ' (İrrasyonel)</text>\n    <text x=\"503\" y=\"148\" fill=\"#ffe4e6\" font-size=\"15\" text-anchor=\"middle\">√2, √5, π, −√7</text>\n    <text x=\"503\" y=\"180\" fill=\"#fda4af\" font-size=\"12\" text-anchor=\"middle\">ℚ ∩ ℚ' = ∅ | ℚ ∪ ℚ' = ℝ</text>\n    </svg>",
+      "activity": {
+        "type": "tf",
+        "prompt": "'İki irrasyonel sayının toplamı her zaman irrasyoneldir.' önermesi doğrudur.",
+        "answer": false,
+        "hint": "`√2` ve `−√2` sayılarını toplamayı dene!",
+        "explanation": "Yanlış! Karşıt örnek: `√2 + (−√2) = 0` ve `0 ∈ ℚ` (rasyoneldir). Tek bir karşıt örnek genellemeyi çürütür."
+      }
+    },
+    {
+      "id": "u2_l5",
+      "phase": "prep",
+      "type": "activity",
+      "title": "Keşif Bulmacası: Mantık ve Özdeşlik Kavramları",
+      "funIntro": "2. Bölümün 5 güçlü terimini bulmacada keşfedelim!",
+      "image": "assets/img/g9_mat_u2_logic_tiles.webp",
+      "imageCaption": "Mantık bağlaçları ve özdeşlikler matematiksel ispatın temel dilidir.",
+      "activity": {
+        "type": "crossword",
+        "mode": "discovery",
+        "prompt": "İpuçlarından yararlanarak 5 anahtar terimi bul.",
+        "entries": [
+          {
+            "num": 1,
+            "word": "ONERME",
+            "icon": "⚖️",
+            "clue": "Kesin olarak doğru (1) veya yanlış (0) hüküm bildiren ifade"
+          },
+          {
+            "num": 2,
+            "word": "OZDESLIK",
+            "icon": "🧩",
+            "clue": "Değişkenin her gerçek değeri için daima doğru olan eşitlik"
+          },
+          {
+            "num": 3,
+            "word": "KAPALILIK",
+            "icon": "🔒",
+            "clue": "Bir kümedeki iki elemanla yapılan işlemin sonucunun yine aynı kümede kalması"
+          },
+          {
+            "num": 4,
+            "word": "ISPAT",
+            "icon": "📜",
+            "clue": "Bir matematiksel iddianın doğruluğunu mantıksal adımlarla gösterme"
+          },
+          {
+            "num": 5,
+            "word": "TERS",
+            "icon": "↩️",
+            "clue": "İşleme girince birim elemanı veren eleman (toplamada `−a`, çarpmada `1/a`)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u2_l6",
+      "phase": "lesson",
+      "type": "concept",
+      "title": "Sayı Kümelerinin Özellikleri: Sıralama, Arada Olma ve Kapalılık",
+      "body": "Gerçek sayılarda her iki farklı sayının arasında **sonsuz tane** hem rasyonel hem irrasyonel sayı bulunur (arada olma / yoğunluk özelliği). Ancak tam sayılar (`ℤ`) bu özelliğe sahip değildir; 2 ile 3 arasında tam sayı yoktur.",
+      "svgHtml": "<svg viewBox=\"0 0 640 236\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:14px;background:#0f172a;display:block;margin:0 auto;\">\n    <text x=\"320\" y=\"30\" fill=\"#f8fafc\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\">Gerçek Sayılar (ℝ) Hiyerarşisi</text>\n    <rect x=\"32\" y=\"46\" width=\"576\" height=\"176\" rx=\"18\" fill=\"#1e293b\" stroke=\"#f59e0b\" stroke-width=\"2.5\"/>\n    <text x=\"582\" y=\"72\" fill=\"#f59e0b\" font-size=\"16\" font-weight=\"800\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\">ℝ (Gerçek Sayılar)</text>\n    <rect x=\"50\" y=\"64\" width=\"350\" height=\"142\" rx=\"16\" fill=\"rgba(56,189,248,0.14)\" stroke=\"#38bdf8\" stroke-width=\"2\"/>\n    <text x=\"386\" y=\"88\" fill=\"#38bdf8\" font-size=\"15\" font-weight=\"700\" text-anchor=\"end\">ℚ (Rasyonel)</text>\n    <rect x=\"70\" y=\"84\" width=\"230\" height=\"106\" rx=\"14\" fill=\"rgba(16,185,129,0.18)\" stroke=\"#10b981\" stroke-width=\"2\"/>\n    <text x=\"286\" y=\"106\" fill=\"#10b981\" font-size=\"14\" font-weight=\"700\" text-anchor=\"end\">ℤ (Tam)</text>\n    <rect x=\"90\" y=\"108\" width=\"130\" height=\"66\" rx=\"12\" fill=\"rgba(168,85,247,0.28)\" stroke=\"#c084fc\" stroke-width=\"2\"/>\n    <text x=\"155\" y=\"136\" fill=\"#f3e8ff\" font-size=\"15\" font-weight=\"800\" text-anchor=\"middle\">ℕ (Doğal)</text>\n    <text x=\"155\" y=\"158\" fill=\"#e9d5ff\" font-size=\"12\" text-anchor=\"middle\">0, 1, 2, 3…</text>\n    <text x=\"255\" y=\"152\" fill=\"#a7f3d0\" font-size=\"13\" text-anchor=\"middle\">−3, −1</text>\n    <text x=\"350\" y=\"152\" fill=\"#bae6fd\" font-size=\"13\" text-anchor=\"middle\">3/4, −0,5</text>\n    <rect x=\"418\" y=\"84\" width=\"170\" height=\"122\" rx=\"16\" fill=\"rgba(244,63,94,0.18)\" stroke=\"#f43f5e\" stroke-width=\"2\"/>\n    <text x=\"503\" y=\"114\" fill=\"#fda4af\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\">ℚ' (İrrasyonel)</text>\n    <text x=\"503\" y=\"148\" fill=\"#ffe4e6\" font-size=\"15\" text-anchor=\"middle\">√2, √5, π, −√7</text>\n    <text x=\"503\" y=\"180\" fill=\"#fda4af\" font-size=\"12\" text-anchor=\"middle\">ℚ ∩ ℚ' = ∅ | ℚ ∪ ℚ' = ℝ</text>\n    </svg>",
+      "tableHtml": "<table class='jjj-table'><thead><tr><th>Küme</th><th>Toplama Kapalı?</th><th>Çıkarma Kapalı?</th><th>Çarpma Kapalı?</th><th>Bölme (0 hariç) Kapalı?</th></tr></thead><tbody><tr><td>`ℕ`</td><td>Evet</td><td>Hayır (`3−5 ∉ ℕ`)</td><td>Evet</td><td>Hayır (`1/2 ∉ ℕ`)</td></tr><tr><td>`ℤ`</td><td>Evet</td><td>Evet</td><td>Evet</td><td>Hayır (`3/4 ∉ ℤ`)</td></tr><tr><td>`ℚ`</td><td>Evet</td><td>Evet</td><td>Evet</td><td>Evet</td></tr><tr><td>`ℝ`</td><td>Evet</td><td>Evet</td><td>Evet</td><td>Evet</td></tr></tbody></table>"
+    },
+    {
+      "id": "u2_l7",
+      "phase": "lesson",
+      "type": "concept",
+      "title": "Önermeler, Mantık Bağlaçları ve Niceleyiciler",
+      "body": "Matematiksel özellikleri evrensel dille yazmak için **niceleyiciler** (`∀`: her, `∃`: en az bir) ve **bağlaçlar** (`∧`: ve, `∨`: veya, `⊻`: ya da, `⇒`: ise, `⇔`: ancak ve ancak) kullanılır.",
+      "tableHtml": "<table class='jjj-table'><thead><tr><th>Bağlaç / Sembol</th><th>Okunuşu</th><th>Ne Zaman Doğru (1)?</th></tr></thead><tbody><tr><td>`p ∧ q`</td><td>p ve q</td><td>Yalnızca ikisi de `1` iken</td></tr><tr><td>`p ∨ q`</td><td>p veya q</td><td>En az biri `1` iken</td></tr><tr><td>`p ⊻ q`</td><td>p ya da q</td><td>Doğruluk değerleri farklı iken</td></tr><tr><td>`p ⇒ q`</td><td>p ise q</td><td>`1 ⇒ 0` hariç tüm durumlarda (`1 ⇒ 0 ≡ 0`)</td></tr><tr><td>`p ⇔ q`</td><td>p ancak ve ancak q</td><td>Doğruluk değerleri aynı iken</td></tr></tbody></table>",
+      "formulaBoxHtml": "<strong>Niceleyici Değili:</strong> `(∀x, p(x))' ≡ ∃x, p'(x)` ve `(∃x, p(x))' ≡ ∀x, p'(x)`."
+    },
+    {
+      "id": "u2_l8",
+      "phase": "lesson",
+      "type": "activity",
+      "title": "Anında Kontrol: Mantık Bağlacı",
+      "funIntro": "Koşullu önermenin (`⇒`) tek yanlış olduğu durumu hatırlayalım!",
+      "tableHtml": "<table class='jjj-table'><thead><tr><th>Önerme</th><th>Değeri</th></tr></thead><tbody><tr><td>`p`: '5 bir asal sayıdır.'</td><td>`1`</td></tr><tr><td>`q`: '√9 = 4'</td><td>`0`</td></tr></tbody></table>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "`p ≡ 1` ve `q ≡ 0` olduğuna göre aşağıdaki bileşik önermelerden hangisinin doğruluk değeri **0 (yanlış)** olur?",
+        "options": [
+          "`p ∨ q`",
+          "`p ⊻ q`",
+          "`p ⇒ q`",
+          "`q ⇒ p`"
+        ],
+        "answerIndex": 2,
+        "hint": "Koşullu önermede `1 ⇒ 0` sonucu daima `0` verir.",
+        "solutionSteps": [
+          "`1 ∨ 0 ≡ 1`",
+          "`1 ⊻ 0 ≡ 1`",
+          "`1 ⇒ 0 ≡ 0`",
+          "`0 ⇒ 1 ≡ 1`"
+        ],
+        "explanation": "`p ⇒ q` yani `1 ⇒ 0` koşullu önermesi 0 (yanlış) değerini alır."
+      }
+    },
+    {
+      "id": "u2_l9",
+      "phase": "lesson",
+      "type": "concept",
+      "title": "Gerçek Sayıların İşlem Özellikleri (Sembolik Dil)",
+      "body": "İlkokuldan beri kullandığımız kurallar artık `∀` ve `∃` ile evrensel önermeler olarak ifade edilir:",
+      "tableHtml": "<table class='jjj-table'><thead><tr><th>Özellik</th><th>Sembolik Gösterim</th></tr></thead><tbody><tr><td>Değişme</td><td>`∀a, b ∈ ℝ,  a + b = b + a` ve `a · b = b · a`</td></tr><tr><td>Birleşme</td><td>`∀a, b, c ∈ ℝ,  (a + b) + c = a + (b + c)`</td></tr><tr><td>Birim Eleman</td><td>Toplamada `0`, çarpmada `1`</td></tr><tr><td>Ters Eleman</td><td>Toplamada `−a`, çarpmada (`a ≠ 0`) `1/a`</td></tr><tr><td>Yutan Eleman</td><td>`∀a ∈ ℝ,  a · 0 = 0`</td></tr><tr><td>Dağılma</td><td>`∀a, b, c ∈ ℝ,  a · (b + c) = a·b + a·c`</td></tr></tbody></table>",
+      "ideaCards": [
+        {
+          "icon": "⚡",
+          "title": "Sıfırın Çarpma Tersi Yok!",
+          "text": "`0 · x = 1` sağlayan hiçbir gerçek sayı yoktur; bu yüzden 0'ın çarpmaya göre tersi tanımsızdır."
+        }
+      ]
+    },
+    {
+      "id": "u2_l10",
+      "phase": "lesson",
+      "type": "concept",
+      "title": "Temel Cebirsel Özdeşlikler ve Geometrik Modeller",
+      "body": "Dağılma özelliğini kullanarak üç büyük özdeşliği hem cebirsel hem de geometrik alanlarla kanıtlarız:",
+      "svgHtml": "<svg viewBox=\"0 0 640 240\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:14px;background:#0f172a;display:block;margin:0 auto;\">\n    <text x=\"320\" y=\"30\" fill=\"#f8fafc\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\">(a + b)² = a² + 2·a·b + b² Alan İspatı</text>\n    <rect x=\"90\" y=\"54\" width=\"120\" height=\"120\" fill=\"#0284c7\" rx=\"4\"/>\n    <rect x=\"214\" y=\"54\" width=\"60\" height=\"120\" fill=\"#10b981\" rx=\"4\"/>\n    <rect x=\"90\" y=\"178\" width=\"120\" height=\"44\" fill=\"#10b981\" rx=\"4\"/>\n    <rect x=\"214\" y=\"178\" width=\"60\" height=\"44\" fill=\"#f59e0b\" rx=\"4\"/>\n    <text x=\"150\" y=\"120\" fill=\"#fff\" font-size=\"18\" font-weight=\"800\" text-anchor=\"middle\">a²</text>\n    <text x=\"244\" y=\"120\" fill=\"#fff\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\">a·b</text>\n    <text x=\"150\" y=\"206\" fill=\"#fff\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\">a·b</text>\n    <text x=\"244\" y=\"206\" fill=\"#0f172a\" font-size=\"15\" font-weight=\"800\" text-anchor=\"middle\">b²</text>\n    <text x=\"320\" y=\"102\" fill=\"#38bdf8\" font-size=\"16\" font-weight=\"700\" font-family=\"system-ui,sans-serif\">Büyük karenin kenarı: (a + b)</text>\n    <text x=\"320\" y=\"138\" fill=\"#f8fafc\" font-size=\"16\" font-family=\"monospace\">Alan = a² + a·b + a·b + b²</text>\n    <text x=\"320\" y=\"174\" fill=\"#f59e0b\" font-size=\"18\" font-weight=\"800\" font-family=\"monospace\">= a² + 2·a·b + b²</text>\n    </svg>",
+      "formulaBoxHtml": "<strong>3 Altın Özdeşlik:</strong><br>1) `(a + b)^2 = a^2 + 2·a·b + b^2`<br>2) `(a − b)^2 = a^2 − 2·a·b + b^2`<br>3) `a^2 − b^2 = (a − b)·(a + b)`"
+    },
+    {
+      "id": "u2_l11",
+      "phase": "lesson",
+      "type": "liveSim",
+      "title": "Sanal Laboratuvar: Özdeşlik Karoları",
+      "body": "Kenar uzunlukları `a` ve `b`'yi ayarlayarak hem `(a + b)^2` hem de `a^2 − b^2` geometrik alan modellerini canlı test et!",
+      "liveSim": {
+        "scene": "g9_identity_tiles",
+        "title": "Geometrik Özdeşlik Laboratuvarı",
+        "mission": {
+          "targetA": 6,
+          "targetB": 2,
+          "targetMode": "sum",
+          "prompt": "(a + b)² modunda a = 6 ve b = 2 seçerek (6 + 2)² = 36 + 24 + 4 = 64 alan eşitliğini doğrula."
+        }
+      }
+    },
+    {
+      "id": "u2_l12",
+      "phase": "lesson",
+      "type": "activity",
+      "title": "Doğrudan İspat Uygulaması",
+      "funIntro": "Tek ve çift tam sayıların toplamıyla ilgili bir iddiayı doğrudan ispatlayalım!",
+      "image": "assets/img/g9_mat_u2_hero.webp",
+      "imageCaption": "Doğrudan ispatta genel cebirsel temsil (`2k`, `2m+1`) kullanılır.",
+      "activity": {
+        "type": "mcq",
+        "prompt": "İki tek tam sayının toplamının çift olduğunu doğrudan ispatlamak isteyen bir öğrenci sayıları `2k + 1` ve `2m + 1` seçiyor (`k, m ∈ ℤ`). Toplamı çarpanlarına ayırdığında hangisini elde eder?",
+        "options": [
+          "`2(k + m) + 1`",
+          "`2(k + m + 1)`",
+          "`2k · 2m`",
+          "`k + m + 2`"
+        ],
+        "answerIndex": 1,
+        "hint": "`(2k + 1) + (2m + 1) = 2k + 2m + 2` ifadesini 2 ortak parantezine al.",
+        "solutionSteps": [
+          "`(2k + 1) + (2m + 1) = 2k + 2m + 2 = 2(k + m + 1)`.",
+          "`k + m + 1 ∈ ℤ` olduğundan sonuç 2'nin tam katıdır, yani çifttir."
+        ],
+        "explanation": "Toplam `2(k + m + 1)` biçiminde yazılabildiği için her zaman çifttir."
+      }
+    },
+    {
+      "id": "u2_l13",
+      "phase": "lesson",
+      "type": "summary",
+      "title": "Özet Kartı: 1. Tema (Bölüm 2) Cep Rehberi",
+      "body": "Sayı kümeleri, mantık dili ve özdeşlikler artık senin güçlü araçların!",
+      "image": "assets/img/g9_mat_u2_logic_tiles.webp",
+      "imageCaption": "Cebirsel özdeşlikler zihinden hızlı çarpma ve çarpanlara ayırmada büyük kolaylık sağlar.",
+      "cheatSheetHtml": "<ul><li><strong>Sayı Kümeleri:</strong> `ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ`, `ℚ ∩ ℚ' = ∅`, `ℚ ∪ ℚ' = ℝ`.</li><li><strong>İspat vs Karşıt Örnek:</strong> Doğrulamak için genel ispat, çürütmek için tek bir karşıt örnek yeterlidir.</li><li><strong>Mantık:</strong> `1 ⇒ 0 ≡ 0`; `(∀x, p)' ≡ ∃x, p'`.</li><li><strong>Özdeşlikler:</strong> `(a ± b)^2 = a^2 ± 2ab + b^2` ve `a^2 − b^2 = (a − b)(a + b)`.</li></ul>"
+    }
+  ],
+  "assetManifest": {
+    "manifestEntry": {
+      "unitKey": "G9-MAT-U2",
+      "title": "1. Tema (Bölüm 2): Sayı Kümeleri, Mantık ve Özdeşlikler",
+      "weeks": [
+        5,
+        8
+      ],
+      "lessonFile": "data/G9-MAT-U2-LESSON.json",
+      "practiceFile": "data/G9-MAT-U2-PRACTICE.json",
+      "quizFile": "data/G9-MAT-U2-QUIZ.json"
+    },
+    "images": [
+      {
+        "file": "assets/img/g9_mat_u2_hero.webp",
+        "ratio": "16:9",
+        "textFree": true,
+        "nanoBananaPrompt": "Five concentric translucent glowing glass domes on slate pedestal symbolizing nested number sets, 3D art, no text"
+      },
+      {
+        "file": "assets/img/g9_mat_u2_logic_tiles.webp",
+        "ratio": "16:9",
+        "textFree": true,
+        "nanoBananaPrompt": "Translucent frosted glass square and rectangular tiles arranged into a larger square on drafting table, 3D art, no text"
+      }
+    ],
+    "audioScripts": [],
+    "interactiveElements": [
+      "g9_identity_tiles",
+      "crossword:discovery",
+      "GeoGebra"
+    ]
+  }
+}
