@@ -1,0 +1,139 @@
+{
+  "unitId": "M5-U2-KESIRLER",
+  "lang": "tr",
+  "grade": 5,
+  "subject": "Matematik",
+  "title": "Kesirler ve Denk Kesirler",
+  "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+  "assetManifest": {
+    "manifestEntry": {
+      "id": "M5-U2-KESIRLER",
+      "grade": 5,
+      "subject": "Matematik",
+      "title": "Kesirler ve Denk Kesirler",
+      "visualStyle": "Modern Isometric 2.5D EdTech",
+      "files": {
+        "lesson": "data/M5-U2-KESIRLER-LESSON.json",
+        "practice": "data/M5-U2-KESIRLER-PRACTICE.json",
+        "quiz": "data/M5-U2-KESIRLER-QUIZ.json"
+      }
+    },
+    "images": [
+      {
+        "path": "assets/img/m5-u2-kesir-modelleri.webp",
+        "ratio": "16:9",
+        "style": "Modern Isometric 2.5D EdTech",
+        "prompt": "Modern Isometric 2.5D EdTech glowing translucent fraction bars and pie slices, 100% text-free"
+      },
+      {
+        "path": "assets/img/m5-u2-kesir-atolyesi.webp",
+        "ratio": "16:9",
+        "style": "Modern Isometric 2.5D EdTech",
+        "prompt": "Modern Isometric 2.5D EdTech miniature mathematics workshop with fraction blocks and brass scale, 100% text-free"
+      }
+    ],
+    "audioScripts": [
+      {
+        "slideId": "L1",
+        "lang": "tr",
+        "text": "Bir bütünü eşit parçalara böldüğümüzde kesirlerin dünyasına adım atarız.",
+        "sfxCue": "chime_soft"
+      },
+      {
+        "slideId": "L4",
+        "lang": "tr",
+        "text": "Şimdi PhET sanal laboratuvarında denk kesirleri kendi ellerinle keşfet.",
+        "sfxCue": "lab_open"
+      }
+    ],
+    "interactiveElements": [
+      {
+        "slideId": "L4",
+        "type": "externalLab",
+        "title": "PhET Kesirler: Eşitlik Laboratuvarı"
+      }
+    ]
+  },
+  "slides": [
+    {
+      "id": "L1",
+      "phase": "A",
+      "title": "Bütünün Eşit Parçaları ve Paylaşım Gizemi",
+      "curiosityHook": "Aynı büyüklükteki iki pastadan birini $2$ eş dilime bölüp $1$ dilimini almak mı daha fazladır, yoksa $4$ eş dilime bölüp $2$ dilimini almak mı?",
+      "bodyHtml": "Bir bütünün eş parçalarından kaç tanesinin alındığını göstermek için kesirleri kullanırız. Örneğin $\\frac{1}{2}$, $\\frac{2}{4}$ ve $\\frac{4}{8}$ farklı sayılarla yazılır ama aynı miktarı ifade eder.",
+      "image": "assets/img/m5-u2-kesir-modelleri.webp",
+      "imageCaption": "Farklı eş parçalara ayrılmış bütünlerin görsel kesir modelleri"
+    },
+    {
+      "id": "L2",
+      "phase": "B",
+      "title": "Kesir Türlerini Karşılaştıralım",
+      "bodyHtml": "Kesirleri pay ve payda arasındaki ilişkiye göre üç temel grupta inceleriz:",
+      "tableHtml": "<table><thead><tr><th>Kesir Türü</th><th>Kural</th><th>KaTeX Örneği</th></tr></thead><tbody><tr><td>Basit Kesir</td><td>Payı paydasından küçüktür</td><td>$\\frac{3}{5}$</td></tr><tr><td>Bileşik Kesir</td><td>Payı paydasına eşit veya büyüktür</td><td>$\\frac{7}{4}$</td></tr><tr><td>Tam Sayılı Kesir</td><td>Bir doğal sayı ve basit kesirden oluşur</td><td>$1\\frac{3}{4}$</td></tr></tbody></table>"
+    },
+    {
+      "id": "L3",
+      "phase": "B",
+      "title": "Genişletme ve Sadeleştirme ile Denk Kesirler",
+      "bodyHtml": "Bir kesrin payını ve paydasını sıfırdan farklı aynı doğal sayı ile çarpmaya <strong>genişletme</strong>, bölmeye ise <strong>sadeleştirme</strong> denir: $$\\frac{1}{2} = \\frac{1 \\times 2}{2 \\times 2} = \\frac{2}{4} = \\frac{4}{8}$$",
+      "svgHtml": "<svg viewBox=\"0 0 640 210\" width=\"100%\" role=\"img\" aria-label=\"Denk Kesir Çubukları\"><rect x=\"10\" y=\"10\" width=\"620\" height=\"190\" rx=\"14\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"2\"/><text x=\"28\" y=\"42\" font-family=\"Segoe UI, sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#0f2544\">1/2 = 2/4 = 4/8 Görsel Eşitliği</text><rect x=\"28\" y=\"58\" width=\"240\" height=\"32\" rx=\"6\" fill=\"#0d9488\"/><rect x=\"268\" y=\"58\" width=\"240\" height=\"32\" rx=\"6\" fill=\"#e2e8f0\" stroke=\"#94a3b8\"/><text x=\"524\" y=\"80\" font-family=\"Segoe UI, sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#0f2544\">1 / 2</text><rect x=\"28\" y=\"104\" width=\"120\" height=\"32\" rx=\"6\" fill=\"#0284c7\"/><rect x=\"148\" y=\"104\" width=\"120\" height=\"32\" rx=\"6\" fill=\"#0284c7\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"268\" y=\"104\" width=\"120\" height=\"32\" rx=\"6\" fill=\"#e2e8f0\" stroke=\"#94a3b8\"/><rect x=\"388\" y=\"104\" width=\"120\" height=\"32\" rx=\"6\" fill=\"#e2e8f0\" stroke=\"#94a3b8\"/><text x=\"524\" y=\"126\" font-family=\"Segoe UI, sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#0f2544\">2 / 4</text><rect x=\"28\" y=\"150\" width=\"60\" height=\"32\" rx=\"4\" fill=\"#f59e0b\" stroke=\"#fff\"/><rect x=\"88\" y=\"150\" width=\"60\" height=\"32\" rx=\"4\" fill=\"#f59e0b\" stroke=\"#fff\"/><rect x=\"148\" y=\"150\" width=\"60\" height=\"32\" rx=\"4\" fill=\"#f59e0b\" stroke=\"#fff\"/><rect x=\"208\" y=\"150\" width=\"60\" height=\"32\" rx=\"4\" fill=\"#f59e0b\" stroke=\"#fff\"/><rect x=\"268\" y=\"150\" width=\"60\" height=\"32\" rx=\"4\" fill=\"#e2e8f0\" stroke=\"#94a3b8\"/><rect x=\"328\" y=\"150\" width=\"60\" height=\"32\" rx=\"4\" fill=\"#e2e8f0\" stroke=\"#94a3b8\"/><rect x=\"388\" y=\"150\" width=\"60\" height=\"32\" rx=\"4\" fill=\"#e2e8f0\" stroke=\"#94a3b8\"/><rect x=\"448\" y=\"150\" width=\"60\" height=\"32\" rx=\"4\" fill=\"#e2e8f0\" stroke=\"#94a3b8\"/><text x=\"524\" y=\"172\" font-family=\"Segoe UI, sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#0f2544\">4 / 8</text></svg>",
+      "ideaCards": [
+        {
+          "title": "Genişletme",
+          "text": "$\\frac{2}{3}$ kesrini $3$ ile genişletirsek $\\frac{6}{9}$ elde ederiz."
+        },
+        {
+          "title": "Sadeleştirme",
+          "text": "$\\frac{8}{12}$ kesrini $4$ ile sadeleştirirsek $\\frac{2}{3}$ elde ederiz."
+        }
+      ]
+    },
+    {
+      "id": "L4",
+      "phase": "B",
+      "title": "Sanal Laboratuvar: PhET Kesirler Eşitlik",
+      "bodyHtml": "Aşağıdaki PhET laboratuvarında sol ve sağ tarafta eşit büyüklükte alanlar oluşturup görev listesini tamamla.",
+      "externalLab": {
+        "title": "PhET Colorado — Kesirler: Eşitlik",
+        "url": "https://phet.colorado.edu/sims/html/fractions-equality/latest/fractions-equality_all.html?locale=tr",
+        "embeddable": true,
+        "xp": 45,
+        "coins": 25,
+        "missions": [
+          {
+            "type": "numeric",
+            "prompt": "Sol tarafta $\\frac{1}{2}$ kesrini oluştur, sağ tarafta paydayı $6$ yap. Eşitlik terazisinin dengelenmesi için pay kaç olmalıdır?",
+            "answer": 3,
+            "feedback": "Harika! 3/6 = 1/2 dengesi kuruldu."
+          },
+          {
+            "type": "mcq",
+            "prompt": "Laboratuvarda $\\frac{2}{3}$ kesrini oluşturduğunda aşağıdakilerden hangisi teraziye tam denktir?",
+            "options": [
+              "$\\frac{3}{6}$",
+              "$\\frac{4}{6}$",
+              "$\\frac{5}{6}$",
+              "$\\frac{2}{6}$"
+            ],
+            "answerIndex": 1,
+            "feedback": "Doğru! 2/3 = 4/6."
+          },
+          {
+            "type": "confirm",
+            "prompt": "Daire ve dikdörtgen modelleri arasında geçiş yaparak her iki modelde de alanın değişmediğini gözlemle.",
+            "feedback": "Harika gözlem!"
+          }
+        ]
+      }
+    },
+    {
+      "id": "L5",
+      "phase": "B",
+      "title": "Ünite Özet Kartı",
+      "bodyHtml": "Alıştırmalara geçmeden önce temel kuralları gözden geçir:",
+      "image": "assets/img/m5-u2-kesir-atolyesi.webp",
+      "imageCaption": "Denk kesirler denge atölyesi",
+      "cheatSheetHtml": "<ul><li>Denk kesirler bütünün aynı miktarını gösterir: $\\frac{a}{b} = \\frac{a \\cdot k}{b \\cdot k}$.</li><li>Sayı doğrusunda $0$ ile $1$ arası payda kadar eş parçaya bölünür.</li><li>En sade biçim, pay ve paydanın $1$ dışında ortak böleni kalmadığında elde edilir.</li></ul>"
+    }
+  ]
+}

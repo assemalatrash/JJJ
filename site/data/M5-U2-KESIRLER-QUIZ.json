@@ -1,0 +1,176 @@
+{
+  "unitId": "M5-U2-KESIRLER",
+  "lang": "tr",
+  "grade": 5,
+  "subject": "Matematik",
+  "title": "Kesirler ve Denk Kesirler — Değerlendirme Sınavı (100 Puan)",
+  "maxAttempts": 4,
+  "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+  "assetManifest": {
+    "manifestEntry": {
+      "id": "M5-U2-KESIRLER",
+      "grade": 5,
+      "subject": "Matematik",
+      "title": "Kesirler ve Denk Kesirler",
+      "visualStyle": "Modern Isometric 2.5D EdTech",
+      "files": {
+        "lesson": "data/M5-U2-KESIRLER-LESSON.json",
+        "practice": "data/M5-U2-KESIRLER-PRACTICE.json",
+        "quiz": "data/M5-U2-KESIRLER-QUIZ.json"
+      }
+    },
+    "images": [
+      {
+        "path": "assets/img/m5-u2-kesir-modelleri.webp",
+        "ratio": "16:9",
+        "style": "Modern Isometric 2.5D EdTech",
+        "prompt": "Isometric fraction models, text-free"
+      },
+      {
+        "path": "assets/img/m5-u2-kesir-atolyesi.webp",
+        "ratio": "16:9",
+        "style": "Modern Isometric 2.5D EdTech",
+        "prompt": "Isometric fraction workshop, text-free"
+      }
+    ],
+    "audioScripts": [],
+    "svgDiagrams": [
+      "SVG_EQUIV",
+      "SVG_NUMBERLINE"
+    ],
+    "tables": [
+      "comparison_table"
+    ]
+  },
+  "questions": [
+    {
+      "id": "Q1",
+      "type": "mcq",
+      "points": 10,
+      "prompt": "Görseldeki modellere göre $\\frac{1}{2}$ kesrine denk olan kesir hangisidir?",
+      "svgHtml": "<svg viewBox=\"0 0 640 210\" width=\"100%\" role=\"img\" aria-label=\"Denk Kesir Çubukları\"><rect x=\"10\" y=\"10\" width=\"620\" height=\"190\" rx=\"14\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"2\"/><text x=\"28\" y=\"42\" font-family=\"Segoe UI, sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#0f2544\">1/2 = 2/4 = 4/8 Görsel Eşitliği</text><rect x=\"28\" y=\"58\" width=\"240\" height=\"32\" rx=\"6\" fill=\"#0d9488\"/><rect x=\"268\" y=\"58\" width=\"240\" height=\"32\" rx=\"6\" fill=\"#e2e8f0\" stroke=\"#94a3b8\"/><text x=\"524\" y=\"80\" font-family=\"Segoe UI, sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#0f2544\">1 / 2</text><rect x=\"28\" y=\"104\" width=\"120\" height=\"32\" rx=\"6\" fill=\"#0284c7\"/><rect x=\"148\" y=\"104\" width=\"120\" height=\"32\" rx=\"6\" fill=\"#0284c7\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"268\" y=\"104\" width=\"120\" height=\"32\" rx=\"6\" fill=\"#e2e8f0\" stroke=\"#94a3b8\"/><rect x=\"388\" y=\"104\" width=\"120\" height=\"32\" rx=\"6\" fill=\"#e2e8f0\" stroke=\"#94a3b8\"/><text x=\"524\" y=\"126\" font-family=\"Segoe UI, sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#0f2544\">2 / 4</text><rect x=\"28\" y=\"150\" width=\"60\" height=\"32\" rx=\"4\" fill=\"#f59e0b\" stroke=\"#fff\"/><rect x=\"88\" y=\"150\" width=\"60\" height=\"32\" rx=\"4\" fill=\"#f59e0b\" stroke=\"#fff\"/><rect x=\"148\" y=\"150\" width=\"60\" height=\"32\" rx=\"4\" fill=\"#f59e0b\" stroke=\"#fff\"/><rect x=\"208\" y=\"150\" width=\"60\" height=\"32\" rx=\"4\" fill=\"#f59e0b\" stroke=\"#fff\"/><rect x=\"268\" y=\"150\" width=\"60\" height=\"32\" rx=\"4\" fill=\"#e2e8f0\" stroke=\"#94a3b8\"/><rect x=\"328\" y=\"150\" width=\"60\" height=\"32\" rx=\"4\" fill=\"#e2e8f0\" stroke=\"#94a3b8\"/><rect x=\"388\" y=\"150\" width=\"60\" height=\"32\" rx=\"4\" fill=\"#e2e8f0\" stroke=\"#94a3b8\"/><rect x=\"448\" y=\"150\" width=\"60\" height=\"32\" rx=\"4\" fill=\"#e2e8f0\" stroke=\"#94a3b8\"/><text x=\"524\" y=\"172\" font-family=\"Segoe UI, sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#0f2544\">4 / 8</text></svg>",
+      "options": [
+        "$\\frac{4}{8}$",
+        "$\\frac{3}{8}$",
+        "$\\frac{5}{8}$",
+        "$\\frac{1}{4}$"
+      ],
+      "answerIndex": 0,
+      "explanation": "$\\frac{1}{2}$ kesrini $4$ ile genişletirsek $\\frac{4}{8}$ elde ederiz."
+    },
+    {
+      "id": "Q2",
+      "type": "mcq",
+      "points": 10,
+      "prompt": "Sayı doğrusunda yeşil nokta ile gösterilen kesir aşağıdakilerden hangisidir?",
+      "svgHtml": "<svg viewBox=\"0 0 640 130\" width=\"100%\" role=\"img\" aria-label=\"Sayı Doğrusunda Kesirler\"><rect x=\"10\" y=\"10\" width=\"620\" height=\"110\" rx=\"14\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"2\"/><line x1=\"60\" y1=\"68\" x2=\"580\" y2=\"68\" stroke=\"#0f2544\" stroke-width=\"3\"/><line x1=\"60\" y1=\"54\" x2=\"60\" y2=\"82\" stroke=\"#0f2544\" stroke-width=\"3\"/><line x1=\"190\" y1=\"58\" x2=\"190\" y2=\"78\" stroke=\"#0284c7\" stroke-width=\"2.5\"/><line x1=\"320\" y1=\"58\" x2=\"320\" y2=\"78\" stroke=\"#0284c7\" stroke-width=\"2.5\"/><line x1=\"450\" y1=\"58\" x2=\"450\" y2=\"78\" stroke=\"#0d9488\" stroke-width=\"3\"/><line x1=\"580\" y1=\"54\" x2=\"580\" y2=\"82\" stroke=\"#0f2544\" stroke-width=\"3\"/><circle cx=\"450\" cy=\"68\" r=\"8\" fill=\"#0d9488\"/><text x=\"55\" y=\"104\" font-family=\"Segoe UI, sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0f2544\">0</text><text x=\"178\" y=\"104\" font-family=\"Segoe UI, sans-serif\" font-size=\"14\" fill=\"#475569\">1/4</text><text x=\"308\" y=\"104\" font-family=\"Segoe UI, sans-serif\" font-size=\"14\" fill=\"#475569\">2/4</text><text x=\"438\" y=\"104\" font-family=\"Segoe UI, sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0d9488\">3/4</text><text x=\"575\" y=\"104\" font-family=\"Segoe UI, sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0f2544\">1</text></svg>",
+      "options": [
+        "$\\frac{1}{4}$",
+        "$\\frac{3}{4}$",
+        "$\\frac{2}{4}$",
+        "$\\frac{4}{4}$"
+      ],
+      "answerIndex": 1,
+      "explanation": "$0$ ile $1$ arası $4$ eş parçaya bölünmüş ve $3.$ nokta işaretlenmiştir: $\\frac{3}{4}$."
+    },
+    {
+      "id": "Q3",
+      "type": "mcq",
+      "points": 10,
+      "prompt": "$\\frac{12}{18}$ kesrinin en sade hâli hangisidir?",
+      "image": "assets/img/m5-u2-kesir-modelleri.webp",
+      "imageCaption": "Sadeleştirme modeli",
+      "options": [
+        "$\\frac{1}{3}$",
+        "$\\frac{3}{4}$",
+        "$\\frac{2}{3}$",
+        "$\\frac{4}{9}$"
+      ],
+      "answerIndex": 2,
+      "explanation": "Pay ve paydayı $6$ ile sadeleştirirsek $\\frac{12 \\div 6}{18 \\div 6} = \\frac{2}{3}$ olur."
+    },
+    {
+      "id": "Q4",
+      "type": "mcq",
+      "points": 10,
+      "prompt": "Aşağıdakilerden hangisi bir bileşik kesirdir?",
+      "tableHtml": "<table><thead><tr><th>Hatırlatma</th><th>Koşul</th></tr></thead><tbody><tr><td>Bileşik Kesir</td><td>$\\text{Pay} \\ge \\text{Payda}$</td></tr></tbody></table>",
+      "options": [
+        "$\\frac{2}{5}$",
+        "$\\frac{3}{7}$",
+        "$\\frac{4}{9}$",
+        "$\\frac{7}{4}$"
+      ],
+      "answerIndex": 3,
+      "explanation": "$\\frac{7}{4}$ kesrinde pay ($7$) paydadan ($4$) büyüktür."
+    },
+    {
+      "id": "Q5",
+      "type": "tf",
+      "points": 10,
+      "prompt": "$\\frac{3}{5}$ kesri $3$ ile genişletildiğinde $\\frac{9}{15}$ kesri elde edilir.",
+      "image": "assets/img/m5-u2-kesir-atolyesi.webp",
+      "imageCaption": "Denge kontrolü",
+      "answer": true,
+      "explanation": "$3 \\times 3 = 9$ ve $5 \\times 3 = 15$ olduğundan ifade doğrudur."
+    },
+    {
+      "id": "Q6",
+      "type": "numeric",
+      "points": 10,
+      "prompt": "$\\frac{2}{5} = \\frac{\\square}{20}$ eşitliğinde $\\square$ yerine hangi sayı gelmelidir?",
+      "svgHtml": "<svg viewBox=\"0 0 640 210\" width=\"100%\" role=\"img\" aria-label=\"Denk Kesir Çubukları\"><rect x=\"10\" y=\"10\" width=\"620\" height=\"190\" rx=\"14\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"2\"/><text x=\"28\" y=\"42\" font-family=\"Segoe UI, sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#0f2544\">1/2 = 2/4 = 4/8 Görsel Eşitliği</text><rect x=\"28\" y=\"58\" width=\"240\" height=\"32\" rx=\"6\" fill=\"#0d9488\"/><rect x=\"268\" y=\"58\" width=\"240\" height=\"32\" rx=\"6\" fill=\"#e2e8f0\" stroke=\"#94a3b8\"/><text x=\"524\" y=\"80\" font-family=\"Segoe UI, sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#0f2544\">1 / 2</text><rect x=\"28\" y=\"104\" width=\"120\" height=\"32\" rx=\"6\" fill=\"#0284c7\"/><rect x=\"148\" y=\"104\" width=\"120\" height=\"32\" rx=\"6\" fill=\"#0284c7\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"268\" y=\"104\" width=\"120\" height=\"32\" rx=\"6\" fill=\"#e2e8f0\" stroke=\"#94a3b8\"/><rect x=\"388\" y=\"104\" width=\"120\" height=\"32\" rx=\"6\" fill=\"#e2e8f0\" stroke=\"#94a3b8\"/><text x=\"524\" y=\"126\" font-family=\"Segoe UI, sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#0f2544\">2 / 4</text><rect x=\"28\" y=\"150\" width=\"60\" height=\"32\" rx=\"4\" fill=\"#f59e0b\" stroke=\"#fff\"/><rect x=\"88\" y=\"150\" width=\"60\" height=\"32\" rx=\"4\" fill=\"#f59e0b\" stroke=\"#fff\"/><rect x=\"148\" y=\"150\" width=\"60\" height=\"32\" rx=\"4\" fill=\"#f59e0b\" stroke=\"#fff\"/><rect x=\"208\" y=\"150\" width=\"60\" height=\"32\" rx=\"4\" fill=\"#f59e0b\" stroke=\"#fff\"/><rect x=\"268\" y=\"150\" width=\"60\" height=\"32\" rx=\"4\" fill=\"#e2e8f0\" stroke=\"#94a3b8\"/><rect x=\"328\" y=\"150\" width=\"60\" height=\"32\" rx=\"4\" fill=\"#e2e8f0\" stroke=\"#94a3b8\"/><rect x=\"388\" y=\"150\" width=\"60\" height=\"32\" rx=\"4\" fill=\"#e2e8f0\" stroke=\"#94a3b8\"/><rect x=\"448\" y=\"150\" width=\"60\" height=\"32\" rx=\"4\" fill=\"#e2e8f0\" stroke=\"#94a3b8\"/><text x=\"524\" y=\"172\" font-family=\"Segoe UI, sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#0f2544\">4 / 8</text></svg>",
+      "answer": 8,
+      "explanation": "Payda $4$ katına çıktığı için pay da $2 \\times 4 = 8$ olmalıdır."
+    },
+    {
+      "id": "Q7",
+      "type": "mcq",
+      "points": 10,
+      "prompt": "$\\frac{15}{25}$ kesri $5$ ile sadeleştirildiğinde sonuç ne olur?",
+      "tableHtml": "<table><thead><tr><th>İşlem</th><th>Sonuç</th></tr></thead><tbody><tr><td>$15 \\div 5$</td><td>$3$</td></tr><tr><td>$25 \\div 5$</td><td>$?$</td></tr></tbody></table>",
+      "options": [
+        "$\\frac{3}{5}$",
+        "$\\frac{5}{3}$",
+        "$\\frac{3}{10}$",
+        "$\\frac{1}{5}$"
+      ],
+      "answerIndex": 0,
+      "explanation": "$15 \\div 5 = 3$ ve $25 \\div 5 = 5$, yani $\\frac{3}{5}$."
+    },
+    {
+      "id": "Q8",
+      "type": "mcq",
+      "points": 10,
+      "prompt": "$1\\frac{2}{3}$ tam sayılı kesrinin bileşik kesir olarak yazılışı hangisidir?",
+      "svgHtml": "<svg viewBox=\"0 0 640 130\" width=\"100%\" role=\"img\" aria-label=\"Sayı Doğrusunda Kesirler\"><rect x=\"10\" y=\"10\" width=\"620\" height=\"110\" rx=\"14\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"2\"/><line x1=\"60\" y1=\"68\" x2=\"580\" y2=\"68\" stroke=\"#0f2544\" stroke-width=\"3\"/><line x1=\"60\" y1=\"54\" x2=\"60\" y2=\"82\" stroke=\"#0f2544\" stroke-width=\"3\"/><line x1=\"190\" y1=\"58\" x2=\"190\" y2=\"78\" stroke=\"#0284c7\" stroke-width=\"2.5\"/><line x1=\"320\" y1=\"58\" x2=\"320\" y2=\"78\" stroke=\"#0284c7\" stroke-width=\"2.5\"/><line x1=\"450\" y1=\"58\" x2=\"450\" y2=\"78\" stroke=\"#0d9488\" stroke-width=\"3\"/><line x1=\"580\" y1=\"54\" x2=\"580\" y2=\"82\" stroke=\"#0f2544\" stroke-width=\"3\"/><circle cx=\"450\" cy=\"68\" r=\"8\" fill=\"#0d9488\"/><text x=\"55\" y=\"104\" font-family=\"Segoe UI, sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0f2544\">0</text><text x=\"178\" y=\"104\" font-family=\"Segoe UI, sans-serif\" font-size=\"14\" fill=\"#475569\">1/4</text><text x=\"308\" y=\"104\" font-family=\"Segoe UI, sans-serif\" font-size=\"14\" fill=\"#475569\">2/4</text><text x=\"438\" y=\"104\" font-family=\"Segoe UI, sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0d9488\">3/4</text><text x=\"575\" y=\"104\" font-family=\"Segoe UI, sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0f2544\">1</text></svg>",
+      "options": [
+        "$\\frac{4}{3}$",
+        "$\\frac{5}{3}$",
+        "$\\frac{6}{3}$",
+        "$\\frac{7}{3}$"
+      ],
+      "answerIndex": 1,
+      "explanation": "$1 \\times 3 + 2 = 5$ olduğundan bileşik kesir $\\frac{5}{3}$ olur."
+    },
+    {
+      "id": "Q9",
+      "type": "tf",
+      "points": 10,
+      "prompt": "Paydası eşit iki kesirden payı küçük olan daha büyüktür.",
+      "tableHtml": "<table><thead><tr><th>Karşılaştırma</th><th>Örnek</th></tr></thead><tbody><tr><td>Eşit Payda</td><td>$\\frac{2}{7}$ ve $\\frac{5}{7}$</td></tr></tbody></table>",
+      "answer": false,
+      "explanation": "Paydalar eşitken payı büyük olan kesir daha büyüktür ($\\frac{5}{7} > \\frac{2}{7}$)."
+    },
+    {
+      "id": "Q10",
+      "type": "numeric",
+      "points": 10,
+      "prompt": "$\\frac{\\sqrt{16}}{2}$ işleminin sonucu kaçtır?",
+      "image": "assets/img/m5-u2-kesir-atolyesi.webp",
+      "imageCaption": "Son kontrol",
+      "answer": 2,
+      "explanation": "$\\sqrt{16} = 4$ ve $\\frac{4}{2} = 2$ olur."
+    }
+  ]
+}
