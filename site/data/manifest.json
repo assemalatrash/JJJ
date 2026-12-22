@@ -1377,7 +1377,11 @@
       ],
       "lessonFile": "data/G9-MAT-U1-LESSON.json",
       "practiceFile": "data/G9-MAT-U1-PRACTICE.json",
-      "quizFile": "data/G9-MAT-U1-QUIZ.json"
+      "quizFile": "data/G9-MAT-U1-QUIZ.json",
+      "grade": "9",
+      "subjectId": "MAT",
+      "subjectName": "Matematik",
+      "lang": "tr"
     },
     {
       "unitKey": "G9-MAT-U2",
@@ -1388,7 +1392,11 @@
       ],
       "lessonFile": "data/G9-MAT-U2-LESSON.json",
       "practiceFile": "data/G9-MAT-U2-PRACTICE.json",
-      "quizFile": "data/G9-MAT-U2-QUIZ.json"
+      "quizFile": "data/G9-MAT-U2-QUIZ.json",
+      "grade": "9",
+      "subjectId": "MAT",
+      "subjectName": "Matematik",
+      "lang": "tr"
     },
     {
       "unitKey": "G9-MAT-U3",
@@ -1399,7 +1407,11 @@
       ],
       "lessonFile": "data/G9-MAT-U3-LESSON.json",
       "practiceFile": "data/G9-MAT-U3-PRACTICE.json",
-      "quizFile": "data/G9-MAT-U3-QUIZ.json"
+      "quizFile": "data/G9-MAT-U3-QUIZ.json",
+      "grade": "9",
+      "subjectId": "MAT",
+      "subjectName": "Matematik",
+      "lang": "tr"
     },
     {
       "unitKey": "G9-MAT-U4",
@@ -1410,7 +1422,11 @@
       ],
       "lessonFile": "data/G9-MAT-U4-LESSON.json",
       "practiceFile": "data/G9-MAT-U4-PRACTICE.json",
-      "quizFile": "data/G9-MAT-U4-QUIZ.json"
+      "quizFile": "data/G9-MAT-U4-QUIZ.json",
+      "grade": "9",
+      "subjectId": "MAT",
+      "subjectName": "Matematik",
+      "lang": "tr"
     },
     {
       "unitKey": "G9-MAT-U5",
@@ -1421,7 +1437,11 @@
       ],
       "lessonFile": "data/G9-MAT-U5-LESSON.json",
       "practiceFile": "data/G9-MAT-U5-PRACTICE.json",
-      "quizFile": "data/G9-MAT-U5-QUIZ.json"
+      "quizFile": "data/G9-MAT-U5-QUIZ.json",
+      "grade": "9",
+      "subjectId": "MAT",
+      "subjectName": "Matematik",
+      "lang": "tr"
     }
   ],
   "curriculumYear": "2026-2027",
