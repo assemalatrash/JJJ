@@ -1,209 +1,516 @@
 {
   "meta": {
-    "id": "G4-MAT-U1-LESSON",
     "grade": 4,
     "subject": "Matematik",
     "subjectId": "MAT",
     "unit": 1,
     "lang": "tr",
-    "coverImage": "assets/img/g4_mat_u1_abacus.webp",
+    "coverImage": "assets/img/g4_mat_u1_cover.webp",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "id": "G4-MAT-U1-LESSON",
     "title": "1. Ünite: Doğal Sayılar, Toplama ve Çıkarma — Hazırlık ve Etkileşimli Ders",
-    "subtitle": "4, 5 ve 6 Basamaklı Sayılar • Bölükler • Yuvarlama • Örüntüler • Toplama ve Çıkarma",
-    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır."
+    "subtitle": "4, 5 ve 6 Basamaklı Sayılar • Bölükler • Yuvarlama • Sıralama • Toplama ve Çıkarma"
   },
-  "cheatSheetHtml": "<div class='callout info'><strong>📌 1. Ünite Hızlı Başvuru Kartı:</strong><br>• <strong>Bölükler:</strong> Sağdan sola üçerli gruplanır: <em>Birler Bölüğü</em> (1, 10, 100) ve <em>Binler Bölüğü</em> ($1\\,000$, $10\\,000$, $100\\,000$).<br>• <strong>Yuvarlama Kuralı:</strong> En yakın onluğa yuvarlarken birler basamağına; en yakın yüzlüğe yuvarlarken son iki basamağa ($\\ge 50$ yukarı, $< 50$ aşağı) bakılır.<br>• <strong>Örüntü:</strong> Sabit bir artış veya azalış kuralıyla ilerleyen sayı dizisidir.<br>• <strong>Toplama &amp; Çıkarma:</strong> Aynı basamaklar alt alta yazılır; $10$ birlik $= 1$ onluk elde olarak aktarılır.</div>",
+  "cheatSheetHtml": "\n    <div style=\"display:grid;gap:10px;\">\n      <div style=\"padding:10px;border-radius:10px;background:#eff6ff;border-left:4px solid #2563eb;\">\n        <strong>1. Bölükler ve Okuma:</strong> Doğal sayılar sağdan sola üçer basamaklı gruplara (<em>bölük</em>) ayrılır: <strong>Birler Bölüğü</strong> ve <strong>Binler Bölüğü</strong>. Örnek: <code>458 216</code> → <em>dört yüz elli sekiz bin iki yüz on altı</em>.\n      </div>\n      <div style=\"padding:10px;border-radius:10px;background:#fef3c7;border-left:4px solid #d97706;\">\n        <strong>2. Yuvarlama Kuralı:</strong> En yakın <strong>onluğa</strong> yuvarlarken birler basamağı 5 ve üzeri ise yukarı, 5'ten küçükse kendi onluğuna yuvarlanır. En yakın <strong>yüzlüğe</strong> yuvarlarken son iki basamak 50 ve üzeri ise yukarı yuvarlanır.\n      </div>\n      <div style=\"padding:10px;border-radius:10px;background:#ecfdf5;border-left:4px solid #10b981;\">\n        <strong>3. Sıralama ve Örüntü:</strong> Basamak sayısı çok olan sayı büyüktür. Basamak sayıları eşitse en büyük basamaktan başlayarak karşılaştırılır (<code>&lt;</code> küçük, <code>&gt;</code> büyük).\n      </div>\n      <div style=\"padding:10px;border-radius:10px;background:#fdf2f8;border-left:4px solid #db2777;\">\n        <strong>4. Zihinden Çıkarma:</strong> 3 basamaklı bir sayıdan 10'un katını çıkarırken sadece <strong>onlar</strong> basamağını, 100'ün katını çıkarırken sadece <strong>yüzler</strong> basamağını azalt!\n      </div>\n    </div>\n    ",
   "slides": [
     {
-      "id": "L1",
-      "section": "Hazırlık & Keşif",
-      "title": "4, 5 ve 6 Basamaklı Doğal Sayılara Hoş Geldin!",
-      "heroImage": "assets/img/g4_mat_u1_abacus.webp",
-      "bodyHtml": "<p>Günlük hayatta stadyum kapasiteleri, şehir nüfusları ve uzay mesafeleri için <strong>4, 5 ve 6 basamaklı doğal sayılar</strong> kullanırız.</p><p>Bir sayıyı kolay okumak için rakamları sağdan sola üçerli gruplara ayırırız; bu gruplara <strong>bölük</strong> denir. Örneğin:</p><div class='callout info'>$$428\\,516 = 4\\times 100\\,000 + 2\\times 10\\,000 + 8\\times 1\\,000 + 5\\times 100 + 1\\times 10 + 6\\times 1$$Okunuşu: <strong>Dört yüz yirmi sekiz bin beş yüz on altı</strong>.</div>",
+      "stage": "A",
+      "title": "Büyük Sayılar Dünyasına Hoş Geldin!",
+      "curiosityHook": "Bir stadyuma 42 500 seyirci sığabiliyor! Peki bu büyük sayıyı hiç şaşırmadan bir çırpıda nasıl okuruz?",
+      "image": "assets/img/g4_mat_u1_cover.webp",
+      "imageCaption": "Abaküs ve onluk taban blokları büyük sayıları somutlaştırır.",
+      "bodyHtml": "<p>Geçen yıl 3 basamaklı sayıları (en fazla 999) öğrenmiştin. Bu yıl <strong>binler dünyasına</strong> adım atıyor, 4, 5 ve 6 basamaklı sayıları kolayca okuyup yazmayı keşfediyoruz!</p>",
       "activity": {
-        "type": "fillBlank",
-        "prompt": "$305\\,042$ sayısında binler bölüğündeki sayı ______, birler bölüğündeki sayı ise $42$'dir.",
-        "answer": "305",
-        "acceptedAnswers": [
-          "305"
+        "type": "mcq",
+        "title": "Hazır mıyız? 3 Basamaklı Hatırlatma",
+        "prompt": "999 sayısına 1 eklediğimizde hangi 4 basamaklı sayıya ulaşırız?",
+        "options": [
+          "100",
+          "1 000",
+          "1 001",
+          "10 000"
         ],
-        "hint": "Soldaki üç rakam binler bölüğünü oluşturur.",
-        "explanation": "Binler bölüğü $305$, birler bölüğü $042$ ($42$) şeklindedir."
+        "answerIndex": 1,
+        "explanation": "999 + 1 = 1 000 olur. 1 000, en küçük dört basamaklı doğal sayıdır."
       }
     },
     {
-      "id": "L2",
-      "section": "Bölükler & Basamak Değeri",
-      "title": "Etkileşimli Laboratuvar: Mathigon Polypad ile Sayı Blokları",
-      "bodyHtml": "<p>Büyük sayıları zihninde canlandırmanın en iyi yolu <strong>onluk taban blokları</strong> ile bizzat oynamaktır. Aşağıdaki <strong>Mathigon Polypad</strong> laboratuvarında binlik küpler, yüzlük levhalar ve onluk çubuklarla sayılar oluştur ve görevleri tamamla!</p>",
-      "externalLab": {
-        "title": "Mathigon Polypad — Number Tiles & Place Value",
-        "provider": "Mathigon Polypad",
-        "url": "https://polypad.amplify.com/p",
-        "embeddable": false,
-        "instructions": "Polypad'de sol menüden 'Number → Number Tiles' aracını aç. 1000'lik, 100'lük ve 10'luk blokları sürükleyerek aşağıdaki 3 görevi doğrula.",
-        "missions": [
-          {
-            "id": "m_poly_1",
-            "prompt": "Görev 1: 2 adet 1000'lik, 4 adet 100'lük ve 5 adet 10'luk blok birleştirildiğinde hangi sayı oluşur?",
-            "type": "numeric",
-            "answer": 2450
-          },
-          {
-            "id": "m_poly_2",
-            "prompt": "Görev 2: $35\\,408$ sayısındaki $5$ rakamının basamak değeri nedir?",
-            "type": "mcq",
-            "options": [
-              "50",
-              "500",
-              "5 000",
-              "50 000"
-            ],
-            "answer": 2
-          },
-          {
-            "id": "m_poly_3",
-            "prompt": "Görev 3: Polypad'de 10 adet 100'lük bloğun 1 adet 1000'lik bloğa eşit olduğunu birleştirerek gözlemledim.",
-            "type": "confirm"
-          }
-        ]
-      }
-    },
-    {
-      "id": "L3",
-      "section": "Bölükler & Basamak Değeri",
-      "title": "Kendi Abaküsünde Sayı İnşa Et!",
-      "heroImage": "assets/img/g4_mat_u1_abacus.webp",
-      "bodyHtml": "<p>Şimdi boncukları doğrudan sürükleyerek 6 basamaklı sayıların basamak değerlerini keşfet! Önce <strong>Serbest Keşif</strong> sekmesinde dene, ardından <strong>Görevler</strong> sekmesinde 3 görevi tamamla.</p>",
+      "stage": "A",
+      "title": "Kütüphanedeki Binlerce Kitap",
+      "curiosityHook": "Mahalle kütüphanemizde 12 450 kitap var. Bu sayıdaki '2' rakamının değeri gerçekten sadece 2 mi?",
+      "image": "assets/img/g4_mat_u1_scene.webp",
+      "imageCaption": "Her rafta yüzlerce kitap dizili bir kütüphane.",
+      "bodyHtml": "<p>Bir rakamın bulunduğu yer, onun gerçek değerini belirler. Örneğin <strong>12 450</strong> sayısında 2 rakamı <em>binler</em> basamağındadır ve değeri <strong>2 000</strong>'dir!</p>",
       "activity": {
-        "type": "sandboxGame",
-        "title": "Etkileşimli Boncuk Abaküs Atölyesi",
-        "subtitle": "Boncukları çubuklarda sürükle, 6 basamaklı sayıları çözümle!",
-        "height": 560,
-        "xp": 50,
-        "coins": 30,
-        "explanation": "Harika! Yüz binler basamağından birler basamağına kadar tüm basamak değerlerini başarıyla oluşturdun.",
-        "html": "<!DOCTYPE html>\n<html lang=\"tr\">\n<head>\n<meta charset=\"UTF-8\">\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<style>\n  *{box-sizing:border-box;font-family:'Segoe UI',system-ui,sans-serif;user-select:none;-webkit-user-select:none;}\n  body{margin:0;padding:12px;background:#f8fafc;color:#0f172a;}\n  .tabs{display:flex;gap:8px;margin-bottom:10px;}\n  .tab{flex:1;padding:9px 12px;border:2px solid #cbd5e1;border-radius:12px;background:#fff;font-weight:700;cursor:pointer;font-size:14px;color:#334155;transition:.15s;}\n  .tab.active{background:#0284c7;border-color:#0284c7;color:#fff;}\n  .mission-bar{display:none;background:#eff6ff;border:2px solid #93c5fd;border-radius:12px;padding:10px 14px;margin-bottom:10px;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;}\n  .mission-bar.show{display:flex;}\n  .mission-text{font-size:14px;font-weight:700;color:#1e3a8a;}\n  .badge{background:#dbeafe;color:#1d4ed8;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:800;}\n  .readout{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;background:#0f172a;color:#fff;padding:10px 16px;border-radius:14px;margin-bottom:10px;}\n  .big-num{font-size:28px;font-weight:900;letter-spacing:2px;color:#38bdf8;}\n  .expanded{font-size:12px;color:#cbd5e1;font-weight:600;}\n  .board{background:#fff;border:2px solid #e2e8f0;border-radius:16px;padding:12px 8px 10px;display:grid;grid-template-columns:repeat(6,1fr);gap:6px;}\n  .rod-col{display:flex;flex-direction:column;align-items:center;}\n  .rod-label{font-size:11px;font-weight:800;text-align:center;color:#475569;min-height:28px;display:flex;align-items:center;justify-content:center;line-height:1.15;}\n  .rod-track{position:relative;width:44px;height:210px;background:linear-gradient(90deg,transparent 43%,#94a3b8 43%,#64748b 57%,transparent 57%);border-radius:10px;display:flex;flex-direction:column-reverse;align-items:center;padding:4px 0;gap:3px;cursor:pointer;touch-action:none;}\n  .bead{width:38px;height:18px;border-radius:999px;border:2px solid rgba(0,0,0,.18);box-shadow:inset 0 3px 4px rgba(255,255,255,.55),0 2px 3px rgba(0,0,0,.15);transition:transform .14s,opacity .14s;}\n  .bead.off{opacity:.14;transform:scale(.82);}\n  .bead.on{opacity:1;transform:scale(1);}\n  .rod-val{margin-top:6px;width:34px;height:30px;border-radius:8px;background:#f1f5f9;border:2px solid #cbd5e1;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:16px;}\n  .rod-btns{display:flex;gap:4px;margin-top:5px;}\n  .rbtn{width:24px;height:24px;border:none;border-radius:6px;background:#e2e8f0;font-weight:900;cursor:pointer;color:#0f172a;font-size:14px;line-height:1;}\n  .rbtn:hover{background:#cbd5e1;}\n  .footer{display:flex;justify-content:space-between;align-items:center;margin-top:10px;gap:8px;flex-wrap:wrap;}\n  .btn{padding:8px 14px;border:none;border-radius:10px;font-weight:800;cursor:pointer;font-size:13px;}\n  .btn-clear{background:#e2e8f0;color:#334155;}\n  .btn-check{background:#10b981;color:#fff;}\n  .msg{font-size:13px;font-weight:700;min-height:20px;}\n</style>\n</head>\n<body>\n  <div class=\"tabs\">\n    <button class=\"tab active\" id=\"tabFree\" type=\"button\">🧪 Serbest Keşif</button>\n    <button class=\"tab\" id=\"tabMission\" type=\"button\">🎯 Görevler (1→2→3)</button>\n  </div>\n  <div class=\"mission-bar\" id=\"missionBar\">\n    <div class=\"mission-text\" id=\"missionText\"></div>\n    <span class=\"badge\" id=\"missionBadge\">Görev 1 / 3</span>\n  </div>\n  <div class=\"readout\">\n    <div>\n      <div style=\"font-size:11px;color:#94a3b8;font-weight:700;\">ABAKÜSTEKİ SAYI</div>\n      <div class=\"big-num\" id=\"numDisplay\">0</div>\n    </div>\n    <div style=\"text-align:right;\">\n      <div style=\"font-size:11px;color:#94a3b8;font-weight:700;\">ÇÖZÜMLEME</div>\n      <div class=\"expanded\" id=\"expDisplay\">0</div>\n    </div>\n  </div>\n  <div class=\"board\" id=\"board\"></div>\n  <div class=\"footer\">\n    <button class=\"btn btn-clear\" id=\"btnClear\" type=\"button\">🧹 Tümünü Sıfırla</button>\n    <div class=\"msg\" id=\"msg\">Çubuklara dokun veya sürükle, boncukları yerleştir!</div>\n    <button class=\"btn btn-check\" id=\"btnCheck\" type=\"button\" style=\"display:none;\">✅ Görevi Kontrol Et</button>\n  </div>\n<script>\n  const PLACES = [\n    { name: \"Yüz Binler\", mult: 100000, color: \"#ef4444\" },\n    { name: \"On Binler\",  mult: 10000,  color: \"#f97316\" },\n    { name: \"Binler\",     mult: 1000,   color: \"#eab308\" },\n    { name: \"Yüzler\",     mult: 100,    color: \"#22c55e\" },\n    { name: \"Onlar\",      mult: 10,     color: \"#0ea5e9\" },\n    { name: \"Birler\",     mult: 1,      color: \"#8b5cf6\" }\n  ];\n  const MISSIONS = [\n    { text: \"Görev 1: Abaküste 42 508 sayısını boncuklarla oluştur.\", target: 42508 },\n    { text: \"Görev 2: Bu sayıya on binler basamağından +10 000 ekleyerek 52 508 elde et.\", target: 52508 },\n    { text: \"Görev 3: Şimdi 306 410 sayısını oluştur (on binler ve birler 0 olmalı!).\", target: 306410 }\n  ];\n  let digits = [0, 0, 0, 0, 0, 0];\n  let mode = \"free\";\n  let mIdx = 0;\n  let allDone = false;\n\n  const board = document.getElementById(\"board\");\n  const numDisplay = document.getElementById(\"numDisplay\");\n  const expDisplay = document.getElementById(\"expDisplay\");\n  const msgEl = document.getElementById(\"msg\");\n  const missionBar = document.getElementById(\"missionBar\");\n  const missionText = document.getElementById(\"missionText\");\n  const missionBadge = document.getElementById(\"missionBadge\");\n  const btnCheck = document.getElementById(\"btnCheck\");\n\n  function fmtNum(n) {\n    return String(n).replace(/\\B(?=(\\d{3})+(?!\\d))/g, \" \");\n  }\n\n  function currentVal() {\n    let s = 0;\n    for (let i = 0; i < 6; i++) s += digits[i] * PLACES[i].mult;\n    return s;\n  }\n\n  function setDigitFromPointer(colIdx, trackEl, clientY) {\n    const rect = trackEl.getBoundingClientRect();\n    const rel = Math.max(0, Math.min(1, (rect.bottom - clientY) / rect.height));\n    const count = Math.max(0, Math.min(9, Math.round(rel * 9)));\n    digits[colIdx] = count;\n    render();\n  }\n\n  function buildBoard() {\n    board.innerHTML = \"\";\n    PLACES.forEach((p, idx) => {\n      const col = document.createElement(\"div\");\n      col.className = \"rod-col\";\n      col.innerHTML = `<div class=\"rod-label\">${p.name}</div>`;\n      const track = document.createElement(\"div\");\n      track.className = \"rod-track\";\n      track.dataset.col = idx;\n      for (let b = 1; b <= 9; b++) {\n        const bead = document.createElement(\"div\");\n        bead.className = \"bead off\";\n        bead.style.background = p.color;\n        bead.dataset.level = b;\n        track.appendChild(bead);\n      }\n      let dragging = false;\n      track.addEventListener(\"pointerdown\", (e) => {\n        dragging = true;\n        track.setPointerCapture(e.pointerId);\n        setDigitFromPointer(idx, track, e.clientY);\n      });\n      track.addEventListener(\"pointermove\", (e) => {\n        if (!dragging) return;\n        setDigitFromPointer(idx, track, e.clientY);\n      });\n      track.addEventListener(\"pointerup\", () => { dragging = false; });\n      track.addEventListener(\"pointercancel\", () => { dragging = false; });\n\n      const valBox = document.createElement(\"div\");\n      valBox.className = \"rod-val\";\n      valBox.id = \"val_\" + idx;\n      valBox.textContent = \"0\";\n\n      const btns = document.createElement(\"div\");\n      btns.className = \"rod-btns\";\n      const minus = document.createElement(\"button\");\n      minus.className = \"rbtn\"; minus.type = \"button\"; minus.textContent = \"−\";\n      minus.onclick = () => { digits[idx] = Math.max(0, digits[idx] - 1); render(); };\n      const plus = document.createElement(\"button\");\n      plus.className = \"rbtn\"; plus.type = \"button\"; plus.textContent = \"+\";\n      plus.onclick = () => { digits[idx] = Math.min(9, digits[idx] + 1); render(); };\n      btns.appendChild(minus); btns.appendChild(plus);\n\n      col.appendChild(track);\n      col.appendChild(valBox);\n      col.appendChild(btns);\n      board.appendChild(col);\n    });\n  }\n\n  function render() {\n    const val = currentVal();\n    numDisplay.textContent = fmtNum(val);\n    const parts = [];\n    PLACES.forEach((p, i) => {\n      if (digits[i] > 0) parts.push(`${digits[i]}×${fmtNum(p.mult)}`);\n      const track = board.children[i].querySelector(\".rod-track\");\n      const beads = track.querySelectorAll(\".bead\");\n      beads.forEach((b, bi) => {\n        b.className = \"bead \" + (bi < digits[i] ? \"on\" : \"off\");\n      });\n      document.getElementById(\"val_\" + i).textContent = digits[i];\n    });\n    expDisplay.textContent = parts.length ? parts.join(\" + \") : \"0\";\n  }\n\n  function updateMode(newMode) {\n    mode = newMode;\n    document.getElementById(\"tabFree\").classList.toggle(\"active\", mode === \"free\");\n    document.getElementById(\"tabMission\").classList.toggle(\"active\", mode === \"mission\");\n    missionBar.classList.toggle(\"show\", mode === \"mission\");\n    btnCheck.style.display = mode === \"mission\" ? \"inline-block\" : \"none\";\n    if (mode === \"mission\") {\n      if (allDone) {\n        missionText.textContent = \"🏆 Tüm görevleri tamamladın! Serbestçe keşfetmeye devam edebilirsin.\";\n        missionBadge.textContent = \"3 / 3 Tamam\";\n      } else {\n        missionText.textContent = MISSIONS[mIdx].text;\n        missionBadge.textContent = `Görev ${mIdx + 1} / ${MISSIONS.length}`;\n      }\n      msgEl.textContent = \"Boncukları ayarla ve 'Görevi Kontrol Et'e bas.\";\n    } else {\n      msgEl.textContent = \"Serbest mod: İstediğin 6 basamaklı sayıyı oluştur!\";\n    }\n  }\n\n  document.getElementById(\"tabFree\").onclick = () => updateMode(\"free\");\n  document.getElementById(\"tabMission\").onclick = () => updateMode(\"mission\");\n  document.getElementById(\"btnClear\").onclick = () => { digits = [0,0,0,0,0,0]; render(); };\n\n  btnCheck.onclick = () => {\n    if (allDone) return;\n    const val = currentVal();\n    const target = MISSIONS[mIdx].target;\n    if (val === target) {\n      const doneStep = mIdx + 1;\n      window.parent.postMessage({ type: \"JJJ_MISSION_STEP\", stepIndex: doneStep, totalSteps: MISSIONS.length }, \"*\");\n      mIdx++;\n      if (mIdx >= MISSIONS.length) {\n        allDone = true;\n        missionText.textContent = \"🏆 Harika! 3 abaküs görevini de kusursuz tamamladın!\";\n        missionBadge.textContent = \"3 / 3 Tamam\";\n        msgEl.style.color = \"#059669\";\n        msgEl.textContent = \"✅ Tebrikler! Ödüllerin hesabına eklendi.\";\n        window.parent.postMessage({ type: \"JJJ_MISSION_COMPLETE\", xp: 50, coins: 30 }, \"*\");\n      } else {\n        missionText.textContent = MISSIONS[mIdx].text;\n        missionBadge.textContent = `Görev ${mIdx + 1} / ${MISSIONS.length}`;\n        msgEl.style.color = \"#059669\";\n        msgEl.textContent = `✅ Doğru (${fmtNum(target)})! Sıradaki göreve geçtin!`;\n      }\n    } else {\n      msgEl.style.color = \"#dc2626\";\n      msgEl.textContent = `❌ Şu an ${fmtNum(val)} oluşturdun. Hedef: ${fmtNum(target)}. Basamakları kontrol et!`;\n    }\n  };\n\n  buildBoard();\n  render();\n</script>\n</body>\n</html>"
+        "type": "tf",
+        "title": "Doğru mu, Yanlış mı?",
+        "prompt": "4 820 sayısındaki 8 rakamının basamak değeri 800'dür.",
+        "answer": true,
+        "explanation": "8 rakamı yüzler basamağında olduğu için basamak değeri 8 · 100 = 800'dür."
       }
     },
     {
-      "id": "L4",
-      "section": "Bölükler & Basamak Değeri",
-      "title": "Okunuş ve Yazılış Eşleştirme",
-      "bodyHtml": "<p>Sıfır ($0$) bulunan basamaklar okunmaz ama mutlaka basamak yerini korur. Sol sütundaki sayıları sağdaki okunuşlarına sürükleyerek veya tıklayarak bağla!</p>",
-      "activity": {
-        "type": "matchPairs",
-        "prompt": "Doğal sayıları doğru okunuşlarıyla eşleştir (sürükle-bırak veya tıkla-bağla):",
-        "pairs": [
-          {
-            "left": "$40\\,508$",
-            "right": "Kırk bin beş yüz sekiz"
-          },
-          {
-            "left": "$405\\,080$",
-            "right": "Dört yüz beş bin seksen"
-          },
-          {
-            "left": "$45\\,008$",
-            "right": "Kırk beş bin sekiz"
-          },
-          {
-            "left": "$450\\,800$",
-            "right": "Dört yüz elli bin sekiz yüz"
-          }
-        ],
-        "explanation": "Bölükleri üçerli ayırarak sıfırların yerini kolayca ayırt edebilirsin."
-      }
-    },
-    {
-      "id": "L5",
-      "section": "Yuvarlama & Sıralama",
-      "title": "En Yakın Onluğa ve Yüzlüğe Yuvarlama",
-      "heroImage": "assets/img/g4_mat_u1_numberline.webp",
-      "bodyHtml": "<p>Büyük sayıları hızlıca tahmin etmek için yuvarlama yaparız. Bir sayıyı en yakın yüzlüğe yuvarlarken son iki basamağına bakarız:</p><ul><li>Son iki basamak $50$'den küçükse (ör. $3\\,438$) kendi yüzlüğünde kalır: $3\\,400$.</li><li>Son iki basamak $50$ veya büyükse (ör. $3\\,450$, $3\\,478$) bir sonraki yüzlüğe çıkar: $3\\,500$.</li></ul>",
-      "activity": {
-        "type": "sandboxGame",
-        "title": "Sayı Doğrusunda Yuvarlama Laboratuvarı",
-        "subtitle": "İşaretçiyi sürükle, en yakın yüzlüğe mıknatıs gibi nasıl çekildiğini gör!",
-        "height": 470,
-        "xp": 50,
-        "coins": 30,
-        "explanation": "Süper! Sayı doğrusunda orta nokta ($50$) kuralını görsel olarak pekiştirdin.",
-        "html": "<!DOCTYPE html>\n<html lang=\"tr\">\n<head>\n<meta charset=\"UTF-8\">\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<style>\n  *{box-sizing:border-box;font-family:'Segoe UI',system-ui,sans-serif;user-select:none;-webkit-user-select:none;}\n  body{margin:0;padding:12px;background:#faf5ff;color:#0f172a;}\n  .tabs{display:flex;gap:8px;margin-bottom:10px;}\n  .tab{flex:1;padding:9px;border:2px solid #e9d5ff;border-radius:12px;background:#fff;font-weight:700;cursor:pointer;font-size:14px;color:#6b21a8;}\n  .tab.active{background:#9333ea;border-color:#9333ea;color:#fff;}\n  .mission-bar{display:none;background:#f3e8ff;border:2px solid #c084fc;border-radius:12px;padding:9px 12px;margin-bottom:10px;justify-content:space-between;align-items:center;gap:8px;}\n  .mission-bar.show{display:flex;}\n  .card{background:#fff;border:2px solid #e9d5ff;border-radius:16px;padding:14px;margin-bottom:10px;}\n  .info-row{display:flex;justify-content:space-around;text-align:center;gap:10px;flex-wrap:wrap;margin-bottom:10px;}\n  .stat-box{background:#f8fafc;border:2px solid #e2e8f0;border-radius:12px;padding:8px 14px;min-width:130px;}\n  .stat-lbl{font-size:11px;font-weight:700;color:#64748b;}\n  .stat-val{font-size:22px;font-weight:900;color:#7e22ce;}\n  svg{width:100%;height:150px;display:block;touch-action:none;cursor:grab;}\n  svg:active{cursor:grabbing;}\n  .controls{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;}\n  .btn{padding:8px 14px;border:none;border-radius:10px;font-weight:800;cursor:pointer;font-size:13px;}\n  .btn-snap{background:#9333ea;color:#fff;}\n  .btn-check{background:#10b981;color:#fff;}\n  .msg{font-size:13px;font-weight:700;color:#581c87;min-height:20px;}\n</style>\n</head>\n<body>\n  <div class=\"tabs\">\n    <button class=\"tab active\" id=\"tabFree\" type=\"button\">📏 Serbest Sayı Doğrusu</button>\n    <button class=\"tab\" id=\"tabMission\" type=\"button\">🎯 Görevler (1→2→3)</button>\n  </div>\n  <div class=\"mission-bar\" id=\"missionBar\">\n    <div style=\"font-size:13px;font-weight:800;color:#581c87;\" id=\"mText\"></div>\n    <span style=\"background:#e9d5ff;color:#6b21a8;padding:3px 9px;border-radius:999px;font-size:12px;font-weight:800;\" id=\"mBadge\">Görev 1 / 3</span>\n  </div>\n  <div class=\"card\">\n    <div class=\"info-row\">\n      <div class=\"stat-box\"><div class=\"stat-lbl\">SEÇİLEN SAYI</div><div class=\"stat-val\" id=\"valNow\">3 460</div></div>\n      <div class=\"stat-box\"><div class=\"stat-lbl\">EN YAKIN YÜZLÜK</div><div class=\"stat-val\" style=\"color:#0284c7;\" id=\"valRound\">3 500</div></div>\n      <div class=\"stat-box\"><div class=\"stat-lbl\">UZAKLIK</div><div class=\"stat-val\" style=\"color:#059669;font-size:18px;\" id=\"valDist\">+40</div></div>\n    </div>\n    <svg id=\"svg\" viewBox=\"0 0 600 150\"></svg>\n  </div>\n  <div class=\"controls\">\n    <button class=\"btn btn-snap\" id=\"btnSnap\" type=\"button\">🧲 En Yakın Yüzlüğe Yuvarla</button>\n    <div class=\"msg\" id=\"msg\">Mor işaretçiyi sayı doğrusunda sürükle!</div>\n    <button class=\"btn btn-check\" id=\"btnCheck\" type=\"button\" style=\"display:none;\">✅ Kontrol Et</button>\n  </div>\n<script>\n  const MIN = 3000, MAX = 4000;\n  const MISSIONS = [\n    { text: \"Görev 1: İşaretçiyi 3 470 noktasına sürükle ve en yakın yüzlüğe yuvarlanışını gör (3 500).\", target: 3470, tol: 10 },\n    { text: \"Görev 2: 3 800'e yuvarlanan en küçük sayı olan 3 750 noktasına sürükle!\", target: 3750, tol: 10 },\n    { text: \"Görev 3: 3 200'e yuvarlanan 3 230 noktasına sürükle!\", target: 3230, tol: 10 }\n  ];\n  let val = 3460;\n  let mode = \"free\";\n  let mIdx = 0;\n  let allDone = false;\n\n  const svg = document.getElementById(\"svg\");\n  const valNow = document.getElementById(\"valNow\");\n  const valRound = document.getElementById(\"valRound\");\n  const valDist = document.getElementById(\"valDist\");\n  const msg = document.getElementById(\"msg\");\n  const missionBar = document.getElementById(\"missionBar\");\n  const mText = document.getElementById(\"mText\");\n  const mBadge = document.getElementById(\"mBadge\");\n  const btnCheck = document.getElementById(\"btnCheck\");\n\n  function fmt(n){ return String(n).replace(/\\B(?=(\\d{3})+(?!\\d))/g, \" \"); }\n  function valToX(v){ return 40 + ((v - MIN) / (MAX - MIN)) * 520; }\n  function xToVal(x){\n    const raw = MIN + ((x - 40) / 520) * (MAX - MIN);\n    return Math.max(MIN, Math.min(MAX, Math.round(raw / 10) * 10));\n  }\n\n  function render() {\n    const rounded = Math.round(val / 100) * 100;\n    const diff = rounded - val;\n    valNow.textContent = fmt(val);\n    valRound.textContent = fmt(rounded);\n    valDist.textContent = (diff >= 0 ? \"+\" : \"\") + diff;\n\n    const xVal = valToX(val);\n    const xRnd = valToX(rounded);\n    let ticks = \"\";\n    for (let v = MIN; v <= MAX; v += 100) {\n      const tx = valToX(v);\n      const isTarget = v === rounded;\n      ticks += `<line x1=\"${tx}\" y1=\"72\" x2=\"${tx}\" y2=\"96\" stroke=\"${isTarget ? '#0284c7' : '#94a3b8'}\" stroke-width=\"${isTarget ? 4 : 2}\"/>`;\n      ticks += `<text x=\"${tx}\" y=\"116\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"${isTarget ? 900 : 700}\" fill=\"${isTarget ? '#0284c7' : '#475569'}\">${v}</text>`;\n      if (v < MAX) {\n        const mx = valToX(v + 50);\n        ticks += `<line x1=\"${mx}\" y1=\"78\" x2=\"${mx}\" y2=\"90\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>`;\n      }\n    }\n    svg.innerHTML = `\n      <line x1=\"40\" y1=\"84\" x2=\"560\" y2=\"84\" stroke=\"#cbd5e1\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n      ${ticks}\n      <path d=\"M ${xVal} 66 Q ${(xVal + xRnd) / 2} 22 ${xRnd} 66\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"3\" stroke-dasharray=\"5,4\"/>\n      <circle cx=\"${xRnd}\" cy=\"84\" r=\"9\" fill=\"#0284c7\" opacity=\"0.28\"/>\n      <circle cx=\"${xVal}\" cy=\"84\" r=\"14\" fill=\"#9333ea\" stroke=\"#fff\" stroke-width=\"3\"/>\n      <rect x=\"${xVal - 30}\" y=\"10\" width=\"60\" height=\"24\" rx=\"8\" fill=\"#9333ea\"/>\n      <text x=\"${xVal}\" y=\"26\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"900\" fill=\"#fff\">${fmt(val)}</text>\n    `;\n  }\n\n  let dragging = false;\n  function updateFromEvent(e) {\n    const pt = svg.getBoundingClientRect();\n    const x = ((e.clientX - pt.left) / pt.width) * 600;\n    val = xToVal(x);\n    render();\n  }\n  svg.addEventListener(\"pointerdown\", (e) => { dragging = true; svg.setPointerCapture(e.pointerId); updateFromEvent(e); });\n  svg.addEventListener(\"pointermove\", (e) => { if (dragging) updateFromEvent(e); });\n  svg.addEventListener(\"pointerup\", () => { dragging = false; });\n\n  document.getElementById(\"btnSnap\").onclick = () => {\n    const rounded = Math.round(val / 100) * 100;\n    msg.textContent = `🧲 ${fmt(val)} sayısı en yakın yüzlük olan ${fmt(rounded)}'e yuvarlanır!`;\n    val = rounded;\n    render();\n  };\n\n  function setMode(m) {\n    mode = m;\n    document.getElementById(\"tabFree\").classList.toggle(\"active\", m === \"free\");\n    document.getElementById(\"tabMission\").classList.toggle(\"active\", m === \"mission\");\n    missionBar.classList.toggle(\"show\", m === \"mission\");\n    btnCheck.style.display = m === \"mission\" ? \"inline-block\" : \"none\";\n    if (m === \"mission\" && !allDone) {\n      mText.textContent = MISSIONS[mIdx].text;\n      mBadge.textContent = `Görev ${mIdx + 1} / ${MISSIONS.length}`;\n    }\n  }\n  document.getElementById(\"tabFree\").onclick = () => setMode(\"free\");\n  document.getElementById(\"tabMission\").onclick = () => setMode(\"mission\");\n\n  btnCheck.onclick = () => {\n    if (allDone) return;\n    const m = MISSIONS[mIdx];\n    if (Math.abs(val - m.target) <= m.tol) {\n      window.parent.postMessage({ type: \"JJJ_MISSION_STEP\", stepIndex: mIdx + 1, totalSteps: MISSIONS.length }, \"*\");\n      mIdx++;\n      if (mIdx >= MISSIONS.length) {\n        allDone = true;\n        mText.textContent = \"🏆 Harika! Sayı doğrusu yuvarlama görevlerinin tamamını başardın!\";\n        mBadge.textContent = \"3 / 3 Tamam\";\n        msg.textContent = \"✅ Tebrikler! Ödüllerin eklendi.\";\n        window.parent.postMessage({ type: \"JJJ_MISSION_COMPLETE\", xp: 50, coins: 30 }, \"*\");\n      } else {\n        mText.textContent = MISSIONS[mIdx].text;\n        mBadge.textContent = `Görev ${mIdx + 1} / ${MISSIONS.length}`;\n        msg.textContent = \"✅ Doğru nokta! Sıradaki göreve geçtin!\";\n      }\n    } else {\n      msg.textContent = `❌ Şu an ${fmt(val)} üzerindesin. Hedef ${fmt(m.target)}!`;\n    }\n  };\n  render();\n</script>\n</body>\n</html>"
-      }
-    },
-    {
-      "id": "L6",
-      "section": "Sayı Örüntüleri",
-      "title": "Sayı Örüntülerinde Kural Bulma",
-      "bodyHtml": "<p>Belirli bir kurala göre artan veya azalan sayı dizilerine <strong>sayı örüntüsü</strong> denir. Kuralı bulmak için ardışık iki terim arasındaki farkı hesaplarız.</p><div class='callout info'>Örnek: $125 \\rightarrow 140 \\rightarrow 155 \\rightarrow 170$ örüntüsünde kural $+15$'tir.</div>",
-      "activity": {
-        "type": "sandboxGame",
-        "title": "Örüntü Makinesi Atölyesi",
-        "subtitle": "Kural dişlilerini dene ve eksik örüntü taşlarını sürükleyip yerleştir!",
-        "height": 460,
-        "xp": 50,
-        "coins": 30,
-        "explanation": "Harika! Hem artan hem azalan örüntülerin kurallarını başarıyla çözdün.",
-        "html": "<!DOCTYPE html>\n<html lang=\"tr\">\n<head>\n<meta charset=\"UTF-8\">\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<style>\n  *{box-sizing:border-box;font-family:'Segoe UI',system-ui,sans-serif;user-select:none;}\n  body{margin:0;padding:12px;background:#fff7ed;color:#0f172a;}\n  .tabs{display:flex;gap:8px;margin-bottom:10px;}\n  .tab{flex:1;padding:9px;border:2px solid #fed7aa;border-radius:12px;background:#fff;font-weight:700;cursor:pointer;font-size:14px;color:#9a3412;}\n  .tab.active{background:#ea580c;border-color:#ea580c;color:#fff;}\n  .mission-bar{display:none;background:#ffedd5;border:2px solid #fb923c;border-radius:12px;padding:9px 12px;margin-bottom:10px;justify-content:space-between;align-items:center;gap:8px;}\n  .mission-bar.show{display:flex;}\n  .machine{background:#fff;border:2px solid #fed7aa;border-radius:16px;padding:14px;margin-bottom:10px;}\n  .slots{display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;margin:12px 0;}\n  .slot{width:76px;height:54px;border-radius:12px;border:2px solid #cbd5e1;background:#f8fafc;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:900;color:#0f172a;}\n  .slot.blank{border:2px dashed #ea580c;background:#fff7ed;color:#ea580c;cursor:pointer;}\n  .slot.filled{border:2px solid #10b981;background:#ecfdf5;color:#065f46;}\n  .arrow{font-size:16px;font-weight:900;color:#f97316;}\n  .gears{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:8px;}\n  .gear{padding:8px 14px;border-radius:999px;border:2px solid #fdba74;background:#fff;font-weight:800;cursor:pointer;color:#9a3412;font-size:14px;}\n  .gear.active{background:#ea580c;color:#fff;border-color:#ea580c;}\n  .tiles{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:12px;}\n  .tile{padding:10px 16px;border-radius:12px;background:#0f172a;color:#fff;font-weight:900;font-size:16px;cursor:grab;border:2px solid #334155;}\n  .tile:hover{background:#ea580c;border-color:#ea580c;}\n  .msg{text-align:center;font-size:13px;font-weight:700;color:#9a3412;margin-top:8px;min-height:20px;}\n</style>\n</head>\n<body>\n  <div class=\"tabs\">\n    <button class=\"tab active\" id=\"tabFree\" type=\"button\">⚙️ Serbest Örüntü Makinesi</button>\n    <button class=\"tab\" id=\"tabMission\" type=\"button\">🎯 Görevler (1→2→3)</button>\n  </div>\n  <div class=\"mission-bar\" id=\"missionBar\">\n    <div style=\"font-size:13px;font-weight:800;color:#7c2d12;\" id=\"mText\"></div>\n    <span style=\"background:#fed7aa;color:#9a3412;padding:3px 9px;border-radius:999px;font-size:12px;font-weight:800;\" id=\"mBadge\">Görev 1 / 3</span>\n  </div>\n  <div class=\"machine\">\n    <div id=\"freeControls\" style=\"text-align:center;\">\n      <div style=\"font-size:12px;font-weight:700;color:#64748b;\">Kural dişlisini seç ve örüntünün nasıl büyüdüğünü gözlemle:</div>\n      <div class=\"gears\" id=\"gears\"></div>\n    </div>\n    <div class=\"slots\" id=\"slots\"></div>\n    <div class=\"tiles\" id=\"tiles\"></div>\n    <div class=\"msg\" id=\"msg\">Serbest modda farklı kuralları dene veya Görevler sekmesine geç!</div>\n  </div>\n<script>\n  const RULES = [\n    { label: \"+15\", step: 15, start: 25 },\n    { label: \"+120\", step: 120, start: 100 },\n    { label: \"−8\", step: -8, start: 96 },\n    { label: \"+250\", step: 250, start: 1000 }\n  ];\n  const MISSIONS = [\n    { text: \"Görev 1: Kuralı +15 olan örüntüde eksik taşı tıkla/sürükle ve boşluğa yerleştir!\", seq: [120, 135, 150, null, 180], answer: 165, choices: [160, 165, 170, 175] },\n    { text: \"Görev 2: Azalan örüntü! 840 → 815 → 790 → ? → 740 boşluğunu doldur.\", seq: [840, 815, 790, null, 740], answer: 765, choices: [755, 760, 765, 775] },\n    { text: \"Görev 3: Büyük adımlı örüntü! 2 100 → 2 350 → 2 600 → ? → 3 100 boşluğunu doldur.\", seq: [2100, 2350, 2600, null, 3100], answer: 2850, choices: [2750, 2800, 2850, 2900] }\n  ];\n\n  let mode = \"free\";\n  let ruleIdx = 0;\n  let mIdx = 0;\n  let allDone = false;\n\n  const gears = document.getElementById(\"gears\");\n  const slots = document.getElementById(\"slots\");\n  const tiles = document.getElementById(\"tiles\");\n  const msg = document.getElementById(\"msg\");\n  const freeControls = document.getElementById(\"freeControls\");\n  const missionBar = document.getElementById(\"missionBar\");\n  const mText = document.getElementById(\"mText\");\n  const mBadge = document.getElementById(\"mBadge\");\n\n  function fmt(n){ return String(n).replace(/\\B(?=(\\d{3})+(?!\\d))/g, \" \"); }\n\n  function renderFree() {\n    freeControls.style.display = \"block\";\n    tiles.innerHTML = \"\";\n    gears.innerHTML = \"\";\n    RULES.forEach((r, i) => {\n      const b = document.createElement(\"button\");\n      b.className = \"gear\" + (i === ruleIdx ? \" active\" : \"\");\n      b.type = \"button\";\n      b.textContent = \"⚙️ Kural: \" + r.label;\n      b.onclick = () => { ruleIdx = i; renderFree(); };\n      gears.appendChild(b);\n    });\n    const r = RULES[ruleIdx];\n    slots.innerHTML = \"\";\n    for (let k = 0; k < 5; k++) {\n      if (k > 0) slots.innerHTML += `<span class=\"arrow\">${r.label} →</span>`;\n      slots.innerHTML += `<div class=\"slot\">${fmt(r.start + k * r.step)}</div>`;\n    }\n    msg.textContent = `Başlangıç ${fmt(r.start)}, her adımda ${r.label} uygulanıyor!`;\n  }\n\n  function tryChoice(val) {\n    if (allDone) return;\n    const m = MISSIONS[mIdx];\n    if (val === m.answer) {\n      window.parent.postMessage({ type: \"JJJ_MISSION_STEP\", stepIndex: mIdx + 1, totalSteps: MISSIONS.length }, \"*\");\n      mIdx++;\n      if (mIdx >= MISSIONS.length) {\n        allDone = true;\n        mText.textContent = \"🏆 Harika! 3 örüntü makinesi görevini de tamamladın!\";\n        mBadge.textContent = \"3 / 3 Tamam\";\n        slots.innerHTML = `<div class=\"slot filled\" style=\"width:auto;padding:0 18px;\">✅ Tüm Örüntüler Çözüldü!</div>`;\n        tiles.innerHTML = \"\";\n        msg.textContent = \"✅ Tebrikler! Ödüllerin hesabına eklendi.\";\n        window.parent.postMessage({ type: \"JJJ_MISSION_COMPLETE\", xp: 50, coins: 30 }, \"*\");\n      } else {\n        msg.textContent = `✅ Doğru (${fmt(val)})! Sıradaki örüntüye geçtin!`;\n        renderMission();\n      }\n    } else {\n      msg.textContent = `❌ ${fmt(val)} kurala uymuyor. Ardışık iki sayı arasındaki farkı kontrol et!`;\n    }\n  }\n\n  function renderMission() {\n    freeControls.style.display = \"none\";\n    if (allDone) return;\n    const m = MISSIONS[mIdx];\n    mText.textContent = m.text;\n    mBadge.textContent = `Görev ${mIdx + 1} / ${MISSIONS.length}`;\n    slots.innerHTML = \"\";\n    m.seq.forEach((v, idx) => {\n      if (idx > 0) slots.innerHTML += `<span class=\"arrow\">→</span>`;\n      const s = document.createElement(\"div\");\n      s.className = \"slot\" + (v === null ? \" blank\" : \"\");\n      s.textContent = v === null ? \"?\" : fmt(v);\n      if (v === null) {\n        s.ondragover = (e) => e.preventDefault();\n        s.ondrop = (e) => {\n          e.preventDefault();\n          const num = Number(e.dataTransfer.getData(\"text/plain\"));\n          tryChoice(num);\n        };\n      }\n      slots.appendChild(s);\n    });\n    tiles.innerHTML = \"\";\n    m.choices.forEach(c => {\n      const t = document.createElement(\"div\");\n      t.className = \"tile\";\n      t.draggable = true;\n      t.textContent = fmt(c);\n      t.ondragstart = (e) => e.dataTransfer.setData(\"text/plain\", String(c));\n      t.onclick = () => tryChoice(c);\n      tiles.appendChild(t);\n    });\n  }\n\n  function setMode(m) {\n    mode = m;\n    document.getElementById(\"tabFree\").classList.toggle(\"active\", m === \"free\");\n    document.getElementById(\"tabMission\").classList.toggle(\"active\", m === \"mission\");\n    missionBar.classList.toggle(\"show\", m === \"mission\");\n    if (m === \"free\") renderFree(); else renderMission();\n  }\n  document.getElementById(\"tabFree\").onclick = () => setMode(\"free\");\n  document.getElementById(\"tabMission\").onclick = () => setMode(\"mission\");\n  renderFree();\n</script>\n</body>\n</html>"
-      }
-    },
-    {
-      "id": "L7",
-      "section": "Toplama ve Çıkarma",
-      "title": "4 Basamaklı Sayılarla Eldeli Toplama ve Onluk Bozarak Çıkarma",
-      "heroImage": "assets/img/g4_mat_u1_boardgame.webp",
-      "bodyHtml": "<p>Toplama ve çıkarma işlemlerine her zaman en sağdaki <strong>birler basamağından</strong> başlarız.</p><div class='callout info'>$$4\\,678 + 2\\,545 = 7\\,223 \\qquad \\text{ve} \\qquad 8\\,000 - 3\\,465 = 4\\,535$$</div><p>Çıkarma işleminde üstteki rakam küçükse bir soldaki basamaktan onluk/yüzlük bozarız. Zihinden toplama yaparken $100$'ün katlarını ($+100, +500, +1\\,000$) eklemek işlemi hızlandırır.</p>",
+      "stage": "A",
+      "title": "Yüzer ve Biner Zıplama",
+      "curiosityHook": "Bir kanguru her zıplayışında 1 000 adım ileri gitseydi, 3 400'den başlayıp 3 zıplayışta nereye varırdı?",
+      "svgHtml": "<svg viewBox=\"0 0 600 120\" width=\"100%\" style=\"max-width:600px;background:#f8fafc;border-radius:12px;border:1px solid #e2e8f0;\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"300\" y=\"26\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#0f172a\">Biner Ritmik Sayma</text><line x1=\"40\" y1=\"68\" x2=\"560\" y2=\"68\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"565,68 553,62 553,74\" fill=\"#334155\"/><polygon points=\"35,68 47,62 47,74\" fill=\"#334155\"/><line x1=\"60.0\" y1=\"58\" x2=\"60.0\" y2=\"78\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"60.0\" cy=\"68\" r=\"5\" fill=\"#2563eb\"/><text x=\"60.0\" y=\"100\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#0f172a\">3 400</text><line x1=\"180.0\" y1=\"58\" x2=\"180.0\" y2=\"78\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"180.0\" cy=\"68\" r=\"5\" fill=\"#2563eb\"/><text x=\"180.0\" y=\"100\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#0f172a\">4 400</text><line x1=\"300.0\" y1=\"58\" x2=\"300.0\" y2=\"78\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"300.0\" cy=\"68\" r=\"5\" fill=\"#2563eb\"/><text x=\"300.0\" y=\"100\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#0f172a\">5 400</text><line x1=\"420.0\" y1=\"58\" x2=\"420.0\" y2=\"78\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"420.0\" cy=\"68\" r=\"7\" fill=\"#ef4444\"/><text x=\"420.0\" y=\"100\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#b91c1c\">6 400</text><line x1=\"540.0\" y1=\"58\" x2=\"540.0\" y2=\"78\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"540.0\" cy=\"68\" r=\"5\" fill=\"#2563eb\"/><text x=\"540.0\" y=\"100\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#0f172a\">7 400</text></svg>",
+      "bodyHtml": "<p>Biner ritmik sayarken sadece <strong>binler basamağı</strong> 1 artar veya 1 azalır; diğer basamaklar aynı kalır.</p>",
       "activity": {
         "type": "numeric",
-        "prompt": "Bir kütüphanede $4\\,385$ roman ve $2\\,740$ hikâye kitabı vardır. Toplam kaç kitap vardır?",
-        "answer": 7125,
-        "unit": "kitap",
-        "hint": "Birler basamağından başlayarak $4\\,385 + 2\\,740$ işlemini yap.",
-        "explanation": "$4\\,385 + 2\\,740 = 7\\,125$ kitap vardır."
+        "title": "Kanguru Zıplaması",
+        "prompt": "2 650'den başlayarak ileriye doğru 3 kez biner sayarsak hangi sayıya ulaşırız?",
+        "answer": 5650,
+        "unit": "",
+        "explanation": "2 650 → 3 650 → 4 650 → 5 650. Binler basamağı 3 arttı!"
       }
     },
     {
-      "id": "L8",
-      "section": "Toplama ve Çıkarma",
-      "title": "Zihinden İşlem Stratejilerini Sınıflandır",
-      "bodyHtml": "<p>Zihinden toplama ve çıkarma yaparken işlemin sonucunun $5\\,000$'den büyük mü küçük mü olduğunu tahmin ederek hataları önceden yakalayabilirsin.</p>",
+      "stage": "A",
+      "title": "Yaklaşık Ne Kadar? (Yuvarlama Sezgisi)",
+      "curiosityHook": "Cebinde 387 TL var. Arkadaşına 'Yaklaşık 400 TL'm var' dersen doğru bir tahmin yapmış olur musun?",
+      "bodyHtml": "<p>Günlük hayatta hızlı hesap yapmak için sayıları kendilerine en yakın onluğa veya yüzlüğe <strong>yuvarlarız</strong>. 387 sayısı 300'e mi yoksa 400'e mi daha yakındır?</p>",
       "activity": {
-        "type": "sortBuckets",
-        "prompt": "Aşağıdaki işlemleri sonuçlarına göre doğru kutuya ayır:",
-        "buckets": [
+        "type": "mcq",
+        "title": "En Yakın Yüzlük Tahmini",
+        "prompt": "387 sayısı sayı doğrusunda hangi yüzlüğe daha yakındır?",
+        "options": [
+          "200",
+          "300",
+          "400",
+          "500"
+        ],
+        "answerIndex": 2,
+        "explanation": "387'nin 400'e uzaklığı 13, 300'e uzaklığı 87'dir. Bu yüzden en yakın yüzlüğü 400'dür."
+      },
+      "svgHtml": "<svg viewBox=\"0 0 640 164\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #93c5fd;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#eff6ff\"/><stop offset=\"100%\" stop-color=\"#e0f2fe\"/></linearGradient></defs><rect width=\"640\" height=\"164\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#1e3a8a\">🧮 Matematiksel Model — Yaklaşık Ne Kadar? (Yuvarlama Sezgisi)</text><rect x=\"36\" y=\"52\" width=\"150\" height=\"86\" rx=\"16\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><text x=\"111\" y=\"84\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#64748b\">1. Değer</text><text x=\"111\" y=\"116\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#1d4ed8\">387</text><circle cx=\"222\" cy=\"95\" r=\"22\" fill=\"#f59e0b\"/><text x=\"222\" y=\"103\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"24\" font-weight=\"900\" fill=\"#ffffff\">+</text><rect x=\"258\" y=\"52\" width=\"150\" height=\"86\" rx=\"16\" fill=\"#ffffff\" stroke=\"#0d9488\" stroke-width=\"2.5\"/><text x=\"333\" y=\"84\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#64748b\">2. Değer</text><text x=\"333\" y=\"116\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#0f766e\">B</text><text x=\"434\" y=\"103\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"24\" font-weight=\"900\" fill=\"#475569\">=</text><rect x=\"460\" y=\"52\" width=\"144\" height=\"86\" rx=\"16\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2.5\" stroke-dasharray=\"6,4\"/><text x=\"532\" y=\"84\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#b45309\">Hedef Sonuç</text><text x=\"532\" y=\"118\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"26\" font-weight=\"900\" fill=\"#d97706\">?</text></svg>"
+    },
+    {
+      "stage": "A",
+      "title": "Ön Bilgi Kontrolü: Toplama ve Çıkarma",
+      "curiosityHook": "Aynı basamakları alt alta yazmazsak toplama işleminde neler ters gidebilir?",
+      "bodyHtml": "<p>Doğal sayıları alt alta toplarken veya çıkarırken <strong>birler birlerin, onlar onların, yüzler yüzlerin, binler binlerin</strong> altına gelmelidir.</p>",
+      "activity": {
+        "type": "numeric",
+        "title": "Hızlı Isınma İşlemi",
+        "prompt": "450 + 320 işleminin sonucu kaçtır?",
+        "answer": 770,
+        "unit": "",
+        "explanation": "400 + 300 = 700 ve 50 + 20 = 70; toplam 770 olur."
+      },
+      "svgHtml": "<svg viewBox=\"0 0 640 164\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #93c5fd;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#eff6ff\"/><stop offset=\"100%\" stop-color=\"#e0f2fe\"/></linearGradient></defs><rect width=\"640\" height=\"164\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#1e3a8a\">🧮 Matematiksel Model — Ön Bilgi Kontrolü: Toplama ve Çıkarma</text><rect x=\"36\" y=\"52\" width=\"150\" height=\"86\" rx=\"16\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><text x=\"111\" y=\"84\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#64748b\">1. Değer</text><text x=\"111\" y=\"116\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#1d4ed8\">450</text><circle cx=\"222\" cy=\"95\" r=\"22\" fill=\"#f59e0b\"/><text x=\"222\" y=\"103\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"24\" font-weight=\"900\" fill=\"#ffffff\">+</text><rect x=\"258\" y=\"52\" width=\"150\" height=\"86\" rx=\"16\" fill=\"#ffffff\" stroke=\"#0d9488\" stroke-width=\"2.5\"/><text x=\"333\" y=\"84\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#64748b\">2. Değer</text><text x=\"333\" y=\"116\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#0f766e\">320</text><text x=\"434\" y=\"103\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"24\" font-weight=\"900\" fill=\"#475569\">=</text><rect x=\"460\" y=\"52\" width=\"144\" height=\"86\" rx=\"16\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2.5\" stroke-dasharray=\"6,4\"/><text x=\"532\" y=\"84\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#b45309\">Hedef Sonuç</text><text x=\"532\" y=\"118\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"26\" font-weight=\"900\" fill=\"#d97706\">?</text></svg>"
+    },
+    {
+      "id": "auto_stem_G4-MAT-U1_cw_disc",
+      "stage": "A",
+      "badge": "🧩 1. Aşama: Keşif Bulmacası",
+      "title": "Yeni Kavramları Keşfet: Çapraz Bulmaca",
+      "curiosityHook": "Bu ünitede karşılaşacağın temel bilimsel kavramları eğlenceli bulmacayla önceden tanı!",
+      "bodyHtml": "<p>Aşağıdaki <strong>Yeni Kavramlar Kutusundan</strong> terimleri incele ve bulmacadaki yerlerine yerleştir. Bu aşamada amacımız yeni kelimeleri tanımak; 2. Bölümde aynı kavramları sadece <em>tanımlarından</em> kendin bulacaksın!</p>",
+      "activity": {
+        "type": "crossword",
+        "mode": "discovery",
+        "title": "Keşif Çapraz Bulmacası (Kelime Kutusu Açık)",
+        "prompt": "Önce bir ipucu satırına tıkla, sonra yukarıdaki kavram kutusundan uygun kelimeyi seç veya harfleri yaz!",
+        "entries": [
           {
-            "id": "lt",
-            "label": "5 000'den Küçük"
+            "num": 1,
+            "word": "BÖLÜK",
+            "icon": "🔢",
+            "clue": "Sayıların sağdan sola üçerli gruplanmasıyla oluşan birler ve binler grubu."
           },
           {
-            "id": "gt",
-            "label": "5 000 veya Büyük"
+            "num": 2,
+            "word": "BASAMAK",
+            "icon": "📊",
+            "clue": "Bir doğal sayıda her rakamın bulunduğu yer (birler, onlar, yüzler...)."
+          },
+          {
+            "num": 3,
+            "word": "YUVARLAMA",
+            "icon": "🎯",
+            "clue": "Bir sayıyı en yakın onluğa veya yüzlüğe yaklaşık olarak ifade etme işlemi."
+          },
+          {
+            "num": 4,
+            "word": "TOPLAM",
+            "icon": "➕",
+            "clue": "Toplama işleminde toplananların birleşmesiyle elde edilen sonuç."
+          }
+        ],
+        "explanation": "Harika! Ünitenin 4 temel kavramını başarıyla keşfettin ve zihnine yerleştirdin!"
+      },
+      "svgHtml": "<svg viewBox=\"0 0 640 182\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #7dd3fc;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#f0f9ff\"/><stop offset=\"100%\" stop-color=\"#e0f2fe\"/></linearGradient></defs><rect width=\"640\" height=\"182\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"30\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"900\" fill=\"#0284c7\">🧩 Keşif Bulmacası — Yeni Kavramlarla Tanış!</text><rect x=\"22\" y=\"50\" width=\"292\" height=\"54\" rx=\"12\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"36\" y=\"72\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#2563eb\">🔢 BÖLÜK</text><text x=\"36\" y=\"91\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">Sayıların sağdan sola üçerli grupla…</text><rect x=\"326\" y=\"50\" width=\"292\" height=\"54\" rx=\"12\" fill=\"#ffffff\" stroke=\"#0d9488\" stroke-width=\"2\"/><text x=\"340\" y=\"72\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#0d9488\">📊 BASAMAK</text><text x=\"340\" y=\"91\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">Bir doğal sayıda her rakamın bulund…</text><rect x=\"22\" y=\"114\" width=\"292\" height=\"54\" rx=\"12\" fill=\"#ffffff\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"36\" y=\"136\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#d97706\">🎯 YUVARLAMA</text><text x=\"36\" y=\"155\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">Bir sayıyı en yakın onluğa veya yüz…</text><rect x=\"326\" y=\"114\" width=\"292\" height=\"54\" rx=\"12\" fill=\"#ffffff\" stroke=\"#db2777\" stroke-width=\"2\"/><text x=\"340\" y=\"136\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#db2777\">➕ TOPLAM</text><text x=\"340\" y=\"155\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">Toplama işleminde toplananların bir…</text></svg>"
+    },
+    {
+      "stage": "B",
+      "title": "4, 5 ve 6 Basamaklı Sayıları Okuma ve Yazma",
+      "svgHtml": "<svg viewBox=\"0 0 610 155\" width=\"100%\" style=\"max-width:610px;background:#f8fafc;border-radius:12px;border:1px solid #e2e8f0;\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"305\" y=\"22\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#0f172a\">6 Basamaklı Doğal Sayı</text><rect x=\"20\" y=\"30\" width=\"280\" height=\"24\" rx=\"6\" fill=\"#2563eb\"/><text x=\"160\" y=\"46\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#ffffff\">BİNLER BÖLÜĞÜ</text><rect x=\"305\" y=\"30\" width=\"280\" height=\"24\" rx=\"6\" fill=\"#d97706\"/><text x=\"445\" y=\"46\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#ffffff\">BİRLER BÖLÜĞÜ</text><rect x=\"20\" y=\"58\" width=\"90\" height=\"32\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><text x=\"65\" y=\"79\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">Yüz Binler</text><rect x=\"20\" y=\"94\" width=\"90\" height=\"44\" rx=\"6\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"65\" y=\"123\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"800\" fill=\"#0f172a\">4</text><rect x=\"115\" y=\"58\" width=\"90\" height=\"32\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><text x=\"160\" y=\"79\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">On Binler</text><rect x=\"115\" y=\"94\" width=\"90\" height=\"44\" rx=\"6\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"160\" y=\"123\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"800\" fill=\"#0f172a\">5</text><rect x=\"210\" y=\"58\" width=\"90\" height=\"32\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><text x=\"255\" y=\"79\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">Binler</text><rect x=\"210\" y=\"94\" width=\"90\" height=\"44\" rx=\"6\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"255\" y=\"123\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"800\" fill=\"#0f172a\">8</text><rect x=\"305\" y=\"58\" width=\"90\" height=\"32\" rx=\"6\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.5\"/><text x=\"350\" y=\"79\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">Yüzler</text><rect x=\"305\" y=\"94\" width=\"90\" height=\"44\" rx=\"6\" fill=\"#ffffff\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"350\" y=\"123\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"800\" fill=\"#0f172a\">2</text><rect x=\"400\" y=\"58\" width=\"90\" height=\"32\" rx=\"6\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.5\"/><text x=\"445\" y=\"79\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">Onlar</text><rect x=\"400\" y=\"94\" width=\"90\" height=\"44\" rx=\"6\" fill=\"#ffffff\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"445\" y=\"123\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"800\" fill=\"#0f172a\">1</text><rect x=\"495\" y=\"58\" width=\"90\" height=\"32\" rx=\"6\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.5\"/><text x=\"540\" y=\"79\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">Birler</text><rect x=\"495\" y=\"94\" width=\"90\" height=\"44\" rx=\"6\" fill=\"#ffffff\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"540\" y=\"123\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"800\" fill=\"#0f172a\">6</text></svg>",
+      "bodyHtml": "<p>Doğal sayıları kolay okumak için sağdan sola üçer basamaklı <strong>bölüklere</strong> ayırırız. Önce <strong>binler bölüğündeki</strong> sayıyı okur, sonuna <em>'bin'</em> ekleriz; sonra <strong>birler bölüğünü</strong> okuruz.</p>",
+      "ideaCards": [
+        {
+          "title": "4 Basamaklı",
+          "text": "6 304 → Altı bin üç yüz dört"
+        },
+        {
+          "title": "5 Basamaklı",
+          "text": "42 075 → Kırk iki bin yetmiş beş"
+        },
+        {
+          "title": "6 Basamaklı",
+          "text": "458 216 → Dört yüz elli sekiz bin iki yüz on altı"
+        }
+      ],
+      "activity": {
+        "type": "mcq",
+        "title": "Doğru Yazılışı Bul",
+        "prompt": "'Yetmiş beş bin dört yüz sekiz' şeklinde okunan doğal sayı hangisidir?",
+        "options": [
+          "75 480",
+          "75 408",
+          "705 408",
+          "75 048"
+        ],
+        "answerIndex": 1,
+        "explanation": "Binler bölüğü 75, birler bölüğü 408 olduğu için sayı 75 408 yazılır."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "10 000'e Kadar Yüzer ve Biner Ritmik Sayma",
+      "svgHtml": "<svg viewBox=\"0 0 600 120\" width=\"100%\" style=\"max-width:600px;background:#f8fafc;border-radius:12px;border:1px solid #e2e8f0;\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"300\" y=\"26\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#0f172a\">Yüzer Ritmik Sayma (Geçişe Dikkat!)</text><line x1=\"40\" y1=\"68\" x2=\"560\" y2=\"68\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"565,68 553,62 553,74\" fill=\"#334155\"/><polygon points=\"35,68 47,62 47,74\" fill=\"#334155\"/><line x1=\"60.0\" y1=\"58\" x2=\"60.0\" y2=\"78\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"60.0\" cy=\"68\" r=\"5\" fill=\"#2563eb\"/><text x=\"60.0\" y=\"100\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#0f172a\">4 700</text><line x1=\"180.0\" y1=\"58\" x2=\"180.0\" y2=\"78\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"180.0\" cy=\"68\" r=\"5\" fill=\"#2563eb\"/><text x=\"180.0\" y=\"100\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#0f172a\">4 800</text><line x1=\"300.0\" y1=\"58\" x2=\"300.0\" y2=\"78\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"300.0\" cy=\"68\" r=\"5\" fill=\"#2563eb\"/><text x=\"300.0\" y=\"100\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#0f172a\">4 900</text><line x1=\"420.0\" y1=\"58\" x2=\"420.0\" y2=\"78\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"420.0\" cy=\"68\" r=\"7\" fill=\"#ef4444\"/><text x=\"420.0\" y=\"100\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#b91c1c\">5 000</text><line x1=\"540.0\" y1=\"58\" x2=\"540.0\" y2=\"78\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"540.0\" cy=\"68\" r=\"5\" fill=\"#2563eb\"/><text x=\"540.0\" y=\"100\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#0f172a\">5 100</text></svg>",
+      "bodyHtml": "<p>Yüzer sayarken <strong>yüzler basamağı</strong> 9'dan sonra 0 olur ve <strong>binler basamağı</strong> 1 artar! Örneğin <code>4 900</code>'den sonra <code>5 000</code> gelir.</p>",
+      "activity": {
+        "type": "numeric",
+        "title": "Geriye Doğru Yüzer Sayma",
+        "prompt": "6 200'den başlayarak geriye doğru 3 kez yüzer sayarsak hangi sayıya ulaşırız?",
+        "answer": 5900,
+        "unit": "",
+        "explanation": "6 200 → 6 100 → 6 000 → 5 900."
+      }
+    },
+    {
+      "stage": "B",
+      "title": "Basamak Değeri ve Çözümleme",
+      "formulaBoxHtml": "<strong>Çözümleme Örneği:</strong> 53 409 = (5 · 10 000) + (3 · 1 000) + (4 · 100) + (0 · 10) + (9 · 1) = 50 000 + 3 000 + 400 + 9",
+      "bodyHtml": "<p>Bir sayıyı rakamlarının <strong>basamak değerlerinin toplamı</strong> biçiminde yazmaya <strong>çözümleme</strong> denir. Sıfır (0) rakamının basamak değeri her zaman 0'dır.</p>",
+      "activity": {
+        "type": "mcq",
+        "title": "Çözümlemeden Sayıyı Bul",
+        "prompt": "6 on binlik + 4 binlik + 7 onluk + 3 birlik şeklinde çözümlenen sayı kaçtır?",
+        "options": [
+          "64 730",
+          "64 073",
+          "60 473",
+          "64 703"
+        ],
+        "answerIndex": 1,
+        "explanation": "Yüzler basamağı verilmediği için 0 yazılır: 60 000 + 4 000 + 70 + 3 = 64 073."
+      },
+      "svgHtml": "<svg viewBox=\"0 0 640 164\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #93c5fd;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#eff6ff\"/><stop offset=\"100%\" stop-color=\"#e0f2fe\"/></linearGradient></defs><rect width=\"640\" height=\"164\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#1e3a8a\">🧮 Matematiksel Model — Basamak Değeri ve Çözümleme</text><rect x=\"36\" y=\"52\" width=\"150\" height=\"86\" rx=\"16\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><text x=\"111\" y=\"84\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#64748b\">1. Değer</text><text x=\"111\" y=\"116\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#1d4ed8\">A</text><circle cx=\"222\" cy=\"95\" r=\"22\" fill=\"#f59e0b\"/><text x=\"222\" y=\"103\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"24\" font-weight=\"900\" fill=\"#ffffff\">+</text><rect x=\"258\" y=\"52\" width=\"150\" height=\"86\" rx=\"16\" fill=\"#ffffff\" stroke=\"#0d9488\" stroke-width=\"2.5\"/><text x=\"333\" y=\"84\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#64748b\">2. Değer</text><text x=\"333\" y=\"116\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#0f766e\">B</text><text x=\"434\" y=\"103\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"24\" font-weight=\"900\" fill=\"#475569\">=</text><rect x=\"460\" y=\"52\" width=\"144\" height=\"86\" rx=\"16\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2.5\" stroke-dasharray=\"6,4\"/><text x=\"532\" y=\"84\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#b45309\">Hedef Sonuç</text><text x=\"532\" y=\"118\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"26\" font-weight=\"900\" fill=\"#d97706\">?</text></svg>"
+    },
+    {
+      "stage": "B",
+      "title": "En Yakın Onluğa ve Yüzlüğe Yuvarlama",
+      "bodyHtml": "<p><strong>Onluğa yuvarlama:</strong> Birler basamağı 1, 2, 3, 4 ise aşağı; 5, 6, 7, 8, 9 ise bir üst onluğa yuvarlanır.<br><strong>Yüzlüğe yuvarlama:</strong> Son iki basamak 50'den küçükse kendi yüzlüğüne, 50 ve büyükse bir üst yüzlüğe yuvarlanır.</p>",
+      "ideaCards": [
+        {
+          "title": "2 436 → Onluğa",
+          "text": "Birler basamağı 6 ≥ 5 → 2 440"
+        },
+        {
+          "title": "2 436 → Yüzlüğe",
+          "text": "Son iki basamak 36 < 50 → 2 400"
+        }
+      ],
+      "activity": {
+        "type": "sortBuckets",
+        "title": "En Yakın Yüzlüğe Göre Sınıflandır",
+        "prompt": "Her sayıyı en yakın yüzlüğüne göre doğru kutuya yerleştir.",
+        "buckets": [
+          {
+            "id": "b600",
+            "label": "4 600'e Yuvarlananlar"
+          },
+          {
+            "id": "b700",
+            "label": "4 700'e Yuvarlananlar"
           }
         ],
         "items": [
           {
             "id": "i1",
-            "text": "$2\\,400 + 2\\,100$",
-            "bucket": "lt"
+            "label": "4 648",
+            "bucketId": "b600",
+            "bucket": "b600"
           },
           {
             "id": "i2",
-            "text": "$3\\,600 + 1\\,800$",
-            "bucket": "gt"
+            "label": "4 652",
+            "bucketId": "b700",
+            "bucket": "b700"
           },
           {
             "id": "i3",
-            "text": "$7\\,500 - 2\\,900$",
-            "bucket": "lt"
+            "label": "4 619",
+            "bucketId": "b600",
+            "bucket": "b600"
           },
           {
             "id": "i4",
-            "text": "$9\\,200 - 4\\,000$",
-            "bucket": "gt"
+            "label": "4 685",
+            "bucketId": "b700",
+            "bucket": "b700"
           }
         ],
-        "explanation": "$2\\,400+2\\,100=4\\,500$, $7\\,500-2\\,900=4\\,600$ ($<5\\,000$); $3\\,600+1\\,800=5\\,400$, $9\\,200-4\\,000=5\\,200$ ($\\ge 5\\,000$)."
+        "explanation": "4 648 ve 4 619'un son iki basamağı 50'den küçüktür (4 600). 4 652 ve 4 685 ise 50 ve üzerindedir (4 700)."
+      },
+      "svgHtml": "<svg viewBox=\"0 0 660 148\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:660px;height:auto;border-radius:14px;background:#f8fafc;border:1.5px solid #cbd5e1;\"><rect x=\"0\" y=\"0\" width=\"660\" height=\"148\" rx=\"14\" fill=\"#f8fafc\"/><text x=\"330\" y=\"30\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#0f172a\">🗂️ En Yakın Onluğa ve Yüzlüğe Yuvarlama</text><rect x=\"16.0\" y=\"52\" width=\"307.0\" height=\"74\" rx=\"12\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><text x=\"169.5\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#1e3a8a\">4 600&#x27;e Yuvarlananlar</text><text x=\"169.5\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#475569\">⬇️ Kartları buraya yerleştir</text><rect x=\"337.0\" y=\"52\" width=\"307.0\" height=\"74\" rx=\"12\" fill=\"#ecfdf5\" stroke=\"#10b981\" stroke-width=\"2.2\"/><text x=\"490.5\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"800\" fill=\"#065f46\">4 700&#x27;e Yuvarlananlar</text><text x=\"490.5\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#475569\">⬇️ Kartları buraya yerleştir</text></svg>"
+    },
+    {
+      "stage": "B",
+      "title": "Doğal Sayıları Karşılaştırma ve Sıralama",
+      "bodyHtml": "<p>1. Önce <strong>basamak sayısına</strong> bak: Basamak sayısı fazla olan her zaman büyüktür.<br>2. Basamak sayıları eşitse <strong>soldan sağa</strong> (en büyük basamaktan) rakamları karşılaştır.</p>",
+      "activity": {
+        "type": "mcq",
+        "title": "Büyükten Küçüğe Doğru Sıralama",
+        "prompt": "Aşağıdaki sıralamalardan hangisi DOĞRUDUR?",
+        "options": [
+          "98 450 > 102 300 > 98 405",
+          "102 300 > 98 450 > 98 405",
+          "102 300 > 98 405 > 98 450",
+          "98 405 > 98 450 > 102 300"
+        ],
+        "answerIndex": 1,
+        "explanation": "102 300 altı basamaklı olduğu için en büyüktür. 98 450 > 98 405 (onlar basamağı 5 > 0)."
+      },
+      "svgHtml": "<svg viewBox=\"0 0 640 164\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #93c5fd;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#eff6ff\"/><stop offset=\"100%\" stop-color=\"#e0f2fe\"/></linearGradient></defs><rect width=\"640\" height=\"164\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#1e3a8a\">🧮 Matematiksel Model — Doğal Sayıları Karşılaştırma ve Sıralama</text><rect x=\"36\" y=\"52\" width=\"150\" height=\"86\" rx=\"16\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><text x=\"111\" y=\"84\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#64748b\">1. Değer</text><text x=\"111\" y=\"116\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#1d4ed8\">A</text><circle cx=\"222\" cy=\"95\" r=\"22\" fill=\"#f59e0b\"/><text x=\"222\" y=\"103\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"24\" font-weight=\"900\" fill=\"#ffffff\">+</text><rect x=\"258\" y=\"52\" width=\"150\" height=\"86\" rx=\"16\" fill=\"#ffffff\" stroke=\"#0d9488\" stroke-width=\"2.5\"/><text x=\"333\" y=\"84\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#64748b\">2. Değer</text><text x=\"333\" y=\"116\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#0f766e\">B</text><text x=\"434\" y=\"103\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"24\" font-weight=\"900\" fill=\"#475569\">=</text><rect x=\"460\" y=\"52\" width=\"144\" height=\"86\" rx=\"16\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2.5\" stroke-dasharray=\"6,4\"/><text x=\"532\" y=\"84\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#b45309\">Hedef Sonuç</text><text x=\"532\" y=\"118\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"26\" font-weight=\"900\" fill=\"#d97706\">?</text></svg>"
+    },
+    {
+      "stage": "B",
+      "title": "Artan ve Azalan Sayı Örüntüleri",
+      "svgHtml": "<svg viewBox=\"0 0 600 120\" width=\"100%\" style=\"max-width:600px;background:#f8fafc;border-radius:12px;border:1px solid #e2e8f0;\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"300\" y=\"26\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#0f172a\">Kuralı +7 Olan Artan Örüntü</text><line x1=\"40\" y1=\"68\" x2=\"560\" y2=\"68\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"565,68 553,62 553,74\" fill=\"#334155\"/><polygon points=\"35,68 47,62 47,74\" fill=\"#334155\"/><line x1=\"60.0\" y1=\"58\" x2=\"60.0\" y2=\"78\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"60.0\" cy=\"68\" r=\"5\" fill=\"#2563eb\"/><text x=\"60.0\" y=\"100\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#0f172a\">18</text><line x1=\"180.0\" y1=\"58\" x2=\"180.0\" y2=\"78\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"180.0\" cy=\"68\" r=\"5\" fill=\"#2563eb\"/><text x=\"180.0\" y=\"100\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#0f172a\">25</text><line x1=\"300.0\" y1=\"58\" x2=\"300.0\" y2=\"78\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"300.0\" cy=\"68\" r=\"5\" fill=\"#2563eb\"/><text x=\"300.0\" y=\"100\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#0f172a\">32</text><line x1=\"420.0\" y1=\"58\" x2=\"420.0\" y2=\"78\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"420.0\" cy=\"68\" r=\"5\" fill=\"#2563eb\"/><text x=\"420.0\" y=\"100\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#0f172a\">39</text><line x1=\"540.0\" y1=\"58\" x2=\"540.0\" y2=\"78\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"540.0\" cy=\"68\" r=\"7\" fill=\"#ef4444\"/><text x=\"540.0\" y=\"100\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#b91c1c\">?</text></svg>",
+      "bodyHtml": "<p>Belirli bir kurala göre düzenli artan veya azalan sayı dizilerine <strong>sayı örüntüsü</strong> denir. Kuralı bulmak için ardışık iki terim arasındaki farkı hesaplarız.</p>",
+      "activity": {
+        "type": "numeric",
+        "title": "Örüntüdeki Eksik Sayı",
+        "prompt": "18, 25, 32, 39, ? örüntüsünde soru işareti yerine hangi sayı gelmelidir?",
+        "answer": 46,
+        "unit": "",
+        "explanation": "Örüntü her adımda 7 artıyor: 39 + 7 = 46."
       }
+    },
+    {
+      "stage": "B",
+      "title": "4 Basamaklı Doğal Sayılarla Toplama İşlemi",
+      "formulaBoxHtml": "<strong>Eldeli Toplama:</strong> Birler toplamı 10 veya daha büyükse onluk kısmını bir sola <em>elde</em> olarak aktarırız.<br>3 478 + 2 654 = <strong>6 132</strong>",
+      "bodyHtml": "<p>Toplama işlemine daima <strong>birler basamağından</strong> başlanır. Eldeleri unutmamak için bir sol basamağın üstüne küçükçe not edebilirsin.</p>",
+      "activity": {
+        "type": "numeric",
+        "title": "4 Basamaklı Eldeli Toplama",
+        "prompt": "4 385 + 2 746 işleminin sonucu kaçtır?",
+        "answer": 7131,
+        "unit": "",
+        "explanation": "Birler: 5+6=11 (elde 1); Onlar: 8+4+1=13 (elde 1); Yüzler: 3+7+1=11 (elde 1); Binler: 4+2+1=7 → 7 131."
+      },
+      "svgHtml": "<svg viewBox=\"0 0 640 156\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #cbd5e1;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#f8fafc\"/><stop offset=\"100%\" stop-color=\"#eff6ff\"/></linearGradient></defs><rect width=\"640\" height=\"156\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#0f172a\">🔢 Basamak ve Bölük Tablosu (4 385)</text><rect x=\"26\" y=\"30\" width=\"289\" height=\"18\" rx=\"5\" fill=\"#2563eb\"/><text x=\"170\" y=\"43\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"800\" fill=\"#fff\">BİNLER BÖLÜĞÜ</text><rect x=\"323\" y=\"30\" width=\"289\" height=\"18\" rx=\"5\" fill=\"#d97706\"/><text x=\"467\" y=\"43\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"800\" fill=\"#fff\">BİRLER BÖLÜĞÜ</text><rect x=\"26\" y=\"52\" width=\"91\" height=\"28\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><text x=\"71.5\" y=\"70\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">Yüz Binler</text><rect x=\"26\" y=\"84\" width=\"91\" height=\"54\" rx=\"8\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"71.5\" y=\"120\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"24\" font-weight=\"900\" fill=\"#0f172a\">0</text><rect x=\"125\" y=\"52\" width=\"91\" height=\"28\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><text x=\"170.5\" y=\"70\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">On Binler</text><rect x=\"125\" y=\"84\" width=\"91\" height=\"54\" rx=\"8\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"170.5\" y=\"120\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"24\" font-weight=\"900\" fill=\"#0f172a\">0</text><rect x=\"224\" y=\"52\" width=\"91\" height=\"28\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><text x=\"269.5\" y=\"70\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">Binler</text><rect x=\"224\" y=\"84\" width=\"91\" height=\"54\" rx=\"8\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"269.5\" y=\"120\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"24\" font-weight=\"900\" fill=\"#0f172a\">4</text><rect x=\"323\" y=\"52\" width=\"91\" height=\"28\" rx=\"6\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.5\"/><text x=\"368.5\" y=\"70\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">Yüzler</text><rect x=\"323\" y=\"84\" width=\"91\" height=\"54\" rx=\"8\" fill=\"#ffffff\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"368.5\" y=\"120\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"24\" font-weight=\"900\" fill=\"#0f172a\">3</text><rect x=\"422\" y=\"52\" width=\"91\" height=\"28\" rx=\"6\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.5\"/><text x=\"467.5\" y=\"70\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">Onlar</text><rect x=\"422\" y=\"84\" width=\"91\" height=\"54\" rx=\"8\" fill=\"#ffffff\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"467.5\" y=\"120\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"24\" font-weight=\"900\" fill=\"#0f172a\">8</text><rect x=\"521\" y=\"52\" width=\"91\" height=\"28\" rx=\"6\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.5\"/><text x=\"566.5\" y=\"70\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">Birler</text><rect x=\"521\" y=\"84\" width=\"91\" height=\"54\" rx=\"8\" fill=\"#ffffff\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"566.5\" y=\"120\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"24\" font-weight=\"900\" fill=\"#0f172a\">5</text></svg>"
+    },
+    {
+      "stage": "B",
+      "title": "4 Basamaklı Doğal Sayılarla Çıkarma İşlemi",
+      "formulaBoxHtml": "<strong>Onluk Bozarak Çıkarma:</strong> Eksilen rakam çıkan rakamdan küçükse bir sol basamaktan 1 onluk alınır.<br>5 204 − 1 837 = <strong>3 367</strong>",
+      "bodyHtml": "<p>Çıkarma işleminde komşuda 0 varsa bir sonraki dolu basamaktan onluk bozarak sırayla aktarırız. İşlemini <strong>Fark + Çıkan = Eksilen</strong> kuralıyla kolayca kontrol edebilirsin!</p>",
+      "activity": {
+        "type": "numeric",
+        "title": "4 Basamaklı Çıkarma",
+        "prompt": "6 420 − 2 758 işleminin sonucu kaçtır?",
+        "answer": 3662,
+        "unit": "",
+        "explanation": "6 420 − 2 758 = 3 662. Kontrol: 3 662 + 2 758 = 6 420."
+      },
+      "svgHtml": "<svg viewBox=\"0 0 640 156\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #cbd5e1;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#f8fafc\"/><stop offset=\"100%\" stop-color=\"#eff6ff\"/></linearGradient></defs><rect width=\"640\" height=\"156\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#0f172a\">🔢 Basamak ve Bölük Tablosu (6 420)</text><rect x=\"26\" y=\"30\" width=\"289\" height=\"18\" rx=\"5\" fill=\"#2563eb\"/><text x=\"170\" y=\"43\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"800\" fill=\"#fff\">BİNLER BÖLÜĞÜ</text><rect x=\"323\" y=\"30\" width=\"289\" height=\"18\" rx=\"5\" fill=\"#d97706\"/><text x=\"467\" y=\"43\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"800\" fill=\"#fff\">BİRLER BÖLÜĞÜ</text><rect x=\"26\" y=\"52\" width=\"91\" height=\"28\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><text x=\"71.5\" y=\"70\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">Yüz Binler</text><rect x=\"26\" y=\"84\" width=\"91\" height=\"54\" rx=\"8\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"71.5\" y=\"120\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"24\" font-weight=\"900\" fill=\"#0f172a\">0</text><rect x=\"125\" y=\"52\" width=\"91\" height=\"28\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><text x=\"170.5\" y=\"70\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">On Binler</text><rect x=\"125\" y=\"84\" width=\"91\" height=\"54\" rx=\"8\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"170.5\" y=\"120\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"24\" font-weight=\"900\" fill=\"#0f172a\">0</text><rect x=\"224\" y=\"52\" width=\"91\" height=\"28\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><text x=\"269.5\" y=\"70\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">Binler</text><rect x=\"224\" y=\"84\" width=\"91\" height=\"54\" rx=\"8\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"269.5\" y=\"120\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"24\" font-weight=\"900\" fill=\"#0f172a\">6</text><rect x=\"323\" y=\"52\" width=\"91\" height=\"28\" rx=\"6\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.5\"/><text x=\"368.5\" y=\"70\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">Yüzler</text><rect x=\"323\" y=\"84\" width=\"91\" height=\"54\" rx=\"8\" fill=\"#ffffff\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"368.5\" y=\"120\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"24\" font-weight=\"900\" fill=\"#0f172a\">4</text><rect x=\"422\" y=\"52\" width=\"91\" height=\"28\" rx=\"6\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.5\"/><text x=\"467.5\" y=\"70\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">Onlar</text><rect x=\"422\" y=\"84\" width=\"91\" height=\"54\" rx=\"8\" fill=\"#ffffff\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"467.5\" y=\"120\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"24\" font-weight=\"900\" fill=\"#0f172a\">2</text><rect x=\"521\" y=\"52\" width=\"91\" height=\"28\" rx=\"6\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.5\"/><text x=\"566.5\" y=\"70\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">Birler</text><rect x=\"521\" y=\"84\" width=\"91\" height=\"54\" rx=\"8\" fill=\"#ffffff\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"566.5\" y=\"120\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"24\" font-weight=\"900\" fill=\"#0f172a\">0</text></svg>"
+    },
+    {
+      "stage": "B",
+      "title": "10'un ve 100'ün Katlarını Zihinden Çıkarma",
+      "bodyHtml": "<p>3 basamaklı bir sayıdan <strong>10'un katını</strong> çıkarırken onlar basamağını, <strong>100'ün katını</strong> çıkarırken yüzler basamağını zihinden eksiltiriz.</p>",
+      "ideaCards": [
+        {
+          "title": "764 − 40",
+          "text": "Sadece 6 onluktan 4 onluk çıkar → 724"
+        },
+        {
+          "title": "835 − 500",
+          "text": "Sadece 8 yüzlükten 5 yüzlük çıkar → 335"
+        }
+      ],
+      "activity": {
+        "type": "numeric",
+        "title": "Zihinden Hızlı Çıkarma",
+        "prompt": "948 − 600 işlemini zihinden yap: Sonuç kaçtır?",
+        "answer": 348,
+        "unit": "",
+        "explanation": "9 yüzlük − 6 yüzlük = 3 yüzlük; onlar ve birler değişmez → 348."
+      },
+      "svgHtml": "<svg viewBox=\"0 0 640 156\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #cbd5e1;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#f8fafc\"/><stop offset=\"100%\" stop-color=\"#eff6ff\"/></linearGradient></defs><rect width=\"640\" height=\"156\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#0f172a\">🔢 Basamak ve Bölük Tablosu (948)</text><rect x=\"26\" y=\"30\" width=\"289\" height=\"18\" rx=\"5\" fill=\"#2563eb\"/><text x=\"170\" y=\"43\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"800\" fill=\"#fff\">BİNLER BÖLÜĞÜ</text><rect x=\"323\" y=\"30\" width=\"289\" height=\"18\" rx=\"5\" fill=\"#d97706\"/><text x=\"467\" y=\"43\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"800\" fill=\"#fff\">BİRLER BÖLÜĞÜ</text><rect x=\"26\" y=\"52\" width=\"91\" height=\"28\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><text x=\"71.5\" y=\"70\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">Yüz Binler</text><rect x=\"26\" y=\"84\" width=\"91\" height=\"54\" rx=\"8\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"71.5\" y=\"120\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"24\" font-weight=\"900\" fill=\"#0f172a\">0</text><rect x=\"125\" y=\"52\" width=\"91\" height=\"28\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><text x=\"170.5\" y=\"70\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">On Binler</text><rect x=\"125\" y=\"84\" width=\"91\" height=\"54\" rx=\"8\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"170.5\" y=\"120\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"24\" font-weight=\"900\" fill=\"#0f172a\">0</text><rect x=\"224\" y=\"52\" width=\"91\" height=\"28\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><text x=\"269.5\" y=\"70\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">Binler</text><rect x=\"224\" y=\"84\" width=\"91\" height=\"54\" rx=\"8\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"269.5\" y=\"120\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"24\" font-weight=\"900\" fill=\"#0f172a\">0</text><rect x=\"323\" y=\"52\" width=\"91\" height=\"28\" rx=\"6\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.5\"/><text x=\"368.5\" y=\"70\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">Yüzler</text><rect x=\"323\" y=\"84\" width=\"91\" height=\"54\" rx=\"8\" fill=\"#ffffff\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"368.5\" y=\"120\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"24\" font-weight=\"900\" fill=\"#0f172a\">9</text><rect x=\"422\" y=\"52\" width=\"91\" height=\"28\" rx=\"6\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.5\"/><text x=\"467.5\" y=\"70\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">Onlar</text><rect x=\"422\" y=\"84\" width=\"91\" height=\"54\" rx=\"8\" fill=\"#ffffff\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"467.5\" y=\"120\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"24\" font-weight=\"900\" fill=\"#0f172a\">4</text><rect x=\"521\" y=\"52\" width=\"91\" height=\"28\" rx=\"6\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.5\"/><text x=\"566.5\" y=\"70\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\">Birler</text><rect x=\"521\" y=\"84\" width=\"91\" height=\"54\" rx=\"8\" fill=\"#ffffff\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"566.5\" y=\"120\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"24\" font-weight=\"900\" fill=\"#0f172a\">8</text></svg>"
+    },
+    {
+      "id": "auto_stem_G4-MAT-U1_lab_explore",
+      "stage": "B",
+      "badge": "🧪 Sanal Laboratuvar (Keşif)",
+      "title": "6 Basamaklı Doğal Sayılar, Bölükler ve Yuvarlama Laboratuvarı",
+      "curiosityHook": "Bilim ve matematik deneyerek öğrenilir! Aşağıdaki sanal laboratuvarda değişkenlerle oyna ve sonucu kendi gözlerinle gör.",
+      "liveSim": {
+        "scene": "place_value",
+        "title": "6 Basamaklı Doğal Sayılar, Bölükler ve Yuvarlama Laboratuvarı"
+      },
+      "externalLabs": [
+        {
+          "provider": "PhET Interactive Simulations",
+          "title": "Sayılarla Oyun (Türkçe)",
+          "url": "https://phet.colorado.edu/tr/simulations/number-play",
+          "embedUrl": "https://phet.colorado.edu/sims/html/number-play/latest/number-play_all.html?locale=tr",
+          "embeddable": true,
+          "prompt": "Sayıları parçalayarak ve basamak değerleriyle keşfet!",
+          "missions": [
+            {
+              "id": "m1",
+              "type": "check",
+              "prompt": "'Sayılarla Oyun (Türkçe)' laboratuvarını aç ve en az 2 farklı parametreyi değiştirerek gözlem yap."
+            },
+            {
+              "id": "m2",
+              "type": "check",
+              "prompt": "Sayıları parçalayarak ve basamak değerleriyle keşfet!"
+            },
+            {
+              "id": "m3",
+              "type": "check",
+              "prompt": "Kendi serbest deneyini (Free Sandbox) kurup bu kazanımı doğrulayan bir örnek oluştur."
+            }
+          ]
+        },
+        {
+          "provider": "Mathigon Polypad",
+          "title": "Mathigon Sayı Blokları Laboratuvarı",
+          "url": "https://mathigon.org/polypad",
+          "embeddable": false,
+          "prompt": "Onluk ve yüzlük taban bloklarıyla kendi sayılarını kur!",
+          "missions": [
+            {
+              "id": "m1",
+              "type": "check",
+              "prompt": "'Mathigon Sayı Blokları Laboratuvarı' laboratuvarını aç ve en az 2 farklı parametreyi değiştirerek gözlem yap."
+            },
+            {
+              "id": "m2",
+              "type": "check",
+              "prompt": "Onluk ve yüzlük taban bloklarıyla kendi sayılarını kur!"
+            },
+            {
+              "id": "m3",
+              "type": "check",
+              "prompt": "Kendi serbest deneyini (Free Sandbox) kurup bu kazanımı doğrulayan bir örnek oluştur."
+            }
+          ]
+        }
+      ],
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "discovery",
+        "title": "Kavram Keşif Yapbozu",
+        "prompt": "Laboratuvarda gözlemlediğin kavramların harf taşlarını birleştirerek ünitenin altın şifresini aç!",
+        "items": [
+          {
+            "word": "BÖLÜK",
+            "icon": "🔢",
+            "clue": "Sayıların sağdan sola üçerli gruplanmasıyla oluşan birler ve binler grubu.",
+            "keyIndex": 0
+          },
+          {
+            "word": "BASAMAK",
+            "icon": "📊",
+            "clue": "Bir doğal sayıda her rakamın bulunduğu yer (birler, onlar, yüzler...).",
+            "keyIndex": 0
+          },
+          {
+            "word": "YUVARLAMA",
+            "icon": "🎯",
+            "clue": "Bir sayıyı en yakın onluğa veya yüzlüğe yaklaşık olarak ifade etme işlemi.",
+            "keyIndex": 0
+          },
+          {
+            "word": "TOPLAM",
+            "icon": "➕",
+            "clue": "Toplama işleminde toplananların birleşmesiyle elde edilen sonuç.",
+            "keyIndex": 0
+          }
+        ],
+        "explanation": "Süper! Hem sanal laboratuvarda deney yaptın hem de kavram yapbozunu tamamladın!"
+      }
+    },
+    {
+      "stage": "B",
+      "title": "3 Adımlı Gerçek Hayat Problemi",
+      "bodyHtml": "<p>Kütüphanedeki kitap sayılarıyla 3 adımlı sistemli problem çözme tekniğini uygulayalım!</p>",
+      "activity": {
+        "type": "problem3line",
+        "title": "Kütüphanedeki Toplam Kitap",
+        "prompt": "Bir mahalle kütüphanesinde 3 450 hikâye kitabı ve 1 825 bilim kitabı vardır. Kütüphanede toplam kaç kitap vardır?",
+        "line1": [
+          {
+            "t": "text",
+            "v": "Toplam Kitap = Hikâye"
+          },
+          {
+            "t": "slot",
+            "id": "u1l_s1",
+            "options": [
+              "+",
+              "−",
+              "·"
+            ],
+            "answer": "+"
+          },
+          {
+            "t": "text",
+            "v": "Bilim"
+          }
+        ],
+        "line2": [
+          {
+            "t": "text",
+            "v": "İşlem ="
+          },
+          {
+            "t": "input",
+            "id": "u1l_i1",
+            "answer": 3450
+          },
+          {
+            "t": "text",
+            "v": "+"
+          },
+          {
+            "t": "input",
+            "id": "u1l_i2",
+            "answer": 1825
+          }
+        ],
+        "line3": {
+          "label": "Toplam =",
+          "answer": 5275,
+          "tolerance": 0.01,
+          "unit": "(kitap)",
+          "unitOptions": [
+            "(kitap)",
+            "(sayfa)",
+            "(raf)",
+            "(TL)"
+          ]
+        },
+        "explanation": "3 450 + 1 825 = 5 275 kitap bulunur."
+      },
+      "svgHtml": "<svg viewBox=\"0 0 640 164\" width=\"100%\" style=\"max-width:640px;height:auto;border-radius:16px;border:2px solid #93c5fd;box-shadow:0 6px 18px rgba(15,23,42,0.06);\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"bgG\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#eff6ff\"/><stop offset=\"100%\" stop-color=\"#e0f2fe\"/></linearGradient></defs><rect width=\"640\" height=\"164\" rx=\"14\" fill=\"url(#bgG)\"/><text x=\"320\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"800\" fill=\"#1e3a8a\">🧮 Matematiksel Model — 3 Adımlı Gerçek Hayat Problemi</text><rect x=\"36\" y=\"52\" width=\"150\" height=\"86\" rx=\"16\" fill=\"#ffffff\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><text x=\"111\" y=\"84\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#64748b\">1. Değer</text><text x=\"111\" y=\"116\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#1d4ed8\">3 450</text><circle cx=\"222\" cy=\"95\" r=\"22\" fill=\"#f59e0b\"/><text x=\"222\" y=\"103\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"24\" font-weight=\"900\" fill=\"#ffffff\">+</text><rect x=\"258\" y=\"52\" width=\"150\" height=\"86\" rx=\"16\" fill=\"#ffffff\" stroke=\"#0d9488\" stroke-width=\"2.5\"/><text x=\"333\" y=\"84\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#64748b\">2. Değer</text><text x=\"333\" y=\"116\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"900\" fill=\"#0f766e\">1 825</text><text x=\"434\" y=\"103\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"24\" font-weight=\"900\" fill=\"#475569\">=</text><rect x=\"460\" y=\"52\" width=\"144\" height=\"86\" rx=\"16\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2.5\" stroke-dasharray=\"6,4\"/><text x=\"532\" y=\"84\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#b45309\">Hedef Sonuç</text><text x=\"532\" y=\"118\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"26\" font-weight=\"900\" fill=\"#d97706\">?</text></svg>"
     }
   ]
 }

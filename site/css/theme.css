@@ -2538,93 +2538,115 @@ body.theme-space .smart-sol-panel {
 
 
 
-
-/* ==========================================================================
-   JJJ v4.0 — KaTeX, Drag&Drop SVG MatchPairs, SandboxGame & Lab Missions
-   ========================================================================== */
+/* === JJJ v3 Upgrades: KaTeX, SandboxGame, Visual MatchPairs, External Lab Missions, AutoSave & Parent Journey Map === */
 .katex { font-size: 1.08em; }
 .katex-display { margin: 0.6em 0; overflow-x: auto; overflow-y: hidden; }
-html[data-theme="dark"] .katex { color: #f1f5f9; }
+.math-sqrt { display: inline-flex; align-items: baseline; }
+.math-sqrt .math-rad { font-size: 1.15em; line-height: 1; margin-right: 1px; }
+.math-sqrt .math-radicand { border-top: 1.6px solid currentColor; padding: 0 3px; line-height: 1.15; }
+.math-sqrt .math-root-idx { font-size: 0.68em; margin-right: -3px; }
 
-.match-stage {
-  position: relative;
-  margin: 10px 0;
+.autosave-toast {
+  position: fixed; right: 18px; bottom: 18px; z-index: 9500;
+  padding: 8px 14px; border-radius: 999px;
+  background: rgba(15, 23, 42, 0.92); color: #e2e8f0;
+  border: 1px solid rgba(56, 189, 248, 0.45);
+  font-size: 0.84rem; font-weight: 700;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.25);
+  opacity: 0; transform: translateY(10px); pointer-events: none;
+  transition: opacity 0.25s ease, transform 0.25s ease;
 }
-.match-svg-lines {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  pointer-events: none;
-  z-index: 2;
-  overflow: visible;
+.autosave-toast.show { opacity: 1; transform: translateY(0); }
+
+/* External Lab Mission Checklist */
+.ext-lab-missions {
+  margin-top: 14px; padding: 14px; border-radius: 14px;
+  background: var(--surface, #ffffff); border: 1.5px solid rgba(56, 189, 248, 0.4);
 }
-.match-stage .match-grid {
-  position: relative;
-  z-index: 3;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 36px;
+.ext-lab-missions-head {
+  display: flex; justify-content: space-between; align-items: center;
+  flex-wrap: wrap; gap: 8px; margin-bottom: 10px;
 }
-@media (max-width: 600px) {
-  .match-stage .match-grid { gap: 18px; }
+.ext-lab-mission-list { display: grid; gap: 10px; }
+.ext-m-item {
+  padding: 12px; border-radius: 12px; background: var(--surface-2, #f8fafc);
+  border: 1.5px solid var(--border, #e2e8f0); transition: border-color 0.2s, background 0.2s;
 }
+.ext-m-item.done { border-color: #10b981; background: rgba(16, 185, 129, 0.08); }
+.ext-m-prompt { display: flex; gap: 10px; align-items: flex-start; font-weight: 700; margin-bottom: 8px; }
+.ext-m-num {
+  width: 24px; height: 24px; border-radius: 999px; flex: 0 0 24px;
+  display: inline-flex; align-items: center; justify-content: center;
+  background: #0ea5e9; color: #fff; font-size: 0.82rem; font-weight: 800;
+}
+.ext-m-item.done .ext-m-num { background: #10b981; }
+.ext-m-opts, .ext-m-input-row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.ext-m-fb { margin-top: 8px; font-size: 0.88rem; font-weight: 700; }
+.ext-m-fb.ok { color: #047857; }
+.ext-m-fb.err { color: #b91c1c; }
+
+/* Visual MatchPairs with Drag & Drop + SVG lines */
+.match-grid-visual { gap: 42px !important; }
+.match-card-left, .match-card-right {
+  display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  cursor: grab; user-select: none; position: relative;
+}
+.match-card-left:active, .match-card-right:active { cursor: grabbing; }
 .match-card.drag-over {
-  border-color: var(--accent) !important;
-  box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.35);
+  border-color: #0ea5e9 !important; box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.28);
   transform: scale(1.02);
 }
-.match-card[draggable="true"] {
-  cursor: grab;
-}
-.match-card[draggable="true"]:active {
-  cursor: grabbing;
+.match-port { color: #94a3b8; font-size: 0.72rem; flex: 0 0 auto; }
+.match-card.matched .match-port { color: #10b981; }
+
+/* SandboxGame Container */
+.sandbox-iframe-wrap {
+  border-radius: 14px; overflow: hidden; border: 2px solid rgba(56, 189, 248, 0.35);
+  box-shadow: 0 10px 26px rgba(15, 23, 42, 0.14); background: #0f172a;
 }
 
-.sandbox-game-wrap {
-  border: 2px solid var(--primary);
-  border-radius: var(--radius);
-  overflow: hidden;
-  background: var(--surface);
-  margin: 12px 0;
-  box-shadow: var(--shadow);
+/* Parent Portal Visual Journey Map */
+.journey-map-modal {
+  position: fixed; inset: 0; z-index: 9800; background: rgba(15, 23, 42, 0.72);
+  backdrop-filter: blur(4px); display: none; align-items: center; justify-content: center;
+  padding: 18px;
 }
-.sandbox-game-head {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 8px;
-  padding: 10px 14px;
-  background: linear-gradient(135deg, rgba(37,99,235,0.12), rgba(124,58,237,0.12));
-  border-bottom: 1.5px solid var(--border);
+.journey-map-modal.open { display: flex; }
+.journey-map-sheet {
+  width: min(1120px, 100%); max-height: 90vh; overflow-y: auto;
+  background: var(--surface, #ffffff); border-radius: 20px; padding: 22px;
+  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.35);
 }
-.sandbox-game-iframe {
-  width: 100%;
-  height: 540px;
-  border: none;
-  display: block;
-  background: #f8fafc;
+.jm-legend { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; margin: 12px 0 18px; }
+.jm-pill { display: inline-flex; align-items: center; gap: 6px; padding: 5px 12px; border-radius: 999px; font-size: 0.84rem; font-weight: 700; }
+.jm-pill.done { background: rgba(16, 185, 129, 0.15); color: #047857; }
+.jm-pill.prog { background: rgba(245, 158, 11, 0.16); color: #b45309; }
+.jm-pill.todo { background: rgba(148, 163, 184, 0.2); color: #475569; }
+.jm-subject-card {
+  margin-bottom: 18px; padding: 16px; border-radius: 16px;
+  background: var(--surface-2, #f8fafc); border: 1.5px solid var(--border, #e2e8f0);
 }
-@media (max-width: 640px) {
-  .sandbox-game-iframe { height: 590px; }
+.jm-subject-head {
+  display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;
+  margin-bottom: 14px;
 }
-
-.lab-missions-panel {
-  margin-top: 12px;
-  padding: 14px;
-  border-radius: 12px;
-  background: var(--surface);
-  border: 1.5px solid var(--border);
+.jm-track {
+  display: flex; gap: 12px; flex-wrap: wrap; align-items: stretch; position: relative;
 }
-.lab-mission-item {
-  padding: 10px 12px;
-  border-radius: 10px;
-  border: 1.5px solid var(--border);
-  background: var(--surface-2);
-  margin-bottom: 10px;
+.jm-node {
+  flex: 1 1 155px; max-width: 215px; padding: 12px; border-radius: 14px;
+  border: 2px solid #cbd5e1; background: #fff; cursor: pointer; text-align: left;
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+  display: flex; flex-direction: column; gap: 6px;
 }
-.lab-mission-item.done {
-  border-color: var(--success);
-  background: rgba(16, 185, 129, 0.1);
+.jm-node:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(15, 23, 42, 0.1); }
+.jm-node.status-done { border-color: #10b981; background: linear-gradient(180deg, rgba(16,185,129,0.12), #fff); }
+.jm-node.status-prog { border-color: #f59e0b; background: linear-gradient(180deg, rgba(245,158,11,0.12), #fff); }
+.jm-node.status-todo { border-color: #cbd5e1; opacity: 0.85; }
+.jm-node-bar { height: 6px; border-radius: 99px; background: #e2e8f0; overflow: hidden; margin-top: auto; }
+.jm-node-bar > span { display: block; height: 100%; border-radius: 99px; }
+.jm-detail-box {
+  margin-top: 16px; padding: 16px; border-radius: 14px;
+  background: linear-gradient(135deg, rgba(14,165,233,0.08), rgba(16,185,129,0.08));
+  border: 2px solid #38bdf8;
 }

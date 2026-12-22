@@ -1,0 +1,33 @@
+================================================================================
+JJJ PLATFORMU (V3) — BÖLÜM 3: DEĞERLENDİRME SINAVI (QUIZ) JSON ÜRETİM İSTEMİ (1.–12. SINIF)
+منصة JJJ (الإصدار 3) — القسم 3: برومبت توليد اختبارات التقييم (الصفوف 1 إلى 12)
+© 2026 Assem Alatrassh. Tüm hakları saklıdır.
+================================================================================
+
+[TR] GÖREV / [AR] المهمة:
+Verilen sınıf (1–12) ve ünite için toplam puanı KESİNLİKLE 100 olan, yeni nesil, çok yönlü ve %100 özgün `*-QUIZ.json` dosyası üret.
+ولّد ملف اختبار تقييمي `*-QUIZ.json` أصلي بنسبة 100% للصف والوحدة المحددين (من الصف 1 حتى الصف 12)، بمجموع درجات يساوي 100 بالضبط.
+
+--------------------------------------------------------------------------------
+1. ZORUNLU SINAV KURALLARI / قواعد الاختبار الإلزامية
+--------------------------------------------------------------------------------
+- Toplam `points` = **100** (kesin). `maxAttempts: 4`.
+- Sorular `sections: [{ title, subtitle?, questions: [...] }]` içinde gruplanır.
+- Desteklenen türler: `mcq`, `tf`, `numeric`, `fillBlank`, `matchPairs` (rastgele derangement + SVG çizgili), `sortBuckets`, `listeningMcq`, `wordOrder`, `problem3line`.
+- Soru metinlerinde cevabı ele veren ipucu bırakma.
+
+--------------------------------------------------------------------------------
+2. KaTeX MATEMATİK VE BİLİM GÖSTERİMİ / تنسيق المعادلات عبر KaTeX
+--------------------------------------------------------------------------------
+- Üslü ifadeler: `$2^5$`, `$a^{m+n}$` (asla düz `^` yok).
+- Köklü ifadeler: `$\sqrt{49}$`, `$\sqrt{x^2-4}$`, `$\sqrt[3]{8}$` (asla `sqrt` veya düz `√` yok).
+- Kesirler: `$\frac{3}{4}$`, `$\frac{a+b}{c}$` (asla yatay `3/4` yok).
+
+--------------------------------------------------------------------------------
+3. GÖRSEL STİL BİRLİĞİ (%100 GÖRSEL KAPSAMA) / توحيد الأسلوب البصري
+--------------------------------------------------------------------------------
+- Her soruda cevabı sızdırmayan bir görsel destek (`q.image`, `q.svgHtml` veya `q.tableHtml`) ZORUNLUDUR.
+- 1.–4. Sınıf `.webp` görselleri: **Modern Flat Vector** (%100 metinsiz, 16:9).
+- 5.–12. Sınıf `.webp` görselleri: **Modern Isometric 2.5D EdTech** (%100 metinsiz, 16:9).
+- Dil derslerinde `q.tts` ile en az 2–3 dinleme sorusu ekle; 1–4. sınıf İngilizce için açık dilbilgisi terimi ve fonetik sembol YASAKTIR.
+- Platform adı "JJJ", telif: © 2026 Assem Alatrassh. JSON kökünde `"assetManifest"` nesnesini eksiksiz ver.

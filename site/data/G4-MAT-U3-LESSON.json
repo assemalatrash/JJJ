@@ -194,21 +194,19 @@
         "prompt": "Büyük çarpma işlemlerini onluk ve birlik parçalara ayırarak keşfet!",
         "missions": [
           {
-            "type": "numeric",
-            "prompt": "Alan Modeli laboratuvarında 14 × 12 dikdörtgenini parçalara ayırarak (10+4) × (10+2) oluştur ve toplam alanı yaz:",
-            "answer": 168,
-            "tolerance": 0
+            "id": "m1",
+            "type": "check",
+            "prompt": "'Alan Modeli Çarpma Laboratuvarı' laboratuvarını aç ve en az 2 farklı parametreyi değiştirerek gözlem yap."
           },
           {
-            "type": "mcq",
-            "prompt": "Alan modelinde 20 × 15 işlemini (20 × 10) + (20 × 5) şeklinde ayırdığında elde ettiğin iki kısmi alan hangisidir?",
-            "options": [
-              "200 ve 100",
-              "20 ve 15",
-              "100 ve 50",
-              "200 ve 50"
-            ],
-            "answerIndex": 0
+            "id": "m2",
+            "type": "check",
+            "prompt": "Büyük çarpma işlemlerini onluk ve birlik parçalara ayırarak keşfet!"
+          },
+          {
+            "id": "m3",
+            "type": "check",
+            "prompt": "Kendi serbest deneyini (Free Sandbox) kurup bu kazanımı doğrulayan bir örnek oluştur."
           }
         ]
       },
@@ -369,14 +367,48 @@
           "url": "https://phet.colorado.edu/tr/simulations/area-model-multiplication",
           "embedUrl": "https://phet.colorado.edu/sims/html/area-model-multiplication/latest/area-model-multiplication_all.html?locale=tr",
           "embeddable": true,
-          "prompt": "Çok basamaklı çarpma işlemlerini alan modeliyle görsel olarak keşfet!"
+          "prompt": "Çok basamaklı çarpma işlemlerini alan modeliyle görsel olarak keşfet!",
+          "missions": [
+            {
+              "id": "m1",
+              "type": "check",
+              "prompt": "'Alan Modeli Çarpma Laboratuvarı (Türkçe)' laboratuvarını aç ve en az 2 farklı parametreyi değiştirerek gözlem yap."
+            },
+            {
+              "id": "m2",
+              "type": "check",
+              "prompt": "Çok basamaklı çarpma işlemlerini alan modeliyle görsel olarak keşfet!"
+            },
+            {
+              "id": "m3",
+              "type": "check",
+              "prompt": "Kendi serbest deneyini (Free Sandbox) kurup bu kazanımı doğrulayan bir örnek oluştur."
+            }
+          ]
         },
         {
           "provider": "Mathigon Polypad",
           "title": "Mathigon Eşitlik Terazisi ve Çarpma",
           "url": "https://mathigon.org/polypad",
           "embeddable": false,
-          "prompt": "Denge terazisiyle kendi matematik eşitliklerini oluştur!"
+          "prompt": "Denge terazisiyle kendi matematik eşitliklerini oluştur!",
+          "missions": [
+            {
+              "id": "m1",
+              "type": "check",
+              "prompt": "'Mathigon Eşitlik Terazisi ve Çarpma' laboratuvarını aç ve en az 2 farklı parametreyi değiştirerek gözlem yap."
+            },
+            {
+              "id": "m2",
+              "type": "check",
+              "prompt": "Denge terazisiyle kendi matematik eşitliklerini oluştur!"
+            },
+            {
+              "id": "m3",
+              "type": "check",
+              "prompt": "Kendi serbest deneyini (Free Sandbox) kurup bu kazanımı doğrulayan bir örnek oluştur."
+            }
+          ]
         }
       ],
       "activity": {

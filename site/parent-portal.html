@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Veli Takip Portalı — JJJ</title>
   <link rel="stylesheet" href="css/theme.css?v=20261222b" />
+  <link rel="stylesheet" href="vendor/katex/katex.min.css" />
+  <script src="vendor/katex/katex.min.js"></script>
 </head>
 <body>
   <header class="topbar no-print">
@@ -21,7 +23,10 @@
 
   <main class="container" id="parentMain" style="display:none;">
     <section class="card card-hero">
-      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:8px;"><h1 style="margin:0;font-size:1.65rem;">Veli Takip ve Gelişim Portalı</h1><button type="button" class="btn btn-accent" id="btnOpenProgressMap">🗺️ Sınıf İlerleme Haritası</button></div>
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:8px;">
+        <h1 style="margin:0;font-size:1.65rem;">Veli Takip ve Gelişim Portalı</h1>
+        <button type="button" class="btn btn-accent" id="btnOpenJourneyMap" style="font-weight:800;font-size:0.98rem;">🗺️ Sınıf İlerleme Haritasını Aç</button>
+      </div>
       <p style="margin:0;">Öğrencinizin <strong>1. Hazırlık ve Ders</strong>, <strong>2. Alıştırmalar ve Etkinlikler</strong> ve <strong>3. Değerlendirme Sınavı</strong> (deneme sayılarıyla birlikte) performansını KVKK güvenli <strong>Öğrenci ID + Veli PIN</strong> korumasıyla izleyin ve başarı sertifikalarını doğrulayın.</p>
     </section>
 
@@ -107,6 +112,35 @@
       <button type="button" class="btn btn-primary" id="btnUnlockParent">🔓 Doğrulamayı Aç</button>
     </div>
   </div>
+  
+  <!-- Görsel Sınıf İlerleme Haritası (Veli Özel) -->
+  <div class="journey-map-modal no-print" id="journeyMapModal" aria-hidden="true">
+    <div class="journey-map-sheet">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;border-bottom:1.5px solid var(--border);padding-bottom:12px;">
+        <div>
+          <h2 style="margin:0;font-size:1.4rem;">🗺️ Sınıf İlerleme ve Başarı Haritası</h2>
+          <p id="jmSubtitle" style="margin:4px 0 0;color:var(--text-muted);font-size:0.9rem;">Öğrencinizin sınıfındaki tüm ders ve ünitelerin canlı ilerleme durumu</p>
+        </div>
+        <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+          <button type="button" class="btn btn-outline btn-sm" id="btnJmRefreshCloud">☁️ Buluttan Güncelle</button>
+          <button type="button" class="btn btn-primary btn-sm" id="btnCloseJourneyMap">✕ Kapat</button>
+        </div>
+      </div>
+
+      <div id="jmSummaryStats" class="grid-4" style="margin-top:14px;"></div>
+
+      <div class="jm-legend">
+        <span class="jm-pill done">🟢 Tamamlandı (%100)</span>
+        <span class="jm-pill prog">🟡 Devam Ediyor</span>
+        <span class="jm-pill todo">⚪ Başlanmadı</span>
+        <span style="font-size:0.84rem;color:var(--text-muted);margin-left:auto;">💡 Ayrıntıları görmek için herhangi bir ünite kartına tıklayın.</span>
+      </div>
+
+      <div id="jmDetailMount"></div>
+      <div id="jmTracksMount"></div>
+    </div>
+  </div>
+
   <footer class="site-footer" id="siteFooter"></footer>
 
   <script src="js/config.js?v=20261222b"></script>
@@ -114,169 +148,6 @@
   <script>
     (function () {
       const cfg = window.PLATFORM_CONFIG;
-
-      // Visual Class Progress Map ("Sınıf İlerleme Haritası")
-      let cloudProgressByUnit = {};
-      async function renderVisualProgressMap() {
-        const mount = document.getElementById("progressMapMount");
-        const detailMount = document.getElementById("mapUnitDetailMount");
-        const gradeSel = document.getElementById("mapGradeFilter");
-        if (!mount) return;
-        const targetGrade = String((gradeSel && gradeSel.value) || p.grade || "4");
-        mount.innerHTML = `<p style="color:var(--text-muted);">Harita yükleniyor...</p>`;
-
-        let manifest = { units: [] };
-        try {
-          const r = await fetch("data/manifest.json", { cache: "no-store" });
-          if (r.ok) manifest = await r.json();
-        } catch (e) {}
-
-        // Merge cloud data if API_URL is connected
-        if (cfg.API_URL && p.studentId && !Object.keys(cloudProgressByUnit).length) {
-          try {
-            const cr = await fetch(`${cfg.API_URL}?action=getStudentReport&query=${encodeURIComponent(p.studentId)}`);
-            const cd = await cr.json();
-            if (cd && cd.ok && Array.isArray(cd.progress)) {
-              cd.progress.forEach(item => {
-                cloudProgressByUnit[item.unitKey] = {
-                  LESSON: item.lessonAttempts ? { bestScore: item.lessonBestPct, attempts: item.lessonAttempts } : null,
-                  PRACTICE: item.practiceAttempts ? { bestScore: item.practiceBestPct, attempts: item.practiceAttempts } : null,
-                  QUIZ: item.quizAttempts ? { bestScore: item.quizBestPct, attempts: item.quizAttempts } : null
-                };
-              });
-            }
-          } catch (e) {}
-        }
-
-        const units = (manifest.units || []).filter(u => String(u.grade) === targetGrade);
-        if (!units.length) {
-          mount.innerHTML = `<p style="color:var(--text-muted);">Bu sınıf için henüz ünite bulunamadı.</p>`;
-          return;
-        }
-
-        // Group by subject
-        const bySubj = {};
-        units.forEach(u => {
-          const sk = u.subjectName || u.subjectId || "Genel";
-          if (!bySubj[sk]) bySubj[sk] = [];
-          bySubj[sk].push(u);
-        });
-
-        function getUnitMergedProg(uk) {
-          const loc = (p.progress && p.progress[uk]) || {};
-          const cld = cloudProgressByUnit[uk] || {};
-          const pick = (k) => {
-            const a = loc[k], b = cld[k];
-            if (!a) return b || null;
-            if (!b) return a;
-            return (Number(b.bestScore || 0) >= Number(a.bestScore || 0)) ? b : a;
-          };
-          const l = pick("LESSON"), pr = pick("PRACTICE"), q = pick("QUIZ");
-          const doneStages = [l, pr, q].filter(Boolean).length;
-          // Also check local auto-resume if partially in progress
-          const resL = AssemEngine.loadResumeState(uk, "LESSON");
-          const resP = AssemEngine.loadResumeState(uk, "PRACTICE");
-          const hasResume = !!(resL || resP);
-          let pct = Math.round((doneStages / 3) * 100);
-          if (pct === 0 && hasResume) {
-            const doneS = ((resL && resL.doneSlides) ? resL.doneSlides.length : 0) + ((resP && resP.doneSlides) ? resP.doneSlides.length : 0);
-            pct = Math.max(10, Math.min(30, doneS * 5));
-          }
-          const status = doneStages === 3 ? "done" : (doneStages > 0 || hasResume ? "progress" : "none");
-          return { LESSON: l, PRACTICE: pr, QUIZ: q, doneStages, pct, status, resL, resP };
-        }
-
-        mount.innerHTML = Object.keys(bySubj).map(subjName => {
-          const list = bySubj[subjName];
-          const stations = list.map((u, idx) => {
-            const mp = getUnitMergedProg(u.unitKey);
-            const bg = mp.status === "done" ? "rgba(16,185,129,0.16)" : (mp.status === "progress" ? "rgba(245,158,11,0.16)" : "var(--surface-2)");
-            const bd = mp.status === "done" ? "#10b981" : (mp.status === "progress" ? "#f59e0b" : "var(--border)");
-            const icon = mp.status === "done" ? "🟢" : (mp.status === "progress" ? "🟡" : "⚪");
-            const lbl = mp.status === "done" ? "Tamamlandı" : (mp.status === "progress" ? `Devam Ediyor (%${mp.pct})` : "Başlanmadı");
-            return `
-              <button type="button" class="map-station-btn" data-uk="${AssemEngine.escapeHtml(u.unitKey)}"
-                style="text-align:left;padding:12px 14px;border-radius:14px;border:2px solid ${bd};background:${bg};cursor:pointer;min-width:190px;flex:1;color:var(--text);">
-                <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;margin-bottom:4px;">
-                  <span style="font-weight:900;font-size:0.84rem;">${icon} ${lbl}</span>
-                  <span class="tag">${u.unitKey.split("-").pop()}</span>
-                </div>
-                <div style="font-weight:800;font-size:0.93rem;">${AssemEngine.escapeHtml(u.title)}</div>
-              </button>
-            `;
-          }).join("");
-          return `
-            <div style="margin-bottom:18px;">
-              <h3 style="margin:0 0 8px;font-size:1.05rem;color:var(--primary);">📚 ${AssemEngine.escapeHtml(subjName)}</h3>
-              <div style="display:flex;gap:10px;flex-wrap:wrap;">${stations}</div>
-            </div>
-          `;
-        }).join("");
-
-        mount.querySelectorAll(".map-station-btn").forEach(btn => {
-          btn.onclick = () => {
-            const uk = btn.dataset.uk;
-            const u = units.find(x => x.unitKey === uk);
-            const mp = getUnitMergedProg(uk);
-            const stageBox = (title, rec, isQuiz, res) => {
-              if (rec) {
-                return `<div style="padding:10px 12px;border-radius:12px;border:1.5px solid #10b981;background:rgba(16,185,129,0.1);">
-                  <div style="font-weight:800;">✅ ${title}</div>
-                  <div style="font-size:0.9rem;margin-top:4px;">Puan: <strong>${isQuiz ? rec.bestScore + " / 100" : "%" + rec.bestScore}</strong> • Deneme: <strong>${rec.attempts || 1}</strong></div>
-                </div>`;
-              }
-              if (res) {
-                return `<div style="padding:10px 12px;border-radius:12px;border:1.5px solid #f59e0b;background:rgba(245,158,11,0.1);">
-                  <div style="font-weight:800;">🟡 ${title}</div>
-                  <div style="font-size:0.9rem;margin-top:4px;">Devam Ediyor — Slayt ${(res.slideIdx || 0) + 1} / ${res.totalSlides || "?"} (${(res.doneSlides || []).length} görev tamamlandı)</div>
-                </div>`;
-              }
-              return `<div style="padding:10px 12px;border-radius:12px;border:1.5px solid var(--border);background:var(--surface-2);">
-                <div style="font-weight:800;color:var(--text-muted);">⚪ ${title}</div>
-                <div style="font-size:0.88rem;color:var(--text-muted);margin-top:4px;">Henüz başlanmadı</div>
-              </div>`;
-            };
-            detailMount.innerHTML = `
-              <div class="card" style="background:var(--surface-2);border:2px solid var(--primary);margin:0;">
-                <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
-                  <div>
-                    <span class="tag purple">${AssemEngine.escapeHtml(u.subjectName || "")} • ${AssemEngine.escapeHtml(uk)}</span>
-                    <h3 style="margin:6px 0 0;">${AssemEngine.escapeHtml(u.title)}</h3>
-                  </div>
-                  <button type="button" class="btn btn-outline btn-sm" id="btnCloseMapDetail">✕ Kapat</button>
-                </div>
-                <div class="grid-3">
-                  ${stageBox("1. Ders", mp.LESSON, false, mp.resL)}
-                  ${stageBox("2. Alıştırmalar", mp.PRACTICE, false, mp.resP)}
-                  ${stageBox("3. Sınav", mp.QUIZ, true, null)}
-                </div>
-              </div>
-            `;
-            const cb = document.getElementById("btnCloseMapDetail");
-            if (cb) cb.onclick = () => { detailMount.innerHTML = ""; };
-            detailMount.scrollIntoView({ behavior: "smooth", block: "nearest" });
-          };
-        });
-      }
-
-      const btnMap = document.getElementById("btnOpenProgressMap");
-      const mapSec = document.getElementById("progressMapSection");
-      const mapGrade = document.getElementById("mapGradeFilter");
-      if (mapGrade) {
-        mapGrade.value = p.grade || "4";
-        mapGrade.onchange = renderVisualProgressMap;
-      }
-      if (btnMap && mapSec) {
-        btnMap.onclick = () => {
-          const isHidden = mapSec.style.display === "none";
-          mapSec.style.display = isHidden ? "" : "none";
-          if (isHidden) {
-            renderVisualProgressMap();
-            mapSec.scrollIntoView({ behavior: "smooth" });
-          }
-        };
-      }
-
       let unlocked = false;
 
       function renderUnlockedDashboard() {
@@ -556,6 +427,186 @@
           document.getElementById("fbMsg").value = "";
         }
       };
+
+      // === Görsel Sınıf İlerleme Haritası (Sadece Veli Portalında, Türkçe) ===
+      let _cachedManifest = null;
+      let _cachedCloudReport = null;
+
+      async function getManifestForMap() {
+        if (_cachedManifest) return _cachedManifest;
+        const res = await fetch("data/manifest.json", { cache: "no-cache" });
+        _cachedManifest = await res.json();
+        return _cachedManifest;
+      }
+
+      async function fetchCloudForMap(p) {
+        try {
+          if (!cfg.API_URL || cfg.API_URL.includes("BURAYA_")) return null;
+          if (!p.studentId || !p.pin) return null;
+          const qs = new URLSearchParams({ action: "getStudentReport", studentId: p.studentId, pin: p.pin });
+          const r = await fetch(`${cfg.API_URL}?${qs.toString()}`);
+          if (!r.ok) return null;
+          const d = await r.json();
+          if (d && d.ok) { _cachedCloudReport = d; return d; }
+        } catch (e) {}
+        return null;
+      }
+
+      function computeUnitMapState(unitKey, localProfile, cloudRep) {
+        const uk = String(unitKey || "").toUpperCase();
+        const lp = (localProfile.progress && localProfile.progress[uk]) || {};
+        const cloudProg = cloudRep && Array.isArray(cloudRep.progress)
+          ? cloudRep.progress.find(r => String(r.unitKey || "").toUpperCase() === uk)
+          : null;
+        const cloudSlides = cloudRep && Array.isArray(cloudRep.slideProgress)
+          ? cloudRep.slideProgress.filter(r => String(r.unitKey || "").toUpperCase() === uk)
+          : [];
+
+        function stageInfo(secKey, cloudBestField, cloudAttField) {
+          const rec = lp[secKey];
+          let best = rec ? Number(rec.bestScore || 0) : 0;
+          let attempts = rec ? Number(rec.attempts || 0) : 0;
+          if (cloudProg) {
+            best = Math.max(best, Number(cloudProg[cloudBestField] || 0));
+            attempts = Math.max(attempts, Number(cloudProg[cloudAttField] || 0));
+          }
+          // Check partial slide resume (local + cloud)
+          let partialPct = 0;
+          try {
+            const locRes = AssemEngine.loadResumeState(uk, secKey);
+            if (locRes && locRes.totalSlides > 0) {
+              partialPct = Math.max(partialPct, Math.round(((locRes.doneSlides || []).length / locRes.totalSlides) * 100));
+            }
+          } catch (e) {}
+          const cs = cloudSlides.find(s => s.sectionType === secKey);
+          if (cs) partialPct = Math.max(partialPct, Number(cs.progressPct || 0));
+
+          const completed = attempts > 0 && best >= 50;
+          const pct = completed ? 100 : Math.min(99, Math.max(best, partialPct));
+          return { completed, best, attempts, pct };
+        }
+
+        const lesson = stageInfo("LESSON", "lessonBestPct", "lessonAttempts");
+        const practice = stageInfo("PRACTICE", "practiceBestPct", "practiceAttempts");
+        const quiz = stageInfo("QUIZ", "quizBestPct", "quizAttempts");
+        const overallPct = Math.round((lesson.pct + practice.pct + quiz.pct) / 3);
+        const status = (lesson.completed && practice.completed && quiz.completed)
+          ? "done"
+          : (overallPct > 0 ? "prog" : "todo");
+        return { lesson, practice, quiz, overallPct, status };
+      }
+
+      async function renderJourneyMap(forceCloud) {
+        const modal = document.getElementById("journeyMapModal");
+        const tracksMount = document.getElementById("jmTracksMount");
+        const detailMount = document.getElementById("jmDetailMount");
+        const statsMount = document.getElementById("jmSummaryStats");
+        const subEl = document.getElementById("jmSubtitle");
+        if (!modal || !tracksMount) return;
+
+        modal.classList.add("open");
+        modal.setAttribute("aria-hidden", "false");
+        tracksMount.innerHTML = `<p style="color:var(--text-muted);">Harita hazırlanıyor...</p>`;
+        detailMount.innerHTML = "";
+
+        const p = AssemEngine.loadProfile();
+        const manifest = await getManifestForMap();
+        if (forceCloud || !_cachedCloudReport) {
+          await fetchCloudForMap(p);
+        }
+
+        const gradeStr = String(p.grade || "4");
+        const units = (manifest.units || []).filter(u => String(u.grade) === gradeStr);
+        subEl.textContent = `${p.name || "Öğrenci"} (${p.studentId}) • ${gradeStr}. Sınıf • Toplam ${units.length} Ünite`;
+
+        let doneUnits = 0, progUnits = 0, todoUnits = 0, sumPct = 0;
+        const bySubject = {};
+        units.forEach(u => {
+          const st = computeUnitMapState(u.unitKey, p, _cachedCloudReport);
+          if (st.status === "done") doneUnits++;
+          else if (st.status === "prog") progUnits++;
+          else todoUnits++;
+          sumPct += st.overallPct;
+          const sKey = u.subjectName || u.subjectId || "Ders";
+          if (!bySubject[sKey]) bySubject[sKey] = [];
+          bySubject[sKey].push({ unit: u, state: st });
+        });
+
+        const avgPct = units.length ? Math.round(sumPct / units.length) : 0;
+        statsMount.innerHTML = `
+          <div class="bento-tile"><small>Genel İlerleme</small><strong style="color:#0ea5e9;">%${avgPct}</strong></div>
+          <div class="bento-tile"><small>Tamamlanan Ünite</small><strong style="color:#10b981;">${doneUnits} / ${units.length}</strong></div>
+          <div class="bento-tile"><small>Devam Eden</small><strong style="color:#f59e0b;">${progUnits}</strong></div>
+          <div class="bento-tile"><small>Başlanmayan</small><strong style="color:#64748b;">${todoUnits}</strong></div>
+        `;
+
+        tracksMount.innerHTML = Object.keys(bySubject).map(subjName => {
+          const items = bySubject[subjName];
+          const sAvg = Math.round(items.reduce((a, x) => a + x.state.overallPct, 0) / Math.max(1, items.length));
+          const sDone = items.filter(x => x.state.status === "done").length;
+          return `
+            <div class="jm-subject-card">
+              <div class="jm-subject-head">
+                <div>
+                  <strong style="font-size:1.08rem;">📚 ${AssemEngine.escapeHtml(subjName)}</strong>
+                  <span style="margin-left:8px;font-size:0.85rem;color:var(--text-muted);">${sDone} / ${items.length} Ünite Tamamlandı</span>
+                </div>
+                <span class="tag ${sAvg === 100 ? "green" : (sAvg > 0 ? "amber" : "")}">%${sAvg} Tamamlandı</span>
+              </div>
+              <div class="jm-track">
+                ${items.map(({ unit, state }) => {
+                  const icon = state.status === "done" ? "🟢" : (state.status === "prog" ? "🟡" : "⚪");
+                  const barColor = state.status === "done" ? "#10b981" : (state.status === "prog" ? "#f59e0b" : "#cbd5e1");
+                  return `
+                    <button type="button" class="jm-node status-${state.status}" data-jm-uk="${AssemEngine.escapeHtml(unit.unitKey)}">
+                      <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;width:100%;">
+                        <span style="font-size:0.78rem;font-weight:800;color:var(--text-muted);">${unit.unit}. Ünite</span>
+                        <span>${icon}</span>
+                      </div>
+                      <div style="font-weight:800;font-size:0.9rem;line-height:1.3;color:var(--text);">${AssemEngine.escapeHtml(unit.title || unit.unitKey)}</div>
+                      <div style="font-size:0.78rem;color:var(--text-muted);">İlerleme: <strong>%${state.overallPct}</strong></div>
+                      <div class="jm-node-bar"><span style="width:${state.overallPct}%;background:${barColor};"></span></div>
+                    </button>`;
+                }).join("")}
+              </div>
+            </div>`;
+        }).join("");
+
+        tracksMount.querySelectorAll("[data-jm-uk]").forEach(btn => {
+          btn.onclick = () => {
+            const uk = btn.dataset.jmUk;
+            const u = units.find(x => x.unitKey === uk);
+            if (!u) return;
+            const st = computeUnitMapState(uk, p, _cachedCloudReport);
+            const fmtSt = (s, isQuiz) => s.completed
+              ? `<span class="tag green">✅ Tamamlandı (${isQuiz ? s.best + "/100" : "%" + s.best} • ${s.attempts} deneme)</span>`
+              : (s.pct > 0 ? `<span class="tag amber">⏳ Devam Ediyor (%${s.pct})</span>` : `<span class="tag">⚪ Başlanmadı</span>`);
+            detailMount.innerHTML = `
+              <div class="jm-detail-box">
+                <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+                  <strong>📌 ${AssemEngine.escapeHtml(u.subjectName)} — ${u.unit}. Ünite: ${AssemEngine.escapeHtml(u.title)}</strong>
+                  <span class="tag">${AssemEngine.escapeHtml(uk)}</span>
+                </div>
+                <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;">
+                  <div class="bento-tile"><small>1. Hazırlık ve Ders</small><div style="margin-top:6px;">${fmtSt(st.lesson, false)}</div></div>
+                  <div class="bento-tile"><small>2. Alıştırmalar &amp; Laboratuvar</small><div style="margin-top:6px;">${fmtSt(st.practice, false)}</div></div>
+                  <div class="bento-tile"><small>3. Değerlendirme Sınavı</small><div style="margin-top:6px;">${fmtSt(st.quiz, true)}</div></div>
+                </div>
+              </div>`;
+            detailMount.scrollIntoView({ behavior: "smooth", block: "nearest" });
+          };
+        });
+      }
+
+      const btnOpenMap = document.getElementById("btnOpenJourneyMap");
+      const btnCloseMap = document.getElementById("btnCloseJourneyMap");
+      const btnRefreshMap = document.getElementById("btnJmRefreshCloud");
+      const jmModal = document.getElementById("journeyMapModal");
+      if (btnOpenMap) btnOpenMap.onclick = () => renderJourneyMap(false);
+      if (btnRefreshMap) btnRefreshMap.onclick = () => renderJourneyMap(true);
+      if (btnCloseMap && jmModal) btnCloseMap.onclick = () => { jmModal.classList.remove("open"); jmModal.setAttribute("aria-hidden", "true"); };
+      if (jmModal) jmModal.onclick = (e) => { if (e.target === jmModal) { jmModal.classList.remove("open"); jmModal.setAttribute("aria-hidden", "true"); } };
+
     })();
   </script>
 </body>

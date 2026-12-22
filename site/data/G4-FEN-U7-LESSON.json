@@ -351,14 +351,48 @@
           "url": "https://phet.colorado.edu/tr/simulations/bending-light",
           "embedUrl": "https://phet.colorado.edu/sims/html/bending-light/latest/bending-light_all.html?locale=tr",
           "embeddable": true,
-          "prompt": "Işık ışınlarının aynalar ve ortamlardaki davranışını test et!"
+          "prompt": "Işık ışınlarının aynalar ve ortamlardaki davranışını test et!",
+          "missions": [
+            {
+              "id": "m1",
+              "type": "check",
+              "prompt": "'Işığın Kırılması ve Yansıması (Türkçe)' laboratuvarını aç ve en az 2 farklı parametreyi değiştirerek gözlem yap."
+            },
+            {
+              "id": "m2",
+              "type": "check",
+              "prompt": "Işık ışınlarının aynalar ve ortamlardaki davranışını test et!"
+            },
+            {
+              "id": "m3",
+              "type": "check",
+              "prompt": "Kendi serbest deneyini (Free Sandbox) kurup bu kazanımı doğrulayan bir örnek oluştur."
+            }
+          ]
         },
         {
           "provider": "JavaLab",
           "title": "JavaLab Işık ve Dalga Simülasyonları",
           "url": "https://javalab.org/en/category/light_en/",
           "embeddable": false,
-          "prompt": "Işık kaynakları, gölge ve ses dalgalarını yeni sekmede incele!"
+          "prompt": "Işık kaynakları, gölge ve ses dalgalarını yeni sekmede incele!",
+          "missions": [
+            {
+              "id": "m1",
+              "type": "check",
+              "prompt": "'JavaLab Işık ve Dalga Simülasyonları' laboratuvarını aç ve en az 2 farklı parametreyi değiştirerek gözlem yap."
+            },
+            {
+              "id": "m2",
+              "type": "check",
+              "prompt": "Işık kaynakları, gölge ve ses dalgalarını yeni sekmede incele!"
+            },
+            {
+              "id": "m3",
+              "type": "check",
+              "prompt": "Kendi serbest deneyini (Free Sandbox) kurup bu kazanımı doğrulayan bir örnek oluştur."
+            }
+          ]
         }
       ],
       "activity": {

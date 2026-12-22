@@ -700,14 +700,48 @@
           "url": "https://phet.colorado.edu/tr/simulations/area-model-multiplication",
           "embedUrl": "https://phet.colorado.edu/sims/html/area-model-multiplication/latest/area-model-multiplication_all.html?locale=tr",
           "embeddable": true,
-          "prompt": "Çok basamaklı çarpma işlemlerini alan modeliyle görsel olarak keşfet!"
+          "prompt": "Çok basamaklı çarpma işlemlerini alan modeliyle görsel olarak keşfet!",
+          "missions": [
+            {
+              "id": "m1",
+              "type": "check",
+              "prompt": "'Alan Modeli Çarpma Laboratuvarı (Türkçe)' laboratuvarını aç ve en az 2 farklı parametreyi değiştirerek gözlem yap."
+            },
+            {
+              "id": "m2",
+              "type": "check",
+              "prompt": "Çok basamaklı çarpma işlemlerini alan modeliyle görsel olarak keşfet!"
+            },
+            {
+              "id": "m3",
+              "type": "check",
+              "prompt": "Kendi serbest deneyini (Free Sandbox) kurup bu kazanımı doğrulayan bir örnek oluştur."
+            }
+          ]
         },
         {
           "provider": "Mathigon Polypad",
           "title": "Mathigon Eşitlik Terazisi ve Çarpma",
           "url": "https://mathigon.org/polypad",
           "embeddable": false,
-          "prompt": "Denge terazisiyle kendi matematik eşitliklerini oluştur!"
+          "prompt": "Denge terazisiyle kendi matematik eşitliklerini oluştur!",
+          "missions": [
+            {
+              "id": "m1",
+              "type": "check",
+              "prompt": "'Mathigon Eşitlik Terazisi ve Çarpma' laboratuvarını aç ve en az 2 farklı parametreyi değiştirerek gözlem yap."
+            },
+            {
+              "id": "m2",
+              "type": "check",
+              "prompt": "Denge terazisiyle kendi matematik eşitliklerini oluştur!"
+            },
+            {
+              "id": "m3",
+              "type": "check",
+              "prompt": "Kendi serbest deneyini (Free Sandbox) kurup bu kazanımı doğrulayan bir örnek oluştur."
+            }
+          ]
         }
       ],
       "activity": {

@@ -461,7 +461,7 @@ window.AssemEngine = (function () {
     showMascotCheer("Bölümü Şampiyon Gibi Tamamladın! 🏆🎉");
   }
 
-  // Helper to render External Interactive Lab(s) (PhET, JavaLab, Mathigon, oPhysics, GeoGebra)
+  // Helper to render External Interactive Lab(s) (PhET, JavaLab, Mathigon, oPhysics, GeoGebra) with Mandatory Mission Checklist
   function renderExternalLabHtml(labOrList) {
     if (!labOrList) return "";
     const list = Array.isArray(labOrList) ? labOrList : [labOrList];
@@ -469,20 +469,43 @@ window.AssemEngine = (function () {
       const iframeHtml = lab.embeddable === true ? `
         <div style="border-radius:14px;overflow:hidden;border:2px solid var(--border);background:#0f172a;margin-top:10px;">
           <iframe src="${escapeHtml(lab.embedUrl || lab.url)}" title="${escapeHtml(lab.title || "Etkileşimli Laboratuvar")}"
-            style="width:100%;height:420px;border:none;display:block;" allowfullscreen loading="lazy"></iframe>
+            style="width:100%;height:440px;border:none;display:block;" allowfullscreen loading="lazy"></iframe>
         </div>` : "";
       const missions = Array.isArray(lab.missions) ? lab.missions : [];
       const missionsHtml = missions.length ? `
-        <div class="lab-missions-panel" data-lab-missions="${escapeHtml(JSON.stringify(missions))}" data-lab-idx="${labIdx}">
-          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
-            <strong>🎯 Laboratuvar Görev Kartı (Lab Mission Checklist)</strong>
-            <span class="tag amber" data-lab-progress="1">0 / ${missions.length} Görev</span>
+        <div class="ext-lab-missions" data-ext-lab-idx="${labIdx}">
+          <div class="ext-lab-missions-head">
+            <span>🎯 <strong>Laboratuvar Görev Listesi</strong> (Deneyi yap ve gözlemlerini doğrula!)</span>
+            <span class="tag amber ext-lab-status">0 / ${missions.length} Görev</span>
           </div>
-          <div data-lab-mission-list="1"></div>
-          <div class="feedback-banner" data-lab-fb="1"></div>
+          <div class="ext-lab-mission-list">
+            ${missions.map((m, mi) => {
+              const mType = m.type || (Array.isArray(m.options) && m.options.length ? "mcq" : (m.answer !== undefined && m.answer !== "" ? "numeric" : "check"));
+              let ctrlHtml = "";
+              if (mType === "mcq" && Array.isArray(m.options)) {
+                ctrlHtml = `<div class="ext-m-opts">${m.options.map((opt, oi) =>
+                  `<button type="button" class="btn btn-outline btn-sm ext-m-opt" data-mi="${mi}" data-oi="${oi}">${formatMathHtml(opt)}</button>`
+                ).join("")}</div>`;
+              } else if (mType === "numeric") {
+                ctrlHtml = `<div class="ext-m-input-row">
+                  <input type="text" class="text-input ext-m-inp" data-mi="${mi}" placeholder="${escapeHtml(m.placeholder || "Gözlemlediğin değeri yaz...")}" style="max-width:210px;" />
+                  ${m.unit ? `<span class="tag">${formatMathHtml(m.unit)}</span>` : ""}
+                  <button type="button" class="btn btn-primary btn-sm ext-m-verify" data-mi="${mi}">Doğrula ✓</button>
+                </div>`;
+              } else {
+                ctrlHtml = `<button type="button" class="btn btn-outline btn-sm ext-m-check" data-mi="${mi}">☐ Deneyde Uyguladım</button>`;
+              }
+              return `
+                <div class="ext-m-item" data-mi="${mi}" data-mtype="${mType}" data-answer="${escapeHtml(m.answer !== undefined ? String(m.answer) : "")}" data-answer-idx="${m.answerIndex !== undefined ? Number(m.answerIndex) : -1}">
+                  <div class="ext-m-prompt"><span class="ext-m-num">${mi + 1}</span><span>${formatMathHtml(m.prompt || "")}</span></div>
+                  ${ctrlHtml}
+                  <div class="ext-m-fb" style="display:none;"></div>
+                </div>`;
+            }).join("")}
+          </div>
         </div>` : "";
       return `
-        <div class="card" style="background:linear-gradient(135deg,rgba(6,182,212,0.08),rgba(37,99,235,0.08));border:2px solid #38bdf8;margin:14px 0;padding:16px;">
+        <div class="card ext-lab-card" style="background:linear-gradient(135deg,rgba(6,182,212,0.08),rgba(37,99,235,0.08));border:2px solid #38bdf8;margin:14px 0;padding:16px;">
           <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
             <div>
               <span class="tag">${escapeHtml(lab.provider || "Sanal Laboratuvar")}</span>
@@ -498,110 +521,94 @@ window.AssemEngine = (function () {
     }).join("");
   }
 
-  function bindExternalLabMissions(rootEl, onAllComplete) {
-    const root = rootEl || document;
-    root.querySelectorAll(".lab-missions-panel[data-lab-missions]").forEach(panel => {
-      if (panel.dataset.bound === "1") return;
-      panel.dataset.bound = "1";
-      let missions = [];
-      try { missions = JSON.parse(panel.dataset.labMissions || "[]"); } catch (e) {}
-      const listEl = panel.querySelector("[data-lab-mission-list]");
-      const progEl = panel.querySelector("[data-lab-progress]");
-      const fbEl = panel.querySelector("[data-lab-fb]");
-      if (!listEl || !missions.length) return;
-
+  function bindExternalLabMissions(rootEl, opts = {}) {
+    if (!rootEl) return;
+    rootEl.querySelectorAll(".ext-lab-missions").forEach(box => {
+      const items = Array.from(box.querySelectorAll(".ext-m-item"));
+      const statusTag = box.querySelector(".ext-lab-status");
       const doneSet = new Set();
-      let allAwarded = false;
+      let allDoneFired = false;
 
-      function updateProg() {
-        if (progEl) progEl.textContent = `${doneSet.size} / ${missions.length} Görev`;
-        if (doneSet.size === missions.length && !allAwarded) {
-          allAwarded = true;
-          if (progEl) progEl.className = "tag green";
-          if (fbEl) {
-            fbEl.className = "feedback-banner show ok";
-            fbEl.textContent = "🎉 Harika! Tüm laboratuvar görevlerini başarıyla doğruladın! (+35 XP • +20 🪙)";
+      function markItemDone(itemEl, mi, msg) {
+        doneSet.add(mi);
+        itemEl.classList.add("done");
+        const fb = itemEl.querySelector(".ext-m-fb");
+        if (fb) {
+          fb.style.display = "block";
+          fb.className = "ext-m-fb ok";
+          fb.textContent = "✅ " + (msg || "Gözlem doğrulandı!");
+        }
+        if (statusTag) {
+          statusTag.textContent = `${doneSet.size} / ${items.length} Görev`;
+          if (doneSet.size === items.length) {
+            statusTag.className = "tag green ext-lab-status";
+            statusTag.textContent = "✅ Tüm Görevler Tamamlandı!";
           }
-          addRewards(35, 20);
+        }
+        sfx.correct();
+        if (doneSet.size === items.length && !allDoneFired) {
+          allDoneFired = true;
           celebrateStep();
-          if (onAllComplete) onAllComplete();
+          if (typeof opts.onAllComplete === "function") opts.onAllComplete();
         }
       }
 
-      missions.forEach((m, mi) => {
-        const item = document.createElement("div");
-        item.className = "lab-mission-item";
-        const mType = m.type || (Array.isArray(m.options) ? "mcq" : (m.answer !== undefined ? "numeric" : "confirm"));
-
-        if (mType === "mcq" && Array.isArray(m.options)) {
-          item.innerHTML = `
-            <div style="font-weight:800;margin-bottom:6px;">Görev ${mi + 1}: ${formatMathHtml(m.prompt || m.task || "")}</div>
-            <div style="display:flex;gap:8px;flex-wrap:wrap;" data-mopts="1"></div>
-          `;
-          const optWrap = item.querySelector("[data-mopts]");
-          m.options.forEach((opt, oi) => {
-            const b = document.createElement("button");
-            b.type = "button";
-            b.className = "btn btn-outline btn-sm";
-            b.innerHTML = formatMathHtml(opt);
-            b.onclick = () => {
-              if (oi === Number(m.answerIndex || 0)) {
-                item.classList.add("done");
-                b.className = "btn btn-success btn-sm";
-                doneSet.add(mi);
-                sfx.correct();
-                updateProg();
+      items.forEach((itemEl, mi) => {
+        const mType = itemEl.dataset.mtype;
+        const fb = itemEl.querySelector(".ext-m-fb");
+        if (mType === "check") {
+          const btn = itemEl.querySelector(".ext-m-check");
+          if (btn) btn.onclick = () => {
+            btn.textContent = "✅ Uygulandı";
+            btn.className = "btn btn-success btn-sm ext-m-check";
+            btn.disabled = true;
+            markItemDone(itemEl, mi, "Harika! Deney adımı tamamlandı.");
+          };
+        } else if (mType === "mcq") {
+          const ansIdx = Number(itemEl.dataset.answerIdx);
+          itemEl.querySelectorAll(".ext-m-opt").forEach(btn => {
+            btn.onclick = () => {
+              const oi = Number(btn.dataset.oi);
+              if (oi === ansIdx) {
+                btn.className = "btn btn-success btn-sm ext-m-opt";
+                itemEl.querySelectorAll(".ext-m-opt").forEach(b => b.disabled = true);
+                markItemDone(itemEl, mi, "Doğru gözlem!");
               } else {
-                pulseEl(b, "anim-shake");
+                btn.classList.add("wrong-flash");
+                setTimeout(() => btn.classList.remove("wrong-flash"), 500);
+                if (fb) {
+                  fb.style.display = "block";
+                  fb.className = "ext-m-fb err";
+                  fb.textContent = "💡 Laboratuvarda tekrar deneyip sonucu kontrol et!";
+                }
                 sfx.wrong();
               }
             };
-            optWrap.appendChild(b);
           });
-        } else if (mType === "numeric" && m.answer !== undefined) {
-          item.innerHTML = `
-            <div style="font-weight:800;margin-bottom:6px;">Görev ${mi + 1}: ${formatMathHtml(m.prompt || m.task || "")}</div>
-            <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
-              <input type="text" class="text-input" style="max-width:170px;" placeholder="Gözlemlediğin değer..." />
-              <button type="button" class="btn btn-primary btn-sm">Doğrula</button>
-            </div>
-          `;
-          const inp = item.querySelector("input");
-          const btn = item.querySelector("button");
-          btn.onclick = () => {
-            const ok = typeof isNumericMatch === "function"
-              ? isNumericMatch(inp.value, m.answer, m.tolerance || 0.05)
-              : (String(inp.value).trim() === String(m.answer).trim());
+        } else if (mType === "numeric") {
+          const inp = itemEl.querySelector(".ext-m-inp");
+          const btn = itemEl.querySelector(".ext-m-verify");
+          const expected = itemEl.dataset.answer;
+          const verify = () => {
+            const val = (inp && inp.value || "").trim();
+            if (!val) return;
+            const ok = isNumericMatch(val, expected) || normalizeNumericText(val) === normalizeNumericText(expected);
             if (ok) {
-              item.classList.add("done");
-              btn.className = "btn btn-success btn-sm";
-              btn.textContent = "✅ Doğrulandı";
-              doneSet.add(mi);
-              sfx.correct();
-              updateProg();
+              if (inp) inp.disabled = true;
+              if (btn) btn.disabled = true;
+              markItemDone(itemEl, mi, "Ölçüm doğrulandı!");
             } else {
-              pulseEl(inp, "anim-shake");
+              if (fb) {
+                fb.style.display = "block";
+                fb.className = "ext-m-fb err";
+                fb.textContent = "💡 Değer eşleşmedi. Laboratuvardaki ölçümü tekrar kontrol et!";
+              }
               sfx.wrong();
             }
           };
-        } else {
-          item.innerHTML = `
-            <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;">
-              <div><strong>Görev ${mi + 1}:</strong> ${formatMathHtml(m.prompt || m.task || "Laboratuvarda deneyi gözlemle.")}</div>
-              <button type="button" class="btn btn-outline btn-sm">⬜ Gözlemledim</button>
-            </div>
-          `;
-          const btn = item.querySelector("button");
-          btn.onclick = () => {
-            item.classList.add("done");
-            btn.className = "btn btn-success btn-sm";
-            btn.textContent = "✅ Tamamlandı";
-            doneSet.add(mi);
-            sfx.correct();
-            updateProg();
-          };
+          if (btn) btn.onclick = verify;
+          if (inp) inp.onkeydown = (e) => { if (e.key === "Enter") verify(); };
         }
-        listEl.appendChild(item);
       });
     });
   }
@@ -1037,97 +1044,141 @@ window.AssemEngine = (function () {
       return true;
     }
 
+    // Guaranteed Derangement Shuffle: no item stays at its original index when length >= 2
+    function derangePairs(arr) {
+      const n = arr.length;
+      if (n < 2) return arr.slice();
+      for (let attempt = 0; attempt < 30; attempt++) {
+        const cand = shuffleArray(arr);
+        let ok = true;
+        for (let i = 0; i < n; i++) {
+          if (String(cand[i].id) === String(arr[i].id)) { ok = false; break; }
+        }
+        if (ok) return cand;
+      }
+      // Deterministic cyclic rotation fallback (guaranteed derangement)
+      return arr.slice(1).concat(arr.slice(0, 1));
+    }
+
     if (act.type === "sandboxGame") {
-      const gameId = "sbx_" + Math.random().toString(36).slice(2, 9);
-      const heightPx = Number(act.height || 540);
-      const xpReward = Number(act.xp || 40);
-      const coinReward = Number(act.coins || 25);
+      const gameId = "jjj_sg_" + Math.random().toString(36).slice(2, 10);
+      const totalMissions = Number(act.totalMissions || (Array.isArray(act.missions) ? act.missions.length : 3));
+      const minH = Number(act.height || 520);
+      let completedMissions = 0;
+      let gameDone = false;
+
       el.innerHTML = `
-        <div class="sandbox-game-wrap" id="${gameId}">
-          <div class="sandbox-game-head">
-            <div>
-              <strong style="font-size:1.05rem;">🎮 ${escapeHtml(act.title || "Etkileşimli Oyun & Laboratuvar")}</strong>
-              ${act.subtitle ? `<div style="font-size:0.84rem;color:var(--text-muted);">${formatMathHtml(act.subtitle)}</div>` : ""}
-            </div>
+        <div class="activity-box sandbox-game-box">
+          <div class="activity-header">
+            <div class="activity-title">🕹️ ${escapeHtml(act.title || "Etkileşimli Oyun & Serbest Sandbox")}</div>
             <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
-              <span class="tag amber" id="${gameId}_prog">🎯 Görevler Hazır</span>
-              <span class="tag green">+${xpReward} XP • +${coinReward} 🪙</span>
-              <button type="button" class="btn btn-outline btn-sm" id="${gameId}_reset" title="Oyunu Sıfırla">🔄 Sıfırla</button>
+              <span class="tag amber" id="sgProg_${gameId}">🎯 0 / ${totalMissions} Görev</span>
+              <span class="tag green">${escapeHtml(rewardLabel)}</span>
+              <button type="button" class="btn btn-outline btn-sm" id="sgReset_${gameId}">🔄 Sıfırla</button>
             </div>
           </div>
-          <iframe class="sandbox-game-iframe" id="${gameId}_frame" sandbox="allow-scripts" style="height:${heightPx}px;" title="${escapeHtml(act.title || "Sandbox Game")}"></iframe>
-          <div class="feedback-banner" id="${gameId}_fb" style="margin:10px 14px;"></div>
+          ${act.prompt ? `<p style="margin:0 0 10px;font-weight:700;">${formatMathHtml(act.prompt)}</p>` : ""}
+          <div class="sandbox-iframe-wrap">
+            <iframe id="sgFrame_${gameId}" class="sandbox-game-frame" sandbox="allow-scripts"
+              style="width:100%;height:${minH}px;border:none;display:block;border-radius:12px;background:#0f172a;"
+              title="${escapeHtml(act.title || "JJJ Sandbox Game")}"></iframe>
+          </div>
+          <div class="feedback-banner" id="fbBox"></div>
         </div>
       `;
-      const frame = el.querySelector(`#${gameId}_frame`);
-      const progPill = el.querySelector(`#${gameId}_prog`);
-      const fb = el.querySelector(`#${gameId}_fb`);
-      const resetBtn = el.querySelector(`#${gameId}_reset`);
 
-      function mountIframe() {
-        if (act.src) frame.src = act.src;
-        else if (act.html) frame.srcdoc = act.html;
-      }
-      mountIframe();
-      if (resetBtn) resetBtn.onclick = () => { sfx.click(); mountIframe(); };
+      const box = el.querySelector(".activity-box");
+      const frame = el.querySelector(`#sgFrame_${gameId}`);
+      const progTag = el.querySelector(`#sgProg_${gameId}`);
+      const resetBtn = el.querySelector(`#sgReset_${gameId}`);
+      const fb = el.querySelector("#fbBox");
 
-      let completedOnce = false;
-      function onMsg(ev) {
-        if (!frame || !frame.contentWindow || ev.source !== frame.contentWindow) return;
-        const msg = ev.data;
-        if (!msg || typeof msg !== "object") return;
-        if (msg.type === "JJJ_MISSION_STEP") {
-          const step = Number(msg.stepIndex || 1);
-          const total = Number(msg.totalSteps || 3);
-          if (progPill) progPill.textContent = `🎯 Görev ${step} / ${total}`;
-          sfx.correct();
-        } else if (msg.type === "JJJ_MISSION_COMPLETE") {
-          if (progPill) {
-            progPill.className = "tag green";
-            progPill.textContent = "✅ Tüm Görevler Tamamlandı!";
-          }
-          if (fb) {
-            fb.className = "feedback-banner show ok";
-            fb.innerHTML = `${okPrefix} ${formatMathHtml(act.explanation || "Harika! Etkileşimli görevlerin tamamını başardın!")}`;
-          }
-          if (!completedOnce) {
-            completedOnce = true;
-            addRewards(Number(msg.xp || xpReward), Number(msg.coins || coinReward));
-            onCorrect();
-          }
+      function buildSrcdoc() {
+        const rawHtml = act.html || act.srcdoc || "";
+        const bridgeScript = `<script>
+          window.JJJ_GAME_ID = ${JSON.stringify(gameId)};
+          window.JJJ_BRIDGE = {
+            step: function(doneCount, totalCount, msg) {
+              parent.postMessage({ type: "JJJ_MISSION_STEP", gameId: window.JJJ_GAME_ID, doneCount: doneCount, totalCount: totalCount, message: msg || "" }, "*");
+            },
+            complete: function(score, msg) {
+              parent.postMessage({ type: "JJJ_MISSION_COMPLETE", gameId: window.JJJ_GAME_ID, score: score || 100, message: msg || "" }, "*");
+            },
+            resize: function(h) {
+              parent.postMessage({ type: "JJJ_RESIZE", gameId: window.JJJ_GAME_ID, height: h }, "*");
+            }
+          };
+        <\/script>`;
+        if (rawHtml.includes("</head>")) {
+          return rawHtml.replace("</head>", bridgeScript + "</head>");
         }
+        return "<!DOCTYPE html><html lang='tr'><head><meta charset='UTF-8'/><meta name='viewport' content='width=device-width,initial-scale=1'/>" + bridgeScript + "</head><body>" + rawHtml + "</body></html>";
       }
-      if (window._jjjSandboxMsgHandler) window.removeEventListener("message", window._jjjSandboxMsgHandler);
-      window._jjjSandboxMsgHandler = onMsg;
+
+      if (act.src) {
+        frame.src = act.src;
+      } else {
+        frame.srcdoc = buildSrcdoc();
+      }
+
+      resetBtn.onclick = () => {
+        sfx.click();
+        completedMissions = 0;
+        gameDone = false;
+        progTag.className = "tag amber";
+        progTag.textContent = `🎯 0 / ${totalMissions} Görev`;
+        fb.className = "feedback-banner";
+        if (act.src) frame.src = act.src;
+        else frame.srcdoc = buildSrcdoc();
+      };
+
+      const onMsg = (ev) => {
+        if (!document.body.contains(frame)) {
+          window.removeEventListener("message", onMsg);
+          return;
+        }
+        const d = ev.data;
+        if (!d || typeof d !== "object") return;
+        if (d.gameId && d.gameId !== gameId) return;
+        if (ev.source !== frame.contentWindow) return;
+
+        if (d.type === "JJJ_RESIZE" && Number(d.height) > 200) {
+          frame.style.height = Math.min(900, Math.max(320, Number(d.height))) + "px";
+        } else if (d.type === "JJJ_MISSION_STEP") {
+          completedMissions = Math.max(completedMissions, Number(d.doneCount || 0));
+          const tot = Number(d.totalCount || totalMissions);
+          progTag.textContent = `🎯 ${completedMissions} / ${tot} Görev`;
+          sfx.correct();
+        } else if (d.type === "JJJ_MISSION_COMPLETE") {
+          if (gameDone) return;
+          gameDone = true;
+          progTag.className = "tag green";
+          progTag.textContent = `✅ ${totalMissions} / ${totalMissions} Görev Tamamlandı!`;
+          fb.className = "feedback-banner show ok";
+          fb.innerHTML = `${okPrefix} ${formatMathHtml(d.message || act.explanation || "Harika! Tüm oyun görevlerini başarıyla tamamladın!")}`;
+          onCorrect();
+        }
+      };
       window.addEventListener("message", onMsg);
-      if (afterRender) afterRender(el.querySelector(".sandbox-game-wrap"), act);
+      if (afterRender) afterRender(box, act);
       return true;
     }
 
     if (act.type === "matchPairs") {
       const pairs = act.pairs || [];
-      function derangementShuffle(arr) {
-        if (arr.length < 2) return arr.slice();
-        for (let attempt = 0; attempt < 40; attempt++) {
-          const cand = shuffleArray(arr);
-          if (cand.every((item, idx) => item.id !== arr[idx].id)) return cand;
-        }
-        return arr.slice(1).concat(arr[0]);
-      }
-      const rightShuffled = derangementShuffle(pairs);
-      const lineColors = ["#2563eb", "#10b981", "#f59e0b", "#7c3aed", "#ec4899", "#06b6d4", "#ea580c"];
-
+      const rightShuffled = derangePairs(pairs);
+      const LINE_COLORS = ["#10b981", "#3b82f6", "#f59e0b", "#8b5cf6", "#ec4899", "#06b6d4", "#ef4444", "#84cc16"];
       el.innerHTML = `
         <div class="activity-box">
           <div class="activity-header">
-            <div class="activity-title">🔗 ${escapeHtml(act.title || "Görsel Eşleştirme Oyunu")}</div>
+            <div class="activity-title">🔗 ${escapeHtml(act.title || "Sürükle & Eşleştir")}</div>
             <span class="tag green">${escapeHtml(rewardLabel)}</span>
           </div>
           ${act.tts ? tts.renderAudioBar(act.tts) : ""}
-          <p style="margin:0 0 8px;font-weight:700;">${formatMathHtml(act.prompt || "Soldaki kartı sağdaki eşinin üzerine sürükle veya tıklayarak çizgiyle birleştir:")}</p>
-          <div class="match-stage" id="matchStage">
-            <svg class="match-svg-lines" id="matchSvg"></svg>
-            <div class="match-grid">
+          <p style="margin:0 0 8px;font-weight:700;">${formatMathHtml(act.prompt || "Kartları sürükleyip eşine bırak veya sırayla tıklayarak çizgiyle birleştir:")}</p>
+          <div class="match-stage" style="position:relative;">
+            <svg class="match-svg-lines" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:2;overflow:visible;"></svg>
+            <div class="match-grid match-grid-visual" style="position:relative;z-index:3;">
               <div class="match-col" id="matchLeft"></div>
               <div class="match-col" id="matchRight"></div>
             </div>
@@ -1136,57 +1187,70 @@ window.AssemEngine = (function () {
         </div>
       `;
       const box = el.querySelector(".activity-box");
-      const stage = el.querySelector("#matchStage");
-      const svgEl = el.querySelector("#matchSvg");
+      const stage = el.querySelector(".match-stage");
+      const svgLines = el.querySelector(".match-svg-lines");
       const leftCol = el.querySelector("#matchLeft");
       const rightCol = el.querySelector("#matchRight");
       const fb = el.querySelector("#fbBox");
       let selectedLeft = null;
       let selectedRight = null;
       let matchedCount = 0;
-      const connectedPairs = [];
+      const matchedPairsEls = [];
 
       function redrawLines() {
-        if (!stage || !svgEl) return;
-        const sr = stage.getBoundingClientRect();
-        svgEl.setAttribute("viewBox", `0 0 ${Math.max(1, sr.width)} ${Math.max(1, sr.height)}`);
-        svgEl.innerHTML = connectedPairs.map(cp => {
-          const lr = cp.lCard.getBoundingClientRect();
-          const rr = cp.rCard.getBoundingClientRect();
-          const x1 = lr.right - sr.left;
-          const y1 = lr.top + lr.height / 2 - sr.top;
-          const x2 = rr.left - sr.left;
-          const y2 = rr.top + rr.height / 2 - sr.top;
+        if (!stage || !svgLines) return;
+        const sRect = stage.getBoundingClientRect();
+        svgLines.setAttribute("viewBox", `0 0 ${Math.max(1, sRect.width)} ${Math.max(1, sRect.height)}`);
+        svgLines.innerHTML = matchedPairsEls.map(({ lCard, rCard, color }) => {
+          const lr = lCard.getBoundingClientRect();
+          const rr = rCard.getBoundingClientRect();
+          const x1 = lr.right - sRect.left;
+          const y1 = lr.top + lr.height / 2 - sRect.top;
+          const x2 = rr.left - sRect.left;
+          const y2 = rr.top + rr.height / 2 - sRect.top;
           const cx = (x1 + x2) / 2;
-          return `
-            <path d="M ${x1} ${y1} C ${cx} ${y1}, ${cx} ${y2}, ${x2} ${y2}" fill="none" stroke="${cp.color}" stroke-width="4" stroke-linecap="round" opacity="0.9"/>
-            <circle cx="${x1}" cy="${y1}" r="5" fill="${cp.color}"/>
-            <circle cx="${x2}" cy="${y2}" r="5" fill="${cp.color}"/>
-          `;
+          return `<path d="M ${x1} ${y1} C ${cx} ${y1}, ${cx} ${y2}, ${x2} ${y2}" fill="none" stroke="${color}" stroke-width="3.5" stroke-linecap="round" opacity="0.92"/>
+                  <circle cx="${x1}" cy="${y1}" r="5" fill="${color}"/>
+                  <circle cx="${x2}" cy="${y2}" r="5" fill="${color}"/>`;
         }).join("");
       }
 
-      function connectCards(lCard, rCard) {
-        if (!lCard || !rCard || lCard.disabled || rCard.disabled) return;
+      const onResize = () => {
+        if (!document.body.contains(stage)) { window.removeEventListener("resize", onResize); return; }
+        redrawLines();
+      };
+      window.addEventListener("resize", onResize);
+
+      function tryMatchPair(lArg, rArg) {
+        const lCard = lArg || selectedLeft;
+        const rCard = rArg || selectedRight;
+        if (!lCard || !rCard) return;
+        if (lCard.disabled || rCard.disabled) return;
         if (lCard.dataset.pid === rCard.dataset.pid) {
-          const col = lineColors[matchedCount % lineColors.length];
-          lCard.classList.remove("selected");
-          rCard.classList.remove("selected");
+          const color = LINE_COLORS[matchedCount % LINE_COLORS.length];
+          lCard.classList.remove("selected", "drag-over");
+          rCard.classList.remove("selected", "drag-over");
           lCard.classList.add("matched");
           rCard.classList.add("matched");
-          lCard.style.borderColor = col;
-          rCard.style.borderColor = col;
+          lCard.style.borderColor = color;
+          rCard.style.borderColor = color;
           lCard.disabled = true;
           rCard.disabled = true;
           lCard.draggable = false;
           rCard.draggable = false;
-          connectedPairs.push({ lCard, rCard, color: col });
-          redrawLines();
+          if (!rCard.querySelector(".match-badge-ok")) {
+            const okTag = document.createElement("span");
+            okTag.className = "match-badge-ok";
+            okTag.textContent = "✅";
+            rCard.appendChild(okTag);
+          }
+          matchedPairsEls.push({ lCard, rCard, color });
           pulseEl(lCard, "anim-pop");
           pulseEl(rCard, "anim-pop");
           selectedLeft = null;
           selectedRight = null;
           matchedCount++;
+          requestAnimationFrame(redrawLines);
           sfx.correct();
           fb.className = "feedback-banner";
           if (matchedCount === pairs.length) {
@@ -1195,10 +1259,16 @@ window.AssemEngine = (function () {
             onCorrect();
           }
         } else {
-          lCard.classList.remove("selected");
-          rCard.classList.remove("selected");
+          lCard.classList.remove("selected", "drag-over");
+          rCard.classList.remove("selected", "drag-over");
+          lCard.classList.add("wrong-flash");
+          rCard.classList.add("wrong-flash");
           pulseEl(lCard, "anim-shake");
           pulseEl(rCard, "anim-shake");
+          setTimeout(() => {
+            lCard.classList.remove("wrong-flash");
+            rCard.classList.remove("wrong-flash");
+          }, 550);
           selectedLeft = null;
           selectedRight = null;
           fb.className = "feedback-banner show err";
@@ -1207,51 +1277,73 @@ window.AssemEngine = (function () {
         }
       }
 
+      let draggingEl = null;
+      let draggingSide = null;
+
       pairs.forEach(p => {
         const card = document.createElement("button");
         card.type = "button";
-        card.className = "match-card";
-        card.draggable = true;
+        card.className = "match-card match-card-left";
         card.dataset.pid = p.id;
-        card.innerHTML = `<span>${formatMathHtml(p.left)}</span>${p.tts ? tts.renderInlineSpeakBtn(p.tts) : ""}`;
+        card.draggable = true;
+        card.innerHTML = `<span>${formatMathHtml(p.left)}</span>${p.tts ? tts.renderInlineSpeakBtn(p.tts) : ""}<span class="match-port">●</span>`;
+        card.addEventListener("dragstart", (e) => {
+          if (card.disabled) { e.preventDefault(); return; }
+          draggingEl = card; draggingSide = "left";
+          card.classList.add("selected");
+          try { e.dataTransfer.setData("text/plain", String(p.id)); } catch (_) {}
+        });
+        card.addEventListener("dragend", () => { card.classList.remove("selected"); draggingEl = null; draggingSide = null; });
+        card.addEventListener("dragover", (e) => { if (draggingSide === "right" && !card.disabled) { e.preventDefault(); card.classList.add("drag-over"); } });
+        card.addEventListener("dragleave", () => card.classList.remove("drag-over"));
+        card.addEventListener("drop", (e) => {
+          e.preventDefault(); card.classList.remove("drag-over");
+          if (draggingSide === "right" && draggingEl) tryMatchPair(card, draggingEl);
+        });
         card.onclick = () => {
           if (card.disabled) return;
+          if (selectedLeft === card) { card.classList.remove("selected"); selectedLeft = null; sfx.click(); return; }
           leftCol.querySelectorAll(".match-card").forEach(c => c.classList.remove("selected"));
           card.classList.add("selected");
           selectedLeft = card;
           sfx.click();
-          if (selectedRight) connectCards(selectedLeft, selectedRight);
+          tryMatchPair();
         };
-        card.ondragstart = (ev) => { if (!card.disabled) { selectedLeft = card; ev.dataTransfer.setData("text/plain", "L:" + p.id); } };
-        card.ondragover = (ev) => { if (!card.disabled) { ev.preventDefault(); card.classList.add("drag-over"); } };
-        card.ondragleave = () => card.classList.remove("drag-over");
-        card.ondrop = (ev) => { ev.preventDefault(); card.classList.remove("drag-over"); if (selectedRight) connectCards(card, selectedRight); };
         leftCol.appendChild(card);
       });
 
       rightShuffled.forEach(p => {
         const card = document.createElement("button");
         card.type = "button";
-        card.className = "match-card";
-        card.draggable = true;
+        card.className = "match-card match-card-right";
         card.dataset.pid = p.id;
-        card.innerHTML = `<span>${formatMathHtml(p.right)}</span>`;
+        card.draggable = true;
+        card.innerHTML = `<span class="match-port">●</span><span>${formatMathHtml(p.right)}</span>`;
+        card.addEventListener("dragstart", (e) => {
+          if (card.disabled) { e.preventDefault(); return; }
+          draggingEl = card; draggingSide = "right";
+          card.classList.add("selected");
+          try { e.dataTransfer.setData("text/plain", String(p.id)); } catch (_) {}
+        });
+        card.addEventListener("dragend", () => { card.classList.remove("selected"); draggingEl = null; draggingSide = null; });
+        card.addEventListener("dragover", (e) => { if (draggingSide === "left" && !card.disabled) { e.preventDefault(); card.classList.add("drag-over"); } });
+        card.addEventListener("dragleave", () => card.classList.remove("drag-over"));
+        card.addEventListener("drop", (e) => {
+          e.preventDefault(); card.classList.remove("drag-over");
+          if (draggingSide === "left" && draggingEl) tryMatchPair(draggingEl, card);
+        });
         card.onclick = () => {
           if (card.disabled) return;
+          if (selectedRight === card) { card.classList.remove("selected"); selectedRight = null; sfx.click(); return; }
           rightCol.querySelectorAll(".match-card").forEach(c => c.classList.remove("selected"));
           card.classList.add("selected");
           selectedRight = card;
           sfx.click();
-          if (selectedLeft) connectCards(selectedLeft, selectedRight);
+          tryMatchPair();
         };
-        card.ondragstart = (ev) => { if (!card.disabled) { selectedRight = card; ev.dataTransfer.setData("text/plain", "R:" + p.id); } };
-        card.ondragover = (ev) => { if (!card.disabled) { ev.preventDefault(); card.classList.add("drag-over"); } };
-        card.ondragleave = () => card.classList.remove("drag-over");
-        card.ondrop = (ev) => { ev.preventDefault(); card.classList.remove("drag-over"); if (selectedLeft) connectCards(selectedLeft, card); };
         rightCol.appendChild(card);
       });
 
-      window.addEventListener("resize", redrawLines);
       tts.bindAudioBars(el);
       if (afterRender) afterRender(box, act);
       return true;
@@ -1998,46 +2090,87 @@ window.AssemEngine = (function () {
     return false;
   }
 
-  // Unicode-safe Math/Physics & Arabic BiDi Formatter
-  function renderKatexSafe(tex, displayMode = false) {
-    if (typeof window !== "undefined" && window.katex && typeof window.katex.renderToString === "function") {
-      try {
-        return window.katex.renderToString(String(tex).trim(), {
+  // KaTeX-Powered Math/Physics/Chemistry & Arabic BiDi Formatter (Offline Local Bundle)
+  function renderKatexSafe(tex, displayMode) {
+    try {
+      if (typeof window !== "undefined" && window.katex && typeof window.katex.renderToString === "function") {
+        return window.katex.renderToString(tex, {
           displayMode: !!displayMode,
           throwOnError: false,
-          strict: false
+          strict: false,
+          trust: false
         });
-      } catch (e) {}
-    }
-    return escapeHtml(tex);
+      }
+    } catch (e) {}
+    // Graceful HTML/CSS fallback if KaTeX is unavailable
+    let fb = String(tex)
+      .replace(/\\frac\{([^{}]+)\}\{([^{}]+)\}/g, '<span class="math-frac"><span>$1</span><span>$2</span></span>')
+      .replace(/\\sqrt\[([^\]]+)\]\{([^{}]+)\}/g, '<span class="math-sqrt"><sup class="math-root-idx">$1</sup><span class="math-rad">√</span><span class="math-radicand">$2</span></span>')
+      .replace(/\\sqrt\{([^{}]+)\}/g, '<span class="math-sqrt"><span class="math-rad">√</span><span class="math-radicand">$1</span></span>')
+      .replace(/\^\{([^{}]+)\}/g, "<sup>$1</sup>")
+      .replace(/\^([A-Za-z0-9\-]+)/g, "<sup>$1</sup>")
+      .replace(/_\{([^{}]+)\}/g, "<sub>$1</sub>")
+      .replace(/_([A-Za-z0-9]+)/g, "<sub>$1</sub>");
+    return fb;
   }
 
   function formatMathHtml(raw) {
     if (!raw) return "";
     let s = String(raw);
+    // Inline markdown backticks -> <code>
     s = s.replace(/`([^`<]+)`/g, "<code>$1</code>");
-    s = s.replace(/\$\$([\s\S]+?)\$\$/g, (_, tex) => renderKatexSafe(tex, true));
-    s = s.replace(/\\\(([\s\S]+?)\\\)/g, (_, tex) => renderKatexSafe(tex, false));
-    s = s.replace(/(?<!\\)\$([^$\n<>]+?)\$/g, (_, tex) => renderKatexSafe(tex, false));
 
-    const parts = s.split(/(<span class="katex[\s\S]*?<\/span>|<svg[\s\S]*?<\/svg>|<bdi[\s\S]*?<\/bdi>|<code[\s\S]*?<\/code>|<[^>]+>)/gi);
+    // Process only text segments outside HTML tags, SVGs, and <bdi>
+    const parts = s.split(/(<svg[\s\S]*?<\/svg>|<bdi[\s\S]*?<\/bdi>|<[^>]+>)/gi);
     s = parts.map(part => {
       if (!part || part.startsWith("<")) return part;
       let out = part;
-      out = out.replace(/sqrt\[(\d+)\]\(([^)]+)\)/gi, (_, n, expr) => renderKatexSafe(`\\sqrt[${n}]{${expr}}`, false));
-      out = out.replace(/(?:sqrt|√)\(([^)]+)\)/gi, (_, expr) => renderKatexSafe(`\\sqrt{${expr}}`, false));
-      out = out.replace(/√([A-Za-z0-9]+)/g, (_, expr) => renderKatexSafe(`\\sqrt{${expr}}`, false));
-      out = out.replace(/\[(\d+)\/(\d+)\]/g, (_, a, b) => renderKatexSafe(`\\frac{${a}}{${b}}`, false));
-      out = out.replace(/(^|[^\/\dA-Za-z_])(\d{1,2})\/(\d{1,2})(?![\/\dA-Za-z_])/g, (_, pre, a, b) => `${pre}${renderKatexSafe(`\\frac{${a}}{${b}}`, false)}`);
-      out = out.replace(/([A-Za-z0-9\)]+)\^\{([^}]+)\}/g, (_, base, exp) => renderKatexSafe(`${base}^{${exp}}`, false));
-      out = out.replace(/([A-Za-z0-9\)]+)\^(-?[A-Za-z0-9]+)/g, (_, base, exp) => renderKatexSafe(`${base}^{${exp}}`, false));
-      out = out.replace(/(^|[^A-Za-z0-9_ωθαμΔτ])([A-Za-zωθαμΔτ])_([A-Za-z0-9]+)/g, "$1$2<sub>$3</sub>");
-      out = out.replace(/(?:___+\s*)?[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF](?:[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\u064B-\u0652\u0670\u0640\s،؛؟ـ]|___+)*(?:\s*___+)?/g, m => {
-        const leadSpace = m.match(/^\s*/)[0];
-        const trailSpace = m.match(/\s*$/)[0];
-        const core = m.trim();
-        return `${leadSpace}<bdi dir="rtl" class="ar-rtl" lang="ar">${core}</bdi>${trailSpace}`;
+
+      // 1. Explicit LaTeX display math $$...$$
+      out = out.replace(/\$\$([^$]+)\$\$/g, (_, tex) => renderKatexSafe(tex.trim(), true));
+      // 2. Explicit LaTeX inline math $...$ (avoid matching currency like $50)
+      out = out.replace(/\$([^$\n]+?)\$/g, (m, tex) => {
+        if (/^\d+([.,]\d+)?$/.test(tex.trim())) return m;
+        return renderKatexSafe(tex.trim(), false);
       });
+
+      // Re-split so KaTeX HTML spans are not touched by subsequent regexes
+      const subParts = out.split(/(<span class="katex[\s\S]*?<\/span><\/span>|<[^>]+>)/gi);
+      out = subParts.map(sp => {
+        if (!sp || sp.startsWith("<")) return sp;
+        let t = sp;
+
+        // 3. Explicit \frac{a}{b}, \sqrt[n]{x}, \sqrt{x} outside $...$
+        t = t.replace(/\\frac\{([^{}]+)\}\{([^{}]+)\}/g, (_, a, b) => renderKatexSafe(`\\frac{${a}}{${b}}`, false));
+        t = t.replace(/\\sqrt\[([^\]]+)\]\{([^{}]+)\}/g, (_, n, x) => renderKatexSafe(`\\sqrt[${n}]{${x}}`, false));
+        t = t.replace(/\\sqrt\{([^{}]+)\}/g, (_, x) => renderKatexSafe(`\\sqrt{${x}}`, false));
+
+        // 4. Cube/nth roots and square roots: ∛(x), ∛27, √(x^2+1), √16, sqrt(x+1)
+        t = t.replace(/∛\(([^()]+)\)/g, (_, inner) => renderKatexSafe(`\\sqrt[3]{${inner}}`, false));
+        t = t.replace(/∛([A-Za-z0-9.,]+)/g, (_, inner) => renderKatexSafe(`\\sqrt[3]{${inner}}`, false));
+        t = t.replace(/(?:√|sqrt)\(([^()]+)\)/gi, (_, inner) => renderKatexSafe(`\\sqrt{${inner}}`, false));
+        t = t.replace(/√([A-Za-z0-9.,]+)/g, (_, inner) => renderKatexSafe(`\\sqrt{${inner}}`, false));
+
+        // 5. Bracketed fractions [a/b] and inline numeric fractions a/b (skip dates like 2026/09/07)
+        t = t.replace(/\[(\d+)\/(\d+)\]/g, (_, a, b) => renderKatexSafe(`\\frac{${a}}{${b}}`, false));
+        t = t.replace(/(^|[^\/\dA-Za-z_])(\d{1,3})\/(\d{1,3})(?![\/\dA-Za-z_])/g, (_, pre, a, b) => `${pre}${renderKatexSafe(`\\frac{${a}}{${b}}`, false)}`);
+
+        // 6. Exponents: (expr)^n, base^{exp}, base^exp (NEVER show raw ^)
+        t = t.replace(/(\([^()]+\)|[A-Za-z0-9]+)\^\{([^{}]+)\}/g, (_, base, exp) => renderKatexSafe(`${base}^{${exp}}`, false));
+        t = t.replace(/(\([^()]+\)|[A-Za-z0-9]+)\^([\-+]?[A-Za-z0-9]+)/g, (_, base, exp) => renderKatexSafe(`${base}^{${exp}}`, false));
+
+        // 7. Subscripts like F_net, v_0, x_1
+        t = t.replace(/(^|[^A-Za-z0-9_ωθαμΔτ])([A-Za-zωθαμΔτ])_([A-Za-z0-9]+)/g, "$1$2<sub>$3</sub>");
+
+        // 8. Wrap inline Arabic runs safely in <bdi dir="rtl">
+        t = t.replace(/(?:___+\s*)?[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF](?:[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\u064B-\u0652\u0670\u0640\s،؛؟ـ]|___+)*(?:\s*___+)?/g, m => {
+          const leadSpace = m.match(/^\s*/)[0];
+          const trailSpace = m.match(/\s*$/)[0];
+          const core = m.trim();
+          return `${leadSpace}<bdi dir="rtl" class="ar-rtl" lang="ar">${core}</bdi>${trailSpace}`;
+        });
+        return t;
+      }).join("");
       return out;
     }).join("");
     return s;
@@ -2782,11 +2915,29 @@ window.AssemEngine = (function () {
   }
 
 
-  // 9. Auto-Resume Progress (localStorage — zero PII)
+  // 9. Auto-Resume Progress (Instant localStorage + Debounced Cloud Backend Sync — zero PII)
+  const _cloudSyncTimers = {};
+  let _cloudSyncBadgeTimer = null;
+
+  function showAutoSaveToast(stateText) {
+    try {
+      let el = document.getElementById("jjjAutoSaveToast");
+      if (!el) {
+        el = document.createElement("div");
+        el.id = "jjjAutoSaveToast";
+        el.className = "autosave-toast";
+        document.body.appendChild(el);
+      }
+      el.textContent = stateText || "☁️ İlerleme otomatik kaydedildi";
+      el.classList.add("show");
+      clearTimeout(_cloudSyncBadgeTimer);
+      _cloudSyncBadgeTimer = setTimeout(() => el.classList.remove("show"), 2200);
+    } catch (e) {}
+  }
+
   function resumeKey(unitKey, section) {
     return `jjj_resume_${unitKey}_${section}`;
   }
-  const _cloudResumeTimers = {};
 
   function saveResumeState(unitKey, section, state) {
     const payload = {
@@ -2799,40 +2950,62 @@ window.AssemEngine = (function () {
       localStorage.setItem(resumeKey(unitKey, section), JSON.stringify(payload));
     } catch (e) {}
 
-    const cfg = window.PLATFORM_CONFIG || {};
-    if (cfg.API_URL && unitKey && section) {
-      const tKey = `${unitKey}_${section}`;
-      if (_cloudResumeTimers[tKey]) clearTimeout(_cloudResumeTimers[tKey]);
-      _cloudResumeTimers[tKey] = setTimeout(() => {
+    // Debounced automatic cloud sync (~2 seconds) — zero manual Save button needed
+    const debounceKey = `${unitKey}_${section}`;
+    clearTimeout(_cloudSyncTimers[debounceKey]);
+    _cloudSyncTimers[debounceKey] = setTimeout(() => {
+      try {
         const p = loadProfile();
+        const doneCount = payload.doneSlides.length;
+        const pct = payload.totalSlides > 0 ? Math.min(100, Math.round((doneCount / payload.totalSlides) * 100)) : 0;
         syncToBackend("saveSlideProgress", {
           studentId: p.studentId,
-          studentName: p.name || "Misafir Öğrenci",
+          studentName: p.name || "Kâşif",
           grade: p.grade || "4",
-          unitKey,
-          section,
+          avatarId: p.avatarId || "av_astronaut",
+          pin: p.pin || "",
+          xp: p.xp || 0,
+          coins: p.coins || 0,
+          unitKey: String(unitKey || "").toUpperCase(),
+          sectionType: String(section || "LESSON").toUpperCase(),
           slideIdx: payload.slideIdx,
           doneSlides: payload.doneSlides,
-          totalSlides: payload.totalSlides
-        });
-      }, 2000);
-    }
+          totalSlides: payload.totalSlides,
+          progressPct: pct
+        }).then(res => {
+          if (res && res.ok) showAutoSaveToast("☁️ İlerleme buluta otomatik kaydedildi");
+        }).catch(() => {});
+      } catch (e) {}
+    }, 2000);
+  }
+
+  function loadResumeState(unitKey, section) {
+    try {
+      const raw = localStorage.getItem(resumeKey(unitKey, section));
+      return raw ? JSON.parse(raw) : null;
+    } catch (e) { return null; }
   }
 
   async function fetchCloudResumeState(unitKey, section) {
     const local = loadResumeState(unitKey, section);
-    const cfg = window.PLATFORM_CONFIG || {};
-    if (!cfg.API_URL) return local;
     try {
+      const cfg = window.PLATFORM_CONFIG || {};
+      if (!cfg.API_URL || cfg.API_URL.includes("BURAYA_")) return local;
       const p = loadProfile();
-      const qs = new URLSearchParams({ action: "getResumeState", studentId: p.studentId, unitKey, section });
+      const qs = new URLSearchParams({
+        action: "getResumeState",
+        studentId: p.studentId,
+        unitKey: String(unitKey || "").toUpperCase(),
+        sectionType: String(section || "LESSON").toUpperCase()
+      });
       const r = await fetch(`${cfg.API_URL}?${qs.toString()}`);
-      const d = await r.json();
-      if (d && d.ok && d.state) {
-        const cloud = d.state;
-        const localTime = local && local.savedAt ? Date.parse(local.savedAt) : 0;
-        const cloudTime = cloud.savedAt ? Date.parse(cloud.savedAt) : 0;
-        if (cloudTime >= localTime) {
+      if (!r.ok) return local;
+      const data = await r.json();
+      if (data && data.ok && data.resume) {
+        const cloud = data.resume;
+        const cloudTime = new Date(cloud.savedAt || 0).getTime();
+        const localTime = local ? new Date(local.savedAt || 0).getTime() : 0;
+        if (cloudTime > localTime || (!local && cloud.totalSlides > 0)) {
           try { localStorage.setItem(resumeKey(unitKey, section), JSON.stringify(cloud)); } catch (e) {}
           return cloud;
         }
@@ -2840,12 +3013,7 @@ window.AssemEngine = (function () {
     } catch (e) {}
     return local;
   }
-  function loadResumeState(unitKey, section) {
-    try {
-      const raw = localStorage.getItem(resumeKey(unitKey, section));
-      return raw ? JSON.parse(raw) : null;
-    } catch (e) { return null; }
-  }
+
   function clearResumeState(unitKey, section) {
     try { localStorage.removeItem(resumeKey(unitKey, section)); } catch (e) {}
   }
@@ -4517,7 +4685,6 @@ window.AssemEngine = (function () {
     celebrateStage,
     renderExternalLabHtml,
     bindExternalLabMissions,
-    renderKatexSafe,
     tts,
     pulseEl,
     mountExtraActivity,
@@ -4551,8 +4718,8 @@ window.AssemEngine = (function () {
     toggleDarkMode,
     saveResumeState,
     loadResumeState,
-    clearResumeState,
     fetchCloudResumeState,
+    clearResumeState,
     getCurrentSchoolWeek,
     isCurrentWeekUnit,
     parentalGate,

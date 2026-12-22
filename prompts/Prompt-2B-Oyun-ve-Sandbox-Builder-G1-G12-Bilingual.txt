@@ -1,0 +1,63 @@
+================================================================================
+JJJ PLATFORMU (V3) — BÖLÜM 2B: ETKİLEŞİMLİ OYUN VE ALIŞTIRMA ÜRETİCİSİ (PER-EXERCISE BUILDER)
+منصة JJJ (الإصدار 3) — القسم 2B: برومبت بناء التمرين أو اللعبة التفاعلية (المرحلة الثانية)
+© 2026 Assem Alatrassh. Tüm hakları saklıdır.
+================================================================================
+
+[TR] GÖREV / [AR] المهمة:
+Bölüm 2A'da planlanan **tek bir alıştırmayı** (veya en fazla 2–3 alıştırmalık küçük bir paketi) al ve JJJ platformunun `*-PRACTICE.json` şemasına %100 uyumlu, gerçek etkileşimli, dokunmatik/sürükle-bırak destekli slayt JSON'unu üret.
+خذ **تمريناً واحداً** (أو حزمة صغيرة من 2–3 تمارين) من مخطط المرحلة 2A، وقم ببناء كود شريحة `*-PRACTICE.json` الكامل بتفاعل حقيقي مباشر دون أي اختصار.
+
+--------------------------------------------------------------------------------
+1. `sandboxGame` TEKNİK SÖZLEŞMESİ (ZORUNLU) / العقد التقني للعبة sandboxGame
+--------------------------------------------------------------------------------
+Eğer mekanik `sandboxGame` ise, `activity` nesnesi şu yapıda olmalıdır:
+```json
+{
+  "type": "sandboxGame",
+  "title": "Oyunun Başlığı",
+  "prompt": "Kısa ve net yönerge (KaTeX destekli)",
+  "totalMissions": 3,
+  "height": 500,
+  "html": "<!DOCTYPE html><html lang='tr'>...tam çalışan, bağımsız HTML/CSS/JS oyunu...</html>",
+  "hint": "Cevabı sızdırmayan stratejik ipucu",
+  "solutionSteps": "Adım adım çözüm açıklaması (KaTeX destekli)",
+  "explanation": "Tüm görevler bitince gösterilecek kutlama açıklaması"
+}
+```
+`html` İÇERİĞİNDE ZORUNLU KURALLAR / شروط إلزامية داخل كود اللعبة:
+1. **Çift Sekme (Dual Mode):** Üstte mutlaka `🎯 Görev Modu (3 Aşama)` ve `🧪 Free Sandbox (Serbest Keşif)` sekmeleri bulunmalıdır.
+2. **Doğrudan Etkileşim (Direct Manipulation):** Öğrenci nesneleri fare/dokunmatik ile doğrudan sürüklemeli, tıklamalı, yerleştirmeli veya çizmelidir (`pointerdown`/`pointermove`/`pointerup` veya tıklanabilir görsel parçalar). Yalnızca statik slider'lardan ibaret olamaz!
+3. **JJJ Köprüsü (`window.JJJ_BRIDGE`):** Platform her iframe'e `window.JJJ_BRIDGE` nesnesini otomatik enjekte eder:
+   - Her alt görev tamamlandığında: `if (window.JJJ_BRIDGE) window.JJJ_BRIDGE.step(doneCount, totalCount);`
+   - Tüm görevler tamamlandığında: `if (window.JJJ_BRIDGE) window.JJJ_BRIDGE.complete(100, "Kutlama mesajı");`
+   - İsteğe bağlı yükseklik ayarı: `if (window.JJJ_BRIDGE) window.JJJ_BRIDGE.resize(document.body.scrollHeight + 20);`
+4. **Harici Kütüphane Yok:** Oyun kendi içinde %100 bağımsız (vanilla HTML5/Canvas/SVG/CSS/JS), mobil uyumlu ve hızlı çalışmalıdır.
+
+--------------------------------------------------------------------------------
+2. HARİCİ LABORATUVAR + GÖREV KARTI (`externalLabs`) / المختبر الخارجي + بطاقة المهام
+--------------------------------------------------------------------------------
+Eğer mekanik `externalLabWithMissions` ise:
+- `externalLabs` dizisindeki her laboratuvarda mutlaka `missions` dizisi (2–3 doğrulanabilir görev) bulunur:
+```json
+"externalLabs": [{
+  "provider": "PhET",
+  "title": "Tam Eşleşen Laboratuvar Adı",
+  "url": "https://phet.colorado.edu/sims/html/.../latest/..._all.html?locale=tr",
+  "embedUrl": "https://phet.colorado.edu/sims/html/.../latest/..._all.html?locale=tr",
+  "embeddable": true,
+  "prompt": "Laboratuvarda neyi keşfedeceksin?",
+  "missions": [
+    { "id": "m1", "type": "numeric", "prompt": "Gerilimi 9V, direnci 3Ω yap. Akım kaç amper oldu?", "answer": "3", "unit": "A" },
+    { "id": "m2", "type": "mcq", "prompt": "Direnci iki katına çıkardığında akım nasıl değişti?", "options": ["Yarıya indi", "İki katına çıktı", "Değişmedi"], "answerIndex": 0 }
+  ]
+}]
+```
+
+--------------------------------------------------------------------------------
+3. KaTeX, EŞLEŞTİRME, GÖRSEL VE TELİF KURALLARI / قواعد إضافية ملزمة
+--------------------------------------------------------------------------------
+- Üsler (`$x^2$`), kökler (`$\sqrt{x+1}$`, `$\sqrt[3]{27}$`) ve dikey kesirler (`$\frac{3}{4}$`) KESİNLİKLE KaTeX LaTeX formatında yazılır.
+- `matchPairs` etkinliklerinde en az 4–6 anlamlı çift ver (motor derangement ile garanti rastgele karıştırır ve sürükle-bırak SVG çizgileriyle sunar).
+- Görsel stil: 1–4. sınıf **Modern Flat Vector** | 5–12. sınıf **Modern Isometric 2.5D EdTech** (%100 metinsiz 16:9 `.webp`).
+- Telif: Kitaptan birebir kopya yok, platform adı "JJJ", © 2026 Assem Alatrassh.

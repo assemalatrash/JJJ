@@ -726,14 +726,48 @@
           "url": "https://phet.colorado.edu/tr/simulations/states-of-matter-basics",
           "embedUrl": "https://phet.colorado.edu/sims/html/states-of-matter-basics/latest/states-of-matter-basics_all.html?locale=tr",
           "embeddable": true,
-          "prompt": "Suyu ısıtıp soğutarak katı, sıvı ve gaz taneciklerinin hareketini gözlemle!"
+          "prompt": "Suyu ısıtıp soğutarak katı, sıvı ve gaz taneciklerinin hareketini gözlemle!",
+          "missions": [
+            {
+              "id": "m1",
+              "type": "check",
+              "prompt": "'Maddenin Hâlleri: Temel (Türkçe)' laboratuvarını aç ve en az 2 farklı parametreyi değiştirerek gözlem yap."
+            },
+            {
+              "id": "m2",
+              "type": "check",
+              "prompt": "Suyu ısıtıp soğutarak katı, sıvı ve gaz taneciklerinin hareketini gözlemle!"
+            },
+            {
+              "id": "m3",
+              "type": "check",
+              "prompt": "Kendi serbest deneyini (Free Sandbox) kurup bu kazanımı doğrulayan bir örnek oluştur."
+            }
+          ]
         },
         {
           "provider": "JavaLab",
           "title": "JavaLab Madde ve Kimya Laboratuvarı",
           "url": "https://javalab.org/en/category/chemistry_en/",
           "embeddable": false,
-          "prompt": "Hâl değişimi ve karışım simülasyonlarını yeni sekmede incele!"
+          "prompt": "Hâl değişimi ve karışım simülasyonlarını yeni sekmede incele!",
+          "missions": [
+            {
+              "id": "m1",
+              "type": "check",
+              "prompt": "'JavaLab Madde ve Kimya Laboratuvarı' laboratuvarını aç ve en az 2 farklı parametreyi değiştirerek gözlem yap."
+            },
+            {
+              "id": "m2",
+              "type": "check",
+              "prompt": "Hâl değişimi ve karışım simülasyonlarını yeni sekmede incele!"
+            },
+            {
+              "id": "m3",
+              "type": "check",
+              "prompt": "Kendi serbest deneyini (Free Sandbox) kurup bu kazanımı doğrulayan bir örnek oluştur."
+            }
+          ]
         }
       ],
       "activity": {

@@ -380,7 +380,24 @@
           "title": "Mathigon Sayı Doğrusu ve Zihinden İşlem",
           "url": "https://mathigon.org/polypad",
           "embeddable": false,
-          "prompt": "Etkileşimli sayı doğrusu üzerinde toplama ve çıkarma adımlarını modelle!"
+          "prompt": "Etkileşimli sayı doğrusu üzerinde toplama ve çıkarma adımlarını modelle!",
+          "missions": [
+            {
+              "id": "m1",
+              "type": "check",
+              "prompt": "'Mathigon Sayı Doğrusu ve Zihinden İşlem' laboratuvarını aç ve en az 2 farklı parametreyi değiştirerek gözlem yap."
+            },
+            {
+              "id": "m2",
+              "type": "check",
+              "prompt": "Etkileşimli sayı doğrusu üzerinde toplama ve çıkarma adımlarını modelle!"
+            },
+            {
+              "id": "m3",
+              "type": "check",
+              "prompt": "Kendi serbest deneyini (Free Sandbox) kurup bu kazanımı doğrulayan bir örnek oluştur."
+            }
+          ]
         }
       ],
       "activity": {

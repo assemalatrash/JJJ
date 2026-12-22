@@ -751,14 +751,48 @@
           "url": "https://phet.colorado.edu/tr/simulations/area-builder",
           "embedUrl": "https://phet.colorado.edu/sims/html/area-builder/latest/area-builder_all.html?locale=tr",
           "embeddable": true,
-          "prompt": "Birim kareler ekleyerek farklı çevre ve alan ilişkilerini keşfet!"
+          "prompt": "Birim kareler ekleyerek farklı çevre ve alan ilişkilerini keşfet!",
+          "missions": [
+            {
+              "id": "m1",
+              "type": "check",
+              "prompt": "'Alan Oluşturucu Laboratuvarı (Türkçe)' laboratuvarını aç ve en az 2 farklı parametreyi değiştirerek gözlem yap."
+            },
+            {
+              "id": "m2",
+              "type": "check",
+              "prompt": "Birim kareler ekleyerek farklı çevre ve alan ilişkilerini keşfet!"
+            },
+            {
+              "id": "m3",
+              "type": "check",
+              "prompt": "Kendi serbest deneyini (Free Sandbox) kurup bu kazanımı doğrulayan bir örnek oluştur."
+            }
+          ]
         },
         {
           "provider": "Mathigon Polypad",
           "title": "Mathigon Birim Kareler ve Ölçme",
           "url": "https://mathigon.org/polypad",
           "embeddable": false,
-          "prompt": "Alan, çevre ve kütle dengesi etkinliklerini yeni sekmede dene!"
+          "prompt": "Alan, çevre ve kütle dengesi etkinliklerini yeni sekmede dene!",
+          "missions": [
+            {
+              "id": "m1",
+              "type": "check",
+              "prompt": "'Mathigon Birim Kareler ve Ölçme' laboratuvarını aç ve en az 2 farklı parametreyi değiştirerek gözlem yap."
+            },
+            {
+              "id": "m2",
+              "type": "check",
+              "prompt": "Alan, çevre ve kütle dengesi etkinliklerini yeni sekmede dene!"
+            },
+            {
+              "id": "m3",
+              "type": "check",
+              "prompt": "Kendi serbest deneyini (Free Sandbox) kurup bu kazanımı doğrulayan bir örnek oluştur."
+            }
+          ]
         }
       ],
       "activity": {

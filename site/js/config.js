@@ -27,7 +27,7 @@ window.PLATFORM_CONFIG = {
   // Aktif Sınıf Kapsamı (Yalnızca içeriği mevcut olan aktif sınıflar gösterilir)
   GRADES: [
     { id: "4", label: "4. Sınıf", level: "İlkokul (2026–2027 Güncel Müfredat)", icon: "🚀", badge: "8 Ders • 56 Ünite Aktif" },
-    { id: "9", label: "9. Sınıf", level: "Lise (Türkiye Yüzyılı Maarif Modeli)", icon: "🎓", badge: "Matematik • 1 Ünite Aktif" }
+    { id: "9", label: "9. Sınıf", level: "Lise (Türkiye Yüzyılı Maarif Modeli)", icon: "🎓", badge: "Yakında (Yeni Sistem)" }
   ],
 
   // Dersler (Yalnızca içeriği mevcut aktif dersler; İngilizce ve Arapça kendi dil ve ses motorunu destekler)

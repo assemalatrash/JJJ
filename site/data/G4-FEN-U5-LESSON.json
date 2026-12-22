@@ -402,14 +402,48 @@
           "url": "https://phet.colorado.edu/tr/simulations/forces-and-motion-basics",
           "embedUrl": "https://phet.colorado.edu/sims/html/forces-and-motion-basics/latest/forces-and-motion-basics_all.html?locale=tr",
           "embeddable": true,
-          "prompt": "İtme ve çekme kuvvetlerinin cisimlerin hareketine etkisini test et!"
+          "prompt": "İtme ve çekme kuvvetlerinin cisimlerin hareketine etkisini test et!",
+          "missions": [
+            {
+              "id": "m1",
+              "type": "check",
+              "prompt": "'Kuvvet ve Hareket: Temel (Türkçe)' laboratuvarını aç ve en az 2 farklı parametreyi değiştirerek gözlem yap."
+            },
+            {
+              "id": "m2",
+              "type": "check",
+              "prompt": "İtme ve çekme kuvvetlerinin cisimlerin hareketine etkisini test et!"
+            },
+            {
+              "id": "m3",
+              "type": "check",
+              "prompt": "Kendi serbest deneyini (Free Sandbox) kurup bu kazanımı doğrulayan bir örnek oluştur."
+            }
+          ]
         },
         {
           "provider": "JavaLab",
           "title": "JavaLab Çubuk Mıknatıs ve Manyetik Alan",
           "url": "https://javalab.org/en/magnetic_field_around_a_bar_magnet_en/",
           "embeddable": false,
-          "prompt": "Mıknatıs etrafındaki manyetik alan çizgilerini etkileşimli olarak gör!"
+          "prompt": "Mıknatıs etrafındaki manyetik alan çizgilerini etkileşimli olarak gör!",
+          "missions": [
+            {
+              "id": "m1",
+              "type": "check",
+              "prompt": "'JavaLab Çubuk Mıknatıs ve Manyetik Alan' laboratuvarını aç ve en az 2 farklı parametreyi değiştirerek gözlem yap."
+            },
+            {
+              "id": "m2",
+              "type": "check",
+              "prompt": "Mıknatıs etrafındaki manyetik alan çizgilerini etkileşimli olarak gör!"
+            },
+            {
+              "id": "m3",
+              "type": "check",
+              "prompt": "Kendi serbest deneyini (Free Sandbox) kurup bu kazanımı doğrulayan bir örnek oluştur."
+            }
+          ]
         }
       ],
       "activity": {

@@ -9,6 +9,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;700;800;900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/theme.css?v=20261222b" />
+  <link rel="stylesheet" href="vendor/katex/katex.min.css" />
+  <script src="vendor/katex/katex.min.js"></script>
 </head>
 <body class="arcade-student">
   <header class="topbar">
@@ -54,7 +56,7 @@
   <script src="js/config.js?v=20261222b"></script>
   <script src="js/engine-core.js?v=20261222b"></script>
   <script src="js/live-sims.js?v=20261222b"></script>
-<script>
+  <script>
     (async function () {
       const sectionStartedAt = Date.now();
       const rawUnit = (new URLSearchParams(location.search).get("unit") || "G4-FEN-U3").trim().toUpperCase();
@@ -172,7 +174,11 @@
           });
         }
         AssemEngine.tts.bindAudioBars(document.getElementById("slideMount"));
-        AssemEngine.bindExternalLabMissions(document.getElementById("slideMount"), () => { completed[idx] = true; AssemEngine.saveResumeState(unitKey, "LESSON", { slideIdx: idx, doneSlides: Object.keys(completed).map(Number), totalSlides: data.slides.length }); });
+        if (AssemEngine.bindExternalLabMissions) {
+          AssemEngine.bindExternalLabMissions(document.getElementById("slideMount"), {
+            onAllComplete: () => { if (typeof labDoneSlides !== "undefined") labDoneSlides.add(idx); if (typeof onCorrect === "function") onCorrect(idx); }
+          });
+        }
         mountActivity(document.getElementById("activityMount"), s.activity, idx);
 
         document.getElementById("btnPrev").disabled = idx === 0;
@@ -455,7 +461,7 @@
       };
 
       let hasResumeBanner = false;
-      const savedRes = await AssemEngine.fetchCloudResumeState(unitKey, "LESSON");
+      const savedRes = (AssemEngine.fetchCloudResumeState ? await AssemEngine.fetchCloudResumeState(unitKey, "LESSON") : AssemEngine.loadResumeState(unitKey, "LESSON"));
       if (savedRes && (savedRes.slideIdx > 0 || (savedRes.doneSlides && savedRes.doneSlides.length > 0)) && savedRes.slideIdx < data.slides.length) {
         hasResumeBanner = true;
         (savedRes.doneSlides || []).forEach(i => { completed[i] = true; });

@@ -200,21 +200,19 @@
         "prompt": "Farklı kesirlerin nasıl aynı büyüklüğü (denk kesir) gösterdiğini keşfet!",
         "missions": [
           {
-            "type": "mcq",
-            "prompt": "Kesirler: Eşitlik laboratuvarında sol tarafa $\\frac{1}{2}$ kesrini kur. Sağ tarafta paydası 4 olan hangi kesir eşit terazi dengesini sağlar?",
-            "options": [
-              "$\\frac{1}{4}$",
-              "$\\frac{2}{4}$",
-              "$\\frac{3}{4}$",
-              "$\\frac{4}{4}$"
-            ],
-            "answerIndex": 1
+            "id": "m1",
+            "type": "check",
+            "prompt": "'Kesirler: Eşitlik Laboratuvarı' laboratuvarını aç ve en az 2 farklı parametreyi değiştirerek gözlem yap."
           },
           {
-            "type": "numeric",
-            "prompt": "Laboratuvarda $\\frac{2}{3}$ kesrine denk olan ve paydası 6 olan kesrin payı kaçtır?",
-            "answer": 4,
-            "tolerance": 0
+            "id": "m2",
+            "type": "check",
+            "prompt": "Farklı kesirlerin nasıl aynı büyüklüğü (denk kesir) gösterdiğini keşfet!"
+          },
+          {
+            "id": "m3",
+            "type": "check",
+            "prompt": "Kendi serbest deneyini (Free Sandbox) kurup bu kazanımı doğrulayan bir örnek oluştur."
           }
         ]
       },
@@ -399,14 +397,48 @@
           "url": "https://phet.colorado.edu/tr/simulations/fractions-equality",
           "embedUrl": "https://phet.colorado.edu/sims/html/fractions-equality/latest/fractions-equality_all.html?locale=tr",
           "embeddable": true,
-          "prompt": "Farklı kesir modellerinin denkliğini görsel olarak test et!"
+          "prompt": "Farklı kesir modellerinin denkliğini görsel olarak test et!",
+          "missions": [
+            {
+              "id": "m1",
+              "type": "check",
+              "prompt": "'Kesirler: Eşitlik Laboratuvarı (Türkçe)' laboratuvarını aç ve en az 2 farklı parametreyi değiştirerek gözlem yap."
+            },
+            {
+              "id": "m2",
+              "type": "check",
+              "prompt": "Farklı kesir modellerinin denkliğini görsel olarak test et!"
+            },
+            {
+              "id": "m3",
+              "type": "check",
+              "prompt": "Kendi serbest deneyini (Free Sandbox) kurup bu kazanımı doğrulayan bir örnek oluştur."
+            }
+          ]
         },
         {
           "provider": "Mathigon Polypad",
           "title": "Mathigon Kesir Şeritleri ve Olasılık Çarkı",
           "url": "https://mathigon.org/polypad",
           "embeddable": false,
-          "prompt": "Kesir çubukları, saatler ve olasılık çarklarıyla deney yap!"
+          "prompt": "Kesir çubukları, saatler ve olasılık çarklarıyla deney yap!",
+          "missions": [
+            {
+              "id": "m1",
+              "type": "check",
+              "prompt": "'Mathigon Kesir Şeritleri ve Olasılık Çarkı' laboratuvarını aç ve en az 2 farklı parametreyi değiştirerek gözlem yap."
+            },
+            {
+              "id": "m2",
+              "type": "check",
+              "prompt": "Kesir çubukları, saatler ve olasılık çarklarıyla deney yap!"
+            },
+            {
+              "id": "m3",
+              "type": "check",
+              "prompt": "Kendi serbest deneyini (Free Sandbox) kurup bu kazanımı doğrulayan bir örnek oluştur."
+            }
+          ]
         }
       ],
       "activity": {

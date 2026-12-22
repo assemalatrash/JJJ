@@ -11,11 +11,11 @@ const TARGET_SPREADSHEET_ID = "1rmC-_PHerhX1lZJjVIhnN2nNVY4tZpRTo6xHjMiEViY";
 const SHEET_STUDENTS = "Students";
 const SHEET_RESULTS = "Results";
 const SHEET_PROGRESS = "Section_Progress";
+const SHEET_SLIDE_PROGRESS = "Slide_Progress";
 const SHEET_SHOP = "Shop_Inventory";
 const SHEET_FEEDBACK = "Feedback_Log";
 const SHEET_CHALLENGE = "Challenge_Scores";
 const SHEET_HONOR = "Honor_Board";
-const SHEET_SLIDE_PROGRESS = "Slide_Progress";
 const SHEET_ROOMS = "Challenge_Rooms";
 const SHEET_LAB_GAMES = "Lab_Game_Activity";
 const SHEET_SUBSCRIBERS = "Active_Subscribers";
@@ -101,6 +101,10 @@ function initSheets_() {
     "QuizBestPct", "QuizAttempts",
     "LastUpdatedISO"
   ]);
+  getOrCreateSheet_(ss, SHEET_SLIDE_PROGRESS, [
+    "StudentID", "StudentName", "Grade", "UnitKey", "SectionType",
+    "SlideIdx", "DoneSlidesJSON", "TotalSlides", "ProgressPct", "UpdatedISO"
+  ]);
   getOrCreateSheet_(ss, SHEET_SHOP, [
     "TimestampISO", "StudentID", "StudentName", "ItemID", "ItemName", "Price"
   ]);
@@ -112,9 +116,6 @@ function initSheets_() {
   ]);
   getOrCreateSheet_(ss, SHEET_HONOR, [
     "TimestampMS", "Grade", "UnitKey", "Section", "Nickname", "Avatar", "Score", "DoneCount", "ElapsedSec", "LegendaryItem", "Kind"
-  ]);
-  getOrCreateSheet_(ss, SHEET_SLIDE_PROGRESS, [
-    "StudentID", "StudentName", "Grade", "UnitKey", "Section", "SlideIdx", "DoneSlidesJSON", "TotalSlides", "LastUpdatedISO"
   ]);
   getOrCreateSheet_(ss, SHEET_ROOMS, [
     "TimestampMS", "RoomCode", "ConfigJSON"
@@ -141,6 +142,12 @@ function initSheets_() {
     ovSh.appendRow(["Aktif Yarışma Odası Sayısı", '=COUNTA(Challenge_Rooms!A2:A)', nowStr]);
   }
   return ss;
+}
+
+/** Yeni Google Sheet oluşturduğunuzda bu fonksiyonu bir kez çalıştırarak tüm sayfaları hazır hale getirin. */
+function setupFreshWorkbook() {
+  initSheets_();
+  return "JJJ tüm çalışma sayfaları başarıyla oluşturuldu!";
 }
 
 /**
@@ -212,13 +219,6 @@ function purgeExpiredChallengeData_(ss) {
   });
 }
 
-// Tek tıkla yeni bir Google E-Tablo çalışma kitabını tüm JJJ sekmeleriyle hazırlar
-function setupNewSpreadsheet() {
-  const ss = initSheets_();
-  Logger.log("JJJ Platformu tüm sekmeleri başarıyla oluşturuldu: " + ss.getName());
-  return { ok: true, spreadsheetName: ss.getName(), url: ss.getUrl() };
-}
-
 function computeHmacCode_(studentName, unitKey, scorePct) {
   const msg = String(studentName) + "|" + String(unitKey) + "|" + String(scorePct);
   const sig = Utilities.computeHmacSha256Signature(msg, getSecretSalt_());
@@ -247,43 +247,7 @@ function doGet(e) {
 
     const ss = initSheets_();
 
-    if (action === "getResumeState") {
-    const sid = String(params.studentId || "").trim();
-    const uk = String(params.unitKey || "").trim().toUpperCase();
-    const sec = String(params.section || "").trim().toUpperCase();
-    const sh = ss.getSheetByName(SHEET_SLIDE_PROGRESS);
-    const rows = sh.getDataRange().getValues().slice(1);
-    if (uk && sec) {
-      for (let i = rows.length - 1; i >= 0; i--) {
-        if (String(rows[i][0]) === sid && String(rows[i][3]).toUpperCase() === uk && String(rows[i][4]).toUpperCase() === sec) {
-          let doneArr = [];
-          try { doneArr = JSON.parse(rows[i][6] || "[]"); } catch (e) {}
-          return jsonOut_({
-            ok: true,
-            state: {
-              slideIdx: Number(rows[i][5] || 0),
-              doneSlides: Array.isArray(doneArr) ? doneArr : [],
-              totalSlides: Number(rows[i][7] || 0),
-              savedAt: String(rows[i][8] || "")
-            }
-          });
-        }
-      }
-      return jsonOut_({ ok: true, state: null });
-    }
-    const allStates = rows.filter(r => String(r[0]) === sid).map(r => {
-      let doneArr = [];
-      try { doneArr = JSON.parse(r[6] || "[]"); } catch (e) {}
-      return {
-        unitKey: String(r[3]), section: String(r[4]),
-        slideIdx: Number(r[5] || 0), doneSlides: doneArr,
-        totalSlides: Number(r[7] || 0), savedAt: String(r[8] || "")
-      };
-    });
-    return jsonOut_({ ok: true, states: allStates });
-  }
-
-  if (action === "getHonorBoard") {
+    if (action === "getHonorBoard") {
       const sh = ss.getSheetByName(SHEET_HONOR);
       const grade = String(params.grade || "").trim();
       const unitKey = String(params.unitKey || "").trim().toUpperCase();
@@ -341,6 +305,37 @@ function doGet(e) {
       return jsonOut_({ ok: false, error: "Bu oda kodu bulunamadı veya 24 saatlik süresi doldu." });
     }
 
+    if (action === "getResumeState") {
+      const studentId = String(params.studentId || "").trim().toUpperCase();
+      const unitKey = String(params.unitKey || "").trim().toUpperCase();
+      const sectionType = String(params.sectionType || "LESSON").trim().toUpperCase();
+      if (!/^STD-[A-Z0-9]{4,12}$/.test(studentId) || !unitKey) {
+        return jsonOut_({ ok: false, error: "Geçersiz parametre." });
+      }
+      const spSh = ss.getSheetByName(SHEET_SLIDE_PROGRESS);
+      if (!spSh) return jsonOut_({ ok: true, resume: null });
+      const rows = spSh.getDataRange().getValues().slice(1);
+      for (let i = rows.length - 1; i >= 0; i--) {
+        if (String(rows[i][0]).trim().toUpperCase() === studentId &&
+            String(rows[i][3]).trim().toUpperCase() === unitKey &&
+            String(rows[i][4]).trim().toUpperCase() === sectionType) {
+          let doneArr = [];
+          try { doneArr = JSON.parse(String(rows[i][6] || "[]")); } catch (err) {}
+          return jsonOut_({
+            ok: true,
+            resume: {
+              slideIdx: Number(rows[i][5] || 0),
+              doneSlides: Array.isArray(doneArr) ? doneArr : [],
+              totalSlides: Number(rows[i][7] || 0),
+              progressPct: Number(rows[i][8] || 0),
+              savedAt: String(rows[i][9] || "")
+            }
+          });
+        }
+      }
+      return jsonOut_({ ok: true, resume: null });
+    }
+
     if (action === "getStudentReport") {
       // KVKK Koruması: Yalnızca tam StudentID + 4 haneli Veli PIN doğrulaması ile erişim sağlanır (kısmi isim araması kapalıdır)
       const studentId = String(params.studentId || "").trim().toUpperCase();
@@ -382,7 +377,23 @@ function doGet(e) {
         unitKey: r[4], sectionType: r[5], scorePct: r[6], attempts: r[7], verificationCode: r[10]
       }));
 
-      return jsonOut_({ ok: true, progress: matchedProg, recentResults: matchedRes });
+      const spSh = ss.getSheetByName(SHEET_SLIDE_PROGRESS);
+      const spRows = spSh ? spSh.getDataRange().getValues().slice(1) : [];
+      const matchedSlides = spRows.filter(r => String(r[0]).trim().toUpperCase() === studentId).map(r => {
+        let doneArr = [];
+        try { doneArr = JSON.parse(String(r[6] || "[]")); } catch (err) {}
+        return {
+          unitKey: String(r[3] || "").toUpperCase(),
+          sectionType: String(r[4] || "").toUpperCase(),
+          slideIdx: Number(r[5] || 0),
+          doneCount: Array.isArray(doneArr) ? doneArr.length : 0,
+          totalSlides: Number(r[7] || 0),
+          progressPct: Number(r[8] || 0),
+          updatedISO: String(r[9] || "")
+        };
+      });
+
+      return jsonOut_({ ok: true, progress: matchedProg, recentResults: matchedRes, slideProgress: matchedSlides });
     }
 
     if (action === "getStats") {
@@ -528,6 +539,62 @@ function doPost(e) {
       return jsonOut_({ ok: true, verificationCode: vCode, savedAt: now });
     }
 
+    if (action === "saveSlideProgress") {
+      const studentId = String(body.studentId || "").trim().toUpperCase();
+      const unitKey = String(body.unitKey || "").trim().toUpperCase().slice(0, 24);
+      const sectionType = String(body.sectionType || "LESSON").trim().toUpperCase().slice(0, 16);
+      if (!/^STD-[A-Z0-9]{4,12}$/.test(studentId) || !unitKey) {
+        return jsonOut_({ ok: false, error: "Geçersiz öğrenci veya ünite bilgisi." });
+      }
+      const studentName = sanitizeCell_(String(body.studentName || "Kâşif").slice(0, 40));
+      const grade = sanitizeCell_(String(body.grade || "4").slice(0, 4));
+      const avatarId = sanitizeCell_(String(body.avatarId || "av_astronaut").slice(0, 24));
+      const pin = sanitizePin_(body.pin);
+      const xp = Math.round(clampNum_(body.xp, 0, 1000000, 0));
+      const coins = Math.round(clampNum_(body.coins, 0, 1000000, 0));
+      const slideIdx = Math.round(clampNum_(body.slideIdx, 0, 500, 0));
+      const totalSlides = Math.round(clampNum_(body.totalSlides, 0, 500, 0));
+      const doneArr = Array.isArray(body.doneSlides) ? body.doneSlides.slice(0, 500) : [];
+      const progressPct = Math.round(clampNum_(body.progressPct, 0, 100, 0));
+      const doneJson = JSON.stringify(doneArr);
+
+      // 1. Upsert Students row (preserve existing PIN)
+      const stSh = ss.getSheetByName(SHEET_STUDENTS);
+      const stData = stSh.getDataRange().getValues();
+      let stRowIdx = -1;
+      for (let i = 1; i < stData.length; i++) {
+        if (String(stData[i][0]).trim().toUpperCase() === studentId) { stRowIdx = i + 1; break; }
+      }
+      if (stRowIdx > 0) {
+        const existingPin = String(stData[stRowIdx - 1][7] || "").replace(/^'/, "").trim();
+        const finalPin = pin || existingPin || "";
+        stSh.getRange(stRowIdx, 2, 1, 7).setValues([[studentName, grade, avatarId, xp, coins, now, finalPin ? "'" + finalPin : ""]]);
+      } else {
+        stSh.appendRow([studentId, studentName, grade, avatarId, xp, coins, now, pin ? "'" + pin : ""]);
+      }
+
+      // 2. Upsert Slide_Progress row
+      const spSh = ss.getSheetByName(SHEET_SLIDE_PROGRESS);
+      const spData = spSh.getDataRange().getValues();
+      let spRowIdx = -1;
+      for (let i = 1; i < spData.length; i++) {
+        if (String(spData[i][0]).trim().toUpperCase() === studentId &&
+            String(spData[i][3]).trim().toUpperCase() === unitKey &&
+            String(spData[i][4]).trim().toUpperCase() === sectionType) {
+          spRowIdx = i + 1;
+          break;
+        }
+      }
+      if (spRowIdx > 0) {
+        spSh.getRange(spRowIdx, 2, 1, 9).setValues([[studentName, grade, unitKey, sectionType, slideIdx, doneJson, totalSlides, progressPct, now]]);
+      } else {
+        spSh.appendRow([studentId, studentName, grade, unitKey, sectionType, slideIdx, doneJson, totalSlides, progressPct, now]);
+      }
+
+      upsertSubscriber_(ss, studentId, studentName, grade, 0);
+      return jsonOut_({ ok: true, savedAt: now, progressPct: progressPct });
+    }
+
     if (action === "updateParentPin") {
       const studentId = String(body.studentId || "").trim().toUpperCase();
       const oldPin = sanitizePin_(body.oldPin);
@@ -560,33 +627,6 @@ function doPost(e) {
         sanitizeCell_(String(body.itemName || "").slice(0, 60)),
         clampNum_(body.price, 0, 100000, 0)
       ]);
-      return jsonOut_({ ok: true, savedAt: now });
-    }
-
-    if (action === "saveSlideProgress") {
-      const sid = String(body.studentId || "").trim();
-      const uk = String(body.unitKey || "").trim().toUpperCase();
-      const sec = String(body.section || "").trim().toUpperCase();
-      if (!sid || !uk || !sec) return jsonOut_({ ok: false, error: "studentId, unitKey ve section zorunludur." });
-      const sh = ss.getSheetByName(SHEET_SLIDE_PROGRESS);
-      const data = sh.getDataRange().getValues();
-      const doneJson = JSON.stringify(Array.isArray(body.doneSlides) ? body.doneSlides : []);
-      const rowVals = [
-        sid, String(body.studentName || "Misafir Öğrenci").slice(0, 40), String(body.grade || "4"),
-        uk, sec, Number(body.slideIdx || 0), doneJson, Number(body.totalSlides || 0), now
-      ];
-      let foundRow = -1;
-      for (let i = 1; i < data.length; i++) {
-        if (String(data[i][0]) === sid && String(data[i][3]).toUpperCase() === uk && String(data[i][4]).toUpperCase() === sec) {
-          foundRow = i + 1;
-          break;
-        }
-      }
-      if (foundRow > 0) {
-        sh.getRange(foundRow, 1, 1, 9).setValues([rowVals]);
-      } else {
-        sh.appendRow(rowVals);
-      }
       return jsonOut_({ ok: true, savedAt: now });
     }
 

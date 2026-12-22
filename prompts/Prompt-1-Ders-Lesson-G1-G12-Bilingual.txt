@@ -1,0 +1,47 @@
+================================================================================
+JJJ PLATFORMU (V3) — BÖLÜM 1: ETKİLEŞİMLİ DERS (LESSON) JSON ÜRETİM İSTEMİ (1.–12. SINIF)
+منصة JJJ (الإصدار 3) — القسم 1: برومبت توليد الدروس التفاعلية (الصفوف 1 إلى 12)
+© 2026 Assem Alatrassh. Tüm hakları saklıdır.
+================================================================================
+
+[TR] GÖREV / [AR] المهمة:
+Verilen sınıf (1–12) ve ünite için hem ön bilgileri harekete geçiren hazırlık aşamasını (4–6 slayt) hem de ünitenin tüm kazanımlarını eksiksiz kapsayan etkileşimli ana dersi (10–18+ slayt) içeren, %100 geçerli UTF-8 `*-LESSON.json` dosyası üret.
+ولّد ملف `*-LESSON.json` متكاملاً وتفاعلياً بنسبة 100% للصف والوحدة المحددين (من الصف 1 حتى الصف 12)، يجمع بين مرحلة التمهيد وتنشيط المعرفة السابقة (4–6 شرائح) والدرس التفاعلي الشامل لجميع أهداف الوحدة (10–18+ شريحة).
+
+--------------------------------------------------------------------------------
+1. GÖRSEL STİL BİRLİĞİ (%100 METİNSİZ, 16:9 .webp) / توحيد الأسلوب البصري
+--------------------------------------------------------------------------------
+- [1.–4. SINIF / الصفوف 1–4]: ZORUNLU STİL -> **Modern Flat Vector**
+  * Prompt şablonu: "Modern flat geometric vector educational illustration (clean editorial style, crisp shapes, smooth subtle gradients, vibrant cohesive teal, amber, and coral palette) of [SCENE], uncluttered composition, 16:9 widescreen, 100% TEXT-FREE (zero letters, zero numbers, zero watermarks)."
+- [5.–12. SINIF / الصفوف 5–12]: ZORUNLU STİL -> **Modern Isometric 2.5D EdTech**
+  * Prompt şablonu: "Clean modern isometric 2.5D scientific EdTech illustration of [SCENE], crisp vector-like edges, refined navy, teal, and warm amber palette, high scientific clarity, 16:9 widescreen, 100% TEXT-FREE (zero letters, zero numbers, zero watermarks)."
+- Her slaytta görsel destek (`.webp`, `svgHtml`, harici laboratuvar veya `sandboxGame`) ZORUNLUDUR.
+
+--------------------------------------------------------------------------------
+2. MATEMATİK, FİZİK VE KİMYA GÖSTERİMİ (KaTeX) / صياغة المعادلات والرموز الرياضية
+--------------------------------------------------------------------------------
+- Platform yerel (offline) **KaTeX** motoru kullanır.
+- ÜSLÜ İFADELER / الأسس: Asla ham `^` görünmez; LaTeX biçimi kullan (`$2^5$`, `$x^{n+1}$`, `$10^{-3}$`).
+- KÖKLÜ İFADELER / الجذور: Asla `sqrt(...)` veya düz `√` yazma; tam çizgili KaTeX kökü kullan (`$\sqrt{16}$`, `$\sqrt{x^2+1}$`, `$\sqrt[3]{27}$`).
+- KESİRLER / الكسور: Asla yatay `3/4` oranı yazma; dikey kesir kullan (`$\frac{3}{4}$`, `$\frac{2x+1}{x-3}$`).
+- Çarpma işareti olarak `\cdot` veya `·` kullan. 1–4. sınıflarda çıkarma işlemlerinde negatif sonuç üretilmez.
+
+--------------------------------------------------------------------------------
+3. SANAL LABORATUVAR ÖNCELİK KURALI / أولوية المختبرات التفاعلية وتوافقها
+--------------------------------------------------------------------------------
+- ÖNCELİK 1 — HAZIR HARİCİ LABORATUVARLAR (PhET `?locale=tr`, JavaLab, Mathigon Polypad, oPhysics, GeoGebra):
+  * İlgili paragrafla/kavramla **%100 doğrudan eşleşen** bir harici laboratuvar varsa önce onu kullan.
+  * KESİN KURAL: Görevsiz harici laboratuvar YASAKTIR! Her `externalLabs[]` nesnesinde mutlaka 2–3 somut görevden oluşan `"missions": [{ "id", "type": "check"|"numeric"|"mcq", "prompt", "answer"?, "options"?, "answerIndex"?, "unit"? }]` dizisi bulunmalıdır.
+- ÖNCELİK 2 — ÖZEL `sandboxGame` (Free Sandbox + Missions):
+  * Uygun hazır laboratuvar yoksa, o kavrama özel HTML5/Canvas/SVG `sandboxGame` (Serbest Keşif + 2–3 Görev + `JJJ_BRIDGE.step()` / `JJJ_BRIDGE.complete()`) oluştur.
+- UYUM KONTROLÜ: Paragrafla ilgisiz hiçbir laboratuvar eklenmez.
+
+--------------------------------------------------------------------------------
+4. ETKİLEŞİM, DİL VE TELİF KURALLARI / التفاعل واللغة وحقوق النشر
+--------------------------------------------------------------------------------
+- İçerik dili: Türkiye müfredatına uygun akıcı Türkçe (İngilizce ve Arapça derslerinde hedef içerik + `tts` hedef dilde, yönergeler Türkçe).
+- 1–4. sınıf İngilizce için açık dilbilgisi terimi ve fonetik sembol YASAKTIR (Language Chunks + `tts`).
+- Aşama A sonunda `crossword` (`mode: "discovery"`) ile temel kavramları tanıt; ders sonunda `cheatSheetHtml` özet kartını ekle.
+- Eşleştirme (`matchPairs`) etkinliklerinde en az 4 çift kullan (motor derangement ile garanti rastgele dağıtır).
+- Platform adı yalnızca "JJJ"dir; kitaptan birebir metin/sayı kopyalanmaz. Telif: © 2026 Assem Alatrassh.
+- JSON kökünde `"assetManifest"` nesnesini (yeni `.webp` istemleri, `audioScripts`, `interactiveElements`) eksiksiz ver.

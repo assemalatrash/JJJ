@@ -809,14 +809,48 @@
           "url": "https://phet.colorado.edu/tr/simulations/fractions-equality",
           "embedUrl": "https://phet.colorado.edu/sims/html/fractions-equality/latest/fractions-equality_all.html?locale=tr",
           "embeddable": true,
-          "prompt": "Farklı kesir modellerinin denkliğini görsel olarak test et!"
+          "prompt": "Farklı kesir modellerinin denkliğini görsel olarak test et!",
+          "missions": [
+            {
+              "id": "m1",
+              "type": "check",
+              "prompt": "'Kesirler: Eşitlik Laboratuvarı (Türkçe)' laboratuvarını aç ve en az 2 farklı parametreyi değiştirerek gözlem yap."
+            },
+            {
+              "id": "m2",
+              "type": "check",
+              "prompt": "Farklı kesir modellerinin denkliğini görsel olarak test et!"
+            },
+            {
+              "id": "m3",
+              "type": "check",
+              "prompt": "Kendi serbest deneyini (Free Sandbox) kurup bu kazanımı doğrulayan bir örnek oluştur."
+            }
+          ]
         },
         {
           "provider": "Mathigon Polypad",
           "title": "Mathigon Kesir Şeritleri ve Olasılık Çarkı",
           "url": "https://mathigon.org/polypad",
           "embeddable": false,
-          "prompt": "Kesir çubukları, saatler ve olasılık çarklarıyla deney yap!"
+          "prompt": "Kesir çubukları, saatler ve olasılık çarklarıyla deney yap!",
+          "missions": [
+            {
+              "id": "m1",
+              "type": "check",
+              "prompt": "'Mathigon Kesir Şeritleri ve Olasılık Çarkı' laboratuvarını aç ve en az 2 farklı parametreyi değiştirerek gözlem yap."
+            },
+            {
+              "id": "m2",
+              "type": "check",
+              "prompt": "Kesir çubukları, saatler ve olasılık çarklarıyla deney yap!"
+            },
+            {
+              "id": "m3",
+              "type": "check",
+              "prompt": "Kendi serbest deneyini (Free Sandbox) kurup bu kazanımı doğrulayan bir örnek oluştur."
+            }
+          ]
         }
       ],
       "activity": {

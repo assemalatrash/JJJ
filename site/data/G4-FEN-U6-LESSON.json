@@ -352,14 +352,48 @@
           "url": "https://phet.colorado.edu/tr/simulations/circuit-construction-kit-dc",
           "embedUrl": "https://phet.colorado.edu/sims/html/circuit-construction-kit-dc/latest/circuit-construction-kit-dc_all.html?locale=tr",
           "embeddable": true,
-          "prompt": "Pil, kablo, anahtar ve ampul kullanarak kendi elektrik devreni tasarla!"
+          "prompt": "Pil, kablo, anahtar ve ampul kullanarak kendi elektrik devreni tasarla!",
+          "missions": [
+            {
+              "id": "m1",
+              "type": "check",
+              "prompt": "'Devre Kurulum Kiti: DC (Türkçe)' laboratuvarını aç ve en az 2 farklı parametreyi değiştirerek gözlem yap."
+            },
+            {
+              "id": "m2",
+              "type": "check",
+              "prompt": "Pil, kablo, anahtar ve ampul kullanarak kendi elektrik devreni tasarla!"
+            },
+            {
+              "id": "m3",
+              "type": "check",
+              "prompt": "Kendi serbest deneyini (Free Sandbox) kurup bu kazanımı doğrulayan bir örnek oluştur."
+            }
+          ]
         },
         {
           "provider": "JavaLab",
           "title": "JavaLab Elektrik Devresi Simülasyonları",
           "url": "https://javalab.org/en/category/electricity_en/",
           "embeddable": false,
-          "prompt": "Elektrik akımı ve devre elemanlarını interaktif olarak keşfet!"
+          "prompt": "Elektrik akımı ve devre elemanlarını interaktif olarak keşfet!",
+          "missions": [
+            {
+              "id": "m1",
+              "type": "check",
+              "prompt": "'JavaLab Elektrik Devresi Simülasyonları' laboratuvarını aç ve en az 2 farklı parametreyi değiştirerek gözlem yap."
+            },
+            {
+              "id": "m2",
+              "type": "check",
+              "prompt": "Elektrik akımı ve devre elemanlarını interaktif olarak keşfet!"
+            },
+            {
+              "id": "m3",
+              "type": "check",
+              "prompt": "Kendi serbest deneyini (Free Sandbox) kurup bu kazanımı doğrulayan bir örnek oluştur."
+            }
+          ]
         }
       ],
       "activity": {

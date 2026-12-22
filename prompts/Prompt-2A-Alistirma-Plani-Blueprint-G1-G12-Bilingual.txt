@@ -1,0 +1,57 @@
+================================================================================
+JJJ PLATFORMU (V3) — BÖLÜM 2A: ALIŞTIRMA MİMARİ PLANI (EXERCISE BLUEPRINT — 1.–12. SINIF)
+منصة JJJ (الإصدار 3) — القسم 2A: برومبت تخطيط التمارين (المرحلة الأولى قبل البناء)
+© 2026 Assem Alatrassh. Tüm hakları saklıdır.
+================================================================================
+
+[TR] AMAÇ / [AR] الهدف:
+Eski tek-seferlik toplu JSON üretimini BIRAK! Bu aşamada ders kitabındaki HER BİR alıştırmayı/etkinliği tek tek analiz et ve her biri için en yüksek etkileşimli oyun/laboratuvar mekaniğini seçen bir **Alıştırma Mimari Planı (Blueprint JSON)** üret.
+توقف عن التوليد العشوائي بالجملة على مستوى الكتاب! في هذه المرحلة حلّل كل تمرين في الكتاب على حدة، وأخرج **خريطة تصميم تفاعلية (Blueprint JSON)** تحدد الميكانيكا التفاعلية المناسبة لكل تمرين بعينه قبل البدء ببنائه في المرحلة 2B.
+
+--------------------------------------------------------------------------------
+1. KESİN YASAKLAR (SAHTE OYUNLARA SON!) / ممنوعات قاطعة
+--------------------------------------------------------------------------------
+- "Hayal et ki zar attın / hayal et ki abaküs yaptın" deyip altına `numeric` veya `mcq` kutusu koymak KESİNLİKLE YASAKTIR!
+  (يُمنع منعاً باتاً كتابة "تخيّل أنك رميت النرد / صنعت عداداً" ثم وضع صندوق رقم أو اختيار من متعدد!)
+- `PRACTICE` paketinde `mcq` + `tf` toplam oranı en fazla **%20** olabilir (bunlar ağırlıklı olarak `QUIZ` içindir).
+- En az **%60–75** oranında gerçek etkileşimli deneyimler seçilmelidir:
+  1) **ÖNCELİK 1 — Hazır Harici Laboratuvar (`externalLabWithMissions`):** PhET (`?locale=tr`), JavaLab, Mathigon Polypad, oPhysics veya GeoGebra'da o paragrafa **%100 uyan** bir simülasyon varsa onu seç ve 2–3 ölçülebilir gözlem görevi (`missions[]`) tasarla.
+  2) **ÖNCELİK 2 — Özel Etkileşimli Oyun & Serbest Sandbox (`sandboxGame`):** Uygun harici laboratuvar yoksa, o alıştırmaya özel sürükle-bırak/dokunmatik Canvas veya SVG oyunu tasarla:
+     * Zorunlu Sekme 1: **Free Sandbox (Serbest Keşif)** — Öğrenci tüm nesneleri özgürce deneyebilir.
+     * Zorunlu Sekme 2: **Missions (Görevler 1 → 2 → 3)** — Kolaydan zora 3 somut, doğrulanabilir görev.
+  3) **Görsel Etkileşimli Türler:** `matchPairs` (sürükle-bırak + SVG çizgili, rastgele dağıtımlı), `sortBuckets`, `wordOrder`, `crossword` (`mode: "definition"`), `conceptPuzzle` (`mode: "definition"`), `problem3line`.
+
+--------------------------------------------------------------------------------
+2. GÖRSEL STİL VE MATEMATİK KURALLARI / الأسلوب البصري والرياضيات
+--------------------------------------------------------------------------------
+- 1.–4. Sınıf: **Modern Flat Vector** (%100 metinsiz, 16:9 `.webp`).
+- 5.–12. Sınıf: **Modern Isometric 2.5D EdTech** (%100 metinsiz, 16:9 `.webp`).
+- Tüm üsler, kökler ve kesirler KaTeX LaTeX formatında yazılır (`$2^5$`, `$\sqrt{x^2+1}$`, `$\frac{3}{4}$`).
+
+--------------------------------------------------------------------------------
+3. ÇIKTI FORMATI (BLUEPRINT JSON) / شكل المخرج المطلوب
+--------------------------------------------------------------------------------
+Yalnızca geçerli JSON üret:
+```json
+{
+  "unitKey": "G9-MAT-U1",
+  "grade": "9",
+  "subjectId": "MAT",
+  "visualStyle": "Modern Isometric 2.5D EdTech",
+  "exercises": [
+    {
+      "order": 1,
+      "bookExerciseTopic": "Kitaptaki ilgili alıştırmanın özgünleştirilmiş konusu",
+      "mechanic": "externalLabWithMissions | sandboxGame | matchPairs | sortBuckets | crossword | conceptPuzzle | problem3line",
+      "whyThisMechanic": "Bu mekanik bu alıştırmaya neden tam uyuyor?",
+      "externalLabCandidate": { "provider": "PhET|GeoGebra|...", "title": "...", "url": "https://...", "exactTopicMatch": true },
+      "sandboxSpec": {
+        "interactionType": "drag-and-drop / canvas-manipulative / board-game / circuit-builder / graph-explorer",
+        "freeSandboxTools": ["Öğrencinin serbestçe yapabileceği eylemler"],
+        "missions": ["Görev 1", "Görev 2", "Görev 3"]
+      },
+      "visualPrompt": "100% TEXT-FREE 16:9 image prompt matching visualStyle"
+    }
+  ]
+}
+```

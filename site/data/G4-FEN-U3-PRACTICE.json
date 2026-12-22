@@ -700,14 +700,48 @@
           "url": "https://phet.colorado.edu/tr/simulations/gravity-and-orbits",
           "embedUrl": "https://phet.colorado.edu/sims/html/gravity-and-orbits/latest/gravity-and-orbits_all.html?locale=tr",
           "embeddable": true,
-          "prompt": "Dünya'nın Güneş etrafındaki dolanma yörüngesini canlı olarak gözlemle!"
+          "prompt": "Dünya'nın Güneş etrafındaki dolanma yörüngesini canlı olarak gözlemle!",
+          "missions": [
+            {
+              "id": "m1",
+              "type": "check",
+              "prompt": "'Kütle Çekimi ve Yörüngeler (Türkçe)' laboratuvarını aç ve en az 2 farklı parametreyi değiştirerek gözlem yap."
+            },
+            {
+              "id": "m2",
+              "type": "check",
+              "prompt": "Dünya'nın Güneş etrafındaki dolanma yörüngesini canlı olarak gözlemle!"
+            },
+            {
+              "id": "m3",
+              "type": "check",
+              "prompt": "Kendi serbest deneyini (Free Sandbox) kurup bu kazanımı doğrulayan bir örnek oluştur."
+            }
+          ]
         },
         {
           "provider": "JavaLab",
           "title": "JavaLab Yer Bilimleri ve Astronomi",
           "url": "https://javalab.org/en/category/earth_science_en/",
           "embeddable": false,
-          "prompt": "Dünya'nın hareketleri ve gök olaylarını etkileşimli modellerle keşfet!"
+          "prompt": "Dünya'nın hareketleri ve gök olaylarını etkileşimli modellerle keşfet!",
+          "missions": [
+            {
+              "id": "m1",
+              "type": "check",
+              "prompt": "'JavaLab Yer Bilimleri ve Astronomi' laboratuvarını aç ve en az 2 farklı parametreyi değiştirerek gözlem yap."
+            },
+            {
+              "id": "m2",
+              "type": "check",
+              "prompt": "Dünya'nın hareketleri ve gök olaylarını etkileşimli modellerle keşfet!"
+            },
+            {
+              "id": "m3",
+              "type": "check",
+              "prompt": "Kendi serbest deneyini (Free Sandbox) kurup bu kazanımı doğrulayan bir örnek oluştur."
+            }
+          ]
         }
       ],
       "activity": {

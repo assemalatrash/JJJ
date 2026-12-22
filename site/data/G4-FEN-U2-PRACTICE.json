@@ -710,7 +710,24 @@
           "title": "JavaLab Beslenme ve Sindirim Simülasyonları",
           "url": "https://javalab.org/en/category/biology_en/",
           "embeddable": false,
-          "prompt": "Besinlerin vücudumuzdaki yolculuğunu interaktif simülasyonlarla incele!"
+          "prompt": "Besinlerin vücudumuzdaki yolculuğunu interaktif simülasyonlarla incele!",
+          "missions": [
+            {
+              "id": "m1",
+              "type": "check",
+              "prompt": "'JavaLab Beslenme ve Sindirim Simülasyonları' laboratuvarını aç ve en az 2 farklı parametreyi değiştirerek gözlem yap."
+            },
+            {
+              "id": "m2",
+              "type": "check",
+              "prompt": "Besinlerin vücudumuzdaki yolculuğunu interaktif simülasyonlarla incele!"
+            },
+            {
+              "id": "m3",
+              "type": "check",
+              "prompt": "Kendi serbest deneyini (Free Sandbox) kurup bu kazanımı doğrulayan bir örnek oluştur."
+            }
+          ]
         }
       ],
       "activity": {

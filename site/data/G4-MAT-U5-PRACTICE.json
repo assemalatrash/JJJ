@@ -773,7 +773,24 @@
           "title": "Mathigon Geometri, İletki ve Simetri",
           "url": "https://mathigon.org/polypad",
           "embeddable": false,
-          "prompt": "Üçgenler, açılar, küp açınımları ve simetri aynalarıyla özgürce tasarla!"
+          "prompt": "Üçgenler, açılar, küp açınımları ve simetri aynalarıyla özgürce tasarla!",
+          "missions": [
+            {
+              "id": "m1",
+              "type": "check",
+              "prompt": "'Mathigon Geometri, İletki ve Simetri' laboratuvarını aç ve en az 2 farklı parametreyi değiştirerek gözlem yap."
+            },
+            {
+              "id": "m2",
+              "type": "check",
+              "prompt": "Üçgenler, açılar, küp açınımları ve simetri aynalarıyla özgürce tasarla!"
+            },
+            {
+              "id": "m3",
+              "type": "check",
+              "prompt": "Kendi serbest deneyini (Free Sandbox) kurup bu kazanımı doğrulayan bir örnek oluştur."
+            }
+          ]
         }
       ],
       "activity": {
