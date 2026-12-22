@@ -4,8 +4,8 @@
   "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
   "totalGrades": 2,
   "totalSubjects": 8,
-  "totalUnits": 61,
-  "totalModuleFiles": 183,
+  "totalUnits": 57,
+  "totalModuleFiles": 171,
   "files": [
     "data/G4-MAT-U1-LESSON.json",
     "data/G4-MAT-U1-PRACTICE.json",
@@ -177,19 +177,7 @@
     "data/G4-TRF-U4-QUIZ.json",
     "data/G9-MAT-U1-LESSON.json",
     "data/G9-MAT-U1-PRACTICE.json",
-    "data/G9-MAT-U1-QUIZ.json",
-    "data/G9-MAT-U2-LESSON.json",
-    "data/G9-MAT-U2-PRACTICE.json",
-    "data/G9-MAT-U2-QUIZ.json",
-    "data/G9-MAT-U3-LESSON.json",
-    "data/G9-MAT-U3-PRACTICE.json",
-    "data/G9-MAT-U3-QUIZ.json",
-    "data/G9-MAT-U4-LESSON.json",
-    "data/G9-MAT-U4-PRACTICE.json",
-    "data/G9-MAT-U4-QUIZ.json",
-    "data/G9-MAT-U5-LESSON.json",
-    "data/G9-MAT-U5-PRACTICE.json",
-    "data/G9-MAT-U5-QUIZ.json"
+    "data/G9-MAT-U1-QUIZ.json"
   ],
   "units": [
     {
@@ -1370,78 +1358,24 @@
     },
     {
       "unitKey": "G9-MAT-U1",
-      "title": "1. Tema (Bölüm 1): Üslü-Köklü İfadeler ve Sayı Aralıkları",
+      "grade": "9",
+      "subjectId": "MAT",
+      "subjectName": "Matematik",
+      "unit": 1,
+      "lang": "tr",
+      "title": "1. Tema: Sayılar",
+      "description": "Üslü ve köklü gösterimler, bilimsel gösterim, gerçek sayı aralıkları, küme işlemleri, sayı kümelerinin özellikleri, mantık bağlaçları ve cebirsel özdeşlikler.",
+      "coverImage": "assets/img/g9_mat_u1_scales.webp",
+      "modules": {
+        "lesson": "data/G9-MAT-U1-LESSON.json",
+        "practice": "data/G9-MAT-U1-PRACTICE.json",
+        "quiz": "data/G9-MAT-U1-QUIZ.json"
+      },
       "weeks": [
         1,
-        4
+        7
       ],
-      "lessonFile": "data/G9-MAT-U1-LESSON.json",
-      "practiceFile": "data/G9-MAT-U1-PRACTICE.json",
-      "quizFile": "data/G9-MAT-U1-QUIZ.json",
-      "grade": "9",
-      "subjectId": "MAT",
-      "subjectName": "Matematik",
-      "lang": "tr"
-    },
-    {
-      "unitKey": "G9-MAT-U2",
-      "title": "1. Tema (Bölüm 2): Sayı Kümeleri, Mantık ve Özdeşlikler",
-      "weeks": [
-        5,
-        8
-      ],
-      "lessonFile": "data/G9-MAT-U2-LESSON.json",
-      "practiceFile": "data/G9-MAT-U2-PRACTICE.json",
-      "quizFile": "data/G9-MAT-U2-QUIZ.json",
-      "grade": "9",
-      "subjectId": "MAT",
-      "subjectName": "Matematik",
-      "lang": "tr"
-    },
-    {
-      "unitKey": "G9-MAT-U3",
-      "title": "2. Tema (Bölüm 1): Doğrusal Fonksiyonlar",
-      "weeks": [
-        9,
-        12
-      ],
-      "lessonFile": "data/G9-MAT-U3-LESSON.json",
-      "practiceFile": "data/G9-MAT-U3-PRACTICE.json",
-      "quizFile": "data/G9-MAT-U3-QUIZ.json",
-      "grade": "9",
-      "subjectId": "MAT",
-      "subjectName": "Matematik",
-      "lang": "tr"
-    },
-    {
-      "unitKey": "G9-MAT-U4",
-      "title": "2. Tema (Bölüm 2): Mutlak Değer Fonksiyonu ve Eşitsizlikler",
-      "weeks": [
-        13,
-        16
-      ],
-      "lessonFile": "data/G9-MAT-U4-LESSON.json",
-      "practiceFile": "data/G9-MAT-U4-PRACTICE.json",
-      "quizFile": "data/G9-MAT-U4-QUIZ.json",
-      "grade": "9",
-      "subjectId": "MAT",
-      "subjectName": "Matematik",
-      "lang": "tr"
-    },
-    {
-      "unitKey": "G9-MAT-U5",
-      "title": "3. Tema: Geometrik Şekiller (Üçgende Açı-Kenar)",
-      "weeks": [
-        17,
-        18
-      ],
-      "lessonFile": "data/G9-MAT-U5-LESSON.json",
-      "practiceFile": "data/G9-MAT-U5-PRACTICE.json",
-      "quizFile": "data/G9-MAT-U5-QUIZ.json",
-      "grade": "9",
-      "subjectId": "MAT",
-      "subjectName": "Matematik",
-      "lang": "tr"
+      "edition": "2026-2027 Güncel Ders Kitabı"
     }
   ],
   "curriculumYear": "2026-2027",

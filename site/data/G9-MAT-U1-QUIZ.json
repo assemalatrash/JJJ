@@ -1,178 +1,293 @@
 {
   "meta": {
-    "title": "1. Tema (Bölüm 1) Değerlendirme Sınavı",
-    "grade": "9",
-    "subject": "Matematik",
-    "subjectId": "MAT",
-    "lang": "tr",
     "unitKey": "G9-MAT-U1",
-    "theme": "1. Tema — Sayılar",
-    "outcomes": [
-      "MAT.9.1.1",
-      "MAT.9.1.2"
-    ],
-    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "grade": "9",
+    "subjectId": "MAT",
+    "subject": "Matematik",
+    "lang": "tr",
+    "title": "1. Tema: Sayılar — Değerlendirme Sınavı",
+    "durationMinutes": 40,
     "maxAttempts": 4,
-    "durationMinutes": 30,
-    "instructions": "Toplam 100 puanlık 10 soru. Her soru için dikkatlice işlem yap ve yanıtını kontrol et."
+    "instructions": "Bu sınav, resmî yazılı senaryo ilkelerine uygun 4 gerçek yaşam senaryosu ve toplam 100 puan üzerinden hazırlanmıştır. Her soruda görsel, şema veya tablo verilerini dikkatle incele; en fazla 4 denemede puanını yükseltebilirsin!",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır."
   },
   "sections": [
     {
-      "title": "Bölüm A: Üslü ve Köklü İfadeler (MAT.9.1.1)",
-      "subtitle": "50 Puan — 5 Soru",
+      "title": "Senaryo 1: Güneş Enerjisi ve Nanoteknoloji Ölçekleri (MAT.9.1.1)",
+      "subtitle": "Üslü ifadeler, bilimsel gösterim, köklü sayılar ve eşlenik ile modelleme (30 Puan)",
       "questions": [
         {
-          "id": "u1_q1",
+          "id": "Q1",
           "type": "mcq",
           "points": 10,
-          "prompt": "`(3^4 · 9^2) / 27^2` işleminin sonucu aşağıdakilerden hangisidir?",
-          "svgHtml": "<svg viewBox=\"0 0 640 210\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:14px;background:#0f172a;display:block;margin:0 auto;\">\n    <text x=\"320\" y=\"34\" fill=\"#f8fafc\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\">Köklü Gösterim ↔ Rasyonel Üs Köprüsü</text>\n    <rect x=\"44\" y=\"56\" width=\"215\" height=\"106\" rx=\"14\" fill=\"#1e293b\" stroke=\"#38bdf8\" stroke-width=\"2\"/>\n    <text x=\"151\" y=\"96\" fill=\"#38bdf8\" font-size=\"26\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\">ⁿ√(aᵐ)</text>\n    <text x=\"151\" y=\"136\" fill=\"#cbd5e1\" font-size=\"15\" text-anchor=\"middle\" font-family=\"monospace\">Taban = 3</text>\n    <path d=\"M 272 108 L 368 108\" stroke=\"#f59e0b\" stroke-width=\"4\"/>\n    <polygon points=\"374,108 360,100 360,116\" fill=\"#f59e0b\"/>\n    <polygon points=\"266,108 280,100 280,116\" fill=\"#f59e0b\"/>\n    <text x=\"320\" y=\"94\" fill=\"#fbbf24\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\">m / n</text>\n    <rect x=\"381\" y=\"56\" width=\"215\" height=\"106\" rx=\"14\" fill=\"#1e293b\" stroke=\"#10b981\" stroke-width=\"2\"/>\n    <text x=\"488\" y=\"96\" fill=\"#10b981\" font-size=\"26\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\">a^(m/n)</text>\n    <text x=\"488\" y=\"136\" fill=\"#cbd5e1\" font-size=\"15\" text-anchor=\"middle\" font-family=\"monospace\">3^m · 3^n = 3^(m+n)</text>\n    <text x=\"320\" y=\"192\" fill=\"#94a3b8\" font-size=\"13\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\">Kök derecesi paydaya, iç kuvvet paya yazılır (a &gt; 0, n ≥ 2).</text>\n    </svg>",
+          "image": "assets/img/g9_mat_u1_scales.webp",
+          "imageCaption": "Nanoteknolojik güneş paneli katmanlarının bilimsel ölçek analizi",
+          "tableHtml": "<table class='data-table'><thead><tr><th>Panel Katmanı</th><th>Kalınlık (metre)</th></tr></thead><tbody><tr><td>Koruyucu Cam</td><td>3,2 · 10^-3</td></tr><tr><td>Silikon Hücre</td><td>1,6 · 10^-4</td></tr><tr><td>Nano Kaplama</td><td>8 · 10^-8</td></tr></tbody></table>",
+          "prompt": "Tablodaki verilere göre Koruyucu Cam katmanının kalınlığı, Nano Kaplama kalınlığının kaç katıdır?",
           "options": [
-            "`3`",
-            "`9`",
-            "`27`",
-            "`81`"
+            "4 · 10^3",
+            "4 · 10^4",
+            "4 · 10^5",
+            "2,5 · 10^4"
           ],
           "answerIndex": 1,
-          "hint": "`9 = 3^2` ve `27 = 3^3` yazarak tüm ifadeyi 3 tabanında topla.",
-          "explanation": "`(3^4 · 3^4) / 3^6 = 3^8 / 3^6 = 3^2 = 9`."
+          "explanation": "(3,2 · 10^-3) / (8 · 10^-8) = (32 · 10^-4) / (8 · 10^-8) = 4 · 10^4 kat olur."
         },
         {
-          "id": "u1_q2",
+          "id": "Q2",
           "type": "numeric",
           "points": 10,
-          "prompt": "`27^(2/3) + 16^(1/2)` işleminin sonucu kaçtır?",
-          "svgHtml": "<svg viewBox=\"0 0 640 210\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:14px;background:#0f172a;display:block;margin:0 auto;\">\n    <text x=\"320\" y=\"34\" fill=\"#f8fafc\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\">Köklü Gösterim ↔ Rasyonel Üs Köprüsü</text>\n    <rect x=\"44\" y=\"56\" width=\"215\" height=\"106\" rx=\"14\" fill=\"#1e293b\" stroke=\"#38bdf8\" stroke-width=\"2\"/>\n    <text x=\"151\" y=\"96\" fill=\"#38bdf8\" font-size=\"26\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\">ⁿ√(aᵐ)</text>\n    <text x=\"151\" y=\"136\" fill=\"#cbd5e1\" font-size=\"15\" text-anchor=\"middle\" font-family=\"monospace\">∛(27²) + √16</text>\n    <path d=\"M 272 108 L 368 108\" stroke=\"#f59e0b\" stroke-width=\"4\"/>\n    <polygon points=\"374,108 360,100 360,116\" fill=\"#f59e0b\"/>\n    <polygon points=\"266,108 280,100 280,116\" fill=\"#f59e0b\"/>\n    <text x=\"320\" y=\"94\" fill=\"#fbbf24\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\">m / n</text>\n    <rect x=\"381\" y=\"56\" width=\"215\" height=\"106\" rx=\"14\" fill=\"#1e293b\" stroke=\"#10b981\" stroke-width=\"2\"/>\n    <text x=\"488\" y=\"96\" fill=\"#10b981\" font-size=\"26\" font-weight=\"800\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\">a^(m/n)</text>\n    <text x=\"488\" y=\"136\" fill=\"#cbd5e1\" font-size=\"15\" text-anchor=\"middle\" font-family=\"monospace\">a^(m/n)</text>\n    <text x=\"320\" y=\"192\" fill=\"#94a3b8\" font-size=\"13\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\">Kök derecesi paydaya, iç kuvvet paya yazılır (a &gt; 0, n ≥ 2).</text>\n    </svg>",
-          "answer": 13,
-          "tolerance": 0,
-          "hint": "`27^(2/3) = (3^3)^(2/3) = 9` ve `16^(1/2) = 4`.",
-          "explanation": "`9 + 4 = 13` bulunur."
+          "svgHtml": "<svg viewBox=\"0 0 560 185\" width=\"100%\" style=\"max-width:560px;border-radius:14px;background:#0f172a;\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect x=\"110\" y=\"42\" width=\"340\" height=\"104\" rx=\"10\" fill=\"rgba(37,99,235,0.28)\" stroke=\"#38bdf8\" stroke-width=\"3\"/>\n  <line x1=\"195\" y1=\"42\" x2=\"195\" y2=\"146\" stroke=\"rgba(56,189,248,0.4)\" stroke-width=\"1.5\"/>\n  <line x1=\"280\" y1=\"42\" x2=\"280\" y2=\"146\" stroke=\"rgba(56,189,248,0.4)\" stroke-width=\"1.5\"/>\n  <line x1=\"365\" y1=\"42\" x2=\"365\" y2=\"146\" stroke=\"rgba(56,189,248,0.4)\" stroke-width=\"1.5\"/>\n  <line x1=\"110\" y1=\"94\" x2=\"450\" y2=\"94\" stroke=\"rgba(56,189,248,0.4)\" stroke-width=\"1.5\"/>\n  <text x=\"280\" y=\"30\" fill=\"#fbbf24\" font-size=\"16\" font-weight=\"900\" text-anchor=\"middle\">Uzun Kenar = √72 cm</text>\n  <text x=\"505\" y=\"99\" fill=\"#34d399\" font-size=\"15\" font-weight=\"900\" text-anchor=\"middle\">√32 cm</text>\n  <text x=\"280\" y=\"170\" fill=\"#cbd5e1\" font-size=\"12\" text-anchor=\"middle\">Yüksek Verimli Dikdörtgen Güneş Hücresi Modülü</text>\n</svg>",
+          "prompt": "Şekildeki dikdörtgen güneş hücresinin uzun kenarı √72 cm, kısa kenarı √32 cm'dir. Bu hücrenin çevresi k√2 cm olduğuna göre k tam sayısı kaçtır?",
+          "answer": 20,
+          "tolerance": 0.01,
+          "unit": "katsayı (k)",
+          "explanation": "√72 = 6√2 ve √32 = 4√2'dir. Çevre = 2 · (6√2 + 4√2) = 2 · 10√2 = 20√2 cm ⟹ k = 20."
         },
         {
-          "id": "u1_q3",
-          "type": "mcq",
+          "id": "Q3",
+          "type": "problem3line",
           "points": 10,
-          "prompt": "`√98 − √32 + √18` işleminin sonucu kaçtır?",
-          "image": "assets/img/g9_mat_u1_hero.webp",
-          "imageCaption": "Kök içi sayıları tam kare çarpanlarına ayırarak sadeleştir.",
-          "options": [
-            "`4√2`",
-            "`6√2`",
-            "`8√2`",
-            "`10√2`"
+          "svgHtml": "<svg viewBox=\"0 0 640 192\" width=\"100%\" style=\"max-width:640px;border-radius:14px;background:#0f172a;\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect x=\"16\" y=\"28\" width=\"174\" height=\"114\" rx=\"12\" fill=\"#1e293b\" stroke=\"#38bdf8\" stroke-width=\"2\"/>\n  <text x=\"103\" y=\"58\" fill=\"#38bdf8\" font-size=\"12\" font-weight=\"800\" text-anchor=\"middle\">1. İfade</text>\n  <text x=\"103\" y=\"92\" fill=\"#fff\" font-size=\"17\" font-weight=\"900\" text-anchor=\"middle\">6 / (√5 − √2)</text>\n  <text x=\"103\" y=\"122\" fill=\"#94a3b8\" font-size=\"11\" text-anchor=\"middle\">Payda irrasyonel</text>\n  <text x=\"206\" y=\"92\" fill=\"#fbbf24\" font-size=\"22\" font-weight=\"900\" text-anchor=\"middle\">→</text>\n  <rect x=\"222\" y=\"28\" width=\"212\" height=\"114\" rx=\"12\" fill=\"#1e293b\" stroke=\"#f59e0b\" stroke-width=\"2\"/>\n  <text x=\"328\" y=\"58\" fill=\"#fbbf24\" font-size=\"12\" font-weight=\"800\" text-anchor=\"middle\">2. Eşlenikle Genişlet</text>\n  <text x=\"328\" y=\"90\" fill=\"#fff\" font-size=\"15.5\" font-weight=\"800\" text-anchor=\"middle\">· (√5 + √2)</text>\n  <text x=\"328\" y=\"122\" fill=\"#fde68a\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\">Payda: (√5)² − (√2)² = 3</text>\n  <text x=\"450\" y=\"92\" fill=\"#10b981\" font-size=\"22\" font-weight=\"900\" text-anchor=\"middle\">→</text>\n  <rect x=\"466\" y=\"28\" width=\"158\" height=\"114\" rx=\"12\" fill=\"rgba(16,185,129,0.2)\" stroke=\"#10b981\" stroke-width=\"2.5\"/>\n  <text x=\"545\" y=\"58\" fill=\"#34d399\" font-size=\"12\" font-weight=\"800\" text-anchor=\"middle\">3. Sade Sonuç</text>\n  <text x=\"545\" y=\"94\" fill=\"#fff\" font-size=\"17\" font-weight=\"900\" text-anchor=\"middle\">2(√5 + √2)</text>\n  <text x=\"545\" y=\"122\" fill=\"#a7f3d0\" font-size=\"11\" text-anchor=\"middle\">Payda rasyonel (1)</text>\n  <text x=\"320\" y=\"170\" fill=\"#cbd5e1\" font-size=\"12\" text-anchor=\"middle\">(√a − √b) ile (√a + √b) birbirinin eşleniğidir: çarpımları a − b olur.</text>\n</svg>",
+          "prompt": "Bir optik deneyde ışın yoğunluğu I = 10 / (√7 − √2) − 2√7 formülüyle hesaplanıyor. Eşlenik kullanarak I / √2 oranını 3 adımda bul:",
+          "line1": [
+            {
+              "t": "text",
+              "v": "10 / (√7 − √2) paydası"
+            },
+            {
+              "t": "slot",
+              "id": "q3_conj",
+              "options": [
+                "√7 + √2",
+                "√7 − √2",
+                "√5",
+                "7 + 2"
+              ],
+              "answer": "√7 + √2"
+            },
+            {
+              "t": "text",
+              "v": "ile genişletilir."
+            }
           ],
-          "answerIndex": 1,
-          "hint": "`98 = 49·2`, `32 = 16·2`, `18 = 9·2`.",
-          "explanation": "`7√2 − 4√2 + 3√2 = 6√2`."
-        },
-        {
-          "id": "u1_q4",
-          "type": "mcq",
-          "points": 10,
-          "prompt": "`10 / (√7 + √2)` kesrinin paydası rasyonel yapıldığında elde edilen ifade hangisidir?",
-          "tableHtml": "<table class='jjj-table'><thead><tr><th>Kesir</th><th>İpucu</th></tr></thead><tbody><tr><td>`10 / (√7 + √2)`</td><td>Eşlenik ile genişlet</td></tr></tbody></table>",
-          "options": [
-            "`2(√7 − √2)`",
-            "`5(√7 − √2)`",
-            "`2(√7 + √2)`",
-            "`√7 − √2`"
+          "line2": [
+            {
+              "t": "text",
+              "v": "Payda = 7 − 2 ="
+            },
+            {
+              "t": "input",
+              "id": "q3_den",
+              "answer": "5"
+            },
+            {
+              "t": "text",
+              "v": "⟹ I = 2(√7 + √2) − 2√7 = 2√2"
+            }
           ],
-          "answerIndex": 0,
-          "hint": "Paydayı `√7 − √2` ile çarpınca `7 − 2 = 5` olur.",
-          "explanation": "`10(√7 − √2) / 5 = 2(√7 − √2)`."
-        },
-        {
-          "id": "u1_q5",
-          "type": "tf",
-          "points": 10,
-          "prompt": "`0,0000075` sayısının bilimsel gösterimi `7,5 · 10^(-6)` şeklindedir.",
-          "image": "assets/img/g9_mat_u1_hero.webp",
-          "imageCaption": "Virgülün sağa kaydığı basamak sayısı negatif üssü verir.",
-          "answer": true,
-          "hint": "Virgülü 7 ile 5 arasına getirmek için kaç basamak sağa kaydırıyorsun?",
-          "explanation": "Doğru! Virgül 6 basamak sağa kaydığı için `7,5 · 10^(-6)` olur."
+          "line3": {
+            "label": "I / √2 =",
+            "answer": 2,
+            "tolerance": 0.01,
+            "unit": "birim",
+            "unitOptions": [
+              "birim",
+              "cm²",
+              "°C",
+              "katman"
+            ]
+          },
+          "explanation": "10(√7+√2)/5 − 2√7 = 2√7 + 2√2 − 2√7 = 2√2 olur. Buradan I / √2 = 2 bulunur."
         }
       ]
     },
     {
-      "title": "Bölüm B: Gerçek Sayı Aralıkları ve Küme İşlemleri (MAT.9.1.2)",
-      "subtitle": "50 Puan — 5 Soru",
+      "title": "Senaryo 2: Akıllı Sera İklimlendirme Aralıkları (MAT.9.1.2)",
+      "subtitle": "Gerçek sayı aralıkları, küme işlemleri ve mutlak değer toleransları (25 Puan)",
       "questions": [
         {
-          "id": "u1_q6",
+          "id": "Q4",
           "type": "mcq",
           "points": 10,
-          "prompt": "`A = [−4, 3)` ve `B = (−1, 6]` için `A ∩ B` aralığı hangisidir?",
-          "svgHtml": "<svg viewBox=\"0 0 640 200\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:14px;background:#0f172a;display:block;margin:0 auto;\"><text x=\"320\" y=\"36\" fill=\"#f8fafc\" font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\">A = [−4, 3) ve B = (−1, 6]</text><line x1=\"40\" y1=\"140\" x2=\"600\" y2=\"140\" stroke=\"#64748b\" stroke-width=\"3\"/><polygon points=\"602,140 590,134 590,146\" fill=\"#64748b\"/><polygon points=\"38,140 50,134 50,146\" fill=\"#64748b\"/><line x1=\"64\" y1=\"133\" x2=\"64\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"64\" y=\"166\" fill=\"#cbd5e1\" font-size=\"12\" text-anchor=\"middle\" font-family=\"monospace\">-8</text><line x1=\"96\" y1=\"133\" x2=\"96\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"128\" y1=\"133\" x2=\"128\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"128\" y=\"166\" fill=\"#cbd5e1\" font-size=\"12\" text-anchor=\"middle\" font-family=\"monospace\">-6</text><line x1=\"160\" y1=\"133\" x2=\"160\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"192\" y1=\"133\" x2=\"192\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"192\" y=\"166\" fill=\"#cbd5e1\" font-size=\"12\" text-anchor=\"middle\" font-family=\"monospace\">-4</text><line x1=\"224\" y1=\"133\" x2=\"224\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"256\" y1=\"133\" x2=\"256\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"256\" y=\"166\" fill=\"#cbd5e1\" font-size=\"12\" text-anchor=\"middle\" font-family=\"monospace\">-2</text><line x1=\"288\" y1=\"133\" x2=\"288\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"320\" y1=\"133\" x2=\"320\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"320\" y=\"166\" fill=\"#cbd5e1\" font-size=\"12\" text-anchor=\"middle\" font-family=\"monospace\">0</text><line x1=\"352\" y1=\"133\" x2=\"352\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"384\" y1=\"133\" x2=\"384\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"384\" y=\"166\" fill=\"#cbd5e1\" font-size=\"12\" text-anchor=\"middle\" font-family=\"monospace\">2</text><line x1=\"416\" y1=\"133\" x2=\"416\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"448\" y1=\"133\" x2=\"448\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"448\" y=\"166\" fill=\"#cbd5e1\" font-size=\"12\" text-anchor=\"middle\" font-family=\"monospace\">4</text><line x1=\"480\" y1=\"133\" x2=\"480\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"512\" y1=\"133\" x2=\"512\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"512\" y=\"166\" fill=\"#cbd5e1\" font-size=\"12\" text-anchor=\"middle\" font-family=\"monospace\">6</text><line x1=\"544\" y1=\"133\" x2=\"544\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"576\" y1=\"133\" x2=\"576\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"576\" y=\"166\" fill=\"#cbd5e1\" font-size=\"12\" text-anchor=\"middle\" font-family=\"monospace\">8</text><rect x=\"192\" y=\"122\" width=\"320\" height=\"36\" fill=\"#f59e0b\" fill-opacity=\"0.22\" rx=\"6\"/><line x1=\"192\" y1=\"140\" x2=\"512\" y2=\"140\" stroke=\"#f59e0b\" stroke-width=\"6\"/><circle cx=\"192\" cy=\"140\" r=\"8\" fill=\"#f59e0b\" stroke=\"#f59e0b\" stroke-width=\"3\"/><circle cx=\"512\" cy=\"140\" r=\"8\" fill=\"#f59e0b\" stroke=\"#f59e0b\" stroke-width=\"3\"/></svg>",
+          "image": "assets/img/g9_mat_u1_intervals_lab.webp",
+          "imageCaption": "Akıllı sera sensörlerinin ortak güvenli sıcaklık bölgesi",
+          "svgHtml": "<svg viewBox=\"0 0 580 185\" width=\"100%\" style=\"max-width:580px;border-radius:14px;background:#0f172a;\" xmlns=\"http://www.w3.org/2000/svg\">\n  <line x1=\"40\" y1=\"130\" x2=\"540\" y2=\"130\" stroke=\"#64748b\" stroke-width=\"3\"/>\n  <line x1=\"110\" y1=\"54\" x2=\"350\" y2=\"54\" stroke=\"#38bdf8\" stroke-width=\"8\"/>\n  <circle cx=\"110\" cy=\"54\" r=\"7\" fill=\"#38bdf8\"/><circle cx=\"350\" cy=\"54\" r=\"7\" fill=\"#0f172a\" stroke=\"#38bdf8\" stroke-width=\"3\"/>\n  <text x=\"64\" y=\"59\" fill=\"#38bdf8\" font-size=\"13\" font-weight=\"900\">S₁</text>\n  <line x1=\"230\" y1=\"92\" x2=\"470\" y2=\"92\" stroke=\"#10b981\" stroke-width=\"8\"/>\n  <circle cx=\"230\" cy=\"92\" r=\"7\" fill=\"#10b981\"/><circle cx=\"470\" cy=\"92\" r=\"7\" fill=\"#10b981\"/>\n  <text x=\"502\" y=\"97\" fill=\"#34d399\" font-size=\"13\" font-weight=\"900\">S₂</text>\n  <rect x=\"230\" y=\"42\" width=\"120\" height=\"88\" fill=\"rgba(245,158,11,0.18)\" stroke=\"#f59e0b\" stroke-dasharray=\"5,4\"/>\n  <text x=\"110\" y=\"156\" fill=\"#e2e8f0\" font-size=\"13\" font-weight=\"800\" text-anchor=\"middle\">14°C</text>\n  <text x=\"230\" y=\"156\" fill=\"#fbbf24\" font-size=\"13\" font-weight=\"800\" text-anchor=\"middle\">18°C</text>\n  <text x=\"350\" y=\"156\" fill=\"#fbbf24\" font-size=\"13\" font-weight=\"800\" text-anchor=\"middle\">26°C</text>\n  <text x=\"470\" y=\"156\" fill=\"#e2e8f0\" font-size=\"13\" font-weight=\"800\" text-anchor=\"middle\">30°C</text>\n</svg>",
+          "prompt": "Şemada 1. bitki için ideal sıcaklık S₁ = [14, 26) ve 2. bitki için ideal sıcaklık S₂ = [18, 30] verilmiştir. İki bitkinin birlikte sağlıklı yetişebileceği ortak sıcaklık aralığı (S₁ ∩ S₂) hangisidir?",
           "options": [
-            "`[−1, 3]`",
-            "`(−1, 3)`",
-            "`[−4, 6]`",
-            "`(−1, 3]`"
+            "[14, 30]",
+            "(18, 26]",
+            "[18, 26)",
+            "[14, 18)"
           ],
-          "answerIndex": 1,
-          "hint": "Sol uçların büyüğü `−1` (açık), sağ uçların küçüğü `3` (açık).",
-          "explanation": "Her iki aralıkta ortak bölge `(−1, 3)` açık aralığıdır."
+          "answerIndex": 2,
+          "explanation": "18 her iki aralıkta da dahildir (kapalı), 26 ise S₁'de hariçtir (açık). Dolayısıyla S₁ ∩ S₂ = [18, 26) olur."
         },
         {
-          "id": "u1_q7",
-          "type": "mcq",
-          "points": 10,
-          "prompt": "`A = [−2, 5]` ve `B = [1, 7)` aralıkları için `A \\ B` kümesi hangisidir?",
-          "svgHtml": "<svg viewBox=\"0 0 640 200\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:14px;background:#0f172a;display:block;margin:0 auto;\"><text x=\"320\" y=\"36\" fill=\"#f8fafc\" font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\">Fark İşlemi: A \\ B</text><line x1=\"40\" y1=\"140\" x2=\"600\" y2=\"140\" stroke=\"#64748b\" stroke-width=\"3\"/><polygon points=\"602,140 590,134 590,146\" fill=\"#64748b\"/><polygon points=\"38,140 50,134 50,146\" fill=\"#64748b\"/><line x1=\"64\" y1=\"133\" x2=\"64\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"64\" y=\"166\" fill=\"#cbd5e1\" font-size=\"12\" text-anchor=\"middle\" font-family=\"monospace\">-8</text><line x1=\"96\" y1=\"133\" x2=\"96\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"128\" y1=\"133\" x2=\"128\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"128\" y=\"166\" fill=\"#cbd5e1\" font-size=\"12\" text-anchor=\"middle\" font-family=\"monospace\">-6</text><line x1=\"160\" y1=\"133\" x2=\"160\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"192\" y1=\"133\" x2=\"192\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"192\" y=\"166\" fill=\"#cbd5e1\" font-size=\"12\" text-anchor=\"middle\" font-family=\"monospace\">-4</text><line x1=\"224\" y1=\"133\" x2=\"224\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"256\" y1=\"133\" x2=\"256\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"256\" y=\"166\" fill=\"#cbd5e1\" font-size=\"12\" text-anchor=\"middle\" font-family=\"monospace\">-2</text><line x1=\"288\" y1=\"133\" x2=\"288\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"320\" y1=\"133\" x2=\"320\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"320\" y=\"166\" fill=\"#cbd5e1\" font-size=\"12\" text-anchor=\"middle\" font-family=\"monospace\">0</text><line x1=\"352\" y1=\"133\" x2=\"352\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"384\" y1=\"133\" x2=\"384\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"384\" y=\"166\" fill=\"#cbd5e1\" font-size=\"12\" text-anchor=\"middle\" font-family=\"monospace\">2</text><line x1=\"416\" y1=\"133\" x2=\"416\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"448\" y1=\"133\" x2=\"448\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"448\" y=\"166\" fill=\"#cbd5e1\" font-size=\"12\" text-anchor=\"middle\" font-family=\"monospace\">4</text><line x1=\"480\" y1=\"133\" x2=\"480\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"480\" y=\"166\" fill=\"#cbd5e1\" font-size=\"12\" text-anchor=\"middle\" font-family=\"monospace\">5</text><line x1=\"512\" y1=\"133\" x2=\"512\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"512\" y=\"166\" fill=\"#cbd5e1\" font-size=\"12\" text-anchor=\"middle\" font-family=\"monospace\">6</text><line x1=\"544\" y1=\"133\" x2=\"544\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"576\" y1=\"133\" x2=\"576\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"576\" y=\"166\" fill=\"#cbd5e1\" font-size=\"12\" text-anchor=\"middle\" font-family=\"monospace\">8</text><rect x=\"256\" y=\"122\" width=\"224\" height=\"36\" fill=\"#10b981\" fill-opacity=\"0.22\" rx=\"6\"/><line x1=\"256\" y1=\"140\" x2=\"480\" y2=\"140\" stroke=\"#10b981\" stroke-width=\"6\"/><circle cx=\"256\" cy=\"140\" r=\"8\" fill=\"#10b981\" stroke=\"#10b981\" stroke-width=\"3\"/><circle cx=\"480\" cy=\"140\" r=\"8\" fill=\"#10b981\" stroke=\"#10b981\" stroke-width=\"3\"/></svg>",
-          "options": [
-            "`[−2, 1]`",
-            "`[−2, 1)`",
-            "`(−2, 1)`",
-            "`(5, 7)`"
+          "id": "Q5",
+          "type": "fillBlank",
+          "points": 8,
+          "tableHtml": "<table class='data-table'><thead><tr><th>Sensör</th><th>Hedef Değer</th><th>Maksimum Sapma</th></tr></thead><tbody><tr><td>Gece Sıcaklığı</td><td>22°C</td><td>±4°C (dahil)</td></tr></tbody></table>",
+          "prompt": "Tablodaki |x − 22| ≤ 4 koşulunu sağlayan gerçek sıcaklık değerlerinin kapalı aralık gösterimi ___ biçimindedir.",
+          "wordBank": [
+            "[18, 26]",
+            "(18, 26)",
+            "[22, 26]",
+            "[18, 22]"
           ],
-          "answerIndex": 1,
-          "hint": "1 sayısı B'de kapalı olduğu için A'dan çıkarılır.",
-          "explanation": "`A \\ B = [−2, 1)` olur çünkü 1 elemanı B'ye aittir."
+          "answer": "[18, 26]",
+          "explanation": "22 − 4 = 18 ve 22 + 4 = 26; ≤ işareti uçları dahil ettiğinden aralık [18, 26] olur."
         },
         {
-          "id": "u1_q8",
+          "id": "Q6",
+          "type": "matchPairs",
+          "points": 7,
+          "svgHtml": "<svg viewBox=\"0 0 580 215\" width=\"100%\" style=\"max-width:580px;border-radius:14px;background:#0f172a;\" xmlns=\"http://www.w3.org/2000/svg\">\n  <text x=\"24\" y=\"34\" fill=\"#38bdf8\" font-size=\"13\" font-weight=\"800\">Kapalı Aralık [-2, 4]</text>\n  <line x1=\"210\" y1=\"29\" x2=\"540\" y2=\"29\" stroke=\"#475569\" stroke-width=\"3\"/>\n  <line x1=\"270\" y1=\"29\" x2=\"460\" y2=\"29\" stroke=\"#38bdf8\" stroke-width=\"7\"/>\n  <circle cx=\"270\" cy=\"29\" r=\"7\" fill=\"#38bdf8\"/><circle cx=\"460\" cy=\"29\" r=\"7\" fill=\"#38bdf8\"/>\n  <text x=\"270\" y=\"50\" fill=\"#cbd5e1\" font-size=\"11\" text-anchor=\"middle\">-2</text><text x=\"460\" y=\"50\" fill=\"#cbd5e1\" font-size=\"11\" text-anchor=\"middle\">4</text>\n\n  <text x=\"24\" y=\"88\" fill=\"#10b981\" font-size=\"13\" font-weight=\"800\">Açık Aralık (-2, 4)</text>\n  <line x1=\"210\" y1=\"83\" x2=\"540\" y2=\"83\" stroke=\"#475569\" stroke-width=\"3\"/>\n  <line x1=\"270\" y1=\"83\" x2=\"460\" y2=\"83\" stroke=\"#10b981\" stroke-width=\"7\"/>\n  <circle cx=\"270\" cy=\"83\" r=\"7\" fill=\"#0f172a\" stroke=\"#10b981\" stroke-width=\"3\"/>\n  <circle cx=\"460\" cy=\"83\" r=\"7\" fill=\"#0f172a\" stroke=\"#10b981\" stroke-width=\"3\"/>\n  <text x=\"270\" y=\"104\" fill=\"#cbd5e1\" font-size=\"11\" text-anchor=\"middle\">-2</text><text x=\"460\" y=\"104\" fill=\"#cbd5e1\" font-size=\"11\" text-anchor=\"middle\">4</text>\n\n  <text x=\"24\" y=\"142\" fill=\"#f59e0b\" font-size=\"13\" font-weight=\"800\">Yarı Açık [-2, 4)</text>\n  <line x1=\"210\" y1=\"137\" x2=\"540\" y2=\"137\" stroke=\"#475569\" stroke-width=\"3\"/>\n  <line x1=\"270\" y1=\"137\" x2=\"460\" y2=\"137\" stroke=\"#f59e0b\" stroke-width=\"7\"/>\n  <circle cx=\"270\" cy=\"137\" r=\"7\" fill=\"#f59e0b\"/>\n  <circle cx=\"460\" cy=\"137\" r=\"7\" fill=\"#0f172a\" stroke=\"#f59e0b\" stroke-width=\"3\"/>\n\n  <text x=\"24\" y=\"192\" fill=\"#a855f7\" font-size=\"13\" font-weight=\"800\">Sınırsız [1, ∞)</text>\n  <line x1=\"210\" y1=\"187\" x2=\"540\" y2=\"187\" stroke=\"#475569\" stroke-width=\"3\"/>\n  <line x1=\"350\" y1=\"187\" x2=\"532\" y2=\"187\" stroke=\"#a855f7\" stroke-width=\"7\"/>\n  <polygon points=\"542,187 526,178 526,196\" fill=\"#a855f7\"/>\n  <circle cx=\"350\" cy=\"187\" r=\"7\" fill=\"#a855f7\"/><text x=\"350\" y=\"207\" fill=\"#cbd5e1\" font-size=\"11\" text-anchor=\"middle\">1</text>\n</svg>",
+          "prompt": "Aralık ve küme gösterimlerini doğru karşılıklarıyla eşleştir:",
+          "pairs": [
+            {
+              "id": "m1",
+              "left": "x ∈ [-2, 4]",
+              "right": "-2 ≤ x ≤ 4"
+            },
+            {
+              "id": "m2",
+              "left": "x ∈ (-2, 4)",
+              "right": "-2 < x < 4"
+            },
+            {
+              "id": "m3",
+              "left": "x ∈ [-2, 4)",
+              "right": "-2 ≤ x < 4"
+            },
+            {
+              "id": "m4",
+              "left": "x ∈ [1, ∞)",
+              "right": "x ≥ 1"
+            }
+          ],
+          "explanation": "Köşeli parantezler uç değerin dahil olduğunu (≤, ≥), normal parantezler hariç olduğunu (<, >) gösterir."
+        }
+      ]
+    },
+    {
+      "title": "Senaryo 3: Sayı Kümeleri ve İspat Laboratuvarı (MAT.9.1.3)",
+      "subtitle": "Sayı kümelerinin sınıflandırılması, kapalılık özelliği ve ters örnek (20 Puan)",
+      "questions": [
+        {
+          "id": "Q7",
+          "type": "sortBuckets",
+          "points": 10,
+          "svgHtml": "<svg viewBox=\"0 0 600 240\" width=\"100%\" style=\"max-width:600px;border-radius:14px;background:#0f172a;\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect x=\"16\" y=\"16\" width=\"568\" height=\"208\" rx=\"16\" fill=\"rgba(56,189,248,0.10)\" stroke=\"#38bdf8\" stroke-width=\"2.5\"/>\n  <text x=\"32\" y=\"40\" fill=\"#38bdf8\" font-size=\"15\" font-weight=\"900\">ℝ Gerçek Sayılar</text>\n  <rect x=\"32\" y=\"52\" width=\"372\" height=\"156\" rx=\"14\" fill=\"rgba(16,185,129,0.14)\" stroke=\"#10b981\" stroke-width=\"2.5\"/>\n  <text x=\"48\" y=\"76\" fill=\"#34d399\" font-size=\"13.5\" font-weight=\"800\">ℚ Rasyonel (3/4 ; −0,5 ; 0,3̄)</text>\n  <rect x=\"48\" y=\"90\" width=\"290\" height=\"104\" rx=\"12\" fill=\"rgba(245,158,11,0.16)\" stroke=\"#f59e0b\" stroke-width=\"2.5\"/>\n  <text x=\"64\" y=\"114\" fill=\"#fbbf24\" font-size=\"13.5\" font-weight=\"800\">ℤ Tam (−7 ; −1 ; 0)</text>\n  <rect x=\"64\" y=\"128\" width=\"210\" height=\"50\" rx=\"10\" fill=\"rgba(168,85,247,0.25)\" stroke=\"#a855f7\" stroke-width=\"2.5\"/>\n  <text x=\"169\" y=\"158\" fill=\"#e9d5ff\" font-size=\"13.5\" font-weight=\"900\" text-anchor=\"middle\">ℕ Doğal (0, 1, 2...)</text>\n  <rect x=\"418\" y=\"52\" width=\"152\" height=\"156\" rx=\"14\" fill=\"rgba(244,63,94,0.18)\" stroke=\"#f43f5e\" stroke-width=\"2.5\"/>\n  <text x=\"494\" y=\"84\" fill=\"#fda4af\" font-size=\"14.5\" font-weight=\"900\" text-anchor=\"middle\">ℚ' İrrasyonel</text>\n  <text x=\"494\" y=\"118\" fill=\"#f8fafc\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\">√2 , √5</text>\n  <text x=\"494\" y=\"148\" fill=\"#f8fafc\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\">π ≈ 3,14159...</text>\n  <text x=\"494\" y=\"178\" fill=\"#f8fafc\" font-size=\"13.5\" font-weight=\"700\" text-anchor=\"middle\">e ≈ 2,71828...</text>\n</svg>",
+          "prompt": "Aşağıdaki 6 gerçek sayıyı Rasyonel (ℚ) ve İrrasyonel (ℚ') kutularına eksiksiz yerleştir:",
+          "buckets": [
+            {
+              "id": "rat",
+              "label": "ℚ (Rasyonel Sayılar)"
+            },
+            {
+              "id": "irr",
+              "label": "ℚ' (İrrasyonel Sayılar)"
+            }
+          ],
+          "items": [
+            {
+              "label": "√49",
+              "bucket": "rat",
+              "bucketId": "rat"
+            },
+            {
+              "label": "0,6̄",
+              "bucket": "rat",
+              "bucketId": "rat"
+            },
+            {
+              "label": "√12 / √3",
+              "bucket": "rat",
+              "bucketId": "rat"
+            },
+            {
+              "label": "√18",
+              "bucket": "irr",
+              "bucketId": "irr"
+            },
+            {
+              "label": "π − 2",
+              "bucket": "irr",
+              "bucketId": "irr"
+            },
+            {
+              "label": "√5 + 1",
+              "bucket": "irr",
+              "bucketId": "irr"
+            }
+          ],
+          "explanation": "√49 = 7, 0,6̄ = 2/3 ve √12/√3 = √4 = 2 rasyoneldir; √18, π−2 ve √5+1 irrasyoneldir."
+        },
+        {
+          "id": "Q8",
           "type": "mcq",
           "points": 10,
-          "prompt": "`[−3, 7]` kapalı aralığının mutlak değerli eşitsizlik gösterimi aşağıdakilerden hangisidir?",
-          "svgHtml": "<svg viewBox=\"0 0 640 200\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:14px;background:#0f172a;display:block;margin:0 auto;\"><text x=\"320\" y=\"36\" fill=\"#f8fafc\" font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\">[−3, 7] Aralığı — Merkez ve Yarıçap</text><line x1=\"40\" y1=\"140\" x2=\"600\" y2=\"140\" stroke=\"#64748b\" stroke-width=\"3\"/><polygon points=\"602,140 590,134 590,146\" fill=\"#64748b\"/><polygon points=\"38,140 50,134 50,146\" fill=\"#64748b\"/><line x1=\"64\" y1=\"133\" x2=\"64\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"64\" y=\"166\" fill=\"#cbd5e1\" font-size=\"12\" text-anchor=\"middle\" font-family=\"monospace\">-8</text><line x1=\"96\" y1=\"133\" x2=\"96\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"128\" y1=\"133\" x2=\"128\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"128\" y=\"166\" fill=\"#cbd5e1\" font-size=\"12\" text-anchor=\"middle\" font-family=\"monospace\">-6</text><line x1=\"160\" y1=\"133\" x2=\"160\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"192\" y1=\"133\" x2=\"192\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"192\" y=\"166\" fill=\"#cbd5e1\" font-size=\"12\" text-anchor=\"middle\" font-family=\"monospace\">-4</text><line x1=\"224\" y1=\"133\" x2=\"224\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"224\" y=\"166\" fill=\"#cbd5e1\" font-size=\"12\" text-anchor=\"middle\" font-family=\"monospace\">-3</text><line x1=\"256\" y1=\"133\" x2=\"256\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"256\" y=\"166\" fill=\"#cbd5e1\" font-size=\"12\" text-anchor=\"middle\" font-family=\"monospace\">-2</text><line x1=\"288\" y1=\"133\" x2=\"288\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"320\" y1=\"133\" x2=\"320\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"320\" y=\"166\" fill=\"#cbd5e1\" font-size=\"12\" text-anchor=\"middle\" font-family=\"monospace\">0</text><line x1=\"352\" y1=\"133\" x2=\"352\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"384\" y1=\"133\" x2=\"384\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"384\" y=\"166\" fill=\"#cbd5e1\" font-size=\"12\" text-anchor=\"middle\" font-family=\"monospace\">2</text><line x1=\"416\" y1=\"133\" x2=\"416\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"448\" y1=\"133\" x2=\"448\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"448\" y=\"166\" fill=\"#cbd5e1\" font-size=\"12\" text-anchor=\"middle\" font-family=\"monospace\">4</text><line x1=\"480\" y1=\"133\" x2=\"480\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"512\" y1=\"133\" x2=\"512\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"512\" y=\"166\" fill=\"#cbd5e1\" font-size=\"12\" text-anchor=\"middle\" font-family=\"monospace\">6</text><line x1=\"544\" y1=\"133\" x2=\"544\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"544\" y=\"166\" fill=\"#cbd5e1\" font-size=\"12\" text-anchor=\"middle\" font-family=\"monospace\">7</text><line x1=\"576\" y1=\"133\" x2=\"576\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"576\" y=\"166\" fill=\"#cbd5e1\" font-size=\"12\" text-anchor=\"middle\" font-family=\"monospace\">8</text><rect x=\"224\" y=\"122\" width=\"320\" height=\"36\" fill=\"#f59e0b\" fill-opacity=\"0.22\" rx=\"6\"/><line x1=\"224\" y1=\"140\" x2=\"544\" y2=\"140\" stroke=\"#f59e0b\" stroke-width=\"6\"/><circle cx=\"224\" cy=\"140\" r=\"8\" fill=\"#f59e0b\" stroke=\"#f59e0b\" stroke-width=\"3\"/><circle cx=\"544\" cy=\"140\" r=\"8\" fill=\"#f59e0b\" stroke=\"#f59e0b\" stroke-width=\"3\"/><line x1=\"384\" y1=\"96\" x2=\"384\" y2=\"140\" stroke=\"#38bdf8\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><text x=\"384\" y=\"90\" fill=\"#38bdf8\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\">Merkez: 2</text></svg>",
+          "tableHtml": "<table class='data-table'><thead><tr><th>İddia</th><th>Örnek Test</th></tr></thead><tbody><tr><td>I. ℕ toplama işlemine göre kapalıdır.</td><td>a, b ∈ ℕ ⟹ a + b ∈ ℕ</td></tr><tr><td>II. ℤ bölme işlemine göre kapalıdır.</td><td>3 ÷ 2 = 1,5 ∉ ℤ</td></tr><tr><td>III. ℚ' çarpma işlemine göre kapalıdır.</td><td>√2 · √8 = 4 ∉ ℚ'</td></tr></tbody></table>",
+          "prompt": "Tablodaki incelemeye göre yukarıdaki iddialardan hangisi veya hangileri DOĞRUDUR?",
           "options": [
-            "`|x − 2| ≤ 5`",
-            "`|x + 2| ≤ 5`",
-            "`|x − 5| ≤ 2`",
-            "`|x − 2| < 5`"
+            "Yalnız I",
+            "Yalnız II",
+            "I ve II",
+            "I ve III"
           ],
           "answerIndex": 0,
-          "hint": "Merkez `a = (−3 + 7)/2 = 2`, yarıçap `b = (7 − (−3))/2 = 5`.",
-          "explanation": "Merkez 2, yarıçap 5 ve uçlar dahil olduğundan `|x − 2| ≤ 5` yazılır."
-        },
+          "explanation": "Yalnız I doğrudur. II (3÷2 ∉ ℤ) ve III (√2·√8 = 4 ∉ ℚ') ters örneklerle çürütülür."
+        }
+      ]
+    },
+    {
+      "title": "Senaryo 4: Mantık Kapıları ve Mimari Alan Özdeşlikleri (MAT.9.1.4)",
+      "subtitle": "Niceleyiciler, bağlaçlar, geometrik alan modelleri ve çarpanlara ayırma (25 Puan)",
+      "questions": [
         {
-          "id": "u1_q9",
-          "type": "numeric",
-          "points": 10,
-          "prompt": "`|x − 3| < 4` eşitsizliğini sağlayan kaç tane tam sayı vardır?",
-          "image": "assets/img/g9_mat_u1_intervals.webp",
-          "imageCaption": "Açık aralıktaki uç noktaların tam sayı sayımına dahil olmadığını unutma.",
-          "answer": 7,
-          "tolerance": 0,
-          "hint": "`−4 < x − 3 < 4` eşitsizliğinin her yanına 3 ekle: `−1 < x < 7`.",
-          "explanation": "`−1 < x < 7` aralığındaki tam sayılar `0, 1, 2, 3, 4, 5, 6` olup toplam 7 tanedir."
-        },
-        {
-          "id": "u1_q10",
+          "id": "Q9",
           "type": "mcq",
-          "points": 10,
-          "prompt": "`A = (−∞, 4]` kümesinin gerçek sayılardaki tümleyeni (`A'`) hangisidir?",
-          "svgHtml": "<svg viewBox=\"0 0 640 200\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;height:auto;border-radius:14px;background:#0f172a;display:block;margin:0 auto;\"><text x=\"320\" y=\"36\" fill=\"#f8fafc\" font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\">A = (−∞, 4] ise A' = ?</text><line x1=\"40\" y1=\"140\" x2=\"600\" y2=\"140\" stroke=\"#64748b\" stroke-width=\"3\"/><polygon points=\"602,140 590,134 590,146\" fill=\"#64748b\"/><polygon points=\"38,140 50,134 50,146\" fill=\"#64748b\"/><line x1=\"64\" y1=\"133\" x2=\"64\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"64\" y=\"166\" fill=\"#cbd5e1\" font-size=\"12\" text-anchor=\"middle\" font-family=\"monospace\">-8</text><line x1=\"96\" y1=\"133\" x2=\"96\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"128\" y1=\"133\" x2=\"128\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"128\" y=\"166\" fill=\"#cbd5e1\" font-size=\"12\" text-anchor=\"middle\" font-family=\"monospace\">-6</text><line x1=\"160\" y1=\"133\" x2=\"160\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"192\" y1=\"133\" x2=\"192\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"192\" y=\"166\" fill=\"#cbd5e1\" font-size=\"12\" text-anchor=\"middle\" font-family=\"monospace\">-4</text><line x1=\"224\" y1=\"133\" x2=\"224\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"256\" y1=\"133\" x2=\"256\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"256\" y=\"166\" fill=\"#cbd5e1\" font-size=\"12\" text-anchor=\"middle\" font-family=\"monospace\">-2</text><line x1=\"288\" y1=\"133\" x2=\"288\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"320\" y1=\"133\" x2=\"320\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"320\" y=\"166\" fill=\"#cbd5e1\" font-size=\"12\" text-anchor=\"middle\" font-family=\"monospace\">0</text><line x1=\"352\" y1=\"133\" x2=\"352\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"384\" y1=\"133\" x2=\"384\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"384\" y=\"166\" fill=\"#cbd5e1\" font-size=\"12\" text-anchor=\"middle\" font-family=\"monospace\">2</text><line x1=\"416\" y1=\"133\" x2=\"416\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"448\" y1=\"133\" x2=\"448\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"448\" y=\"166\" fill=\"#cbd5e1\" font-size=\"12\" text-anchor=\"middle\" font-family=\"monospace\">4</text><line x1=\"480\" y1=\"133\" x2=\"480\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"512\" y1=\"133\" x2=\"512\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"512\" y=\"166\" fill=\"#cbd5e1\" font-size=\"12\" text-anchor=\"middle\" font-family=\"monospace\">6</text><line x1=\"544\" y1=\"133\" x2=\"544\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"576\" y1=\"133\" x2=\"576\" y2=\"147\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"576\" y=\"166\" fill=\"#cbd5e1\" font-size=\"12\" text-anchor=\"middle\" font-family=\"monospace\">8</text><rect x=\"64\" y=\"122\" width=\"384\" height=\"36\" fill=\"#38bdf8\" fill-opacity=\"0.22\" rx=\"6\"/><line x1=\"64\" y1=\"140\" x2=\"448\" y2=\"140\" stroke=\"#38bdf8\" stroke-width=\"6\"/><circle cx=\"64\" cy=\"140\" r=\"8\" fill=\"#0f172a\" stroke=\"#38bdf8\" stroke-width=\"3\"/><circle cx=\"448\" cy=\"140\" r=\"8\" fill=\"#38bdf8\" stroke=\"#38bdf8\" stroke-width=\"3\"/></svg>",
+          "points": 9,
+          "tableHtml": "<table class='data-table'><thead><tr><th>Önerme</th><th>İfade</th></tr></thead><tbody><tr><td>p</td><td>∀x ∈ ℝ, x^2 + 1 > 0</td></tr><tr><td>q</td><td>∃x ∈ ℕ, x + 4 = 1</td></tr></tbody></table>",
+          "prompt": "Tablodaki p ve q önermelerinin doğruluk değerlerine göre aşağıdakilerden hangisinin doğruluk değeri 0'dır?",
           "options": [
-            "`[4, ∞)`",
-            "`(4, ∞)`",
-            "`(−∞, 4)`",
-            "`(−4, ∞)`"
+            "p ∨ q",
+            "q ⇒ p",
+            "p ∧ q'",
+            "p ⇒ q"
+          ],
+          "answerIndex": 3,
+          "explanation": "Her gerçek sayının karesi ≥ 0 olduğundan p ≡ 1; x = -3 ∉ ℕ olduğundan q ≡ 0'dır. Dolayısıyla p ⇒ q ≡ (1 ⇒ 0) ≡ 0 olur.",
+          "image": "assets/img/g9_mat_u1_logic_gates.webp",
+          "imageCaption": "Mantık kapıları üzerinden doğruluk değeri değerlendirmesi"
+        },
+        {
+          "id": "Q10",
+          "type": "numeric",
+          "points": 8,
+          "image": "assets/img/g9_mat_u1_algebra_garden.webp",
+          "imageCaption": "Kare bahçe genişletme projesi alan farkı hesabı",
+          "prompt": "Bir mimari projede kenarı 105 metre olan büyük kare alandan, kenarı 95 metre olan iç kare alan çıkarılıyor. İki kare farkı özdeşliğiyle kalan alan kaç metrekaredir?",
+          "answer": 2000,
+          "tolerance": 0.01,
+          "unit": "m²",
+          "explanation": "105^2 − 95^2 = (105 − 95) · (105 + 95) = 10 · 200 = 2000 m² bulunur."
+        },
+        {
+          "id": "Q11",
+          "type": "mcq",
+          "points": 8,
+          "svgHtml": "<svg viewBox=\"0 0 580 215\" width=\"100%\" style=\"max-width:580px;border-radius:14px;background:#0f172a;\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect x=\"65\" y=\"28\" width=\"110\" height=\"110\" fill=\"rgba(56,189,248,0.3)\" stroke=\"#38bdf8\" stroke-width=\"2.5\"/>\n  <text x=\"120\" y=\"88\" fill=\"#fff\" font-size=\"19\" font-weight=\"900\" text-anchor=\"middle\">a²</text>\n  <rect x=\"175\" y=\"28\" width=\"55\" height=\"110\" fill=\"rgba(245,158,11,0.3)\" stroke=\"#f59e0b\" stroke-width=\"2.5\"/>\n  <text x=\"202\" y=\"88\" fill=\"#fde68a\" font-size=\"16\" font-weight=\"900\" text-anchor=\"middle\">ab</text>\n  <rect x=\"65\" y=\"138\" width=\"110\" height=\"55\" fill=\"rgba(245,158,11,0.3)\" stroke=\"#f59e0b\" stroke-width=\"2.5\"/>\n  <text x=\"120\" y=\"171\" fill=\"#fde68a\" font-size=\"16\" font-weight=\"900\" text-anchor=\"middle\">ab</text>\n  <rect x=\"175\" y=\"138\" width=\"55\" height=\"55\" fill=\"rgba(16,185,129,0.35)\" stroke=\"#10b981\" stroke-width=\"2.5\"/>\n  <text x=\"202\" y=\"171\" fill=\"#a7f3d0\" font-size=\"16\" font-weight=\"900\" text-anchor=\"middle\">b²</text>\n  <text x=\"120\" y=\"20\" fill=\"#cbd5e1\" font-size=\"13\" font-weight=\"800\" text-anchor=\"middle\">a</text>\n  <text x=\"202\" y=\"20\" fill=\"#cbd5e1\" font-size=\"13\" font-weight=\"800\" text-anchor=\"middle\">b</text>\n  <text x=\"405\" y=\"74\" fill=\"#38bdf8\" font-size=\"18\" font-weight=\"900\" text-anchor=\"middle\">(a + b)² = a² + 2ab + b²</text>\n  <text x=\"405\" y=\"114\" fill=\"#fbbf24\" font-size=\"17\" font-weight=\"900\" text-anchor=\"middle\">(a − b)² = a² − 2ab + b²</text>\n  <text x=\"405\" y=\"154\" fill=\"#34d399\" font-size=\"17\" font-weight=\"900\" text-anchor=\"middle\">a² − b² = (a − b) · (a + b)</text>\n</svg>",
+          "prompt": "a − b = 6 ve a · b = 7 olduğuna göre a^2 + b^2 değeri kaçtır?",
+          "options": [
+            "22",
+            "50",
+            "36",
+            "43"
           ],
           "answerIndex": 1,
-          "hint": "4 sayısı A'da dahil olduğuna göre tümleyeni A' içinde yer almaz.",
-          "explanation": "A kümesi 4 dahil sol tarafı kapsadığı için tümleyeni 4 hariç sağ taraftır: `(4, ∞)`."
+          "explanation": "(a − b)^2 = a^2 − 2ab + b^2 ⟹ 36 = (a^2 + b^2) − 14 ⟹ a^2 + b^2 = 50."
         }
       ]
     }
@@ -180,34 +295,128 @@
   "assetManifest": {
     "manifestEntry": {
       "unitKey": "G9-MAT-U1",
-      "title": "1. Tema (Bölüm 1): Üslü-Köklü İfadeler ve Sayı Aralıkları",
+      "grade": "9",
+      "subjectId": "MAT",
+      "subjectName": "Matematik",
+      "unit": 1,
+      "lang": "tr",
+      "title": "1. Tema: Sayılar",
+      "description": "Üslü ve köklü gösterimler, bilimsel gösterim, gerçek sayı aralıkları, küme işlemleri, sayı kümelerinin özellikleri, mantık bağlaçları ve cebirsel özdeşlikler.",
+      "coverImage": "assets/img/g9_mat_u1_scales.webp",
+      "modules": {
+        "lesson": "data/G9-MAT-U1-LESSON.json",
+        "practice": "data/G9-MAT-U1-PRACTICE.json",
+        "quiz": "data/G9-MAT-U1-QUIZ.json"
+      },
       "weeks": [
         1,
-        4
+        7
       ],
-      "lessonFile": "data/G9-MAT-U1-LESSON.json",
-      "practiceFile": "data/G9-MAT-U1-PRACTICE.json",
-      "quizFile": "data/G9-MAT-U1-QUIZ.json"
+      "edition": "2026-2027 Güncel Ders Kitabı"
     },
     "images": [
       {
-        "file": "assets/img/g9_mat_u1_hero.webp",
+        "path": "assets/img/g9_mat_u1_scales.webp",
         "ratio": "16:9",
-        "textFree": true,
-        "nanoBananaPrompt": "Microscopic dividing cells and spiral galaxy symbolizing powers of ten, 3D educational art, no text"
+        "nanoBananaPrompt": "Modern vibrant 3D educational illustration showing a glowing cosmic-to-microscopic visual journey from a spiral galaxy and ringed planet on the left to a glowing microchip and atomic rings on the right, 100% TEXT-FREE (zero letters, zero numbers, zero watermarks)"
       },
       {
-        "file": "assets/img/g9_mat_u1_intervals.webp",
+        "path": "assets/img/g9_mat_u1_intervals_lab.webp",
         "ratio": "16:9",
-        "textFree": true,
-        "nanoBananaPrompt": "Futuristic laboratory climate console with glowing blue, green, amber interval segments, isometric 3D, no text"
+        "nanoBananaPrompt": "Clean modern 3D educational illustration of a bright high-school engineering lab workbench with a laser beam measuring between glowing blue and amber markers on a wooden-and-glass rail and brass calipers, 100% TEXT-FREE (zero letters, zero numbers, zero watermarks)"
+      },
+      {
+        "path": "assets/img/g9_mat_u1_algebra_garden.webp",
+        "ratio": "16:9",
+        "nanoBananaPrompt": "Vibrant isometric 3D architectural illustration of a sunlit modern courtyard garden tiled with square and rectangular geometric stone and emerald-green lawn panels framed in amber wood and blue water channels, 100% TEXT-FREE (zero letters, zero numbers, zero watermarks)"
+      },
+      {
+        "path": "assets/img/g9_mat_u1_logic_gates.webp",
+        "ratio": "16:9",
+        "nanoBananaPrompt": "Vibrant modern 3D educational illustration of glowing translucent glass logic channels and golden mechanical switches on a sleek dark-blue circuit board merging cyan and emerald light beams through prisms to light a golden bulb, 100% TEXT-FREE (zero letters, zero numbers, zero watermarks)"
       }
     ],
-    "audioScripts": [],
-    "interactiveElements": [
-      "g9_interval_lab",
-      "crossword:discovery",
-      "GeoGebra"
+    "svgDiagrams": [
+      "Q2: Güneş Hücresi Dikdörtgen Modeli",
+      "Q3: Eşlenik Genişletme Şeması",
+      "Q4: Akıllı Sera Sıcaklık Aralıkları",
+      "Q6: Aralık Türleri",
+      "Q7: Sayı Kümeleri Venn Şeması",
+      "Q11: Tam Kare ve İki Kare Farkı Alan Modeli"
+    ],
+    "tables": [
+      "Q1: Nanoteknoloji Panel Katmanları",
+      "Q5: Gece Sıcaklığı Tolerans Tablosu",
+      "Q8: Kapalılık İddia Test Tablosu",
+      "Q9: Önerme ve Niceleyici Tablosu"
+    ],
+    "audioScripts": [
+      {
+        "slideId": "Q1",
+        "lang": "tr-TR",
+        "text": "Tablodaki verilere göre Koruyucu Cam katmanının kalınlığı, Nano Kaplama kalınlığının kaç katıdır?",
+        "sfxCue": "click"
+      },
+      {
+        "slideId": "Q2",
+        "lang": "tr-TR",
+        "text": "Şekildeki dikdörtgen güneş hücresinin uzun kenarı √72 cm, kısa kenarı √32 cm'dir. Bu hücrenin çevresi k√2 cm olduğuna göre k tam sayısı kaçtır?",
+        "sfxCue": "click"
+      },
+      {
+        "slideId": "Q3",
+        "lang": "tr-TR",
+        "text": "Bir optik deneyde ışın yoğunluğu I = 10 / (√7 − √2) − 2√7 formülüyle hesaplanıyor. Eşlenik kullanarak I / √2 oranını 3 adımda bul:",
+        "sfxCue": "click"
+      },
+      {
+        "slideId": "Q4",
+        "lang": "tr-TR",
+        "text": "Şemada 1. bitki için ideal sıcaklık S₁ = [14, 26) ve 2. bitki için ideal sıcaklık S₂ = [18, 30] verilmiştir. İki bitkinin birlikte sağlıklı yetişebileceği ortak sıcaklık aralığı (S₁ ∩ S₂) hangisidir?",
+        "sfxCue": "click"
+      },
+      {
+        "slideId": "Q5",
+        "lang": "tr-TR",
+        "text": "Tablodaki |x − 22| ≤ 4 koşulunu sağlayan gerçek sıcaklık değerlerinin kapalı aralık gösterimi ___ biçimindedir.",
+        "sfxCue": "click"
+      },
+      {
+        "slideId": "Q6",
+        "lang": "tr-TR",
+        "text": "Aralık ve küme gösterimlerini doğru karşılıklarıyla eşleştir:",
+        "sfxCue": "click"
+      },
+      {
+        "slideId": "Q7",
+        "lang": "tr-TR",
+        "text": "Aşağıdaki 6 gerçek sayıyı Rasyonel (ℚ) ve İrrasyonel (ℚ') kutularına eksiksiz yerleştir:",
+        "sfxCue": "click"
+      },
+      {
+        "slideId": "Q8",
+        "lang": "tr-TR",
+        "text": "Tablodaki incelemeye göre yukarıdaki iddialardan hangisi veya hangileri DOĞRUDUR?",
+        "sfxCue": "click"
+      },
+      {
+        "slideId": "Q9",
+        "lang": "tr-TR",
+        "text": "Tablodaki p ve q önermelerinin doğruluk değerlerine göre aşağıdakilerden hangisinin doğruluk değeri 0'dır?",
+        "sfxCue": "click"
+      },
+      {
+        "slideId": "Q10",
+        "lang": "tr-TR",
+        "text": "Bir mimari projede kenarı 105 metre olan büyük kare alandan, kenarı 95 metre olan iç kare alan çıkarılıyor. İki kare farkı özdeşliğiyle kalan alan kaç metrekaredir?",
+        "sfxCue": "click"
+      },
+      {
+        "slideId": "Q11",
+        "lang": "tr-TR",
+        "text": "a − b = 6 ve a · b = 7 olduğuna göre a^2 + b^2 değeri kaçtır?",
+        "sfxCue": "click"
+      }
     ]
   }
 }
