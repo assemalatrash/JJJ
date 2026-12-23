@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-JJJ Platform v4.0 — Automated 6-Point Quality & Integrity Verification Suite
+JJJ Platform v4.3 — Automated 6-Point Quality & Integrity Verification Suite
 Run from project root:
   python3 scripts/verify_platform.py
 """
@@ -213,6 +213,9 @@ def check_5_sandbox_and_engine_rules():
             if act.get("type") == "sandboxGame":
                 sg_count += 1
                 html = act.get("html") or ""
+                if not html and act.get("src"):
+                    src_p = SITE / str(act.get("src")).lstrip("/")
+                    if src_p.exists(): html = src_p.read_text(encoding="utf-8", errors="ignore")
                 if "JJJ_MISSION_STEP" not in html or "JJJ_MISSION_COMPLETE" not in html:
                     fail(f"{jf.name}:{s.get('id')} sandboxGame missing postMessage protocol")
                 if re.search(r'type\s*=\s*["\']range["\']', html, re.I):
@@ -300,7 +303,7 @@ def check_7_universal_quality_gates():
         ok("All matchPairs right-hand targets are 100% unique")
 
 def main():
-    print("JJJ Platform v4.0 — Automated Verification Suite")
+    print("JJJ Platform v4.3 — Automated Verification Suite")
     check_1_json_and_quiz()
     check_2_syntax()
     check_3_katex_offline()
@@ -308,11 +311,67 @@ def main():
     check_5_sandbox_and_engine_rules()
     check_6_zero_banned_and_assets()
     check_7_universal_quality_gates()
+
+    # === CHECK 8: v4.3 Suite (State Machine, A11y/Mute FAB, Lottie, Phaser, Analytics, 1-Line Explanations) ===
+    print("\n=== CHECK 8: v4.3 Suite (State Machine, A11y, Lottie, Phaser & Analytics) ===")
+    v43_suite = ROOT / "site/js/jjj-v43-suite.js"
+    if not v43_suite.exists():
+        fail("Missing site/js/jjj-v43-suite.js")
+    else:
+        v43_txt = v43_suite.read_text(encoding="utf-8")
+        missing_tok = [t for t in ["createStateMachine", "jjjMuteFab", "showLottieMascot", "logLearningEvent", "exportTelemetryCSV"] if t not in v43_txt]
+        if missing_tok:
+            fail(f"jjj-v43-suite.js missing required component(s): {missing_tok}")
+        else:
+            ok("jjj-v43-suite.js verified (State Machine, Mute FAB, Lottie, Telemetry)")
+
+    lottie_ok = True
+    for lm in ["mascot-celebrate.json", "mascot-think.json", "mascot-encourage.json"]:
+        lp = ROOT / "site/assets/lottie" / lm
+        if not lp.exists():
+            fail(f"Missing Lottie asset: site/assets/lottie/{lm}")
+            lottie_ok = False
+        else:
+            json.loads(lp.read_text(encoding="utf-8"))
+    if lottie_ok:
+        ok("3 Lottie JSON mascot animations validated")
+
+    phaser_game = ROOT / "site/games/phaser-radical-runner.html"
+    if not phaser_game.exists():
+        fail("Missing Phaser mini-game: site/games/phaser-radical-runner.html")
+    else:
+        pg_txt = phaser_game.read_text(encoding="utf-8")
+        if "Phaser.Scene" not in pg_txt or "JJJ_MISSION_COMPLETE" not in pg_txt:
+            fail("Phaser mini-game missing Phaser.Scene or JJJ_MISSION_COMPLETE protocol")
+        else:
+            ok("Phaser 3 mini-game (with offline Canvas2D fallback & JJJ protocol) verified")
+
+    gs_txt = (ROOT / "backend/Code.gs").read_text(encoding="utf-8")
+    if "logLearningEvent" not in gs_txt or "getLearningAnalytics" not in gs_txt:
+        fail("backend/Code.gs missing v4.3 learning analytics endpoints")
+    else:
+        ok("backend/Code.gs v4.3 learning analytics endpoints verified")
+
+    missing_exp = []
+    for jf in sorted(DATA.glob("*.json")):
+        if not any(tag in jf.name for tag in ["-LESSON.json", "-PRACTICE.json", "-QUIZ.json"]):
+            continue
+        jd = json.loads(jf.read_text(encoding="utf-8"))
+        for it in (jd.get("slides") or jd.get("exercises") or jd.get("questions") or []):
+            t = it.get("activity") if "activity" in it else it
+            if isinstance(t, dict) and t.get("type"):
+                if len(str(t.get("explanation") or "").strip()) < 15:
+                    missing_exp.append(f"{jf.name}:{it.get('id')}")
+    if missing_exp:
+        fail(f"Items missing 1-line explanation (>=15 chars): {missing_exp[:10]}")
+    else:
+        ok("100% of activities and quiz questions have crisp 1-line explanations")
+
     print("\n===========================================")
     print(f"Summary: {len(errors)} error(s), {len(warnings)} warning(s)")
     if errors:
         sys.exit(1)
-    print("ALL 7 AUTOMATED CHECKS PASSED 100%!")
+    print("ALL 8 AUTOMATED CHECKS PASSED 100%!")
 
 
 if __name__ == "__main__":

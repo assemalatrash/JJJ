@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kök Avcısı 2D — JJJ Phaser Mini Oyun</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #0b1120;
+      color: #f8fafc;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+      padding: 10px;
+      user-select: none;
+      overflow-x: hidden;
+    }
+    .hud {
+      width: 100%;
+      max-width: 720px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      background: #1e293b;
+      border: 1.5px solid #334155;
+      border-radius: 14px;
+      padding: 10px 14px;
+      margin-bottom: 10px;
+    }
+    .target-pill {
+      background: linear-gradient(135deg, #2563eb, #4f46e5);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-weight: 800;
+      font-size: 1rem;
+      letter-spacing: 0.2px;
+      box-shadow: 0 4px 12px rgba(37, 99, 235, 0.35);
+    }
+    .stat-group {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      font-size: 0.85rem;
+      font-weight: 700;
+    }
+    .badge {
+      background: #0f172a;
+      border: 1px solid #334155;
+      border-radius: 999px;
+      padding: 4px 10px;
+      color: #93c5fd;
+    }
+    #stageWrap {
+      width: 100%;
+      max-width: 720px;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 2px solid #38bdf8;
+      background: #0f172a;
+      position: relative;
+      box-shadow: 0 14px 36px rgba(2, 6, 23, 0.55);
+    }
+    #stageWrap canvas {
+      display: block;
+      width: 100% !important;
+      height: auto !important;
+      touch-action: none;
+    }
+    .feedback-bar {
+      width: 100%;
+      max-width: 720px;
+      margin-top: 8px;
+      padding: 8px 14px;
+      border-radius: 12px;
+      background: #1e293b;
+      border: 1px solid #334155;
+      font-size: 0.88rem;
+      text-align: center;
+      color: #cbd5e1;
+      min-height: 38px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .feedback-bar.ok { border-color: #10b981; color: #86efac; background: rgba(16, 185, 129, 0.14); }
+    .feedback-bar.bad { border-color: #f59e0b; color: #fde68a; background: rgba(245, 158, 11, 0.14); }
+    .controls-hint {
+      font-size: 0.78rem;
+      color: #94a3b8;
+      margin-top: 6px;
+      text-align: center;
+    }
+  </style>
+  <!-- Phaser 3 (Free & Open-Source HTML5 Game Engine via jsDelivr CDN; auto-falls back to Canvas2D if offline) -->
+  <script src="https://cdn.jsdelivr.net/npm/phaser@3.80.1/dist/phaser.min.js"></script>
+</head>
+<body>
+  <div class="hud">
+    <div class="target-pill" id="targetDisplay">🎯 Hedef: √48 = ?</div>
+    <div class="stat-group">
+      <span class="badge" id="missionBadge">Görev 1 / 4</span>
+      <span class="badge" id="engineBadge">⚡ Phaser 2D</span>
+    </div>
+  </div>
+  <div id="stageWrap"></div>
+  <div class="feedback-bar" id="fbBar">← / → tuşlarıyla veya fare/dokunmatikle gemiyi hareket ettir ve doğru eşdeğer küreyi yakala!</div>
+  <div class="controls-hint">Klavye: ← → veya A / D • Dokunmatik / Fare: Alan içinde sürükle</div>
+
+  <script>
+    (function () {
+      "use strict";
+
+      const MISSIONS = [
+        {
+          prompt: "√48 = ?",
+          correct: "4√3",
+          wrong: ["6√2", "8√3", "2√6"],
+          explain: "48 = 16·3 olduğundan √48 = √16·√3 = 4√3 olur!"
+        },
+        {
+          prompt: "8^(2/3) = ?",
+          correct: "4",
+          wrong: ["2", "16", "6"],
+          explain: "8^(2/3) = (∛8)² = 2² = 4 olarak bulunur!"
+        },
+        {
+          prompt: "∛(−27) = ?",
+          correct: "−3",
+          wrong: ["+3", "−9", "9"],
+          explain: "Tek dereceli kökte işaret korunur: (−3)³ = −27 ⇒ ∛(−27) = −3!"
+        },
+        {
+          prompt: "√12 · √27 = ?",
+          correct: "18",
+          wrong: ["15", "9√3", "36"],
+          explain: "√12·√27 = √324 = 18 (veya 2√3 · 3√3 = 6·3 = 18)!"
+        }
+      ];
+
+      let missionIdx = 0;
+      let finished = false;
+      const targetEl = document.getElementById("targetDisplay");
+      const missionBadge = document.getElementById("missionBadge");
+      const engineBadge = document.getElementById("engineBadge");
+      const fbBar = document.getElementById("fbBar");
+      const stageWrap = document.getElementById("stageWrap");
+
+      // Lightweight Web Audio API chimes
+      function beep(freq, dur, type) {
+        try {
+          const AC = window.AudioContext || window.webkitAudioContext;
+          if (!AC) return;
+          const ctx = new AC();
+          const osc = ctx.createOscillator();
+          const gain = ctx.createGain();
+          osc.type = type || "sine";
+          osc.frequency.value = freq;
+          gain.gain.setValueAtTime(0.11, ctx.currentTime);
+          gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + dur);
+          osc.connect(gain);
+          gain.connect(ctx.destination);
+          osc.start();
+          osc.stop(ctx.currentTime + dur);
+        } catch (_) {}
+      }
+
+      function updateHud() {
+        if (finished) {
+          targetEl.textContent = "🏆 Tüm Görevler Tamamlandı!";
+          missionBadge.textContent = "4 / 4 Tamam";
+          return;
+        }
+        const m = MISSIONS[missionIdx];
+        targetEl.textContent = "🎯 Hedef: " + m.prompt;
+        missionBadge.textContent = "Görev " + (missionIdx + 1) + " / " + MISSIONS.length;
+      }
+
+      function onCorrectHit(m) {
+        beep(660, 0.16, "triangle");
+        setTimeout(() => beep(880, 0.22, "triangle"), 110);
+        fbBar.className = "feedback-bar ok";
+        fbBar.textContent = "✅ Doğru! " + m.explain;
+        missionIdx++;
+        try {
+          window.parent.postMessage({ type: "JJJ_MISSION_STEP", stepIndex: missionIdx, totalSteps: MISSIONS.length }, "*");
+        } catch (_) {}
+        if (missionIdx >= MISSIONS.length) {
+          finished = true;
+          updateHud();
+          fbBar.className = "feedback-bar ok";
+          fbBar.textContent = "🎉 Tebrikler! Kök Avcısı görevlerinin tamamını başarıyla bitirdin!";
+          try {
+            window.parent.postMessage({ type: "JJJ_MISSION_COMPLETE", xp: 50, coins: 30 }, "*");
+          } catch (_) {}
+        } else {
+          updateHud();
+        }
+      }
+
+      function onWrongHit(label, m) {
+        beep(210, 0.2, "sawtooth");
+        fbBar.className = "feedback-bar bad";
+        fbBar.textContent = "⚠️ " + label + " hedefe (" + m.prompt + ") eşit değil — tekrar dene!";
+      }
+
+      updateHud();
+
+      /* =====================================================================
+         ENGINE A: GENUINE PHASER 3.80 SCENE (When online / CDN loaded)
+         ===================================================================== */
+      if (typeof window.Phaser !== "undefined") {
+        engineBadge.textContent = "⚡ Phaser 3.80";
+
+        class RadicalRunnerScene extends Phaser.Scene {
+          constructor() { super("RadicalRunner"); }
+          create() {
+            const W = 720, H = 380;
+            // Subtle starfield
+            this.stars = [];
+            for (let i = 0; i < 42; i++) {
+              const s = this.add.circle(Phaser.Math.Between(10, W - 10), Phaser.Math.Between(10, H - 10), Phaser.Math.Between(1, 2), 0x64748b, 0.65);
+              this.stars.push(s);
+            }
+            // Player drone ship
+            this.ship = this.add.container(W / 2, H - 46);
+            const hull = this.add.polygon(0, 0, [-28, 14, 0, -18, 28, 14], 0x38bdf8).setStrokeStyle(2.5, 0xe0f2fe);
+            const core = this.add.circle(0, 4, 7, 0xfbbf24);
+            this.ship.add([hull, core]);
+            this.physics.add.existing(this.ship);
+            this.ship.body.setSize(54, 30);
+            this.ship.body.setOffset(-27, -15);
+            this.ship.body.setCollideWorldBounds(true);
+
+            this.cursors = this.input.keyboard.createCursorKeys();
+            this.keyA = this.input.keyboard.addKey(Phaser.Input.Keyboard.KeyCodes.A);
+            this.keyD = this.input.keyboard.addKey(Phaser.Input.Keyboard.KeyCodes.D);
+            this.pointerTargetX = null;
+
+            this.input.on("pointermove", (p) => { if (p.isDown || p.pointerType === "mouse") this.pointerTargetX = Phaser.Math.Clamp(p.x, 36, W - 36); });
+            this.input.on("pointerdown", (p) => { this.pointerTargetX = Phaser.Math.Clamp(p.x, 36, W - 36); });
+
+            this.orbs = [];
+            this.spawnTimer = this.time.addEvent({
+              delay: 1350,
+              loop: true,
+              callback: () => this.spawnOrb()
+            });
+            this.spawnOrb();
+          }
+
+          spawnOrb() {
+            if (finished) return;
+            const m = MISSIONS[missionIdx];
+            const isCorrect = Math.random() < 0.45;
+            const label = isCorrect ? m.correct : m.wrong[Math.floor(Math.random() * m.wrong.length)];
+            const x = Phaser.Math.Between(56, 664);
+            const orb = this.add.container(x, -26);
+            const bg = this.add.circle(0, 0, 28, isCorrect ? 0x0f766e : 0x1e293b).setStrokeStyle(2.5, 0x38bdf8);
+            const txt = this.add.text(0, 0, label, {
+              fontFamily: "system-ui, sans-serif",
+              fontSize: "17px",
+              fontStyle: "bold",
+              color: "#f8fafc"
+            }).setOrigin(0.5);
+            orb.add([bg, txt]);
+            orb.setData("isCorrect", isCorrect);
+            orb.setData("label", label);
+            orb.setData("speed", Phaser.Math.Between(115, 165));
+            this.orbs.push(orb);
+          }
+
+          update(_, delta) {
+            const dt = delta / 1000;
+            // Star parallax
+            for (const s of this.stars) {
+              s.y += 28 * dt;
+              if (s.y > 385) s.y = -5;
+            }
+            // Ship movement
+            const speed = 420;
+            if (this.cursors.left.isDown || this.keyA.isDown) {
+              this.ship.x = Math.max(36, this.ship.x - speed * dt);
+              this.pointerTargetX = null;
+            } else if (this.cursors.right.isDown || this.keyD.isDown) {
+              this.ship.x = Math.min(684, this.ship.x + speed * dt);
+              this.pointerTargetX = null;
+            } else if (this.pointerTargetX !== null) {
+              const diff = this.pointerTargetX - this.ship.x;
+              this.ship.x += diff * Math.min(1, 12 * dt);
+            }
+
+            // Orbs update & collision
+            for (let i = this.orbs.length - 1; i >= 0; i--) {
+              const orb = this.orbs[i];
+              orb.y += orb.getData("speed") * dt;
+              const dx = orb.x - this.ship.x;
+              const dy = orb.y - this.ship.y;
+              if (!finished && (dx * dx + dy * dy) < (44 * 44)) {
+                const m = MISSIONS[missionIdx];
+                const ok = orb.getData("isCorrect");
+                const lbl = orb.getData("label");
+                orb.destroy();
+                this.orbs.splice(i, 1);
+                if (ok) {
+                  // Clear remaining orbs for clean next mission
+                  this.orbs.forEach(o => o.destroy());
+                  this.orbs = [];
+                  onCorrectHit(m);
+                  if (!finished) this.time.delayedCall(450, () => this.spawnOrb());
+                } else {
+                  onWrongHit(lbl, m);
+                }
+                continue;
+              }
+              if (orb.y > 410) {
+                orb.destroy();
+                this.orbs.splice(i, 1);
+              }
+            }
+          }
+        }
+
+        new Phaser.Game({
+          type: Phaser.AUTO,
+          parent: "stageWrap",
+          width: 720,
+          height: 380,
+          backgroundColor: "#0f172a",
+          physics: { default: "arcade", arcade: { debug: false } },
+          scene: [RadicalRunnerScene]
+        });
+        return;
+      }
+
+      /* =====================================================================
+         ENGINE B: OFFLINE HTML5 CANVAS 2D FALLBACK (Zero Broken UI Offline)
+         ===================================================================== */
+      engineBadge.textContent = "⚡ Canvas 2D (Çevrimdışı)";
+      const cv = document.createElement("canvas");
+      cv.width = 720;
+      cv.height = 380;
+      stageWrap.appendChild(cv);
+      const ctx = cv.getContext("2d");
+      let shipX = 360, pointerX = null;
+      const keys = {};
+      let orbs = [];
+      let spawnAcc = 0;
+      let lastT = performance.now();
+
+      window.addEventListener("keydown", e => { keys[e.key] = true; });
+      window.addEventListener("keyup", e => { keys[e.key] = false; });
+      const movePointer = (e) => {
+        const r = cv.getBoundingClientRect();
+        pointerX = ((e.clientX - r.left) / r.width) * 720;
+      };
+      cv.addEventListener("pointermove", movePointer);
+      cv.addEventListener("pointerdown", movePointer);
+
+      function spawnFallbackOrb() {
+        if (finished) return;
+        const m = MISSIONS[missionIdx];
+        const isCorrect = Math.random() < 0.45;
+        const label = isCorrect ? m.correct : m.wrong[Math.floor(Math.random() * m.wrong.length)];
+        orbs.push({ x: 56 + Math.random() * 608, y: -24, speed: 120 + Math.random() * 45, isCorrect, label });
+      }
+      spawnFallbackOrb();
+
+      function loop(now) {
+        const dt = Math.min(0.05, (now - lastT) / 1000);
+        lastT = now;
+
+        if (keys.ArrowLeft || keys.a || keys.A) { shipX = Math.max(36, shipX - 420 * dt); pointerX = null; }
+        else if (keys.ArrowRight || keys.d || keys.D) { shipX = Math.min(684, shipX + 420 * dt); pointerX = null; }
+        else if (pointerX !== null) { shipX += (Math.max(36, Math.min(684, pointerX)) - shipX) * Math.min(1, 12 * dt); }
+
+        spawnAcc += dt;
+        if (!finished && spawnAcc > 1.35) { spawnAcc = 0; spawnFallbackOrb(); }
+
+        ctx.fillStyle = "#0f172a";
+        ctx.fillRect(0, 0, 720, 380);
+
+        // Draw ship
+        ctx.save();
+        ctx.translate(shipX, 334);
+        ctx.fillStyle = "#38bdf8";
+        ctx.strokeStyle = "#e0f2fe";
+        ctx.lineWidth = 2.5;
+        ctx.beginPath();
+        ctx.moveTo(-28, 14); ctx.lineTo(0, -18); ctx.lineTo(28, 14); ctx.closePath();
+        ctx.fill(); ctx.stroke();
+        ctx.fillStyle = "#fbbf24";
+        ctx.beginPath(); ctx.arc(0, 4, 7, 0, Math.PI * 2); ctx.fill();
+        ctx.restore();
+
+        // Update & draw orbs
+        for (let i = orbs.length - 1; i >= 0; i--) {
+          const o = orbs[i];
+          o.y += o.speed * dt;
+          ctx.fillStyle = o.isCorrect ? "#0f766e" : "#1e293b";
+          ctx.strokeStyle = "#38bdf8";
+          ctx.lineWidth = 2.5;
+          ctx.beginPath(); ctx.arc(o.x, o.y, 28, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+          ctx.fillStyle = "#f8fafc";
+          ctx.font = "bold 17px system-ui, sans-serif";
+          ctx.textAlign = "center"; ctx.textBaseline = "middle";
+          ctx.fillText(o.label, o.x, o.y);
+
+          const dx = o.x - shipX, dy = o.y - 334;
+          if (!finished && dx * dx + dy * dy < 44 * 44) {
+            const m = MISSIONS[missionIdx];
+            orbs.splice(i, 1);
+            if (o.isCorrect) { orbs = []; onCorrectHit(m); }
+            else { onWrongHit(o.label, m); }
+            continue;
+          }
+          if (o.y > 410) orbs.splice(i, 1);
+        }
+        requestAnimationFrame(loop);
+      }
+      requestAnimationFrame(loop);
+    })();
+  </script>
+</body>
+</html>

@@ -8,7 +8,7 @@ window.PLATFORM_CONFIG = {
   BRAND_NAME: "JJJ",
   PLATFORM_TITLE: "JJJ — Etkileşimli Öğrenme ve Macera Platformu",
   COPYRIGHT_TEXT: "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
-  VERSION: "3.5.0-JJJ-TR",
+  VERSION: "4.3.0-JJJ-TR",
 
   // GitHub Deposu Ayarları (Kendi GitHub kullanıcı adınızı ve depo adınızı buraya yazın)
   GITHUB_OWNER: "KULLANICI_ADINIZ",
@@ -19,6 +19,14 @@ window.PLATFORM_CONFIG = {
   // Google Apps Script Web App URL'si (Code.gs dağıtımından aldığınız URL'yi buraya yapıştırın)
   // Boş bırakılırsa yerel tarayıcı kaydı (localStorage) ile çevrimdışı tam çalışır.
   API_URL: "https://script.google.com/macros/s/AKfycbx-VZmezhUfmk4PnMzgP9_v_SmZ8XxErDLMydhRWUuffK_9LPh9QfjRc4RKGMLE8tS8/exec",
+
+  // Öğrenme Analitiği (Faz 1 Yerel + Faz 3 Google Sheets & Ücretsiz PostHog)
+  // POSTHOG_KEY boş bırakılırsa yalnızca yerel + Google Sheets (Code.gs) telemetrisi çalışır.
+  ANALYTICS: {
+    ENABLE_SHEETS_TELEMETRY: true,
+    POSTHOG_KEY: "",
+    POSTHOG_HOST: "https://eu.i.posthog.com"
+  },
 
   // Erişim Politikası (Şu an tüm öğrencilere açık ve ücretsiz; ileride "CODE" yapılarak erişim kodu zorunlu kılınabilir)
   ACCESS_MODE: "FREE", // "FREE" | "CODE"

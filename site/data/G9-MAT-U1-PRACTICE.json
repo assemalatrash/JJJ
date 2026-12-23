@@ -628,6 +628,23 @@
       }
     },
     {
+      "id": "P17",
+      "title": "Kök Avcısı 2D (Phaser Mini Oyun)",
+      "section": "Oyunlaştırılmış Pekiştirme",
+      "text": "Üslü ve köklü ifadelerin eşdeğerlerini gerçek zamanlı yakala! Ok tuşları (← →), A/D veya fare/dokunmatik ile uzay aracını yönlendir; hedef ifadeye eşit olan küreleri topla.",
+      "activity": {
+        "type": "sandboxGame",
+        "title": "Kök Avcısı 2D — Phaser 3 Etkileşimli Oyun",
+        "subtitle": "Hedef ifadenin eşdeğerini yakala: $\\sqrt{48}$, $8^{2/3}$, $\\sqrt[3]{-27}$, $\\sqrt{12}\\cdot\\sqrt{27}$",
+        "src": "games/phaser-radical-runner.html",
+        "height": 520,
+        "xp": 50,
+        "coins": 30,
+        "hint": "Her görevde önce hedef ifadeyi zihninden veya sağdaki hesap laboratuvarından sadeleştir, sonra eşdeğer küreyi yakala.",
+        "explanation": "Harika! Üslü ve köklü eşdeğerleri (√48 = 4√3, 8^(2/3) = 4, ∛(−27) = −3, √12·√27 = 18) gerçek zamanlı olarak başarıyla eşleştirdin!"
+      }
+    },
+    {
       "id": "P16",
       "badge": "Alıştırma 16 / 16 • Performans Görevi & Öz Değerlendirme",
       "title": "Performans Görevi & Öz Değerlendirme: Yeşil Kampüs Enerji Tasarımı",

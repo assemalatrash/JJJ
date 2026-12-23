@@ -385,6 +385,27 @@ function doGet(e) {
       return jsonOut_({ ok: true, progress: matchedProg, recentResults: matchedRes });
     }
 
+    if (action === "getLearningAnalytics") {
+      const sh = ss.getSheetByName(SHEET_LEARNING_ANALYTICS);
+      if (!sh) return jsonOut_({ ok: true, total: 0, hardest: [] });
+      const rows = sh.getDataRange().getValues();
+      const stats = {};
+      for (let i = 1; i < rows.length; i++) {
+        const r = rows[i];
+        const key = String(r[3] || "-") + "|" + String(r[4] || "-") + "|" + String(r[5] || "-");
+        if (!stats[key]) stats[key] = { unitKey: r[3], pageType: r[4], itemId: r[5], ok: 0, wrong: 0, hints: 0, dropoffs: 0 };
+        const ev = String(r[6] || "").toUpperCase();
+        if (ev === "ATTEMPT_OK") stats[key].ok++;
+        else if (ev === "ATTEMPT_WRONG") stats[key].wrong++;
+        else if (ev === "HINT_USED") stats[key].hints++;
+        else if (ev === "DROPOFF") stats[key].dropoffs++;
+      }
+      const hardest = Object.keys(stats).map(k => stats[k])
+        .sort((a, b) => (b.wrong * 2 + b.hints + b.dropoffs) - (a.wrong * 2 + a.hints + a.dropoffs))
+        .slice(0, 20);
+      return jsonOut_({ ok: true, total: Math.max(0, rows.length - 1), hardest });
+    }
+
     if (action === "getStats") {
       const subSh = ss.getSheetByName(SHEET_SUBSCRIBERS);
       const fbSh = ss.getSheetByName(SHEET_FEEDBACK);
@@ -671,6 +692,28 @@ function doPost(e) {
       if (actSh) {
         actSh.appendRow([today, studentId, sanitizeCell_(grade), pageType, unitKey, evt]);
       }
+      return jsonOut_({ ok: true, savedAt: now });
+    }
+
+    if (action === "logLearningEvent") {
+      let sh = ss.getSheetByName(SHEET_LEARNING_ANALYTICS);
+      if (!sh) {
+        sh = ss.insertSheet(SHEET_LEARNING_ANALYTICS);
+        sh.appendRow(["Tarih", "OgrenciID", "Sinif", "Unite", "Sayfa", "SoruID", "Olay", "DenemeSayisi", "IpucuSayisi", "SureMs", "DogruMu"]);
+      }
+      sh.appendRow([
+        now,
+        sanitizeCell_(String(body.studentId || "STD-ANON").slice(0, 24)),
+        sanitizeCell_(String(body.grade || "9").slice(0, 6)),
+        sanitizeCell_(String(body.unitKey || "-").slice(0, 28)),
+        sanitizeCell_(String(body.pageType || "-").slice(0, 20)),
+        sanitizeCell_(String(body.itemId || "-").slice(0, 48)),
+        sanitizeCell_(String(body.event || "EVENT").toUpperCase().slice(0, 24)),
+        Number(body.attempts || 0),
+        Number(body.hintsUsed || 0),
+        Number(body.durationMs || 0),
+        sanitizeCell_(String(body.isCorrect || "").slice(0, 10))
+      ]);
       return jsonOut_({ ok: true, savedAt: now });
     }
 

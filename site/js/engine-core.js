@@ -4594,94 +4594,153 @@ window.AssemEngine = (function () {
       if (svg.dataset.jjjBound === "1") return;
       svg.dataset.jjjBound = "1";
 
-      const bindDrag = (dotId, guideXId, guideYId, lblId, msgId, originX, originY, scaleX, scaleY, isAbs) => {
-        const dot = svg.querySelector("#" + dotId);
-        const gx = svg.querySelector("#" + guideXId);
-        const gy = svg.querySelector("#" + guideYId);
-        const lbl = svg.querySelector("#" + lblId);
-        const msg = svg.querySelector("#" + msgId);
+      const bindDrag = (cfg) => {
+        const dot = svg.querySelector("#" + cfg.dotId);
+        const mir = svg.querySelector("#" + cfg.mirId);
+        const mirLine = svg.querySelector("#" + cfg.mirLineId);
+        const gx = svg.querySelector("#" + cfg.gxId);
+        const gy = svg.querySelector("#" + cfg.gyId);
+        const lbl = svg.querySelector("#" + cfg.lblId);
+        const mirLbl = svg.querySelector("#" + cfg.mirLblId);
+        const msg = svg.querySelector("#" + cfg.msgId);
         if (!dot) return;
 
-        const fmtNum = (n) => (n > 0 ? "+" : n < 0 ? "−" : "") + Math.abs(n);
+        const fmt = (n) => {
+          const s = Number.isInteger(n) ? String(Math.abs(n)) : Math.abs(n).toFixed(1).replace(".", ",");
+          return (n > 0 ? "+" : n < 0 ? "−" : "") + s;
+        };
+
         const updateAt = (rawX) => {
           const x = Math.max(-5, Math.min(5, Math.round(rawX * 2) / 2));
-          const y = isAbs ? Math.abs(x) : x;
-          const px = originX + x * scaleX;
-          const py = originY - y * scaleY;
+          const y = cfg.isAbs ? Math.abs(x) : x;
+          const mx = -x;
+          const my = cfg.isAbs ? Math.abs(mx) : mx;
+
+          const px = cfg.ox + x * cfg.sx;
+          const py = cfg.oy - y * cfg.sy;
+          const mpx = cfg.ox + mx * cfg.sx;
+          const mpy = cfg.oy - my * cfg.sy;
+
           dot.setAttribute("cx", px.toFixed(1));
           dot.setAttribute("cy", py.toFixed(1));
+          if (mir) {
+            mir.setAttribute("cx", mpx.toFixed(1));
+            mir.setAttribute("cy", mpy.toFixed(1));
+          }
+          if (mirLine) {
+            mirLine.setAttribute("x1", px.toFixed(1));
+            mirLine.setAttribute("y1", py.toFixed(1));
+            mirLine.setAttribute("x2", mpx.toFixed(1));
+            mirLine.setAttribute("y2", mpy.toFixed(1));
+          }
           if (gx) {
             gx.setAttribute("x1", px.toFixed(1));
             gx.setAttribute("x2", px.toFixed(1));
             gx.setAttribute("y1", py.toFixed(1));
-            gx.setAttribute("y2", originY.toFixed(1));
+            gx.setAttribute("y2", cfg.oy.toFixed(1));
           }
           if (gy) {
-            gy.setAttribute("x1", originX.toFixed(1));
+            gy.setAttribute("x1", cfg.ox.toFixed(1));
             gy.setAttribute("x2", px.toFixed(1));
             gy.setAttribute("y1", py.toFixed(1));
             gy.setAttribute("y2", py.toFixed(1));
           }
           if (lbl) {
-            const xTxt = Number.isInteger(x) ? fmtNum(x) : (x > 0 ? "+" : "−") + Math.abs(x).toFixed(1).replace(".", ",");
-            const yTxt = Number.isInteger(y) ? fmtNum(y) : (y > 0 ? "+" : "−") + Math.abs(y).toFixed(1).replace(".", ",");
-            lbl.textContent = `(${xTxt}, ${yTxt})`;
-            const offsetX = x < 0 ? -12 : 12;
-            lbl.setAttribute("x", (px + offsetX).toFixed(1));
-            lbl.setAttribute("y", (py - 8).toFixed(1));
-            lbl.setAttribute("text-anchor", x < 0 ? "end" : "start");
+            lbl.textContent = `(${fmt(x)}, ${fmt(y)})`;
+            const isLeft = x < 0 || (x === 0);
+            lbl.setAttribute("x", (px + (isLeft ? -11 : 11)).toFixed(1));
+            lbl.setAttribute("y", (py - 9).toFixed(1));
+            lbl.setAttribute("text-anchor", isLeft ? "end" : "start");
+          }
+          if (mirLbl) {
+            if (x === 0) {
+              mirLbl.setAttribute("opacity", "0");
+            } else {
+              mirLbl.setAttribute("opacity", "1");
+              mirLbl.textContent = `(${fmt(mx)}, ${fmt(my)})`;
+              const mIsLeft = mx < 0;
+              mirLbl.setAttribute("x", (mpx + (mIsLeft ? -11 : 11)).toFixed(1));
+              mirLbl.setAttribute("y", (mpy + (cfg.isAbs ? -9 : 17)).toFixed(1));
+              mirLbl.setAttribute("text-anchor", mIsLeft ? "end" : "start");
+            }
           }
           if (msg) {
-            const xTxt = Number.isInteger(x) ? fmtNum(x) : (x > 0 ? "+" : "−") + Math.abs(x).toFixed(1).replace(".", ",");
-            const yTxt = Number.isInteger(y) ? fmtNum(y) : (y > 0 ? "+" : "−") + Math.abs(y).toFixed(1).replace(".", ",");
-            msg.textContent = isAbs
-              ? `x = ${xTxt} için sonuç ${yTxt} olur (asla negatif olmaz!)`
-              : `x = ${xTxt} için sonuç ${yTxt} kalır (işaret korunur!)`;
+            msg.textContent = cfg.isAbs
+              ? `x = ${fmt(x)} ve ${fmt(mx)} için de sonuç ${fmt(y)} (simetrik, daima ≥ 0!)`
+              : `x = ${fmt(x)} → ${fmt(y)}  |  karşıt x = ${fmt(mx)} → ${fmt(my)} (işaret korunur!)`;
           }
         };
 
         let dragging = false;
-        const svgPointFromEvent = (ev) => {
+        const svgPt = (ev) => {
           const pt = svg.createSVGPoint();
           pt.x = ev.clientX;
           pt.y = ev.clientY;
           const ctm = svg.getScreenCTM();
-          return ctm ? pt.matrixTransform(ctm.inverse()) : { x: originX, y: originY };
+          return ctm ? pt.matrixTransform(ctm.inverse()) : { x: cfg.ox, y: cfg.oy };
+        };
+
+        const startDrag = (ev, activeDot) => {
+          dragging = true;
+          activeDot.setPointerCapture(ev.pointerId);
+          activeDot.style.cursor = "grabbing";
+          ev.preventDefault();
+        };
+        const moveDrag = (ev) => {
+          if (!dragging) return;
+          const sp = svgPt(ev);
+          updateAt((sp.x - cfg.ox) / cfg.sx);
+        };
+        const endDrag = () => {
+          dragging = false;
+          dot.style.cursor = "grab";
+          if (mir) mir.style.cursor = "grab";
         };
 
         dot.style.cursor = "grab";
         dot.style.touchAction = "none";
-        dot.addEventListener("pointerdown", (ev) => {
-          dragging = true;
-          dot.setPointerCapture(ev.pointerId);
-          dot.style.cursor = "grabbing";
-          ev.preventDefault();
-        });
-        dot.addEventListener("pointermove", (ev) => {
-          if (!dragging) return;
-          const sp = svgPointFromEvent(ev);
-          updateAt((sp.x - originX) / scaleX);
-        });
-        const endDrag = () => { dragging = false; dot.style.cursor = "grab"; };
+        dot.addEventListener("pointerdown", (ev) => startDrag(ev, dot));
+        dot.addEventListener("pointermove", moveDrag);
         dot.addEventListener("pointerup", endDrag);
         dot.addEventListener("pointercancel", endDrag);
 
-        // Click anywhere in that subplot panel to jump the dot
-        const panel = svg.querySelector("#" + dotId + "Panel");
+        if (mir) {
+          mir.style.cursor = "grab";
+          mir.style.touchAction = "none";
+          mir.addEventListener("pointerdown", (ev) => startDrag(ev, mir));
+          mir.addEventListener("pointermove", (ev) => {
+            if (!dragging) return;
+            const sp = svgPt(ev);
+            updateAt(-((sp.x - cfg.ox) / cfg.sx));
+          });
+          mir.addEventListener("pointerup", endDrag);
+          mir.addEventListener("pointercancel", endDrag);
+        }
+
+        const panel = svg.querySelector("#" + cfg.dotId + "Panel");
         if (panel) {
           panel.style.cursor = "pointer";
           panel.addEventListener("click", (ev) => {
-            if (ev.target === dot) return;
-            const sp = svgPointFromEvent(ev);
-            updateAt((sp.x - originX) / scaleX);
+            if (ev.target === dot || ev.target === mir) return;
+            const sp = svgPt(ev);
+            updateAt((sp.x - cfg.ox) / cfg.sx);
           });
         }
       };
 
-      // Left subplot: y = |x| centered at (195, 178), scale 19px/unit, x in [-5,5], y in [0,5]
-      bindDrag("jjjDragEven", "jjjGuideEvenX", "jjjGuideEvenY", "jjjLblEven", "jjjMsgEven", 195, 178, 19, 17, true);
-      // Right subplot: y = x centered at (565, 136), scale 19px/unit, x in [-5,5], y in [-5,5]
-      bindDrag("jjjDragOdd", "jjjGuideOddX", "jjjGuideOddY", "jjjLblOdd", "jjjMsgOdd", 565, 136, 19, 11, false);
+      // Generous non-overlapping coordinate frames inside viewBox 760x316
+      bindDrag({
+        dotId: "jjjDragEven", mirId: "jjjMirEven", mirLineId: "jjjMirLineEven",
+        gxId: "jjjGuideEvenX", gyId: "jjjGuideEvenY",
+        lblId: "jjjLblEven", mirLblId: "jjjMirLblEven", msgId: "jjjMsgEven",
+        ox: 195, oy: 222, sx: 20, sy: 18, isAbs: true
+      });
+      bindDrag({
+        dotId: "jjjDragOdd", mirId: "jjjMirOdd", mirLineId: "jjjMirLineOdd",
+        gxId: "jjjGuideOddX", gyId: "jjjGuideOddY",
+        lblId: "jjjLblOdd", mirLblId: "jjjMirLblOdd", msgId: "jjjMsgOdd",
+        ox: 565, oy: 180, sx: 20, sy: 12, isAbs: false
+      });
     });
   }
 
