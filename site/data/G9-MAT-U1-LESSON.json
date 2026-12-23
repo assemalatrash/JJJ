@@ -1,845 +1,210 @@
 {
   "meta": {
     "unitKey": "G9-MAT-U1",
-    "grade": 9,
-    "subject": "Matematik",
-    "subjectId": "mat",
-    "theme": "Tema 1: Sayılar",
+    "grade": "9",
+    "subjectId": "MAT",
+    "subjectName": "Matematik",
+    "title": "1.1 Gerçek Sayıların Üslü ve Köklü Gösterimleri",
     "unitTitle": "1.1 Gerçek Sayıların Üslü ve Köklü Gösterimleri",
     "outcomeCode": "MAT.9.1.1",
-    "lang": "tr",
-    "schemaVersion": "4.0.0",
-    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır."
+    "theme": "Sayılar",
+    "version": "5.1.0"
   },
-  "cheatSheetHtml": "<h3>📌 1.1 Üslü ve Köklü Gösterimler — Hızlı Başvuru Kartı</h3>\n<ul>\n  <li><strong>Negatif ve Sıfır Üs:</strong> $a \\neq 0$ için $a^0 = 1$ ve $a^{-n} = \\frac{1}{a^n}$.</li>\n  <li><strong>Temel Üslü Kurallar:</strong> $a^m \\cdot a^n = a^{m+n}$, $\\frac{a^m}{a^n} = a^{m-n}$, $(a^m)^n = a^{m \\cdot n}$, $(a \\cdot b)^n = a^n \\cdot b^n$.</li>\n  <li><strong>Bilimsel Gösterim:</strong> $a \\times 10^n$ biçiminde $1 \\le |a| < 10$ ve $n \\in \\mathbb{Z}$.</li>\n  <li><strong>Rasyonel Üs Köprüsü:</strong> $a^{\\frac{m}{n}} = \\sqrt[n]{a^m}$ ($n \\ge 2$ tam sayı; $n$ çift ise $a \\ge 0$).</li>\n  <li><strong>Çift/Tek Dereceli Kök:</strong> $\\sqrt[2k]{x^{2k}} = |x|$ ve $\\sqrt[2k+1]{x^{2k+1}} = x$.</li>\n  <li><strong>Köklü İşlemler:</strong> Çarpma/bölmede dereceler eşitlenir ($\\text{EKOK}$); toplama/çıkarmada yalnızca <em>benzer köklü terimler</em> toplanır ($\\sqrt{a}+\\sqrt{b} \\neq \\sqrt{a+b}$).</li>\n  <li><strong>Eşlenik ile Paydayı Rasyonel Yapma:</strong> $(\\sqrt{a} - \\sqrt{b})(\\sqrt{a} + \\sqrt{b}) = a - b$.</li>\n</ul>",
   "slides": [
     {
-      "id": "L01",
-      "stage": "A",
-      "badge": "Aşama A • Merak Kıvılcımı",
-      "title": "Mikroçipten Galaksiye: Üslü Gösterimin Gücü",
-      "curiosityHook": "Modern bir işlemcideki transistör kapısı yalnızca $3 \\times 10^{-9}\\text{ m}$ genişliğindedir; Dünya'ya en yakın yıldız Proxima Centauri ise yaklaşık $4 \\times 10^{16}\\text{ m}$ uzaklıktadır. Bu iki uç ölçeği tek satırda nasıl karşılaştırırız?",
+      "id": "MAT-L1",
+      "title": "Üslü Gösterim ve Temel Kurallar",
+      "subtitle": "Tekrarlı çarpımdan negatif ve sıfır üsse geçiş",
       "image": "assets/img/g9_mat_u1_l01_scale.webp",
-      "imageCaption": "Nanometre ölçeğindeki bir mikroçip devresi ile astronomik yıldız mesafesi arasında $10^{25}$ katlık dev bir ölçek farkı bulunur.",
-      "bodyHtml": "<p>Bilim insanları, mühendisler ve veri uzmanları çok büyük veya çok küçük gerçek sayıları hatasız işleyebilmek için <strong>üslü</strong> ve <strong>köklü</strong> gösterimleri kullanır. Bu ünitede üslü ifadelerin kurallarını rasyonel üslere genişletecek, köklü ifadelerle işlem yapacak ve gerçek yaşam problemlerinde yaklaşık değer tahminleri geliştireceksin.</p>",
-      "ideaCards": [
-        {
-          "icon": "🔬",
-          "title": "Mikro Ölçek",
-          "text": "Negatif tam sayı üsler ($10^{-9}, 2^{-4}$) sıfıra çok yakın pozitif değerleri kompakt biçimde ifade eder."
-        },
-        {
-          "icon": "🌌",
-          "title": "Makro Ölçek",
-          "text": "Pozitif üsler ($10^{16}, 2^{30}$) devasa büyüklükleri kolayca kıyaslamamızı sağlar."
-        }
+      "story": "Mikroçiplerdeki transistör sayısından galaksiler arası uzaklıklara kadar çok büyük ve çok küçük sayıları hızlıca ifade etmek için üslü gösterimleri kullanırız.",
+      "rules": [
+        "a sıfırdan farklı bir gerçek sayı ve n pozitif tam sayı olmak üzere $a^n$, tabanın n kez çarpımıdır.",
+        "Sıfır kuvvet kuralı: $a \\neq 0$ için $a^0 = 1$ olur.",
+        "Negatif üs kuralı: $a^{-n} = \\frac{1}{a^n}$ (tabanı çarpmaya göre tersine çevirir, işareti değiştirmez!).",
+        "Çarpma ve bölme: $a^m \\cdot a^n = a^{m+n}$ ve $\\frac{a^m}{a^n} = a^{m-n}$ ($a \\neq 0$)."
       ],
       "activity": {
-        "type": "fillBlank",
-        "title": "Ölçek Tahmini",
-        "prompt": "Bir laboratuvarda bakteri kolonisi her saat $2$ katına çıkıyor. Başlangıçta $1$ bakteri varsa $10$ saat sonunda ___ bakteri oluşur.",
-        "answer": "1024",
-        "wordBank": [
-          "20",
-          "100",
-          "512",
-          "1024"
+        "type": "mcq",
+        "prompt": "$2^{-3} + 5^0$ işleminin sonucu aşağıdakilerden hangisidir?",
+        "options": [
+          "$\\frac{9}{8}$",
+          "$\\frac{7}{8}$",
+          "$-7$",
+          "$\\frac{1}{8}$"
         ],
-        "explanation": "Her saat $2$ ile çarpıldığı için $10$ saat sonunda $1 \\cdot 2^{10} = 1024$ bakteri oluşur.",
-        "hint": "Her saat bakteri sayısı $2$ ile çarpılır; $10$ saat sonunda $2^{10}$ değerini hesapla ($2^5 = 32$ olduğundan $32 \\times 32$)."
+        "answerIndex": 0,
+        "explanation": "$2^{-3} = \\frac{1}{8}$ ve $5^0 = 1$ olduğundan toplam $\\frac{1}{8} + 1 = \\frac{9}{8}$ olur."
       }
     },
     {
-      "id": "L02",
-      "stage": "A",
-      "badge": "Aşama A • Ön Bilgi",
-      "title": "Tam Sayı Üsler: Pozitif, Sıfır ve Negatif Kuvvetler",
-      "bodyHtml": "<p>Bir sayının kuvvetini birer birer azalttığımızda, her adımda sayıyı tabana böleriz. Bu örüntü bize sıfır ve negatif üslerin neden doğal bir sonuç olduğunu gösterir:</p>",
-      "tableHtml": "<table class=\"data-table\">\n<thead><tr><th>Üslü İfade</th><th>Örüntü Adımı</th><th>Kesir / Değer</th></tr></thead>\n<tbody>\n<tr><td>$2^3$</td><td>$2 \\cdot 2 \\cdot 2$</td><td>$8$</td></tr>\n<tr><td>$2^2$</td><td>$8 \\div 2$</td><td>$4$</td></tr>\n<tr><td>$2^1$</td><td>$4 \\div 2$</td><td>$2$</td></tr>\n<tr><td>$2^0$</td><td>$2 \\div 2$</td><td>$1$</td></tr>\n<tr><td>$2^{-1}$</td><td>$1 \\div 2$</td><td>$\\frac{1}{2}$</td></tr>\n<tr><td>$2^{-2}$</td><td>$\\frac{1}{2} \\div 2$</td><td>$\\frac{1}{4}$</td></tr>\n</tbody></table>",
-      "formulaBoxHtml": "$a \\in \\mathbb{R} \\setminus \\{0\\}$ ve $n \\in \\mathbb{Z}^+$ için: $a^0 = 1$ &nbsp;•&nbsp; $a^{-n} = \\frac{1}{a^n}$ &nbsp;•&nbsp; $\\left(\\frac{a}{b}\\right)^{-n} = \\left(\\frac{b}{a}\\right)^n$",
-      "activity": {
-        "type": "matchPairs",
-        "title": "Üslü Değer Eşleştirme",
-        "prompt": "Soldaki üslü ifadeleri sağdaki eşit değerleriyle eşleştir.",
-        "pairs": [
-          {
-            "left": "$3^{-2}$",
-            "right": "$\\frac{1}{9}$"
-          },
-          {
-            "left": "$\\left(\\frac{2}{5}\\right)^{-1}$",
-            "right": "$\\frac{5}{2}$"
-          },
-          {
-            "left": "$(-7)^0$",
-            "right": "$1$"
-          },
-          {
-            "left": "$5^{-3}$",
-            "right": "$\\frac{1}{125}$"
-          }
-        ],
-        "hint": "Negatif üs sayıyı ters çevirir ($a^{-n} = \\frac{1}{a^n}$), sıfır üs ise $1$ verir. Örneğin $3^{-2} = \\frac{1}{9}$.",
-        "explanation": "Negatif üs sayıyı ters çevirir ($a^{-n} = \\frac{1}{a^n}$), sıfır üs ise $1$ verir. Örneğin $3^{-2} = \\frac{1}{9}$."
-      }
-    },
-    {
-      "id": "L03",
-      "stage": "A",
-      "badge": "Aşama A • Kavram Keşfi",
-      "title": "Üslü ve Köklü Gösterimin Anatomisi",
-      "bodyHtml": "<p>Üs alma ve kök alma birbirinin tersi olan iki temel işlemdir. Aşağıdaki diyagramda her bileşenin yerini incele ve ardından kavram keşif yapbozunu tamamla:</p>",
-      "svgHtml": "<svg viewBox=\"0 0 760 270\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Üslü ve köklü ifade bileşenleri\">\n  <rect x=\"6\" y=\"6\" width=\"748\" height=\"258\" rx=\"16\" fill=\"#0f172a\" stroke=\"#334155\" stroke-width=\"2\"/>\n  <text x=\"380\" y=\"34\" text-anchor=\"middle\" fill=\"#e2e8f0\" font-size=\"16\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">Üslü ve Köklü Gösterim Bileşenleri</text>\n\n  <!-- Left card: Exponential -->\n  <rect x=\"28\" y=\"52\" width=\"332\" height=\"194\" rx=\"12\" fill=\"#1e293b\" stroke=\"#38bdf8\" stroke-width=\"1.5\"/>\n  <text x=\"194\" y=\"76\" text-anchor=\"middle\" fill=\"#38bdf8\" font-size=\"14\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">Üslü Gösterim</text>\n  <text x=\"155\" y=\"158\" text-anchor=\"middle\" fill=\"#f8fafc\" font-size=\"54\" font-weight=\"800\" font-family=\"Georgia, serif\">a</text>\n  <text x=\"190\" y=\"122\" text-anchor=\"middle\" fill=\"#fbbf24\" font-size=\"30\" font-weight=\"800\" font-family=\"Georgia, serif\">n</text>\n  <text x=\"235\" y=\"155\" text-anchor=\"middle\" fill=\"#94a3b8\" font-size=\"34\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">= b</text>\n\n  <!-- Callouts Left -->\n  <line x1=\"155\" y1=\"168\" x2=\"108\" y2=\"202\" stroke=\"#38bdf8\" stroke-width=\"2\"/>\n  <rect x=\"42\" y=\"204\" width=\"132\" height=\"28\" rx=\"8\" fill=\"#0c4a6e\"/>\n  <text x=\"108\" y=\"223\" text-anchor=\"middle\" fill=\"#e0f2fe\" font-size=\"13\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">Taban (a)</text>\n\n  <line x1=\"204\" y1=\"112\" x2=\"255\" y2=\"96\" stroke=\"#fbbf24\" stroke-width=\"2\"/>\n  <rect x=\"214\" y=\"80\" width=\"134\" height=\"28\" rx=\"8\" fill=\"#78350f\"/>\n  <text x=\"281\" y=\"99\" text-anchor=\"middle\" fill=\"#fef3c7\" font-size=\"13\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">Üs / Kuvvet (n)</text>\n\n  <!-- Right card: Radical -->\n  <rect x=\"400\" y=\"52\" width=\"332\" height=\"194\" rx=\"12\" fill=\"#1e293b\" stroke=\"#2dd4bf\" stroke-width=\"1.5\"/>\n  <text x=\"566\" y=\"76\" text-anchor=\"middle\" fill=\"#2dd4bf\" font-size=\"14\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">Köklü Gösterim</text>\n  <!-- Radical symbol path -->\n  <path d=\"M 488 148 L 502 148 L 516 176 L 538 112 L 602 112\" fill=\"none\" stroke=\"#f8fafc\" stroke-width=\"3.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <text x=\"504\" y=\"132\" text-anchor=\"middle\" fill=\"#fbbf24\" font-size=\"22\" font-weight=\"800\" font-family=\"Georgia, serif\">n</text>\n  <text x=\"568\" y=\"160\" text-anchor=\"middle\" fill=\"#38bdf8\" font-size=\"42\" font-weight=\"800\" font-family=\"Georgia, serif\">b</text>\n  <text x=\"646\" y=\"156\" text-anchor=\"middle\" fill=\"#94a3b8\" font-size=\"34\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">= a</text>\n\n  <!-- Callouts Right -->\n  <line x1=\"494\" y1=\"122\" x2=\"465\" y2=\"104\" stroke=\"#fbbf24\" stroke-width=\"2\"/>\n  <rect x=\"412\" y=\"80\" width=\"130\" height=\"28\" rx=\"8\" fill=\"#78350f\"/>\n  <text x=\"477\" y=\"99\" text-anchor=\"middle\" fill=\"#fef3c7\" font-size=\"12\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">Kök Derecesi (n)</text>\n\n  <line x1=\"568\" y1=\"170\" x2=\"568\" y2=\"202\" stroke=\"#2dd4bf\" stroke-width=\"2\"/>\n  <rect x=\"498\" y=\"204\" width=\"140\" height=\"28\" rx=\"8\" fill=\"#134e4a\"/>\n  <text x=\"568\" y=\"223\" text-anchor=\"middle\" fill=\"#ccfbf1\" font-size=\"13\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">Kök İçi (b)</text>\n</svg>",
-      "activity": {
-        "type": "conceptPuzzle",
-        "mode": "discovery",
-        "title": "Kavram Keşif Yapbozu",
-        "prompt": "Harf taşlarına tıklayarak ünitenin 6 temel kavramını keşfet ve gizli şifreyi aç!",
-        "items": [
-          {
-            "word": "TABAN",
-            "keyIndex": 0,
-            "icon": "🧱",
-            "clue": "Üslü ifadede kendisiyle çarpılan temel sayı"
-          },
-          {
-            "word": "KUVVET",
-            "keyIndex": 0,
-            "icon": "⚡",
-            "clue": "Tabanın kaç kez çarpıldığını gösteren üs"
-          },
-          {
-            "word": "DERECE",
-            "keyIndex": 0,
-            "icon": "📐",
-            "clue": "Kök sembolünün sol üstündeki tam sayı"
-          },
-          {
-            "word": "BİLİMSEL",
-            "keyIndex": 0,
-            "icon": "🔭",
-            "clue": "$a \\times 10^n$ biçimindeki standart gösterim"
-          },
-          {
-            "word": "EŞLENİK",
-            "keyIndex": 0,
-            "icon": "🔗",
-            "clue": "Paydadaki kökü yok etmek için kullanılan çarpım eşi"
-          },
-          {
-            "word": "YAKLAŞIK",
-            "keyIndex": 0,
-            "icon": "🎯",
-            "clue": "İrrasyonel kökün iki tam sayı arasındaki tahmini değeri"
-          }
-        ],
-        "hint": "Üsteki diyagramdaki kutulara bak: taban, kuvvet, kök derecesi, bilimsel gösterim, eşlenik ve yaklaşık değer.",
-        "explanation": "Üsteki diyagramdaki kutulara bak: taban, kuvvet, kök derecesi, bilimsel gösterim, eşlenik ve yaklaşık değer."
-      }
-    },
-    {
-      "id": "L04",
-      "stage": "A",
-      "badge": "Aşama A • Geometrik Sezgi",
-      "title": "Alandan Kareköke, Hacimden Küpköke",
-      "image": "assets/img/g9_mat_u1_l04_cube_root.webp",
-      "imageCaption": "Bir karenin alanından kenarını bulmak karekök ($\\sqrt{A}$), bir küpün hacminden ayrıtını bulmak ise küpkök ($\\sqrt[3]{V}$) işlemidir.",
-      "bodyHtml": "<p>Geometride kenar uzunluğu $s$ olan bir karenin alanı $A = s^2$, ayrıtı $s$ olan bir küpün hacmi $V = s^3$ olur. Tersi sorulduğunda — yani alan veya hacim verilip kenar istendiğinde — kök alma işlemi devreye girer.</p>",
-      "ideaCards": [
-        {
-          "icon": "🟦",
-          "title": "Karekök ($n = 2$)",
-          "text": "Alanı $49\\text{ cm}^2$ olan karenin kenarı $\\sqrt{49} = 7\\text{ cm}$'dir. Derece $2$ yazılmaz."
-        },
-        {
-          "icon": "🧊",
-          "title": "Küpkök ($n = 3$)",
-          "text": "Hacmi $64\\text{ cm}^3$ olan küpün ayrıtı $\\sqrt[3]{64} = 4\\text{ cm}$'dir."
-        }
+      "id": "MAT-L2",
+      "title": "Rasyonel Üsler ve Çizilmiş Köklü Gösterimler",
+      "subtitle": "Desmos Bilimsel Hesap Makinesi ile canlı doğrulama",
+      "story": "Bir sayının kesirli üssü, o sayının köklü gösteriminin başka bir yazılımıdır. Karmaşık dereceli kökleri ekran uyumu için net vektör çizimleriyle inceleyelim: {{rad:n|a|m}} = $a^{\\frac{m}{n}}$.",
+      "rules": [
+        "Genel dönüşüm: {{rad:n|a|m}} ifadesi, $a^{\\frac{m}{n}}$ rasyonel üssüne eşittir ($n \\ge 2$ tam sayı).",
+        "Örnek 1: {{rad:3|8|2}} = $8^{\\frac{2}{3}} = (2^3)^{\\frac{2}{3}} = 2^2 = 4$.",
+        "Örnek 2: {{rad:4|81|3}} = $81^{\\frac{3}{4}} = (3^4)^{\\frac{3}{4}} = 3^3 = 27$.",
+        "Önemli: Çift dereceli kökün içi gerçek sayılarda negatif olamaz; tek dereceli kökte negatif olabilir: {{rad:3|-27}} = $-3$."
       ],
-      "activity": {
-        "type": "fillBlank",
-        "title": "Geometrik Kök Bağlantısı",
-        "prompt": "Hacmi $125\\text{ cm}^3$ olan bir küpün bir ayrıt uzunluğu ___ cm'dir.",
-        "answer": "5",
-        "wordBank": [
-          "3",
-          "5",
-          "15",
-          "25"
-        ],
-        "hint": "Hacmi $125\\text{ cm}^3$ olan küp için $s^3 = 125$ eşitliğini sağlayan $s$ tam sayısını bul ($\\sqrt[3]{125}$).",
-        "explanation": "Hacmi $125\\text{ cm}^3$ olan küp için $s^3 = 125$ eşitliğini sağlayan $s$ tam sayısını bul ($\\sqrt[3]{125}$)."
-      },
-      "svgHtml": "<svg viewBox=\"0 0 760 220\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Karenin alanından kareköke ve küpün hacminden küpköke\">\n  <rect x=\"6\" y=\"6\" width=\"748\" height=\"208\" rx=\"16\" fill=\"#0f172a\" stroke=\"#334155\" stroke-width=\"2\"/>\n  <text x=\"380\" y=\"34\" text-anchor=\"middle\" fill=\"#e2e8f0\" font-size=\"16\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">Geometrik Ters İşlem: Alan ↔ Karekök  |  Hacim ↔ Küpkök</text>\n\n  <!-- Left: 2D Square 4x4 -->\n  <g transform=\"translate(86,56)\">\n    <rect x=\"0\" y=\"0\" width=\"96\" height=\"96\" rx=\"4\" fill=\"#0c4a6e\" stroke=\"#38bdf8\" stroke-width=\"2.5\"/>\n    <path d=\"M24 0V96 M48 0V96 M72 0V96 M0 24H96 M0 48H96 M0 72H96\" stroke=\"#38bdf8\" stroke-width=\"1\" opacity=\"0.55\"/>\n    <text x=\"48\" y=\"118\" text-anchor=\"middle\" fill=\"#fbbf24\" font-size=\"13\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">Kenar s = 7 cm</text>\n    <text x=\"170\" y=\"42\" text-anchor=\"middle\" fill=\"#e0f2fe\" font-size=\"15\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">Alan A = s² = 49 cm²</text>\n    <path d=\"M 118 66 L 130 66 L 138 82 L 148 54 L 180 54\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n    <text x=\"164\" y=\"76\" text-anchor=\"middle\" fill=\"#f8fafc\" font-size=\"18\" font-weight=\"800\" font-family=\"Georgia, serif\">49</text>\n    <text x=\"210\" y=\"76\" text-anchor=\"middle\" fill=\"#5eead4\" font-size=\"18\" font-weight=\"800\" font-family=\"Georgia, serif\">= 7</text>\n  </g>\n\n  <line x1=\"380\" y1=\"54\" x2=\"380\" y2=\"188\" stroke=\"#334155\" stroke-width=\"2\" stroke-dasharray=\"4,4\"/>\n\n  <!-- Right: 3D Isometric Cube -->\n  <g transform=\"translate(422,52)\">\n    <polygon points=\"56,12 104,34 56,56 8,34\" fill=\"#14b8a6\" opacity=\"0.85\" stroke=\"#ccfbf1\" stroke-width=\"1.5\"/>\n    <polygon points=\"8,34 56,56 56,104 8,82\" fill=\"#0f766e\" stroke=\"#ccfbf1\" stroke-width=\"1.5\"/>\n    <polygon points=\"104,34 56,56 56,104 104,82\" fill=\"#0d9488\" stroke=\"#ccfbf1\" stroke-width=\"1.5\"/>\n    <text x=\"56\" y=\"124\" text-anchor=\"middle\" fill=\"#fbbf24\" font-size=\"13\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">Ayrıt s = 4 cm</text>\n    <text x=\"196\" y=\"46\" text-anchor=\"middle\" fill=\"#ccfbf1\" font-size=\"15\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">Hacim V = s³ = 64 cm³</text>\n    <text x=\"148\" y=\"64\" text-anchor=\"middle\" fill=\"#fbbf24\" font-size=\"13\" font-weight=\"800\" font-family=\"Georgia, serif\">3</text>\n    <path d=\"M 140 70 L 152 70 L 160 86 L 170 58 L 202 58\" fill=\"none\" stroke=\"#2dd4bf\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n    <text x=\"186\" y=\"80\" text-anchor=\"middle\" fill=\"#f8fafc\" font-size=\"18\" font-weight=\"800\" font-family=\"Georgia, serif\">64</text>\n    <text x=\"232\" y=\"80\" text-anchor=\"middle\" fill=\"#fbbf24\" font-size=\"18\" font-weight=\"800\" font-family=\"Georgia, serif\">= 4</text>\n  </g>\n</svg>"
-    },
-    {
-      "id": "L05",
-      "stage": "A",
-      "badge": "Aşama A • Ön Bilgi Kontrolü",
-      "title": "Kökten Tam Çıkan ve Çıkmayan Sayılar",
-      "bodyHtml": "<p>Her köklü ifade irrasyonel değildir! Kök içi tam kuvvetse sayı <strong>rasyonel</strong>, değilse ondalık açılımı devretmeden sonsuza giden <strong>irrasyonel</strong> bir gerçek sayıdır.</p>",
-      "svgHtml": "<svg viewBox=\"0 0 760 220\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Sayı doğrusunda rasyonel ve irrasyonel köklü sayılar\">\n  <rect x=\"6\" y=\"6\" width=\"748\" height=\"208\" rx=\"16\" fill=\"#0f172a\" stroke=\"#334155\" stroke-width=\"2\"/>\n  <text x=\"380\" y=\"34\" text-anchor=\"middle\" fill=\"#e2e8f0\" font-size=\"15\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">Sayı Doğrusunda Rasyonel (Tam Çıkan) ve İrrasyonel Köklü Sayılar</text>\n\n  <!-- Axis -->\n  <line x1=\"55\" y1=\"126\" x2=\"705\" y2=\"126\" stroke=\"#64748b\" stroke-width=\"3\"/>\n  <polygon points=\"705,120 718,126 705,132\" fill=\"#64748b\"/>\n  <polygon points=\"55,120 42,126 55,132\" fill=\"#64748b\"/>\n\n  <!-- Integer ticks from -2 to 4 (step 95px, x(-2)=95, x(-1)=190, x(0)=285, x(1)=380, x(2)=475, x(3)=570, x(4)=665) -->\n  <g stroke=\"#94a3b8\" stroke-width=\"2\">\n    <line x1=\"95\" y1=\"118\" x2=\"95\" y2=\"134\"/>\n    <line x1=\"190\" y1=\"118\" x2=\"190\" y2=\"134\"/>\n    <line x1=\"285\" y1=\"118\" x2=\"285\" y2=\"134\"/>\n    <line x1=\"380\" y1=\"118\" x2=\"380\" y2=\"134\"/>\n    <line x1=\"475\" y1=\"118\" x2=\"475\" y2=\"134\"/>\n    <line x1=\"570\" y1=\"118\" x2=\"570\" y2=\"134\"/>\n    <line x1=\"665\" y1=\"118\" x2=\"665\" y2=\"134\"/>\n  </g>\n  <g fill=\"#cbd5e1\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\">\n    <text x=\"95\" y=\"156\">-2</text>\n    <text x=\"190\" y=\"156\">-1</text>\n    <text x=\"285\" y=\"156\">0</text>\n    <text x=\"380\" y=\"156\">1</text>\n    <text x=\"475\" y=\"156\">2</text>\n    <text x=\"570\" y=\"156\">3</text>\n    <text x=\"665\" y=\"156\">4</text>\n  </g>\n\n  <!-- Points -->\n  <!-- -sqrt(2) ≈ -1.41 => x = 285 - 1.41*95 = 151 -->\n  <circle cx=\"151\" cy=\"126\" r=\"7\" fill=\"#f59e0b\"/>\n  <line x1=\"151\" y1=\"118\" x2=\"151\" y2=\"84\" stroke=\"#f59e0b\" stroke-width=\"1.8\" stroke-dasharray=\"3,3\"/>\n  <rect x=\"82\" y=\"54\" width=\"138\" height=\"28\" rx=\"8\" fill=\"#78350f\"/>\n  <text x=\"151\" y=\"73\" text-anchor=\"middle\" fill=\"#fef3c7\" font-size=\"12\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">-√2 ≈ -1,41</text>\n\n  <!-- sqrt(4) = 2 => x = 475 -->\n  <circle cx=\"475\" cy=\"126\" r=\"7\" fill=\"#2dd4bf\"/>\n  <line x1=\"475\" y1=\"118\" x2=\"475\" y2=\"84\" stroke=\"#2dd4bf\" stroke-width=\"1.8\"/>\n  <rect x=\"415\" y=\"54\" width=\"120\" height=\"28\" rx=\"8\" fill=\"#134e4a\"/>\n  <text x=\"475\" y=\"73\" text-anchor=\"middle\" fill=\"#ccfbf1\" font-size=\"12\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">√4 = 2 (Tam)</text>\n\n  <!-- sqrt(5) ≈ 2.24 => x = 285 + 2.24*95 = 498 -> label below to avoid overlap -->\n  <circle cx=\"498\" cy=\"126\" r=\"7\" fill=\"#f59e0b\"/>\n  <line x1=\"498\" y1=\"134\" x2=\"498\" y2=\"170\" stroke=\"#f59e0b\" stroke-width=\"1.8\" stroke-dasharray=\"3,3\"/>\n  <rect x=\"430\" y=\"172\" width=\"136\" height=\"28\" rx=\"8\" fill=\"#78350f\"/>\n  <text x=\"498\" y=\"191\" text-anchor=\"middle\" fill=\"#fef3c7\" font-size=\"12\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">√5 ≈ 2,24</text>\n\n  <!-- cbrt(27) = 3 => x = 570 -->\n  <circle cx=\"570\" cy=\"126\" r=\"7\" fill=\"#2dd4bf\"/>\n  <line x1=\"570\" y1=\"118\" x2=\"570\" y2=\"84\" stroke=\"#2dd4bf\" stroke-width=\"1.8\"/>\n  <rect x=\"550\" y=\"54\" width=\"142\" height=\"28\" rx=\"8\" fill=\"#134e4a\"/>\n  <text x=\"621\" y=\"73\" text-anchor=\"middle\" fill=\"#ccfbf1\" font-size=\"12\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">∛27 = 3 (Tam)</text>\n\n  <!-- Legend -->\n  <circle cx=\"96\" cy=\"186\" r=\"5\" fill=\"#2dd4bf\"/>\n  <text x=\"108\" y=\"190\" fill=\"#ccfbf1\" font-size=\"12\" font-family=\"system-ui, sans-serif\">Rasyonel</text>\n  <circle cx=\"195\" cy=\"186\" r=\"5\" fill=\"#f59e0b\"/>\n  <text x=\"207\" y=\"190\" fill=\"#fef3c7\" font-size=\"12\" font-family=\"system-ui, sans-serif\">İrrasyonel</text>\n</svg>",
-      "activity": {
-        "type": "sortBuckets",
-        "title": "Rasyonel mi, İrrasyonel mi?",
-        "prompt": "Aşağıdaki ifadeleri doğru kümeye yerleştir.",
-        "buckets": [
-          {
-            "id": "rat",
-            "title": "Rasyonel (Tam Çıkan)",
-            "label": "Rasyonel (Tam Çıkan)"
-          },
-          {
-            "id": "irr",
-            "title": "İrrasyonel (Yaklaşık Değerli)",
-            "label": "İrrasyonel (Yaklaşık Değerli)"
-          }
-        ],
-        "items": [
-          {
-            "text": "$\\sqrt{36}$",
-            "bucket": "rat",
-            "bucketId": "rat"
-          },
-          {
-            "text": "$\\sqrt{10}$",
-            "bucket": "irr",
-            "bucketId": "irr"
-          },
-          {
-            "text": "$\\sqrt[3]{-8}$",
-            "bucket": "rat",
-            "bucketId": "rat"
-          },
-          {
-            "text": "$\\sqrt{18}$",
-            "bucket": "irr",
-            "bucketId": "irr"
-          },
-          {
-            "text": "$\\sqrt[4]{81}$",
-            "bucket": "rat",
-            "bucketId": "rat"
-          },
-          {
-            "text": "$\\sqrt[3]{12}$",
-            "bucket": "irr",
-            "bucketId": "irr"
-          }
-        ],
-        "hint": "Kök içindeki sayı bir tam kare veya tam küp ise Rasyonel, değilse İrrasyonel kutusuna sürükle.",
-        "explanation": "Kök içindeki sayı bir tam kare veya tam küp ise Rasyonel, değilse İrrasyonel kutusuna sürükle."
-      }
-    },
-    {
-      "id": "L06",
-      "stage": "B",
-      "badge": "Aşama B • Üslü Kurallar I",
-      "title": "Çarpma, Bölme ve Üssün Üssü Özellikleri",
-      "bodyHtml": "<p>Gerçek sayı tabanları ve tam sayı üslerle işlem yaparken tüm kısayollar tek bir temel ilkeye dayanır: <strong>aynı tabanda çarpma üsleri toplar, bölme üsleri çıkarır</strong>.</p>",
-      "tableHtml": "<table class=\"data-table\">\n<thead><tr><th>Özellik</th><th>Genel Kural</th><th>Örnek Uygulama</th></tr></thead>\n<tbody>\n<tr><td>Aynı tabanda çarpma</td><td>$a^m \\cdot a^n = a^{m+n}$</td><td>$3^4 \\cdot 3^{-2} = 3^{4+(-2)} = 3^2 = 9$</td></tr>\n<tr><td>Aynı tabanda bölme</td><td>$\\frac{a^m}{a^n} = a^{m-n}$ ($a \\neq 0$)</td><td>$\\frac{5^3}{5^{-1}} = 5^{3-(-1)} = 5^4 = 625$</td></tr>\n<tr><td>Üssün üssü</td><td>$(a^m)^n = a^{m \\cdot n}$</td><td>$(2^3)^{-2} = 2^{-6} = \\frac{1}{64}$</td></tr>\n<tr><td>Aynı üste çarpma</td><td>$a^n \\cdot b^n = (a \\cdot b)^n$</td><td>$2^4 \\cdot 5^4 = 10^4 = 10000$</td></tr>\n<tr><td>Aynı üste bölme</td><td>$\\frac{a^n}{b^n} = \\left(\\frac{a}{b}\\right)^n$</td><td>$\\frac{12^3}{4^3} = 3^3 = 27$</td></tr>\n</tbody></table>",
-      "formulaBoxHtml": "Altın İpucu: $4, 8, 16$ tabanlarını $2$'ye; $9, 27, 81$ tabanlarını $3$'e çevirmek işlemleri saniyeler içinde sadeleştirir.",
-      "activity": {
-        "type": "numeric",
-        "title": "Üslü İfade Sadeleştirme",
-        "prompt": "$\\frac{8^2 \\cdot 4^{-1}}{2^3}$ işleminin sonucu kaçtır?",
-        "answer": 2,
-        "tolerance": 0.01,
-        "explanation": "$8^2 = (2^3)^2 = 2^6$ ve $4^{-1} = (2^2)^{-1} = 2^{-2}$. Pay $2^{6-2} = 2^4$, sonuç $\\frac{2^4}{2^3} = 2^1 = 2$ olur.",
-        "hint": "Önce tüm tabanları $2$'ye çevir: $8^2 = 2^6$ ve $4^{-1} = 2^{-2}$; sonra çarparken üsleri topla, bölerken çıkar."
-      }
-    },
-    {
-      "id": "L07",
-      "stage": "B",
-      "badge": "Aşama B • Üslü Kurallar II",
-      "title": "İşaret Analizi ve Ortak Çarpan Parantezi",
-      "bodyHtml": "<p>Sınavlarda en çok puan kaybettiren iki nokta <strong>parantezli/parantezsiz negatif tabanlar</strong> ile <strong>üslü ifadelerde toplama-çıkarma</strong> işlemleridir. Toplamada üsler toplanmaz; ortak çarpan parantezine alınır!</p>",
-      "svgHtml": "<svg viewBox=\"0 0 760 250\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"İşaret tuzağı ve ortak çarpan stratejisi\">\n  <rect x=\"6\" y=\"6\" width=\"748\" height=\"238\" rx=\"16\" fill=\"#0f172a\" stroke=\"#334155\" stroke-width=\"2\"/>\n  <text x=\"380\" y=\"34\" text-anchor=\"middle\" fill=\"#e2e8f0\" font-size=\"15\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">Kritik İki Strateji: Parantez İşaret Analizi ve Ortak Çarpan</text>\n\n  <!-- Left box: Sign Trap -->\n  <rect x=\"24\" y=\"52\" width=\"346\" height=\"176\" rx=\"12\" fill=\"#1e293b\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/>\n  <text x=\"197\" y=\"76\" text-anchor=\"middle\" fill=\"#fbbf24\" font-size=\"14\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">1) Parantez İşaret Kuralı</text>\n  <rect x=\"42\" y=\"92\" width=\"310\" height=\"50\" rx=\"8\" fill=\"#064e3b\"/>\n  <text x=\"197\" y=\"114\" text-anchor=\"middle\" fill=\"#a7f3d0\" font-size=\"14\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">(-2)⁴ = (-2)·(-2)·(-2)·(-2) = +16</text>\n  <text x=\"197\" y=\"133\" text-anchor=\"middle\" fill=\"#6ee7b7\" font-size=\"12\" font-family=\"system-ui, sans-serif\">Çift üs parantezin dışındaysa sonuç pozitif</text>\n\n  <rect x=\"42\" y=\"156\" width=\"310\" height=\"54\" rx=\"8\" fill=\"#7f1d1d\"/>\n  <text x=\"197\" y=\"178\" text-anchor=\"middle\" fill=\"#fecaca\" font-size=\"14\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">-2⁴ = -(2·2·2·2) = -16</text>\n  <text x=\"197\" y=\"198\" text-anchor=\"middle\" fill=\"#fca5a5\" font-size=\"12\" font-family=\"system-ui, sans-serif\">Parantez yoksa eksi işareti üsten etkilenmez</text>\n\n  <!-- Right box: Common Factor -->\n  <rect x=\"390\" y=\"52\" width=\"346\" height=\"176\" rx=\"12\" fill=\"#1e293b\" stroke=\"#38bdf8\" stroke-width=\"1.5\"/>\n  <text x=\"563\" y=\"76\" text-anchor=\"middle\" fill=\"#38bdf8\" font-size=\"14\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">2) Toplamada Ortak Çarpan</text>\n  <rect x=\"410\" y=\"92\" width=\"306\" height=\"36\" rx=\"8\" fill=\"#0c4a6e\"/>\n  <text x=\"563\" y=\"115\" text-anchor=\"middle\" fill=\"#e0f2fe\" font-size=\"14\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">3ⁿ⁺² + 3ⁿ  →  3ⁿ·3² + 3ⁿ·1</text>\n\n  <line x1=\"563\" y1=\"128\" x2=\"563\" y2=\"146\" stroke=\"#38bdf8\" stroke-width=\"2\"/>\n  <polygon points=\"558,144 568,144 563,152\" fill=\"#38bdf8\"/>\n\n  <rect x=\"410\" y=\"154\" width=\"306\" height=\"56\" rx=\"8\" fill=\"#172554\" stroke=\"#60a5fa\" stroke-width=\"1\"/>\n  <text x=\"563\" y=\"177\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"15\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">= 3ⁿ · (9 + 1) = 10 · 3ⁿ</text>\n  <text x=\"563\" y=\"198\" text-anchor=\"middle\" fill=\"#93c5fd\" font-size=\"12\" font-family=\"system-ui, sans-serif\">En küçük üslü terimi parantez dışına al!</text>\n</svg>",
-      "ideaCards": [
-        {
-          "icon": "⚠️",
-          "title": "Parantez Kontrolü",
-          "text": "$(-3)^2 = 9$ iken $-3^2 = -9$'dur. İşaret parantezin içindeyse çift kuvvet sonucu pozitif yapar."
-        },
-        {
-          "icon": "🧩",
-          "title": "Toplama Stratejisi",
-          "text": "$2^7 + 2^7 + 2^7 + 2^7 = 4 \\cdot 2^7 = 2^2 \\cdot 2^7 = 2^9$ şeklinde yazılır."
-        }
-      ],
-      "activity": {
-        "type": "fillBlank",
-        "title": "Ortak Çarpan Sadeleştirmesi",
-        "prompt": "$\\frac{5^{12} + 5^{11}}{6 \\cdot 5^{10}}$ işleminin en sade sonucu ___ olarak bulunur.",
-        "answer": "5",
-        "wordBank": [
-          "1",
-          "5",
-          "6",
-          "25"
-        ],
-        "explanation": "Payı $5^{11}$ parantezine alalım: $5^{11}(5 + 1) = 6 \\cdot 5^{11}$. Payda ile sadeleştirince $\\frac{6 \\cdot 5^{11}}{6 \\cdot 5^{10}} = 5$ bulunur.",
-        "hint": "Payı en küçük üslü terim olan $5^{11}$ parantezine al: $5^{11}(5 + 1) = 6 \\cdot 5^{11}$, sonra $6 \\cdot 5^{10}$ ile sadeleştir."
-      }
-    },
-    {
-      "id": "L08",
-      "stage": "B",
-      "badge": "Aşama B • Bilimsel Gösterim",
-      "title": "Çok Büyük ve Çok Küçük Sayılar: Bilimsel Gösterim",
-      "curiosityHook": "Bir okyanus araştırma gemisi $1\\text{ litre}$ deniz suyunda $2{,}4 \\times 10^3$ mikroplastik parçacığı ölçüyor. $5 \\times 10^6\\text{ litre}$ suda kaç parçacık bulunur?",
-      "image": "assets/img/g9_mat_u1_l08_scientific.webp",
-      "imageCaption": "Bilimsel gösterim, laboratuvar ölçümleri ile çevre ve uzay verilerini tek standartta ($a \\times 10^n$) birleştirir.",
-      "bodyHtml": "<p>Bir gerçek sayının <strong>bilimsel gösterimi</strong> $a \\times 10^n$ biçimindedir; burada $1 \\le |a| < 10$ ve $n \\in \\mathbb{Z}$ olmalıdır. Katsayıyı $1$ basamak küçültürsen $10$'un üssünü $1$ büyütürsün (denge ilkesi).</p>",
-      "tableHtml": "<table class=\"data-table\">\n<thead><tr><th>Standart Sayı</th><th>Bilimsel Gösterim</th><th>Denge Kuralı</th></tr></thead>\n<tbody>\n<tr><td>$47\\,500\\,000$</td><td>$4{,}75 \\times 10^7$</td><td>Virgül 7 basamak sola → üs $+7$</td></tr>\n<tr><td>$0{,}000062$</td><td>$6{,}2 \\times 10^{-5}$</td><td>Virgül 5 basamak sağa → üs $-5$</td></tr>\n<tr><td>$35 \\times 10^4$</td><td>$3{,}5 \\times 10^5$</td><td>$35 \\to 3{,}5$ (küçüldü) → üs $4 \\to 5$</td></tr>\n</tbody></table>",
-      "activity": {
-        "type": "numeric",
-        "title": "Bilimsel Gösterim Hesabı",
-        "prompt": "$(2{,}4 \\times 10^3) \\cdot (5 \\times 10^6) = 1{,}2 \\times 10^k$ eşitliğinde $k$ tam sayısı kaçtır?",
-        "answer": 10,
-        "tolerance": 0.01,
-        "explanation": "$2{,}4 \\cdot 5 = 12$ ve $10^3 \\cdot 10^6 = 10^9$. $12 \\times 10^9 = 1{,}2 \\times 10^{10}$ olduğundan $k = 10$ bulunur.",
-        "hint": "Katsayıları ($2{,}4 \\cdot 5 = 12$) ve $10$'un kuvvetlerini ($10^3 \\cdot 10^6 = 10^9$) ayrı çarp; $12 = 1{,}2 \\times 10^1$ dengesini uygula."
-      }
-    },
-    {
-      "id": "L09",
-      "stage": "B",
-      "badge": "Aşama B • Sanal Laboratuvar",
-      "title": "GeoGebra ile Üslü Büyüme ve Ölçekleri Keşfet",
-      "bodyHtml": "<p>Aşağıdaki canlı <strong>GeoGebra Hesap Makinesi</strong> üzerinde $2^x$ ve $2^{-x}$ fonksiyonlarını çizdirip değerleri doğrudan incele, ardından alttaki 3 laboratuvar görevini doğrula.</p>",
       "externalLab": {
-        "provider": "GeoGebra",
-        "title": "GeoGebra Hesap Makinesi — Üslü ve Köklü Keşif",
-        "url": "https://www.geogebra.org/calculator",
-        "embedUrl": "https://www.geogebra.org/calculator",
+        "provider": "Desmos (Türkçe)",
+        "title": "Desmos Bilimsel Hesap Makinesi — Üs ve Kök Doğrulama",
+        "url": "https://www.desmos.com/scientific?lang=tr",
+        "embedUrl": "https://www.desmos.com/scientific?embed&lang=tr",
         "embeddable": true,
-        "prompt": "Giriş satırına sırasıyla <code>f(x) = 2^x</code> ve <code>g(x) = 2^(-x)</code> yazarak grafiklerin kesişim noktasını ve değer değişimini gözlemle.",
+        "height": 460,
+        "prompt": "Aşağıdaki gömülü Desmos hesap makinesinde üs (<code>a^b</code>) ve n. dereceden kök (<code>ⁿ√</code>) tuşlarını kullanarak aşağıdaki 3 görevi hesapla ve sonuçları doğrula.",
         "missions": [
           {
             "type": "numeric",
-            "prompt": "GeoGebra'da $f(x) = 2^x$ ve $g(x) = 2^{-x}$ grafiklerinin kesiştiği noktanın ordinatı ($y$ değeri) kaçtır?",
-            "answer": 1,
+            "prompt": "Desmos'ta <code>8^(2/3)</code> yazarak {{rad:3|8|2}} değerini hesapla ve sonucu gir:",
+            "answer": 4,
+            "tolerance": 0.01
+          },
+          {
+            "type": "numeric",
+            "prompt": "Desmos'ta <code>16^(3/4)</code> yazarak {{rad:4|16|3}} değerini hesapla ve sonucu gir:",
+            "answer": 8,
             "tolerance": 0.01
           },
           {
             "type": "mcq",
-            "prompt": "Giriş satırına <code>3.6 * 10^5</code> ve <code>4.5 * 10^4</code> yazıp birbirine böldüğünde ilk sayı ikincisinin kaç katı çıkar?",
+            "prompt": "Desmos'ta <code>(-32)^(1/5)</code> yani {{rad:5|-32}} değerini test ettiğinde sonuç hangisi çıkar?",
             "options": [
-              "$0{,}8$ katı",
-              "$8$ katı",
-              "$80$ katı",
-              "$4{,}5$ katı"
+              "-2",
+              "2",
+              "Tanımsız",
+              "-4"
             ],
-            "answerIndex": 1
-          },
-          {
-            "type": "confirm",
-            "prompt": "<code>2^(1/2)</code> ve <code>sqrt(2)</code> ifadelerini ayrı satırlara yazarak ikisinin de aynı ondalık değere ($\\approx 1{,}4142$) eşit olduğunu gözlemledim."
+            "answerIndex": 0
           }
         ]
       },
-      "explanation": "Doğru kuralı ve işlem adımlarını uygulayarak sonuca ulaştın!"
-    },
-    {
-      "id": "L10",
-      "stage": "B",
-      "badge": "Aşama B • Rasyonel Üsler",
-      "title": "Rasyonel Üsler: Üslü ve Köklü Gösterim Köprüsü",
-      "bodyHtml": "<p>Üs artık yalnızca tam sayı olmak zorunda değil! Payı kuvvet, paydayı kök derecesi yapan <strong>rasyonel üs tanımı</strong>, tüm köklü ifadeleri üslü kurallarla çözmemize kapı açar.</p>",
-      "svgHtml": "<svg viewBox=\"0 0 760 250\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Rasyonel üs ve köklü ifade köprüsü\">\n  <rect x=\"6\" y=\"6\" width=\"748\" height=\"238\" rx=\"16\" fill=\"#0f172a\" stroke=\"#334155\" stroke-width=\"2\"/>\n  <text x=\"380\" y=\"34\" text-anchor=\"middle\" fill=\"#e2e8f0\" font-size=\"15\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">Rasyonel Üs ile Köklü İfade Arasındaki Bire Bir Köprü</text>\n\n  <!-- Left box -->\n  <rect x=\"44\" y=\"62\" width=\"230\" height=\"118\" rx=\"14\" fill=\"#1e293b\" stroke=\"#38bdf8\" stroke-width=\"2\"/>\n  <text x=\"159\" y=\"86\" text-anchor=\"middle\" fill=\"#94a3b8\" font-size=\"12\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">RASYONEL ÜSLÜ BİÇİM</text>\n  <text x=\"128\" y=\"150\" text-anchor=\"middle\" fill=\"#f8fafc\" font-size=\"48\" font-weight=\"800\" font-family=\"Georgia, serif\">a</text>\n  <text x=\"176\" y=\"116\" text-anchor=\"middle\" fill=\"#38bdf8\" font-size=\"22\" font-weight=\"800\" font-family=\"Georgia, serif\">m</text>\n  <line x1=\"160\" y1=\"124\" x2=\"192\" y2=\"124\" stroke=\"#cbd5e1\" stroke-width=\"2\"/>\n  <text x=\"176\" y=\"146\" text-anchor=\"middle\" fill=\"#fbbf24\" font-size=\"22\" font-weight=\"800\" font-family=\"Georgia, serif\">n</text>\n\n  <!-- Double arrow -->\n  <line x1=\"294\" y1=\"122\" x2=\"466\" y2=\"122\" stroke=\"#2dd4bf\" stroke-width=\"3\"/>\n  <polygon points=\"466,115 480,122 466,129\" fill=\"#2dd4bf\"/>\n  <polygon points=\"294,115 280,122 294,129\" fill=\"#2dd4bf\"/>\n  <rect x=\"316\" y=\"92\" width=\"128\" height=\"24\" rx=\"6\" fill=\"#134e4a\"/>\n  <text x=\"380\" y=\"109\" text-anchor=\"middle\" fill=\"#ccfbf1\" font-size=\"12\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">Pay → Kuvvet (m)</text>\n  <rect x=\"310\" y=\"132\" width=\"140\" height=\"24\" rx=\"6\" fill=\"#78350f\"/>\n  <text x=\"380\" y=\"149\" text-anchor=\"middle\" fill=\"#fef3c7\" font-size=\"12\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">Payda → Derece (n)</text>\n\n  <!-- Right box -->\n  <rect x=\"486\" y=\"62\" width=\"230\" height=\"118\" rx=\"14\" fill=\"#1e293b\" stroke=\"#2dd4bf\" stroke-width=\"2\"/>\n  <text x=\"601\" y=\"86\" text-anchor=\"middle\" fill=\"#94a3b8\" font-size=\"12\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">KÖKLÜ BİÇİM</text>\n  <path d=\"M 544 142 L 556 142 L 568 164 L 586 108 L 656 108\" fill=\"none\" stroke=\"#f8fafc\" stroke-width=\"3.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <text x=\"558\" y=\"128\" text-anchor=\"middle\" fill=\"#fbbf24\" font-size=\"22\" font-weight=\"800\" font-family=\"Georgia, serif\">n</text>\n  <text x=\"608\" y=\"152\" text-anchor=\"middle\" fill=\"#f8fafc\" font-size=\"38\" font-weight=\"800\" font-family=\"Georgia, serif\">a</text>\n  <text x=\"634\" y=\"132\" text-anchor=\"middle\" fill=\"#38bdf8\" font-size=\"22\" font-weight=\"800\" font-family=\"Georgia, serif\">m</text>\n\n  <!-- Bottom rule bar -->\n  <rect x=\"44\" y=\"196\" width=\"672\" height=\"32\" rx=\"8\" fill=\"#172554\" stroke=\"#3b82f6\" stroke-width=\"1\"/>\n  <text x=\"380\" y=\"217\" text-anchor=\"middle\" fill=\"#dbeafe\" font-size=\"13\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">Tanım Koşulu: n ≥ 2 tam sayı; n çift ise a ≥ 0 olmalıdır, n tek ise tüm gerçek sayılar geçerlidir.</text>\n</svg>",
-      "formulaBoxHtml": "$a^{\\frac{m}{n}} = \\sqrt[n]{a^m} = \\left(\\sqrt[n]{a}\\right)^m$ &nbsp;•&nbsp; Örnek: $8^{\\frac{2}{3}} = \\left(\\sqrt[3]{8}\\right)^2 = 2^2 = 4$",
-      "tableHtml": "<table class=\"data-table\">\n<thead><tr><th>Rasyonel Üslü</th><th>Köklü Biçim</th><th>Sonuç</th></tr></thead>\n<tbody>\n<tr><td>$27^{\\frac{1}{3}}$</td><td>$\\sqrt[3]{27}$</td><td>$3$</td></tr>\n<tr><td>$16^{\\frac{3}{4}}$</td><td>$(\\sqrt[4]{16})^3$</td><td>$2^3 = 8$</td></tr>\n<tr><td>$25^{-\\frac{1}{2}}$</td><td>$\\frac{1}{\\sqrt{25}}$</td><td>$\\frac{1}{5}$</td></tr>\n</tbody></table>",
-      "activity": {
-        "type": "matchPairs",
-        "title": "Rasyonel Üs Eşleştirme",
-        "prompt": "Her rasyonel üslü ifadeyi eşit olduğu sade değerle eşleştir.",
-        "pairs": [
-          {
-            "left": "$8^{\\frac{2}{3}}$",
-            "right": "$4$"
-          },
-          {
-            "left": "$16^{-\\frac{1}{4}}$",
-            "right": "$\\frac{1}{2}$"
-          },
-          {
-            "left": "$25^{\\frac{3}{2}}$",
-            "right": "$125$"
-          },
-          {
-            "left": "$32^{\\frac{3}{5}}$",
-            "right": "$8$"
-          }
-        ],
-        "hint": "Pay kuvvet, payda kök derecesidir: $a^{\\frac{m}{n}} = (\\sqrt[n]{a})^m$. Negatif üste sonucu ters çevirmeyi unutma!",
-        "explanation": "Pay kuvvet, payda kök derecesidir: $a^{\\frac{m}{n}} = (\\sqrt[n]{a})^m$. Negatif üste sonucu ters çevirmeyi unutma!"
-      }
-    },
-    {
-      "id": "L11",
-      "stage": "B",
-      "badge": "Aşama B • Çift ve Tek Derece",
-      "title": "Kök Dışına Çıkarma ve Mutlak Değer Kuralı",
-      "bodyHtml": "<p>Çift dereceli bir kökün sonucu gerçek sayılarda asla negatif olamaz. Bu nedenle çift dereceli kök içindeki çift kuvvet dışarıya <strong>mutlak değer</strong> içinde çıkar; tek dereceli kökte ise işaret aynen korunur.</p>",
-      "ideaCards": [
-        {
-          "icon": "🛡️",
-          "title": "Çift Derece ($2k$)",
-          "text": "$\\sqrt[2k]{x^{2k}} = |x|$. Örneğin $\\sqrt{(-5)^2} = |-5| = 5$ (asla $-5$ değil!)."
-        },
-        {
-          "icon": "🔓",
-          "title": "Tek Derece ($2k+1$)",
-          "text": "$\\sqrt[2k+1]{x^{2k+1}} = x$. Örneğin $\\sqrt[3]{(-4)^3} = -4$ doğrudan çıkar."
-        }
-      ],
-      "tableHtml": "<table class=\"data-table\">\n<thead><tr><th>Koşul</th><th>İfade</th><th>Mutlak Değer Açılımı</th><th>Sonuç</th></tr></thead>\n<tbody>\n<tr><td>$x < 0$</td><td>$\\sqrt{x^2}$</td><td>$|x|$</td><td>$-x$</td></tr>\n<tr><td>$a < 3$</td><td>$\\sqrt{(a-3)^2}$</td><td>$|a-3|$</td><td>$3-a$</td></tr>\n<tr><td>$y \\in \\mathbb{R}$</td><td>$\\sqrt[3]{y^3}$</td><td>Mutlak değer gerekmez</td><td>$y$</td></tr>\n</tbody></table>",
-      "activity": {
-        "type": "numeric",
-        "title": "Mutlak Değer Kök Kontrolü",
-        "prompt": "$\\sqrt{(-6)^2} + \\sqrt[3]{(-2)^3} - \\sqrt[4]{(-3)^4}$ işleminin sonucu kaçtır?",
-        "answer": 1,
-        "tolerance": 0.01,
-        "explanation": "$|-6| + (-2) - |-3| = 6 - 2 - 3 = 1$ bulunur.",
-        "hint": "Çift dereceli kökte mutlak değer ($|-6| = 6$, $|-3| = 3$), tek dereceli kökte işaret aynen ($-2$) çıkar."
-      },
-      "svgHtml": "<svg viewBox=\"0 0 760 316\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Etkileşimli grafik: çift dereceli kök mutlak x ve tek dereceli kök x, simetrik noktalarla\" data-jjj-graph=\"even-odd-roots\">\n  <rect x=\"6\" y=\"6\" width=\"748\" height=\"304\" rx=\"16\" fill=\"#0f172a\" stroke=\"#334155\" stroke-width=\"2\"/>\n  <text x=\"380\" y=\"30\" text-anchor=\"middle\" fill=\"#f8fafc\" font-family=\"system-ui,sans-serif\" font-size=\"14.5\" font-weight=\"800\">Grafik Karşılaştırması: Çift Dereceli (|x|) ve Tek Dereceli (x) Kök</text>\n  <rect x=\"190\" y=\"40\" width=\"380\" height=\"24\" rx=\"12\" fill=\"#1e293b\" stroke=\"#38bdf8\" stroke-opacity=\"0.55\"/>\n  <text x=\"380\" y=\"56\" text-anchor=\"middle\" fill=\"#7dd3fc\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\">⇄ Noktaları veya simetrik eşlerini çizgi üzerinde sürükle!</text>\n\n  <!-- LEFT PANEL: y = sqrt(x^2) = |x|  (origin 195,222; sx=20, sy=18; x in [-5,5] => [95..295], y in [0,5] => [222..132]) -->\n  <g id=\"jjjDragEvenPanel\">\n    <rect x=\"24\" y=\"76\" width=\"342\" height=\"220\" rx=\"12\" fill=\"#1e293b\" stroke=\"#38bdf8\" stroke-width=\"1.5\"/>\n    <!-- Title completely ABOVE graph area (y=102 vs graph top y=132) -->\n    <g transform=\"translate(86, 102)\" fill=\"#38bdf8\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"800\">\n      <text x=\"0\" y=\"0\">y =</text>\n      <path d=\"M 27 -5 L 30 -5 L 34 3 L 40 -14 L 62 -14\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n      <text x=\"43\" y=\"0\" font-size=\"12.5\">x²</text>\n      <text x=\"68\" y=\"0\">= |x| (Daima ≥ 0)</text>\n    </g>\n    <!-- Subtle grid -->\n    <g stroke=\"#334155\" stroke-width=\"0.7\" stroke-dasharray=\"2,3\">\n      <line x1=\"95\" y1=\"204\" x2=\"295\" y2=\"204\"/>\n      <line x1=\"95\" y1=\"186\" x2=\"295\" y2=\"186\"/>\n      <line x1=\"95\" y1=\"168\" x2=\"295\" y2=\"168\"/>\n      <line x1=\"95\" y1=\"150\" x2=\"295\" y2=\"150\"/>\n      <line x1=\"95\" y1=\"132\" x2=\"295\" y2=\"132\"/>\n      <line x1=\"135\" y1=\"126\" x2=\"135\" y2=\"244\"/>\n      <line x1=\"155\" y1=\"126\" x2=\"155\" y2=\"244\"/>\n      <line x1=\"175\" y1=\"126\" x2=\"175\" y2=\"244\"/>\n      <line x1=\"215\" y1=\"126\" x2=\"215\" y2=\"244\"/>\n      <line x1=\"235\" y1=\"126\" x2=\"235\" y2=\"244\"/>\n      <line x1=\"255\" y1=\"126\" x2=\"255\" y2=\"244\"/>\n    </g>\n    <!-- Axes -->\n    <line x1=\"86\" y1=\"222\" x2=\"306\" y2=\"222\" stroke=\"#64748b\" stroke-width=\"1.8\"/>\n    <line x1=\"195\" y1=\"122\" x2=\"195\" y2=\"248\" stroke=\"#64748b\" stroke-width=\"1.8\"/>\n    <text x=\"311\" y=\"226\" fill=\"#94a3b8\" font-size=\"10.5\" font-weight=\"700\">x</text>\n    <text x=\"202\" y=\"128\" fill=\"#94a3b8\" font-size=\"10.5\" font-weight=\"700\">y</text>\n    <text x=\"135\" y=\"236\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"9.5\">−3</text>\n    <text x=\"255\" y=\"236\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"9.5\">+3</text>\n    <!-- V-shape graph path y = |x| -->\n    <polyline points=\"95,132 195,222 295,132\" fill=\"none\" stroke=\"#2dd4bf\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n    <!-- Symmetry connector between (-x, |x|) and (+x, |x|) -->\n    <line id=\"jjjMirLineEven\" x1=\"135\" y1=\"168\" x2=\"255\" y2=\"168\" stroke=\"#fbbf24\" stroke-width=\"1.6\" stroke-dasharray=\"4,3\" stroke-opacity=\"0.85\"/>\n    <!-- Axis guides -->\n    <line id=\"jjjGuideEvenX\" x1=\"135\" y1=\"168\" x2=\"135\" y2=\"222\" stroke=\"#fbbf24\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\" stroke-opacity=\"0.7\"/>\n    <line id=\"jjjGuideEvenY\" x1=\"195\" y1=\"168\" x2=\"135\" y2=\"168\" stroke=\"#fbbf24\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\" stroke-opacity=\"0.7\"/>\n    <!-- Primary draggable point (-3, +3) -> (135, 168) -->\n    <circle id=\"jjjDragEven\" class=\"jjj-drag-pt\" cx=\"135\" cy=\"168\" r=\"8.5\" fill=\"#fbbf24\" stroke=\"#0f172a\" stroke-width=\"2.2\"/>\n    <text id=\"jjjLblEven\" x=\"124\" y=\"159\" text-anchor=\"end\" fill=\"#fde68a\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"800\">(−3, +3)</text>\n    <!-- Mirror symmetric counterpart point (+3, +3) -> (255, 168) -->\n    <circle id=\"jjjMirEven\" class=\"jjj-drag-pt\" cx=\"255\" cy=\"168\" r=\"7.5\" fill=\"#f59e0b\" fill-opacity=\"0.92\" stroke=\"#fef3c7\" stroke-width=\"2\"/>\n    <text id=\"jjjMirLblEven\" x=\"266\" y=\"159\" text-anchor=\"start\" fill=\"#fcd34d\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"800\">(+3, +3)</text>\n    <text id=\"jjjMsgEven\" x=\"195\" y=\"276\" text-anchor=\"middle\" fill=\"#93c5fd\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\">x = −3 ve +3 için de sonuç +3 (simetrik, daima ≥ 0!)</text>\n  </g>\n\n  <!-- RIGHT PANEL: y = cbrt(x^3) = x  (origin 565,180; sx=20, sy=12; x in [-5,5] => [465..665], y in [-5,5] => [240..120]) -->\n  <g id=\"jjjDragOddPanel\">\n    <rect x=\"394\" y=\"76\" width=\"342\" height=\"220\" rx=\"12\" fill=\"#1e293b\" stroke=\"#fbbf24\" stroke-width=\"1.5\"/>\n    <!-- Title completely ABOVE graph area (y=102 vs graph top y=120) -->\n    <g transform=\"translate(454, 102)\" fill=\"#fbbf24\" font-family=\"system-ui,sans-serif\" font-size=\"13.5\" font-weight=\"800\">\n      <text x=\"0\" y=\"0\">y =</text>\n      <text x=\"27\" y=\"-8\" font-size=\"9\" font-weight=\"900\">3</text>\n      <path d=\"M 29 -4 L 32 -4 L 36 4 L 42 -14 L 64 -14\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n      <text x=\"45\" y=\"0\" font-size=\"12.5\">x³</text>\n      <text x=\"70\" y=\"0\">= x (İşaret Korunur)</text>\n    </g>\n    <!-- Subtle grid -->\n    <g stroke=\"#334155\" stroke-width=\"0.7\" stroke-dasharray=\"2,3\">\n      <line x1=\"465\" y1=\"144\" x2=\"665\" y2=\"144\"/>\n      <line x1=\"465\" y1=\"216\" x2=\"665\" y2=\"216\"/>\n      <line x1=\"505\" y1=\"120\" x2=\"505\" y2=\"244\"/>\n      <line x1=\"545\" y1=\"120\" x2=\"545\" y2=\"244\"/>\n      <line x1=\"585\" y1=\"120\" x2=\"585\" y2=\"244\"/>\n      <line x1=\"625\" y1=\"120\" x2=\"625\" y2=\"244\"/>\n    </g>\n    <!-- Axes -->\n    <line x1=\"456\" y1=\"180\" x2=\"676\" y2=\"180\" stroke=\"#64748b\" stroke-width=\"1.8\"/>\n    <line x1=\"565\" y1=\"118\" x2=\"565\" y2=\"248\" stroke=\"#64748b\" stroke-width=\"1.8\"/>\n    <text x=\"681\" y=\"184\" fill=\"#94a3b8\" font-size=\"10.5\" font-weight=\"700\">x</text>\n    <text x=\"572\" y=\"126\" fill=\"#94a3b8\" font-size=\"10.5\" font-weight=\"700\">y</text>\n    <text x=\"505\" y=\"172\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"9.5\">−3</text>\n    <text x=\"625\" y=\"196\" text-anchor=\"middle\" fill=\"#64748b\" font-size=\"9.5\">+3</text>\n    <!-- Line graph path y = x -->\n    <line x1=\"465\" y1=\"240\" x2=\"665\" y2=\"120\" stroke=\"#fbbf24\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n    <!-- Symmetry connector through origin between (-x, -x) and (+x, +x) -->\n    <line id=\"jjjMirLineOdd\" x1=\"505\" y1=\"216\" x2=\"625\" y2=\"144\" stroke=\"#38bdf8\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\" stroke-opacity=\"0.7\"/>\n    <!-- Axis guides -->\n    <line id=\"jjjGuideOddX\" x1=\"505\" y1=\"216\" x2=\"505\" y2=\"180\" stroke=\"#38bdf8\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\" stroke-opacity=\"0.75\"/>\n    <line id=\"jjjGuideOddY\" x1=\"565\" y1=\"216\" x2=\"505\" y2=\"216\" stroke=\"#38bdf8\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\" stroke-opacity=\"0.75\"/>\n    <!-- Primary draggable point (-3, -3) -> (505, 216) -->\n    <circle id=\"jjjDragOdd\" class=\"jjj-drag-pt\" cx=\"505\" cy=\"216\" r=\"8.5\" fill=\"#38bdf8\" stroke=\"#0f172a\" stroke-width=\"2.2\"/>\n    <text id=\"jjjLblOdd\" x=\"494\" y=\"207\" text-anchor=\"end\" fill=\"#bae6fd\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"800\">(−3, −3)</text>\n    <!-- Opposite symmetric counterpart point (+3, +3) -> (625, 144) -->\n    <circle id=\"jjjMirOdd\" class=\"jjj-drag-pt\" cx=\"625\" cy=\"144\" r=\"7.5\" fill=\"#0ea5e9\" fill-opacity=\"0.92\" stroke=\"#e0f2fe\" stroke-width=\"2\"/>\n    <text id=\"jjjMirLblOdd\" x=\"636\" y=\"161\" text-anchor=\"start\" fill=\"#7dd3fc\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"800\">(+3, +3)</text>\n    <text id=\"jjjMsgOdd\" x=\"565\" y=\"276\" text-anchor=\"middle\" fill=\"#fcd34d\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\">x = −3 → −3  |  karşıt x = +3 → +3 (işaret korunur!)</text>\n  </g>\n</svg>"
-    },
-    {
-      "id": "L12",
-      "stage": "B",
-      "badge": "Aşama B • Köklü İşlemler I",
-      "title": "Köklü İfadelerde Çarpma, Bölme ve Derece Eşitleme",
-      "bodyHtml": "<p>Kök dereceleri aynıysa kök içleri doğrudan çarpılır veya bölünür: $\\sqrt[n]{a} \\cdot \\sqrt[n]{b} = \\sqrt[n]{a \\cdot b}$. Dereceler farklıysa önce derecelerin <strong>EKOK</strong>'u alınarak dereceler eşitlenir.</p>",
-      "svgHtml": "<svg viewBox=\"0 0 760 245\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Kök derecesi eşitleme adımları\">\n  <rect x=\"6\" y=\"6\" width=\"748\" height=\"233\" rx=\"16\" fill=\"#0f172a\" stroke=\"#334155\" stroke-width=\"2\"/>\n  <text x=\"380\" y=\"34\" text-anchor=\"middle\" fill=\"#e2e8f0\" font-size=\"16\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">Farklı Dereceli Köklü İfadeleri Çarpma: Derece Eşitleme (EKOK)</text>\n\n  <!-- Step 1: √2 · ∛3 -->\n  <rect x=\"24\" y=\"54\" width=\"212\" height=\"162\" rx=\"12\" fill=\"#1e293b\" stroke=\"#38bdf8\" stroke-width=\"1.5\"/>\n  <text x=\"130\" y=\"80\" text-anchor=\"middle\" fill=\"#38bdf8\" font-size=\"14\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">1. Adım: Dereceleri Gör</text>\n  <g transform=\"translate(58,96)\">\n    <path d=\"M 4 28 L 12 28 L 21 44 L 33 10 L 58 10\" fill=\"none\" stroke=\"#f8fafc\" stroke-width=\"2.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n    <text x=\"45\" y=\"38\" text-anchor=\"middle\" fill=\"#f8fafc\" font-size=\"25\" font-weight=\"800\" font-family=\"Georgia, serif\">2</text>\n    <circle cx=\"72\" cy=\"28\" r=\"3\" fill=\"#94a3b8\"/>\n    <path d=\"M 86 28 L 94 28 L 103 44 L 115 10 L 140 10\" fill=\"none\" stroke=\"#f8fafc\" stroke-width=\"2.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n    <text x=\"95\" y=\"21\" text-anchor=\"middle\" fill=\"#fbbf24\" font-size=\"16\" font-weight=\"800\" font-family=\"Georgia, serif\">3</text>\n    <text x=\"127\" y=\"38\" text-anchor=\"middle\" fill=\"#f8fafc\" font-size=\"25\" font-weight=\"800\" font-family=\"Georgia, serif\">3</text>\n  </g>\n  <text x=\"130\" y=\"172\" text-anchor=\"middle\" fill=\"#cbd5e1\" font-size=\"13\" font-family=\"system-ui, sans-serif\">Dereceler: 2 ve 3</text>\n  <text x=\"130\" y=\"196\" text-anchor=\"middle\" fill=\"#fbbf24\" font-size=\"13\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">EKOK(2, 3) = 6</text>\n\n  <polygon points=\"246,128 262,135 246,142\" fill=\"#2dd4bf\"/>\n\n  <!-- Step 2: ⁶√(2³) · ⁶√(3²) -->\n  <rect x=\"272\" y=\"54\" width=\"216\" height=\"162\" rx=\"12\" fill=\"#1e293b\" stroke=\"#fbbf24\" stroke-width=\"1.5\"/>\n  <text x=\"380\" y=\"80\" text-anchor=\"middle\" fill=\"#fbbf24\" font-size=\"14\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">2. Adım: Genişletme</text>\n  <g transform=\"translate(292,96)\">\n    <path d=\"M 4 28 L 12 28 L 21 44 L 33 8 L 72 8\" fill=\"none\" stroke=\"#f8fafc\" stroke-width=\"2.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n    <text x=\"13\" y=\"21\" text-anchor=\"middle\" fill=\"#fbbf24\" font-size=\"16\" font-weight=\"800\" font-family=\"Georgia, serif\">6</text>\n    <text x=\"48\" y=\"38\" text-anchor=\"middle\" fill=\"#f8fafc\" font-size=\"24\" font-weight=\"800\" font-family=\"Georgia, serif\">2</text>\n    <text x=\"62\" y=\"24\" text-anchor=\"middle\" fill=\"#38bdf8\" font-size=\"15\" font-weight=\"800\" font-family=\"Georgia, serif\">3</text>\n    <circle cx=\"86\" cy=\"28\" r=\"3\" fill=\"#94a3b8\"/>\n    <path d=\"M 100 28 L 108 28 L 117 44 L 129 8 L 168 8\" fill=\"none\" stroke=\"#f8fafc\" stroke-width=\"2.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n    <text x=\"109\" y=\"21\" text-anchor=\"middle\" fill=\"#fbbf24\" font-size=\"16\" font-weight=\"800\" font-family=\"Georgia, serif\">6</text>\n    <text x=\"144\" y=\"38\" text-anchor=\"middle\" fill=\"#f8fafc\" font-size=\"24\" font-weight=\"800\" font-family=\"Georgia, serif\">3</text>\n    <text x=\"158\" y=\"24\" text-anchor=\"middle\" fill=\"#38bdf8\" font-size=\"15\" font-weight=\"800\" font-family=\"Georgia, serif\">2</text>\n  </g>\n  <text x=\"380\" y=\"172\" text-anchor=\"middle\" fill=\"#cbd5e1\" font-size=\"13\" font-family=\"system-ui, sans-serif\">2×3 = 6 → üssü 3 yap</text>\n  <text x=\"380\" y=\"196\" text-anchor=\"middle\" fill=\"#cbd5e1\" font-size=\"13\" font-family=\"system-ui, sans-serif\">3×2 = 6 → üssü 2 yap</text>\n\n  <polygon points=\"498,128 514,135 498,142\" fill=\"#2dd4bf\"/>\n\n  <!-- Step 3: ⁶√(8·9) = ⁶√72 -->\n  <rect x=\"524\" y=\"54\" width=\"212\" height=\"162\" rx=\"12\" fill=\"#1e293b\" stroke=\"#2dd4bf\" stroke-width=\"1.5\"/>\n  <text x=\"630\" y=\"80\" text-anchor=\"middle\" fill=\"#2dd4bf\" font-size=\"14\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">3. Adım: Tek Kök Altında</text>\n  <g transform=\"translate(556,96)\">\n    <text x=\"10\" y=\"36\" text-anchor=\"middle\" fill=\"#94a3b8\" font-size=\"22\" font-weight=\"800\" font-family=\"system-ui, sans-serif\">=</text>\n    <path d=\"M 30 28 L 38 28 L 47 44 L 59 8 L 122 8\" fill=\"none\" stroke=\"#5eead4\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n    <text x=\"39\" y=\"21\" text-anchor=\"middle\" fill=\"#fbbf24\" font-size=\"16\" font-weight=\"800\" font-family=\"Georgia, serif\">6</text>\n    <text x=\"90\" y=\"38\" text-anchor=\"middle\" fill=\"#5eead4\" font-size=\"24\" font-weight=\"800\" font-family=\"Georgia, serif\">8 · 9</text>\n  </g>\n  <g transform=\"translate(570,148)\">\n    <text x=\"8\" y=\"34\" text-anchor=\"middle\" fill=\"#a7f3d0\" font-size=\"22\" font-weight=\"800\" font-family=\"system-ui, sans-serif\">=</text>\n    <path d=\"M 28 26 L 36 26 L 45 42 L 57 6 L 104 6\" fill=\"none\" stroke=\"#2dd4bf\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n    <text x=\"37\" y=\"19\" text-anchor=\"middle\" fill=\"#fbbf24\" font-size=\"16\" font-weight=\"800\" font-family=\"Georgia, serif\">6</text>\n    <text x=\"80\" y=\"36\" text-anchor=\"middle\" fill=\"#2dd4bf\" font-size=\"26\" font-weight=\"800\" font-family=\"Georgia, serif\">72</text>\n  </g>\n</svg>",
-      "formulaBoxHtml": "Genişletme Kuralı: $\\sqrt[n]{a^m} = \\sqrt[n \\cdot k]{a^{m \\cdot k}}$ &nbsp;•&nbsp; Kök İçi Çıkarma: $\\sqrt{72} = \\sqrt{36 \\cdot 2} = 6\\sqrt{2}$",
-      "activity": {
-        "type": "numeric",
-        "title": "Kök Çarpımı",
-        "prompt": "$\\sqrt{12} \\cdot \\sqrt{27}$ işleminin sonucu kaçtır?",
-        "answer": 18,
-        "tolerance": 0.01,
-        "explanation": "$\\sqrt{12} = 2\\sqrt{3}$ ve $\\sqrt{27} = 3\\sqrt{3}$. Çarpımları $2\\sqrt{3} \\cdot 3\\sqrt{3} = 6 \\cdot 3 = 18$ olur.",
-        "hint": "Sağdaki Asal Çarpan aracını kullan: $\\sqrt{12} = 2\\sqrt{3}$ ve $\\sqrt{27} = 3\\sqrt{3}$ yazıp katsayıları ve kökleri çarp."
-      },
-      "miniSandbox": {
-        "kind": "radical_simplify",
-        "title": "Mini Keşif: Kök Dışına Çıkarma & İçine Alma",
-        "k": 3,
-        "m": 2
-      }
-    },
-    {
-      "id": "L13",
-      "stage": "B",
-      "badge": "Aşama B • Köklü İşlemler II",
-      "title": "Toplama, Çıkarma ve Benzer Köklü Terimler",
-      "image": "assets/img/g9_mat_u1_l13_radicals_ops.webp",
-      "imageCaption": "Modüler mimari panellerde yalnızca aynı birim kök türündeki ($\\sqrt{2}$ veya $\\sqrt{3}$) uzunluklar katsayıları toplanarak birleştirilir.",
-      "bodyHtml": "<p>Köklü ifadelerde toplama ve çıkarma yapabilmek için <strong>hem kök derecesi hem de kök içi aynı</strong> olmalıdır. Farklı kök içleri toplanmaz: $x\\sqrt[n]{a} \\pm y\\sqrt[n]{a} = (x \\pm y)\\sqrt[n]{a}$.</p>",
-      "ideaCards": [
-        {
-          "icon": "🚫",
-          "title": "Sık Yapılan Hata",
-          "text": "$\\sqrt{9} + \\sqrt{16} = 3 + 4 = 7$ iken $\\sqrt{9+16} = \\sqrt{25} = 5$'tir. Yani $\\sqrt{a} + \\sqrt{b} \\neq \\sqrt{a+b}$!"
-        },
-        {
-          "icon": "✅",
-          "title": "Önce Sadeleştir",
-          "text": "$\\sqrt{50} - \\sqrt{18} + \\sqrt{8} = 5\\sqrt{2} - 3\\sqrt{2} + 2\\sqrt{2} = 4\\sqrt{2}$."
-        }
-      ],
-      "activity": {
-        "type": "fillBlank",
-        "title": "Benzer Köklü Terimler",
-        "prompt": "$\\sqrt{48} + \\sqrt{27} - \\sqrt{12}$ işleminin sadeleştirilmiş sonucu ___ olarak bulunur.",
-        "answer": "5√3",
-        "wordBank": [
-          "3√3",
-          "5√3",
-          "7√3",
-          "√63"
-        ],
-        "hint": "Her kökü $\\sqrt{3}$ cinsine çevir: $\\sqrt{48} = 4\\sqrt{3}$, $\\sqrt{27} = 3\\sqrt{3}$, $\\sqrt{12} = 2\\sqrt{3}$.",
-        "explanation": "Her kökü $\\sqrt{3}$ cinsine çevir: $\\sqrt{48} = 4\\sqrt{3}$, $\\sqrt{27} = 3\\sqrt{3}$, $\\sqrt{12} = 2\\sqrt{3}$."
-      }
-    },
-    {
-      "id": "L14",
-      "stage": "B",
-      "badge": "Aşama B • Eşlenik",
-      "title": "Paydayı Rasyonel Yapma ve Eşlenik Kullanımı",
-      "bodyHtml": "<p>Paydada köklü bir ifade bulunduğunda hesaplama ve karşılaştırma zorlaşır. Kesri paydanın <strong>eşleniği</strong> ile genişleterek paydayı rasyonel (tam) sayı hâline getiririz.</p>",
-      "tableHtml": "<table class=\"data-table\">\n<thead><tr><th>Payda Biçimi</th><th>Eşlenik Çarpan</th><th>Yeni Rasyonel Payda</th></tr></thead>\n<tbody>\n<tr><td>$\\sqrt{a}$</td><td>$\\sqrt{a}$</td><td>$a$</td></tr>\n<tr><td>$\\sqrt{a} + \\sqrt{b}$</td><td>$\\sqrt{a} - \\sqrt{b}$</td><td>$a - b$</td></tr>\n<tr><td>$\\sqrt{a} - b$</td><td>$\\sqrt{a} + b$</td><td>$a - b^2$</td></tr>\n<tr><td>$\\sqrt[3]{a}$</td><td>$\\sqrt[3]{a^2}$</td><td>$a$</td></tr>\n</tbody></table>",
-      "formulaBoxHtml": "Örnek: $\\frac{6}{\\sqrt{5} - \\sqrt{2}} = \\frac{6(\\sqrt{5} + \\sqrt{2})}{5 - 2} = \\frac{6(\\sqrt{5} + \\sqrt{2})}{3} = 2(\\sqrt{5} + \\sqrt{2})$",
-      "activity": {
-        "type": "matchPairs",
-        "title": "Eşlenik ile Sadeleştirme",
-        "prompt": "Sol sütundaki kesirleri paydayı rasyonel yaparak sağdaki eşitleriyle eşleştir.",
-        "pairs": [
-          {
-            "left": "$\\frac{10}{\\sqrt{5}}$",
-            "right": "$2\\sqrt{5}$"
-          },
-          {
-            "left": "$\\frac{4}{\\sqrt{7} - \\sqrt{3}}$",
-            "right": "$\\sqrt{7} + \\sqrt{3}$"
-          },
-          {
-            "left": "$\\frac{1}{\\sqrt{3} + \\sqrt{2}}$",
-            "right": "$\\sqrt{3} - \\sqrt{2}$"
-          },
-          {
-            "left": "$\\frac{6}{\\sqrt[3]{9}}$",
-            "right": "$2\\sqrt[3]{3}$"
-          }
-        ],
-        "hint": "Paydadaki kökü kaldırmak için kesri paydanın eşleniği ile çarp: $(\\sqrt{a} - \\sqrt{b})(\\sqrt{a} + \\sqrt{b}) = a - b$.",
-        "explanation": "Paydadaki kökü kaldırmak için kesri paydanın eşleniği ile çarp: $(\\sqrt{a} - \\sqrt{b})(\\sqrt{a} + \\sqrt{b}) = a - b$."
-      }
-    },
-    {
-      "id": "L15",
-      "stage": "B",
-      "badge": "Aşama B • Yaklaşık Değer",
-      "title": "Köklü Sayıların Yaklaşık Değeri ve Sıralama",
-      "bodyHtml": "<p>Bir karekökün yaklaşık değerini bulmak için sayıyı en yakın iki tam karenin arasına sıkıştırırız. Sıralama yaparken ise dışarıdaki katsayıları kök içine almak ($a\\sqrt{b} = \\sqrt{a^2 b}$) en güvenli yoldur.</p>",
-      "svgHtml": "<svg viewBox=\"0 0 760 225\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Kök 29 sayısının yaklaşık değer tahmini\">\n  <rect x=\"6\" y=\"6\" width=\"748\" height=\"213\" rx=\"16\" fill=\"#0f172a\" stroke=\"#334155\" stroke-width=\"2\"/>\n  <text x=\"380\" y=\"34\" text-anchor=\"middle\" fill=\"#e2e8f0\" font-size=\"15\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">Doğrusal Yaklaştırma ile √29 Değerini Bulma</text>\n\n  <!-- Main segment from 5 to 6 (x=110 to x=650, span=540px) -->\n  <line x1=\"80\" y1=\"122\" x2=\"680\" y2=\"122\" stroke=\"#64748b\" stroke-width=\"3\"/>\n  <!-- sqrt(25)=5 at x=110, sqrt(36)=6 at x=650 -->\n  <!-- 29 is 4/11 of the way: 110 + (4/11)*540 = 306 -->\n  <line x1=\"110\" y1=\"122\" x2=\"306\" y2=\"122\" stroke=\"#2dd4bf\" stroke-width=\"6\"/>\n  <line x1=\"306\" y1=\"122\" x2=\"650\" y2=\"122\" stroke=\"#f59e0b\" stroke-width=\"6\"/>\n\n  <circle cx=\"110\" cy=\"122\" r=\"8\" fill=\"#38bdf8\"/>\n  <circle cx=\"306\" cy=\"122\" r=\"9\" fill=\"#facc15\" stroke=\"#0f172a\" stroke-width=\"2\"/>\n  <circle cx=\"650\" cy=\"122\" r=\"8\" fill=\"#38bdf8\"/>\n\n  <!-- Labels above -->\n  <rect x=\"52\" y=\"54\" width=\"116\" height=\"30\" rx=\"8\" fill=\"#0c4a6e\"/>\n  <text x=\"110\" y=\"74\" text-anchor=\"middle\" fill=\"#e0f2fe\" font-size=\"13\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">√25 = 5</text>\n\n  <rect x=\"234\" y=\"54\" width=\"144\" height=\"30\" rx=\"8\" fill=\"#78350f\"/>\n  <text x=\"306\" y=\"74\" text-anchor=\"middle\" fill=\"#fef08a\" font-size=\"13\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">√29 ≈ 5,39</text>\n\n  <rect x=\"592\" y=\"54\" width=\"116\" height=\"30\" rx=\"8\" fill=\"#0c4a6e\"/>\n  <text x=\"650\" y=\"74\" text-anchor=\"middle\" fill=\"#e0f2fe\" font-size=\"13\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">√36 = 6</text>\n\n  <!-- Distances below -->\n  <text x=\"208\" y=\"152\" text-anchor=\"middle\" fill=\"#5eead4\" font-size=\"13\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">29 - 25 = 4 birim</text>\n  <text x=\"478\" y=\"152\" text-anchor=\"middle\" fill=\"#fcd34d\" font-size=\"13\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">36 - 29 = 7 birim</text>\n\n  <rect x=\"110\" y=\"172\" width=\"540\" height=\"30\" rx=\"8\" fill=\"#1e293b\" stroke=\"#475569\" stroke-width=\"1\"/>\n  <text x=\"380\" y=\"192\" text-anchor=\"middle\" fill=\"#e2e8f0\" font-size=\"13\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">Toplam fark 36 - 25 = 11 → √29 ≈ 5 + 4/11 ≈ 5,36 (Gerçek: 5,385...)</text>\n</svg>",
-      "ideaCards": [
-        {
-          "icon": "📏",
-          "title": "Sıralama Yöntemi",
-          "text": "$3\\sqrt{5} = \\sqrt{45}$ ile $4\\sqrt{3} = \\sqrt{48}$ karşılaştırıldığında $48 > 45$ olduğundan $4\\sqrt{3} > 3\\sqrt{5}$ olur."
-        },
-        {
-          "icon": "🔍",
-          "title": "Derece Eşitleme ile Sıralama",
-          "text": "$\\sqrt{3} = \\sqrt[6]{27}$ ve $\\sqrt[3]{5} = \\sqrt[6]{25}$ olduğundan $\\sqrt{3} > \\sqrt[3]{5}$'tir."
-        }
-      ],
-      "activity": {
-        "type": "matchPairs",
-        "title": "Kök İçine Alma ve Kıyaslama",
-        "prompt": "Katsayılı köklü ifadeleri tek karekök içindeki eşitleriyle eşleştirerek büyüklüklerini kolayca karşılaştır!",
-        "pairs": [
-          {
-            "left": "$2\\sqrt{7}$",
-            "right": "$\\sqrt{28}$"
-          },
-          {
-            "left": "$3\\sqrt{3}$",
-            "right": "$\\sqrt{27}$"
-          },
-          {
-            "left": "$5$",
-            "right": "$\\sqrt{25}$"
-          },
-          {
-            "left": "$2\\sqrt{5}$",
-            "right": "$\\sqrt{20}$"
-          }
-        ],
-        "explanation": "Hepsini karekök içine alınca $\\sqrt{20} < \\sqrt{25} < \\sqrt{27} < \\sqrt{28}$ sıralaması hemen görünür!",
-        "hint": "Katsayıyı karesini alarak kök içine al ($a\\sqrt{b} = \\sqrt{a^2 b}$): örneğin $2\\sqrt{7} = \\sqrt{4 \\cdot 7} = \\sqrt{28}$."
-      }
-    },
-    {
-      "id": "L16",
-      "stage": "B",
-      "badge": "Aşama B • Etkileşimli Laboratuvar",
-      "title": "Sayı Doğrusunda Üslü ve Köklü Konumlandırma Laboratuvarı",
-      "bodyHtml": "<p>Şimdi öğrendiğin tüm tahmin ve rasyonel üs becerilerini canlı laboratuvarda uygula! Önce <strong>Serbest Keşif</strong> sekmesinde kartları incele, ardından <strong>Görevler (1 → 2 → 3)</strong> sekmesine geçerek 3 görevi tamamla.</p>",
-      "activity": {
-        "type": "sandboxGame",
-        "title": "Sayı Doğrusu Kök & Üs Laboratuvarı",
-        "subtitle": "İşaretçiyi doğrudan sürükle • x ve x² değerlerini anlık gözlemle",
-        "height": 420,
-        "xp": 45,
-        "coins": 30,
-        "html": "<!DOCTYPE html>\n<html lang=\"tr\">\n<head>\n<meta charset=\"UTF-8\"/>\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"/>\n<style>\n  *{box-sizing:border-box;font-family:system-ui,-apple-system,sans-serif;}\n  body{margin:0;padding:12px;background:#0f172a;color:#f1f5f9;user-select:none;-webkit-user-select:none;}\n  .tabs{display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap;}\n  .tab{padding:8px 14px;border-radius:10px;border:1.5px solid #334155;background:#1e293b;color:#cbd5e1;font-weight:700;cursor:pointer;font-size:13px;}\n  .tab.active{background:#0284c7;border-color:#38bdf8;color:#fff;}\n  .panel{background:#1e293b;border:1.5px solid #334155;border-radius:14px;padding:14px;}\n  .chips{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0;}\n  .chip{padding:7px 12px;border-radius:10px;border:1.5px solid #475569;background:#0f172a;color:#e2e8f0;font-weight:700;cursor:pointer;font-size:14px;transition:transform .12s,border-color .12s;}\n  .chip:hover{transform:translateY(-1px);border-color:#38bdf8;}\n  .chip.active{background:#0369a1;border-color:#38bdf8;color:#fff;}\n  .readout{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:10px 0;}\n  .stat{background:#0f172a;border:1px solid #334155;border-radius:10px;padding:8px 10px;text-align:center;}\n  .stat .lbl{font-size:11px;color:#94a3b8;font-weight:700;}\n  .stat .val{font-size:17px;font-weight:800;color:#38bdf8;margin-top:2px;}\n  .stage-wrap{position:relative;margin:12px 0;background:#0b1220;border:1.5px solid #334155;border-radius:12px;padding:10px;touch-action:none;}\n  svg{display:block;width:100%;height:auto;cursor:grab;}\n  svg:active{cursor:grabbing;}\n  .mission-bar{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;background:#0f172a;border:1px solid #334155;border-radius:10px;padding:10px 12px;margin-bottom:10px;}\n  .btn{padding:8px 16px;border-radius:10px;border:none;background:#10b981;color:#052e16;font-weight:800;cursor:pointer;font-size:13px;}\n  .btn:hover{background:#34d399;}\n  .fb{margin-top:8px;padding:9px 12px;border-radius:10px;font-size:13px;font-weight:700;display:none;}\n  .fb.ok{display:block;background:#064e3b;color:#a7f3d0;border:1px solid #10b981;}\n  .fb.err{display:block;background:#7f1d1d;color:#fecaca;border:1px solid #ef4444;}\n  .badge{padding:4px 10px;border-radius:999px;font-size:12px;font-weight:800;background:#78350f;color:#fef3c7;}\n  .badge.done{background:#064e3b;color:#a7f3d0;}\n</style>\n</head>\n<body>\n  <div class=\"tabs\">\n    <button class=\"tab active\" id=\"tabExplore\" type=\"button\">🧭 Serbest Keşif</button>\n    <button class=\"tab\" id=\"tabMissions\" type=\"button\">🎯 Görevler (1 → 2 → 3)</button>\n  </div>\n\n  <div class=\"panel\">\n    <div id=\"exploreHeader\">\n      <div style=\"font-size:13px;color:#cbd5e1;font-weight:600;\">Bir kart seç ve turuncu işaretçiyi sayı doğrusunda doğrudan sürükleyerek sayının tam yerini keşfet:</div>\n      <div class=\"chips\" id=\"exploreChips\"></div>\n    </div>\n\n    <div id=\"missionHeader\" style=\"display:none;\">\n      <div class=\"mission-bar\">\n        <div id=\"missionPrompt\" style=\"font-size:14px;font-weight:700;color:#fef08a;\"></div>\n        <span class=\"badge\" id=\"missionBadge\">Görev 1 / 3</span>\n      </div>\n      <div style=\"display:flex;gap:8px;align-items:center;flex-wrap:wrap;\">\n        <button class=\"btn\" id=\"btnCheck\" type=\"button\">✓ Konumu Doğrula</button>\n        <span style=\"font-size:12px;color:#94a3b8;\">İpucu: İşaretçiyi parmağınla veya fareyle sayı doğrusu boyunca sürükle.</span>\n      </div>\n    </div>\n\n    <div class=\"readout\">\n      <div class=\"stat\"><div class=\"lbl\">İşaretçi Konumu (x)</div><div class=\"val\" id=\"valPos\">2,00</div></div>\n      <div class=\"stat\"><div class=\"lbl\">Karesi (x²)</div><div class=\"val\" id=\"valSq\" style=\"color:#fbbf24;\">4,00</div></div>\n      <div class=\"stat\"><div class=\"lbl\">Durum / Aralık</div><div class=\"val\" id=\"valRange\" style=\"color:#2dd4bf;font-size:14px;\">2 ile 3 arası</div></div>\n    </div>\n\n    <div class=\"stage-wrap\">\n      <svg id=\"lineSvg\" viewBox=\"0 0 700 130\">\n        <line x1=\"40\" y1=\"68\" x2=\"660\" y2=\"68\" stroke=\"#64748b\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n        <g id=\"ticksLayer\"></g>\n        <g id=\"targetGhost\" style=\"display:none;\">\n          <line id=\"ghostLine\" x1=\"0\" y1=\"34\" x2=\"0\" y2=\"96\" stroke=\"#2dd4bf\" stroke-width=\"2\" stroke-dasharray=\"4,4\"/>\n          <circle id=\"ghostDot\" cx=\"0\" cy=\"68\" r=\"6\" fill=\"#2dd4bf\"/>\n          <text id=\"ghostLbl\" x=\"0\" y=\"26\" text-anchor=\"middle\" fill=\"#5eead4\" font-size=\"13\" font-weight=\"800\"></text>\n        </g>\n        <g id=\"pinGroup\" style=\"cursor:grab;\">\n          <line id=\"pinStem\" x1=\"200\" y1=\"44\" x2=\"200\" y2=\"92\" stroke=\"#f59e0b\" stroke-width=\"3\"/>\n          <circle id=\"pinHead\" cx=\"200\" cy=\"68\" r=\"14\" fill=\"#f59e0b\" stroke=\"#fef3c7\" stroke-width=\"3\"/>\n          <text id=\"pinLbl\" x=\"200\" y=\"34\" text-anchor=\"middle\" fill=\"#fef08a\" font-size=\"14\" font-weight=\"800\">2,00</text>\n        </g>\n      </svg>\n    </div>\n\n    <div class=\"fb\" id=\"fbBox\"></div>\n  </div>\n\n<script>\n(function(){\n  const MIN_X = 0, MAX_X = 6, SVG_L = 40, SVG_R = 660;\n  const exploreCards = [\n    { label: \"<svg width=\\\"34\\\" height=\\\"22\\\" viewBox=\\\"0 0 34 22\\\" style=\\\"vertical-align:-5px;overflow:visible\\\"><path d=\\\"M 1 13 L 5 13 L 9 19 L 14 3 L 33 3\\\" fill=\\\"none\\\" stroke=\\\"currentColor\\\" stroke-width=\\\"1.8\\\" stroke-linecap=\\\"round\\\" stroke-linejoin=\\\"round\\\"/><text x=\\\"22.0\\\" y=\\\"17\\\" text-anchor=\\\"middle\\\" fill=\\\"currentColor\\\" font-size=\\\"14\\\" font-weight=\\\"800\\\" font-family=\\\"Georgia,serif\\\">2</text></svg>\", text: \"√2\", val: Math.SQRT2, note: \"1²=1 ile 2²=4 arasında\" },\n    { label: \"<svg width=\\\"34\\\" height=\\\"22\\\" viewBox=\\\"0 0 34 22\\\" style=\\\"vertical-align:-5px;overflow:visible\\\"><path d=\\\"M 1 13 L 5 13 L 9 19 L 14 3 L 33 3\\\" fill=\\\"none\\\" stroke=\\\"currentColor\\\" stroke-width=\\\"1.8\\\" stroke-linecap=\\\"round\\\" stroke-linejoin=\\\"round\\\"/><text x=\\\"22.0\\\" y=\\\"17\\\" text-anchor=\\\"middle\\\" fill=\\\"currentColor\\\" font-size=\\\"14\\\" font-weight=\\\"800\\\" font-family=\\\"Georgia,serif\\\">5</text></svg>\", text: \"√5\", val: Math.sqrt(5), note: \"2²=4 ile 3²=9 arasında\" },\n    { label: \"2<sup>3/2</sup> = <svg width=\\\"34\\\" height=\\\"22\\\" viewBox=\\\"0 0 34 22\\\" style=\\\"vertical-align:-5px;overflow:visible\\\"><path d=\\\"M 1 13 L 5 13 L 9 19 L 14 3 L 33 3\\\" fill=\\\"none\\\" stroke=\\\"currentColor\\\" stroke-width=\\\"1.8\\\" stroke-linecap=\\\"round\\\" stroke-linejoin=\\\"round\\\"/><text x=\\\"22.0\\\" y=\\\"17\\\" text-anchor=\\\"middle\\\" fill=\\\"currentColor\\\" font-size=\\\"14\\\" font-weight=\\\"800\\\" font-family=\\\"Georgia,serif\\\">8</text></svg>\", text: \"2³ᐟ² = √8\", val: Math.sqrt(8), note: \"√9=3 değerine çok yakın\" },\n    { label: \"<svg width=\\\"49\\\" height=\\\"22\\\" viewBox=\\\"0 0 49 22\\\" style=\\\"vertical-align:-5px;overflow:visible\\\"><text x=\\\"7\\\" y=\\\"10\\\" fill=\\\"#fbbf24\\\" font-size=\\\"9\\\" font-weight=\\\"800\\\" font-family=\\\"Georgia,serif\\\">3</text><path d=\\\"M 6 13 L 10 13 L 14 19 L 19 3 L 48 3\\\" fill=\\\"none\\\" stroke=\\\"currentColor\\\" stroke-width=\\\"1.8\\\" stroke-linecap=\\\"round\\\" stroke-linejoin=\\\"round\\\"/><text x=\\\"32.0\\\" y=\\\"17\\\" text-anchor=\\\"middle\\\" fill=\\\"currentColor\\\" font-size=\\\"14\\\" font-weight=\\\"800\\\" font-family=\\\"Georgia,serif\\\">27</text></svg>\", text: \"∛27\", val: 3, note: \"Tam sayı: 3\" },\n    { label: \"<svg width=\\\"44\\\" height=\\\"22\\\" viewBox=\\\"0 0 44 22\\\" style=\\\"vertical-align:-5px;overflow:visible\\\"><path d=\\\"M 1 13 L 5 13 L 9 19 L 14 3 L 43 3\\\" fill=\\\"none\\\" stroke=\\\"currentColor\\\" stroke-width=\\\"1.8\\\" stroke-linecap=\\\"round\\\" stroke-linejoin=\\\"round\\\"/><text x=\\\"27.0\\\" y=\\\"17\\\" text-anchor=\\\"middle\\\" fill=\\\"currentColor\\\" font-size=\\\"14\\\" font-weight=\\\"800\\\" font-family=\\\"Georgia,serif\\\">18</text></svg> = 3<svg width=\\\"34\\\" height=\\\"22\\\" viewBox=\\\"0 0 34 22\\\" style=\\\"vertical-align:-5px;overflow:visible\\\"><path d=\\\"M 1 13 L 5 13 L 9 19 L 14 3 L 33 3\\\" fill=\\\"none\\\" stroke=\\\"currentColor\\\" stroke-width=\\\"1.8\\\" stroke-linecap=\\\"round\\\" stroke-linejoin=\\\"round\\\"/><text x=\\\"22.0\\\" y=\\\"17\\\" text-anchor=\\\"middle\\\" fill=\\\"currentColor\\\" font-size=\\\"14\\\" font-weight=\\\"800\\\" font-family=\\\"Georgia,serif\\\">2</text></svg>\", text: \"√18 = 3√2\", val: Math.sqrt(18), note: \"4²=16 ile 5²=25 arasında\" },\n    { label: \"<svg width=\\\"44\\\" height=\\\"22\\\" viewBox=\\\"0 0 44 22\\\" style=\\\"vertical-align:-5px;overflow:visible\\\"><path d=\\\"M 1 13 L 5 13 L 9 19 L 14 3 L 43 3\\\" fill=\\\"none\\\" stroke=\\\"currentColor\\\" stroke-width=\\\"1.8\\\" stroke-linecap=\\\"round\\\" stroke-linejoin=\\\"round\\\"/><text x=\\\"27.0\\\" y=\\\"17\\\" text-anchor=\\\"middle\\\" fill=\\\"currentColor\\\" font-size=\\\"14\\\" font-weight=\\\"800\\\" font-family=\\\"Georgia,serif\\\">29</text></svg>\", text: \"√29\", val: Math.sqrt(29), note: \"5²=25 ile 6²=36 arasında\" }\n  ];\n  const missions = [\n    { prompt: \"Görev 1: İşaretçiyi √11 sayısının yaklaşık konumuna (±0,18 hata payı) sürükle ve doğrula!\", target: Math.sqrt(11), label: \"√11 ≈ 3,32\", tol: 0.18 },\n    { prompt: \"Görev 2: 2√5 (= √20) sayısının sayı doğrusundaki konumunu bul ve doğrula!\", target: Math.sqrt(20), label: \"2√5 ≈ 4,47\", tol: 0.18 },\n    { prompt: \"Görev 3: ∛(8²) − 2⁻¹ işleminin sonucunu sayı doğrusunda işaretle!\", target: 3.5, label: \"4 - 0,5 = 3,50\", tol: 0.14 }\n  ];\n\n  let mode = \"explore\";\n  let curX = 2.0;\n  let mIdx = 0;\n  let completed = [false, false, false];\n  let allSent = false;\n  let dragging = false;\n\n  const svg = document.getElementById(\"lineSvg\");\n  const ticksLayer = document.getElementById(\"ticksLayer\");\n  const pinStem = document.getElementById(\"pinStem\");\n  const pinHead = document.getElementById(\"pinHead\");\n  const pinLbl = document.getElementById(\"pinLbl\");\n  const targetGhost = document.getElementById(\"targetGhost\");\n  const ghostLine = document.getElementById(\"ghostLine\");\n  const ghostDot = document.getElementById(\"ghostDot\");\n  const ghostLbl = document.getElementById(\"ghostLbl\");\n  const valPos = document.getElementById(\"valPos\");\n  const valSq = document.getElementById(\"valSq\");\n  const valRange = document.getElementById(\"valRange\");\n  const fbBox = document.getElementById(\"fbBox\");\n\n  function valToPx(v){ return SVG_L + ((v - MIN_X) / (MAX_X - MIN_X)) * (SVG_R - SVG_L); }\n  function pxToVal(px){\n    const raw = MIN_X + ((px - SVG_L) / (SVG_R - SVG_L)) * (MAX_X - MIN_X);\n    return Math.max(MIN_X, Math.min(MAX_X, Math.round(raw * 100) / 100));\n  }\n  function fmtTr(n){ return n.toFixed(2).replace(\".\", \",\"); }\n\n  // Draw ticks\n  for (let i = 0; i <= 12; i++) {\n    const v = i * 0.5;\n    const x = valToPx(v);\n    const isInt = (i % 2 === 0);\n    const ln = document.createElementNS(\"http://www.w3.org/2000/svg\", \"line\");\n    ln.setAttribute(\"x1\", x); ln.setAttribute(\"x2\", x);\n    ln.setAttribute(\"y1\", isInt ? 56 : 62); ln.setAttribute(\"y2\", isInt ? 80 : 74);\n    ln.setAttribute(\"stroke\", isInt ? \"#cbd5e1\" : \"#475569\");\n    ln.setAttribute(\"stroke-width\", isInt ? \"2.5\" : \"1.5\");\n    ticksLayer.appendChild(ln);\n    if (isInt) {\n      const t = document.createElementNS(\"http://www.w3.org/2000/svg\", \"text\");\n      t.setAttribute(\"x\", x); t.setAttribute(\"y\", 104);\n      t.setAttribute(\"text-anchor\", \"middle\");\n      t.setAttribute(\"fill\", \"#e2e8f0\"); t.setAttribute(\"font-size\", \"14\"); t.setAttribute(\"font-weight\", \"800\");\n      t.textContent = String(v);\n      ticksLayer.appendChild(t);\n    }\n  }\n\n  function renderPin() {\n    const px = valToPx(curX);\n    pinStem.setAttribute(\"x1\", px); pinStem.setAttribute(\"x2\", px);\n    pinHead.setAttribute(\"cx\", px);\n    pinLbl.setAttribute(\"x\", px);\n    pinLbl.textContent = fmtTr(curX);\n    valPos.textContent = fmtTr(curX);\n    valSq.textContent = fmtTr(curX * curX);\n    const fl = Math.floor(curX);\n    valRange.textContent = (Math.abs(curX - Math.round(curX)) < 0.02)\n      ? (\"Tam sayı: \" + Math.round(curX))\n      : (fl + \" ile \" + (fl + 1) + \" arası\");\n  }\n\n  // Explore chips\n  const chipsWrap = document.getElementById(\"exploreChips\");\n  exploreCards.forEach((c) => {\n    const b = document.createElement(\"button\");\n    b.type = \"button\"; b.className = \"chip\"; b.innerHTML = c.label;\n    b.onclick = () => {\n      chipsWrap.querySelectorAll(\".chip\").forEach(el => el.classList.remove(\"active\"));\n      b.classList.add(\"active\");\n      const px = valToPx(c.val);\n      targetGhost.style.display = \"block\";\n      ghostLine.setAttribute(\"x1\", px); ghostLine.setAttribute(\"x2\", px);\n      ghostDot.setAttribute(\"cx\", px);\n      ghostLbl.setAttribute(\"x\", px); ghostLbl.textContent = (c.text || c.label.replace(/<[^>]+>/g, \"\")) + \" ≈ \" + fmtTr(c.val);\n      curX = Math.round(c.val * 100) / 100;\n      renderPin();\n      fbBox.className = \"fb ok\";\n      fbBox.innerHTML = \"Keşif: <strong>\" + c.label + \"</strong> ≈ \" + fmtTr(c.val) + \" (\" + c.note + \").\";\n      notifyResize();\n    };\n    chipsWrap.appendChild(b);\n  });\n\n  function updateMissionUI() {\n    const doneCount = completed.filter(Boolean).length;\n    const badge = document.getElementById(\"missionBadge\");\n    if (doneCount === missions.length) {\n      document.getElementById(\"missionPrompt\").textContent = \"Tüm 3 görev tamamlandı! Harika bir tahmin ve hesaplama performansı!\";\n      badge.textContent = \"3 / 3 Tamamlandı ✓\";\n      badge.className = \"badge done\";\n    } else {\n      document.getElementById(\"missionPrompt\").textContent = missions[mIdx].prompt;\n      badge.textContent = \"Görev \" + (mIdx + 1) + \" / 3 (\" + doneCount + \" tamamlandı)\";\n      badge.className = \"badge\";\n    }\n    notifyResize();\n  }\n\n  document.getElementById(\"tabExplore\").onclick = () => {\n    mode = \"explore\";\n    document.getElementById(\"tabExplore\").classList.add(\"active\");\n    document.getElementById(\"tabMissions\").classList.remove(\"active\");\n    document.getElementById(\"exploreHeader\").style.display = \"block\";\n    document.getElementById(\"missionHeader\").style.display = \"none\";\n    fbBox.className = \"fb\";\n    notifyResize();\n  };\n\n  document.getElementById(\"tabMissions\").onclick = () => {\n    mode = \"missions\";\n    document.getElementById(\"tabMissions\").classList.add(\"active\");\n    document.getElementById(\"tabExplore\").classList.remove(\"active\");\n    document.getElementById(\"exploreHeader\").style.display = \"none\";\n    document.getElementById(\"missionHeader\").style.display = \"block\";\n    targetGhost.style.display = \"none\";\n    fbBox.className = \"fb\";\n    updateMissionUI();\n  };\n\n  document.getElementById(\"btnCheck\").onclick = () => {\n    if (mode !== \"missions\") return;\n    const m = missions[mIdx];\n    const diff = Math.abs(curX - m.target);\n    if (diff <= m.tol) {\n      completed[mIdx] = true;\n      const px = valToPx(m.target);\n      targetGhost.style.display = \"block\";\n      ghostLine.setAttribute(\"x1\", px); ghostLine.setAttribute(\"x2\", px);\n      ghostDot.setAttribute(\"cx\", px);\n      ghostLbl.setAttribute(\"x\", px); ghostLbl.textContent = m.label;\n      const doneCount = completed.filter(Boolean).length;\n      window.parent.postMessage({ type: \"JJJ_MISSION_STEP\", step: doneCount, total: missions.length }, \"*\");\n      fbBox.className = \"fb ok\";\n      fbBox.textContent = \"✅ Doğru! \" + m.label + \" konumunu isabetli buldun.\";\n      if (doneCount === missions.length && !allSent) {\n        allSent = true;\n        window.parent.postMessage({ type: \"JJJ_MISSION_COMPLETE\", score: 100 }, \"*\");\n      } else if (mIdx < missions.length - 1) {\n        mIdx += 1;\n        setTimeout(() => { targetGhost.style.display = \"none\"; updateMissionUI(); }, 900);\n      }\n      updateMissionUI();\n    } else {\n      const hintDir = curX < m.target ? \"biraz daha SAĞA (büyük değere)\" : \"biraz daha SOLA (küçük değere)\";\n      fbBox.className = \"fb err\";\n      fbBox.textContent = \"Yaklaştın! x² değerine bakarak işaretçiyi \" + hintDir + \" sürüklemeyi dene.\";\n    }\n    notifyResize();\n  };\n\n  function clientToSvgX(clientX) {\n    const rect = svg.getBoundingClientRect();\n    return ((clientX - rect.left) / rect.width) * 700;\n  }\n\n  svg.addEventListener(\"pointerdown\", (e) => {\n    dragging = true;\n    if (svg.setPointerCapture) svg.setPointerCapture(e.pointerId);\n    curX = pxToVal(clientToSvgX(e.clientX));\n    renderPin();\n  });\n  svg.addEventListener(\"pointermove\", (e) => {\n    if (!dragging) return;\n    curX = pxToVal(clientToSvgX(e.clientX));\n    renderPin();\n  });\n  svg.addEventListener(\"pointerup\", () => { dragging = false; });\n  svg.addEventListener(\"pointercancel\", () => { dragging = false; });\n\n  function notifyResize() {\n    const h = Math.max(360, document.body.scrollHeight + 16);\n    window.parent.postMessage({ type: \"JJJ_RESIZE\", height: h }, \"*\");\n  }\n\n  renderPin();\n  window.addEventListener(\"load\", notifyResize);\n  setTimeout(notifyResize, 120);\n})();\n</script>\n</body>\n</html>",
-        "explanation": "Doğru kuralı ve işlem adımlarını uygulayarak sonuca ulaştın!"
-      }
-    },
-    {
-      "id": "L17",
-      "stage": "B",
-      "badge": "Aşama B • Problem Çözme & Hipotez",
-      "title": "Gerçek Hayat Problemi ve Hipotez Testi",
-      "image": "assets/img/g9_mat_u1_l17_solar_farm.webp",
-      "imageCaption": "Bir güneş enerjisi tarlasında iki farklı panel modelinin yıllık enerji üretimi bilimsel gösterim ve köklü ölçülerle analiz edilir.",
-      "bodyHtml": "<p>Sınavlarda sıkça karşılaşacağın üst düzey beceri, bir iddiayı (<strong>hipotezi</strong>) üslü ve köklü hesaplarla test edip gerekçelendirmektir. Aşağıdaki özgün mühendislik tablosunu incele:</p>",
-      "tableHtml": "<table class=\"data-table\">\n<thead><tr><th>Panel Modeli</th><th>Kenar Uzunluğu (m)</th><th>Panel Alanı ($\\text{m}^2$)</th><th>Yıllık Üretim (Wh)</th></tr></thead>\n<tbody>\n<tr><td><strong>Helios-A</strong></td><td>$\\sqrt{3}$ ve $2\\sqrt{3}$</td><td>$6$</td><td>$1{,}8 \\times 10^6$</td></tr>\n<tr><td><strong>Helios-B</strong></td><td>$\\sqrt{5}$ ve $\\sqrt{20}$</td><td>$10$</td><td>$2{,}5 \\times 10^6$</td></tr>\n</tbody></table>",
       "activity": {
         "type": "mcq",
-        "title": "Mühendislik Hipotezini Doğrula",
-        "prompt": "Bir mühendis: <em>\"Helios-A panelinin metrekare başına yıllık enerji verimi ($\\text{Wh/m}^2$), Helios-B'den daha yüksektir.\"</em> iddiasında bulunuyor. Hesaplamana göre bu iddia doğru mudur?",
+        "prompt": "{{rad:3|27|2}} ifadesinin değeri kaçtır?",
         "options": [
-          "Doğru; Helios-A $3 \\times 10^5\\text{ Wh/m}^2$, Helios-B $2{,}5 \\times 10^5\\text{ Wh/m}^2$ üretir.",
-          "Yanlış; Helios-B daha büyük alana sahip olduğu için verimi de daha yüksektir.",
-          "Yanlış; her iki panelin metrekare başına verimi birbirine eşittir.",
-          "Doğru; Helios-A $3 \\times 10^6\\text{ Wh/m}^2$ üretir."
+          "6",
+          "9",
+          "18",
+          "27"
         ],
-        "answerIndex": 0,
-        "explanation": "Helios-A: $\\frac{1{,}8 \\times 10^6}{6} = 3 \\times 10^5\\text{ Wh/m}^2$. Helios-B: $\\frac{2{,}5 \\times 10^6}{10} = 2{,}5 \\times 10^5\\text{ Wh/m}^2$. Dolayısıyla $3 \\times 10^5 > 2{,}5 \\times 10^5$ ve mühendisin hipotezi doğrudur.",
-        "hint": "Her panel için $\\frac{\\text{Yıllık Üretim}}{\\text{Alan}}$ oranını hesapla: Helios-A için $1{,}8 \\times 10^6 \\div 6$, Helios-B için $2{,}5 \\times 10^6 \\div 10$."
-      },
-      "svgHtml": "<svg viewBox=\"0 0 760 248\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Helios-A ve Helios-B güneş panellerinin ölçekli geometrik çizimi\">\n  <defs>\n    <marker id=\"arrTeal\" markerWidth=\"6\" markerHeight=\"6\" refX=\"3\" refY=\"3\" orient=\"auto-start-reverse\">\n      <path d=\"M0,0 L6,3 L0,6 z\" fill=\"#2dd4bf\"/>\n    </marker>\n    <marker id=\"arrAmber\" markerWidth=\"6\" markerHeight=\"6\" refX=\"3\" refY=\"3\" orient=\"auto-start-reverse\">\n      <path d=\"M0,0 L6,3 L0,6 z\" fill=\"#fbbf24\"/>\n    </marker>\n    <linearGradient id=\"cellTeal\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0f766e\"/>\n      <stop offset=\"100%\" stop-color=\"#134e4a\"/>\n    </linearGradient>\n    <linearGradient id=\"cellAmber\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#92400e\"/>\n      <stop offset=\"100%\" stop-color=\"#451a03\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"6\" y=\"6\" width=\"748\" height=\"236\" rx=\"16\" fill=\"#0f172a\" stroke=\"#334155\" stroke-width=\"2\"/>\n  <text x=\"380\" y=\"30\" text-anchor=\"middle\" fill=\"#f8fafc\" font-family=\"system-ui,sans-serif\" font-size=\"14.5\" font-weight=\"800\">Ölçekli Panel Geometrisi (Verilen Ölçüler ve Yıllık Üretim)</text>\n\n  <!-- HELIOS-A: proportional 2:1 rectangle (180x90 px representing 2√3 x √3 = 6 m²) -->\n  <g transform=\"translate(36, 48)\">\n    <text x=\"155\" y=\"14\" text-anchor=\"middle\" fill=\"#2dd4bf\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"800\">Helios-A</text>\n    <!-- Solar panel frame & photovoltaic grid -->\n    <rect x=\"65\" y=\"26\" width=\"180\" height=\"90\" rx=\"5\" fill=\"url(#cellTeal)\" stroke=\"#5eead4\" stroke-width=\"2.5\"/>\n    <g stroke=\"#5eead4\" stroke-opacity=\"0.45\" stroke-width=\"1\">\n      <line x1=\"95\" y1=\"26\" x2=\"95\" y2=\"116\"/>\n      <line x1=\"125\" y1=\"26\" x2=\"125\" y2=\"116\"/>\n      <line x1=\"155\" y1=\"26\" x2=\"155\" y2=\"116\"/>\n      <line x1=\"185\" y1=\"26\" x2=\"185\" y2=\"116\"/>\n      <line x1=\"215\" y1=\"26\" x2=\"215\" y2=\"116\"/>\n      <line x1=\"65\" y1=\"56\" x2=\"245\" y2=\"56\"/>\n      <line x1=\"65\" y1=\"86\" x2=\"245\" y2=\"86\"/>\n    </g>\n    <!-- Diagonal sun sheen -->\n    <polygon points=\"75,26 115,26 85,116 65,116\" fill=\"#ffffff\" fill-opacity=\"0.06\"/>\n    <!-- Left height dimension arrow (√3 m) -->\n    <line x1=\"48\" y1=\"29\" x2=\"48\" y2=\"113\" stroke=\"#2dd4bf\" stroke-width=\"1.6\" marker-start=\"url(#arrTeal)\" marker-end=\"url(#arrTeal)\"/>\n    <g transform=\"translate(10, 75)\" fill=\"#99f6e4\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\">\n      <path d=\"M 0 -4 L 3 -4 L 6 3 L 11 -12 L 22 -12\" fill=\"none\" stroke=\"#99f6e4\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n      <text x=\"13\" y=\"0\">3</text>\n      <text x=\"25\" y=\"0\" font-size=\"10.5\">m</text>\n    </g>\n    <!-- Bottom width dimension arrow (2√3 m) -->\n    <line x1=\"68\" y1=\"130\" x2=\"242\" y2=\"130\" stroke=\"#2dd4bf\" stroke-width=\"1.6\" marker-start=\"url(#arrTeal)\" marker-end=\"url(#arrTeal)\"/>\n    <g transform=\"translate(130, 148)\" fill=\"#99f6e4\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\">\n      <text x=\"0\" y=\"0\">2</text>\n      <path d=\"M 10 -4 L 13 -4 L 16 3 L 21 -12 L 32 -12\" fill=\"none\" stroke=\"#99f6e4\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n      <text x=\"23\" y=\"0\">3</text>\n      <text x=\"35\" y=\"0\" font-size=\"10.5\">m</text>\n    </g>\n    <!-- Given facts chip (NO spoiler!) -->\n    <text x=\"155\" y=\"168\" text-anchor=\"middle\" fill=\"#cbd5e1\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"600\">Alan: 6 m²  •  Yıllık Üretim: 1,8 × 10⁶ Wh</text>\n  </g>\n\n  <!-- Center divider -->\n  <line x1=\"380\" y1=\"54\" x2=\"380\" y2=\"205\" stroke=\"#334155\" stroke-width=\"1.5\" stroke-dasharray=\"5,5\"/>\n\n  <!-- HELIOS-B: proportionally larger 2:1 rectangle (232x116 px ≈ sqrt(5/3) * Helios-A, representing √20 x √5 = 10 m²) -->\n  <g transform=\"translate(396, 42)\">\n    <text x=\"176\" y=\"20\" text-anchor=\"middle\" fill=\"#fbbf24\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"800\">Helios-B</text>\n    <rect x=\"66\" y=\"26\" width=\"232\" height=\"106\" rx=\"5\" fill=\"url(#cellAmber)\" stroke=\"#fcd34d\" stroke-width=\"2.5\"/>\n    <g stroke=\"#fcd34d\" stroke-opacity=\"0.45\" stroke-width=\"1\">\n      <line x1=\"99\" y1=\"26\" x2=\"99\" y2=\"132\"/>\n      <line x1=\"132\" y1=\"26\" x2=\"132\" y2=\"132\"/>\n      <line x1=\"165\" y1=\"26\" x2=\"165\" y2=\"132\"/>\n      <line x1=\"198\" y1=\"26\" x2=\"198\" y2=\"132\"/>\n      <line x1=\"231\" y1=\"26\" x2=\"231\" y2=\"132\"/>\n      <line x1=\"264\" y1=\"26\" x2=\"264\" y2=\"132\"/>\n      <line x1=\"66\" y1=\"61\" x2=\"298\" y2=\"61\"/>\n      <line x1=\"66\" y1=\"96\" x2=\"298\" y2=\"96\"/>\n    </g>\n    <polygon points=\"80,26 128,26 92,132 66,132\" fill=\"#ffffff\" fill-opacity=\"0.06\"/>\n    <!-- Left height dimension arrow (√5 m) -->\n    <line x1=\"48\" y1=\"29\" x2=\"48\" y2=\"129\" stroke=\"#fbbf24\" stroke-width=\"1.6\" marker-start=\"url(#arrAmber)\" marker-end=\"url(#arrAmber)\"/>\n    <g transform=\"translate(9, 83)\" fill=\"#fde68a\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\">\n      <path d=\"M 0 -4 L 3 -4 L 6 3 L 11 -12 L 22 -12\" fill=\"none\" stroke=\"#fde68a\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n      <text x=\"13\" y=\"0\">5</text>\n      <text x=\"25\" y=\"0\" font-size=\"10.5\">m</text>\n    </g>\n    <!-- Bottom width dimension arrow (√20 m) -->\n    <line x1=\"69\" y1=\"145\" x2=\"295\" y2=\"145\" stroke=\"#fbbf24\" stroke-width=\"1.6\" marker-start=\"url(#arrAmber)\" marker-end=\"url(#arrAmber)\"/>\n    <g transform=\"translate(158, 162)\" fill=\"#fde68a\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\">\n      <path d=\"M 0 -4 L 3 -4 L 6 3 L 11 -12 L 29 -12\" fill=\"none\" stroke=\"#fde68a\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n      <text x=\"13\" y=\"0\">20</text>\n      <text x=\"33\" y=\"0\" font-size=\"10.5\">m</text>\n    </g>\n    <!-- Given facts chip (NO spoiler!) -->\n    <text x=\"180\" y=\"176\" text-anchor=\"middle\" fill=\"#cbd5e1\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"600\">Alan: 10 m²  •  Yıllık Üretim: 2,5 × 10⁶ Wh</text>\n  </g>\n\n  <text x=\"380\" y=\"232\" text-anchor=\"middle\" fill=\"#94a3b8\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"600\">İki panel aynı ölçekle çizilmiştir — m² başına enerji verimini (Üretim ÷ Alan) hesaplayarak iddiayı test et!</text>\n</svg>"
+        "answerIndex": 1,
+        "explanation": "27'nin küpkökü 3'tür; $3^2 = 9$ bulunur."
+      }
     },
     {
-      "id": "L18",
-      "stage": "B",
-      "badge": "Aşama B • Ünite Özeti",
-      "title": "1.1 Üslü ve Köklü Gösterimler — Büyük Resim",
-      "bodyHtml": "<p>Bu ders boyunca tam sayı üslerden rasyonel üslere, köklü işlemlerden eşleniğe ve yaklaşık değer tahminine kadar tüm bağlantıları kurdun. Alıştırmalara geçmeden önce kavram haritasını ve son 4 kritik uyarıyı gözden geçir:</p>",
-      "svgHtml": "<svg viewBox=\"0 0 760 265\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"1.1 Üslü ve Köklü Gösterimler Kavram Haritası\">\n  <rect x=\"6\" y=\"6\" width=\"748\" height=\"253\" rx=\"16\" fill=\"#0f172a\" stroke=\"#334155\" stroke-width=\"2\"/>\n  <text x=\"380\" y=\"32\" text-anchor=\"middle\" fill=\"#e2e8f0\" font-size=\"15\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">1.1 Ünite Kavram Haritası: Üslü ve Köklü Gösterimler</text>\n\n  <!-- Connector lines -->\n  <g stroke=\"#475569\" stroke-width=\"2\">\n    <line x1=\"380\" y1=\"142\" x2=\"155\" y2=\"76\"/>\n    <line x1=\"380\" y1=\"142\" x2=\"155\" y2=\"142\"/>\n    <line x1=\"380\" y1=\"142\" x2=\"155\" y2=\"210\"/>\n    <line x1=\"380\" y1=\"142\" x2=\"605\" y2=\"76\"/>\n    <line x1=\"380\" y1=\"142\" x2=\"605\" y2=\"142\"/>\n    <line x1=\"380\" y1=\"142\" x2=\"605\" y2=\"210\"/>\n  </g>\n\n  <!-- Center Node -->\n  <rect x=\"292\" y=\"112\" width=\"176\" height=\"60\" rx=\"14\" fill=\"#1d4ed8\" stroke=\"#93c5fd\" stroke-width=\"2\"/>\n  <text x=\"380\" y=\"138\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"14\" font-weight=\"800\" font-family=\"system-ui, sans-serif\">ÜSLÜ &amp; KÖKLÜ</text>\n  <text x=\"380\" y=\"158\" text-anchor=\"middle\" fill=\"#dbeafe\" font-size=\"12\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">MAT.9.1.1</text>\n\n  <!-- Left 3 nodes -->\n  <rect x=\"30\" y=\"52\" width=\"220\" height=\"46\" rx=\"10\" fill=\"#1e293b\" stroke=\"#38bdf8\" stroke-width=\"1.5\"/>\n  <text x=\"140\" y=\"72\" text-anchor=\"middle\" fill=\"#38bdf8\" font-size=\"13\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">Üslü Kurallar</text>\n  <text x=\"140\" y=\"89\" text-anchor=\"middle\" fill=\"#cbd5e1\" font-size=\"11\" font-family=\"system-ui, sans-serif\">aᵐ·aⁿ, (aᵐ)ⁿ, a⁻ⁿ = 1/aⁿ</text>\n\n  <rect x=\"30\" y=\"119\" width=\"220\" height=\"46\" rx=\"10\" fill=\"#1e293b\" stroke=\"#fbbf24\" stroke-width=\"1.5\"/>\n  <text x=\"140\" y=\"139\" text-anchor=\"middle\" fill=\"#fbbf24\" font-size=\"13\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">Bilimsel Gösterim</text>\n  <text x=\"140\" y=\"156\" text-anchor=\"middle\" fill=\"#cbd5e1\" font-size=\"11\" font-family=\"system-ui, sans-serif\">a × 10ⁿ (1 ≤ |a| &lt; 10)</text>\n\n  <rect x=\"30\" y=\"186\" width=\"220\" height=\"46\" rx=\"10\" fill=\"#1e293b\" stroke=\"#2dd4bf\" stroke-width=\"1.5\"/>\n  <text x=\"140\" y=\"206\" text-anchor=\"middle\" fill=\"#2dd4bf\" font-size=\"13\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">Rasyonel Üs Köprüsü</text>\n  <text x=\"140\" y=\"223\" text-anchor=\"middle\" fill=\"#cbd5e1\" font-size=\"11\" font-family=\"system-ui, sans-serif\">a<tspan dy=\"-4\" font-size=\"9\">m/n</tspan><tspan dy=\"4\"> = </tspan><tspan dy=\"-4\" font-size=\"9\">n</tspan><tspan dy=\"4\">√(a</tspan><tspan dy=\"-4\" font-size=\"9\">m</tspan><tspan dy=\"4\">)</tspan></text>\n\n  <!-- Right 3 nodes -->\n  <rect x=\"510\" y=\"52\" width=\"220\" height=\"46\" rx=\"10\" fill=\"#1e293b\" stroke=\"#a78bfa\" stroke-width=\"1.5\"/>\n  <text x=\"620\" y=\"72\" text-anchor=\"middle\" fill=\"#c4b5fd\" font-size=\"13\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">Köklü İşlemler</text>\n  <text x=\"620\" y=\"89\" text-anchor=\"middle\" fill=\"#cbd5e1\" font-size=\"11\" font-family=\"system-ui, sans-serif\">Benzer kökler &amp; derece eşitleme</text>\n\n  <rect x=\"510\" y=\"119\" width=\"220\" height=\"46\" rx=\"10\" fill=\"#1e293b\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n  <text x=\"620\" y=\"139\" text-anchor=\"middle\" fill=\"#6ee7b7\" font-size=\"13\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">Eşlenik &amp; Payda</text>\n  <text x=\"620\" y=\"156\" text-anchor=\"middle\" fill=\"#cbd5e1\" font-size=\"11\" font-family=\"system-ui, sans-serif\">(√a-√b)(√a+√b) = a - b</text>\n\n  <rect x=\"510\" y=\"186\" width=\"220\" height=\"46\" rx=\"10\" fill=\"#1e293b\" stroke=\"#fb7185\" stroke-width=\"1.5\"/>\n  <text x=\"620\" y=\"206\" text-anchor=\"middle\" fill=\"#fda4af\" font-size=\"13\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">Yaklaşık Değer &amp; Sıralama</text>\n  <text x=\"620\" y=\"223\" text-anchor=\"middle\" fill=\"#cbd5e1\" font-size=\"11\" font-family=\"system-ui, sans-serif\">İki tam kare arası &amp; hipotez</text>\n</svg>",
-      "ideaCards": [
-        {
-          "icon": "1️⃣",
-          "title": "İşaret ve Parantez",
-          "text": "$(-a)^{2k} > 0$ iken $-a^{2k} < 0$ ($a > 0$)."
-        },
-        {
-          "icon": "2️⃣",
-          "title": "Çift Kök = Mutlak Değer",
-          "text": "$\\sqrt{x^2} = |x|$ kuralını değişken içeren sorularda asla unutma."
-        },
-        {
-          "icon": "3️⃣",
-          "title": "Toplama ≠ Kök İçi Toplama",
-          "text": "Kökleri toplamak için önce $a\\sqrt{b}$ biçimine getirip benzer terimleri topla."
-        },
-        {
-          "icon": "4️⃣",
-          "title": "Bilimsel Gösterim Sınırı",
-          "text": "$a \\times 10^n$ biçiminde katsayı mutlaka $1 \\le |a| < 10$ aralığında olmalıdır."
-        }
-      ],
+      "id": "MAT-L3",
+      "title": "Etkileşimli Ara Oyun: Üslü ve Köklü Bilgi Labirenti",
+      "subtitle": "3 bilgi kapısını çözerek labirentten çıkışa ulaş!",
+      "story": "Şimdi öğrendiğin rasyonel üs ve köklü ifade kurallarını canlı bir labirent macerasında test etme zamanı. Ok tuşlarıyla veya ekrandaki yön düğmeleriyle hareket et, kapıları aç!",
       "activity": {
-        "type": "tf",
-        "title": "Son Kontrol",
-        "prompt": "Herhangi bir $x < 0$ gerçek sayısı için $\\sqrt{x^2} = -x$ eşitliği doğrudur.",
+        "type": "sandboxGame",
+        "title": "🧭 Üslü ve Köklü Bilgi Labirenti",
+        "subtitle": "3 kapıyı açarak çıkış yıldızına ulaş!",
+        "src": "games/knowledge-maze.html?data=../data/games/g9-mat-u1-maze.json",
+        "height": 580,
+        "xp": 45,
+        "coins": 25
+      }
+    },
+    {
+      "id": "MAT-L4",
+      "title": "Köklü İfadelerde Çarpma, Bölme ve Grafiksel İnceleme",
+      "subtitle": "Desmos Grafik Hesap Makinesi ile büyüme karşılaştırması",
+      "story": "Aynı dereceli kökler tek kök altında çarpılıp bölünebilir. Ayrıca $y = \\sqrt{x}$ ve $y = x^2$ eğrilerinin nasıl ters davranış gösterdiğini doğrudan gömülü grafik üzerinde keşfedebilirsin.",
+      "rules": [
+        "Aynı dereceli köklerin çarpımı: {{rad:n|a}} $\\cdot$ {{rad:n|b}} = {{rad:n|a·b}}.",
+        "Aynı dereceli köklerin bölümü: $\\frac{\\sqrt{a}}{\\sqrt{b}} = \\sqrt{\\frac{a}{b}}$ ($b > 0$).",
+        "Çift dereceden kökte mutlak değer kuralı: {{rad:2|a|2}} = $|a|$ (örneğin {{rad:2|(-5)|2}} = $|-5| = 5$).",
+        "Tek dereceden kökte sayı aynen çıkar: {{rad:3|a|3}} = $a$."
+      ],
+      "externalLab": {
+        "provider": "Desmos Grafik (Türkçe)",
+        "title": "Desmos Grafik Laboratuvarı — Kök ve Kuvvet Eğrileri",
+        "url": "https://www.desmos.com/calculator?lang=tr",
+        "embedUrl": "https://www.desmos.com/calculator?embed&lang=tr",
+        "embeddable": true,
+        "height": 480,
+        "prompt": "Gömülü Desmos grafik ekranına 1. satıra <code>y = sqrt(x)</code> ve 2. satıra <code>y = cbrt(x)</code> yazarak grafiklerin negatif x bölgesindeki davranışını gözlemle.",
+        "missions": [
+          {
+            "type": "mcq",
+            "prompt": "Desmos grafiğinde <code>y = sqrt(x)</code> eğrisi x ekseninin negatif tarafında (x < 0) çiziliyor mu?",
+            "options": [
+              "Hayır, yalnızca x ≥ 0 için çizilir",
+              "Evet, tüm gerçek sayılarda çizilir"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "mcq",
+            "prompt": "<code>y = cbrt(x)</code> (küpkök) grafiği x = −8 noktasında y ekseninde hangi değerden geçer?",
+            "options": [
+              "y = −2",
+              "y = 2",
+              "Tanımsızdır"
+            ],
+            "answerIndex": 0
+          }
+        ]
+      },
+      "activity": {
+        "type": "mcq",
+        "prompt": "{{rad:2|(-6)|2}} + {{rad:3|(-2)|3}} işleminin sonucu kaçtır?",
+        "options": [
+          "4",
+          "-8",
+          "8",
+          "-4"
+        ],
         "answerIndex": 0,
-        "explanation": "Doğru! Çünkü $x < 0$ olduğunda $-x$ pozitif bir sayıdır ve $\\sqrt{x^2} = |x| = -x$ olur.",
-        "hint": "Somut bir negatif sayı dene: $x = -3$ için $\\sqrt{(-3)^2} = \\sqrt{9} = 3$ ve $-x = -(-3) = 3$ olur!",
-        "answer": true
+        "explanation": "Çift dereceli kök $|-6| = 6$ verir; tek dereceli kök $-2$ verir. $6 + (-2) = 4$."
+      }
+    },
+    {
+      "id": "MAT-L5",
+      "title": "Paydayı Rasyonel Yapma ve Eşlenik Laboratuvarı",
+      "subtitle": "Kökten kurtarma adım adım görsel atölye",
+      "story": "Paydasında köklü sayı bulunan kesirleri standart biçime getirmek için pay ve paydayı uygun eşlenik ile çarparız. İki kare farkı $(a - b)(a + b) = a^2 - b^2$ burada en büyük yardımcımızdır.",
+      "rules": [
+        "Tek terimli payda: $\\frac{k}{\\sqrt{a}}$ kesri $\\sqrt{a}$ ile genişletilerek $\\frac{k\\sqrt{a}}{a}$ yazılır.",
+        "İki terimli payda: $\\sqrt{a} - \\sqrt{b}$ ifadesinin eşleniği $\\sqrt{a} + \\sqrt{b}$ olur.",
+        "Çarpım sonucu kökten kurtulur: $(\\sqrt{a} - \\sqrt{b})(\\sqrt{a} + \\sqrt{b}) = a - b$."
+      ],
+      "miniSandbox": {
+        "mode": "math_conjugate",
+        "title": "🧪 Eşlenik Laboratuvarı — Adım Adım Payda Rasyonelleştirme",
+        "subtitle": "Kesri seç ve eşlenikle çarpım sonucunda paydanın nasıl tam sayıya dönüştüğünü gör!"
+      },
+      "activity": {
+        "type": "mcq",
+        "prompt": "$\\frac{10}{\\sqrt{7} - \\sqrt{2}}$ ifadesinin en sade hali aşağıdakilerden hangisidir?",
+        "options": [
+          "$2(\\sqrt{7} + \\sqrt{2})$",
+          "$5(\\sqrt{7} - \\sqrt{2})$",
+          "$\\sqrt{7} + \\sqrt{2}$",
+          "$2(\\sqrt{7} - \\sqrt{2})$"
+        ],
+        "answerIndex": 0,
+        "explanation": "Payda $(\\sqrt{7} - \\sqrt{2})(\\sqrt{7} + \\sqrt{2}) = 7 - 2 = 5$ olur; $\\frac{10}{5} = 2$ kaldığından cevap $2(\\sqrt{7} + \\sqrt{2})$."
+      }
+    },
+    {
+      "id": "MAT-L6",
+      "title": "Ders Final Oyunu: 3 Kilitli Üslü–Köklü Kaçış Odası",
+      "subtitle": "Tüm kilitleri kır ve ders rozetini kazan!",
+      "story": "Ünite dersini tamamlamadan önce kasanın 3 matematiksel kilidini aç. Her kilit farklı bir kazanımı (rasyonel üs, tek/çift kök, eşlenik) sınar!",
+      "activity": {
+        "type": "sandboxGame",
+        "title": "🔐 3 Kilitli Üslü–Köklü Kaçış Odası",
+        "subtitle": "3 şifreyi çözerek kasayı aç!",
+        "src": "games/escape-lock.html?data=../data/games/g9-mat-u1-escape.json",
+        "height": 540,
+        "xp": 50,
+        "coins": 30
       }
     }
-  ],
-  "assetManifest": {
-    "manifestEntry": {
-      "unitKey": "G9-MAT-U1",
-      "grade": 9,
-      "subjectId": "mat",
-      "subjectName": "Matematik",
-      "theme": "Tema 1: Sayılar",
-      "unitTitle": "1.1 Gerçek Sayıların Üslü ve Köklü Gösterimleri",
-      "outcomeCode": "MAT.9.1.1",
-      "lessonFile": "data/G9-MAT-U1-LESSON.json",
-      "practiceFile": "data/G9-MAT-U1-PRACTICE.json",
-      "quizFile": "data/G9-MAT-U1-QUIZ.json"
-    },
-    "images": [
-      {
-        "path": "assets/img/g9_mat_u1_l01_scale.webp",
-        "ratio": "16:9",
-        "slideId": "L01",
-        "prompt": "Modern Isometric 2.5D EdTech scientific illustration comparing micro-scale glowing silicon microchip transistor circuit on the left with a deep-space stylized observatory and distant star system on the right, clean architectural technical lines, mature navy teal and warm amber color palette, crisp studio lighting, 100% text-free, no letters, no numbers, no watermarks."
-      },
-      {
-        "path": "assets/img/g9_mat_u1_l04_cube_root.webp",
-        "ratio": "16:9",
-        "slideId": "L04",
-        "prompt": "Modern Isometric 2.5D EdTech educational illustration of a translucent glowing teal square grid tile next to a structured 3D isometric glass cube divided into smaller unit cubes on a dark navy drafting grid surface, amber accent edges highlighting one side length, high scientific accuracy, clean geometric lighting, 100% text-free, no letters, no numbers, no watermarks."
-      },
-      {
-        "path": "assets/img/g9_mat_u1_l08_scientific.webp",
-        "ratio": "16:9",
-        "slideId": "L08",
-        "prompt": "Modern Isometric 2.5D EdTech scientific illustration of a marine research vessel with glowing laboratory microscope and water sampling flasks analyzing microscopic glowing particles in deep ocean waves, navy blue teal and amber palette, crisp isometric technical illustration style, 100% text-free, no letters, no numbers, no watermarks."
-      },
-      {
-        "path": "assets/img/g9_mat_u1_l13_radicals_ops.webp",
-        "ratio": "16:9",
-        "slideId": "L13",
-        "prompt": "Modern Isometric 2.5D EdTech architectural illustration of modular geometric building panels being assembled cleanly on a sleek engineering drafting board, matching teal panels grouped on one side and warm amber panels grouped on the other, dark navy studio background, crisp isometric precision, 100% text-free, no letters, no numbers, no watermarks."
-      },
-      {
-        "path": "assets/img/g9_mat_u1_l17_solar_farm.webp",
-        "ratio": "16:9",
-        "slideId": "L17",
-        "prompt": "Modern Isometric 2.5D EdTech engineering illustration of a clean high-tech solar energy farm with two distinct rows of sleek blue-teal photovoltaic solar panel arrays angled toward warm amber sunlight, subtle glowing energy flow conduits on a dark slate landscape, crisp technical isometric style, 100% text-free, no letters, no numbers, no watermarks."
-      }
-    ],
-    "audioScripts": [
-      {
-        "slideId": "L01",
-        "lang": "tr-TR",
-        "text": "Mikroçip ölçeğinden yıldız mesafelerine kadar çok küçük ve çok büyük gerçek sayıları üslü ve köklü gösterimlerle kolayca ifade edebiliriz.",
-        "sfxCue": "chime_soft"
-      },
-      {
-        "slideId": "L02",
-        "lang": "tr-TR",
-        "text": "Sıfır dışındaki her sayının sıfırıncı kuvveti birdir; negatif üs ise sayının çarpmaya göre tersini almamızı sağlar.",
-        "sfxCue": "none"
-      },
-      {
-        "slideId": "L03",
-        "lang": "tr-TR",
-        "text": "Üslü ifadede taban ve üs, köklü ifadede ise kök derecesi ve kök içi kavramlarını tanıyarak keşif yapbozunu tamamla.",
-        "sfxCue": "puzzle_start"
-      },
-      {
-        "slideId": "L04",
-        "lang": "tr-TR",
-        "text": "Karenin alanından kenarına geçmek karekök, küpün hacminden ayrıtına geçmek ise küpkök işlemidir.",
-        "sfxCue": "none"
-      },
-      {
-        "slideId": "L05",
-        "lang": "tr-TR",
-        "text": "Kök içindeki sayı tam kuvvetse sonuç rasyonel, değilse irrasyonel bir gerçek sayıdır.",
-        "sfxCue": "none"
-      },
-      {
-        "slideId": "L06",
-        "lang": "tr-TR",
-        "text": "Aynı tabanlı üslü ifadeler çarpılırken üsler toplanır, bölünürken payın üssünden paydanın üssü çıkarılır.",
-        "sfxCue": "none"
-      },
-      {
-        "slideId": "L07",
-        "lang": "tr-TR",
-        "text": "Negatif tabanlarda paranteze dikkat et ve üslü toplamalarda en küçük üslü terimi ortak çarpan parantezine al.",
-        "sfxCue": "none"
-      },
-      {
-        "slideId": "L08",
-        "lang": "tr-TR",
-        "text": "Bilimsel gösterimde katsayı mutlak değerce bir ile on arasında olmalı, onun kuvveti ise bir tam sayı olmalıdır.",
-        "sfxCue": "none"
-      },
-      {
-        "slideId": "L09",
-        "lang": "tr-TR",
-        "text": "GeoGebra laboratuvarında üslü grafikleri çizdir ve altındaki üç doğrulama görevini sırayla tamamla.",
-        "sfxCue": "lab_open"
-      },
-      {
-        "slideId": "L10",
-        "lang": "tr-TR",
-        "text": "Rasyonel üslü bir ifadede pay kuvveti, payda ise kök derecesini gösterir.",
-        "sfxCue": "none"
-      },
-      {
-        "slideId": "L11",
-        "lang": "tr-TR",
-        "text": "Çift dereceli kökten çıkan çift kuvvet mutlaka mutlak değer içinde yazılır; tek dereceli kökte işaret aynen korunur.",
-        "sfxCue": "none"
-      },
-      {
-        "slideId": "L12",
-        "lang": "tr-TR",
-        "text": "Farklı dereceli köklü ifadeleri çarpmadan veya bölmeden önce kök derecelerini en küçük ortak katta eşitleriz.",
-        "sfxCue": "none"
-      },
-      {
-        "slideId": "L13",
-        "lang": "tr-TR",
-        "text": "Köklü ifadelerde toplama ve çıkarma yalnızca hem derecesi hem de kök içi aynı olan benzer terimler arasında yapılır.",
-        "sfxCue": "none"
-      },
-      {
-        "slideId": "L14",
-        "lang": "tr-TR",
-        "text": "Paydadaki kökü kaldırmak için kesri paydanın eşleniği ile genişletiriz.",
-        "sfxCue": "none"
-      },
-      {
-        "slideId": "L15",
-        "lang": "tr-TR",
-        "text": "Köklü sayıları sıralarken katsayıları kök içine almak ve iki tam kare arasında konumlandırmak en pratik yöntemdir.",
-        "sfxCue": "none"
-      },
-      {
-        "slideId": "L16",
-        "lang": "tr-TR",
-        "text": "Sayı doğrusu laboratuvarında işaretçiyi sürükleyerek köklü ve üslü değerlerin tam yerini keşfet ve üç görevi tamamla.",
-        "sfxCue": "game_start"
-      },
-      {
-        "slideId": "L17",
-        "lang": "tr-TR",
-        "text": "Güneş panellerinin verim tablosunu bilimsel gösterimle hesapla ve mühendisin hipotezini test et.",
-        "sfxCue": "none"
-      },
-      {
-        "slideId": "L18",
-        "lang": "tr-TR",
-        "text": "Harika! Üslü ve köklü gösterimler dersini tamamladın. Şimdi alıştırmalarla tüm becerileri pekiştirebilirsin.",
-        "sfxCue": "fanfare"
-      }
-    ],
-    "interactiveElements": [
-      {
-        "slideId": "L03",
-        "type": "svgHtml",
-        "name": "Üslü ve Köklü Gösterim Bileşenleri"
-      },
-      {
-        "slideId": "L03",
-        "type": "conceptPuzzle",
-        "mode": "discovery"
-      },
-      {
-        "slideId": "L05",
-        "type": "svgHtml",
-        "name": "Sayı Doğrusu Rasyonel/İrrasyonel"
-      },
-      {
-        "slideId": "L05",
-        "type": "sortBuckets"
-      },
-      {
-        "slideId": "L07",
-        "type": "svgHtml",
-        "name": "İşaret Analizi ve Ortak Çarpan"
-      },
-      {
-        "slideId": "L09",
-        "type": "externalLab",
-        "provider": "GeoGebra",
-        "missionsCount": 3
-      },
-      {
-        "slideId": "L10",
-        "type": "svgHtml",
-        "name": "Rasyonel Üs Köprüsü"
-      },
-      {
-        "slideId": "L12",
-        "type": "svgHtml",
-        "name": "Kök Derecesi Eşitleme (EKOK)"
-      },
-      {
-        "slideId": "L15",
-        "type": "svgHtml",
-        "name": "Doğrusal Yaklaştırma √29"
-      },
-      {
-        "slideId": "L16",
-        "type": "sandboxGame",
-        "name": "Sayı Doğrusu Kök & Üs Laboratuvarı",
-        "missionsCount": 3
-      },
-      {
-        "slideId": "L18",
-        "type": "svgHtml",
-        "name": "1.1 Ünite Kavram Haritası"
-      }
-    ]
-  }
+  ]
 }

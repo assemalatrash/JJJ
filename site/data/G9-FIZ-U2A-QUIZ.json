@@ -1,110 +1,133 @@
 {
   "meta": {
     "unitKey": "G9-FIZ-U2A",
-    "grade": 9,
-    "subject": "Fizik",
-    "subjectId": "fiz",
-    "theme": "2. Ünite: Kuvvet ve Hareket",
-    "unitTitle": "2.1 Temel ve Türetilmiş Nicelikler — Değerlendirme Sınavı",
-    "outcomeCode": "FİZ.9.2.1",
-    "lang": "tr",
-    "schemaVersion": "4.4.0",
-    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
-    "maxAttempts": 4,
-    "totalPoints": 100
+    "grade": "9",
+    "subjectId": "FIZ",
+    "subjectName": "Fizik",
+    "title": "2.1 Değerlendirme Sınavı",
+    "unitTitle": "2.1 Temel ve Türetilmiş Nicelikler",
+    "version": "5.1.0"
   },
   "questions": [
     {
-      "id": "Q1",
-      "type": "mcq",
-      "points": 15,
-      "prompt": "Aşağıdakilerden hangisi Uluslararası Birim Sistemi'nde (SI) yer alan <strong>7 temel nicelikten biri değildir</strong>?",
+      "id": "Q2A1",
+      "prompt": "SI sisteminde kaç tane temel nicelik vardır?",
       "options": [
-        "Işık şiddeti",
-        "Madde miktarı",
-        "Basınç",
-        "Akım şiddeti"
+        "5",
+        "6",
+        "7",
+        "9"
       ],
       "answerIndex": 2,
-      "hint": "KISA MUZ baş harflerini kontrol et.",
-      "explanation": "Basınç, kuvvetin yüzeye bölünmesiyle elde edilen türetilmiş bir niceliktir."
+      "explanation": "SI sisteminde 7 temel nicelik (KISAMUZ) vardır."
     },
     {
-      "id": "Q2",
-      "type": "mcq",
-      "points": 15,
-      "prompt": "Sıcaklık ve kütle niceliklerinin SI birimleri sırasıyla hangi seçenekte doğru verilmiştir?",
+      "id": "Q2A2",
+      "prompt": "Sıcaklığın SI birimi aşağıdakilerden hangisidir?",
       "options": [
-        "Kelvin ($\\text{K}$) – Kilogram ($\\text{kg}$)",
-        "Santigrat ($^\\circ\\text{C}$) – Gram ($\\text{g}$)",
-        "Kelvin ($\\text{K}$) – Gram ($\\text{g}$)",
-        "Santigrat ($^\\circ\\text{C}$) – Kilogram ($\\text{kg}$)"
+        "Santigrat (°C)",
+        "Fahrenheit (°F)",
+        "Kelvin (K)",
+        "Joule (J)"
       ],
-      "answerIndex": 0,
-      "hint": "SI sisteminde gram ve Santigrat değil, kilogram ve Kelvin kullanılır.",
-      "explanation": "SI'da sıcaklığın birimi kelvin (K), kütlenin birimi kilogramdır (kg)."
+      "answerIndex": 2,
+      "explanation": "SI sıcaklık birimi Kelvin (K)'dir."
     },
     {
-      "id": "Q3",
-      "type": "mcq",
-      "points": 20,
-      "prompt": "Bir laboratuvarda fotometre ve ampermetre kullanan bir araştırmacı sırasıyla hangi iki temel niceliği ölçmektedir?",
+      "id": "Q2A3",
+      "prompt": "Işık şiddetinin SI birimi nedir?",
       "options": [
-        "Sıcaklık ve uzunluk",
-        "Işık şiddeti ve akım şiddeti",
-        "Kütle ve zaman",
-        "Işık şiddeti ve kuvvet"
+        "Lümen",
+        "Kandela (cd)",
+        "Watt (W)",
+        "Amper (A)"
       ],
       "answerIndex": 1,
-      "hint": "Foto- ışıkla, amper- elektrik akımıyla ilgilidir.",
-      "explanation": "Fotometre ışık şiddetini (cd), ampermetre ise elektrik akım şiddetini (A) ölçer."
+      "explanation": "Işık şiddeti birimi kandela (cd)'dır."
     },
     {
-      "id": "Q4",
-      "type": "tf",
-      "points": 15,
-      "prompt": "Özkütle ($\\frac{\\text{kg}}{\\text{m}^3}$) yalnızca kütle ve uzunluk temel niceliklerinden türetilmiş bir niceliktir.",
-      "answer": true,
-      "answerIndex": 0,
-      "hint": "Hacim ($\\text{m}^3$) uzunluğun küpüdür.",
-      "explanation": "Doğru! Özkütle = Kütle / Hacim olduğu için kg ve m temel birimlerinden türetilir."
-    },
-    {
-      "id": "Q5",
-      "type": "mcq",
-      "points": 15,
-      "prompt": "Aşağıdaki nicelik–ölçüm aracı eşleştirmelerinden hangisi <strong>yanlıştır</strong>?",
+      "id": "Q2A4",
+      "prompt": "Dinamometre ile hangi nicelik ölçülür?",
       "options": [
-        "Zaman – Kronometre",
-        "Sıcaklık – Termometre",
-        "Kuvvet – Dinamometre",
-        "Kütle – Dinamometre"
+        "Kütle",
+        "Kuvvet",
+        "Zaman",
+        "Akım şiddeti"
       ],
-      "answerIndex": 3,
-      "hint": "Dinamometre kuvveti (ve ağırlığı) ölçer; kütleyi değil!",
-      "explanation": "Kütle dinamometre ile değil, eşit kollu veya elektronik terazi ile ölçülür."
+      "answerIndex": 1,
+      "explanation": "Dinamometre kuvveti (N) ölçer."
     },
     {
-      "id": "Q6",
-      "type": "mcq",
-      "points": 20,
-      "prompt": "Aşağıdaki gruplardan hangisinin <strong>tamamı türetilmiş niceliklerden</strong> oluşur?",
+      "id": "Q2A5",
+      "prompt": "Aşağıdakilerden hangisi türetilmiş niceliktir?",
       "options": [
-        "Alan, hacim, sürat, kuvvet",
-        "Kütle, alan, hacim, sürat",
-        "Zaman, enerji, basınç, kuvvet",
-        "Uzunluk, özkütle, kuvvet, enerji"
+        "Uzunluk (m)",
+        "Zaman (s)",
+        "Özkütle (kg/m³)",
+        "Kütle (kg)"
+      ],
+      "answerIndex": 2,
+      "explanation": "Özkütle (kg/m³), kütle ve hacimden türetilir."
+    },
+    {
+      "id": "Q2A6",
+      "prompt": "Süratin SI birimi hangisidir?",
+      "options": [
+        "km/h",
+        "m/s",
+        "cm/s",
+        "m/dk"
+      ],
+      "answerIndex": 1,
+      "explanation": "SI'da uzunluk metre, zaman saniye olduğu için sürat birimi m/s'dir."
+    },
+    {
+      "id": "Q2A7",
+      "prompt": "Akım şiddeti hangi aletle ölçülür?",
+      "options": [
+        "Voltmetre",
+        "Ampermetre",
+        "Barometre",
+        "Termometre"
+      ],
+      "answerIndex": 1,
+      "explanation": "Akım şiddeti ampermetre ile ölçülür."
+    },
+    {
+      "id": "Q2A8",
+      "prompt": "Eşit kollu terazi ile ölçülen temel nicelik hangisidir?",
+      "options": [
+        "Ağırlık",
+        "Kütle",
+        "Basınç",
+        "Hacim"
+      ],
+      "answerIndex": 1,
+      "explanation": "Eşit kollu terazi kütleyi (kg) ölçer."
+    },
+    {
+      "id": "Q2A9",
+      "prompt": "Aşağıdakilerden hangisi KISAMUZ içinde yer ALMAZ?",
+      "options": [
+        "Kütle",
+        "Madde miktarı",
+        "Kuvvet",
+        "Zaman"
+      ],
+      "answerIndex": 2,
+      "explanation": "Kuvvet türetilmiş bir niceliktir (N = kg·m/s²)."
+    },
+    {
+      "id": "Q2A10",
+      "prompt": "1 Newton (N) kuvvetinin temel birimler cinsinden eşiti hangisidir?",
+      "options": [
+        "kg·m/s²",
+        "kg/m³",
+        "m/s",
+        "N/m²"
       ],
       "answerIndex": 0,
-      "hint": "KISA MUZ içindeki hiçbir niceliği barındırmayan grubu bul.",
-      "explanation": "Alan, hacim, sürat ve kuvvetin tamamı temel niceliklerden türetilmiş niceliklerdir."
-    }
-  ],
-  "assetManifest": [
-    {
-      "id": "g9_fiz_u2a",
-      "path": "assets/img/g9_fiz_u2a.webp",
-      "type": "image/webp"
+      "explanation": "Kuvvet birimi 1 N = 1 kg·m/s² şeklinde türetilir."
     }
   ]
 }

@@ -1,153 +1,137 @@
 {
   "meta": {
     "unitKey": "G9-FIZ-U2B",
-    "grade": 9,
-    "subject": "Fizik",
-    "subjectId": "fiz",
-    "theme": "2. Ünite: Kuvvet ve Hareket",
+    "grade": "9",
+    "subjectId": "FIZ",
+    "subjectName": "Fizik",
+    "title": "2.2 Skaler ve Vektörel Nicelikler",
     "unitTitle": "2.2 Skaler ve Vektörel Nicelikler",
     "outcomeCode": "FİZ.9.2.2",
-    "lang": "tr",
-    "schemaVersion": "4.4.0",
-    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır."
+    "theme": "Kuvvet ve Hareket",
+    "version": "5.1.0"
   },
-  "cheatSheetHtml": "<h3>📌 2.2 Skaler ve Vektörel Nicelikler — Hızlı Başvuru Kartı</h3><ul><li><strong>Skaler Nicelik:</strong> Yalnızca <em>sayısal değer + birim</em> ile tam tanımlanır (yön gerekmez). Örnek: Kütle, zaman, sıcaklık, uzunluk, hacim, özkütle, enerji, alınan yol, sürat.</li><li><strong>Vektörel Nicelik:</strong> <em>Sayısal değer + birim + yön</em> gerektirir; üzerinde ok işaretiyle ($\\vec{F}$, $\\vec{v}$, $\\vec{x}$) gösterilir. Örnek: Kuvvet, hız, konum, yer değiştirme, ivme, ağırlık.</li><li><strong>Ortak Özellik:</strong> Hem skaler hem vektörel niceliklerin sayısal bir büyüklüğü ve birimi vardır.</li></ul>",
   "slides": [
     {
-      "id": "L1",
-      "badge": "Giriş • Yönün Önemi",
-      "title": "Sadece Sayı ve Birim Her Zaman Yeterli midir?",
-      "img": "assets/img/g9_fiz_u2b.webp",
-      "contentHtml": "<p>\"Çantamın kütlesi $4\\,\\text{kg}$\" dediğimizde bilgi eksiksizdir; çantanın hangi yöne baktığı kütleyi değiştirmez. Ancak \"Masayı $20\\,\\text{N}$ kuvvetle ittim\" dediğimizde masanın nereye gideceğini bilmek için <strong>yön</strong> bilgisi şarttır!</p>",
-      "activity": {
-        "type": "mcq",
-        "title": "Yön Bilgisi Gerektiren Durum",
-        "prompt": "Bir kaptana limandan ayrılırken aşağıdaki bilgilerden hangisi verildiğinde <strong>yön</strong> belirtilmeden eksiksiz anlaşılır?",
-        "options": [
-          "Geminin yakıt deposundaki kütle $12\\,000\\,\\text{kg}$'dır.",
-          "Gemiyi iten akıntı kuvveti $500\\,\\text{N}$'dur.",
-          "Geminin yer değiştirmesi $3\\,\\text{km}$'dir.",
-          "Geminin hızı $15\\,\\frac{\\text{m}}{\\text{s}}$'dir."
-        ],
-        "answerIndex": 0,
-        "hint": "Kütle skaler midir, vektörel midir?",
-        "explanation": "Kütle skaler bir nicelik olduğu için yalnızca sayı ve birimle eksiksiz tanımlanır; kuvvet, yer değiştirme ve hız yön gerektirir."
-      }
-    },
-    {
-      "id": "L2",
-      "badge": "Karşılaştırma • Skaler vs. Vektörel",
-      "title": "Skaler ve Vektörel Niceliklerin Benzerlik ve Farkları",
-      "contentHtml": "<p>İki nicelik türünün de <strong>büyüklüğü</strong> ve <strong>birimi</strong> vardır. En kritik fark, vektörel niceliklerin <strong>yön</strong> taşıması ve toplama/çıkarma işlemlerinin yöne bağlı olmasıdır.</p>",
-      "tableHtml": "<table class=\"data-table\"><thead><tr><th>Özellik</th><th>Skaler Nicelik</th><th>Vektörel Nicelik</th></tr></thead><tbody><tr><td>Büyüklük &amp; Birim</td><td>Var</td><td>Var</td></tr><tr><td>Yön &amp; Doğrultu</td><td>Yok</td><td>Var (zorunlu)</td></tr><tr><td>Toplama Kuralı</td><td>Doğrudan aritmetik toplama</td><td>Yöne bağlı (vektörel toplama)</td></tr><tr><td>Örnekler</td><td>Kütle, zaman, sıcaklık, alınan yol, sürat, enerji</td><td>Kuvvet, ağırlık, hız, konum, yer değiştirme, ivme</td></tr></tbody></table>",
-      "miniSandbox": {
-        "kind": "fiz_scalar_vector",
-        "title": "Mini Keşif: Skaler ve Vektörel Toplama Farkını Dene"
+      "id": "FIZ2B-L1",
+      "title": "Skaler ve Vektörel Niceliklerin Farkı",
+      "subtitle": "Yön bilgisi ne zaman fiziksel anlamı değiştirir?",
+      "story": "Bir marketten 3 kg elma almak için yön söylemene gerek yoktur; ancak bir arabanın 20 m/s ile hareket ettiğini söylerken Doğu'ya mı Batı'ya mı gittiği sonucu tamamen değiştirir.",
+      "rules": [
+        "Skaler nicelikler: Yalnızca sayı ve birimle tam anlatılır (kütle, zaman, sıcaklık, sürat, enerji, hacim).",
+        "Vektörel nicelikler: Sayı ve birimin yanında DOĞRULTU ve YÖN gerektirir (kuvvet, hız, yer değiştirme, ağırlık).",
+        "Bir vektörün 4 temel unsuru vardır: Başlangıç noktası, doğrultu, yön ve şiddet (büyüklük)."
+      ],
+      "annotatedDiagram": {
+        "title": "🔍 Vektör Anatomisi Etkileşimli Şeması",
+        "image": "assets/img/g9_fiz_u2b.webp",
+        "hotspots": [
+          {
+            "x": 20,
+            "y": 55,
+            "label": "Başlangıç Noktası",
+            "detail": "Vektörün uygulanmaya başladığı nokta."
+          },
+          {
+            "x": 45,
+            "y": 48,
+            "label": "Doğrultu",
+            "detail": "Vektörün uzandığı eksen (ör. Doğu–Batı doğrultusu)."
+          },
+          {
+            "x": 76,
+            "y": 42,
+            "label": "Yön (Ok Ucu)",
+            "detail": "Doğrultu üzerindeki iki taraftan hangisine gidildiği."
+          },
+          {
+            "x": 52,
+            "y": 70,
+            "label": "Şiddet (Büyüklük)",
+            "detail": "Okun uzunluğuyla orantılı sayısal değer (ör. 150 N)."
+          }
+        ]
       },
       "activity": {
         "type": "mcq",
-        "title": "Zıt Yönlü Kuvvetler",
-        "prompt": "Aynı cisme Doğu yönünde $8\\,\\text{N}$ ve Batı yönünde $5\\,\\text{N}$ büyüklüğünde iki kuvvet uygulanıyor. Bileşke kuvvetin büyüklüğü ve yönü nedir?",
+        "prompt": "Aşağıdaki nicelik çiftlerinden hangisinde HER İKİSİ DE vektöreldir?",
         "options": [
-          "$13\\,\\text{N}$, Doğu",
-          "$3\\,\\text{N}$, Doğu",
-          "$3\\,\\text{N}$, Batı",
-          "$13\\,\\text{N}$, Batı"
+          "Kütle — Sıcaklık",
+          "Kuvvet — Yer değiştirme",
+          "Sürat — Zaman",
+          "Hacim — Enerji"
         ],
         "answerIndex": 1,
-        "hint": "Yukarıdaki Mini Keşif aracında 8 ve 5 değerlerini seçip 'Zıt Yön' düğmesine bas!",
-        "explanation": "Kuvvet vektöreldir; zıt yönlü olduklarında büyükten küçük çıkarılır (8 − 5 = 3 N) ve büyük kuvvetin (Doğu) yönü alınır."
+        "explanation": "Kuvvet ve yer değiştirme yön gerektirdiği için her ikisi de vektörel niceliktir."
+      }
+    },
+    {
+      "id": "FIZ2B-L2",
+      "title": "Gömülü PhET Laboratuvarı: Kuvvetin Yönü ve Net Etki",
+      "subtitle": "Halat çekme simülasyonunda vektörel toplamı canlı test et!",
+      "story": "Skaler sayıları doğrudan toplarız (5 kg + 5 kg = 10 kg); ancak zıt yönlü iki 50 N kuvvet birbirini sıfırlar! Aşağıdaki gömülü PhET laboratuvarında 'Net Kuvvet' (Halat Çekme) sekmesini açıp 3 görevi doğrula.",
+      "externalLab": {
+        "provider": "PhET Interactive Simulations (Türkçe)",
+        "title": "PhET Kuvvetler ve Hareket: Temel Kavramlar (Halat Çekme)",
+        "url": "https://phet.colorado.edu/tr/simulations/forces-and-motion-basics",
+        "embedUrl": "https://phet.colorado.edu/sims/html/forces-and-motion-basics/latest/forces-and-motion-basics_tr.html",
+        "embeddable": true,
+        "height": 500,
+        "prompt": "Gömülü PhET ekranında 'Net Kuvvet' bölümüne gir. Sağ üstten 'Kuvvetlerin Toplamı' ve 'Değerler' kutucuklarını işaretle, ardından aşağıdaki 3 görevi tamamla:",
+        "missions": [
+          {
+            "type": "numeric",
+            "prompt": "Sol tarafa 100 N (orta boy mavi) ve sağ tarafa 150 N (büyük kırmızı) yerleştir. Toplam (net) kuvvetin büyüklüğü kaç N olur?",
+            "answer": 50,
+            "tolerance": 0.1
+          },
+          {
+            "type": "mcq",
+            "prompt": "Bu durumda 'Başlat!' tuşuna bastığında araba hangi yöne hareket eder?",
+            "options": [
+              "Sağa (Kırmızı takım yönüne)",
+              "Sola (Mavi takım yönüne)",
+              "Hareket etmez (dengede kalır)"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "numeric",
+            "prompt": "Sol tarafa bir 50 N (küçük mavi) daha ekleyerek sol toplamı 150 N yap. Şimdi net kuvvet kaç N olur?",
+            "answer": 0,
+            "tolerance": 0.1
+          }
+        ]
       },
       "diagram": {
-        "kind": "force_balance",
-        "title": "Zıt Yönlü Kuvvetler Örneği (10 N Doğu – 4 N Batı)",
-        "leftN": 4,
-        "rightN": 10,
-        "bodyLabel": "Kutu"
-      }
-    },
-    {
-      "id": "L3",
-      "badge": "Sınıflandırma",
-      "title": "Nicelikleri Skaler ve Vektörel Olarak Ayıralım",
-      "contentHtml": "<p>Not: <strong>7 temel niceliğin tamamı skalerdir!</strong> Ancak her skaler nicelik temel değildir (örneğin hacim, özkütle, enerji ve sürat hem türetilmiş hem skalerdir).</p>",
-      "activity": {
-        "type": "sortBuckets",
-        "title": "Skaler mi, Vektörel mi?",
-        "prompt": "Aşağıdaki nicelikleri doğru kutuya yerleştir:",
-        "buckets": [
-          {
-            "id": "skaler",
-            "label": "Skaler Nicelik"
-          },
-          {
-            "id": "vektorel",
-            "label": "Vektörel Nicelik"
-          }
-        ],
-        "items": [
-          {
-            "id": "s1",
-            "text": "Sıcaklık ($300\\,\\text{K}$)",
-            "bucket": "skaler"
-          },
-          {
-            "id": "s2",
-            "text": "Yer değiştirme ($\\Delta\\vec{x}$)",
-            "bucket": "vektorel"
-          },
-          {
-            "id": "s3",
-            "text": "Sürat ($v$)",
-            "bucket": "skaler"
-          },
-          {
-            "id": "s4",
-            "text": "Kuvvet ($\\vec{F}$)",
-            "bucket": "vektorel"
-          },
-          {
-            "id": "s5",
-            "text": "Alınan yol ($x$)",
-            "bucket": "skaler"
-          },
-          {
-            "id": "s6",
-            "text": "İvme ($\\vec{a}$)",
-            "bucket": "vektorel"
-          }
-        ],
-        "hint": "Yönü belirtilmesi gerekenler vektörel, gerekmeyenler skalerdir.",
-        "explanation": "Sıcaklık, sürat ve alınan yol skaler; yer değiştirme, kuvvet ve ivme vektörel niceliklerdir."
-      }
-    },
-    {
-      "id": "L4",
-      "badge": "Sanal Deney • PhET",
-      "title": "Halat Çekme ile Vektörel Kuvvetleri Gözlemle",
-      "contentHtml": "<p>PhET'in Türkçe <strong>Kuvvet ve Hareket: Temel Kavramlar</strong> simülasyonundaki halat çekme (Net Kuvvet) bölümünde aynı ve zıt yönlü kuvvetlerin bileşkesini dene!</p>",
-      "externalLab": {
-        "title": "PhET — Kuvvet ve Hareket: Temel Kavramlar (Türkçe)",
-        "provider": "PhET",
-        "url": "https://phet.colorado.edu/tr/simulations/forces-and-motion-basics",
-        "prompt": "Halat çekme oyununda sol ve sağ tarafa farklı kuvvetler yerleştirerek bileşke kuvvetin sıfır olduğu denge durumunu oluştur."
+        "type": "force_balance",
+        "title": "⚖️ Zıt Yönlü Kuvvetlerde Bileşke Karşılaştırması"
       },
       "activity": {
-        "type": "tf",
-        "title": "Kritik Kavram Kontrolü",
-        "prompt": "Bütün temel nicelikler skalerdir; ancak skaler olan her nicelik temel nicelik olmak zorunda değildir.",
-        "answer": true,
-        "answerIndex": 0,
-        "hint": "Enerji veya sürat skalerdir ama KISA MUZ içinde yer alır mı?",
-        "explanation": "Doğru! KISA MUZ'daki 7 temel niceliğin tamamı skalerdir; enerji, hacim ve sürat gibi nicelikler ise türetilmiş skalerlerdir."
+        "type": "mcq",
+        "prompt": "Aynı doğrultuda Doğu yönünde 80 N ve Batı yönünde 80 N kuvvet etki eden bir araba için ne söylenebilir?",
+        "options": [
+          "Net kuvvet 160 N olur",
+          "Net kuvvet 0 N olur (dengelenmiş kuvvet)",
+          "Araba hızlanarak Doğu'ya gider",
+          "Kuvvet skaler olduğu için toplanır"
+        ],
+        "answerIndex": 1,
+        "explanation": "Eşit büyüklükte ve zıt yönlü vektörlerin toplamı 0 N'dur."
       }
-    }
-  ],
-  "assetManifest": [
+    },
     {
-      "id": "g9_fiz_u2b",
-      "path": "assets/img/g9_fiz_u2b.webp",
-      "type": "image/webp"
+      "id": "FIZ2B-L3",
+      "title": "Ders Oyunu: Vektör Anatomisi Şema Yapbozu",
+      "subtitle": "Vektörün 4 temel bileşenini doğru açıklamalara yerleştir!",
+      "activity": {
+        "type": "sandboxGame",
+        "title": "🧩 Vektör Anatomisi Şema Yapbozu",
+        "subtitle": "4 temel vektör kavramını doğru yuvalara yerleştir!",
+        "src": "games/diagram-puzzle.html?data=../data/games/g9-fiz-u2b-puzzle.json",
+        "height": 500,
+        "xp": 45,
+        "coins": 25
+      }
     }
   ]
 }

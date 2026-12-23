@@ -466,10 +466,15 @@ window.AssemEngine = (function () {
     if (!labOrList) return "";
     const list = Array.isArray(labOrList) ? labOrList : [labOrList];
     return list.filter(lab => lab && lab.url).map((lab, labIdx) => {
-      const iframeHtml = lab.embeddable === true ? `
-        <div style="border-radius:14px;overflow:hidden;border:2px solid var(--border);background:#0f172a;margin-top:10px;">
-          <iframe src="${escapeHtml(lab.embedUrl || lab.url)}" title="${escapeHtml(lab.title || "Etkileşimli Laboratuvar")}"
-            style="width:100%;height:420px;border:none;display:block;" allowfullscreen loading="lazy"></iframe>
+      const shouldEmbed = lab.embeddable !== false && Boolean(lab.embedUrl || lab.url);
+      const iframeSrc = lab.embedUrl || lab.url;
+      const iframeHeight = Number(lab.height || 500);
+      const iframeHtml = shouldEmbed ? `
+        <div style="border-radius:14px;overflow:hidden;border:2px solid var(--border);background:#0f172a;margin-top:10px;position:relative;">
+          <iframe src="${escapeHtml(iframeSrc)}" title="${escapeHtml(lab.title || "Etkileşimli Laboratuvar")}"
+            style="width:100%;height:${iframeHeight}px;border:none;display:block;background:#fff;"
+            allow="fullscreen; accelerometer; autoplay" allowfullscreen loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
         </div>` : "";
       const missions = Array.isArray(lab.missions) ? lab.missions : [];
       const missionsHtml = missions.length ? `
@@ -488,7 +493,7 @@ window.AssemEngine = (function () {
               <span class="tag">${escapeHtml(lab.provider || "Sanal Laboratuvar")}</span>
               <strong style="margin-left:8px;font-size:1.05rem;">🔬 ${escapeHtml(lab.title || "Etkileşimli Simülasyon")}</strong>
             </div>
-            <a href="${escapeHtml(lab.url)}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">↗️ ${lab.embeddable === true ? "Tam Ekran Aç" : "Sanal Laboratuvarı Aç"}</a>
+            <a href="${escapeHtml(lab.url)}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">↗️ Yeni Sekmede Tam Ekran Aç</a>
           </div>
           ${lab.prompt ? `<p style="margin:8px 0 4px;font-size:0.93rem;color:var(--text-muted);">${formatMathHtml(lab.prompt)}</p>` : ""}
           ${iframeHtml}
@@ -1055,10 +1060,11 @@ window.AssemEngine = (function () {
             <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
               <span class="tag amber" id="${gameId}_prog">🎯 Görevler Hazır</span>
               <span class="tag green">+${xpReward} XP • +${coinReward} 🪙</span>
+              ${act.src ? `<a href="${escapeHtml(act.src)}" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm" title="Oyunu Yeni Sekmede Aç">↗️ Tam Ekran</a>` : ""}
               <button type="button" class="btn btn-outline btn-sm" id="${gameId}_reset" title="Oyunu Sıfırla">🔄 Sıfırla</button>
             </div>
           </div>
-          <iframe class="sandbox-game-iframe" id="${gameId}_frame" sandbox="allow-scripts" style="height:${heightPx}px;" title="${escapeHtml(act.title || "Sandbox Game")}"></iframe>
+          <iframe class="sandbox-game-iframe" id="${gameId}_frame" sandbox="allow-scripts allow-same-origin allow-popups allow-forms" style="height:${heightPx}px;" title="${escapeHtml(act.title || "Sandbox Game")}" loading="lazy"></iframe>
           <div class="feedback-banner" id="${gameId}_fb" style="margin:10px 14px;"></div>
         </div>
       `;
@@ -2039,6 +2045,9 @@ window.AssemEngine = (function () {
     if (!raw) return "";
     let s = String(raw);
     s = s.replace(/`([^`<]+)`/g, "<code>$1</code>");
+    if (typeof window !== "undefined" && window.JJJSvgRadicals && typeof window.JJJSvgRadicals.replaceTokens === "function") {
+      s = window.JJJSvgRadicals.replaceTokens(s);
+    }
     s = s.replace(/\$\$([\s\S]+?)\$\$/g, (_, tex) => renderKatexSafe(tex, true));
     s = s.replace(/\\\(([\s\S]+?)\\\)/g, (_, tex) => renderKatexSafe(tex, false));
     s = s.replace(/(?<!\\)\$([^$\n]+?)\$/g, (full, tex) => {

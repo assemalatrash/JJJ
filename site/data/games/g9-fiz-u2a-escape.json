@@ -1,0 +1,46 @@
+{
+  "gameType": "escape_lock",
+  "unitKey": "G9-FIZ-U2A",
+  "title": "🔐 SI Laboratuvar Kaçış Odası",
+  "locks": [
+    {
+      "label": "Kilit 1 • Temel Nicelik",
+      "prompt": "Aşağıdakilerden hangisi SI sisteminde TEMEL bir niceliktir?",
+      "hint": "KISAMUZ kısaltmasını hatırla!",
+      "options": [
+        "Kuvvet (N)",
+        "Sıcaklık (K)",
+        "Sürat (m/s)",
+        "Basınç (N/m²)"
+      ],
+      "answerIndex": 1,
+      "explain": "Sıcaklık (kelvin, K) 7 temel nicelikten biridir; diğerleri türetilmiştir."
+    },
+    {
+      "label": "Kilit 2 • Ölçüm Aracı",
+      "prompt": "Akım şiddeti hangi ölçüm aleti ile doğrudan ölçülür?",
+      "hint": "Birimi amper (A) olan niceliği düşün.",
+      "options": [
+        "Dinamometre",
+        "Termometre",
+        "Ampermetre",
+        "Kronometre"
+      ],
+      "answerIndex": 2,
+      "explain": "Elektrik akım şiddeti ampermetre ile ölçülür, SI birimi amperdir (A)."
+    },
+    {
+      "label": "Kilit 3 • Türetilmiş Birim",
+      "prompt": "Özkütle ve sürat niceliklerinin SI birimleri sırasıyla hangisidir?",
+      "hint": "Birimler kesir değil, oran biçiminde yazılır (ör. m/s).",
+      "options": [
+        "kg/m³ ve m/s",
+        "kg ve m",
+        "N ve s",
+        "K ve cd"
+      ],
+      "answerIndex": 0,
+      "explain": "Özkütle birimi kg/m³, sürat birimi ise m/s'dir."
+    }
+  ]
+}

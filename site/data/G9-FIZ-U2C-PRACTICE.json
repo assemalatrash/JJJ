@@ -1,107 +1,71 @@
 {
   "meta": {
     "unitKey": "G9-FIZ-U2C",
-    "grade": 9,
-    "subject": "Fizik",
-    "subjectId": "fiz",
-    "theme": "2. Ünite: Kuvvet ve Hareket",
-    "unitTitle": "2.3 Vektörler: Özellikler ve 2B Toplama — Alıştırmalar",
-    "outcomeCode": "FİZ.9.2.3 • FİZ.9.2.4",
-    "lang": "tr",
-    "schemaVersion": "4.4.0",
-    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır."
+    "grade": "9",
+    "subjectId": "FIZ",
+    "subjectName": "Fizik",
+    "title": "2.3 Alıştırmalar ve Phaser Vektör Pilotu",
+    "unitTitle": "2.3 Vektörler: Özellikler ve 2B Toplama",
+    "version": "5.1.0"
   },
   "slides": [
     {
-      "id": "P1",
-      "badge": "Alıştırma 1 • Skaler Çarpım",
-      "title": "Vektörü Ölçeklendirme",
-      "contentHtml": "<p>Dik koordinat sisteminde $\\vec{M} = (-2, +3)$ vektörü veriliyor.</p>",
+      "id": "FIZ2C-P1",
+      "title": "Alıştırma 1: Skaler ile Çarpma",
       "activity": {
         "type": "mcq",
-        "title": "$-2\\vec{M}$ Vektörünü Bul",
-        "prompt": "$\\vec{M} = (-2, +3)$ ise $-2\\vec{M}$ vektörünün bileşenleri hangisidir?",
+        "prompt": "$\\vec{K} = (+3, -2)$ vektörü için $-2\\vec{K}$ vektörünün bileşenleri hangisidir?",
         "options": [
-          "$(-4, +6)$",
-          "$(+4, -6)$",
-          "$(+4, +6)$",
-          "$(-4, -6)$"
-        ],
-        "answerIndex": 1,
-        "hint": "Her iki bileşeni −2 ile çarp.",
-        "explanation": "(−2)·(−2) = +4 ve (−2)·(+3) = −6 olduğundan −2M = (+4, −6) olur."
-      }
-    },
-    {
-      "id": "P2",
-      "badge": "Alıştırma 2 • 2B Bileşke",
-      "title": "Üç Vektörün Dik Bileşenlerle Toplamı",
-      "contentHtml": "<p>Bir drone'a etki eden üç vektör: $\\vec{A} = (+2, +3)$, $\\vec{B} = (+4, -1)$, $\\vec{C} = (-2, +1)$.</p>",
-      "miniSandbox": {
-        "kind": "fiz_vector_2d",
-        "title": "Mini Keşif: Vektör Bileşenlerini Test Et",
-        "ax": 2,
-        "ay": 3,
-        "bx": 4,
-        "by": -1,
-        "view": "headtail"
-      },
-      "activity": {
-        "type": "mcq",
-        "title": "Toplam Bileşke",
-        "prompt": "$\\vec{R} = \\vec{A} + \\vec{B} + \\vec{C}$ bileşke vektörünün koordinatları nedir?",
-        "options": [
-          "$(+4, +3)$",
-          "$(+8, +5)$",
-          "$(+4, +5)$",
-          "$(+2, +3)$"
+          "(−6, +4)",
+          "(+6, −4)",
+          "(−6, −4)",
+          "(+1, −4)"
         ],
         "answerIndex": 0,
-        "hint": "x bileşenleri: 2 + 4 − 2; y bileşenleri: 3 − 1 + 1.",
-        "explanation": "Rx = 2 + 4 − 2 = +4 ve Ry = 3 − 1 + 1 = +3 olduğundan R = (+4, +3) bulunur."
+        "explanation": "Her bileşen −2 ile çarpılır: $(3 \\cdot (-2), (-2) \\cdot (-2)) = (-6, +4)$."
       }
     },
     {
-      "id": "P3",
-      "badge": "Alıştırma 3 • Dengeleyici Vektör",
-      "title": "Bileşkeyi Sıfırlama",
-      "contentHtml": "<p>Bir noktaya etki eden iki kuvvetin bileşkesi $\\vec{R} = (+5, -4)$ birimdir.</p>",
+      "id": "FIZ2C-P2",
+      "title": "Alıştırma 2: PhET İleri 2B Bileşke Görevi",
+      "externalLab": {
+        "provider": "PhET Interactive Simulations (Türkçe)",
+        "title": "PhET Vektör Toplama — İleri Uygulama",
+        "url": "https://phet.colorado.edu/tr/simulations/vector-addition",
+        "embedUrl": "https://phet.colorado.edu/sims/html/vector-addition/latest/vector-addition_tr.html",
+        "embeddable": true,
+        "height": 480,
+        "prompt": "'Keşfet 2B' sekmesinde a = (8, 0) ve b = (0, 6) vektörlerini kur ve bileşke vektörü doğrula:",
+        "missions": [
+          {
+            "type": "numeric",
+            "prompt": "a = (8, 0) ve b = (0, 6) vektörlerinin bileşkesi |s| kaç birimdir?",
+            "answer": 10,
+            "tolerance": 0.1
+          }
+        ]
+      },
       "activity": {
-        "type": "mcq",
-        "title": "Dengeleyici Kuvvet",
-        "prompt": "Bu sistemi dengeye getirmek (toplam bileşkeyi sıfırlamak) için eklenmesi gereken üçüncü kuvvet hangisidir?",
-        "options": [
-          "$(+5, -4)$",
-          "$(-5, -4)$",
-          "$(-5, +4)$",
-          "$(+4, -5)$"
-        ],
-        "answerIndex": 2,
-        "hint": "Toplamın (0, 0) olması için zıt vektörü eklemelisin.",
-        "explanation": "(+5, −4) + (−5, +4) = (0, 0) olduğu için dengeleyici vektör (−5, +4) olur."
+        "type": "numeric",
+        "prompt": "$\\vec{A} = (5, 0)$, $\\vec{B} = (-2, 4)$ ise bileşke vektör $|\\vec{A} + \\vec{B}|$ kaç birimdir?",
+        "answer": 5,
+        "tolerance": 0.1,
+        "explanation": "Bileşke $(5-2, 0+4) = (3, 4)$; büyüklük $\\sqrt{3^2+4^2} = 5$ br."
       }
     },
     {
-      "id": "P4",
-      "badge": "Alıştırma 4 • Phaser 3 Oyun Laboratuvarı",
-      "title": "Vektör Pilotu 2D: Kurtarma Dronu Görevi",
-      "contentHtml": "<p>Phaser 3 tabanlı 2B Dik Kartezyen oyununda rüzgâr vektörü $\\vec{A}$ ile kendi pilot vektörün $\\vec{B}$'yi uç uca ekleyerek 4 kurtarma görevini tamamla!</p>",
+      "id": "FIZ2C-P3",
+      "title": "Final Aksiyon Oyunu: Phaser Vektör Pilotu",
+      "subtitle": "2B Kartezyen itici vektörlerini birleştirerek uzay aracını hedefe ulaştır!",
       "activity": {
         "type": "sandboxGame",
-        "title": "Vektör Pilotu 2D (Phaser 3)",
-        "subtitle": "Bileşenleri ayarla • Uç uca ekle • 4 drone görevini tamamla",
+        "title": "🚀 Phaser Vektör Pilotu (Vector Pilot)",
+        "subtitle": "x ve y bileşenlerini ayarlayarak hedef koordinata ulaş!",
         "src": "games/phaser-vector-pilot.html",
-        "height": 540,
-        "hint": "Hedef (tx, ty) için Bx = tx − Ax ve By = ty − Ay olacak şekilde bileşenleri ayarla.",
-        "explanation": "Harika! 2B dik kartezyen bileşenleri ve uç uca ekleme yöntemini 4 uçuş görevinde başarıyla uyguladın!"
+        "height": 580,
+        "xp": 60,
+        "coins": 35
       }
-    }
-  ],
-  "assetManifest": [
-    {
-      "id": "g9_fiz_u2c",
-      "path": "assets/img/g9_fiz_u2c.webp",
-      "type": "image/webp"
     }
   ]
 }

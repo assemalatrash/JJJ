@@ -1,22 +1,23 @@
 {
-  "title": "🧩 Skaler & Vektörel Kavram Yapbozu",
+  "gameType": "diagram_puzzle",
   "unitKey": "G9-FIZ-U2B",
+  "title": "🧩 Vektör Anatomisi Şema Yapbozu",
   "slots": [
     {
-      "cue": "Sayı ve birim yeterlidir; yön gerekmez",
-      "answer": "Skaler Nicelik"
+      "cue": "Vektörün başladığı sabit nokta",
+      "answer": "Başlangıç Noktası"
     },
     {
-      "cue": "Sayı, birim ve yön zorunludur",
-      "answer": "Vektörel Nicelik"
+      "cue": "Vektörün üzerinde uzandığı sonsuz çizgi (ör. Doğu–Batı)",
+      "answer": "Doğrultu"
     },
     {
-      "cue": "Kuvvet ve ağırlık ölçüm aracı",
-      "answer": "Dinamometre"
+      "cue": "Ok ucunun işaret ettiği taraf (ör. yalnızca Doğu)",
+      "answer": "Yön"
     },
     {
-      "cue": "Zıt yönlü iki kuvvetin bileşkesi",
-      "answer": "Büyükten Küçük Çıkarılır"
+      "cue": "Vektörün sayısal büyüklüğü ve ok uzunluğu",
+      "answer": "Şiddet (Büyüklük)"
     }
   ]
 }

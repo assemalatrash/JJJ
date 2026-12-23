@@ -1,177 +1,146 @@
 {
+  "schemaVersion": "5.1.0",
   "platform": "JJJ",
-  "schemaVersion": "5.0.0",
-  "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
-  "curriculumYear": "2026",
-  "curriculumNote": "TYMM 2026 (1–12. Sınıflar)",
-  "totalGrades": 1,
-  "totalSubjects": 2,
-  "totalUnits": 6,
-  "totalModuleFiles": 18,
-  "files": [
-    "data/G9-MAT-U1-LESSON.json",
-    "data/G9-MAT-U1-PRACTICE.json",
-    "data/G9-MAT-U1-QUIZ.json",
-    "G9-FIZ-U2A-LESSON.json",
-    "G9-FIZ-U2A-PRACTICE.json",
-    "G9-FIZ-U2A-QUIZ.json",
-    "G9-FIZ-U2B-LESSON.json",
-    "G9-FIZ-U2B-PRACTICE.json",
-    "G9-FIZ-U2B-QUIZ.json",
-    "G9-FIZ-U2C-LESSON.json",
-    "G9-FIZ-U2C-PRACTICE.json",
-    "G9-FIZ-U2C-QUIZ.json",
-    "G9-FIZ-U2D-LESSON.json",
-    "G9-FIZ-U2D-PRACTICE.json",
-    "G9-FIZ-U2D-QUIZ.json",
-    "G9-FIZ-U2E-LESSON.json",
-    "G9-FIZ-U2E-PRACTICE.json",
-    "G9-FIZ-U2E-QUIZ.json"
-  ],
   "units": [
     {
       "unitKey": "G9-MAT-U1",
-      "grade": 9,
-      "subjectId": "mat",
+      "grade": "9",
+      "subjectId": "MAT",
       "subjectName": "Matematik",
-      "theme": "Tema 1: Sayılar",
-      "unitOrder": 1,
-      "unitTitle": "1.1 Gerçek Sayıların Üslü ve Köklü Gösterimleri",
-      "outcomeCode": "MAT.9.1.1",
-      "lang": "tr",
-      "schemaVersion": "5.0.0",
-      "lessonFile": "data/G9-MAT-U1-LESSON.json",
-      "practiceFile": "data/G9-MAT-U1-PRACTICE.json",
-      "quizFile": "data/G9-MAT-U1-QUIZ.json",
-      "lessonSlides": 18,
-      "practiceSlides": 18,
-      "quizQuestions": 10,
-      "quizTotalPoints": 100,
-      "maxAttempts": 4,
-      "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
       "title": "1.1 Gerçek Sayıların Üslü ve Köklü Gösterimleri",
-      "description": "Üslü kurallar, bilimsel gösterim, rasyonel üs, köklü işlemler, eşlenik ve yaklaşık değer — etkileşimli keşif laboratuvarları ve Phaser 3 oyunuyla.",
-      "coverImage": "assets/img/g9_mat_u1_l01_scale.webp"
+      "unitTitle": "1.1 Gerçek Sayıların Üslü ve Köklü Gösterimleri",
+      "description": "Üslü ve köklü gösterimler, çizilmiş karmaşık kökler (SVG), gömülü Desmos laboratuvarı ve 4 etkileşimli oyun.",
+      "theme": "Sayılar",
+      "outcomeCode": "MAT.9.1.1",
+      "weeks": [
+        1,
+        3
+      ],
+      "coverImage": "assets/img/g9_mat_u1_l01_scale.webp",
+      "games": [
+        "Bilgi Labirenti",
+        "Kaçış Odası",
+        "Hafıza Oyunu",
+        "Phaser Köklü Koşucu"
+      ],
+      "labs": [
+        "Desmos Bilimsel & Grafik (Gömülü)"
+      ]
     },
     {
       "unitKey": "G9-FIZ-U2A",
-      "grade": 9,
-      "subjectId": "fiz",
+      "grade": "9",
+      "subjectId": "FIZ",
       "subjectName": "Fizik",
-      "theme": "2. Ünite: Kuvvet ve Hareket",
-      "unitOrder": 1,
-      "unitTitle": "2.1 Temel ve Türetilmiş Nicelikler",
-      "outcomeCode": "FİZ.9.2.1",
-      "lang": "tr",
-      "schemaVersion": "5.0.0",
-      "lessonFile": "data/G9-FIZ-U2A-LESSON.json",
-      "practiceFile": "data/G9-FIZ-U2A-PRACTICE.json",
-      "quizFile": "data/G9-FIZ-U2A-QUIZ.json",
-      "lessonSlides": 5,
-      "practiceSlides": 6,
-      "quizQuestions": 6,
-      "quizTotalPoints": 100,
-      "maxAttempts": 4,
-      "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
       "title": "2.1 Temel ve Türetilmiş Nicelikler",
-      "description": "7 temel SI niceliği (KISA MUZ), ölçüm araçları ve türetilmiş nicelikler — etkileşimli SI birim laboratuvarıyla.",
-      "coverImage": "assets/img/g9_fiz_u2a.webp"
+      "unitTitle": "2.1 Temel ve Türetilmiş Nicelikler",
+      "description": "SI 7 temel nicelik (KISAMUZ), türetilmiş oran birimleri (m/s, kg/m³), etkileşimli şema ve 2 oyun.",
+      "theme": "Kuvvet ve Hareket",
+      "outcomeCode": "FİZ.9.2.1",
+      "weeks": [
+        5,
+        6
+      ],
+      "coverImage": "assets/img/g9_fiz_u2a.webp",
+      "games": [
+        "SI Hafıza Oyunu",
+        "Laboratuvar Kaçış Odası"
+      ],
+      "labs": [
+        "SI Birim Sentezleyici + Etiketli Şema"
+      ]
     },
     {
       "unitKey": "G9-FIZ-U2B",
-      "grade": 9,
-      "subjectId": "fiz",
+      "grade": "9",
+      "subjectId": "FIZ",
       "subjectName": "Fizik",
-      "theme": "2. Ünite: Kuvvet ve Hareket",
-      "unitOrder": 2,
-      "unitTitle": "2.2 Skaler ve Vektörel Nicelikler",
-      "outcomeCode": "FİZ.9.2.2",
-      "lang": "tr",
-      "schemaVersion": "5.0.0",
-      "lessonFile": "data/G9-FIZ-U2B-LESSON.json",
-      "practiceFile": "data/G9-FIZ-U2B-PRACTICE.json",
-      "quizFile": "data/G9-FIZ-U2B-QUIZ.json",
-      "lessonSlides": 4,
-      "practiceSlides": 5,
-      "quizQuestions": 6,
-      "quizTotalPoints": 100,
-      "maxAttempts": 4,
-      "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
       "title": "2.2 Skaler ve Vektörel Nicelikler",
-      "description": "Skaler ve vektörel niceliklerin benzerlikleri, farkları, yön kavramı ve PhET halat çekme simülasyonu.",
-      "coverImage": "assets/img/g9_fiz_u2b.webp"
+      "unitTitle": "2.2 Skaler ve Vektörel Nicelikler",
+      "description": "Skaler ve vektörel büyüklükler, gömülü PhET halat çekme laboratuvarı, vektör yapbozu ve labirent.",
+      "theme": "Kuvvet ve Hareket",
+      "outcomeCode": "FİZ.9.2.2",
+      "weeks": [
+        6,
+        7
+      ],
+      "coverImage": "assets/img/g9_fiz_u2b.webp",
+      "games": [
+        "Vektör Yapbozu",
+        "Bilgi Labirenti"
+      ],
+      "labs": [
+        "PhET Kuvvetler & Hareket (Gömülü)"
+      ]
     },
     {
       "unitKey": "G9-FIZ-U2C",
-      "grade": 9,
-      "subjectId": "fiz",
+      "grade": "9",
+      "subjectId": "FIZ",
       "subjectName": "Fizik",
-      "theme": "2. Ünite: Kuvvet ve Hareket",
-      "unitOrder": 3,
-      "unitTitle": "2.3 Vektörler: Özellikler ve 2B Toplama",
-      "outcomeCode": "FİZ.9.2.3 • FİZ.9.2.4",
-      "lang": "tr",
-      "schemaVersion": "5.0.0",
-      "lessonFile": "data/G9-FIZ-U2C-LESSON.json",
-      "practiceFile": "data/G9-FIZ-U2C-PRACTICE.json",
-      "quizFile": "data/G9-FIZ-U2C-QUIZ.json",
-      "lessonSlides": 5,
-      "practiceSlides": 4,
-      "quizQuestions": 6,
-      "quizTotalPoints": 100,
-      "maxAttempts": 4,
-      "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
       "title": "2.3 Vektörler: Özellikler ve 2B Toplama",
-      "description": "Eşit/zıt vektörler, skalerle çarpma, uç uca ekleme, paralelkenar ve dik kartezyen bileşenler — Phaser 3 Vektör Pilotu 2D oyunuyla.",
-      "coverImage": "assets/img/g9_fiz_u2c.webp"
+      "unitTitle": "2.3 Vektörler: Özellikler ve 2B Toplama",
+      "description": "Trigonometrisiz 2B Kartezyen bileşenler, gömülü PhET Vektör Toplama simülasyonu ve Phaser Vektör Pilotu.",
+      "theme": "Kuvvet ve Hareket",
+      "outcomeCode": "FİZ.9.2.3 • FİZ.9.2.4",
+      "weeks": [
+        7,
+        8
+      ],
+      "coverImage": "assets/img/g9_fiz_u2c.webp",
+      "games": [
+        "2B Vektör Labirenti",
+        "Phaser Vektör Pilotu"
+      ],
+      "labs": [
+        "PhET Vektör Toplama (Gömülü)"
+      ]
     },
     {
       "unitKey": "G9-FIZ-U2D",
-      "grade": 9,
-      "subjectId": "fiz",
+      "grade": "9",
+      "subjectId": "FIZ",
       "subjectName": "Fizik",
-      "theme": "2. Ünite: Kuvvet ve Hareket",
-      "unitOrder": 4,
-      "unitTitle": "2.4 Doğadaki Temel Kuvvetler",
-      "outcomeCode": "FİZ.9.2.5",
-      "lang": "tr",
-      "schemaVersion": "5.0.0",
-      "lessonFile": "data/G9-FIZ-U2D-LESSON.json",
-      "practiceFile": "data/G9-FIZ-U2D-PRACTICE.json",
-      "quizFile": "data/G9-FIZ-U2D-QUIZ.json",
-      "lessonSlides": 4,
-      "practiceSlides": 4,
-      "quizQuestions": 6,
-      "quizTotalPoints": 100,
-      "maxAttempts": 4,
-      "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
       "title": "2.4 Doğadaki Temel Kuvvetler",
-      "description": "Güçlü nükleer, elektromanyetik, zayıf nükleer ve kütle çekim kuvvetlerinin şiddet, menzil ve etkileşim karşılaştırması.",
-      "coverImage": "assets/img/g9_fiz_u2d.webp"
+      "unitTitle": "2.4 Doğadaki Temel Kuvvetler",
+      "description": "Dört temel kuvvetin menzil ve şiddet bakımından nitel karşılaştırması, etkileşimli ölçek ve 2 oyun.",
+      "theme": "Kuvvet ve Hareket",
+      "outcomeCode": "FİZ.9.2.5",
+      "weeks": [
+        9,
+        9
+      ],
+      "coverImage": "assets/img/g9_fiz_u2d.webp",
+      "games": [
+        "Temel Kuvvetler Kaçış Odası",
+        "Kuvvetler Hafızası"
+      ],
+      "labs": [
+        "4 Temel Kuvvet Ölçeği + Etiketli Şema"
+      ]
     },
     {
       "unitKey": "G9-FIZ-U2E",
-      "grade": 9,
-      "subjectId": "fiz",
+      "grade": "9",
+      "subjectId": "FIZ",
       "subjectName": "Fizik",
-      "theme": "2. Ünite: Kuvvet ve Hareket",
-      "unitOrder": 5,
-      "unitTitle": "2.5 Hareket ve Hareket Türleri",
-      "outcomeCode": "FİZ.9.2.6 • FİZ.9.2.7",
-      "lang": "tr",
-      "schemaVersion": "5.0.0",
-      "lessonFile": "data/G9-FIZ-U2E-LESSON.json",
-      "practiceFile": "data/G9-FIZ-U2E-PRACTICE.json",
-      "quizFile": "data/G9-FIZ-U2E-QUIZ.json",
-      "lessonSlides": 4,
-      "practiceSlides": 5,
-      "quizQuestions": 6,
-      "quizTotalPoints": 100,
-      "maxAttempts": 4,
-      "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
       "title": "2.5 Hareket ve Hareket Türleri",
-      "description": "Referans noktası, konum, alınan yol, yer değiştirme, sürat, hız, ivme, yeşil dalga ve öteleme–dönme–titreşim hareket türleri.",
-      "coverImage": "assets/img/g9_fiz_u2e.webp"
+      "unitTitle": "2.5 Hareket ve Hareket Türleri",
+      "description": "Referans noktası, yörünge, sürat–hız (m/s), öteleme–dönme–titreşim, gömülü PhET simülasyonu ve 2 oyun.",
+      "theme": "Kuvvet ve Hareket",
+      "outcomeCode": "FİZ.9.2.6 • FİZ.9.2.7",
+      "weeks": [
+        10,
+        11
+      ],
+      "coverImage": "assets/img/g9_fiz_u2e.webp",
+      "games": [
+        "Hareket Şema Yapbozu",
+        "Hareket Labirenti"
+      ],
+      "labs": [
+        "PhET Hareket Laboratuvarı (Gömülü)"
+      ]
     }
   ]
 }

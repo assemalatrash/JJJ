@@ -18,6 +18,7 @@
     .fb { margin-top: 10px; padding: 9px 12px; border-radius: 10px; font-size: 13px; font-weight: 700; display: none; }
     .fb.ok { display: block; background: #064e3b; color: #a7f3d0; border: 1px solid #10b981; }
   </style>
+  <script src="../js/svg-radicals.js?v=5.1.0"></script>
 </head>
 <body>
   <div class="wrap">
@@ -29,6 +30,13 @@
     <div class="fb" id="fbBox"></div>
   </div>
   <script>
+
+  function fmtRad(s) {
+    const raw = String(s == null ? "" : s);
+    return (window.JJJSvgRadicals && typeof window.JJJSvgRadicals.replaceTokens === "function")
+      ? window.JJJSvgRadicals.replaceTokens(raw)
+      : raw;
+  }
     (function () {
       const DEFAULT_CFG = {
         title: "🃏 SI Birimleri Hafıza Oyunu",
@@ -73,7 +81,7 @@
           const b = document.createElement("button");
           b.type = "button";
           b.className = "card " + c.state;
-          b.textContent = c.state === "hidden" ? "?" : c.text;
+          b.innerHTML = c.state === "hidden" ? "?" : fmtRad(c.text);
           b.onclick = () => flip(i);
           g.appendChild(b);
         });

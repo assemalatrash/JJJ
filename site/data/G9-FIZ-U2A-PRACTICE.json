@@ -1,159 +1,59 @@
 {
   "meta": {
     "unitKey": "G9-FIZ-U2A",
-    "grade": 9,
-    "subject": "Fizik",
-    "subjectId": "fiz",
-    "theme": "2. Ünite: Kuvvet ve Hareket",
-    "unitTitle": "2.1 Temel ve Türetilmiş Nicelikler — Alıştırmalar",
-    "outcomeCode": "FİZ.9.2.1",
-    "lang": "tr",
-    "schemaVersion": "4.4.0",
-    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır."
+    "grade": "9",
+    "subjectId": "FIZ",
+    "subjectName": "Fizik",
+    "title": "2.1 Alıştırmalar ve SI Kaçış Odası",
+    "unitTitle": "2.1 Temel ve Türetilmiş Nicelikler",
+    "version": "5.1.0"
   },
   "slides": [
     {
-      "id": "P1",
-      "badge": "Alıştırma 1",
-      "title": "KISA MUZ Hatırlatma",
-      "contentHtml": "<p>Bir meteoroloji istasyonunda havanın sıcaklığı, rüzgârın sürati ve ölçüm süresi kaydediliyor.</p>",
-      "miniSandbox": {
-        "kind": "fiz_si_lab",
-        "title": "Mini Keşif: SI Birim Kontrolü"
-      },
+      "id": "FIZ2A-P1",
+      "title": "Alıştırma 1: KISAMUZ Sınıflandırması",
       "activity": {
         "type": "mcq",
-        "title": "Temel Nicelikleri Ayırt Et",
-        "prompt": "İstasyonda kaydedilen <strong>sıcaklık</strong>, <strong>sürat</strong> ve <strong>zaman</strong> niceliklerinden hangileri temel niceliktir?",
+        "prompt": "Bir laboratuvar raporunda '250 g, 300 K, 15 m/s, 2 A' ölçümleri yer alıyor. Bu ölçümlerden kaç tanesi TEMEL bir niceliğe aittir?",
         "options": [
-          "Yalnız sıcaklık",
-          "Yalnız sürat",
-          "Sıcaklık ve zaman",
-          "Sürat ve zaman"
+          "1",
+          "2",
+          "3",
+          "4"
         ],
         "answerIndex": 2,
-        "hint": "Sürat, uzunluk ve zamandan türetilir.",
-        "explanation": "Sıcaklık (K) ve zaman (s) temel niceliklerdir; sürat (m/s) ise uzunluk ve zamandan türetilmiştir."
+        "explanation": "Kütle (250 g), sıcaklık (300 K) ve akım şiddeti (2 A) temel niceliktir; sürat (15 m/s) türetilmiştir. Toplam 3 tanedir."
       }
     },
     {
-      "id": "P2",
-      "badge": "Alıştırma 2",
-      "title": "SI Birimi Dönüşüm Bilinci",
-      "contentHtml": "<p>Bir öğrenci deney defterine bir masanın boyunu $150\\,\\text{cm}$, bir silginin kütlesini $40\\,\\text{g}$, odanın sıcaklığını $22\\,^\\circ\\text{C}$ olarak yazmıştır.</p>",
+      "id": "FIZ2A-P2",
+      "title": "Alıştırma 2: Birim Oranları",
       "activity": {
         "type": "mcq",
-        "title": "SI Standardına Uygunluk",
-        "prompt": "Öğrencinin bu üç ölçümü uluslararası SI standartlarına uygun yazabilmesi için hangi birimleri kullanması gerekir?",
+        "prompt": "Basınç, birim yüzeye etki eden dik kuvvettir. Buna göre basıncın SI türetilmiş oran birimi hangisidir?",
         "options": [
-          "$\\text{m}$, $\\text{kg}$, $\\text{K}$",
-          "$\\text{cm}$, $\\text{g}$, $^\\circ\\text{C}$",
-          "$\\text{km}$, $\\text{kg}$, $^\\circ\\text{C}$",
-          "$\\text{m}$, $\\text{g}$, $\\text{K}$"
+          "N/m²",
+          "kg/m",
+          "m/s",
+          "A/s"
         ],
         "answerIndex": 0,
-        "hint": "SI'da uzunluk metre, kütle kilogram, sıcaklık kelvindir.",
-        "explanation": "SI birim sisteminde uzunluk metre (m), kütle kilogram (kg) ve sıcaklık kelvin (K) ile ifade edilir."
+        "explanation": "Kuvvet (N) / Alan (m²) = N/m² (Pascal)."
       }
     },
     {
-      "id": "P3",
-      "badge": "Alıştırma 3",
-      "title": "Türetilmiş Birim Çözümlemesi",
-      "contentHtml": "<p>Kuvvetin SI birimi olan Newton ($\\text{N}$), temel birimlerin birleşimiyle $1\\,\\text{N} = 1\\,\\frac{\\text{kg}\\cdot\\text{m}}{\\text{s}^2}$ şeklinde ifade edilir.</p>",
-      "activity": {
-        "type": "mcq",
-        "title": "Newton'un Temel Bileşenleri",
-        "prompt": "Buna göre kuvvet niceliği hangi üç temel nicelikten türetilmiştir?",
-        "options": [
-          "Kütle, sıcaklık ve zaman",
-          "Kütle, uzunluk ve zaman",
-          "Uzunluk, akım şiddeti ve zaman",
-          "Madde miktarı, kütle ve uzunluk"
-        ],
-        "answerIndex": 1,
-        "hint": "$\\text{kg}$, $\\text{m}$ ve $\\text{s}$ birimlerinin hangi niceliklere ait olduğuna bak.",
-        "explanation": "kg kütlenin, m uzunluğun ve s zamanın SI birimi olduğundan kuvvet bu üç temel nicelikten türetilir."
-      }
-    },
-    {
-      "id": "P4",
-      "badge": "Alıştırma 4",
-      "title": "Ölçüm Araçları Eşleştirme",
-      "contentHtml": "<p>Fizik laboratuvarındaki ölçüm cihazlarını ilgili niceliklerle eşleştir.</p>",
-      "activity": {
-        "type": "matchPairs",
-        "title": "Laboratuvar Cihazları",
-        "prompt": "Ölçüm araçlarını ölçtükleri niceliklerle eşleştir:",
-        "pairs": [
-          {
-            "left": "Kronometre",
-            "right": "Zaman ($\\text{s}$)"
-          },
-          {
-            "left": "Termometre",
-            "right": "Sıcaklık ($\\text{K}$)"
-          },
-          {
-            "left": "Şerit metre",
-            "right": "Uzunluk ($\\text{m}$)"
-          },
-          {
-            "left": "Dinamometre",
-            "right": "Kuvvet ($\\text{N}$)"
-          }
-        ],
-        "hint": "Kronometre süreyi, dinamometre kuvveti ölçer.",
-        "explanation": "Her temel ve türetilmiş nicelik kendisine özgü kalibre edilmiş bir ölçüm aracıyla belirlenir."
-      }
-    },
-    {
-      "id": "P5",
-      "badge": "Alıştırma 5",
-      "title": "Kısa Yanıt: SI Sembolü",
-      "contentHtml": "<p>Elektrik devresinden geçen akım şiddetinin SI birimi nedir?</p>",
-      "activity": {
-        "type": "fillBlank",
-        "title": "SI Birimini Tamamla",
-        "prompt": "Akım şiddetinin SI birim sistemindeki birimi _____ (sembolü $\\text{A}$) olarak adlandırılır.",
-        "answer": "amper",
-        "acceptedAnswers": [
-          "amper",
-          "Amper",
-          "AMPER",
-          "A"
-        ],
-        "choices": [
-          "amper",
-          "kelvin",
-          "kandela",
-          "newton"
-        ],
-        "hint": "Ampermetre ile ölçülür.",
-        "explanation": "Akım şiddeti temel bir niceliktir ve SI birimi amper (A) olarak adlandırılır."
-      }
-    },
-    {
-      "id": "P6",
-      "badge": "Oyun • Hafıza Kartları",
-      "title": "SI Birimleri Hafıza ve Eşleştirme Oyunu",
-      "contentHtml": "<p>Kartları çevirerek her temel niceliği doğru SI birimiyle eşleştir!</p>",
+      "id": "FIZ2A-P3",
+      "title": "Final Oyunu: SI Laboratuvar Kaçış Odası",
+      "subtitle": "3 laboratuvar kilidini kırarak çıkışa ulaş!",
       "activity": {
         "type": "sandboxGame",
-        "title": "SI Birimleri Hafıza Oyunu",
-        "subtitle": "4 çifti en az hamlede eşleştir",
-        "src": "games/memory-match.html?data=../data/games/g9-fiz-u2a-memory.json",
-        "height": 420,
-        "hint": "KISA MUZ birimleri: kg, cd, K, A, mol, m, s.",
-        "explanation": "Tebrikler! Tüm SI temel nicelik–birim çiftlerini eşleştirdin!"
+        "title": "🔐 SI Laboratuvar Kaçış Odası",
+        "subtitle": "3 soruyu çözerek laboratuvar kasasını aç!",
+        "src": "games/escape-lock.html?data=../data/games/g9-fiz-u2a-escape.json",
+        "height": 540,
+        "xp": 50,
+        "coins": 30
       }
-    }
-  ],
-  "assetManifest": [
-    {
-      "id": "g9_fiz_u2a",
-      "path": "assets/img/g9_fiz_u2a.webp",
-      "type": "image/webp"
     }
   ]
 }

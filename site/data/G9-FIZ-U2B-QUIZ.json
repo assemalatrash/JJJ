@@ -1,110 +1,133 @@
 {
   "meta": {
     "unitKey": "G9-FIZ-U2B",
-    "grade": 9,
-    "subject": "Fizik",
-    "subjectId": "fiz",
-    "theme": "2. Ünite: Kuvvet ve Hareket",
-    "unitTitle": "2.2 Skaler ve Vektörel Nicelikler — Değerlendirme Sınavı",
-    "outcomeCode": "FİZ.9.2.2",
-    "lang": "tr",
-    "schemaVersion": "4.4.0",
-    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
-    "maxAttempts": 4,
-    "totalPoints": 100
+    "grade": "9",
+    "subjectId": "FIZ",
+    "subjectName": "Fizik",
+    "title": "2.2 Değerlendirme Sınavı",
+    "unitTitle": "2.2 Skaler ve Vektörel Nicelikler",
+    "version": "5.1.0"
   },
   "questions": [
     {
-      "id": "Q1",
-      "type": "mcq",
-      "points": 15,
-      "prompt": "Aşağıdaki niceliklerden hangisi <strong>vektörel</strong> bir niceliktir?",
+      "id": "Q2B1",
+      "prompt": "Aşağıdakilerden hangisi skaler niceliktir?",
       "options": [
-        "Hacim",
-        "Özkütle",
-        "Yer değiştirme",
-        "Enerji"
+        "Hız",
+        "Kuvvet",
+        "Sıcaklık",
+        "Yer değiştirme"
       ],
       "answerIndex": 2,
-      "hint": "Başlangıçtan bitişe yönlü ok ile gösterilen hangisidir?",
-      "explanation": "Yer değiştirme yönlü bir nicelik olduğundan vektöreldir; hacim, özkütle ve enerji skalerdir."
+      "explanation": "Sıcaklık yönsüzdür, skalerdir."
     },
     {
-      "id": "Q2",
-      "type": "mcq",
-      "points": 15,
-      "prompt": "Skaler ve vektörel niceliklerin <strong>ortak</strong> özelliği aşağıdakilerden hangisidir?",
+      "id": "Q2B2",
+      "prompt": "Aşağıdakilerden hangisi vektörel niceliktir?",
       "options": [
-        "Her ikisinin de yönü vardır.",
-        "Her ikisinin de sayısal büyüklüğü ve birimi vardır.",
-        "Her ikisi de temel niceliktir.",
-        "Her ikisi de dinamometre ile ölçülür."
+        "Zaman",
+        "Kütle",
+        "Ağırlık",
+        "Sürat"
+      ],
+      "answerIndex": 2,
+      "explanation": "Ağırlık yerin merkezine doğru yönlü bir kuvvettir, vektöreldir."
+    },
+    {
+      "id": "Q2B3",
+      "prompt": "Vektörün üzerinde bulunduğu sonsuz çizgiye ne ad verilir?",
+      "options": [
+        "Şiddet",
+        "Doğrultu",
+        "Başlangıç",
+        "Birim"
       ],
       "answerIndex": 1,
-      "hint": "Bir ölçümün hem skaler hem vektörel durumda mutlaka taşıdığı iki öğe nedir?",
-      "explanation": "Hem skaler hem vektörel nicelikler sayısal bir büyüklük ve bir birim ile ifade edilir."
+      "explanation": "Vektörün uzandığı çizgi doğrultusudur."
     },
     {
-      "id": "Q3",
-      "type": "mcq",
-      "points": 20,
-      "prompt": "Bir sandığa Doğu yönünde $14\\,\\text{N}$ ve Batı yönünde $9\\,\\text{N}$ kuvvet uygulanıyor. Bileşke kuvvet kaç newton ve hangi yöndedir?",
+      "id": "Q2B4",
+      "prompt": "Doğu'ya 12 N ile Batı'ya 12 N kuvvetin ilişkisi nedir?",
       "options": [
-        "$5\\,\\text{N}$, Doğu",
-        "$5\\,\\text{N}$, Batı",
-        "$23\\,\\text{N}$, Doğu",
-        "$23\\,\\text{N}$, Batı"
+        "Eşit vektörlerdir",
+        "Zıt vektörlerdir",
+        "Skalerdirler",
+        "Dik vektörlerdir"
+      ],
+      "answerIndex": 1,
+      "explanation": "Büyüklükleri ve doğrultuları aynı, yönleri zıt olduğu için zıt vektörlerdir."
+    },
+    {
+      "id": "Q2B5",
+      "prompt": "Sürat (20 m/s) ile Hız (20 m/s Kuzey) arasındaki temel fark nedir?",
+      "options": [
+        "Birimleri farklıdır",
+        "Hız yön bilgisi içerir (vektöreldir)",
+        "Sürat vektöreldir",
+        "Fark yoktur"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sürat skaler, hız vektöreldir."
+    },
+    {
+      "id": "Q2B6",
+      "prompt": "Aşağıdakilerden hangisi hem türetilmiş hem skalerdir?",
+      "options": [
+        "Kütle",
+        "Hız",
+        "Sürat",
+        "Zaman"
+      ],
+      "answerIndex": 2,
+      "explanation": "Sürat (m/s) türetilmiş ve skalerdir."
+    },
+    {
+      "id": "Q2B7",
+      "prompt": "Bir vektör doğrultusu ve yönü bozulmadan başka bir noktaya taşınırsa ne değişir?",
+      "options": [
+        "Vektör değişmez (eşit kalır)",
+        "Büyüklüğü azalır",
+        "Yönü ters döner",
+        "Skaler olur"
       ],
       "answerIndex": 0,
-      "hint": "Zıt yönlü kuvvetlerde büyükten küçüğü çıkar.",
-      "explanation": "14 N − 9 N = 5 N ve büyük kuvvet Doğu yönünde olduğu için bileşke 5 N Doğu'dur."
+      "explanation": "Serbest vektörler doğrultu, yön ve boyları korunarak paralel taşınabilir."
     },
     {
-      "id": "Q4",
-      "type": "tf",
-      "points": 15,
-      "prompt": "Türetilmiş niceliklerin tamamı vektöreldir.",
-      "answer": false,
-      "answerIndex": 1,
-      "hint": "Alan, hacim, sürat ve özkütle türetilmiştir ama vektörel midir?",
-      "explanation": "Yanlış! Hacim, özkütle, enerji ve sürat türetilmiş olmalarına rağmen skaler niceliklerdir."
-    },
-    {
-      "id": "Q5",
-      "type": "mcq",
-      "points": 15,
-      "prompt": "Aşağıdaki listelerden hangisinin <strong>tamamı skaler</strong> niceliklerden oluşur?",
+      "id": "Q2B8",
+      "prompt": "Kuzey'e 40 N ve Güney'e 25 N etki ederse net kuvvet nedir?",
       "options": [
-        "Kuvvet, hız, ivme",
-        "Kütle, zaman, kuvvet",
-        "Sürat, sıcaklık, kütle, zaman",
-        "Konum, alınan yol, sıcaklık"
+        "65 N Kuzey",
+        "15 N Kuzey",
+        "15 N Güney",
+        "65 N Güney"
       ],
-      "answerIndex": 2,
-      "hint": "Kuvvet, hız, ivme ve konum vektöreldir; bunları içermeyen seçeneği bul.",
-      "explanation": "Sürat, sıcaklık, kütle ve zamanın hiçbiri yön gerektirmediğinden tamamı skalerdir."
+      "answerIndex": 1,
+      "explanation": "40 − 25 = 15 N, büyük olan Kuzey yönünde."
     },
     {
-      "id": "Q6",
-      "type": "mcq",
-      "points": 20,
-      "prompt": "Aynı doğrultuda etki eden $6\\,\\text{N}$ ve $10\\,\\text{N}$ büyüklüğündeki iki kuvvetin bileşkesi <strong>en az</strong> kaç newton olabilir?",
+      "id": "Q2B9",
+      "prompt": "7 temel nicelikten kaç tanesi vektöreldir?",
       "options": [
-        "$16\\,\\text{N}$",
-        "$10\\,\\text{N}$",
-        "$6\\,\\text{N}$",
-        "$4\\,\\text{N}$"
+        "0",
+        "2",
+        "4",
+        "7"
+      ],
+      "answerIndex": 0,
+      "explanation": "Temel niceliklerin hiçbiri vektörel değildir; tamamı skalerdir."
+    },
+    {
+      "id": "Q2B10",
+      "prompt": "İki vektörün eşit olması için hangisi GEREKLİ DEĞİLDİR?",
+      "options": [
+        "Aynı yön",
+        "Aynı doğrultu",
+        "Aynı büyüklük",
+        "Aynı başlangıç noktası"
       ],
       "answerIndex": 3,
-      "hint": "Bileşkenin en küçük olması için kuvvetler aynı mı yoksa zıt yönde mi olmalıdır?",
-      "explanation": "Zıt yönlü uygulandıklarında bileşke en küçük değerini alır: 10 N − 6 N = 4 N."
-    }
-  ],
-  "assetManifest": [
-    {
-      "id": "g9_fiz_u2b",
-      "path": "assets/img/g9_fiz_u2b.webp",
-      "type": "image/webp"
+      "explanation": "Başlangıç noktaları farklı olsa bile doğrultu, yön ve büyüklükleri aynıysa eşit vektörlerdir."
     }
   ]
 }

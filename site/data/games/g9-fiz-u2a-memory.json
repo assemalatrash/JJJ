@@ -1,10 +1,15 @@
 {
-  "title": "🃏 SI Temel Nicelikler Hafıza Oyunu",
+  "gameType": "memory_match",
   "unitKey": "G9-FIZ-U2A",
+  "title": "🃏 SI Temel Nicelik–Birim Hafızası",
   "pairs": [
     {
       "a": "Kütle (m)",
       "b": "kilogram (kg)"
+    },
+    {
+      "a": "Akım Şiddeti (I)",
+      "b": "amper (A)"
     },
     {
       "a": "Sıcaklık (T)",
@@ -15,8 +20,12 @@
       "b": "kandela (cd)"
     },
     {
-      "a": "Akım Şiddeti (i)",
-      "b": "amper (A)"
+      "a": "Madde Miktarı (n)",
+      "b": "mol"
+    },
+    {
+      "a": "Hız (Türetilmiş)",
+      "b": "m/s"
     }
   ]
 }

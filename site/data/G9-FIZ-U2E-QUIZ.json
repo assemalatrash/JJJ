@@ -1,110 +1,133 @@
 {
   "meta": {
     "unitKey": "G9-FIZ-U2E",
-    "grade": 9,
-    "subject": "Fizik",
-    "subjectId": "fiz",
-    "theme": "2. Ünite: Kuvvet ve Hareket",
-    "unitTitle": "2.5 Hareket ve Hareket Türleri — Değerlendirme Sınavı",
-    "outcomeCode": "FİZ.9.2.6 • FİZ.9.2.7",
-    "lang": "tr",
-    "schemaVersion": "4.4.0",
-    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
-    "maxAttempts": 4,
-    "totalPoints": 100
+    "grade": "9",
+    "subjectId": "FIZ",
+    "subjectName": "Fizik",
+    "title": "2.5 Değerlendirme Sınavı",
+    "unitTitle": "2.5 Hareket ve Hareket Türleri",
+    "version": "5.1.0"
   },
   "questions": [
     {
-      "id": "Q1",
-      "type": "mcq",
-      "points": 15,
-      "prompt": "Aşağıdaki hareket kavramlarından hangisi <strong>skaler</strong> bir niceliktir?",
+      "id": "Q2E1",
+      "prompt": "Bir cismin hareketini tanımlamak için seçilen sabit başlangıç noktasına ne denir?",
       "options": [
-        "Konum",
-        "Yer değiştirme",
-        "Alınan yol",
-        "İvme"
-      ],
-      "answerIndex": 2,
-      "hint": "Yön gerektirmeyen toplam yörünge uzunluğu hangisidir?",
-      "explanation": "Alınan yol skalerdir; konum, yer değiştirme ve ivme ise vektörel niceliklerdir."
-    },
-    {
-      "id": "Q2",
-      "type": "mcq",
-      "points": 20,
-      "prompt": "Bir yürüyüşçü düz bir parkurda önce $50\\,\\text{m}$ Kuzey'e gidiyor, ardından $50\\,\\text{m}$ Güney'e dönerek başlangıç noktasına ulaşıyor. Toplam süre $20\\,\\text{s}$ olduğuna göre ortalama sürat ve ortalama hız sırasıyla kaç $\\frac{\\text{m}}{\\text{s}}$'dir?",
-      "options": [
-        "$5$ ve $0$",
-        "$0$ ve $5$",
-        "$5$ ve $5$",
-        "$2{,}5$ ve $0$"
+        "Referans noktası",
+        "Yörünge",
+        "Sürat",
+        "Kütle"
       ],
       "answerIndex": 0,
-      "hint": "Alınan yol = 100 m; yer değiştirme = 0 m.",
-      "explanation": "Ortalama sürat = 100 / 20 = 5 m/s; başlangıca dönüldüğünden yer değiştirme 0 ve ortalama hız = 0 m/s."
+      "explanation": "Hareket seçilen referans noktasına göre tanımlanır."
     },
     {
-      "id": "Q3",
-      "type": "mcq",
-      "points": 15,
-      "prompt": "İvme niceliğinin SI birim sistemindeki birimi aşağıdakilerden hangisidir?",
+      "id": "Q2E2",
+      "prompt": "Dairesel pistte 1 tam tur atıp başlangıç noktasına dönen atletin yer değiştirmesi kaç m'dir?",
       "options": [
-        "$\\frac{\\text{m}}{\\text{s}}$",
-        "$\\frac{\\text{m}}{\\text{s}^2}$",
-        "$\\text{N}$",
-        "$\\text{m}\\cdot\\text{s}$"
+        "Pist çevresi kadar",
+        "0 m",
+        "Yarıçap kadar",
+        "Çap kadar"
       ],
       "answerIndex": 1,
-      "hint": "Birim zamandaki hız değişimi: (m/s) / s.",
-      "explanation": "İvmenin SI birimi metre bölü saniye kare (m/s²) olarak tanımlanır."
+      "explanation": "Başlangıç ve bitiş aynıysa yer değiştirme 0 m'dir."
     },
     {
-      "id": "Q4",
-      "type": "mcq",
-      "points": 15,
-      "prompt": "Gitar teline parmakla vurulduğunda telin yaptığı hareket türü aşağıdakilerden hangisidir?",
+      "id": "Q2E3",
+      "prompt": "150 m yolu 5 saniyede alan koşucunun ortalama sürati kaç m/s'dir?",
+      "options": [
+        "25 m/s",
+        "30 m/s",
+        "750 m/s",
+        "15 m/s"
+      ],
+      "answerIndex": 1,
+      "explanation": "150 / 5 = 30 m/s."
+    },
+    {
+      "id": "Q2E4",
+      "prompt": "Gitar telinin yaptığı hareket türü hangisidir?",
       "options": [
         "Öteleme",
         "Dönme",
-        "Yuvarlanma",
-        "Titreşim"
+        "Titreşim",
+        "Serbest düşme"
       ],
-      "answerIndex": 3,
-      "hint": "Denge konumu etrafında hızlıca gidip gelme hareketidir.",
-      "explanation": "Gitar teli denge konumu etrafında gidip gelerek titreşim hareketi yapar."
+      "answerIndex": 2,
+      "explanation": "Gitar teli denge konumu etrafında titreşim yapar."
     },
     {
-      "id": "Q5",
-      "type": "tf",
-      "points": 15,
-      "prompt": "Düz bir yolda yön değiştirmeden tek yöne ilerleyen bir cismin aldığı yol ile yer değiştirmesinin büyüklüğü birbirine eşittir.",
-      "answer": true,
-      "answerIndex": 0,
-      "hint": "Geri dönüş veya sapma yoksa en kısa mesafe ile izlenen yol aynıdır.",
-      "explanation": "Doğru! Doğrusal yolda yön değiştirmeden ilerleyen cisim için alınan yol = |yer değiştirme|."
-    },
-    {
-      "id": "Q6",
-      "type": "mcq",
-      "points": 20,
-      "prompt": "Aşağıdakilerden hangisi <strong>hem dönme hem öteleme</strong> hareketini birlikte gerçekleştiren bir örnektir?",
+      "id": "Q2E5",
+      "prompt": "Saat akrebinin yaptığı hareket türü hangisidir?",
       "options": [
-        "Sabit yerde dönen vantilatör pervanesi",
-        "Yolda ilerleyen bisiklet tekerleği",
-        "Sallanan duvar saati sarkacı",
-        "Düz pistte kayan buz patencisi"
+        "Öteleme",
+        "Dönme",
+        "Titreşim",
+        "Doğrusal"
       ],
       "answerIndex": 1,
-      "hint": "Hem kendi ekseni etrafında dönen hem de ileri doğru yer değiştiren örneği seç.",
-      "explanation": "Yolda ilerleyen bisiklet tekerleği hem dönme hem öteleme hareketini aynı anda yapar."
-    }
-  ],
-  "assetManifest": [
+      "explanation": "Sabit merkez etrafında dönme hareketi yapar."
+    },
     {
-      "id": "g9_fiz_u2e",
-      "path": "assets/img/g9_fiz_u2e.webp",
-      "type": "image/webp"
+      "id": "Q2E6",
+      "prompt": "Düz yolda ilerleyen otomobilin tekerlekleri hangi hareketleri birlikte yapar?",
+      "options": [
+        "Öteleme ve dönme",
+        "Yalnızca titreşim",
+        "Yalnızca öteleme",
+        "Yalnızca dönme"
+      ],
+      "answerIndex": 0,
+      "explanation": "Yuvarlanan tekerlek hem döner hem ötelenir."
+    },
+    {
+      "id": "Q2E7",
+      "prompt": "Alınan yol ve yer değiştirme için hangisi DOĞRUDUR?",
+      "options": [
+        "Alınan yol skaler, yer değiştirme vektöreldir",
+        "İkisi de vektöreldir",
+        "İkisi de skalerdir",
+        "Yer değiştirme alınan yoldan büyük olabilir"
+      ],
+      "answerIndex": 0,
+      "explanation": "Alınan yol skaler, yer değiştirme vektöreldir."
+    },
+    {
+      "id": "Q2E8",
+      "prompt": "Hızın SI birimi hangisidir?",
+      "options": [
+        "km/h",
+        "m/s",
+        "m/s²",
+        "kg/m³"
+      ],
+      "answerIndex": 1,
+      "explanation": "Hızın SI birimi m/s'dir."
+    },
+    {
+      "id": "Q2E9",
+      "prompt": "Doğrusal yolda yön değiştirmeden ilerleyen cisim için hangisi doğrudur?",
+      "options": [
+        "Alınan yol = Yer değiştirme büyüklüğü",
+        "Yer değiştirme = 0",
+        "Sürat > Hız büyüklüğü",
+        "Alınan yol = 0"
+      ],
+      "answerIndex": 0,
+      "explanation": "Tek yönde doğrusal harekette alınan yol yer değiştirme büyüklüğüne eşittir."
+    },
+    {
+      "id": "Q2E10",
+      "prompt": "Aşağıdakilerden hangisi yalnızca öteleme hareketine örnektir?",
+      "options": [
+        "Düz rayda kayan asansör kabini",
+        "Dönen pervane",
+        "Vurulan davul zarı",
+        "Yuvarlanan futbol topu"
+      ],
+      "answerIndex": 0,
+      "explanation": "Asansör kabininin tüm noktaları paralel ilerler (saf öteleme)."
     }
   ]
 }

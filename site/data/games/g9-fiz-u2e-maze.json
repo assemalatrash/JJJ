@@ -1,45 +1,40 @@
 {
-  "title": "🧭 Hareket ve Hareket Türleri Bilgi Labirenti",
+  "gameType": "knowledge_maze",
   "unitKey": "G9-FIZ-U2E",
+  "title": "🧭 Hareket ve Referans Noktası Labirenti",
   "gates": [
     {
-      "r": 1,
-      "c": 4,
-      "prompt": "Başlangıç noktasına geri dönen sporcunun yer değiştirmesi kaçtır?",
+      "prompt": "400 m çevreli dairesel pistte 1 tam tur atıp başladığı noktaya dönen koşucunun yer değiştirmesi kaç m'dir?",
       "options": [
-        "Alınan yola eşit",
-        "Sıfır (0 m)",
-        "Her zaman pozitif",
-        "Sürate eşit"
-      ],
-      "answerIndex": 1,
-      "explain": "İlk ve son konum aynı olduğu için yer değiştirme 0 m olur."
-    },
-    {
-      "r": 3,
-      "c": 6,
-      "prompt": "Rüzgâr türbini kanatlarının yaptığı temel hareket türü nedir?",
-      "options": [
-        "Öteleme",
-        "Titreşim",
-        "Dönme",
-        "Sarkaç"
+        "400 m",
+        "200 m",
+        "0 m",
+        "800 m"
       ],
       "answerIndex": 2,
-      "explain": "Sabit bir eksen etrafında döndüğü için dönme hareketidir."
+      "explain": "Başlangıç ve bitiş noktası aynıysa yer değiştirme vektörü 0 m olur."
     },
     {
-      "r": 5,
-      "c": 8,
-      "prompt": "Birim zamandaki hız değişimine ne ad verilir?",
+      "prompt": "100 m yolu 5 saniyede alan bir bisikletlinin ortalama sürati kaç m/s'dir?",
       "options": [
-        "İvme",
-        "Sürat",
-        "Alınan yol",
-        "Konum"
+        "20 m/s",
+        "500 m/s",
+        "10 m/s",
+        "25 m/s"
       ],
       "answerIndex": 0,
-      "explain": "İvme birim zamandaki hız değişimidir (m/s²)."
+      "explain": "Ortalama sürat = Alınan yol / Zaman = 100 m / 5 s = 20 m/s."
+    },
+    {
+      "prompt": "Hareketin göreceli olmasını belirleyen temel kavram hangisidir?",
+      "options": [
+        "Referans noktası",
+        "Kütle",
+        "Sıcaklık",
+        "Özkütle"
+      ],
+      "answerIndex": 0,
+      "explain": "Bir cismin hareketli veya durgun görünmesi seçilen referans noktasına bağlıdır."
     }
   ]
 }

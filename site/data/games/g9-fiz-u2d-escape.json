@@ -1,45 +1,46 @@
 {
-  "title": "🔐 4 Temel Kuvvet Kaçış Odası",
+  "gameType": "escape_lock",
   "unitKey": "G9-FIZ-U2D",
+  "title": "🔐 Doğadaki 4 Temel Kuvvet Kaçış Odası",
   "locks": [
     {
-      "label": "1. Kilit (Çekirdek)",
-      "prompt": "Proton ve nötronları atom çekirdeğinde bir arada tutan en şiddetli kuvvet?",
+      "label": "Kilit 1 • Çekirdek Kalkanı",
+      "prompt": "Atom çekirdeğindeki proton ve nötronları bir arada tutan EN ŞİDDETLİ temel kuvvet hangisidir?",
+      "hint": "Menzili çok kısadır ama şiddeti en büyüktür.",
       "options": [
-        "Kütle çekim",
-        "Güçlü nükleer",
-        "Zayıf nükleer",
-        "Elektromanyetik"
+        "Kütle Çekim Kuvveti",
+        "Güçlü Nükleer Kuvvet",
+        "Zayıf Nükleer Kuvvet",
+        "Elektromanyetik Kuvvet"
       ],
       "answerIndex": 1,
-      "hint": "Kısa menzilli ve en güçlü kuvvettir.",
-      "explain": "Güçlü nükleer kuvvet çekirdeği bir arada tutar."
+      "explain": "Güçlü nükleer kuvvet, doğadaki dört temel kuvvetin en şiddetlisidir."
     },
     {
-      "label": "2. Kilit (Bozunma)",
-      "prompt": "Kararsız çekirdeklerin radyoaktif bozunmasından sorumlu temel kuvvet?",
+      "label": "Kilit 2 • Gezegen Yörüngeleri",
+      "prompt": "Menzili sonsuz olup yalnızca ÇEKME özelliği gösteren, gezegenleri yörüngede tutan kuvvet hangisidir?",
+      "hint": "En zayıf ama büyük kütlelerde baskın olan kuvvet.",
       "options": [
-        "Zayıf nükleer",
-        "Güçlü nükleer",
-        "Elektromanyetik",
-        "Kütle çekim"
-      ],
-      "answerIndex": 0,
-      "hint": "Çekirdek içi dönüşüm ve bozunmalarda etkilidir.",
-      "explain": "Zayıf nükleer kuvvet radyoaktif bozunmaları yönetir."
-    },
-    {
-      "label": "3. Kilit (Evren)",
-      "prompt": "Sonsuz menzilli olup yalnızca çekme özelliği gösteren temel kuvvet?",
-      "options": [
-        "Elektromanyetik",
-        "Güçlü nükleer",
-        "Kütle çekim",
-        "Zayıf nükleer"
+        "Elektromanyetik Kuvvet",
+        "Zayıf Nükleer Kuvvet",
+        "Kütle Çekim Kuvveti",
+        "Güçlü Nükleer Kuvvet"
       ],
       "answerIndex": 2,
-      "hint": "Gezegen yörüngeleri ve gelgit olayından sorumludur.",
-      "explain": "Kütle çekim kuvveti sonsuz menzillidir ve yalnızca çekme uygular."
+      "explain": "Kütle çekim kuvveti sonsuz menzillidir ve daima çekicidir."
+    },
+    {
+      "label": "Kilit 3 • Radyoaktif Bozunma",
+      "prompt": "Bazı atom çekirdeklerinin kararsız olup radyoaktif bozunmaya uğramasından sorumlu kuvvet hangisidir?",
+      "hint": "Güneş'teki füzyon zincirinde de kritik rol oynar.",
+      "options": [
+        "Zayıf Nükleer Kuvvet",
+        "Kütle Çekim Kuvveti",
+        "Sürtünme Kuvveti",
+        "Manyetik Kuvvet"
+      ],
+      "answerIndex": 0,
+      "explain": "Zayıf nükleer kuvvet radyoaktif bozunmalardan sorumludur."
     }
   ]
 }

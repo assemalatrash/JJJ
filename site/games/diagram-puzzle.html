@@ -24,6 +24,7 @@
     .fb.ok { display: block; background: #064e3b; color: #a7f3d0; border: 1px solid #10b981; }
     .fb.err { display: block; background: #7f1d1d; color: #fecaca; border: 1px solid #ef4444; }
   </style>
+  <script src="../js/svg-radicals.js?v=5.1.0"></script>
 </head>
 <body>
   <div class="wrap">
@@ -37,6 +38,13 @@
     <div class="fb" id="fbBox"></div>
   </div>
   <script>
+
+  function fmtRad(s) {
+    const raw = String(s == null ? "" : s);
+    return (window.JJJSvgRadicals && typeof window.JJJSvgRadicals.replaceTokens === "function")
+      ? window.JJJSvgRadicals.replaceTokens(raw)
+      : raw;
+  }
     (function () {
       const DEFAULT_CFG = {
         title: "🧩 Skaler ve Vektörel Yapbozu",
@@ -74,7 +82,7 @@
           const isF = !!filled[i];
           const d = document.createElement("div");
           d.className = "slot" + (isF ? " filled" : (selectedChip !== null ? " target" : ""));
-          d.innerHTML = `<div class="slot-cue">${i + 1}. ${sl.cue}</div><div class="slot-val">${isF ? ("✅ " + sl.answer) : "Parçayı buraya yerleştir..."}</div>`;
+          d.innerHTML = `<div class="slot-cue">${i + 1}. ${fmtRad(sl.cue)}</div><div class="slot-val">${isF ? ("✅ " + fmtRad(sl.answer)) : "Parçayı buraya yerleştir..."}</div>`;
           d.onclick = () => placeAt(i);
           board.appendChild(d);
         });
@@ -85,7 +93,7 @@
           const b = document.createElement("button");
           b.type = "button";
           b.className = "chip" + (usedAnswers.has(ans) ? " used" : (selectedChip === ci ? " sel" : ""));
-          b.textContent = ans;
+          b.innerHTML = fmtRad(ans);
           b.onclick = () => { selectedChip = ci; render(); };
           bank.appendChild(b);
         });
@@ -102,7 +110,7 @@
           selectedChip = null;
           const cnt = Object.keys(filled).length;
           fb.className = "fb ok";
-          fb.textContent = `✅ Doğru eşleştirme: "${picked}"`;
+          fb.innerHTML = `✅ Doğru eşleştirme: "${fmtRad(picked)}"`;
           window.parent.postMessage({ type: "JJJ_MISSION_STEP", step: cnt, total: slots.length }, "*");
           if (cnt === slots.length) {
             done = true;

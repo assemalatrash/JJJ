@@ -1,110 +1,133 @@
 {
   "meta": {
     "unitKey": "G9-FIZ-U2C",
-    "grade": 9,
-    "subject": "Fizik",
-    "subjectId": "fiz",
-    "theme": "2. Ünite: Kuvvet ve Hareket",
-    "unitTitle": "2.3 Vektörler: Özellikler ve 2B Toplama — Değerlendirme Sınavı",
-    "outcomeCode": "FİZ.9.2.3 • FİZ.9.2.4",
-    "lang": "tr",
-    "schemaVersion": "4.4.0",
-    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
-    "maxAttempts": 4,
-    "totalPoints": 100
+    "grade": "9",
+    "subjectId": "FIZ",
+    "subjectName": "Fizik",
+    "title": "2.3 Değerlendirme Sınavı",
+    "unitTitle": "2.3 Vektörler: Özellikler ve 2B Toplama",
+    "version": "5.1.0"
   },
   "questions": [
     {
-      "id": "Q1",
-      "type": "mcq",
-      "points": 15,
-      "prompt": "İki vektörün birbirine <strong>eşit</strong> olabilmesi için hangi özelliklerinin aynı olması gerekir?",
+      "id": "Q2C1",
+      "prompt": "Bileşenleri (+3, +4) olan vektörün büyüklüğü kaç birimdir?",
       "options": [
-        "Yalnızca büyüklüklerinin",
-        "Yalnızca doğrultularının",
-        "Hem büyüklüklerinin hem yönlerinin",
-        "Yalnızca başlangıç noktalarının"
-      ],
-      "answerIndex": 2,
-      "hint": "Başlangıç noktası farklı olsa da vektör taşınabilir.",
-      "explanation": "Yönü ve büyüklüğü aynı olan tüm vektörler başlangıç noktaları farklı olsa bile eşittir."
-    },
-    {
-      "id": "Q2",
-      "type": "mcq",
-      "points": 15,
-      "prompt": "$\\vec{A} = (+2, -4)$ vektörü için $\\frac{1}{2}\\vec{A}$ vektörünün bileşenleri nedir?",
-      "options": [
-        "$(+1, -2)$",
-        "$(+4, -8)$",
-        "$(-1, +2)$",
-        "$(+1, +2)$"
+        "5",
+        "7",
+        "12",
+        "1"
       ],
       "answerIndex": 0,
-      "hint": "Her bileşeni 2'ye böl; işaret değişmez.",
-      "explanation": "Pozitif skaler 1/2 ile çarpım yönü korur, bileşenleri yarıya indirir: (+1, −2)."
+      "explanation": "3–4–5 üçgeninden 5 br."
     },
     {
-      "id": "Q3",
-      "type": "mcq",
-      "points": 20,
-      "prompt": "$\\vec{K} = (+5, +2)$ ve $\\vec{L} = (-2, +2)$ vektörlerinin bileşkesi $\\vec{R} = \\vec{K} + \\vec{L}$'nin büyüklüğü kaç birimdir?",
+      "id": "Q2C2",
+      "prompt": "Doğu'ya 9 br ve Batı'ya 4 br vektörün bileşkesi nedir?",
       "options": [
-        "$3$",
-        "$4$",
-        "$5$",
-        "$7$"
-      ],
-      "answerIndex": 2,
-      "hint": "Önce Rx = 5 − 2 ve Ry = 2 + 2 bul, sonra √(Rx² + Ry²) hesapla.",
-      "explanation": "R = (+3, +4) bulunur; büyüklüğü √(3² + 4²) = √25 = 5 birimdir."
-    },
-    {
-      "id": "Q4",
-      "type": "tf",
-      "points": 15,
-      "prompt": "Bir vektör negatif bir gerçel sayı ile çarpıldığında doğrultusu değişmez ancak yönü tersine döner.",
-      "answer": true,
-      "answerIndex": 0,
-      "hint": "Doğu yönündeki vektör −2 ile çarpılınca Batı'ya döner; ikisi de Doğu-Batı doğrultusundadır.",
-      "explanation": "Doğru! Negatif skalerle çarpım aynı doğrultu üzerinde zıt yönlü bir vektör üretir."
-    },
-    {
-      "id": "Q5",
-      "type": "mcq",
-      "points": 15,
-      "prompt": "Paralelkenar yöntemiyle iki vektörün bileşkesi çizilirken vektörler nasıl yerleştirilir?",
-      "options": [
-        "Birinin ucu diğerinin ucuna getirilir.",
-        "İki vektörün başlangıç noktaları aynı noktada birleştirilir.",
-        "Vektörler birbirine dik olmak zorundadır.",
-        "Biri mutlaka ters çevrilir."
+        "13 br Doğu",
+        "5 br Doğu",
+        "5 br Batı",
+        "13 br Batı"
       ],
       "answerIndex": 1,
-      "hint": "Paralelkenarın iki komşu kenarı aynı köşeden çıkar.",
-      "explanation": "Paralelkenar yönteminde iki vektörün başlangıç noktaları çakıştırılır ve köşegen bileşkeyi verir."
+      "explanation": "9 − 4 = 5 br Doğu."
     },
     {
-      "id": "Q6",
-      "type": "mcq",
-      "points": 20,
-      "prompt": "$\\vec{P} = (+4, -3)$ ve $\\vec{S} = (-4, +3)$ vektörlerinin bileşkesi nedir?",
+      "id": "Q2C3",
+      "prompt": "$\\vec{A} = (2, 3)$ ise $3\\vec{A}$ nedir?",
       "options": [
-        "$(+8, -6)$",
-        "$(+8, 0)$",
-        "$(0, +6)$",
-        "$(0, 0)$ (Sıfır vektörü)"
+        "(6, 9)",
+        "(5, 6)",
+        "(6, 3)",
+        "(2, 9)"
+      ],
+      "answerIndex": 0,
+      "explanation": "Her bileşen 3 ile çarpılır: (6, 9)."
+    },
+    {
+      "id": "Q2C4",
+      "prompt": "$\\vec{A} = (4, -1)$ ve $\\vec{B} = (-4, 1)$ toplamı nedir?",
+      "options": [
+        "(8, 0)",
+        "(0, 0)",
+        "(0, 2)",
+        "(4, 1)"
+      ],
+      "answerIndex": 1,
+      "explanation": "Zıt vektörlerin toplamı sıfır vektörüdür (0, 0)."
+    },
+    {
+      "id": "Q2C5",
+      "prompt": "Uç uca eklenen 3 vektör kapalı bir üçgen oluşturuyorsa bileşke kaçtır?",
+      "options": [
+        "En uzun kenar",
+        "0",
+        "Üçgenin çevresi",
+        "1"
+      ],
+      "answerIndex": 1,
+      "explanation": "Başlangıç noktasına geri dönüldüğünde bileşke 0'dır."
+    },
+    {
+      "id": "Q2C6",
+      "prompt": "Dik bileşenleri (6, 8) olan vektörün büyüklüğü kaçtır?",
+      "options": [
+        "14",
+        "10",
+        "48",
+        "2"
+      ],
+      "answerIndex": 1,
+      "explanation": "6–8–10 üçgeninden 10 br."
+    },
+    {
+      "id": "Q2C7",
+      "prompt": "Bir vektörü −1 ile çarpmak ne yapar?",
+      "options": [
+        "Boyunu sıfırlar",
+        "Yalnızca yönünü ters çevirir",
+        "Boyunu 2 katına çıkarır",
+        "Doğrultusunu 90° döndürür"
+      ],
+      "answerIndex": 1,
+      "explanation": "−1 ile çarpım zıt vektörü verir."
+    },
+    {
+      "id": "Q2C8",
+      "prompt": "$\\vec{A} = (1, 5)$ ve $\\vec{B} = (2, -1)$ ise $\\vec{A} + \\vec{B}$ büyüklüğü kaçtır?",
+      "options": [
+        "5",
+        "7",
+        "3",
+        "4"
+      ],
+      "answerIndex": 0,
+      "explanation": "(3, 4) → büyüklük 5 br."
+    },
+    {
+      "id": "Q2C9",
+      "prompt": "Paralelkenar yönteminde iki vektör nasıl yerleştirilir?",
+      "options": [
+        "Başlangıç noktaları birleştirilir",
+        "Uçları birleştirilir",
+        "Rastgele yerleştirilir",
+        "Aynı çizgiye dizilir"
+      ],
+      "answerIndex": 0,
+      "explanation": "Başlangıç noktaları ortak alınır."
+    },
+    {
+      "id": "Q2C10",
+      "prompt": "Bileşenleri (0, −9) olan vektör hangi yöndedir?",
+      "options": [
+        "Doğu",
+        "Batı",
+        "Kuzey",
+        "Güney"
       ],
       "answerIndex": 3,
-      "hint": "P ve S birbirinin zıt vektörü müdür?",
-      "explanation": "S = −P olduğu için zıt iki vektörün toplamı sıfır vektörüdür: (0, 0)."
-    }
-  ],
-  "assetManifest": [
-    {
-      "id": "g9_fiz_u2c",
-      "path": "assets/img/g9_fiz_u2c.webp",
-      "type": "image/webp"
+      "explanation": "−y ekseni Güney yönünü gösterir."
     }
   ]
 }

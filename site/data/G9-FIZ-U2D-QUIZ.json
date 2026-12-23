@@ -1,110 +1,133 @@
 {
   "meta": {
     "unitKey": "G9-FIZ-U2D",
-    "grade": 9,
-    "subject": "Fizik",
-    "subjectId": "fiz",
-    "theme": "2. Ünite: Kuvvet ve Hareket",
-    "unitTitle": "2.4 Doğadaki Temel Kuvvetler — Değerlendirme Sınavı",
-    "outcomeCode": "FİZ.9.2.5",
-    "lang": "tr",
-    "schemaVersion": "4.4.0",
-    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
-    "maxAttempts": 4,
-    "totalPoints": 100
+    "grade": "9",
+    "subjectId": "FIZ",
+    "subjectName": "Fizik",
+    "title": "2.4 Değerlendirme Sınavı",
+    "unitTitle": "2.4 Doğadaki Temel Kuvvetler",
+    "version": "5.1.0"
   },
   "questions": [
     {
-      "id": "Q1",
-      "type": "mcq",
-      "points": 20,
-      "prompt": "Doğadaki dört temel kuvvetin büyükten küçüğe doğru şiddet sıralaması hangisidir?",
+      "id": "Q2D1",
+      "prompt": "Doğadaki en şiddetli temel kuvvet hangisidir?",
       "options": [
-        "Güçlü nükleer > Elektromanyetik > Zayıf nükleer > Kütle çekim",
-        "Elektromanyetik > Güçlü nükleer > Kütle çekim > Zayıf nükleer",
-        "Kütle çekim > Elektromanyetik > Güçlü nükleer > Zayıf nükleer",
-        "Güçlü nükleer > Zayıf nükleer > Elektromanyetik > Kütle çekim"
+        "Güçlü Nükleer",
+        "Elektromanyetik",
+        "Zayıf Nükleer",
+        "Kütle Çekim"
       ],
       "answerIndex": 0,
-      "hint": "En güçlüsü güçlü nükleer, en zayıfı kütle çekimdir.",
-      "explanation": "Şiddet sıralaması: Güçlü nükleer > Elektromanyetik > Zayıf nükleer > Kütle çekim şeklindedir."
+      "explanation": "Güçlü nükleer kuvvet en şiddetlisidir."
     },
     {
-      "id": "Q2",
-      "type": "mcq",
-      "points": 15,
-      "prompt": "Atom çekirdeğindeki pozitif yüklü protonların birbirini itmesine rağmen çekirdeğin dağılmamasını sağlayan temel kuvvet hangisidir?",
+      "id": "Q2D2",
+      "prompt": "Doğadaki en zayıf temel kuvvet hangisidir?",
       "options": [
-        "Kütle çekim kuvveti",
-        "Güçlü nükleer kuvvet",
-        "Zayıf nükleer kuvvet",
-        "Elektromanyetik kuvvet"
-      ],
-      "answerIndex": 1,
-      "hint": "Çekirdek içindeki en şiddetli bağlayıcı kuvvettir.",
-      "explanation": "Güçlü nükleer kuvvet, çok kısa mesafede protonlar arasındaki elektriksel itmeyi yenerek çekirdeği bir arada tutar."
-    },
-    {
-      "id": "Q3",
-      "type": "mcq",
-      "points": 15,
-      "prompt": "Kararsız atom çekirdeklerinin radyoaktif bozunmaya uğramasında etkili olan temel kuvvet hangisidir?",
-      "options": [
-        "Kütle çekim kuvveti",
-        "Elektromanyetik kuvvet",
-        "Zayıf nükleer kuvvet",
-        "Güçlü nükleer kuvvet"
-      ],
-      "answerIndex": 2,
-      "hint": "Çekirdek içi dönüşüm ve radyoaktivite ile ilişkilidir.",
-      "explanation": "Zayıf nükleer kuvvet, atom çekirdeklerinin kararsızlığından ve radyoaktif bozunmalardan sorumludur."
-    },
-    {
-      "id": "Q4",
-      "type": "tf",
-      "points": 15,
-      "prompt": "Elektromanyetik kuvvet hem itme hem çekme özelliği gösterir ve etki menzili sonsuzdur.",
-      "answer": true,
-      "answerIndex": 0,
-      "hint": "Aynı yükler iter, zıt yükler çeker; menzili sonsuzdur.",
-      "explanation": "Doğru! Elektromanyetik kuvvet sonsuz menzillidir ve yüklerin/kutupların işaretine göre itme veya çekme uygular."
-    },
-    {
-      "id": "Q5",
-      "type": "mcq",
-      "points": 15,
-      "prompt": "Okyanuslardaki gelgit olayı ve gezegenlerin yıldızlar etrafındaki yörüngeleri hangi temel kuvvetin sonucudur?",
-      "options": [
-        "Güçlü nükleer kuvvet",
-        "Zayıf nükleer kuvvet",
-        "Elektromanyetik kuvvet",
-        "Kütle çekim kuvveti"
+        "Güçlü Nükleer",
+        "Elektromanyetik",
+        "Zayıf Nükleer",
+        "Kütle Çekim"
       ],
       "answerIndex": 3,
-      "hint": "Büyük gök cisimleri arasındaki çekme etkileşimidir.",
-      "explanation": "Gök cisimleri arasındaki yörünge hareketleri ve gelgitler kütle çekim kuvvetiyle gerçekleşir."
+      "explanation": "Kütle çekim en zayıf temel kuvvettir."
     },
     {
-      "id": "Q6",
-      "type": "mcq",
-      "points": 20,
-      "prompt": "Aşağıdaki ifadelerden hangisi <strong>yanlıştır</strong>?",
+      "id": "Q2D3",
+      "prompt": "Ay'ın Dünya yörüngesinde kalmasını sağlayan kuvvet hangisidir?",
       "options": [
-        "Güçlü nükleer kuvvet çok kısa menzillidir.",
-        "Kütle çekim kuvveti yalnızca çekme uygular.",
-        "Zayıf nükleer kuvvetin menzili sonsuzdur.",
-        "Kimyasal bağların temelinde elektromanyetik kuvvet vardır."
+        "Kütle Çekim",
+        "Güçlü Nükleer",
+        "Zayıf Nükleer",
+        "Manyetik"
       ],
-      "answerIndex": 2,
-      "hint": "Nükleer kuvvetlerin menzili sonsuz mudur, yoksa çekirdek boyutunda mıdır?",
-      "explanation": "Zayıf nükleer kuvvetin menzili sonsuz değil, atom çekirdeği ölçeğinde çok kısadır."
-    }
-  ],
-  "assetManifest": [
+      "answerIndex": 0,
+      "explanation": "Gök cisimlerini yörüngede tutan kütle çekimdir."
+    },
     {
-      "id": "g9_fiz_u2d",
-      "path": "assets/img/g9_fiz_u2d.webp",
-      "type": "image/webp"
+      "id": "Q2D4",
+      "prompt": "Radyoaktif bozunmadan sorumlu temel kuvvet hangisidir?",
+      "options": [
+        "Güçlü Nükleer",
+        "Zayıf Nükleer",
+        "Kütle Çekim",
+        "Elektromanyetik"
+      ],
+      "answerIndex": 1,
+      "explanation": "Zayıf nükleer kuvvet radyoaktif bozunmayı yönetir."
+    },
+    {
+      "id": "Q2D5",
+      "prompt": "Yalnızca ÇEKME özelliği gösteren sonsuz menzilli kuvvet hangisidir?",
+      "options": [
+        "Elektromanyetik",
+        "Kütle Çekim",
+        "Güçlü Nükleer",
+        "Zayıf Nükleer"
+      ],
+      "answerIndex": 1,
+      "explanation": "Kütle çekim daima çekicidir."
+    },
+    {
+      "id": "Q2D6",
+      "prompt": "Mıknatısların birbirini itmesi ve çekmesi hangi temel kuvvettir?",
+      "options": [
+        "Elektromanyetik",
+        "Güçlü Nükleer",
+        "Zayıf Nükleer",
+        "Kütle Çekim"
+      ],
+      "answerIndex": 0,
+      "explanation": "Elektrik ve manyetizma elektromanyetik kuvvet kapsamındadır."
+    },
+    {
+      "id": "Q2D7",
+      "prompt": "Protonların çekirdekte birbirini itmesine rağmen dağılmamasını sağlayan kuvvet hangisidir?",
+      "options": [
+        "Kütle Çekim",
+        "Güçlü Nükleer",
+        "Zayıf Nükleer",
+        "Sürtünme"
+      ],
+      "answerIndex": 1,
+      "explanation": "Güçlü nükleer kuvvet çekirdeği bir arada tutar."
+    },
+    {
+      "id": "Q2D8",
+      "prompt": "Menzili çok kısa olan (atom çekirdeği ölçeğinde) kuvvetler hangileridir?",
+      "options": [
+        "Güçlü ve Zayıf Nükleer",
+        "Kütle Çekim ve Elektromanyetik",
+        "Yalnızca Kütle Çekim",
+        "Yalnızca Elektromanyetik"
+      ],
+      "answerIndex": 0,
+      "explanation": "İki nükleer kuvvet de çok kısa menzillidir."
+    },
+    {
+      "id": "Q2D9",
+      "prompt": "Kimyasal bağların oluşumunda temel rol oynayan kuvvet hangisidir?",
+      "options": [
+        "Elektromanyetik",
+        "Kütle Çekim",
+        "Zayıf Nükleer",
+        "Güçlü Nükleer"
+      ],
+      "answerIndex": 0,
+      "explanation": "Atomlar arası kimyasal bağlar elektromanyetik etkileşimle oluşur."
+    },
+    {
+      "id": "Q2D10",
+      "prompt": "Temas gerektirmeyen alan kuvvetleri sınıfına kaç temel kuvvet girer?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4 (Tamamı)"
+      ],
+      "answerIndex": 3,
+      "explanation": "Doğadaki 4 temel kuvvetin tamamı alan (temas gerektirmeyen) kuvvetidir."
     }
   ]
 }
