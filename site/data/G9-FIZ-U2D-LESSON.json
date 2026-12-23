@@ -32,6 +32,36 @@
         "answerIndex": 2,
         "hint": "Sürtünme, temas eden yüzeylerdeki atomların elektromanyetik etkileşiminden kaynaklanır.",
         "explanation": "Sürtünme ayrı bir temel kuvvet değil, atomlar arası elektromanyetik kuvvetin makro ölçekteki sonucudur."
+      },
+      "annotatedDiagram": {
+        "title": "Doğadaki 4 Temel Kuvvet — Etiketli Şema",
+        "img": "assets/img/g9_fiz_u2d.webp",
+        "labels": [
+          {
+            "x": 22,
+            "y": 42,
+            "label": "Güçlü Nükleer",
+            "note": "En şiddetli kuvvet; proton ve nötronları çekirdekte tutar."
+          },
+          {
+            "x": 49,
+            "y": 23,
+            "label": "Elektromanyetik",
+            "note": "Sonsuz menzilli; yükler ve mıknatıslar arası itme-çekme."
+          },
+          {
+            "x": 49,
+            "y": 65,
+            "label": "Zayıf Nükleer",
+            "note": "Çok kısa menzilli; radyoaktif çekirdek bozunmasını yönetir."
+          },
+          {
+            "x": 78,
+            "y": 43,
+            "label": "Kütle Çekim",
+            "note": "En zayıf ama sonsuz menzilli; gezegen yörüngelerini belirler."
+          }
+        ]
       }
     },
     {
@@ -57,6 +87,10 @@
         "answerIndex": 1,
         "hint": "Yukarıdaki Mini Keşif aracında her kuvvetin menzil satırına bak!",
         "explanation": "Elektromanyetik kuvvet ve kütle çekim kuvveti sonsuz menzillidir; nükleer kuvvetler ise atom çekirdeği ölçeğinde çok kısa menzillidir."
+      },
+      "diagram": {
+        "kind": "fundamental_forces_scale",
+        "title": "Doğadaki 4 Temel Kuvvetin Şiddet ve Menzil Kıyaslaması"
       }
     },
     {

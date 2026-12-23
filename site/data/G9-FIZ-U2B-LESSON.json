@@ -57,6 +57,13 @@
         "answerIndex": 1,
         "hint": "Yukarıdaki Mini Keşif aracında 8 ve 5 değerlerini seçip 'Zıt Yön' düğmesine bas!",
         "explanation": "Kuvvet vektöreldir; zıt yönlü olduklarında büyükten küçük çıkarılır (8 − 5 = 3 N) ve büyük kuvvetin (Doğu) yönü alınır."
+      },
+      "diagram": {
+        "kind": "force_balance",
+        "title": "Zıt Yönlü Kuvvetler Örneği (10 N Doğu – 4 N Batı)",
+        "leftN": 4,
+        "rightN": 10,
+        "bodyLabel": "Kutu"
       }
     },
     {

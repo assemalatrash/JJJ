@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hafıza ve Eşleştirme Kartları — JJJ</title>
+  <style>
+    * { box-sizing: border-box; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+    html, body { margin: 0; padding: 0; max-width: 100%; overflow-x: hidden; background: #0b1220; color: #f1f5f9; }
+    .wrap { padding: 12px; max-width: 760px; margin: 0 auto; }
+    .hud { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; background: #1e293b; border: 1.5px solid #334155; border-radius: 12px; padding: 9px 13px; margin-bottom: 10px; }
+    .title { font-size: 14px; font-weight: 800; color: #38bdf8; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(135px, 1fr)); gap: 9px; }
+    .card { min-height: 82px; border-radius: 12px; border: 2px solid #475569; background: #1e293b; color: #f8fafc; font-weight: 800; font-size: 13.5px; cursor: pointer; display: flex; align-items: center; justify-content: center; text-align: center; padding: 8px; transition: transform .18s, background .18s, border-color .18s; }
+    .card.hidden { background: linear-gradient(135deg, #0c4a6e, #1e293b); color: #38bdf8; font-size: 22px; }
+    .card.open { border-color: #fbbf24; background: #0f172a; transform: scale(1.03); }
+    .card.matched { border-color: #10b981; background: #064e3b; color: #a7f3d0; cursor: default; }
+    .fb { margin-top: 10px; padding: 9px 12px; border-radius: 10px; font-size: 13px; font-weight: 700; display: none; }
+    .fb.ok { display: block; background: #064e3b; color: #a7f3d0; border: 1px solid #10b981; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hud">
+      <div class="title" id="gTitle">🃏 Hafıza ve Kavram Eşleştirme</div>
+      <span id="gStat" style="font-size:12px;font-weight:800;color:#bae6fd;">Eşleşme: 0 / 4 • Hamle: 0</span>
+    </div>
+    <div class="grid" id="grid"></div>
+    <div class="fb" id="fbBox"></div>
+  </div>
+  <script>
+    (function () {
+      const DEFAULT_CFG = {
+        title: "🃏 SI Birimleri Hafıza Oyunu",
+        unitKey: "DEMO",
+        pairs: [
+          { a: "Kütle", b: "kilogram (kg)" },
+          { a: "Sıcaklık", b: "kelvin (K)" },
+          { a: "Akım Şiddeti", b: "amper (A)" },
+          { a: "Işık Şiddeti", b: "kandela (cd)" }
+        ]
+      };
+
+      let cfg = DEFAULT_CFG;
+      let deck = [], flipped = [], matched = 0, moves = 0, mistakes = 0, lock = false, startedAt = Date.now();
+
+      function notifyResize() {
+        window.parent.postMessage({ type: "JJJ_RESIZE", height: Math.max(360, document.body.scrollHeight + 18) }, "*");
+      }
+
+      function setup() {
+        deck = [];
+        (cfg.pairs || []).forEach((p, i) => {
+          deck.push({ pid: i, text: p.a, state: "hidden" });
+          deck.push({ pid: i, text: p.b, state: "hidden" });
+        });
+        for (let i = deck.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [deck[i], deck[j]] = [deck[j], deck[i]];
+        }
+        flipped = []; matched = 0; moves = 0; mistakes = 0; lock = false; startedAt = Date.now();
+        document.getElementById("fbBox").className = "fb";
+        render();
+      }
+
+      function render() {
+        const total = (cfg.pairs || []).length;
+        document.getElementById("gTitle").textContent = cfg.title || "🃏 Hafıza Oyunu";
+        document.getElementById("gStat").textContent = `Eşleşme: ${matched} / ${total} • Hamle: ${moves}`;
+        const g = document.getElementById("grid");
+        g.innerHTML = "";
+        deck.forEach((c, i) => {
+          const b = document.createElement("button");
+          b.type = "button";
+          b.className = "card " + c.state;
+          b.textContent = c.state === "hidden" ? "?" : c.text;
+          b.onclick = () => flip(i);
+          g.appendChild(b);
+        });
+        notifyResize();
+      }
+
+      function flip(i) {
+        if (lock || deck[i].state !== "hidden") return;
+        deck[i].state = "open";
+        flipped.push(i);
+        render();
+        if (flipped.length === 2) {
+          moves++;
+          lock = true;
+          const [i1, i2] = flipped;
+          if (deck[i1].pid === deck[i2].pid) {
+            deck[i1].state = "matched";
+            deck[i2].state = "matched";
+            matched++;
+            flipped = [];
+            lock = false;
+            const total = (cfg.pairs || []).length;
+            window.parent.postMessage({ type: "JJJ_MISSION_STEP", step: matched, total: total }, "*");
+            if (matched === total) {
+              const dur = Math.max(1, Math.round((Date.now() - startedAt) / 1000));
+              const score = Math.max(65, 100 - Math.max(0, mistakes - 2) * 5);
+              const fb = document.getElementById("fbBox");
+              fb.className = "fb ok";
+              fb.textContent = `🎉 Tüm ${total} çifti ${moves} hamlede (${dur} sn) başarıyla eşleştirdin!`;
+              window.parent.postMessage({ type: "JJJ_MISSION_COMPLETE", score: score }, "*");
+              window.parent.postMessage({
+                type: "JJJ_GAME_TELEMETRY",
+                gameType: "memory_match",
+                unitKey: cfg.unitKey || "",
+                score: score,
+                durationSec: dur,
+                mistakes: mistakes,
+                missionsDone: total,
+                totalMissions: total
+              }, "*");
+            }
+            render();
+          } else {
+            mistakes++;
+            setTimeout(() => {
+              deck[i1].state = "hidden";
+              deck[i2].state = "hidden";
+              flipped = [];
+              lock = false;
+              render();
+            }, 720);
+          }
+        }
+      }
+
+      window.addEventListener("message", (ev) => {
+        if (ev.data && ev.data.type === "JJJ_LOAD_GAME_CONFIG" && ev.data.config) {
+          cfg = ev.data.config;
+          setup();
+        }
+      });
+
+      async function boot() {
+        const dataUrl = new URLSearchParams(location.search).get("data");
+        if (dataUrl) {
+          try {
+            const res = await fetch(dataUrl);
+            if (res.ok) cfg = await res.json();
+          } catch (e) {}
+        }
+        setup();
+      }
+      window.addEventListener("load", boot);
+    })();
+  </script>
+</body>
+</html>

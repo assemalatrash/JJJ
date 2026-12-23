@@ -132,6 +132,21 @@
         "hint": "Ampermetre ile ölçülür.",
         "explanation": "Akım şiddeti temel bir niceliktir ve SI birimi amper (A) olarak adlandırılır."
       }
+    },
+    {
+      "id": "P6",
+      "badge": "Oyun • Hafıza Kartları",
+      "title": "SI Birimleri Hafıza ve Eşleştirme Oyunu",
+      "contentHtml": "<p>Kartları çevirerek her temel niceliği doğru SI birimiyle eşleştir!</p>",
+      "activity": {
+        "type": "sandboxGame",
+        "title": "SI Birimleri Hafıza Oyunu",
+        "subtitle": "4 çifti en az hamlede eşleştir",
+        "src": "games/memory-match.html?data=../data/games/g9-fiz-u2a-memory.json",
+        "height": 420,
+        "hint": "KISA MUZ birimleri: kg, cd, K, A, mol, m, s.",
+        "explanation": "Tebrikler! Tüm SI temel nicelik–birim çiftlerini eşleştirdin!"
+      }
     }
   ],
   "assetManifest": [

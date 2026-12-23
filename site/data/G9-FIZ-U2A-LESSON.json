@@ -32,6 +32,42 @@
         "answerIndex": 1,
         "hint": "Farklı laboratuvarların aynı deney sonucunu karşılaştırabilmesi için ne gerekir?",
         "explanation": "SI sistemi, dünyanın her yerindeki bilim insanlarının ölçümleri ortak ve tutarlı bir standartta ifade etmesini sağlar."
+      },
+      "annotatedDiagram": {
+        "title": "Fizik Ölçüm Laboratuvarı — Etiketli Şema (Keşfet veya Test Et!)",
+        "img": "assets/img/g9_fiz_u2a.webp",
+        "labels": [
+          {
+            "x": 22,
+            "y": 46,
+            "label": "Hassas Terazi",
+            "note": "Kütle (kg) temel niceliğini ölçer."
+          },
+          {
+            "x": 44,
+            "y": 24,
+            "label": "Kronometre",
+            "note": "Zaman (s) temel niceliğini ölçer."
+          },
+          {
+            "x": 68,
+            "y": 25,
+            "label": "Termometre",
+            "note": "Sıcaklık (K) temel niceliğini ölçer."
+          },
+          {
+            "x": 81,
+            "y": 45,
+            "label": "Ampermetre",
+            "note": "Akım şiddeti (A) temel niceliğini ölçer."
+          },
+          {
+            "x": 49,
+            "y": 54,
+            "label": "Ölçüm Cetveli",
+            "note": "Uzunluk (m) temel niceliğini ölçer."
+          }
+        ]
       }
     },
     {
@@ -57,6 +93,10 @@
         "answerIndex": 1,
         "hint": "Mini Keşif aracında Sıcaklık ve Işık Şiddeti düğmelerine dokunarak SI birimlerini kontrol et.",
         "explanation": "SI birim sisteminde sıcaklığın birimi kelvin (K), ışık şiddetinin birimi ise kandela (cd) olarak tanımlanır."
+      },
+      "diagram": {
+        "kind": "si_pyramid",
+        "title": "SI 7 Temel Nicelik (KISA MUZ) Haritası"
       }
     },
     {

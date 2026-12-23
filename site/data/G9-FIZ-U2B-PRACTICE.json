@@ -101,6 +101,21 @@
         "hint": "Yön ifadesi taşıyanlar vektöreldir.",
         "explanation": "Sıcaklık ve zaman skaler; kuvvet ve yer çekimi kaynaklı ağırlık vektörel niceliklerdir."
       }
+    },
+    {
+      "id": "P5",
+      "badge": "Oyun • Kavram Yapbozu",
+      "title": "Skaler ve Vektörel Şema Yapbozu",
+      "contentHtml": "<p>Kavram parçalarını doğru açıklama kutularına yerleştirerek yapbozu tamamla!</p>",
+      "activity": {
+        "type": "sandboxGame",
+        "title": "Skaler & Vektörel Yapbozu",
+        "subtitle": "4 parçayı doğru yere yerleştir",
+        "src": "games/diagram-puzzle.html?data=../data/games/g9-fiz-u2b-puzzle.json",
+        "height": 420,
+        "hint": "Yön içerenler vektörel, içermeyenler skalerdir.",
+        "explanation": "Harika! Skaler ve vektörel nicelik yapbozunu başarıyla tamamladın!"
+      }
     }
   ],
   "assetManifest": [

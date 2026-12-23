@@ -1,0 +1,45 @@
+{
+  "title": "🧭 Hareket ve Hareket Türleri Bilgi Labirenti",
+  "unitKey": "G9-FIZ-U2E",
+  "gates": [
+    {
+      "r": 1,
+      "c": 4,
+      "prompt": "Başlangıç noktasına geri dönen sporcunun yer değiştirmesi kaçtır?",
+      "options": [
+        "Alınan yola eşit",
+        "Sıfır (0 m)",
+        "Her zaman pozitif",
+        "Sürate eşit"
+      ],
+      "answerIndex": 1,
+      "explain": "İlk ve son konum aynı olduğu için yer değiştirme 0 m olur."
+    },
+    {
+      "r": 3,
+      "c": 6,
+      "prompt": "Rüzgâr türbini kanatlarının yaptığı temel hareket türü nedir?",
+      "options": [
+        "Öteleme",
+        "Titreşim",
+        "Dönme",
+        "Sarkaç"
+      ],
+      "answerIndex": 2,
+      "explain": "Sabit bir eksen etrafında döndüğü için dönme hareketidir."
+    },
+    {
+      "r": 5,
+      "c": 8,
+      "prompt": "Birim zamandaki hız değişimine ne ad verilir?",
+      "options": [
+        "İvme",
+        "Sürat",
+        "Alınan yol",
+        "Konum"
+      ],
+      "answerIndex": 0,
+      "explain": "İvme birim zamandaki hız değişimidir (m/s²)."
+    }
+  ]
+}

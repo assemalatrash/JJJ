@@ -582,3 +582,38 @@
     boot();
   }
 })();
+
+
+  /* === JJJ v5.0: Game Telemetry Listener (localStorage + Code.gs logGameEvent) === */
+  window.addEventListener("message", function (ev) {
+    if (!ev.data || ev.data.type !== "JJJ_GAME_TELEMETRY") return;
+    try {
+      const payload = ev.data;
+      const storeKey = "jjj_game_telemetry_v5";
+      const list = JSON.parse(localStorage.getItem(storeKey) || "[]");
+      list.push(Object.assign({ ts: new Date().toISOString() }, payload));
+      localStorage.setItem(storeKey, JSON.stringify(list.slice(-150)));
+      const pc = window.PLATFORM_CONFIG || {};
+      if (pc.API_URL && pc.ANALYTICS && pc.ANALYTICS.ENABLE_SHEETS_TELEMETRY) {
+        const prof = (window.AssemEngine && window.AssemEngine.getProfile && window.AssemEngine.getProfile()) || {};
+        fetch(pc.API_URL, {
+          method: "POST",
+          mode: "no-cors",
+          headers: { "Content-Type": "text/plain;charset=utf-8" },
+          body: JSON.stringify({
+            action: "logGameEvent",
+            studentId: prof.id || "anon",
+            studentName: prof.name || "Öğrenci",
+            grade: prof.grade || 9,
+            unitKey: payload.unitKey || "",
+            gameType: payload.gameType || "unknown",
+            score: Number(payload.score || 0),
+            durationSec: Number(payload.durationSec || 0),
+            mistakes: Number(payload.mistakes || 0),
+            missionsDone: Number(payload.missionsDone || 0),
+            totalMissions: Number(payload.totalMissions || 0)
+          })
+        }).catch(function () {});
+      }
+    } catch (e) {}
+  });

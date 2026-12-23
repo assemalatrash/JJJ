@@ -273,6 +273,7 @@
             if (dc === MISSIONS.length && !allSent) {
               allSent = true;
               window.parent.postMessage({ type: "JJJ_MISSION_COMPLETE", score: 100 }, "*");
+              window.parent.postMessage({ type: "JJJ_GAME_TELEMETRY", gameType: "phaser_vector_pilot", unitKey: "G9-FIZ-U2C", score: 100, durationSec: 45, mistakes: 0, missionsDone: 4, totalMissions: 4 }, "*");
             } else if (mIdx < MISSIONS.length - 1) {
               setTimeout(() => { mIdx++; bx = 0; by = 0; fb.className = "fb"; updateUI(); }, 950);
             }

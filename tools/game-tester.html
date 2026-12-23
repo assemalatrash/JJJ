@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>JJJ v5.0 — Oyun Şablonu Test Stüdyosu</title>
+  <style>
+    * { box-sizing: border-box; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+    body { margin: 0; padding: 18px; background: #0b1220; color: #f1f5f9; }
+    .wrap { max-width: 1180px; margin: 0 auto; }
+    .top { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 14px; }
+    .top h1 { margin: 0; font-size: 19px; color: #38bdf8; }
+    .layout { display: grid; grid-template-columns: 1fr 1.45fr; gap: 16px; }
+    @media (max-width: 900px) { .layout { grid-template-columns: 1fr; } }
+    .panel { background: #1e293b; border: 1.5px solid #334155; border-radius: 14px; padding: 14px; }
+    select, textarea { width: 100%; padding: 9px 10px; border-radius: 9px; border: 1.5px solid #475569; background: #0f172a; color: #f8fafc; font-size: 13px; font-family: ui-monospace, monospace; }
+    .btn { padding: 9px 15px; border-radius: 9px; border: none; font-weight: 800; font-size: 13px; cursor: pointer; background: #10b981; color: #052e16; }
+    iframe { width: 100%; min-height: 500px; border: 1.5px solid #334155; border-radius: 12px; background: #0b1220; }
+    .log { margin-top: 10px; background: #0f172a; border: 1px solid #334155; border-radius: 10px; padding: 9px 11px; font-size: 12px; font-family: ui-monospace, monospace; max-height: 140px; overflow-y: auto; color: #a7f3d0; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="top">
+      <h1>🎮 JJJ v5.0 — Oyun Şablonu Test Stüdyosu</h1>
+      <a href="index.html" class="btn" style="background:#0284c7;color:#fff;text-decoration:none;">← Stüdyoya Dön</a>
+    </div>
+    <div class="layout">
+      <div class="panel">
+        <label style="font-size:12px;color:#94a3b8;font-weight:700;">Oyun Şablonu Seç:</label>
+        <select id="tplSel" style="margin:6px 0 10px;">
+          <option value="knowledge-maze">1. Bilgi Labirenti (Phaser 3 — knowledge-maze.html)</option>
+          <option value="escape-lock">2. 3 Kilitli Kaçış Odası (escape-lock.html)</option>
+          <option value="memory-match">3. Hafıza ve Eşleştirme Kartları (memory-match.html)</option>
+          <option value="diagram-puzzle">4. Şema ve Kavram Yapbozu (diagram-puzzle.html)</option>
+        </select>
+        <label style="font-size:12px;color:#94a3b8;font-weight:700;">Oyun JSON Yapılandırması:</label>
+        <textarea id="cfgText" rows="16" style="margin:6px 0 10px;"></textarea>
+        <button type="button" class="btn" id="btnApply" style="width:100%;">🚀 JSON'u Canlı Oyuna Yükle</button>
+        <div class="log" id="evLog">Telemetri olayları burada canlı görünecek...</div>
+      </div>
+      <div class="panel">
+        <iframe id="gameFrame" src="../site/games/knowledge-maze.html"></iframe>
+      </div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const PRESETS = {
+        "knowledge-maze": {
+          title: "🧭 Hareket Türleri Bilgi Labirenti",
+          unitKey: "G9-FIZ-U2E",
+          gates: [
+            { r: 1, c: 4, prompt: "Düz rayda ilerleyen tren hangi hareketi yapar?", options: ["Öteleme", "Titreşim", "Yalnız dönme", "Sarkaç"], answerIndex: 0, explain: "Tüm noktaları aynı yönde ilerlediği için öteleme hareketidir." },
+            { r: 3, c: 6, prompt: "Başladığı noktaya dönen koşucunun yer değiştirmesi kaçtır?", options: ["Alınan yola eşit", "Sıfır (0 m)", "Her zaman pozitif", "Sürate eşit"], answerIndex: 1, explain: "İlk ve son konum çakışırsa yer değiştirme sıfır olur." },
+            { r: 5, c: 8, prompt: "İvmenin SI birim sistemindeki birimi nedir?", options: ["m/s", "m/s²", "N", "kg"], answerIndex: 1, explain: "İvme birim zamandaki hız değişimidir (m/s²)." }
+          ]
+        },
+        "escape-lock": {
+          title: "🔐 4 Temel Kuvvet Kaçış Odası",
+          unitKey: "G9-FIZ-U2D",
+          locks: [
+            { label: "1. Kilit", prompt: "Atom çekirdeğindeki protonları bir arada tutan kuvvet?", options: ["Kütle çekim", "Güçlü nükleer", "Zayıf nükleer", "Sürtünme"], answerIndex: 1, hint: "En şiddetli temel kuvvettir.", explain: "Güçlü nükleer kuvvet çekirdeği bir arada tutar." },
+            { label: "2. Kilit", prompt: "Radyoaktif çekirdek bozunmasından sorumlu kuvvet?", options: ["Zayıf nükleer", "Kütle çekim", "Elektromanyetik", "Güçlü nükleer"], answerIndex: 0, hint: "Kararsız çekirdeklerle ilgilidir.", explain: "Zayıf nükleer kuvvet çekirdek bozunmalarını yönetir." },
+            { label: "3. Kilit", prompt: "Sonsuz menzilli olup yalnızca çekme uygulayan kuvvet?", options: ["Elektromanyetik", "Güçlü nükleer", "Kütle çekim", "Zayıf nükleer"], answerIndex: 2, hint: "Gezegen yörüngelerini belirler.", explain: "Kütle çekim kuvveti yalnızca çekme uygular ve menzili sonsuzdur." }
+          ]
+        },
+        "memory-match": {
+          title: "🃏 SI Temel Birimler Hafıza Oyunu",
+          unitKey: "G9-FIZ-U2A",
+          pairs: [
+            { a: "Kütle", b: "kilogram (kg)" },
+            { a: "Sıcaklık", b: "kelvin (K)" },
+            { a: "Işık Şiddeti", b: "kandela (cd)" },
+            { a: "Akım Şiddeti", b: "amper (A)" }
+          ]
+        },
+        "diagram-puzzle": {
+          title: "🧩 Skaler ve Vektörel Kavram Yapbozu",
+          unitKey: "G9-FIZ-U2B",
+          slots: [
+            { cue: "Sadece sayı ve birimle tanımlanır", answer: "Skaler Nicelik" },
+            { cue: "Sayı, birim ve yön gerektirir", answer: "Vektörel Nicelik" },
+            { cue: "Kuvvetin SI ölçüm aracı", answer: "Dinamometre" },
+            { cue: "Kütlenin SI ölçüm aracı", answer: "Terazi" }
+          ]
+        }
+      };
+
+      const tplSel = document.getElementById("tplSel");
+      const cfgText = document.getElementById("cfgText");
+      const frame = document.getElementById("gameFrame");
+      const evLog = document.getElementById("evLog");
+
+      function loadTemplate() {
+        const key = tplSel.value;
+        cfgText.value = JSON.stringify(PRESETS[key], null, 2);
+        frame.src = `../site/games/${key}.html`;
+        frame.onload = () => {
+          try {
+            frame.contentWindow.postMessage({ type: "JJJ_LOAD_GAME_CONFIG", config: JSON.parse(cfgText.value) }, "*");
+          } catch (e) {}
+        };
+      }
+
+      document.getElementById("btnApply").onclick = () => {
+        try {
+          const parsed = JSON.parse(cfgText.value);
+          frame.contentWindow.postMessage({ type: "JJJ_LOAD_GAME_CONFIG", config: parsed }, "*");
+        } catch (e) {
+          alert("JSON sözdizimi hatası: " + e.message);
+        }
+      };
+
+      window.addEventListener("message", (ev) => {
+        if (ev.data && ev.data.type && String(ev.data.type).startsWith("JJJ_")) {
+          if (ev.data.type === "JJJ_RESIZE") {
+            frame.style.height = Math.max(460, ev.data.height) + "px";
+            return;
+          }
+          evLog.innerHTML = `<div>[${new Date().toLocaleTimeString()}] ${JSON.stringify(ev.data)}</div>` + evLog.innerHTML;
+        }
+      });
+
+      tplSel.onchange = loadTemplate;
+      loadTemplate();
+    })();
+  </script>
+</body>
+</html>

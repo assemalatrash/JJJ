@@ -672,6 +672,21 @@
         ],
         "explanation": "Tebrikler! 1.1 Üslü ve Köklü Gösterimler ünitesinin tüm alıştırmalarını ve performans görevini başarıyla tamamladın! Şimdi 100 puanlık final sınavına geçebilirsin."
       }
+    },
+    {
+      "id": "P18",
+      "badge": "Bonus Oyun • Kaçış Odası",
+      "title": "Üslü ve Köklü 3 Kilitli Kaçış Odası",
+      "contentHtml": "<p>3 kilidi peş peşe açarak ünite kasasını çöz!</p>",
+      "activity": {
+        "type": "sandboxGame",
+        "title": "3 Kilitli Kaçış Odası",
+        "subtitle": "3 şifreyi çöz • Kasayı aç",
+        "src": "games/escape-lock.html?data=../data/games/g9-mat-u1-escape.json",
+        "height": 440,
+        "hint": "İşaret, ortak çarpan ve benzer kök kurallarını kullan.",
+        "explanation": "Harika! Üslü ve köklü ifadelerin 3 kilidini başarıyla açtın!"
+      }
     }
   ],
   "assetManifest": {

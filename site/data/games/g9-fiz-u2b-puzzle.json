@@ -1,0 +1,22 @@
+{
+  "title": "🧩 Skaler & Vektörel Kavram Yapbozu",
+  "unitKey": "G9-FIZ-U2B",
+  "slots": [
+    {
+      "cue": "Sayı ve birim yeterlidir; yön gerekmez",
+      "answer": "Skaler Nicelik"
+    },
+    {
+      "cue": "Sayı, birim ve yön zorunludur",
+      "answer": "Vektörel Nicelik"
+    },
+    {
+      "cue": "Kuvvet ve ağırlık ölçüm aracı",
+      "answer": "Dinamometre"
+    },
+    {
+      "cue": "Zıt yönlü iki kuvvetin bileşkesi",
+      "answer": "Büyükten Küçük Çıkarılır"
+    }
+  ]
+}

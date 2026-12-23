@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Şema ve Etiket Yapbozu — JJJ</title>
+  <style>
+    * { box-sizing: border-box; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+    html, body { margin: 0; padding: 0; max-width: 100%; overflow-x: hidden; background: #0b1220; color: #f1f5f9; }
+    .wrap { padding: 12px; max-width: 760px; margin: 0 auto; }
+    .hud { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; background: #1e293b; border: 1.5px solid #334155; border-radius: 12px; padding: 9px 13px; margin-bottom: 10px; }
+    .title { font-size: 14px; font-weight: 800; color: #34d399; }
+    .board { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; margin-bottom: 12px; }
+    .slot { background: #0f172a; border: 2px dashed #475569; border-radius: 12px; padding: 11px; cursor: pointer; min-height: 76px; transition: all .15s; }
+    .slot.target { border-color: #38bdf8; background: #0c2340; }
+    .slot.filled { border-style: solid; border-color: #10b981; background: #064e3b; }
+    .slot-cue { font-size: 12px; color: #94a3b8; font-weight: 700; margin-bottom: 6px; }
+    .slot-val { font-size: 14.5px; font-weight: 800; color: #fef08a; }
+    .bank { display: flex; gap: 8px; flex-wrap: wrap; background: #1e293b; border: 1.5px solid #334155; border-radius: 12px; padding: 10px; }
+    .chip { padding: 8px 13px; border-radius: 10px; border: 1.5px solid #38bdf8; background: #0f172a; color: #e0f2fe; font-weight: 800; font-size: 13px; cursor: pointer; }
+    .chip.sel { background: #0284c7; color: #fff; transform: scale(1.04); }
+    .chip.used { opacity: 0.35; pointer-events: none; }
+    .fb { margin-top: 10px; padding: 9px 12px; border-radius: 10px; font-size: 13px; font-weight: 700; display: none; }
+    .fb.ok { display: block; background: #064e3b; color: #a7f3d0; border: 1px solid #10b981; }
+    .fb.err { display: block; background: #7f1d1d; color: #fecaca; border: 1px solid #ef4444; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hud">
+      <div class="title" id="gTitle">🧩 Şema ve Kavram Yapbozu</div>
+      <span id="gStat" style="font-size:12px;font-weight:800;color:#bae6fd;">Yerleştirilen: 0 / 4</span>
+    </div>
+    <div style="font-size:12.5px;color:#cbd5e1;margin-bottom:8px;">Aşağıdan bir kavram parçası seç, sonra yukarıdaki doğru açıklama kutusuna dokunarak yapbozu tamamla!</div>
+    <div class="board" id="board"></div>
+    <div class="bank" id="bank"></div>
+    <div class="fb" id="fbBox"></div>
+  </div>
+  <script>
+    (function () {
+      const DEFAULT_CFG = {
+        title: "🧩 Skaler ve Vektörel Yapbozu",
+        unitKey: "DEMO",
+        slots: [
+          { cue: "Sayı + birim yeterlidir; yön gerekmez (Örn: 5 kg)", answer: "Skaler Nicelik" },
+          { cue: "Sayı + birim + yön zorunludur (Örn: 10 N Doğu)", answer: "Vektörel Nicelik" },
+          { cue: "Zıt yönlü iki kuvvetin bileşkesi nasıl bulunur?", answer: "Büyükten Küçük Çıkarılır" },
+          { cue: "7 temel niceliğin (KISA MUZ) tamamı hangi gruptadır?", answer: "Tamamı Skalerdir" }
+        ]
+      };
+
+      let cfg = DEFAULT_CFG;
+      let selectedChip = null, filled = {}, shuffled = [], mistakes = 0, done = false, startedAt = Date.now();
+
+      function notifyResize() {
+        window.parent.postMessage({ type: "JJJ_RESIZE", height: Math.max(380, document.body.scrollHeight + 18) }, "*");
+      }
+
+      function setup() {
+        filled = {}; selectedChip = null; mistakes = 0; done = false; startedAt = Date.now();
+        shuffled = (cfg.slots || []).map((s) => s.answer).sort(() => Math.random() - 0.5);
+        document.getElementById("fbBox").className = "fb";
+        render();
+      }
+
+      function render() {
+        const slots = cfg.slots || [];
+        const cnt = Object.keys(filled).length;
+        document.getElementById("gTitle").textContent = cfg.title || "🧩 Şema Yapbozu";
+        document.getElementById("gStat").textContent = `Yerleştirilen: ${cnt} / ${slots.length}`;
+        const board = document.getElementById("board");
+        board.innerHTML = "";
+        slots.forEach((sl, i) => {
+          const isF = !!filled[i];
+          const d = document.createElement("div");
+          d.className = "slot" + (isF ? " filled" : (selectedChip !== null ? " target" : ""));
+          d.innerHTML = `<div class="slot-cue">${i + 1}. ${sl.cue}</div><div class="slot-val">${isF ? ("✅ " + sl.answer) : "Parçayı buraya yerleştir..."}</div>`;
+          d.onclick = () => placeAt(i);
+          board.appendChild(d);
+        });
+        const bank = document.getElementById("bank");
+        bank.innerHTML = "";
+        const usedAnswers = new Set(Object.values(filled));
+        shuffled.forEach((ans, ci) => {
+          const b = document.createElement("button");
+          b.type = "button";
+          b.className = "chip" + (usedAnswers.has(ans) ? " used" : (selectedChip === ci ? " sel" : ""));
+          b.textContent = ans;
+          b.onclick = () => { selectedChip = ci; render(); };
+          bank.appendChild(b);
+        });
+        notifyResize();
+      }
+
+      function placeAt(si) {
+        if (done || filled[si] || selectedChip === null) return;
+        const slots = cfg.slots || [];
+        const picked = shuffled[selectedChip];
+        const fb = document.getElementById("fbBox");
+        if (picked === slots[si].answer) {
+          filled[si] = picked;
+          selectedChip = null;
+          const cnt = Object.keys(filled).length;
+          fb.className = "fb ok";
+          fb.textContent = `✅ Doğru eşleştirme: "${picked}"`;
+          window.parent.postMessage({ type: "JJJ_MISSION_STEP", step: cnt, total: slots.length }, "*");
+          if (cnt === slots.length) {
+            done = true;
+            const dur = Math.max(1, Math.round((Date.now() - startedAt) / 1000));
+            const score = Math.max(60, 100 - mistakes * 10);
+            fb.textContent = `🎉 Tebrikler! Şema yapbozunu ${dur} saniyede tamamladın!`;
+            window.parent.postMessage({ type: "JJJ_MISSION_COMPLETE", score: score }, "*");
+            window.parent.postMessage({
+              type: "JJJ_GAME_TELEMETRY",
+              gameType: "diagram_puzzle",
+              unitKey: cfg.unitKey || "",
+              score: score,
+              durationSec: dur,
+              mistakes: mistakes,
+              missionsDone: slots.length,
+              totalMissions: slots.length
+            }, "*");
+          }
+          render();
+        } else {
+          mistakes++;
+          fb.className = "fb err";
+          fb.textContent = "❌ Bu parça başka bir açıklamaya ait. Tekrar dene!";
+          notifyResize();
+        }
+      }
+
+      window.addEventListener("message", (ev) => {
+        if (ev.data && ev.data.type === "JJJ_LOAD_GAME_CONFIG" && ev.data.config) {
+          cfg = ev.data.config;
+          setup();
+        }
+      });
+
+      async function boot() {
+        const dataUrl = new URLSearchParams(location.search).get("data");
+        if (dataUrl) {
+          try {
+            const res = await fetch(dataUrl);
+            if (res.ok) cfg = await res.json();
+          } catch (e) {}
+        }
+        setup();
+      }
+      window.addEventListener("load", boot);
+    })();
+  </script>
+</body>
+</html>

@@ -32,6 +32,30 @@
         "answerIndex": 1,
         "hint": "Hareket, seçilen referans noktasına göre değişir.",
         "explanation": "Hareket görecelidir; masa tren içindeki yolcuya göre durgun, dışarıdaki ağaca göre hareketlidir."
+      },
+      "annotatedDiagram": {
+        "title": "Hareket Türleri — Etiketli Şehir Sahnesi",
+        "img": "assets/img/g9_fiz_u2e.webp",
+        "labels": [
+          {
+            "x": 18,
+            "y": 38,
+            "label": "Dönme Hareketi",
+            "note": "Rüzgâr türbini kanatları sabit eksen etrafında döner."
+          },
+          {
+            "x": 47,
+            "y": 46,
+            "label": "Öteleme Hareketi",
+            "note": "Rayda ilerleyen trenin tüm noktaları aynı yönde yer değiştirir."
+          },
+          {
+            "x": 76,
+            "y": 54,
+            "label": "Titreşim Hareketi",
+            "note": "Diyapazon kolları denge konumu etrafında gidip gelir."
+          }
+        ]
       }
     },
     {
@@ -57,6 +81,12 @@
         "answerIndex": 1,
         "hint": "Başladığı noktaya geri döndüğü için yer değiştirmesi sıfırdır!",
         "explanation": "Alınan yol 200 m → Ortalama sürat = 200 / 25 = 8 m/s. Başladığı yere döndüğü için yer değiştirme 0 → Ortalama hız = 0 m/s."
+      },
+      "diagram": {
+        "kind": "motion_path",
+        "title": "Örnek Parkur: İleri 60 m + Geri 20 m",
+        "forwardM": 60,
+        "backM": 20
       }
     },
     {

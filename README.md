@@ -1,23 +1,28 @@
-# JJJ Interactive Self-Learning Platform — v4.4 (Grade 9 Math + Physics)
+# JJJ Interactive Self-Learning Platform — v5.0 (Clean Rebuild: Grade 9 Math + Physics)
 
 **Copyright:** © 2026 Assem Alatrassh. All rights reserved.
 
-## What Is Included in v4.4
-1. **Upgraded Engine (`v4.4.0-JJJ-TR`)**:
-   - Cross-subject **Mini Free Sandbox (`site/js/mini-sandbox.js`)** rendered between every rule/concept and its exercise across both Mathematics and Physics.
-   - Strict mathematical notation hygiene: zero visible `^` outside Desmos code lines, pure stacked vertical fractions, SVG textbook radicals with horizontal overbars, and clean exponent cards without parenthetical hints.
-   - Cache-busting `?v=4.4.0` on CSS/JS assets so updated interactive labs load immediately without stale browser cache.
-   - Full v4.3 suite: Lightweight State Machine, Keyboard Accessibility (`1–4`, `Enter`, `H`, `M`), floating Mute FAB, 1-line explanations, Lottie mascots (with offline SVG fallback), and local + Google Sheets (`backend/Code.gs`) / optional PostHog learning telemetry.
-2. **Grade 9 Mathematics (`G9-MAT-U1`)**:
-   - `1.1 Gerçek Sayıların Üslü ve Köklü Gösterimleri` (`MAT.9.1.1`) — rebuilt with Mini Free Sandboxes, cleaned `Üs Dengesi Atölyesi` (responsive, no clipping, no `(=4)`), pure vertical fraction `Eşlenik Laboratuvarı`, interactive draggable-point SVG graph (`L11`), and Phaser 3 `phaser-radical-runner.html`.
-3. **Grade 9 Physics (`G9-FIZ-U2A` – `G9-FIZ-U2E`) — `2. Ünite: Kuvvet ve Hareket` (`FİZ.9.2.1`–`FİZ.9.2.7`)**:
-   - `G9-FIZ-U2A`: 2.1 Temel ve Türetilmiş Nicelikler (`FİZ.9.2.1`)
-   - `G9-FIZ-U2B`: 2.2 Skaler ve Vektörel Nicelikler (`FİZ.9.2.2`)
-   - `G9-FIZ-U2C`: 2.3 Vektörler: Özellikler ve 2B Toplama (`FİZ.9.2.3`, `FİZ.9.2.4`) — includes **Phaser 3.80 `Vektör Pilotu 2D`** (`site/games/phaser-vector-pilot.html`) + PhET Vector Addition Turkish link (strictly Cartesian, zero trigonometry).
-   - `G9-FIZ-U2D`: 2.4 Doğadaki Temel Kuvvetler (`FİZ.9.2.5`) — qualitative 4-force comparator (zero formulas).
-   - `G9-FIZ-U2E`: 2.5 Hareket ve Hareket Türleri (`FİZ.9.2.6`, `FİZ.9.2.7`) — motion track sandbox & motion types classifier (zero kinematics graphs or acceleration math).
+## What Is New in v5.0
+1. **Universal Visual & Diagram Engine**:
+   - `site/js/diagrams.js`: Parametric scientific SVG generator (2D Cartesian vectors, force balance, motion paths, 4 fundamental forces scale, KISA MUZ SI pyramid).
+   - `site/js/annotated-diagram.js`: Universal interactive **Annotated Diagram** engine for **all subjects** (Biology, Physics, Math, Geography, History, Literature, Religion) with Explore, Show/Hide Labels, and Interactive Label Quiz modes.
+   - `site/js/mini-sandbox.js`: Cross-subject Mini Free Sandbox placed between rules and exercises.
+2. **6 Interactive Game Templates (`site/games/`)**:
+   - `knowledge-maze.html` (Phaser 3.80 + offline Canvas 2D fallback, JSON-driven)
+   - `escape-lock.html` (3-Vault Escape Room, JSON-driven)
+   - `memory-match.html` (3D Flip Cards, JSON-driven)
+   - `diagram-puzzle.html` (Interactive Concept/Diagram Puzzle, JSON-driven)
+   - `phaser-radical-runner.html` & `phaser-vector-pilot.html` (Phaser 3.80 + offline Canvas 2D fallback)
+   - All 6 games emit `JJJ_GAME_TELEMETRY` (`gameType`, `score`, `durationSec`, `mistakes`, `missionsDone`).
+3. **Local Creator Studio (`tools/` — do NOT upload to students)**:
+   - `tools/index.html`: Studio dashboard
+   - `tools/label-editor.html`: Point-and-click `annotatedDiagram` JSON generator for any image/SVG
+   - `tools/game-tester.html`: Live JSON editor & tester for all 4 reusable game templates
+4. **Updated Backend (`backend/Code.gs`) — ACTION REQUIRED**:
+   - Added `OyunAnalitigi` sheet tab + `POST logGameEvent` + `GET getGameAnalytics` endpoints (100% backward-compatible with v4.3).
+   - **To update:** Paste `backend/Code.gs` into your Google Apps Script project and click **Deploy → Manage deployments → Edit → New version → Deploy**.
 
-## Quick Deployment (GitHub Pages / Static Hosting)
-1. Upload the contents of `site/` to your GitHub Pages repository (or any static host such as Netlify / Cloudflare Pages).
-2. *(Optional)* Deploy `backend/Code.gs` as a Google Apps Script Web App to enable cloud progress sync and Google Sheets learning analytics (`OgrenmeAnalitigi` tab).
-3. Run `python3 scripts/verify_platform.py` anytime after adding new units to verify all 9 automated quality checks pass with 0 errors.
+## Publishing
+- Upload only the contents of `site/` to GitHub Pages (or Netlify / Cloudflare Pages).
+- Keep `tools/` locally on your computer for authoring future units.
+- Run `python3 scripts/verify_platform.py` to validate all 10 automated quality checks.

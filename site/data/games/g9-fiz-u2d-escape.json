@@ -1,0 +1,45 @@
+{
+  "title": "🔐 4 Temel Kuvvet Kaçış Odası",
+  "unitKey": "G9-FIZ-U2D",
+  "locks": [
+    {
+      "label": "1. Kilit (Çekirdek)",
+      "prompt": "Proton ve nötronları atom çekirdeğinde bir arada tutan en şiddetli kuvvet?",
+      "options": [
+        "Kütle çekim",
+        "Güçlü nükleer",
+        "Zayıf nükleer",
+        "Elektromanyetik"
+      ],
+      "answerIndex": 1,
+      "hint": "Kısa menzilli ve en güçlü kuvvettir.",
+      "explain": "Güçlü nükleer kuvvet çekirdeği bir arada tutar."
+    },
+    {
+      "label": "2. Kilit (Bozunma)",
+      "prompt": "Kararsız çekirdeklerin radyoaktif bozunmasından sorumlu temel kuvvet?",
+      "options": [
+        "Zayıf nükleer",
+        "Güçlü nükleer",
+        "Elektromanyetik",
+        "Kütle çekim"
+      ],
+      "answerIndex": 0,
+      "hint": "Çekirdek içi dönüşüm ve bozunmalarda etkilidir.",
+      "explain": "Zayıf nükleer kuvvet radyoaktif bozunmaları yönetir."
+    },
+    {
+      "label": "3. Kilit (Evren)",
+      "prompt": "Sonsuz menzilli olup yalnızca çekme özelliği gösteren temel kuvvet?",
+      "options": [
+        "Elektromanyetik",
+        "Güçlü nükleer",
+        "Kütle çekim",
+        "Zayıf nükleer"
+      ],
+      "answerIndex": 2,
+      "hint": "Gezegen yörüngeleri ve gelgit olayından sorumludur.",
+      "explain": "Kütle çekim kuvveti sonsuz menzillidir ve yalnızca çekme uygular."
+    }
+  ]
+}

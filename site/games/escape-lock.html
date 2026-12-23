@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>3 Kilitli Kaçış Odası — JJJ</title>
+  <style>
+    * { box-sizing: border-box; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+    html, body { margin: 0; padding: 0; max-width: 100%; overflow-x: hidden; background: #0b1220; color: #f1f5f9; }
+    .wrap { padding: 12px; max-width: 760px; margin: 0 auto; }
+    .hud { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; background: #1e293b; border: 1.5px solid #334155; border-radius: 12px; padding: 9px 13px; margin-bottom: 12px; }
+    .title { font-size: 14px; font-weight: 800; color: #fbbf24; }
+    .locks-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 12px; }
+    .lock-card { background: #1e293b; border: 2px solid #475569; border-radius: 12px; padding: 10px; text-align: center; transition: all .2s; }
+    .lock-card.active { border-color: #38bdf8; background: #0c2340; }
+    .lock-card.open { border-color: #10b981; background: #064e3b; }
+    .lock-ico { font-size: 24px; }
+    .lock-lbl { font-size: 12px; font-weight: 800; margin-top: 4px; color: #cbd5e1; }
+    .vault { background: #1e293b; border: 1.5px solid #334155; border-radius: 14px; padding: 14px; }
+    .prompt { font-size: 15px; font-weight: 800; color: #fef08a; margin-bottom: 10px; line-height: 1.45; }
+    .opts { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 9px; }
+    .opt { padding: 11px 13px; border-radius: 10px; border: 1.5px solid #475569; background: #0f172a; color: #f1f5f9; font-weight: 700; font-size: 13.5px; cursor: pointer; text-align: left; }
+    .opt:hover { border-color: #38bdf8; background: #0c2340; }
+    .hint-btn { margin-top: 10px; padding: 6px 12px; border-radius: 8px; border: 1px solid #fbbf24; background: transparent; color: #fde68a; font-size: 12px; font-weight: 700; cursor: pointer; }
+    .hint-box { margin-top: 6px; font-size: 12.5px; color: #fde68a; display: none; }
+    .fb { margin-top: 10px; padding: 10px 12px; border-radius: 10px; font-size: 13px; font-weight: 700; display: none; }
+    .fb.ok { display: block; background: #064e3b; color: #a7f3d0; border: 1px solid #10b981; }
+    .fb.err { display: block; background: #7f1d1d; color: #fecaca; border: 1px solid #ef4444; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hud">
+      <div class="title" id="gTitle">🔐 3 Kilitli Kaçış Odası</div>
+      <span id="gStat" style="font-size:12px;font-weight:800;color:#bae6fd;">Kilit 1 / 3</span>
+    </div>
+    <div class="locks-row" id="locksRow"></div>
+    <div class="vault">
+      <div class="prompt" id="vPrompt"></div>
+      <div class="opts" id="vOpts"></div>
+      <button type="button" class="hint-btn" id="btnHint">💡 İpucu Göster</button>
+      <div class="hint-box" id="hintBox"></div>
+      <div class="fb" id="fbBox"></div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const DEFAULT_CFG = {
+        title: "🔐 3 Kilitli Kaçış Odası (Örnek)",
+        unitKey: "DEMO",
+        locks: [
+          { label: "1. Kilit", prompt: "Doğadaki en şiddetli temel kuvvet hangisidir?", options: ["Kütle çekim", "Güçlü nükleer", "Zayıf nükleer", "Elektromanyetik"], answerIndex: 1, hint: "Atom çekirdeğini bir arada tutar.", explain: "Güçlü nükleer kuvvet doğadaki en şiddetli temel kuvvettir." },
+          { label: "2. Kilit", prompt: "Hangi temel kuvvet yalnızca çekme uygular?", options: ["Elektromanyetik", "Kütle çekim", "Zayıf nükleer", "Sürtünme"], answerIndex: 1, hint: "Gezegenleri yörüngede tutan kuvvettir.", explain: "Kütle çekim kuvveti sonsuz menzillidir ve yalnızca çekme uygular." },
+          { label: "3. Kilit", prompt: "Mıknatısların etkileşimi hangi temel kuvvetin sonucudur?", options: ["Güçlü nükleer", "Zayıf nükleer", "Elektromanyetik", "Kütle çekim"], answerIndex: 2, hint: "Elektrik ve manyetizma tek bir temel kuvvettir.", explain: "Elektrik ve manyetik olayların tümü elektromanyetik kuvvetten doğar." }
+        ]
+      };
+
+      let cfg = DEFAULT_CFG;
+      let idx = 0, opened = [], mistakes = 0, done = false, startedAt = Date.now();
+
+      function notifyResize() {
+        window.parent.postMessage({ type: "JJJ_RESIZE", height: Math.max(390, document.body.scrollHeight + 18) }, "*");
+      }
+
+      function render() {
+        const locks = cfg.locks || [];
+        document.getElementById("gTitle").textContent = cfg.title || "🔐 3 Kilitli Kaçış Odası";
+        document.getElementById("gStat").textContent = done ? "Tüm Kilitler Açıldı ✓" : `Kilit ${idx + 1} / ${locks.length}`;
+        const row = document.getElementById("locksRow");
+        row.innerHTML = "";
+        locks.forEach((lk, i) => {
+          const isOpen = !!opened[i];
+          const d = document.createElement("div");
+          d.className = "lock-card" + (isOpen ? " open" : (i === idx && !done ? " active" : ""));
+          d.innerHTML = `<div class="lock-ico">${isOpen ? "🔓" : "🔒"}</div><div class="lock-lbl">${lk.label || ("Kilit " + (i + 1))}</div>`;
+          row.appendChild(d);
+        });
+
+        const promptEl = document.getElementById("vPrompt");
+        const optsEl = document.getElementById("vOpts");
+        const hintBtn = document.getElementById("btnHint");
+        const hintBox = document.getElementById("hintBox");
+        hintBox.style.display = "none";
+
+        if (done) {
+          promptEl.textContent = "🎉 Kasa tamamen açıldı! Tüm şifreleri başarıyla çözdün!";
+          optsEl.innerHTML = "";
+          hintBtn.style.display = "none";
+          notifyResize();
+          return;
+        }
+        hintBtn.style.display = "inline-block";
+        const cur = locks[idx];
+        promptEl.textContent = cur.prompt;
+        hintBox.textContent = "💡 " + (cur.hint || "Kuralı hatırlayıp eleme yap.");
+        optsEl.innerHTML = "";
+        cur.options.forEach((op, oi) => {
+          const b = document.createElement("button");
+          b.type = "button"; b.className = "opt";
+          b.textContent = `${oi + 1}) ${op}`;
+          b.onclick = () => pick(oi);
+          optsEl.appendChild(b);
+        });
+        notifyResize();
+      }
+
+      function pick(oi) {
+        if (done) return;
+        const locks = cfg.locks || [];
+        const cur = locks[idx];
+        const fb = document.getElementById("fbBox");
+        if (oi === cur.answerIndex) {
+          opened[idx] = true;
+          const openCount = opened.filter(Boolean).length;
+          fb.className = "fb ok";
+          fb.textContent = "✅ Kilit açıldı! " + (cur.explain || "");
+          window.parent.postMessage({ type: "JJJ_MISSION_STEP", step: openCount, total: locks.length }, "*");
+          if (openCount >= locks.length) {
+            done = true;
+            const dur = Math.max(1, Math.round((Date.now() - startedAt) / 1000));
+            const score = Math.max(60, 100 - mistakes * 10);
+            window.parent.postMessage({ type: "JJJ_MISSION_COMPLETE", score: score }, "*");
+            window.parent.postMessage({
+              type: "JJJ_GAME_TELEMETRY",
+              gameType: "escape_lock",
+              unitKey: cfg.unitKey || "",
+              score: score,
+              durationSec: dur,
+              mistakes: mistakes,
+              missionsDone: locks.length,
+              totalMissions: locks.length
+            }, "*");
+            render();
+          } else {
+            idx++;
+            setTimeout(() => { render(); }, 650);
+          }
+        } else {
+          mistakes++;
+          fb.className = "fb err";
+          fb.textContent = "❌ Şifre hatalı! İpucuna göz atıp tekrar dene.";
+          notifyResize();
+        }
+      }
+
+      document.getElementById("btnHint").onclick = () => {
+        const hb = document.getElementById("hintBox");
+        hb.style.display = hb.style.display === "block" ? "none" : "block";
+        notifyResize();
+      };
+
+      window.addEventListener("message", (ev) => {
+        if (ev.data && ev.data.type === "JJJ_LOAD_GAME_CONFIG" && ev.data.config) {
+          cfg = ev.data.config;
+          idx = 0; opened = []; mistakes = 0; done = false; startedAt = Date.now();
+          document.getElementById("fbBox").className = "fb";
+          render();
+        }
+      });
+
+      async function boot() {
+        const dataUrl = new URLSearchParams(location.search).get("data");
+        if (dataUrl) {
+          try {
+            const res = await fetch(dataUrl);
+            if (res.ok) cfg = await res.json();
+          } catch (e) {}
+        }
+        render();
+      }
+      window.addEventListener("load", boot);
+    })();
+  </script>
+</body>
+</html>

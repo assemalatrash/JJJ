@@ -8,7 +8,7 @@ window.PLATFORM_CONFIG = {
   BRAND_NAME: "JJJ",
   PLATFORM_TITLE: "JJJ — Etkileşimli Öğrenme ve Macera Platformu",
   COPYRIGHT_TEXT: "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
-  VERSION: "4.4.0-JJJ-TR",
+  VERSION: "5.0.0-JJJ-TR",
 
   // GitHub Deposu Ayarları (Kendi GitHub kullanıcı adınızı ve depo adınızı buraya yazın)
   GITHUB_OWNER: "KULLANICI_ADINIZ",

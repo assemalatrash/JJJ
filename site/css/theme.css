@@ -3148,3 +3148,47 @@ html[data-theme="dark"] .katex { color: #f1f5f9; }
 .jjj-vfrac .jjj-vn { padding: 0 4px 2px; border-bottom: 2px solid currentColor; }
 .jjj-vfrac .jjj-vd { padding: 2px 4px 0; }
 .sandbox-game-card, .sandbox-game-frame { max-width: 100% !important; overflow-x: hidden !important; }
+
+
+/* === JJJ v5.0: Universal Interactive Annotated Diagram (annotatedDiagram) === */
+.jjj-ad-wrap {
+  margin: 14px 0;
+  background: linear-gradient(135deg, #0f172a 0%, #172554 100%);
+  border: 1.5px solid #38bdf8;
+  border-radius: 16px;
+  padding: 14px 16px;
+  color: #f1f5f9;
+}
+.jjj-ad-head {
+  display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 10px;
+}
+.jjj-ad-title { font-size: 14.5px; font-weight: 800; color: #38bdf8; }
+.jjj-ad-btns { display: flex; gap: 6px; flex-wrap: wrap; }
+.jjj-ad-prompt {
+  margin-bottom: 8px; padding: 8px 12px; border-radius: 10px;
+  background: #78350f; color: #fef3c7; font-size: 13px; font-weight: 700;
+}
+.jjj-ad-stage {
+  position: relative; border-radius: 12px; overflow: hidden; border: 1.5px solid #334155; background: #0b1220;
+}
+.jjj-ad-img { width: 100%; height: auto; display: block; }
+.jjj-ad-pins { position: absolute; inset: 0; }
+.jjj-ad-pin {
+  position: absolute; transform: translate(-50%, -50%);
+  display: inline-flex; align-items: center; gap: 5px;
+  background: rgba(15, 23, 42, 0.9); border: 2px solid #38bdf8; color: #f8fafc;
+  border-radius: 999px; padding: 3px 8px 3px 3px; cursor: pointer;
+  font-size: 11.5px; font-weight: 800; box-shadow: 0 4px 12px rgba(0,0,0,0.45);
+  transition: transform .15s, border-color .15s;
+}
+.jjj-ad-pin:hover, .jjj-ad-pin.active { border-color: #fbbf24; transform: translate(-50%, -50%) scale(1.08); z-index: 5; }
+.jjj-ad-dot {
+  width: 22px; height: 22px; border-radius: 999px; background: #0284c7; color: #fff;
+  display: inline-flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 900;
+}
+.jjj-ad-pin.active .jjj-ad-dot { background: #f59e0b; color: #0b1220; }
+.jjj-ad-tag { padding-right: 4px; white-space: nowrap; }
+.jjj-ad-info {
+  margin-top: 10px; padding: 9px 12px; border-radius: 10px;
+  background: #0b1220; border: 1px solid #334155; font-size: 13px; color: #e2e8f0; line-height: 1.45;
+}

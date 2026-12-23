@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bilgi Labirenti — JJJ Phaser 3</title>
+  <style>
+    * { box-sizing: border-box; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+    html, body { margin: 0; padding: 0; max-width: 100%; overflow-x: hidden; background: #0b1220; color: #f1f5f9; }
+    .wrap { padding: 12px; max-width: 760px; margin: 0 auto; }
+    .hud { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; background: #1e293b; border: 1.5px solid #334155; border-radius: 12px; padding: 8px 12px; margin-bottom: 10px; }
+    .title { font-size: 14px; font-weight: 800; color: #38bdf8; }
+    .pill { padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 800; background: #0c4a6e; color: #bae6fd; }
+    .pill.done { background: #064e3b; color: #a7f3d0; }
+    .stage { background: #0f172a; border: 1.5px solid #334155; border-radius: 14px; padding: 8px; display: flex; justify-content: center; }
+    canvas { display: block; max-width: 100%; height: auto; border-radius: 8px; }
+    .dpad { display: flex; gap: 6px; justify-content: center; margin-top: 10px; flex-wrap: wrap; }
+    .dbtn { width: 46px; height: 42px; border-radius: 10px; border: 1.5px solid #475569; background: #1e293b; color: #f8fafc; font-size: 18px; font-weight: 800; cursor: pointer; }
+    .dbtn:active { background: #0284c7; border-color: #38bdf8; }
+    .qmodal { margin-top: 10px; background: #1e293b; border: 2px solid #fbbf24; border-radius: 14px; padding: 12px; display: none; }
+    .qmodal.show { display: block; }
+    .qprompt { font-size: 14px; font-weight: 800; color: #fef08a; margin-bottom: 8px; }
+    .qopts { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 8px; }
+    .qopt { padding: 9px 11px; border-radius: 10px; border: 1.5px solid #475569; background: #0f172a; color: #e2e8f0; font-weight: 700; font-size: 13px; cursor: pointer; text-align: left; }
+    .qopt:hover { border-color: #38bdf8; background: #0c2340; }
+    .fb { margin-top: 8px; padding: 9px 12px; border-radius: 10px; font-size: 13px; font-weight: 700; display: none; }
+    .fb.ok { display: block; background: #064e3b; color: #a7f3d0; border: 1px solid #10b981; }
+    .fb.err { display: block; background: #7f1d1d; color: #fecaca; border: 1px solid #ef4444; }
+  </style>
+  <script src="https://cdn.jsdelivr.net/npm/phaser@3.80.1/dist/phaser.min.js" defer></script>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hud">
+      <div class="title" id="gTitle">🧭 Bilgi Labirenti</div>
+      <span class="pill" id="engTag">Motor: Yükleniyor...</span>
+      <span class="pill" id="gateTag">Kapı: 0 / 3</span>
+    </div>
+    <div class="stage" id="mazeMount"></div>
+    <div class="dpad">
+      <button type="button" class="dbtn" data-dir="left">◀</button>
+      <button type="button" class="dbtn" data-dir="up">▲</button>
+      <button type="button" class="dbtn" data-dir="down">▼</button>
+      <button type="button" class="dbtn" data-dir="right">▶</button>
+    </div>
+    <div class="qmodal" id="qModal">
+      <div class="qprompt" id="qPrompt"></div>
+      <div class="qopts" id="qOpts"></div>
+    </div>
+    <div class="fb" id="fbBox"></div>
+  </div>
+  <script>
+    (function () {
+      const DEFAULT_CFG = {
+        title: "🧭 Bilgi Labirenti (Örnek)",
+        unitKey: "DEMO",
+        gates: [
+          { r: 1, c: 4, prompt: "SI sisteminde zaman birimi nedir?", options: ["Saat", "Saniye (s)", "Dakika", "Gün"], answerIndex: 1, explain: "Zamanın SI birimi saniyedir (s)." },
+          { r: 3, c: 6, prompt: "Hangisi vektörel bir niceliktir?", options: ["Kütle", "Sıcaklık", "Yer değiştirme", "Alınan yol"], answerIndex: 2, explain: "Yer değiştirme yönlü olduğu için vektöreldir." },
+          { r: 5, c: 8, prompt: "Sallanan gitar telinin hareket türü nedir?", options: ["Titreşim", "Öteleme", "Dönme", "Yuvarlanma"], answerIndex: 0, explain: "Gitar teli denge konumu etrafında titreşim yapar." }
+        ]
+      };
+
+      // 7x11 grid: 1=wall, 0=path, 9=goal
+      const GRID = [
+        [1,1,1,1,1,1,1,1,1,1,1],
+        [1,0,0,0,0,0,1,0,0,0,1],
+        [1,0,1,1,1,0,1,0,1,0,1],
+        [1,0,0,0,1,0,0,0,1,0,1],
+        [1,1,1,0,1,1,1,0,1,0,1],
+        [1,0,0,0,0,0,0,0,0,9,1],
+        [1,1,1,1,1,1,1,1,1,1,1]
+      ];
+      const ROWS = 7, COLS = 11, CELL = 44, W = COLS * CELL, H = ROWS * CELL;
+
+      let cfg = DEFAULT_CFG;
+      let player = { r: 1, c: 1 };
+      let unlocked = {};
+      let pendingGate = null;
+      let mistakes = 0;
+      let startedAt = Date.now();
+      let completed = false;
+      let phaserScene = null;
+      let fallbackCanvas = null;
+
+      function notifyResize() {
+        window.parent.postMessage({ type: "JJJ_RESIZE", height: Math.max(460, document.body.scrollHeight + 18) }, "*");
+      }
+
+      function gateAt(r, c) {
+        return (cfg.gates || []).findIndex((g) => g.r === r && g.c === c);
+      }
+
+      function updateHud() {
+        const total = (cfg.gates || []).length;
+        const done = Object.keys(unlocked).length;
+        document.getElementById("gTitle").textContent = cfg.title || "🧭 Bilgi Labirenti";
+        const tag = document.getElementById("gateTag");
+        tag.textContent = completed ? `Tamamlandı ✓ (${done}/${total})` : `Kapı: ${done} / ${total}`;
+        tag.className = completed ? "pill done" : "pill";
+        draw();
+        notifyResize();
+      }
+
+      function openGateModal(gi) {
+        pendingGate = gi;
+        const g = cfg.gates[gi];
+        document.getElementById("qPrompt").textContent = `🔐 Kilitli Kapı ${gi + 1}: ${g.prompt}`;
+        const wrap = document.getElementById("qOpts");
+        wrap.innerHTML = "";
+        g.options.forEach((op, oi) => {
+          const b = document.createElement("button");
+          b.type = "button"; b.className = "qopt";
+          b.textContent = `${String.fromCharCode(65 + oi)}) ${op}`;
+          b.onclick = () => {
+            const fb = document.getElementById("fbBox");
+            if (oi === g.answerIndex) {
+              unlocked[gi] = true;
+              pendingGate = null;
+              document.getElementById("qModal").classList.remove("show");
+              player = { r: g.r, c: g.c };
+              fb.className = "fb ok";
+              fb.textContent = "✅ Kapı açıldı! " + (g.explain || "");
+              window.parent.postMessage({ type: "JJJ_MISSION_STEP", step: Object.keys(unlocked).length, total: cfg.gates.length }, "*");
+              updateHud();
+            } else {
+              mistakes++;
+              fb.className = "fb err";
+              fb.textContent = "❌ Yanlış anahtar! Tekrar dene.";
+              notifyResize();
+            }
+          };
+          wrap.appendChild(b);
+        });
+        document.getElementById("qModal").classList.add("show");
+        notifyResize();
+      }
+
+      function tryMove(dr, dc) {
+        if (completed || pendingGate !== null) return;
+        const nr = player.r + dr, nc = player.c + dc;
+        if (nr < 0 || nr >= ROWS || nc < 0 || nc >= COLS) return;
+        if (GRID[nr][nc] === 1) return;
+        const gi = gateAt(nr, nc);
+        if (gi >= 0 && !unlocked[gi]) {
+          openGateModal(gi);
+          return;
+        }
+        player = { r: nr, c: nc };
+        if (GRID[nr][nc] === 9) {
+          const total = (cfg.gates || []).length;
+          const done = Object.keys(unlocked).length;
+          if (done < total) {
+            const fb = document.getElementById("fbBox");
+            fb.className = "fb err";
+            fb.textContent = `Çıkışa ulaşmadan önce tüm ${total} bilgi kapısını açmalısın! (${done}/${total})`;
+            updateHud();
+            return;
+          }
+          completed = true;
+          const dur = Math.max(1, Math.round((Date.now() - startedAt) / 1000));
+          const score = Math.max(60, 100 - mistakes * 10);
+          const fb = document.getElementById("fbBox");
+          fb.className = "fb ok";
+          fb.textContent = `🎉 Tebrikler! Labirenti ${dur} saniyede tamamladın!`;
+          window.parent.postMessage({ type: "JJJ_MISSION_COMPLETE", score: score }, "*");
+          window.parent.postMessage({
+            type: "JJJ_GAME_TELEMETRY",
+            gameType: "knowledge_maze",
+            unitKey: cfg.unitKey || "",
+            score: score,
+            durationSec: dur,
+            mistakes: mistakes,
+            missionsDone: total,
+            totalMissions: total
+          }, "*");
+        }
+        updateHud();
+      }
+
+      function drawCanvas(ctx) {
+        ctx.fillStyle = "#0b1220";
+        ctx.fillRect(0, 0, W, H);
+        for (let r = 0; r < ROWS; r++) {
+          for (let c = 0; c < COLS; c++) {
+            const x = c * CELL, y = r * CELL;
+            if (GRID[r][c] === 1) {
+              ctx.fillStyle = "#1e293b";
+              ctx.fillRect(x + 1, y + 1, CELL - 2, CELL - 2);
+              ctx.strokeStyle = "#334155";
+              ctx.strokeRect(x + 1, y + 1, CELL - 2, CELL - 2);
+            } else {
+              ctx.fillStyle = "#0f172a";
+              ctx.fillRect(x, y, CELL, CELL);
+            }
+            if (GRID[r][c] === 9) {
+              ctx.fillStyle = "#10b981";
+              ctx.beginPath(); ctx.arc(x + CELL / 2, y + CELL / 2, 13, 0, Math.PI * 2); ctx.fill();
+              ctx.fillStyle = "#052e16"; ctx.font = "bold 14px system-ui"; ctx.textAlign = "center";
+              ctx.fillText("★", x + CELL / 2, y + CELL / 2 + 5);
+            }
+          }
+        }
+        (cfg.gates || []).forEach((g, i) => {
+          const x = g.c * CELL + CELL / 2, y = g.r * CELL + CELL / 2;
+          ctx.fillStyle = unlocked[i] ? "#065f46" : "#b45309";
+          ctx.fillRect(g.c * CELL + 6, g.r * CELL + 6, CELL - 12, CELL - 12);
+          ctx.fillStyle = "#fff"; ctx.font = "bold 13px system-ui"; ctx.textAlign = "center";
+          ctx.fillText(unlocked[i] ? "✓" : String(i + 1), x, y + 5);
+        });
+        const px = player.c * CELL + CELL / 2, py = player.r * CELL + CELL / 2;
+        ctx.fillStyle = "#38bdf8";
+        ctx.beginPath(); ctx.arc(px, py, 14, 0, Math.PI * 2); ctx.fill();
+        ctx.strokeStyle = "#f8fafc"; ctx.lineWidth = 2.5; ctx.stroke();
+      }
+
+      function drawPhaser() {
+        if (!phaserScene || !phaserScene.gfx) return;
+        const g = phaserScene.gfx;
+        g.clear();
+        for (let r = 0; r < ROWS; r++) {
+          for (let c = 0; c < COLS; c++) {
+            const x = c * CELL, y = r * CELL;
+            if (GRID[r][c] === 1) {
+              g.fillStyle(0x1e293b, 1); g.fillRect(x + 1, y + 1, CELL - 2, CELL - 2);
+              g.lineStyle(1, 0x334155, 1); g.strokeRect(x + 1, y + 1, CELL - 2, CELL - 2);
+            } else {
+              g.fillStyle(0x0f172a, 1); g.fillRect(x, y, CELL, CELL);
+            }
+            if (GRID[r][c] === 9) {
+              g.fillStyle(0x10b981, 1); g.fillCircle(x + CELL / 2, y + CELL / 2, 13);
+            }
+          }
+        }
+        (cfg.gates || []).forEach((gt, i) => {
+          g.fillStyle(unlocked[i] ? 0x065f46 : 0xb45309, 1);
+          g.fillRect(gt.c * CELL + 6, gt.r * CELL + 6, CELL - 12, CELL - 12);
+        });
+        const px = player.c * CELL + CELL / 2, py = player.r * CELL + CELL / 2;
+        g.fillStyle(0x38bdf8, 1); g.fillCircle(px, py, 14);
+        g.lineStyle(2.5, 0xf8fafc, 1); g.strokeCircle(px, py, 14);
+      }
+
+      function draw() {
+        if (phaserScene) drawPhaser();
+        else if (fallbackCanvas) drawCanvas(fallbackCanvas.getContext("2d"));
+      }
+
+      document.querySelectorAll(".dbtn").forEach((b) => {
+        b.onclick = () => {
+          const d = b.dataset.dir;
+          if (d === "up") tryMove(-1, 0);
+          if (d === "down") tryMove(1, 0);
+          if (d === "left") tryMove(0, -1);
+          if (d === "right") tryMove(0, 1);
+        };
+      });
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "ArrowUp" || e.key === "w") { e.preventDefault(); tryMove(-1, 0); }
+        else if (e.key === "ArrowDown" || e.key === "s") { e.preventDefault(); tryMove(1, 0); }
+        else if (e.key === "ArrowLeft" || e.key === "a") { e.preventDefault(); tryMove(0, -1); }
+        else if (e.key === "ArrowRight" || e.key === "d") { e.preventDefault(); tryMove(0, 1); }
+      });
+
+      window.addEventListener("message", (ev) => {
+        if (ev.data && ev.data.type === "JJJ_LOAD_GAME_CONFIG" && ev.data.config) {
+          cfg = ev.data.config;
+          player = { r: 1, c: 1 }; unlocked = {}; pendingGate = null; mistakes = 0; completed = false; startedAt = Date.now();
+          document.getElementById("qModal").classList.remove("show");
+          document.getElementById("fbBox").className = "fb";
+          updateHud();
+        }
+      });
+
+      async function boot() {
+        const dataUrl = new URLSearchParams(location.search).get("data");
+        if (dataUrl) {
+          try {
+            const res = await fetch(dataUrl);
+            if (res.ok) cfg = await res.json();
+          } catch (e) {}
+        }
+        const mount = document.getElementById("mazeMount");
+        if (window.Phaser && window.Phaser.Game) {
+          document.getElementById("engTag").textContent = "Motor: Phaser 3.80";
+          new Phaser.Game({
+            type: Phaser.CANVAS, width: W, height: H, parent: mount, backgroundColor: "#0b1220",
+            scene: {
+              create: function () {
+                phaserScene = this;
+                this.gfx = this.add.graphics();
+                updateHud();
+              }
+            }
+          });
+        } else {
+          document.getElementById("engTag").textContent = "Motor: Çevrimdışı Canvas 2D";
+          fallbackCanvas = document.createElement("canvas");
+          fallbackCanvas.width = W; fallbackCanvas.height = H;
+          mount.appendChild(fallbackCanvas);
+          updateHud();
+        }
+      }
+
+      window.addEventListener("load", boot);
+    })();
+  </script>
+</body>
+</html>

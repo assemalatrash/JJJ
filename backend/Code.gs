@@ -385,6 +385,31 @@ function doGet(e) {
       return jsonOut_({ ok: true, progress: matchedProg, recentResults: matchedRes });
     }
 
+
+    if (action === "getGameAnalytics") {
+      const sh = ss.getSheetByName(SHEET_GAME_ANALYTICS);
+      if (!sh) return jsonOut({ ok: true, events: [], summary: {} });
+      const rows = sh.getDataRange().getValues();
+      const events = [];
+      const summary = {};
+      for (let i = 1; i < rows.length; i++) {
+        const r = rows[i];
+        const gt = String(r[5] || "unknown");
+        if (!summary[gt]) summary[gt] = { plays: 0, totalScore: 0, totalDurationSec: 0, totalMistakes: 0 };
+        summary[gt].plays++;
+        summary[gt].totalScore += Number(r[6] || 0);
+        summary[gt].totalDurationSec += Number(r[7] || 0);
+        summary[gt].totalMistakes += Number(r[8] || 0);
+        events.push({
+          timestamp: r[0], studentId: r[1], studentName: r[2], grade: r[3],
+          unitKey: r[4], gameType: gt, score: Number(r[6] || 0),
+          durationSec: Number(r[7] || 0), mistakes: Number(r[8] || 0),
+          missionsDone: Number(r[9] || 0), totalMissions: Number(r[10] || 0)
+        });
+      }
+      return jsonOut({ ok: true, totalEvents: events.length, summary: summary, recent: events.slice(-50) });
+    }
+
     if (action === "getLearningAnalytics") {
       const sh = ss.getSheetByName(SHEET_LEARNING_ANALYTICS);
       if (!sh) return jsonOut_({ ok: true, total: 0, hardest: [] });
@@ -693,6 +718,29 @@ function doPost(e) {
         actSh.appendRow([today, studentId, sanitizeCell_(grade), pageType, unitKey, evt]);
       }
       return jsonOut_({ ok: true, savedAt: now });
+    }
+
+
+    if (action === "logGameEvent") {
+      let sh = ss.getSheetByName(SHEET_GAME_ANALYTICS);
+      if (!sh) {
+        sh = ss.insertSheet(SHEET_GAME_ANALYTICS);
+        sh.appendRow(["Timestamp", "StudentId", "StudentName", "Grade", "UnitKey", "GameType", "Score", "DurationSec", "Mistakes", "MissionsDone", "TotalMissions"]);
+      }
+      sh.appendRow([
+        new Date().toISOString(),
+        String(body.studentId || "anon"),
+        String(body.studentName || "Öğrenci"),
+        String(body.grade || ""),
+        String(body.unitKey || ""),
+        String(body.gameType || "unknown"),
+        Number(body.score || 0),
+        Number(body.durationSec || 0),
+        Number(body.mistakes || 0),
+        Number(body.missionsDone || 0),
+        Number(body.totalMissions || 0)
+      ]);
+      return jsonOut({ ok: true, logged: true, sheet: SHEET_GAME_ANALYTICS });
     }
 
     if (action === "logLearningEvent") {

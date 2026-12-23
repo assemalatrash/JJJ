@@ -85,6 +85,21 @@
         "hint": "Hız değişimi yoksa ivme kaç olur?",
         "explanation": "Doğru! Hız değişmediği (Δv = 0) için ivme sıfırdır."
       }
+    },
+    {
+      "id": "P5",
+      "badge": "Oyun • Phaser 3 Labirenti",
+      "title": "Hareket ve Hareket Türleri Bilgi Labirenti",
+      "contentHtml": "<p>Phaser 3 tabanlı labirentte ok tuşları veya yön butonlarıyla ilerle, 3 bilgi kapısını aç ve çıkış yıldızına ulaş!</p>",
+      "activity": {
+        "type": "sandboxGame",
+        "title": "Bilgi Labirenti (Phaser 3)",
+        "subtitle": "3 bilgi kapısını aç • Çıkışa ulaş",
+        "src": "games/knowledge-maze.html?data=../data/games/g9-fiz-u2e-maze.json",
+        "height": 520,
+        "hint": "Ok tuşları / WASD veya alttaki yön butonlarıyla hareket et.",
+        "explanation": "Süper! Hareket kavramları ve hareket türleri labirentini başarıyla tamamladın!"
+      }
     }
   ],
   "assetManifest": [

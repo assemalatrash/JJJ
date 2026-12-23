@@ -100,6 +100,21 @@
         "hint": "Elektrik yükleri ve atomlar arası temas kuvvetleri hangi gruptadır?",
         "explanation": "Elektriklenme, manyetizma ve yüzeyler arası sürtünmenin tümü elektromanyetik kuvvet kaynaklıdır."
       }
+    },
+    {
+      "id": "P4",
+      "badge": "Oyun • Kaçış Odası",
+      "title": "4 Temel Kuvvet Kaçış Odası",
+      "contentHtml": "<p>3 kilidi doğru temel kuvvet şifreleriyle aç!</p>",
+      "activity": {
+        "type": "sandboxGame",
+        "title": "4 Temel Kuvvet Kaçış Odası",
+        "subtitle": "3 kilidi çöz ve kasayı aç",
+        "src": "games/escape-lock.html?data=../data/games/g9-fiz-u2d-escape.json",
+        "height": 440,
+        "hint": "Şiddet sırası: Güçlü Nükleer > Elektromanyetik > Zayıf Nükleer > Kütle Çekim.",
+        "explanation": "Harika! Doğadaki 4 temel kuvvetin tüm kilitlerini açtın!"
+      }
     }
   ],
   "assetManifest": [

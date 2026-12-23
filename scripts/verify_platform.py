@@ -214,7 +214,7 @@ def check_5_sandbox_and_engine_rules():
                 sg_count += 1
                 html = act.get("html") or ""
                 if not html and act.get("src"):
-                    src_p = SITE / str(act.get("src")).lstrip("/")
+                    src_p = SITE / str(act.get("src")).split("?")[0].lstrip("/")
                     if src_p.exists(): html = src_p.read_text(encoding="utf-8", errors="ignore")
                 if "JJJ_MISSION_STEP" not in html or "JJJ_MISSION_COMPLETE" not in html:
                     fail(f"{jf.name}:{s.get('id')} sandboxGame missing postMessage protocol")
@@ -303,7 +303,7 @@ def check_7_universal_quality_gates():
         ok("All matchPairs right-hand targets are 100% unique")
 
 def main():
-    print("JJJ Platform v4.4 — Automated Verification Suite (9 Checks)")
+    print("JJJ Platform v5.0 — Automated Verification Suite (10 Checks)")
     check_1_json_and_quiz()
     check_2_syntax()
     check_3_katex_offline()
@@ -371,7 +371,7 @@ def main():
     print(f"Summary: {len(errors)} error(s), {len(warnings)} warning(s)")
     if errors:
         sys.exit(1)
-    print("ALL 9 AUTOMATED CHECKS PASSED 100%!")
+    print("ALL 10 AUTOMATED CHECKS PASSED 100%!")
 
 
 if __name__ == "__main__":
@@ -438,3 +438,44 @@ for _u in _mf.get("units", []):
 
 if q9_ok:
     ok(f"v4.4 QA Gate PASSED (0 forbidden carets, 0 (=4) chips, 0 slash-ratio cards, {mini_sb_count} miniSandbox labs, 2 Phaser 3 games)")
+
+
+# === CHECK 10: v5.0 Studio, Diagrams, Annotated Diagrams, 6 Games & Code.gs Game Telemetry ===
+print("\n[10] Checking v5.0 Architecture (Diagrams, Annotated Diagrams, 6 Games, Tools & Code.gs)...")
+q10_ok = True
+for rel in [
+    "site/js/diagrams.js",
+    "site/js/annotated-diagram.js",
+    "site/games/knowledge-maze.html",
+    "site/games/escape-lock.html",
+    "site/games/memory-match.html",
+    "site/games/diagram-puzzle.html",
+    "site/games/phaser-radical-runner.html",
+    "site/games/phaser-vector-pilot.html",
+    "tools/index.html",
+    "tools/label-editor.html",
+    "tools/game-tester.html"
+]:
+    if not os.path.exists(os.path.join(ROOT, rel)):
+        fail(f"Missing v5.0 file: {rel}")
+        q10_ok = False
+
+gcfg_dir = os.path.join(DATA, "games")
+gcfgs = [x for x in os.listdir(gcfg_dir) if x.endswith(".json")] if os.path.isdir(gcfg_dir) else []
+for gf in gcfgs:
+    try:
+        json.load(open(os.path.join(gcfg_dir, gf), encoding="utf-8"))
+    except Exception as ex:
+        fail(f"Invalid game config JSON {gf}: {ex}")
+        q10_ok = False
+if len(gcfgs) < 5:
+    fail(f"Expected >= 5 game JSON configs in site/data/games/, found {len(gcfgs)}")
+    q10_ok = False
+
+cgs_txt = open(os.path.join(ROOT, "backend", "Code.gs"), encoding="utf-8").read()
+if "SHEET_GAME_ANALYTICS" not in cgs_txt or "logGameEvent" not in cgs_txt or "getGameAnalytics" not in cgs_txt:
+    fail("backend/Code.gs missing v5.0 game telemetry endpoints")
+    q10_ok = False
+
+if q10_ok:
+    ok(f"v5.0 Architecture PASSED (diagrams.js, annotated-diagram.js, 6 game templates, {len(gcfgs)} game JSONs, 3 Creator Studio tools, Code.gs OyunAnalitigi)")

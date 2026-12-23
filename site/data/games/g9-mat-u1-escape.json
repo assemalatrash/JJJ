@@ -1,0 +1,45 @@
+{
+  "title": "🔐 Üslü & Köklü 3 Kilitli Kaçış Odası",
+  "unitKey": "G9-MAT-U1",
+  "locks": [
+    {
+      "label": "1. Kilit (İşaret)",
+      "prompt": "(−2)⁴ ile −2⁴ ifadelerinin toplamı kaçtır?",
+      "options": [
+        "0",
+        "32",
+        "−32",
+        "16"
+      ],
+      "answerIndex": 0,
+      "hint": "(−2)⁴ = +16, −2⁴ = −16.",
+      "explain": "+16 + (−16) = 0 olur!"
+    },
+    {
+      "label": "2. Kilit (Ortak Çarpan)",
+      "prompt": "3ⁿ⁺² − 3ⁿ ifadesi ortak çarpan parantezine alınınca katsayı kaç olur?",
+      "options": [
+        "2",
+        "6",
+        "8",
+        "9"
+      ],
+      "answerIndex": 2,
+      "hint": "3ⁿ · (3² − 1) = 3ⁿ · (9 − 1).",
+      "explain": "9 − 1 = 8 katsayısı bulunur!"
+    },
+    {
+      "label": "3. Kilit (Kök)",
+      "prompt": "√48 + √27 işleminin en sade sonucu hangisidir?",
+      "options": [
+        "7√3",
+        "√75",
+        "12√3",
+        "5√3"
+      ],
+      "answerIndex": 0,
+      "hint": "√48 = 4√3 ve √27 = 3√3.",
+      "explain": "4√3 + 3√3 = 7√3 olur!"
+    }
+  ]
+}
