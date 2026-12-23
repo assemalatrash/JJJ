@@ -50,7 +50,7 @@
     (async function () {
       const sectionStartedAt = Date.now();
       const rawUnit = (new URLSearchParams(location.search).get("unit") || "G4-MAT-U3").trim().toUpperCase();
-      const unitKey = /^G\d+-[A-Z]+-U\d+$/.test(rawUnit) ? rawUnit : "G4-MAT-U3";
+      const unitKey = /^G\d+-[A-Z]+-U\d+[A-Z0-9]*$/.test(rawUnit) ? rawUnit : "G4-MAT-U3";
       AssemEngine.renderTopbarHUD();
 
       let data;
@@ -67,7 +67,7 @@
       }
       AssemEngine.mountLearningToolkit(document.getElementById("learningToolkitMount"), data);
       AssemEngine.mountAmbientBackground(data.meta && data.meta.subjectId);
-      document.getElementById("pageTitle").textContent = `2. Bölüm: ${data.meta.title}`;
+      document.getElementById("pageTitle").textContent = `2. Bölüm: ${(data.meta.title || data.meta.unitTitle || unitKey)}`;
       let idx = 0;
       let streak = 0;
       let totalRetries = 0;
@@ -498,7 +498,7 @@
           document.getElementById("btnPrev").style.display = "none";
           document.getElementById("btnNext").style.display = "none";
           const shBtn = document.getElementById("btnShareResult");
-          if (shBtn) shBtn.onclick = () => AssemEngine.openShareModal({ bonusKey: `${unitKey}_PRACTICE`, unitTitle: data.meta.title, scoreText: `%${pct}`, badgeText: "ALIŞTIRMALAR BİTTİ!" });
+          if (shBtn) shBtn.onclick = () => AssemEngine.openShareModal({ bonusKey: `${unitKey}_PRACTICE`, unitTitle: (data.meta.title || data.meta.unitTitle || unitKey), scoreText: `%${pct}`, badgeText: "ALIŞTIRMALAR BİTTİ!" });
         }
       };
 

@@ -648,7 +648,7 @@
       // Pre-select unit & section when coming from a Quick-Challenge button
       const qParams = new URLSearchParams(window.location.search);
       const qUnit = (qParams.get("unit") || "").trim().toUpperCase();
-      if (qUnit && /^G\d+-[A-Z]+-U\d+$/.test(qUnit)) {
+      if (qUnit && /^G\d+-[A-Z]+-U\d+[A-Z0-9]*$/.test(qUnit)) {
         if (![...selUnit.options].some(o => o.value === qUnit)) {
           const opt = document.createElement("option");
           opt.value = qUnit;

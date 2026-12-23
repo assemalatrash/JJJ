@@ -60,7 +60,7 @@ window.JJJChallenge = (function () {
   function sanitizeRoomConfig(raw) {
     if (!raw || typeof raw !== "object") return null;
     const unitKey = String(raw.unitKey || "").trim().toUpperCase();
-    if (!/^G\d+-[A-Z]+-U\d+$/.test(unitKey)) return null;
+    if (!/^G\d+-[A-Z]+-U\d+[A-Z0-9]*$/.test(unitKey)) return null;
     const rawSec = String(raw.section || "QUIZ").trim().toUpperCase();
     const section = ["LESSON", "PRACTICE", "QUIZ"].includes(rawSec) ? rawSec : "QUIZ";
     const roomCode = String(raw.roomCode || "").replace(/[^A-Z0-9]/gi, "").toUpperCase().slice(0, 10) || generateRoomCode();
@@ -226,7 +226,7 @@ window.JJJChallenge = (function () {
     const safeSec = ["LESSON", "PRACTICE", "QUIZ"].includes(String(section || "").toUpperCase())
       ? String(section).toUpperCase()
       : "QUIZ";
-    if (!/^G\d+-[A-Z]+-U\d+$/.test(safeUnit)) {
+    if (!/^G\d+-[A-Z]+-U\d+[A-Z0-9]*$/.test(safeUnit)) {
       throw new Error("Geçersiz ünite kodu.");
     }
     const filename = `${safeUnit}-${safeSec}.json`;

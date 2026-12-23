@@ -48,7 +48,7 @@
     (async function () {
       const quizStartedAt = Date.now();
       const rawUnit = (new URLSearchParams(location.search).get("unit") || "G4-FEN-U3").trim().toUpperCase();
-      const unitKey = /^G\d+-[A-Z]+-U\d+$/.test(rawUnit) ? rawUnit : "G4-FEN-U3";
+      const unitKey = /^G\d+-[A-Z]+-U\d+[A-Z0-9]*$/.test(rawUnit) ? rawUnit : "G4-FEN-U3";
       AssemEngine.renderTopbarHUD();
 
       let data;
@@ -81,10 +81,10 @@
       if (qcBar) {
         qcBar.innerHTML = `<div class="quick-challenge-bar"><span>⚔️ <strong>Bu sınavda arkadaşına veya sınıfına meydan oku!</strong> <small style="color:var(--text-muted);">(+25% bonus altın 🪙)</small></span><a class="btn btn-purple btn-sm" href="${AssemEngine.getQuickChallengeUrl(unitKey, "QUIZ")}">🚀 Sınavda Meydan Oku</a></div>`;
       }
-      document.getElementById("pageTitle").textContent = `3. Bölüm: ${data.meta.title}`;
+      document.getElementById("pageTitle").textContent = `3. Bölüm: ${(data.meta.title || data.meta.unitTitle || unitKey)}`;
       document.getElementById("quizHeaderCard").innerHTML = `
         <span class="tag" style="background:rgba(255,255,255,0.2);color:#fff;">Sınav Simülasyonu • Toplam 100 Puan</span>
-        <h1 style="margin:8px 0 6px;font-size:1.6rem;">${AssemEngine.formatMathHtml(AssemEngine.escapeHtml(data.meta.title))}</h1>
+        <h1 style="margin:8px 0 6px;font-size:1.6rem;">${AssemEngine.formatMathHtml(AssemEngine.escapeHtml((data.meta.title || data.meta.unitTitle || unitKey)))}</h1>
         <p style="margin:0;">${AssemEngine.escapeHtml(data.meta.instructions || "Her soruyu dikkatlice oku. Yanlış yaptığın sorular işaretlenir ama doğru cevap gizli kalır; en fazla 4 denemede puanını yükseltebilirsin!")}</p>
       `;
 
@@ -499,7 +499,7 @@
           studentName: profile.name || "Değerli Öğrenci",
           grade: data.meta.grade,
           subjectName: data.meta.subject,
-          unitTitle: data.meta.title,
+          unitTitle: (data.meta.title || data.meta.unitTitle || unitKey),
           scorePct,
           verificationCode: vCode,
           avatarEmoji: AssemEngine.getAvatarObj(profile.avatarId).emoji
@@ -534,7 +534,7 @@
         `;
 
         const sq = document.getElementById("btnShareQuiz");
-        if (sq) sq.onclick = () => AssemEngine.openShareModal({ bonusKey: `${unitKey}_QUIZ`, unitTitle: data.meta.title, scoreText: `${scorePct} / 100`, badgeText: "SINAV TAMAMLANDI!" });
+        if (sq) sq.onclick = () => AssemEngine.openShareModal({ bonusKey: `${unitKey}_QUIZ`, unitTitle: (data.meta.title || data.meta.unitTitle || unitKey), scoreText: `${scorePct} / 100`, badgeText: "SINAV TAMAMLANDI!" });
         document.getElementById("resultMount").scrollIntoView({ behavior: "smooth" });
       }
 

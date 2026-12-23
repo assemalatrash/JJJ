@@ -152,7 +152,7 @@
             const existingKeys = new Set((manifest.units || []).map(u => u.unitKey));
             const discovered = new Set();
             files.forEach(f => {
-              const m = String(f.name || "").match(/^(G\d+-[A-Z]+-U\d+)-(LESSON|PRACTICE|QUIZ)\.json$/);
+              const m = String(f.name || "").match(/^(G\d+-[A-Z]+-U\d+[A-Z0-9]*)-(LESSON|PRACTICE|QUIZ)\.json$/);
               if (m && !existingKeys.has(m[1])) discovered.add(m[1]);
             });
             discovered.forEach(uk => {
