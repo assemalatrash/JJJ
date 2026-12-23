@@ -48,7 +48,10 @@
       "quizQuestions": 10,
       "quizTotalPoints": 100,
       "maxAttempts": 4,
-      "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır."
+      "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+      "title": "1.1 Gerçek Sayıların Üslü ve Köklü Gösterimleri",
+      "description": "Üslü kurallar, bilimsel gösterim, rasyonel üs, köklü işlemler, eşlenik ve yaklaşık değer — etkileşimli keşif laboratuvarları ve Phaser 3 oyunuyla.",
+      "coverImage": "assets/img/g9_mat_u1_l01_scale.webp"
     },
     {
       "unitKey": "G9-FIZ-U2A",
@@ -69,7 +72,10 @@
       "quizQuestions": 6,
       "quizTotalPoints": 100,
       "maxAttempts": 4,
-      "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır."
+      "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+      "title": "2.1 Temel ve Türetilmiş Nicelikler",
+      "description": "7 temel SI niceliği (KISA MUZ), ölçüm araçları ve türetilmiş nicelikler — etkileşimli SI birim laboratuvarıyla.",
+      "coverImage": "assets/img/g9_fiz_u2a.webp"
     },
     {
       "unitKey": "G9-FIZ-U2B",
@@ -90,7 +96,10 @@
       "quizQuestions": 6,
       "quizTotalPoints": 100,
       "maxAttempts": 4,
-      "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır."
+      "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+      "title": "2.2 Skaler ve Vektörel Nicelikler",
+      "description": "Skaler ve vektörel niceliklerin benzerlikleri, farkları, yön kavramı ve PhET halat çekme simülasyonu.",
+      "coverImage": "assets/img/g9_fiz_u2b.webp"
     },
     {
       "unitKey": "G9-FIZ-U2C",
@@ -111,7 +120,10 @@
       "quizQuestions": 6,
       "quizTotalPoints": 100,
       "maxAttempts": 4,
-      "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır."
+      "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+      "title": "2.3 Vektörler: Özellikler ve 2B Toplama",
+      "description": "Eşit/zıt vektörler, skalerle çarpma, uç uca ekleme, paralelkenar ve dik kartezyen bileşenler — Phaser 3 Vektör Pilotu 2D oyunuyla.",
+      "coverImage": "assets/img/g9_fiz_u2c.webp"
     },
     {
       "unitKey": "G9-FIZ-U2D",
@@ -132,7 +144,10 @@
       "quizQuestions": 6,
       "quizTotalPoints": 100,
       "maxAttempts": 4,
-      "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır."
+      "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+      "title": "2.4 Doğadaki Temel Kuvvetler",
+      "description": "Güçlü nükleer, elektromanyetik, zayıf nükleer ve kütle çekim kuvvetlerinin şiddet, menzil ve etkileşim karşılaştırması.",
+      "coverImage": "assets/img/g9_fiz_u2d.webp"
     },
     {
       "unitKey": "G9-FIZ-U2E",
@@ -153,7 +168,10 @@
       "quizQuestions": 6,
       "quizTotalPoints": 100,
       "maxAttempts": 4,
-      "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır."
+      "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+      "title": "2.5 Hareket ve Hareket Türleri",
+      "description": "Referans noktası, konum, alınan yol, yer değiştirme, sürat, hız, ivme, yeşil dalga ve öteleme–dönme–titreşim hareket türleri.",
+      "coverImage": "assets/img/g9_fiz_u2e.webp"
     }
   ]
 }

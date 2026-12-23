@@ -421,5 +421,20 @@ for req_rel in ["js/mini-sandbox.js", "games/phaser-radical-runner.html", "games
         fail(f"Missing required v4.4 file: {req_rel}")
         q9_ok = False
 
+
+# 9d. Check manifest.json units have title, description & existing coverImage
+_mf = json.load(open(os.path.join(DATA, "manifest.json"), encoding="utf-8"))
+for _u in _mf.get("units", []):
+    if not (_u.get("title") or "").strip():
+        fail(f"manifest.json unit {_u.get('unitKey')} missing non-empty 'title'")
+        q9_ok = False
+    if not (_u.get("description") or "").strip():
+        fail(f"manifest.json unit {_u.get('unitKey')} missing non-empty 'description'")
+        q9_ok = False
+    _cov = _u.get("coverImage") or ""
+    if _cov and not os.path.exists(os.path.join(SITE, _cov)):
+        fail(f"manifest.json unit {_u.get('unitKey')} coverImage not found: {_cov}")
+        q9_ok = False
+
 if q9_ok:
     ok(f"v4.4 QA Gate PASSED (0 forbidden carets, 0 (=4) chips, 0 slash-ratio cards, {mini_sb_count} miniSandbox labs, 2 Phaser 3 games)")

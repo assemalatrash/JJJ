@@ -389,7 +389,7 @@
           return `
             <div class="card" id="unit_${u.unitKey}" style="background:var(--surface-2);margin-bottom:16px;">
               <div style="display:flex;gap:18px;flex-wrap:wrap;align-items:center;">
-                ${u.coverImage ? `<img src="${u.coverImage}" alt="${AssemEngine.escapeHtml(u.title)}" style="width:220px;height:130px;object-fit:cover;border-radius:14px;border:2px solid var(--border);" />` : `<div style="width:220px;height:130px;border-radius:14px;border:2px solid var(--border);background:linear-gradient(135deg,#2563eb,#7c3aed);display:grid;place-items:center;font-size:2.6rem;color:#fff;">🚀</div>`}
+                ${u.coverImage ? `<img src="${u.coverImage}" alt="${AssemEngine.escapeHtml(u.title || u.unitTitle || u.unitKey)}" style="width:220px;height:130px;object-fit:cover;border-radius:14px;border:2px solid var(--border);" />` : `<div style="width:220px;height:130px;border-radius:14px;border:2px solid var(--border);background:linear-gradient(135deg,#2563eb,#7c3aed);display:grid;place-items:center;font-size:2.6rem;color:#fff;">🚀</div>`}
                 <div style="flex:1;min-width:250px;">
                   <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:6px;">
                     <span class="tag">${u.grade}. Sınıf</span>
@@ -397,8 +397,8 @@
                     <span class="tag green">3 Aşamalı Kendi Kendine Öğrenme</span>
                     ${AssemEngine.isCurrentWeekUnit(u, currentWeek) ? `<span class="week-badge">📅 Bu Haftanın Ünitesi</span>` : (Array.isArray(u.weeks) && u.weeks.length >= 2 ? `<span class="tag">📅 ${u.weeks[0]}–${u.weeks[1]}. Hafta</span>` : "")}
                   </div>
-                  <h3 style="margin:0 0 6px;font-size:1.25rem;">${u.title}</h3>
-                  <p style="margin:0 0 12px;color:var(--text-muted);font-size:0.93rem;">${u.description}</p>
+                  <h3 style="margin:0 0 6px;font-size:1.25rem;">${AssemEngine.escapeHtml(u.title || u.unitTitle || u.unitKey)}</h3>
+                  <p style="margin:0 0 12px;color:var(--text-muted);font-size:0.93rem;">${AssemEngine.escapeHtml(u.description || [u.theme, u.outcomeCode].filter(Boolean).join(" • "))}</p>
                   <div class="grid-3">
                     <div class="stage-card-wrap">
                       <a class="btn btn-primary" href="lesson.html?unit=${encodeURIComponent(u.unitKey)}" style="flex-direction:column;align-items:flex-start;gap:2px;padding:11px 13px;">
@@ -672,13 +672,13 @@
           const rL = AssemEngine.loadResumeState(u.unitKey, "LESSON");
           const rP = AssemEngine.loadResumeState(u.unitKey, "PRACTICE");
           if (rP && rP.slideIdx > 0) {
-            resumeTitle = `${u.subjectName}: ${u.title} (Alıştırma ${rP.slideIdx + 1})`;
+            resumeTitle = `${u.subjectName}: ${AssemEngine.escapeHtml(u.title || u.unitTitle || u.unitKey)} (Alıştırma ${rP.slideIdx + 1})`;
             resumeHref = `practice.html?unit=${encodeURIComponent(u.unitKey)}`;
             resumeBtn = "▶️ Kaldığın Yerden Devam Et";
             break;
           }
           if (rL && rL.slideIdx > 0) {
-            resumeTitle = `${u.subjectName}: ${u.title} (Slayt ${rL.slideIdx + 1})`;
+            resumeTitle = `${u.subjectName}: ${AssemEngine.escapeHtml(u.title || u.unitTitle || u.unitKey)} (Slayt ${rL.slideIdx + 1})`;
             resumeHref = `lesson.html?unit=${encodeURIComponent(u.unitKey)}`;
             resumeBtn = "▶️ Kaldığın Yerden Devam Et";
             break;
