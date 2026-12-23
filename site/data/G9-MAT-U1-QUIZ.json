@@ -1,0 +1,262 @@
+{
+  "meta": {
+    "unitKey": "G9-MAT-U1",
+    "grade": 9,
+    "subject": "Matematik",
+    "subjectId": "mat",
+    "theme": "Tema 1: Sayılar",
+    "unitTitle": "1.1 Gerçek Sayıların Üslü ve Köklü Gösterimleri — Değerlendirme Sınavı",
+    "outcomeCode": "MAT.9.1.1",
+    "lang": "tr",
+    "schemaVersion": "4.0.0",
+    "maxAttempts": 4,
+    "totalPoints": 100,
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır."
+  },
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "numeric",
+      "points": 10,
+      "prompt": "Yukarıdaki kontrol kartında verilen $\\frac{[(-2)^3]^2 \\cdot 4^{-1}}{2^2}$ işleminin sonucu kaçtır?",
+      "svgHtml": "<svg viewBox=\"0 0 760 150\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Üslü ifade sadeleştirme kartı\">\n  <rect x=\"6\" y=\"6\" width=\"748\" height=\"138\" rx=\"14\" fill=\"#0f172a\" stroke=\"#334155\" stroke-width=\"2\"/>\n  <text x=\"380\" y=\"38\" text-anchor=\"middle\" fill=\"#38bdf8\" font-size=\"14\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">İşaret ve Taban Dönüşümü — Kontrol Kartı</text>\n  <rect x=\"130\" y=\"54\" width=\"500\" height=\"68\" rx=\"12\" fill=\"#1e293b\" stroke=\"#475569\" stroke-width=\"1.5\"/>\n  <text x=\"380\" y=\"96\" text-anchor=\"middle\" fill=\"#f8fafc\" font-size=\"24\" font-weight=\"800\" font-family=\"Georgia, serif\">[(−2)³]² · 4⁻¹ ÷ 2²</text>\n</svg>",
+      "answer": 4,
+      "tolerance": 0.01,
+      "hint": "Önce $(-2)^3$ kuvvetinin karesini pozitif $2$ tabanında yaz; ardından $4^{-1}$'i $2$ tabanına çevir.",
+      "explanation": "$[(-2)^3]^2 = (-8)^2 = 64 = 2^6$, $4^{-1} = 2^{-2}$. Pay $2^6 \\cdot 2^{-2} = 2^4$, sonuç $\\frac{2^4}{2^2} = 2^2 = 4$."
+    },
+    {
+      "id": "Q02",
+      "type": "mcq",
+      "points": 10,
+      "prompt": "Tabloda iki farklı laboratuvar filtresinin yakaladığı mikroparçacık sayıları verilmiştir. <strong>Alfa</strong> filtresinin yakaladığı parçacık sayısı, <strong>Beta</strong> filtresininkinin kaç katıdır?",
+      "tableHtml": "<table class=\"data-table\"><thead><tr><th>Filtre</th><th>Parçacık Sayısı</th></tr></thead><tbody>\n<tr><td><strong>Alfa</strong></td><td>$7{,}2 \\times 10^{-3}$</td></tr>\n<tr><td><strong>Beta</strong></td><td>$9 \\times 10^{-5}$</td></tr>\n</tbody></table>",
+      "options": [
+        "$80$",
+        "$8$",
+        "$0{,}8$",
+        "$800$"
+      ],
+      "answerIndex": 0,
+      "hint": "Katsayıları bölmeden önce her iki ifadeyi de $10^{-5}$ kuvvetine göre yazmak işlemi kolaylaştırır.",
+      "explanation": "$\\frac{7{,}2 \\times 10^{-3}}{9 \\times 10^{-5}} = 0{,}8 \\times 10^2 = 80$ katıdır."
+    },
+    {
+      "id": "Q03",
+      "type": "mcq",
+      "points": 10,
+      "prompt": "Tabloda verilen rasyonel üslü ifadelerden hangisinin değeri diğerlerinden <strong>farklıdır</strong>?",
+      "tableHtml": "<table class=\"data-table\"><thead><tr><th>Seçenek</th><th>İfade</th></tr></thead><tbody>\n<tr><td>A</td><td>$16^{\\frac{3}{4}}$</td></tr>\n<tr><td>B</td><td>$64^{\\frac{1}{2}}$</td></tr>\n<tr><td>C</td><td>$27^{\\frac{2}{3}}$</td></tr>\n<tr><td>D</td><td>$32^{\\frac{3}{5}}$</td></tr>\n</tbody></table>",
+      "options": [
+        "$16^{\\frac{3}{4}}$",
+        "$64^{\\frac{1}{2}}$",
+        "$27^{\\frac{2}{3}}$",
+        "$32^{\\frac{3}{5}}$"
+      ],
+      "answerIndex": 2,
+      "hint": "Her ifadenin tabanını en küçük asal kuvvet olarak yazıp rasyonel üsle çarp.",
+      "explanation": "$16^{3/4} = 8$, $64^{1/2} = 8$, $32^{3/5} = 8$ iken $27^{2/3} = 3^2 = 9$ değerindedir."
+    },
+    {
+      "id": "Q04",
+      "type": "numeric",
+      "points": 10,
+      "prompt": "Yukarıdaki kesrin en sade değeri kaçtır? $\\left(\\frac{3^{10} + 3^9}{4 \\cdot 3^8}\\right)$",
+      "svgHtml": "<svg viewBox=\"0 0 760 150\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Ortak çarpan kesir kartı\">\n  <rect x=\"6\" y=\"6\" width=\"748\" height=\"138\" rx=\"14\" fill=\"#0f172a\" stroke=\"#334155\" stroke-width=\"2\"/>\n  <text x=\"380\" y=\"36\" text-anchor=\"middle\" fill=\"#fbbf24\" font-size=\"14\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">Ortak Çarpan Parantezi ile Sadeleştirme</text>\n  <rect x=\"190\" y=\"50\" width=\"380\" height=\"76\" rx=\"12\" fill=\"#1e293b\" stroke=\"#fbbf24\" stroke-width=\"1.5\"/>\n  <text x=\"380\" y=\"80\" text-anchor=\"middle\" fill=\"#f8fafc\" font-size=\"22\" font-weight=\"800\" font-family=\"Georgia, serif\">3¹⁰ + 3⁹</text>\n  <line x1=\"290\" y1=\"90\" x2=\"470\" y2=\"90\" stroke=\"#94a3b8\" stroke-width=\"2.5\"/>\n  <text x=\"380\" y=\"114\" text-anchor=\"middle\" fill=\"#e2e8f0\" font-size=\"22\" font-weight=\"800\" font-family=\"Georgia, serif\">4 · 3⁸</text>\n</svg>",
+      "answer": 3,
+      "tolerance": 0.01,
+      "hint": "Payı en küçük üslü terim olan $3^9$ ortak çarpan parantezine al.",
+      "explanation": "Pay: $3^9(3 + 1) = 4 \\cdot 3^9$. Payda ile sadeleştirince $\\frac{4 \\cdot 3^9}{4 \\cdot 3^8} = 3^1 = 3$."
+    },
+    {
+      "id": "Q05",
+      "type": "tf",
+      "points": 10,
+      "prompt": "Bir öğrenci aşağıdaki işlem tablosunu inceleyerek <em>\"$\\sqrt{16} + \\sqrt{9} = \\sqrt{25}$ eşitliği doğrudur.\"</em> sonucuna varıyor. Bu ifade doğru mudur?",
+      "tableHtml": "<table class=\"data-table\"><thead><tr><th>Sol Taraf</th><th>Sağ Taraf</th></tr></thead><tbody>\n<tr><td>$\\sqrt{16} + \\sqrt{9}$</td><td>$\\sqrt{16 + 9}$</td></tr>\n</tbody></table>",
+      "answerIndex": 1,
+      "hint": "Sol ve sağ taraftaki karekökleri ayrı ayrı hesaplayıp birbirine eşit olup olmadığını kontrol et.",
+      "explanation": "Yanlış! Sol taraf $4 + 3 = 7$ iken sağ taraf $\\sqrt{25} = 5$'tir ($7 \\neq 5$)."
+    },
+    {
+      "id": "Q06",
+      "type": "mcq",
+      "points": 10,
+      "prompt": "$x < 0$ olmak üzere, karttaki $\\sqrt{(x - 2)^2} + \\sqrt[3]{(-x)^3}$ ifadesinin en sade eşiti aşağıdakilerden hangisidir?",
+      "svgHtml": "<svg viewBox=\"0 0 760 155\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Kök dışına çıkarma şeması\">\n  <rect x=\"6\" y=\"6\" width=\"748\" height=\"143\" rx=\"14\" fill=\"#0f172a\" stroke=\"#334155\" stroke-width=\"2\"/>\n  <text x=\"380\" y=\"36\" text-anchor=\"middle\" fill=\"#2dd4bf\" font-size=\"14\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">Çift ve Tek Dereceli Kök İfadesi (Koşul: x &lt; 0)</text>\n  <rect x=\"90\" y=\"54\" width=\"580\" height=\"72\" rx=\"12\" fill=\"#1e293b\" stroke=\"#2dd4bf\" stroke-width=\"1.5\"/>\n  <text x=\"380\" y=\"98\" text-anchor=\"middle\" fill=\"#f8fafc\" font-size=\"24\" font-weight=\"800\" font-family=\"Georgia, serif\">√((x − 2)²) + ∛((−x)³)</text>\n</svg>",
+      "options": [
+        "$2x - 2$",
+        "$2 - 2x$",
+        "$2$",
+        "$-2$"
+      ],
+      "answerIndex": 1,
+      "hint": "Çift dereceli kök dışına mutlak değer içinde çıkar; $x < 0$ iken $(x - 2)$ ifadesinin işaretini kontrol et.",
+      "explanation": "$x < 0$ olduğundan $x - 2 < 0$, yani $|x - 2| = 2 - x$. Tek dereceli kök ise aynen çıkar: $-x$. Toplam: $(2 - x) + (-x) = 2 - 2x$."
+    },
+    {
+      "id": "Q07",
+      "type": "mcq",
+      "points": 10,
+      "prompt": "Tablodaki iki parçanın toplam uzunluğu ile eşdeğer olan en sade ifade hangisidir? ($\\frac{12}{\\sqrt{5} - \\sqrt{2}} - 4\\sqrt{2}$)",
+      "tableHtml": "<table class=\"data-table\"><thead><tr><th>Terim 1</th><th>Terim 2</th></tr></thead><tbody>\n<tr><td>$\\frac{12}{\\sqrt{5} - \\sqrt{2}}$</td><td>$-4\\sqrt{2}$</td></tr>\n</tbody></table>",
+      "options": [
+        "$4\\sqrt{5}$",
+        "$4\\sqrt{2}$",
+        "$2\\sqrt{5} + 2\\sqrt{2}$",
+        "$4\\sqrt{5} - 8\\sqrt{2}$"
+      ],
+      "answerIndex": 0,
+      "hint": "İlk kesri paydanın eşleniği olan $(\\sqrt{5} + \\sqrt{2})$ ile genişleterek paydayı rasyonel yap.",
+      "explanation": "$\\frac{12(\\sqrt{5}+\\sqrt{2})}{5-2} = 4(\\sqrt{5}+\\sqrt{2}) = 4\\sqrt{5} + 4\\sqrt{2}$. Bundan $4\\sqrt{2}$ çıkarılırsa $4\\sqrt{5}$ kalır."
+    },
+    {
+      "id": "Q08",
+      "type": "mcq",
+      "points": 10,
+      "prompt": "Bir araştırma merkezinde $a = 2\\sqrt{6}$, $b = 5$ ve $c = 3\\sqrt{3}$ uzunlukları karşılaştırılıyor. Küçükten büyüğe doğru sıralama hangisidir?",
+      "tableHtml": "<table class=\"data-table\"><thead><tr><th>Değişken</th><th>Uzunluk (m)</th></tr></thead><tbody>\n<tr><td>$a$</td><td>$2\\sqrt{6}$</td></tr>\n<tr><td>$b$</td><td>$5$</td></tr>\n<tr><td>$c$</td><td>$3\\sqrt{3}$</td></tr>\n</tbody></table>",
+      "options": [
+        "$c < b < a$",
+        "$b < a < c$",
+        "$a < c < b$",
+        "$a < b < c$"
+      ],
+      "answerIndex": 3,
+      "hint": "Tüm değerleri tek karekök içinde yazarak ($a\\sqrt{b} = \\sqrt{a^2 b}$) kök içlerini kıyasla.",
+      "explanation": "$a = \\sqrt{24}$, $b = \\sqrt{25}$, $c = \\sqrt{27}$. Dolayısıyla $a < b < c$ olur."
+    },
+    {
+      "id": "Q09",
+      "type": "mcq",
+      "points": 10,
+      "prompt": "Yukarıdaki sayı doğrusunda işaretlenen $\\sqrt{42}$ sayısı aşağıdaki ondalık aralıklardan hangisine en yakındır?",
+      "svgHtml": "<svg viewBox=\"0 0 760 175\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Sayı doğrusu üzerinde A noktası tahmini\">\n  <rect x=\"6\" y=\"6\" width=\"748\" height=\"163\" rx=\"14\" fill=\"#0f172a\" stroke=\"#334155\" stroke-width=\"2\"/>\n  <text x=\"380\" y=\"34\" text-anchor=\"middle\" fill=\"#e2e8f0\" font-size=\"15\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">Sayı Doğrusunda √42 Sayısının Konumu</text>\n  <line x1=\"90\" y1=\"100\" x2=\"670\" y2=\"100\" stroke=\"#64748b\" stroke-width=\"3.5\"/>\n  <circle cx=\"170\" cy=\"100\" r=\"8\" fill=\"#38bdf8\"/>\n  <text x=\"170\" y=\"132\" text-anchor=\"middle\" fill=\"#38bdf8\" font-size=\"14\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">6 (√36)</text>\n  <circle cx=\"380\" cy=\"100\" r=\"9\" fill=\"#fbbf24\"/>\n  <text x=\"380\" y=\"72\" text-anchor=\"middle\" fill=\"#fef08a\" font-size=\"14\" font-weight=\"800\" font-family=\"system-ui, sans-serif\">√42 = ?</text>\n  <circle cx=\"590\" cy=\"100\" r=\"8\" fill=\"#38bdf8\"/>\n  <text x=\"590\" y=\"132\" text-anchor=\"middle\" fill=\"#38bdf8\" font-size=\"14\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">7 (√49)</text>\n</svg>",
+      "options": [
+        "$6{,}1$ ile $6{,}2$ arası",
+        "$6{,}4$ ile $6{,}5$ arası",
+        "$6{,}7$ ile $6{,}8$ arası",
+        "$6{,}8$ ile $6{,}9$ arası"
+      ],
+      "answerIndex": 1,
+      "hint": "$42$'nin $36$'ya ve $49$'a olan uzaklıklarını karşılaştır; $42 - 36 = 6$, toplam aralık $49 - 36 = 13$.",
+      "explanation": "$\\sqrt{42} \\approx 6 + \\frac{6}{13} \\approx 6{,}46$ (gerçek değeri $6{,}4807...$), yani $6{,}4$ ile $6{,}5$ arasındadır."
+    },
+    {
+      "id": "Q10",
+      "type": "problem3line",
+      "points": 10,
+      "prompt": "Bir güneş parkındaki dikdörtgen platformun kenarları $\\sqrt{18}\\text{ m}$ ve $\\sqrt{8}\\text{ m}$'dir. Platformun alanı kaç metrekaredir?",
+      "image": "assets/img/g9_mat_u1_l17_solar_farm.webp",
+      "imageCaption": "Güneş enerjisi platformunun alan hesabı ($\\text{Alan} = \\text{Kısa Kenar} \\times \\text{Uzun Kenar}$).",
+      "hint": "$\\sqrt{18} = 3\\sqrt{2}$ ve $\\sqrt{8} = 2\\sqrt{2}$ olarak sadeleştirip çarp.",
+      "explanation": "Alan $= \\sqrt{18} \\cdot \\sqrt{8} = \\sqrt{144} = 12\\text{ m}^2$.",
+      "line1": [
+        {
+          "t": "text",
+          "v": "Alan ="
+        },
+        {
+          "t": "slot",
+          "id": "q10_s1",
+          "options": [
+            "Kısa Kenar + Uzun Kenar",
+            "Kısa Kenar × Uzun Kenar",
+            "Kısa Kenar ÷ Uzun Kenar"
+          ],
+          "answer": "Kısa Kenar × Uzun Kenar"
+        }
+      ],
+      "line2": [
+        {
+          "t": "text",
+          "v": "√18 · √8 = √("
+        },
+        {
+          "t": "input",
+          "id": "q10_i1",
+          "answer": 144
+        },
+        {
+          "t": "text",
+          "v": ")"
+        }
+      ],
+      "line3": {
+        "label": "Platform Alanı:",
+        "answer": 12,
+        "tolerance": 0.01,
+        "unit": "m²",
+        "unitOptions": [
+          "m²",
+          "m",
+          "cm",
+          "Wh"
+        ]
+      }
+    }
+  ],
+  "assetManifest": {
+    "manifestEntry": {
+      "unitKey": "G9-MAT-U1",
+      "quizFile": "data/G9-MAT-U1-QUIZ.json",
+      "totalPoints": 100,
+      "maxAttempts": 4
+    },
+    "images": [
+      {
+        "path": "assets/img/g9_mat_u1_l17_solar_farm.webp",
+        "ratio": "16:9",
+        "questionId": "Q10",
+        "reusedFrom": "LESSON L17"
+      }
+    ],
+    "audioScripts": [],
+    "interactiveElements": [
+      {
+        "questionId": "Q10",
+        "type": "problem3line"
+      }
+    ],
+    "svgDiagrams": [
+      {
+        "questionId": "Q01",
+        "title": "Üslü ifade sadeleştirme kartı"
+      },
+      {
+        "questionId": "Q04",
+        "title": "Ortak çarpan kesir kartı"
+      },
+      {
+        "questionId": "Q06",
+        "title": "Çift/tek dereceli kök şeması"
+      },
+      {
+        "questionId": "Q09",
+        "title": "Sayı doğrusu üzerinde √42 tahmini"
+      }
+    ],
+    "tables": [
+      {
+        "questionId": "Q02",
+        "title": "Alfa/Beta filtre parçacık sayıları"
+      },
+      {
+        "questionId": "Q03",
+        "title": "Rasyonel üslü ifadeler karşılaştırması"
+      },
+      {
+        "questionId": "Q05",
+        "title": "Kök içi toplama doğrulama tablosu"
+      },
+      {
+        "questionId": "Q07",
+        "title": "Eşlenik sadeleştirme terimleri"
+      },
+      {
+        "questionId": "Q08",
+        "title": "Köklü uzunluk sıralaması"
+      }
+    ]
+  }
+}

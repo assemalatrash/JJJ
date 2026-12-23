@@ -1,0 +1,829 @@
+{
+  "meta": {
+    "unitKey": "G9-MAT-U1",
+    "grade": 9,
+    "subject": "Matematik",
+    "subjectId": "mat",
+    "theme": "Tema 1: Sayılar",
+    "unitTitle": "1.1 Gerçek Sayıların Üslü ve Köklü Gösterimleri — Alıştırmalar",
+    "outcomeCode": "MAT.9.1.1",
+    "lang": "tr",
+    "schemaVersion": "4.0.0",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır."
+  },
+  "slides": [
+    {
+      "id": "P01",
+      "badge": "Alıştırma 1 / 16 • Kavram Şifresi",
+      "title": "Tanımdan Kavram Şifresi: Üslü ve Köklü Terimler",
+      "funIntro": "Şifre kasasının kilidi bilimsel tanımlarda gizli! Her tanımı çözüp altın harfleri birleştirmeye hazır mısın?",
+      "svgHtml": "<svg viewBox=\"0 0 760 190\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Tanımdan Kavram Şifresi Akışı\">\n  <rect x=\"6\" y=\"6\" width=\"748\" height=\"178\" rx=\"16\" fill=\"#0f172a\" stroke=\"#334155\" stroke-width=\"2\"/>\n  <text x=\"380\" y=\"34\" text-anchor=\"middle\" fill=\"#e2e8f0\" font-size=\"15\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">Bilimsel Tanımdan Kavram Şifresine 3 Adım</text>\n  <rect x=\"36\" y=\"60\" width=\"204\" height=\"96\" rx=\"12\" fill=\"#1e293b\" stroke=\"#38bdf8\" stroke-width=\"1.5\"/>\n  <text x=\"138\" y=\"92\" text-anchor=\"middle\" fill=\"#38bdf8\" font-size=\"14\" font-weight=\"800\" font-family=\"system-ui, sans-serif\">1. Tanımı Oku</text>\n  <text x=\"138\" y=\"120\" text-anchor=\"middle\" fill=\"#cbd5e1\" font-size=\"12\" font-family=\"system-ui, sans-serif\">Anahtar kelimeleri yakala</text>\n  <polygon points=\"256,102 272,108 256,114\" fill=\"#2dd4bf\"/>\n  <rect x=\"282\" y=\"60\" width=\"196\" height=\"96\" rx=\"12\" fill=\"#1e293b\" stroke=\"#fbbf24\" stroke-width=\"1.5\"/>\n  <text x=\"380\" y=\"92\" text-anchor=\"middle\" fill=\"#fbbf24\" font-size=\"14\" font-weight=\"800\" font-family=\"system-ui, sans-serif\">2. Harfleri Diz</text>\n  <text x=\"380\" y=\"120\" text-anchor=\"middle\" fill=\"#cbd5e1\" font-size=\"12\" font-family=\"system-ui, sans-serif\">Doğru terimi oluştur</text>\n  <polygon points=\"494,102 510,108 494,114\" fill=\"#2dd4bf\"/>\n  <rect x=\"520\" y=\"60\" width=\"204\" height=\"96\" rx=\"12\" fill=\"#1e293b\" stroke=\"#2dd4bf\" stroke-width=\"1.5\"/>\n  <text x=\"622\" y=\"92\" text-anchor=\"middle\" fill=\"#2dd4bf\" font-size=\"14\" font-weight=\"800\" font-family=\"system-ui, sans-serif\">3. Şifreyi Aç</text>\n  <text x=\"622\" y=\"120\" text-anchor=\"middle\" fill=\"#cbd5e1\" font-size=\"12\" font-family=\"system-ui, sans-serif\">6 altın harfi birleştir</text>\n</svg>",
+      "activity": {
+        "type": "conceptPuzzle",
+        "mode": "definition",
+        "title": "Tanımdan Kavram Şifresi",
+        "prompt": "Her bilimsel tanımı oku, harfleri doğru dizerek ünitenin 6 temel kavramını ve gizli şifreyi aç!",
+        "hint": "Tanımdaki anahtar ipuçlarını ders aşamasındaki bileşen diyagramıyla ilişkilendir.",
+        "solutionSteps": [
+          "Tekrarlı çarpılan temel sayı → TABAN.",
+          "Tekrar sayısını gösteren üst indis → KUVVET.",
+          "Kök işaretinin sol üstündeki $n \\ge 2$ sayısı → DERECE.",
+          "$1 \\le |a| < 10$ koşuluyla yazılan gösterim → BİLİMSEL.",
+          "Paydayı rasyonel yapan çarpım eşi → EŞLENİK.",
+          "Tam kareler arası kestirim → YAKLAŞIK."
+        ],
+        "explanation": "Harika! Ünitenin 6 çekirdek kavramını bilimsel tanımlarından hatasız ürettin.",
+        "items": [
+          {
+            "word": "TABAN",
+            "keyIndex": 0,
+            "icon": "🧱",
+            "clue": "$a^n$ ifadesinde kendisiyle çarpılan $a$ gerçek sayısı"
+          },
+          {
+            "word": "KUVVET",
+            "keyIndex": 0,
+            "icon": "⚡",
+            "clue": "Tabanın kaç kez çarpıldığını belirten tam veya rasyonel üs"
+          },
+          {
+            "word": "DERECE",
+            "keyIndex": 0,
+            "icon": "📐",
+            "clue": "$\\sqrt[n]{b}$ ifadesinde sol üstteki $n$ doğal sayısı ($n \\ge 2$)"
+          },
+          {
+            "word": "BİLİMSEL",
+            "keyIndex": 0,
+            "icon": "🔭",
+            "clue": "$a \\times 10^n$ biçiminde $1 \\le |a| < 10$ şartlı gösterim"
+          },
+          {
+            "word": "EŞLENİK",
+            "keyIndex": 0,
+            "icon": "🔗",
+            "clue": "Paydadaki köklü ifadeyi rasyonel yapan çarpım eşi"
+          },
+          {
+            "word": "YAKLAŞIK",
+            "keyIndex": 0,
+            "icon": "🎯",
+            "clue": "İrrasyonel bir kökün sayı doğrusundaki tahmini değeri"
+          }
+        ]
+      }
+    },
+    {
+      "id": "P02",
+      "badge": "Alıştırma 2 / 16 • Eşleştirme",
+      "title": "Negatif ve Sıfır Üs Dönüşümleri",
+      "funIntro": "Negatif üsler sayıyı negatif yapmaz; yalnızca ters çevirir! Kartları doğru ikizleriyle buluştur.",
+      "tableHtml": "<table class=\"data-table\"><thead><tr><th>Kural</th><th>Örnek</th></tr></thead><tbody>\n<tr><td>$a^0 = 1$ ($a \\neq 0$)</td><td>$(-12)^0 = 1$</td></tr>\n<tr><td>$a^{-n} = \\frac{1}{a^n}$</td><td>$4^{-2} = \\frac{1}{16}$</td></tr>\n<tr><td>$\\left(\\frac{a}{b}\\right)^{-n} = \\left(\\frac{b}{a}\\right)^n$</td><td>$\\left(\\frac{3}{4}\\right)^{-2} = \\frac{16}{9}$</td></tr>\n</tbody></table>",
+      "activity": {
+        "type": "matchPairs",
+        "title": "Üslü İfade Eşleştirme",
+        "prompt": "Soldaki her ifadeyi sağdaki eşit rasyonel değeriyle eşleştir.",
+        "hint": "Kesirli tabanın negatif üssünü alırken pay ve paydayı yer değiştirip üssü pozitif yap.",
+        "solutionSteps": [
+          "$4^{-2} = \\frac{1}{4^2} = \\frac{1}{16}$.",
+          "$\\left(\\frac{3}{2}\\right)^{-2} = \\left(\\frac{2}{3}\\right)^2 = \\frac{4}{9}$.",
+          "$(-11)^0 = 1$.",
+          "$2^{-4} = \\frac{1}{2^4} = \\frac{1}{16}$ yerine farklı seçilen $6^{-1} = \\frac{1}{6}$."
+        ],
+        "explanation": "Süper! Negatif üslerin ters alma ve sıfır üssün $1$ değerini verme kurallarını hatasız uyguladın.",
+        "pairs": [
+          {
+            "left": "$4^{-2}$",
+            "right": "$\\frac{1}{16}$"
+          },
+          {
+            "left": "$\\left(\\frac{3}{2}\\right)^{-2}$",
+            "right": "$\\frac{4}{9}$"
+          },
+          {
+            "left": "$(-11)^0$",
+            "right": "$1$"
+          },
+          {
+            "left": "$6^{-1}$",
+            "right": "$\\frac{1}{6}$"
+          }
+        ]
+      }
+    },
+    {
+      "id": "P03",
+      "badge": "Alıştırma 3 / 16 • Sınıflandırma",
+      "title": "Parantez İşaret Dedektifi: Pozitif mi, Negatif mi?",
+      "funIntro": "Bir çift parantez tüm sonucu tersine çevirebilir! Bakalım 6 ifadenin işaretini yakalayabilecek misin?",
+      "svgHtml": "<svg viewBox=\"0 0 760 200\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Parantez ve İşaret Kontrol Kartı\">\n  <rect x=\"6\" y=\"6\" width=\"748\" height=\"188\" rx=\"16\" fill=\"#0f172a\" stroke=\"#334155\" stroke-width=\"2\"/>\n  <text x=\"380\" y=\"34\" text-anchor=\"middle\" fill=\"#e2e8f0\" font-size=\"15\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">İşaret Dedektifi: Parantezin Gücünü Kontrol Et</text>\n  <rect x=\"34\" y=\"54\" width=\"332\" height=\"118\" rx=\"12\" fill=\"#064e3b\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n  <text x=\"200\" y=\"84\" text-anchor=\"middle\" fill=\"#6ee7b7\" font-size=\"14\" font-weight=\"800\" font-family=\"system-ui, sans-serif\">POZİTİF (+) DURUMLAR</text>\n  <text x=\"200\" y=\"116\" text-anchor=\"middle\" fill=\"#ecfdf5\" font-size=\"14\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">(−a)^(çift) &gt; 0  •  (−a)^0 = +1</text>\n  <text x=\"200\" y=\"144\" text-anchor=\"middle\" fill=\"#a7f3d0\" font-size=\"12\" font-family=\"system-ui, sans-serif\">−(−a)^(tek) → eksi × eksi = +</text>\n  <rect x=\"394\" y=\"54\" width=\"332\" height=\"118\" rx=\"12\" fill=\"#7f1d1d\" stroke=\"#f87171\" stroke-width=\"1.5\"/>\n  <text x=\"560\" y=\"84\" text-anchor=\"middle\" fill=\"#fca5a5\" font-size=\"14\" font-weight=\"800\" font-family=\"system-ui, sans-serif\">NEGATİF (−) DURUMLAR</text>\n  <text x=\"560\" y=\"116\" text-anchor=\"middle\" fill=\"#fef2f2\" font-size=\"14\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">−a^(çift) &lt; 0  •  (−a)^(tek) &lt; 0</text>\n  <text x=\"560\" y=\"144\" text-anchor=\"middle\" fill=\"#fecaca\" font-size=\"12\" font-family=\"system-ui, sans-serif\">Parantez yoksa üs işarete etki etmez!</text>\n</svg>",
+      "activity": {
+        "type": "sortBuckets",
+        "title": "İşaret Kovaları",
+        "prompt": "Aşağıdaki 6 ifadeyi sonucunun işaretine göre doğru kovaya yerleştir.",
+        "hint": "Parantez yoksa eksi işareti kuvvetin dışındadır; tek kuvvet ise negatifi korur.",
+        "solutionSteps": [
+          "$(-2)^4 = +16$ (pozitif), $-2^4 = -16$ (negatif).",
+          "$(-3)^{-3} = -\\frac{1}{27}$ (negatif), $(-7)^0 = +1$ (pozitif).",
+          "$-(-2)^3 = -(-8) = +8$ (pozitif), $-5^2 = -25$ (negatif)."
+        ],
+        "explanation": "Tebrikler! Parantezli ve parantezsiz negatif tabanların işaret tuzağına düşmedin.",
+        "buckets": [
+          {
+            "id": "pos",
+            "title": "Pozitif (+)"
+          },
+          {
+            "id": "neg",
+            "title": "Negatif (−)"
+          }
+        ],
+        "items": [
+          {
+            "text": "$(-2)^4$",
+            "bucket": "pos",
+            "bucketId": "pos"
+          },
+          {
+            "text": "$-2^4$",
+            "bucket": "neg",
+            "bucketId": "neg"
+          },
+          {
+            "text": "$(-3)^{-3}$",
+            "bucket": "neg",
+            "bucketId": "neg"
+          },
+          {
+            "text": "$(-7)^0$",
+            "bucket": "pos",
+            "bucketId": "pos"
+          },
+          {
+            "text": "$-(-2)^3$",
+            "bucket": "pos",
+            "bucketId": "pos"
+          },
+          {
+            "text": "$-5^2$",
+            "bucket": "neg",
+            "bucketId": "neg"
+          }
+        ]
+      }
+    },
+    {
+      "id": "P04",
+      "badge": "Alıştırma 4 / 16 • Boşluk Doldurma",
+      "title": "Üslü Toplamada Ortak Çarpan Parantezi",
+      "funIntro": "Çıkarma yaparken üsleri çıkarmaya çalışanlara dur de! Ortak çarpan kalkanını devreye sok.",
+      "svgHtml": "<svg viewBox=\"0 0 760 190\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Ortak Çarpan Parantezine Alma\">\n  <rect x=\"6\" y=\"6\" width=\"748\" height=\"178\" rx=\"16\" fill=\"#0f172a\" stroke=\"#334155\" stroke-width=\"2\"/>\n  <text x=\"380\" y=\"34\" text-anchor=\"middle\" fill=\"#e2e8f0\" font-size=\"15\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">Üslü Çıkarmada Altın Kural: Ortak Çarpan Parantezi</text>\n  <rect x=\"36\" y=\"58\" width=\"212\" height=\"96\" rx=\"12\" fill=\"#1e293b\" stroke=\"#38bdf8\" stroke-width=\"1.5\"/>\n  <text x=\"142\" y=\"96\" text-anchor=\"middle\" fill=\"#f8fafc\" font-size=\"22\" font-weight=\"800\" font-family=\"Georgia, serif\">3ⁿ⁺² − 3ⁿ</text>\n  <text x=\"142\" y=\"128\" text-anchor=\"middle\" fill=\"#94a3b8\" font-size=\"12\" font-family=\"system-ui, sans-serif\">Ortak taban: 3</text>\n  <polygon points=\"262,100 278,106 262,112\" fill=\"#2dd4bf\"/>\n  <rect x=\"288\" y=\"58\" width=\"204\" height=\"96\" rx=\"12\" fill=\"#1e293b\" stroke=\"#fbbf24\" stroke-width=\"1.5\"/>\n  <text x=\"390\" y=\"96\" text-anchor=\"middle\" fill=\"#fde68a\" font-size=\"20\" font-weight=\"800\" font-family=\"Georgia, serif\">3ⁿ·3² − 3ⁿ·1</text>\n  <text x=\"390\" y=\"128\" text-anchor=\"middle\" fill=\"#cbd5e1\" font-size=\"12\" font-family=\"system-ui, sans-serif\">En küçük üs: 3ⁿ</text>\n  <polygon points=\"506,100 522,106 506,112\" fill=\"#2dd4bf\"/>\n  <rect x=\"532\" y=\"58\" width=\"192\" height=\"96\" rx=\"12\" fill=\"#1e293b\" stroke=\"#2dd4bf\" stroke-width=\"1.5\"/>\n  <text x=\"628\" y=\"96\" text-anchor=\"middle\" fill=\"#5eead4\" font-size=\"22\" font-weight=\"800\" font-family=\"Georgia, serif\">3ⁿ · (9 − 1)</text>\n  <text x=\"628\" y=\"128\" text-anchor=\"middle\" fill=\"#ccfbf1\" font-size=\"13\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">Katsayıyı bul!</text>\n</svg>",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Ortak Çarpan Katsayısı",
+        "prompt": "$3^{n+2} - 3^n$ ifadesi ortak çarpan parantezine alındığında sonuç ___ $\\cdot 3^n$ olur.",
+        "answer": "8",
+        "wordBank": [
+          "2",
+          "6",
+          "8",
+          "10"
+        ],
+        "hint": "$3^{n+2} = 3^n \\cdot 3^2 = 9 \\cdot 3^n$ olarak parçala ve parantez içindeki çıkarmayı yap.",
+        "solutionSteps": [
+          "$3^{n+2} - 3^n = 3^n \\cdot 3^2 - 3^n \\cdot 1$.",
+          "Ortak $3^n$ çarpanını dışarı al: $3^n \\cdot (9 - 1) = 8 \\cdot 3^n$."
+        ],
+        "explanation": "Doğru! $9 - 1 = 8$ katsayısı bulunur ve $3^n$ ortak çarpan olarak kalır."
+      }
+    },
+    {
+      "id": "P05",
+      "badge": "Alıştırma 5 / 16 • İnteraktif Atölye",
+      "title": "Üs Dengesi Atölyesi: Taban Eşitleme ve Sadeleştirme",
+      "funIntro": "Pay ve payda tepsilerine kendi üslü kartlarını yerleştirerek matematik terazisini tam hedefe getir!",
+      "activity": {
+        "type": "sandboxGame",
+        "title": "Üs Dengesi Atölyesi",
+        "subtitle": "Tepsi seç • Kartlara dokunarak ekle • 3 denge görevini tamamla",
+        "height": 440,
+        "xp": 45,
+        "coins": 30,
+        "hint": "Üsleri toplamak için Pay tepsisine, çıkarmak için Payda tepsisine kart ekle.",
+        "solutionSteps": [
+          "Görev 1: Pay'a $2^3$ (veya $2^2$ ve $2^1$) koyarak $8$ değerini elde et.",
+          "Görev 2: $9^2 = 3^4$ olduğundan Pay'a iki $3^2$, Payda'ya üç $3^1$ koy (ya da $3^{-1}$ kullan) → $3^1 = 3$.",
+          "Görev 3: Pay'a $2^2$ ve $5^2$ ekleyerek $4 \\cdot 25 = 100$ değerini kur."
+        ],
+        "explanation": "Harika! Asal taban kartlarını pay ve payda arasında dengeleyerek üslü sadeleştirmeyi somut olarak uyguladın.",
+        "html": "<!DOCTYPE html>\n<html lang=\"tr\">\n<head>\n<meta charset=\"UTF-8\"/><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"/>\n<style>\n  *{box-sizing:border-box;font-family:system-ui,-apple-system,sans-serif;}\n  body{margin:0;padding:12px;background:#0f172a;color:#f1f5f9;}\n  .tabs{display:flex;gap:8px;margin-bottom:10px;flex-wrap:wrap;}\n  .tab{padding:8px 14px;border-radius:10px;border:1.5px solid #334155;background:#1e293b;color:#cbd5e1;font-weight:700;cursor:pointer;font-size:13px;}\n  .tab.active{background:#0284c7;border-color:#38bdf8;color:#fff;}\n  .card{background:#1e293b;border:1.5px solid #334155;border-radius:14px;padding:13px;}\n  .mission-bar{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;background:#0f172a;border:1px solid #334155;border-radius:10px;padding:9px 12px;margin-bottom:10px;}\n  .badge{padding:4px 10px;border-radius:999px;font-size:12px;font-weight:800;background:#78350f;color:#fef3c7;}\n  .badge.done{background:#064e3b;color:#a7f3d0;}\n  .target-row{display:flex;gap:8px;margin-bottom:10px;flex-wrap:wrap;}\n  .mode-btn{padding:6px 12px;border-radius:8px;border:1.5px solid #475569;background:#0f172a;color:#cbd5e1;font-weight:700;cursor:pointer;font-size:12px;}\n  .mode-btn.active{background:#0d9488;border-color:#2dd4bf;color:#fff;}\n  .tray-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0;}\n  .tray{background:#0b1220;border:2px dashed #475569;border-radius:12px;padding:10px;min-height:84px;cursor:pointer;}\n  .tray.sel{border-color:#38bdf8;background:#0c2340;}\n  .tray-title{font-size:12px;font-weight:800;color:#94a3b8;margin-bottom:6px;display:flex;justify-content:space-between;}\n  .tokens{display:flex;gap:6px;flex-wrap:wrap;}\n  .tok{padding:5px 9px;border-radius:8px;background:#1d4ed8;color:#fff;font-weight:800;font-size:13px;cursor:pointer;border:none;}\n  .tok.den{background:#b45309;}\n  .palette{display:flex;gap:7px;flex-wrap:wrap;margin:10px 0;}\n  .pcard{padding:8px 12px;border-radius:10px;border:1.5px solid #38bdf8;background:#0f172a;color:#e0f2fe;font-weight:800;cursor:pointer;font-size:13px;}\n  .pcard:hover{background:#0369a1;}\n  .readout{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px;}\n  .stat{background:#0f172a;border:1px solid #334155;border-radius:10px;padding:8px;text-align:center;}\n  .stat .l{font-size:11px;color:#94a3b8;font-weight:700;}\n  .stat .v{font-size:16px;font-weight:800;color:#38bdf8;}\n  .actions{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap;}\n  .btn{padding:8px 15px;border-radius:10px;border:none;font-weight:800;cursor:pointer;font-size:13px;}\n  .btn-ok{background:#10b981;color:#052e36;}\n  .btn-clr{background:#334155;color:#f1f5f9;}\n  .fb{margin-top:8px;padding:9px 12px;border-radius:10px;font-size:13px;font-weight:700;display:none;}\n  .fb.ok{display:block;background:#064e3b;color:#a7f3d0;border:1px solid #10b981;}\n  .fb.err{display:block;background:#7f1d1d;color:#fecaca;border:1px solid #ef4444;}\n</style>\n</head>\n<body>\n<div class=\"tabs\">\n  <button class=\"tab active\" id=\"tExp\" type=\"button\">🧭 Serbest Keşif</button>\n  <button class=\"tab\" id=\"tMis\" type=\"button\">🎯 Görevler (1 → 2 → 3)</button>\n</div>\n<div class=\"card\">\n  <div id=\"misHead\" style=\"display:none;\">\n    <div class=\"mission-bar\">\n      <div id=\"misPrompt\" style=\"font-size:13px;font-weight:700;color:#fef08a;\"></div>\n      <span class=\"badge\" id=\"misBadge\">Görev 1 / 3</span>\n    </div>\n  </div>\n  <div style=\"font-size:12px;color:#cbd5e1;font-weight:600;margin-bottom:6px;\">Önce hedef tepsiyi seç (<strong>Pay</strong> veya <strong>Payda</strong>), sonra aşağıdaki üslü kartlara dokunarak tepsiye ekle. Kaldırmak için tepsideki karta dokun!</div>\n  <div class=\"target-row\">\n    <button class=\"mode-btn active\" id=\"selNum\" type=\"button\">📥 Pay Tepsisine Ekle</button>\n    <button class=\"mode-btn\" id=\"selDen\" type=\"button\">📤 Payda Tepsisine Ekle</button>\n  </div>\n  <div class=\"palette\" id=\"palette\"></div>\n  <div class=\"tray-grid\">\n    <div class=\"tray sel\" id=\"numTray\">\n      <div class=\"tray-title\"><span>PAY (Çarpım)</span><span id=\"numVal\">1</span></div>\n      <div class=\"tokens\" id=\"numTokens\"></div>\n    </div>\n    <div class=\"tray\" id=\"denTray\">\n      <div class=\"tray-title\"><span>PAYDA (Bölüm)</span><span id=\"denVal\">1</span></div>\n      <div class=\"tokens\" id=\"denTokens\"></div>\n    </div>\n  </div>\n  <div class=\"readout\">\n    <div class=\"stat\"><div class=\"l\">Üslü Çarpanlar</div><div class=\"v\" id=\"expForm\">1</div></div>\n    <div class=\"stat\"><div class=\"l\">Sade Değer</div><div class=\"v\" id=\"decVal\" style=\"color:#fbbf24;\">1</div></div>\n    <div class=\"stat\"><div class=\"l\">Kart Sayısı</div><div class=\"v\" id=\"cntVal\" style=\"color:#2dd4bf;\">0</div></div>\n  </div>\n  <div class=\"actions\">\n    <button class=\"btn btn-ok\" id=\"btnVerify\" type=\"button\" style=\"display:none;\">✓ Dengemi Doğrula</button>\n    <button class=\"btn btn-clr\" id=\"btnClear\" type=\"button\">🗑️ Tepsileri Temizle</button>\n  </div>\n  <div class=\"fb\" id=\"fb\"></div>\n</div>\n<script>\n(function(){\n  const cards = [\n    { label: \"2¹\", p2: 1, p3: 0, p5: 0 },\n    { label: \"2² (=4)\", p2: 2, p3: 0, p5: 0 },\n    { label: \"2³ (=8)\", p2: 3, p3: 0, p5: 0 },\n    { label: \"2⁻¹\", p2: -1, p3: 0, p5: 0 },\n    { label: \"3¹\", p2: 0, p3: 1, p5: 0 },\n    { label: \"3² (=9)\", p2: 0, p3: 2, p5: 0 },\n    { label: \"3⁻¹\", p2: 0, p3: -1, p5: 0 },\n    { label: \"5¹\", p2: 0, p3: 0, p5: 1 },\n    { label: \"5² (=25)\", p2: 0, p3: 0, p5: 2 }\n  ];\n  const missions = [\n    { prompt: \"Görev 1: Pay ve paydaya kart ekleyerek sade değeri tam olarak 2³ = 8 yap!\", check: (p2,p3,p5)=>p2===3&&p3===0&&p5===0, ok: \"Harika! 2³ = 8 dengesini kurdun.\" },\n    { prompt: \"Görev 2: 9² · 3⁻³ ifadesinin sade değerini (3¹ = 3) yalnızca 3 tabanlı kartlarla oluştur!\", check: (p2,p3,p5)=>p2===0&&p3===1&&p5===0, ok: \"Doğru! 9²·3⁻³ = 3⁴·3⁻³ = 3¹ = 3.\" },\n    { prompt: \"Görev 3: 2 ve 5 tabanlarını kullanarak tam olarak 10² = 100 değerini kur!\", check: (p2,p3,p5)=>p2===2&&p3===0&&p5===2, ok: \"Mükemmel! 2²·5² = (2·5)² = 10² = 100.\" }\n  ];\n\n  let targetTray = \"num\";\n  let numList = [];\n  let denList = [];\n  let mode = \"explore\";\n  let mIdx = 0;\n  let done = [false, false, false];\n  let allSent = false;\n\n  const palette = document.getElementById(\"palette\");\n  cards.forEach((c) => {\n    const b = document.createElement(\"button\");\n    b.type = \"button\"; b.className = \"pcard\"; b.textContent = c.label;\n    b.onclick = () => {\n      if (targetTray === \"num\") numList.push(c);\n      else denList.push(c);\n      render();\n    };\n    palette.appendChild(b);\n  });\n\n  function setTray(t){\n    targetTray = t;\n    document.getElementById(\"selNum\").classList.toggle(\"active\", t === \"num\");\n    document.getElementById(\"selDen\").classList.toggle(\"active\", t === \"den\");\n    document.getElementById(\"numTray\").classList.toggle(\"sel\", t === \"num\");\n    document.getElementById(\"denTray\").classList.toggle(\"sel\", t === \"den\");\n  }\n  document.getElementById(\"selNum\").onclick = () => setTray(\"num\");\n  document.getElementById(\"selDen\").onclick = () => setTray(\"den\");\n  document.getElementById(\"numTray\").onclick = (e) => { if (e.target.id === \"numTray\") setTray(\"num\"); };\n  document.getElementById(\"denTray\").onclick = (e) => { if (e.target.id === \"denTray\") setTray(\"den\"); };\n\n  function fmtVal(p2, p3, p5) {\n    const v = Math.pow(2, p2) * Math.pow(3, p3) * Math.pow(5, p5);\n    return Number.isInteger(v) ? String(v) : v.toFixed(4).replace(/0+$/, \"\").replace(\".\", \",\");\n  }\n  function fmtPow(p2, p3, p5) {\n    const parts = [];\n    if (p2) parts.push(\"2^\" + p2);\n    if (p3) parts.push(\"3^\" + p3);\n    if (p5) parts.push(\"5^\" + p5);\n    return parts.length ? parts.join(\" · \") : \"1\";\n  }\n\n  function render() {\n    const nt = document.getElementById(\"numTokens\"); nt.innerHTML = \"\";\n    const dt = document.getElementById(\"denTokens\"); dt.innerHTML = \"\";\n    let n2=0,n3=0,n5=0, d2=0,d3=0,d5=0;\n    numList.forEach((c, i) => {\n      n2 += c.p2; n3 += c.p3; n5 += c.p5;\n      const b = document.createElement(\"button\"); b.type = \"button\"; b.className = \"tok\"; b.textContent = c.label + \" ×\";\n      b.onclick = () => { numList.splice(i, 1); render(); };\n      nt.appendChild(b);\n    });\n    denList.forEach((c, i) => {\n      d2 += c.p2; d3 += c.p3; d5 += c.p5;\n      const b = document.createElement(\"button\"); b.type = \"button\"; b.className = \"tok den\"; b.textContent = c.label + \" ×\";\n      b.onclick = () => { denList.splice(i, 1); render(); };\n      dt.appendChild(b);\n    });\n    const p2 = n2 - d2, p3 = n3 - d3, p5 = n5 - d5;\n    document.getElementById(\"numVal\").textContent = fmtPow(n2, n3, n5);\n    document.getElementById(\"denVal\").textContent = fmtPow(d2, d3, d5);\n    document.getElementById(\"expForm\").textContent = fmtPow(p2, p3, p5);\n    document.getElementById(\"decVal\").textContent = fmtVal(p2, p3, p5);\n    document.getElementById(\"cntVal\").textContent = String(numList.length + denList.length);\n    window.parent.postMessage({ type: \"JJJ_RESIZE\", height: Math.max(380, document.body.scrollHeight + 16) }, \"*\");\n    return { p2, p3, p5 };\n  }\n\n  function updateMissionUI() {\n    const dc = done.filter(Boolean).length;\n    const badge = document.getElementById(\"misBadge\");\n    if (dc === missions.length) {\n      document.getElementById(\"misPrompt\").textContent = \"Tüm 3 görev tamamlandı! Üslü denge ustası oldun!\";\n      badge.textContent = \"3 / 3 Tamamlandı ✓\";\n      badge.className = \"badge done\";\n    } else {\n      document.getElementById(\"misPrompt\").textContent = missions[mIdx].prompt;\n      badge.textContent = \"Görev \" + (mIdx + 1) + \" / 3 (\" + dc + \" bitti)\";\n      badge.className = \"badge\";\n    }\n  }\n\n  document.getElementById(\"tExp\").onclick = () => {\n    mode = \"explore\";\n    document.getElementById(\"tExp\").classList.add(\"active\");\n    document.getElementById(\"tMis\").classList.remove(\"active\");\n    document.getElementById(\"misHead\").style.display = \"none\";\n    document.getElementById(\"btnVerify\").style.display = \"none\";\n    document.getElementById(\"fb\").className = \"fb\";\n  };\n  document.getElementById(\"tMis\").onclick = () => {\n    mode = \"mission\";\n    document.getElementById(\"tMis\").classList.add(\"active\");\n    document.getElementById(\"tExp\").classList.remove(\"active\");\n    document.getElementById(\"misHead\").style.display = \"block\";\n    document.getElementById(\"btnVerify\").style.display = \"inline-block\";\n    document.getElementById(\"fb\").className = \"fb\";\n    updateMissionUI();\n  };\n  document.getElementById(\"btnClear\").onclick = () => { numList = []; denList = []; document.getElementById(\"fb\").className = \"fb\"; render(); };\n\n  document.getElementById(\"btnVerify\").onclick = () => {\n    if (mode !== \"mission\") return;\n    const { p2, p3, p5 } = render();\n    const m = missions[mIdx];\n    const fb = document.getElementById(\"fb\");\n    if (m.check(p2, p3, p5) && (numList.length + denList.length > 0)) {\n      done[mIdx] = true;\n      const dc = done.filter(Boolean).length;\n      window.parent.postMessage({ type: \"JJJ_MISSION_STEP\", step: dc, total: missions.length }, \"*\");\n      fb.className = \"fb ok\"; fb.textContent = \"✅ \" + m.ok;\n      if (dc === missions.length && !allSent) {\n        allSent = true;\n        window.parent.postMessage({ type: \"JJJ_MISSION_COMPLETE\", score: 100 }, \"*\");\n      } else if (mIdx < missions.length - 1) {\n        mIdx++; numList = []; denList = []; render();\n      }\n      updateMissionUI();\n    } else {\n      fb.className = \"fb err\";\n      fb.textContent = \"Henüz hedef değere ulaşmadın! Şu anki durum: \" + fmtPow(p2, p3, p5) + \" = \" + fmtVal(p2, p3, p5);\n    }\n  };\n  render();\n})();\n</script>\n</body>\n</html>"
+      }
+    },
+    {
+      "id": "P06",
+      "badge": "Alıştırma 6 / 16 • Sanal Laboratuvar",
+      "title": "GeoGebra ile Bilimsel Gösterim ve Ölçek Kıyaslama",
+      "funIntro": "Gerçek bir bilimsel hesap motoruyla büyük ve küçük sayıları karşılaştırmaya hazır mısın?",
+      "externalLab": {
+        "provider": "GeoGebra",
+        "title": "GeoGebra Hesap Makinesi — Bilimsel Gösterim Görevleri",
+        "url": "https://www.geogebra.org/calculator",
+        "embedUrl": "https://www.geogebra.org/calculator",
+        "embeddable": true,
+        "prompt": "Giriş satırında aşağıdaki bilimsel gösterim işlemlerini test ederek 3 görevi doğrula.",
+        "missions": [
+          {
+            "type": "numeric",
+            "prompt": "$(4{,}8 \\times 10^7) \\div (1{,}6 \\times 10^4)$ işleminin sonucu kaçtır?",
+            "answer": 3000,
+            "tolerance": 0.1
+          },
+          {
+            "type": "mcq",
+            "prompt": "$0{,}000045$ sayısının bilimsel gösterimi $4{,}5 \\times 10^k$ ise $k$ değeri kaçtır?",
+            "options": [
+              "$-4$",
+              "$-5$",
+              "$-6$",
+              "$5$"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "confirm",
+            "prompt": "GeoGebra'da <code>(2.5*10^-3)*(4*10^5)</code> işleminin sonucunu $1000$ ($10^3$) olarak doğruladım."
+          }
+        ]
+      },
+      "hint": "Katsayıları kendi arasında, $10$'un kuvvetlerini kendi arasında böl veya çarp.",
+      "solutionSteps": [
+        "$4{,}8 \\div 1{,}6 = 3$ ve $10^{7-4} = 10^3 \\Rightarrow 3000$.",
+        "Virgül $5$ basamak sağa kaydığı için $4{,}5 \\times 10^{-5}$.",
+        "$2{,}5 \\cdot 4 = 10$ ve $10^{-3+5} = 10^2 \\Rightarrow 10 \\cdot 10^2 = 10^3 = 1000$."
+      ],
+      "explanation": "Çok iyi! Bilimsel gösterimde katsayı ve $10$'un kuvvetini ayrı ayrı kontrol etme alışkanlığı kazandın."
+    },
+    {
+      "id": "P07",
+      "badge": "Alıştırma 7 / 16 • 3 Adımlı Problem",
+      "title": "Veri Merkezi Yıllık Enerji Tüketimi",
+      "funIntro": "Dev bir bulut veri merkezinin elektrik faturasını hesaplamak için 3 adımlı mühendislik planını doldur!",
+      "image": "assets/img/g9_mat_u1_p07_datacenter.webp",
+      "imageCaption": "Özgün senaryo: Anadolu Bulut Merkezi'ndeki $2{,}5 \\times 10^4$ sunucunun yıllık enerji tüketimi bilimsel gösterimle modellenir.",
+      "activity": {
+        "type": "problem3line",
+        "title": "3 Adımlı Bilimsel Gösterim Problemi",
+        "prompt": "Bir bulut veri merkezinde $2{,}5 \\times 10^4$ adet sunucu vardır. Her sunucu yılda $4 \\times 10^2\\text{ kWh}$ enerji tükettiğine göre merkezin toplam yıllık tüketimi $1 \\times 10^n\\text{ kWh}$ biçiminde kaç milyon kWh'dir? (1 milyon kWh = $10^6\\text{ kWh}$)",
+        "hint": "Toplam tüketim = sunucu sayısı × tek sunucu tüketimi; sonra $10^6$'ya bölerek milyon kWh cinsine çevir.",
+        "solutionSteps": [
+          "Toplam: $(2{,}5 \\times 10^4) \\cdot (4 \\times 10^2) = 10 \\times 10^6 = 10^7\\text{ kWh}$.",
+          "$10^7\\text{ kWh} = 10\\text{ milyon kWh}$."
+        ],
+        "explanation": "Mükemmel! Toplam $10^7\\text{ kWh}$, yani $10\\text{ milyon kWh}$ enerji tüketilir.",
+        "line1": [
+          {
+            "t": "text",
+            "v": "Toplam Enerji ="
+          },
+          {
+            "t": "slot",
+            "id": "p07_s1",
+            "options": [
+              "Sunucu Sayısı + Birim Tüketim",
+              "Sunucu Sayısı × Birim Tüketim",
+              "Sunucu Sayısı ÷ Birim Tüketim"
+            ],
+            "answer": "Sunucu Sayısı × Birim Tüketim"
+          }
+        ],
+        "line2": [
+          {
+            "t": "text",
+            "v": "2,5 × 4 ="
+          },
+          {
+            "t": "input",
+            "id": "p07_i1",
+            "answer": 10
+          },
+          {
+            "t": "text",
+            "v": "ve 10'un üssü 4 + 2 ="
+          },
+          {
+            "t": "input",
+            "id": "p07_i2",
+            "answer": 6
+          }
+        ],
+        "line3": {
+          "label": "Sonuç:",
+          "answer": 10,
+          "tolerance": 0.01,
+          "unit": "milyon kWh",
+          "unitOptions": [
+            "milyon kWh",
+            "kWh",
+            "bin kWh",
+            "GHz"
+          ]
+        }
+      }
+    },
+    {
+      "id": "P08",
+      "badge": "Alıştırma 8 / 16 • İnteraktif Atölye",
+      "title": "Kök Çıkarma Atölyesi: Asal Çarpan Gruplama",
+      "funIntro": "Kök içindeki asal çarpan taşlarını ikili veya üçlü gruplara ayır; her grup özgürlüğe uçsun!",
+      "activity": {
+        "type": "sandboxGame",
+        "title": "Asal Çarpan Kök Çıkarma Atölyesi",
+        "subtitle": "Aynı çarpanları grupla • Kök dışına çıkar • 3 görevi tamamla",
+        "height": 390,
+        "xp": 45,
+        "coins": 30,
+        "hint": "Karekök ($n=2$) için aynı asaldan 2 tane, küpkök ($n=3$) için 3 tane seç.",
+        "solutionSteps": [
+          "$\\sqrt{72} = \\sqrt{2\\cdot 2\\cdot 2\\cdot 3\\cdot 3} = 2\\cdot 3\\sqrt{2} = 6\\sqrt{2}$.",
+          "$\\sqrt{75} = \\sqrt{3\\cdot 5\\cdot 5} = 5\\sqrt{3}$.",
+          "$\\sqrt[3]{54} = \\sqrt[3]{2\\cdot 3\\cdot 3\\cdot 3} = 3\\sqrt[3]{2}$."
+        ],
+        "explanation": "Harika! Kök derecesi kadar aynı asal çarpan birleştiğinde dışarı tek çarpan olarak çıkar.",
+        "html": "<!DOCTYPE html>\n<html lang=\"tr\">\n<head>\n<meta charset=\"UTF-8\"/><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"/>\n<style>\n  *{box-sizing:border-box;font-family:system-ui,-apple-system,sans-serif;}\n  body{margin:0;padding:12px;background:#0f172a;color:#f1f5f9;}\n  .tabs{display:flex;gap:8px;margin-bottom:10px;flex-wrap:wrap;}\n  .tab{padding:8px 14px;border-radius:10px;border:1.5px solid #334155;background:#1e293b;color:#cbd5e1;font-weight:700;cursor:pointer;font-size:13px;}\n  .tab.active{background:#0284c7;border-color:#38bdf8;color:#fff;}\n  .card{background:#1e293b;border:1.5px solid #334155;border-radius:14px;padding:13px;}\n  .chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px;}\n  .chip{padding:7px 12px;border-radius:9px;border:1.5px solid #475569;background:#0f172a;color:#e2e8f0;font-weight:800;cursor:pointer;font-size:13px;}\n  .chip.active{background:#0369a1;border-color:#38bdf8;color:#fff;}\n  .mission-bar{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;background:#0f172a;border:1px solid #334155;border-radius:10px;padding:9px 12px;margin-bottom:10px;}\n  .badge{padding:4px 10px;border-radius:999px;font-size:12px;font-weight:800;background:#78350f;color:#fef3c7;}\n  .badge.done{background:#064e3b;color:#a7f3d0;}\n  .arena{display:grid;grid-template-columns:1fr 1.4fr;gap:12px;margin:10px 0;}\n  .box{background:#0b1220;border:2px solid #334155;border-radius:12px;padding:12px;min-height:110px;}\n  .box.rad{border-color:#2dd4bf;}\n  .box-t{font-size:12px;font-weight:800;color:#94a3b8;margin-bottom:8px;}\n  .tiles{display:flex;gap:8px;flex-wrap:wrap;}\n  .tile{width:46px;height:46px;border-radius:11px;border:2px solid #475569;background:#1e293b;color:#f8fafc;font-size:20px;font-weight:800;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:transform .12s;}\n  .tile.sel{border-color:#fbbf24;background:#78350f;transform:scale(1.08);}\n  .tile.out{background:#065f46;border-color:#34d399;width:auto;padding:0 12px;font-size:16px;}\n  .result{background:#0f172a;border:1px solid #334155;border-radius:10px;padding:10px;text-align:center;font-size:20px;font-weight:800;color:#5eead4;margin-top:8px;}\n  .fb{margin-top:8px;padding:9px 12px;border-radius:10px;font-size:13px;font-weight:700;display:none;}\n  .fb.ok{display:block;background:#064e3b;color:#a7f3d0;border:1px solid #10b981;}\n  .fb.err{display:block;background:#7f1d1d;color:#fecaca;border:1px solid #ef4444;}\n</style>\n</head>\n<body>\n<div class=\"tabs\">\n  <button class=\"tab active\" id=\"tExp\" type=\"button\">🧭 Serbest Keşif</button>\n  <button class=\"tab\" id=\"tMis\" type=\"button\">🎯 Görevler (1 → 2 → 3)</button>\n</div>\n<div class=\"card\">\n  <div id=\"expBar\" class=\"chips\"></div>\n  <div id=\"misBar\" style=\"display:none;\">\n    <div class=\"mission-bar\">\n      <div id=\"misPrompt\" style=\"font-size:13px;font-weight:700;color:#fef08a;\"></div>\n      <span class=\"badge\" id=\"misBadge\">Görev 1 / 3</span>\n    </div>\n  </div>\n  <div style=\"font-size:12px;color:#cbd5e1;font-weight:600;\">Kök içinden aynı asal çarpanlardan <strong id=\"needCnt\">2</strong> tane seç; grup tamamlandığında otomatik olarak kök dışına tek çarpan çıkar!</div>\n  <div class=\"arena\">\n    <div class=\"box\"><div class=\"box-t\">DIŞARI ÇIKAN ÇARPANLAR</div><div class=\"tiles\" id=\"outTiles\"></div></div>\n    <div class=\"box rad\"><div class=\"box-t\" id=\"radTitle\">KÖK İÇİ (n = 2)</div><div class=\"tiles\" id=\"inTiles\"></div></div>\n  </div>\n  <div class=\"result\" id=\"resLine\"></div>\n  <div class=\"fb\" id=\"fb\"></div>\n</div>\n<script>\n(function(){\n  const presets = [\n    { key: \"72\", title: \"√72\", deg: 2, factors: [2,2,2,3,3], targetOut: 6, targetIn: 2, prompt: \"Görev 1: √72 ifadesini asal çiftleri dışarı çıkararak 6√2 hâline getir!\" },\n    { key: \"75\", title: \"√75\", deg: 2, factors: [3,5,5], targetOut: 5, targetIn: 3, prompt: \"Görev 2: √75 ifadesini sadeleştirerek 5√3 hâline getir!\" },\n    { key: \"54\", title: \"∛54\", deg: 3, factors: [2,3,3,3], targetOut: 3, targetIn: 2, prompt: \"Görev 3: ∛54 ifadesinde üçlü grubu dışarı çıkararak 3∛2 elde et!\" },\n    { key: \"48\", title: \"√48\", deg: 2, factors: [2,2,2,2,3], targetOut: 4, targetIn: 3, prompt: \"Ekstra Keşif: √48 = 4√3\" }\n  ];\n  let mode = \"explore\", pIdx = 0, mIdx = 0;\n  let inside = [], outside = [], selected = [];\n  let done = [false, false, false], allSent = false;\n\n  const expBar = document.getElementById(\"expBar\");\n  presets.forEach((p, i) => {\n    const b = document.createElement(\"button\");\n    b.type = \"button\"; b.className = \"chip\" + (i===0?\" active\":\"\"); b.textContent = p.title;\n    b.onclick = () => {\n      expBar.querySelectorAll(\".chip\").forEach(el => el.classList.remove(\"active\"));\n      b.classList.add(\"active\");\n      loadPreset(i);\n    };\n    expBar.appendChild(b);\n  });\n\n  function loadPreset(idx) {\n    pIdx = idx;\n    const p = presets[idx];\n    inside = p.factors.slice();\n    outside = [];\n    selected = [];\n    document.getElementById(\"needCnt\").textContent = String(p.deg);\n    document.getElementById(\"radTitle\").textContent = \"KÖK İÇİ (\" + p.title + \", derece = \" + p.deg + \")\";\n    document.getElementById(\"fb\").className = \"fb\";\n    render();\n  }\n\n  function render() {\n    const p = presets[pIdx];\n    const inEl = document.getElementById(\"inTiles\"); inEl.innerHTML = \"\";\n    const outEl = document.getElementById(\"outTiles\"); outEl.innerHTML = \"\";\n    outside.forEach(v => {\n      const d = document.createElement(\"div\"); d.className = \"tile out\"; d.textContent = String(v);\n      outEl.appendChild(d);\n    });\n    inside.forEach((v, i) => {\n      const b = document.createElement(\"button\");\n      b.type = \"button\"; b.className = \"tile\" + (selected.includes(i) ? \" sel\" : \"\");\n      b.textContent = String(v);\n      b.onclick = () => toggleTile(i);\n      inEl.appendChild(b);\n    });\n    const outProd = outside.reduce((a,b)=>a*b, 1);\n    const inProd = inside.reduce((a,b)=>a*b, 1);\n    const sym = p.deg === 3 ? \"∛\" : \"√\";\n    document.getElementById(\"resLine\").textContent = p.title + \" = \" + (outProd>1?outProd:\"\") + (inProd>1 ? sym + inProd : (outProd===1?\"1\":\"\"));\n    window.parent.postMessage({ type: \"JJJ_RESIZE\", height: Math.max(360, document.body.scrollHeight + 16) }, \"*\");\n  }\n\n  function toggleTile(i) {\n    const p = presets[pIdx];\n    const pos = selected.indexOf(i);\n    if (pos >= 0) selected.splice(pos, 1);\n    else {\n      if (selected.length && inside[selected[0]] !== inside[i]) {\n        selected = [i];\n      } else selected.push(i);\n    }\n    const fb = document.getElementById(\"fb\");\n    if (selected.length === p.deg) {\n      const val = inside[selected[0]];\n      const rm = selected.slice().sort((a,b)=>b-a);\n      rm.forEach(ri => inside.splice(ri, 1));\n      outside.push(val);\n      selected = [];\n      fb.className = \"fb ok\";\n      fb.textContent = \"Harika! \" + p.deg + \" adet \" + val + \" birleşip kök dışına tek \" + val + \" olarak çıktı!\";\n      checkMissionDone();\n    }\n    render();\n  }\n\n  function checkMissionDone() {\n    if (mode !== \"mission\") return;\n    const p = presets[pIdx];\n    const outProd = outside.reduce((a,b)=>a*b, 1);\n    const inProd = inside.reduce((a,b)=>a*b, 1);\n    if (outProd === p.targetOut && inProd === p.targetIn) {\n      done[mIdx] = true;\n      const dc = done.filter(Boolean).length;\n      window.parent.postMessage({ type: \"JJJ_MISSION_STEP\", step: dc, total: 3 }, \"*\");\n      if (dc === 3 && !allSent) {\n        allSent = true;\n        window.parent.postMessage({ type: \"JJJ_MISSION_COMPLETE\", score: 100 }, \"*\");\n      } else if (mIdx < 2) {\n        setTimeout(() => { mIdx++; updateMissionUI(); loadPreset(mIdx); }, 800);\n      }\n      updateMissionUI();\n    }\n  }\n\n  function updateMissionUI() {\n    const dc = done.filter(Boolean).length;\n    const badge = document.getElementById(\"misBadge\");\n    if (dc === 3) {\n      document.getElementById(\"misPrompt\").textContent = \"Tüm 3 kök çıkarma görevi tamamlandı!\";\n      badge.textContent = \"3 / 3 Tamamlandı ✓\"; badge.className = \"badge done\";\n    } else {\n      document.getElementById(\"misPrompt\").textContent = presets[mIdx].prompt;\n      badge.textContent = \"Görev \" + (mIdx + 1) + \" / 3 (\" + dc + \" bitti)\"; badge.className = \"badge\";\n    }\n  }\n\n  document.getElementById(\"tExp\").onclick = () => {\n    mode = \"explore\";\n    document.getElementById(\"tExp\").classList.add(\"active\"); document.getElementById(\"tMis\").classList.remove(\"active\");\n    expBar.style.display = \"flex\"; document.getElementById(\"misBar\").style.display = \"none\";\n  };\n  document.getElementById(\"tMis\").onclick = () => {\n    mode = \"mission\";\n    document.getElementById(\"tMis\").classList.add(\"active\"); document.getElementById(\"tExp\").classList.remove(\"active\");\n    expBar.style.display = \"none\"; document.getElementById(\"misBar\").style.display = \"block\";\n    updateMissionUI(); loadPreset(mIdx);\n  };\n  loadPreset(0);\n})();\n</script>\n</body>\n</html>"
+      }
+    },
+    {
+      "id": "P09",
+      "badge": "Alıştırma 9 / 16 • Eşleştirme",
+      "title": "Rasyonel Üslü İfadeleri Değerleriyle Eşleştirme",
+      "funIntro": "Pay kuvvet, payda derece! Rasyonel üs köprüsünden hızlıca karşıya geçelim.",
+      "tableHtml": "<table class=\"data-table\"><thead><tr><th>Hatırlatma</th><th>Kural</th></tr></thead><tbody>\n<tr><td>Pozitif rasyonel üs</td><td>$a^{\\frac{m}{n}} = (\\sqrt[n]{a})^m$</td></tr>\n<tr><td>Negatif rasyonel üs</td><td>$a^{-\\frac{m}{n}} = \\frac{1}{(\\sqrt[n]{a})^m}$</td></tr>\n</tbody></table>",
+      "activity": {
+        "type": "matchPairs",
+        "title": "Rasyonel Üs Eşleştirme",
+        "prompt": "Sol sütundaki rasyonel üslü ifadeleri sağdaki sade değerleriyle eşleştir.",
+        "hint": "Önce kökü al (payda), sonra üssü hesapla (pay); üs negatifse ters çevir.",
+        "solutionSteps": [
+          "$27^{2/3} = (\\sqrt[3]{27})^2 = 3^2 = 9$.",
+          "$16^{-3/4} = \\frac{1}{(\\sqrt[4]{16})^3} = \\frac{1}{2^3} = \\frac{1}{8}$.",
+          "$32^{3/5} = (\\sqrt[5]{32})^3 = 2^3 = 8$.",
+          "$49^{-1/2} = \\frac{1}{\\sqrt{49}} = \\frac{1}{7}$."
+        ],
+        "explanation": "Süper! Tüm pozitif ve negatif rasyonel üsleri hatasız çözdün.",
+        "pairs": [
+          {
+            "left": "$27^{\\frac{2}{3}}$",
+            "right": "$9$"
+          },
+          {
+            "left": "$16^{-\\frac{3}{4}}$",
+            "right": "$\\frac{1}{8}$"
+          },
+          {
+            "left": "$32^{\\frac{3}{5}}$",
+            "right": "$8$"
+          },
+          {
+            "left": "$49^{-\\frac{1}{2}}$",
+            "right": "$\\frac{1}{7}$"
+          }
+        ]
+      }
+    },
+    {
+      "id": "P10",
+      "badge": "Alıştırma 10 / 16 • Sayısal Hesap",
+      "title": "Çift ve Tek Dereceli Kök Hesabı",
+      "funIntro": "Çift derecede mutlak değer kalkanı aktif, tek derecede işaret serbest! Sonucu tek seferde bul.",
+      "svgHtml": "<svg viewBox=\"0 0 760 190\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Çift ve tek dereceli kök kuralı\">\n  <rect x=\"6\" y=\"6\" width=\"748\" height=\"178\" rx=\"16\" fill=\"#0f172a\" stroke=\"#334155\" stroke-width=\"2\"/>\n  <text x=\"380\" y=\"34\" text-anchor=\"middle\" fill=\"#e2e8f0\" font-size=\"15\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">Kök Dışına Çıkarma: Çift Derece ile Tek Derece Farkı</text>\n  <rect x=\"34\" y=\"56\" width=\"332\" height=\"106\" rx=\"12\" fill=\"#1e293b\" stroke=\"#38bdf8\" stroke-width=\"1.5\"/>\n  <text x=\"200\" y=\"88\" text-anchor=\"middle\" fill=\"#38bdf8\" font-size=\"14\" font-weight=\"800\" font-family=\"system-ui, sans-serif\">Çift Derece (2, 4, 6, ...)</text>\n  <text x=\"200\" y=\"120\" text-anchor=\"middle\" fill=\"#f8fafc\" font-size=\"20\" font-weight=\"800\" font-family=\"Georgia, serif\">²ᵏ√(x²ᵏ) = |x|</text>\n  <text x=\"200\" y=\"146\" text-anchor=\"middle\" fill=\"#93c5fd\" font-size=\"12\" font-family=\"system-ui, sans-serif\">Sonuç asla negatif olamaz!</text>\n  <rect x=\"394\" y=\"56\" width=\"332\" height=\"106\" rx=\"12\" fill=\"#1e293b\" stroke=\"#fbbf24\" stroke-width=\"1.5\"/>\n  <text x=\"560\" y=\"88\" text-anchor=\"middle\" fill=\"#fbbf24\" font-size=\"14\" font-weight=\"800\" font-family=\"system-ui, sans-serif\">Tek Derece (3, 5, 7, ...)</text>\n  <text x=\"560\" y=\"120\" text-anchor=\"middle\" fill=\"#f8fafc\" font-size=\"20\" font-weight=\"800\" font-family=\"Georgia, serif\">²ᵏ⁺¹√(x²ᵏ⁺¹) = x</text>\n  <text x=\"560\" y=\"146\" text-anchor=\"middle\" fill=\"#fde68a\" font-size=\"12\" font-family=\"system-ui, sans-serif\">İşaret aynen dışarı çıkar!</text>\n</svg>",
+      "activity": {
+        "type": "numeric",
+        "title": "Kök Derecesi Testi",
+        "prompt": "$\\sqrt{(-9)^2} + \\sqrt[3]{(-5)^3} + \\sqrt[4]{(-2)^4}$ işleminin sonucu kaçtır?",
+        "answer": 6,
+        "tolerance": 0.01,
+        "hint": "Her terimi ayrı çıkar: $|-9|$, $-5$ ve $|-2|$.",
+        "solutionSteps": [
+          "$\\sqrt{(-9)^2} = |-9| = 9$.",
+          "$\\sqrt[3]{(-5)^3} = -5$.",
+          "$\\sqrt[4]{(-2)^4} = |-2| = 2$.",
+          "Toplam: $9 + (-5) + 2 = 6$."
+        ],
+        "explanation": "Doğru! Çift dereceli kökler pozitif, tek dereceli kök ise negatif çıktı ve toplam $6$ oldu."
+      }
+    },
+    {
+      "id": "P11",
+      "badge": "Alıştırma 11 / 16 • Boşluk Doldurma",
+      "title": "Modüler Köprü Kirişleri: Köklü Toplama ve Çıkarma",
+      "funIntro": "Üç farklı çelik kiriş aynı birim köke ($\\sqrt{2}$) saklanmış! Önce maskelerini çıkar, sonra birleştir.",
+      "image": "assets/img/g9_mat_u1_p11_bridge_beams.webp",
+      "imageCaption": "Mühendislik tasarımında $\\sqrt{98}\\text{ m}$ ve $\\sqrt{32}\\text{ m}$ uzunluğundaki iki kirişten $\\sqrt{18}\\text{ m}$ kısım kesiliyor.",
+      "activity": {
+        "type": "fillBlank",
+        "title": "Benzer Kökleri Birleştir",
+        "prompt": "$\\sqrt{98} + \\sqrt{32} - \\sqrt{18}$ işleminin sonucu ___ metredir.",
+        "answer": "8√2",
+        "wordBank": [
+          "6√2",
+          "8√2",
+          "10√2",
+          "√112"
+        ],
+        "hint": "$98 = 49\\cdot 2$, $32 = 16\\cdot 2$ ve $18 = 9\\cdot 2$ çarpanlarını kullan.",
+        "solutionSteps": [
+          "$\\sqrt{98} = 7\\sqrt{2}$, $\\sqrt{32} = 4\\sqrt{2}$, $\\sqrt{18} = 3\\sqrt{2}$.",
+          "$(7 + 4 - 3)\\sqrt{2} = 8\\sqrt{2}\\text{ m}$."
+        ],
+        "explanation": "Harika! Benzer köklü terimleri sadeleştirip katsayıları topladın."
+      }
+    },
+    {
+      "id": "P12",
+      "badge": "Alıştırma 12 / 16 • Sınıflandırma",
+      "title": "Köklü Sayıları Aralık Kovalarına Yerleştirme",
+      "funIntro": "Her sayıyı karekök içine davet et, sonra doğru aralık kovasına bırak!",
+      "svgHtml": "<svg viewBox=\"0 0 760 195\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Sayı doğrusunda 3 ve 4 sınırları\">\n  <rect x=\"6\" y=\"6\" width=\"748\" height=\"183\" rx=\"16\" fill=\"#0f172a\" stroke=\"#334155\" stroke-width=\"2\"/>\n  <text x=\"380\" y=\"34\" text-anchor=\"middle\" fill=\"#e2e8f0\" font-size=\"15\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">Aralık Kovaları Referans Bandı: 3 = √9  ve  4 = √16</text>\n  <rect x=\"44\" y=\"66\" width=\"212\" height=\"62\" rx=\"10\" fill=\"#1e3a8a\" stroke=\"#60a5fa\" stroke-width=\"1.5\"/>\n  <text x=\"150\" y=\"94\" text-anchor=\"middle\" fill=\"#dbeafe\" font-size=\"14\" font-weight=\"800\" font-family=\"system-ui, sans-serif\">3'ten Küçük</text>\n  <text x=\"150\" y=\"114\" text-anchor=\"middle\" fill=\"#93c5fd\" font-size=\"12\" font-family=\"system-ui, sans-serif\">kök içi &lt; 9</text>\n  <rect x=\"274\" y=\"66\" width=\"212\" height=\"62\" rx=\"10\" fill=\"#134e4a\" stroke=\"#2dd4bf\" stroke-width=\"1.5\"/>\n  <text x=\"380\" y=\"94\" text-anchor=\"middle\" fill=\"#ccfbf1\" font-size=\"14\" font-weight=\"800\" font-family=\"system-ui, sans-serif\">3 ile 4 Arası</text>\n  <text x=\"380\" y=\"114\" text-anchor=\"middle\" fill=\"#5eead4\" font-size=\"12\" font-family=\"system-ui, sans-serif\">9 &lt; kök içi &lt; 16</text>\n  <rect x=\"504\" y=\"66\" width=\"212\" height=\"62\" rx=\"10\" fill=\"#78350f\" stroke=\"#fbbf24\" stroke-width=\"1.5\"/>\n  <text x=\"610\" y=\"94\" text-anchor=\"middle\" fill=\"#fef3c7\" font-size=\"14\" font-weight=\"800\" font-family=\"system-ui, sans-serif\">4'ten Büyük</text>\n  <text x=\"610\" y=\"114\" text-anchor=\"middle\" fill=\"#fde68a\" font-size=\"12\" font-family=\"system-ui, sans-serif\">kök içi &gt; 16</text>\n  <line x1=\"44\" y1=\"156\" x2=\"716\" y2=\"156\" stroke=\"#64748b\" stroke-width=\"3\"/>\n  <circle cx=\"265\" cy=\"156\" r=\"6\" fill=\"#38bdf8\"/>\n  <text x=\"265\" y=\"177\" text-anchor=\"middle\" fill=\"#38bdf8\" font-size=\"12\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">3 = √9</text>\n  <circle cx=\"495\" cy=\"156\" r=\"6\" fill=\"#fbbf24\"/>\n  <text x=\"495\" y=\"177\" text-anchor=\"middle\" fill=\"#fbbf24\" font-size=\"12\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">4 = √16</text>\n</svg>",
+      "activity": {
+        "type": "sortBuckets",
+        "title": "Aralık Kovaları",
+        "prompt": "6 köklü sayıyı büyüklüğüne göre doğru aralığa yerleştir ($3 = \\sqrt{9}$ ve $4 = \\sqrt{16}$).",
+        "hint": "Dışarıdaki katsayıyı karesini alarak kök içine sok: $a\\sqrt{b} = \\sqrt{a^2 b}$.",
+        "solutionSteps": [
+          "$\\sqrt{7}$ ve $2\\sqrt{2} = \\sqrt{8}$ → 3'ten küçük.",
+          "$\\sqrt{11}$ ve $\\sqrt{15}$ → $9 < 11 < 15 < 16$ olduğundan 3 ile 4 arası.",
+          "$2\\sqrt{5} = \\sqrt{20}$ ve $3\\sqrt{2} = \\sqrt{18}$ → 4'ten büyük."
+        ],
+        "explanation": "Süper! Tüm köklü sayıları karekök karşılaştırmasıyla doğru aralıklarına yerleştirdin.",
+        "buckets": [
+          {
+            "id": "lt3",
+            "title": "3'ten Küçük (< √9)"
+          },
+          {
+            "id": "b34",
+            "title": "3 ile 4 Arası"
+          },
+          {
+            "id": "gt4",
+            "title": "4'ten Büyük (> √16)"
+          }
+        ],
+        "items": [
+          {
+            "text": "$\\sqrt{7}$",
+            "bucket": "lt3",
+            "bucketId": "lt3"
+          },
+          {
+            "text": "$2\\sqrt{2}$",
+            "bucket": "lt3",
+            "bucketId": "lt3"
+          },
+          {
+            "text": "$\\sqrt{11}$",
+            "bucket": "b34",
+            "bucketId": "b34"
+          },
+          {
+            "text": "$\\sqrt{15}$",
+            "bucket": "b34",
+            "bucketId": "b34"
+          },
+          {
+            "text": "$2\\sqrt{5}$",
+            "bucket": "gt4",
+            "bucketId": "gt4"
+          },
+          {
+            "text": "$3\\sqrt{2}$",
+            "bucket": "gt4",
+            "bucketId": "gt4"
+          }
+        ]
+      }
+    },
+    {
+      "id": "P13",
+      "badge": "Alıştırma 13 / 16 • 3 Adımlı Problem",
+      "title": "Otonom Tarım Dronu Uçuş Süresi",
+      "funIntro": "Tarlayı iki etapta tarayan otonom dronun toplam uçuş süresini 3 satırda hesapla!",
+      "image": "assets/img/g9_mat_u1_p13_agri_drone.webp",
+      "imageCaption": "Özgün senaryo: Dron ilk etapta $\\sqrt{80}\\text{ km}$, ikinci etapta $\\sqrt{20}\\text{ km}$ uçarak $2\\sqrt{5}\\text{ km/sa}$ hızla tarama yapar.",
+      "activity": {
+        "type": "problem3line",
+        "title": "Köklü Hız-Yol-Zaman Problemi",
+        "prompt": "Bir tarım dronu önce $\\sqrt{80}\\text{ km}$, ardından $\\sqrt{20}\\text{ km}$ mesafe uçuyor. Dronun sabit tarama hızı saatte $2\\sqrt{5}\\text{ km}$ ise toplam uçuş süresi kaç saattir?",
+        "hint": "$\\sqrt{80} = 4\\sqrt{5}$ ve $\\sqrt{20} = 2\\sqrt{5}$ olarak sadeleştir, sonra hıza böl.",
+        "solutionSteps": [
+          "Toplam yol: $\\sqrt{80} + \\sqrt{20} = 4\\sqrt{5} + 2\\sqrt{5} = 6\\sqrt{5}\\text{ km}$.",
+          "Süre: $\\frac{6\\sqrt{5}}{2\\sqrt{5}} = 3\\text{ saat}$."
+        ],
+        "explanation": "Doğru! $\\sqrt{5}$'ler sadeleşir ve dronun toplam uçuş süresi $3\\text{ saat}$ bulunur.",
+        "line1": [
+          {
+            "t": "text",
+            "v": "Süre ="
+          },
+          {
+            "t": "slot",
+            "id": "p13_s1",
+            "options": [
+              "Toplam Yol × Hız",
+              "Toplam Yol ÷ Hız",
+              "Hız ÷ Toplam Yol"
+            ],
+            "answer": "Toplam Yol ÷ Hız"
+          }
+        ],
+        "line2": [
+          {
+            "t": "text",
+            "v": "Toplam Yol ="
+          },
+          {
+            "t": "input",
+            "id": "p13_i1",
+            "answer": 6
+          },
+          {
+            "t": "text",
+            "v": "√5 km, Hız ="
+          },
+          {
+            "t": "input",
+            "id": "p13_i2",
+            "answer": 2
+          },
+          {
+            "t": "text",
+            "v": "√5 km/sa"
+          }
+        ],
+        "line3": {
+          "label": "Uçuş Süresi:",
+          "answer": 3,
+          "tolerance": 0.01,
+          "unit": "saat",
+          "unitOptions": [
+            "saat",
+            "km",
+            "dakika",
+            "m²"
+          ]
+        }
+      }
+    },
+    {
+      "id": "P14",
+      "badge": "Alıştırma 14 / 16 • İnteraktif Laboratuvar",
+      "title": "Eşlenik Mühendisliği: Paydayı Rasyonel Yapma",
+      "funIntro": "Paydada köke yer yok! Doğru eşlenik kartına dokunup $(a-b)(a+b)=a^2-b^2$ dönüşümünü canlı izle.",
+      "activity": {
+        "type": "sandboxGame",
+        "title": "Eşlenik Laboratuvarı",
+        "subtitle": "Doğru eşlenik kartına dokun • Paydayı tam sayı yap • 3 görev",
+        "height": 380,
+        "xp": 45,
+        "coins": 30,
+        "hint": "İki terimli köklerde ($\\sqrt{a} - \\sqrt{b}$) eşlenik, aradaki işaretin tersi ($\\sqrt{a} + \\sqrt{b}$) olur.",
+        "solutionSteps": [
+          "$\\frac{6}{\\sqrt{3}} \\cdot \\frac{\\sqrt{3}}{\\sqrt{3}} = 2\\sqrt{3}$.",
+          "$\\frac{8}{\\sqrt{7}-\\sqrt{3}} \\cdot \\frac{\\sqrt{7}+\\sqrt{3}}{\\sqrt{7}+\\sqrt{3}} = 2(\\sqrt{7}+\\sqrt{3})$.",
+          "$\\frac{5}{\\sqrt{6}+1} \\cdot \\frac{\\sqrt{6}-1}{\\sqrt{6}-1} = \\sqrt{6}-1$."
+        ],
+        "explanation": "Harika! Paydadaki tüm irrasyonel ifadeleri doğru eşleniklerle rasyonelleştirdin.",
+        "html": "<!DOCTYPE html>\n<html lang=\"tr\">\n<head>\n<meta charset=\"UTF-8\"/><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"/>\n<style>\n  *{box-sizing:border-box;font-family:system-ui,-apple-system,sans-serif;}\n  body{margin:0;padding:12px;background:#0f172a;color:#f1f5f9;}\n  .tabs{display:flex;gap:8px;margin-bottom:10px;flex-wrap:wrap;}\n  .tab{padding:8px 14px;border-radius:10px;border:1.5px solid #334155;background:#1e293b;color:#cbd5e1;font-weight:700;cursor:pointer;font-size:13px;}\n  .tab.active{background:#0284c7;border-color:#38bdf8;color:#fff;}\n  .card{background:#1e293b;border:1.5px solid #334155;border-radius:14px;padding:14px;}\n  .mission-bar{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;background:#0f172a;border:1px solid #334155;border-radius:10px;padding:9px 12px;margin-bottom:10px;}\n  .badge{padding:4px 10px;border-radius:999px;font-size:12px;font-weight:800;background:#78350f;color:#fef3c7;}\n  .badge.done{background:#064e3b;color:#a7f3d0;}\n  .stage{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;background:#0b1220;border:1.5px solid #334155;border-radius:12px;padding:18px;margin:10px 0;}\n  .frac{display:inline-flex;flex-direction:column;align-items:center;min-width:86px;font-size:20px;font-weight:800;}\n  .frac .num{padding:4px 10px;border-bottom:3px solid #cbd5e1;width:100%;text-align:center;}\n  .frac .den{padding:4px 10px;color:#fbbf24;width:100%;text-align:center;}\n  .slot{min-width:110px;min-height:66px;border:2px dashed #38bdf8;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:14px;color:#38bdf8;font-weight:800;padding:8px;}\n  .slot.filled{border-style:solid;background:#064e3b;border-color:#10b981;color:#a7f3d0;}\n  .opts{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:10px;}\n  .opt{padding:11px;border-radius:10px;border:1.5px solid #475569;background:#0f172a;color:#e2e8f0;font-weight:800;font-size:15px;cursor:pointer;}\n  .opt:hover{border-color:#38bdf8;background:#0c2340;}\n  .fb{margin-top:10px;padding:10px 12px;border-radius:10px;font-size:13px;font-weight:700;display:none;}\n  .fb.ok{display:block;background:#064e3b;color:#a7f3d0;border:1px solid #10b981;}\n  .fb.err{display:block;background:#7f1d1d;color:#fecaca;border:1px solid #ef4444;}\n</style>\n</head>\n<body>\n<div class=\"tabs\">\n  <button class=\"tab active\" id=\"tExp\" type=\"button\">🧭 Serbest Keşif</button>\n  <button class=\"tab\" id=\"tMis\" type=\"button\">🎯 Görevler (1 → 2 → 3)</button>\n</div>\n<div class=\"card\">\n  <div id=\"misBar\" style=\"display:none;\">\n    <div class=\"mission-bar\">\n      <div id=\"misPrompt\" style=\"font-size:13px;font-weight:700;color:#fef08a;\"></div>\n      <span class=\"badge\" id=\"misBadge\">Görev 1 / 3</span>\n    </div>\n  </div>\n  <div style=\"font-size:12px;color:#cbd5e1;font-weight:600;\">Paydayı rasyonel yapmak için aşağıdaki 4 eşlenik kartından doğru olanına dokun ve dönüşümü canlı gör!</div>\n  <div class=\"stage\">\n    <div class=\"frac\"><div class=\"num\" id=\"fNum\">6</div><div class=\"den\" id=\"fDen\">√3</div></div>\n    <div style=\"font-size:24px;font-weight:800;color:#94a3b8;\">×</div>\n    <div class=\"slot\" id=\"conjSlot\">Eşlenik?</div>\n    <div style=\"font-size:24px;font-weight:800;color:#94a3b8;\">=</div>\n    <div style=\"font-size:19px;font-weight:800;color:#5eead4;\" id=\"fResult\">?</div>\n  </div>\n  <div class=\"opts\" id=\"optsWrap\"></div>\n  <div class=\"fb\" id=\"fb\"></div>\n</div>\n<script>\n(function(){\n  const tasks = [\n    {\n      prompt: \"Görev 1: 6 / √3 kesrinin paydasını rasyonel yapacak eşleniği seç!\",\n      num: \"6\", den: \"√3\",\n      options: [\"√3\", \"√6\", \"−√3\", \"3\"],\n      ans: 0,\n      res: \"6√3 / 3 = 2√3\",\n      note: \"Doğru! √3 · √3 = 3 olur; 6 / 3 = 2 sadeleştirmesiyle 2√3 bulunur.\"\n    },\n    {\n      prompt: \"Görev 2: 8 / (√7 − √3) kesrini hangi eşlenikle genişletmeliyiz?\",\n      num: \"8\", den: \"√7 − √3\",\n      options: [\"√7 − √3\", \"√7 + √3\", \"√3 − √7\", \"√10\"],\n      ans: 1,\n      res: \"8(√7+√3) / 4 = 2(√7+√3)\",\n      note: \"Doğru! (√7−√3)(√7+√3) = 7 − 3 = 4 olur ve 8/4 = 2 kalır.\"\n    },\n    {\n      prompt: \"Görev 3: 5 / (√6 + 1) kesrinde paydayı 5 yapmak için doğru eşlenik hangisi?\",\n      num: \"5\", den: \"√6 + 1\",\n      options: [\"√6 + 1\", \"1 + √6\", \"√6 − 1\", \"√5\"],\n      ans: 2,\n      res: \"5(√6−1) / 5 = √6 − 1\",\n      note: \"Harika! (√6+1)(√6−1) = 6 − 1 = 5 olur ve paydaki 5 ile sadeleşir.\"\n    }\n  ];\n  let mode = \"explore\", idx = 0, done = [false,false,false], allSent = false;\n\n  function loadTask(i) {\n    idx = i;\n    const t = tasks[i];\n    document.getElementById(\"fNum\").textContent = t.num;\n    document.getElementById(\"fDen\").textContent = t.den;\n    const slot = document.getElementById(\"conjSlot\");\n    slot.textContent = \"Eşlenik?\"; slot.className = \"slot\";\n    document.getElementById(\"fResult\").textContent = \"?\";\n    document.getElementById(\"fb\").className = \"fb\";\n    const ow = document.getElementById(\"optsWrap\"); ow.innerHTML = \"\";\n    t.options.forEach((op, oi) => {\n      const b = document.createElement(\"button\");\n      b.type = \"button\"; b.className = \"opt\"; b.textContent = op + \" / \" + op;\n      b.onclick = () => pick(oi);\n      ow.appendChild(b);\n    });\n    updateUI();\n    window.parent.postMessage({ type: \"JJJ_RESIZE\", height: Math.max(360, document.body.scrollHeight + 16) }, \"*\");\n  }\n\n  function pick(oi) {\n    const t = tasks[idx];\n    const fb = document.getElementById(\"fb\");\n    if (oi === t.ans) {\n      const slot = document.getElementById(\"conjSlot\");\n      slot.textContent = t.options[oi] + \" / \" + t.options[oi];\n      slot.className = \"slot filled\";\n      document.getElementById(\"fResult\").textContent = t.res;\n      fb.className = \"fb ok\"; fb.textContent = \"✅ \" + t.note;\n      if (mode === \"mission\") {\n        done[idx] = true;\n        const dc = done.filter(Boolean).length;\n        window.parent.postMessage({ type: \"JJJ_MISSION_STEP\", step: dc, total: 3 }, \"*\");\n        if (dc === 3 && !allSent) {\n          allSent = true;\n          window.parent.postMessage({ type: \"JJJ_MISSION_COMPLETE\", score: 100 }, \"*\");\n        } else if (idx < 2) {\n          setTimeout(() => loadTask(idx + 1), 1000);\n        }\n        updateUI();\n      } else {\n        setTimeout(() => loadTask((idx + 1) % tasks.length), 1400);\n      }\n    } else {\n      fb.className = \"fb err\";\n      fb.textContent = \"Bu eşlenik paydadaki kökü yok etmez! Aradaki işareti tersine çevirmeyi dene.\";\n    }\n  }\n\n  function updateUI() {\n    const dc = done.filter(Boolean).length;\n    const badge = document.getElementById(\"misBadge\");\n    if (dc === 3) {\n      document.getElementById(\"misPrompt\").textContent = \"Tüm 3 eşlenik görevi tamamlandı!\";\n      badge.textContent = \"3 / 3 Tamamlandı ✓\"; badge.className = \"badge done\";\n    } else {\n      document.getElementById(\"misPrompt\").textContent = tasks[idx].prompt;\n      badge.textContent = \"Görev \" + (idx + 1) + \" / 3 (\" + dc + \" bitti)\"; badge.className = \"badge\";\n    }\n  }\n\n  document.getElementById(\"tExp\").onclick = () => {\n    mode = \"explore\";\n    document.getElementById(\"tExp\").classList.add(\"active\"); document.getElementById(\"tMis\").classList.remove(\"active\");\n    document.getElementById(\"misBar\").style.display = \"none\";\n  };\n  document.getElementById(\"tMis\").onclick = () => {\n    mode = \"mission\";\n    document.getElementById(\"tMis\").classList.add(\"active\"); document.getElementById(\"tExp\").classList.remove(\"active\");\n    document.getElementById(\"misBar\").style.display = \"block\";\n    loadTask(done.indexOf(false) >= 0 ? done.indexOf(false) : 0);\n  };\n  loadTask(0);\n})();\n</script>\n</body>\n</html>"
+      }
+    },
+    {
+      "id": "P15",
+      "badge": "Alıştırma 15 / 16 • Hipotez Doğrulama (MAB1)",
+      "title": "İki Uydu Sinyalinin Veri Aktarım Kıyaslaması",
+      "funIntro": "Tek çoktan seçmeli soru ama tam sınav ayarında! İddiayı hesaplarınla test edip kararını gerekçelendir.",
+      "tableHtml": "<table class=\"data-table\"><thead><tr><th>Uydu</th><th>Toplam Veri (bit)</th><th>Aktarım Süresi (s)</th></tr></thead><tbody>\n<tr><td><strong>Kuzey-1</strong></td><td>$3{,}6 \\times 10^9$</td><td>$1{,}2 \\times 10^3$</td></tr>\n<tr><td><strong>Mavi-2</strong></td><td>$5{,}0 \\times 10^8$</td><td>$2{,}0 \\times 10^2$</td></tr>\n</tbody></table>",
+      "activity": {
+        "type": "mcq",
+        "title": "Mühendislik İddiasını Test Et",
+        "prompt": "Bir veri analisti <em>\"Kuzey-1 uydusunun saniyedeki veri aktarım hızı (bit/s), Mavi-2 uydusununkinden fazladır.\"</em> hipotezini öne sürüyor. Bu hipotez için hangisi doğrudur?",
+        "options": [
+          "Doğru; Kuzey-1 saniyede $3 \\times 10^6$ bit, Mavi-2 saniyede $2{,}5 \\times 10^6$ bit aktarır.",
+          "Yanlış; Mavi-2'nin aktarım süresi daha kısa olduğu için hızı daha yüksektir.",
+          "Yanlış; her iki uydunun hızları birbirine eşittir ($2{,}5 \\times 10^6$ bit/s).",
+          "Doğru; Kuzey-1 saniyede $3 \\times 10^5$ bit aktarır."
+        ],
+        "answerIndex": 0,
+        "hint": "Her uydunun hızını $\\frac{\\text{Toplam Veri}}{\\text{Süre}}$ formülüyle bilimsel gösterimde hesapla.",
+        "solutionSteps": [
+          "Kuzey-1: $\\frac{3{,}6 \\times 10^9}{1{,}2 \\times 10^3} = 3 \\times 10^6\\text{ bit/s}$.",
+          "Mavi-2: $\\frac{5{,}0 \\times 10^8}{2{,}0 \\times 10^2} = 2{,}5 \\times 10^6\\text{ bit/s}$.",
+          "$3 \\times 10^6 > 2{,}5 \\times 10^6$ olduğundan hipotez doğrudur."
+        ],
+        "explanation": "Harika! Hipotezi bilimsel gösterim oranıyla gerekçeli olarak doğruladın."
+      }
+    },
+    {
+      "id": "P16",
+      "badge": "Alıştırma 16 / 16 • Performans Görevi & Öz Değerlendirme",
+      "title": "Performans Görevi & Öz Değerlendirme: Yeşil Kampüs Enerji Tasarımı",
+      "funIntro": "Ünitenin final sahnesi! Bir yeşil kampüsün bahçe çevresini ve güneş enerjisi üretimini birlikte planlayalım.",
+      "image": "assets/img/g9_mat_u1_p16_green_campus.webp",
+      "imageCaption": "Özgün performans görevi: Alanı $180\\text{ m}^2$ olan kare araştırma bahçesi ve yüksek verimli güneş paneli dizisi.",
+      "tableHtml": "<table class=\"data-table\"><thead><tr><th>Öz Değerlendirme Ölçütü</th><th>Hedef Beceri</th><th>Durum</th></tr></thead><tbody>\n<tr><td>1. Üslü kurallar ve işaret analizi</td><td>Parantez ve ortak çarpanı hatasız uygulama</td><td>☐ Başardım ☐ Geliştireceğim</td></tr>\n<tr><td>2. Bilimsel gösterim ve kıyaslama</td><td>$a \\times 10^n$ biçiminde dönüşüm ve oranlama</td><td>☐ Başardım ☐ Geliştireceğim</td></tr>\n<tr><td>3. Rasyonel üs ve köklü sadeleştirme</td><td>$a^{m/n}$ dönüşümü ve $a\\sqrt{b}$ biçimi</td><td>☐ Başardım ☐ Geliştireceğim</td></tr>\n<tr><td>4. Eşlenik ve yaklaşık değer</td><td>Paydayı rasyonelleştirme ve tam kare tahmini</td><td>☐ Başardım ☐ Geliştireceğim</td></tr>\n</tbody></table>",
+      "activity": {
+        "type": "numeric",
+        "title": "Final Tasarım Kontrolü",
+        "prompt": "Yeşil kampüsteki kare şeklindeki araştırma bahçesinin alanı $180\\text{ m}^2$ olup kenar uzunluğu $\\sqrt{180} = a\\sqrt{5}$ metredir. Ayrıca güneş panelleri yılda $3{,}6 \\times 10^6\\text{ Wh}$ üretiyor. Buna göre $a$ tam sayısı ile $\\frac{3{,}6 \\times 10^6}{180}$ değerindeki sıfır sayısının (yani $2 \\times 10^k$ içindeki $k$'nın) toplamı ($a + k$) kaçtır?",
+        "answer": 10,
+        "tolerance": 0.01,
+        "hint": "$180 = 36 \\cdot 5$ olduğundan $a$'yı bul; ardından $\\frac{3{,}6 \\times 10^6}{1{,}8 \\times 10^2}$ oranındaki üssü hesapla.",
+        "solutionSteps": [
+          "$\\sqrt{180} = \\sqrt{36 \\cdot 5} = 6\\sqrt{5} \\Rightarrow a = 6$.",
+          "$\\frac{3{,}6 \\times 10^6}{1{,}8 \\times 10^2} = 2 \\times 10^4 \\Rightarrow k = 4$.",
+          "Toplam: $a + k = 6 + 4 = 10$."
+        ],
+        "explanation": "Tebrikler! 1.1 Üslü ve Köklü Gösterimler ünitesinin tüm alıştırmalarını ve performans görevini başarıyla tamamladın! Şimdi 100 puanlık final sınavına geçebilirsin."
+      }
+    }
+  ],
+  "assetManifest": {
+    "manifestEntry": {
+      "unitKey": "G9-MAT-U1",
+      "practiceFile": "data/G9-MAT-U1-PRACTICE.json",
+      "exercisesCount": 16,
+      "mcqTfRatioPercent": 6.25
+    },
+    "images": [
+      {
+        "path": "assets/img/g9_mat_u1_p07_datacenter.webp",
+        "ratio": "16:9",
+        "slideId": "P07",
+        "prompt": "Modern Isometric 2.5D EdTech engineering illustration of a sleek modern cloud data center hall with rows of glowing navy and teal server racks, subtle amber fiber optic energy flow lines across the clean raised floor, crisp architectural drafting style, 100% text-free, no letters, no numbers, no watermarks."
+      },
+      {
+        "path": "assets/img/g9_mat_u1_p11_bridge_beams.webp",
+        "ratio": "16:9",
+        "slideId": "P11",
+        "prompt": "Modern Isometric 2.5D EdTech structural engineering illustration of modular steel truss bridge beams arranged cleanly on a navy blueprint platform, glowing teal and warm amber measurement highlights along the beam segments, crisp isometric technical drawing style, 100% text-free, no letters, no numbers, no watermarks."
+      },
+      {
+        "path": "assets/img/g9_mat_u1_p13_agri_drone.webp",
+        "ratio": "16:9",
+        "slideId": "P13",
+        "prompt": "Modern Isometric 2.5D EdTech scientific illustration of an autonomous agricultural quadcopter drone hovering over neat geometric green-teal crop rows with subtle amber scanning beams forming a clean grid path below, mature navy and teal technical palette, 100% text-free, no letters, no numbers, no watermarks."
+      },
+      {
+        "path": "assets/img/g9_mat_u1_p16_green_campus.webp",
+        "ratio": "16:9",
+        "slideId": "P16",
+        "prompt": "Modern Isometric 2.5D EdTech architectural illustration of a sustainable green university research campus featuring a square botanical garden courtyard flanked by angled teal photovoltaic solar panel roofs and clean stone pathways, warm sunlight accents, crisp isometric lines, 100% text-free, no letters, no numbers, no watermarks."
+      }
+    ],
+    "audioScripts": [
+      {
+        "slideId": "P01",
+        "lang": "tr-TR",
+        "text": "Bilimsel tanımları dikkatlice oku ve harf taşlarını dizerek altı kavramı ortaya çıkar.",
+        "sfxCue": "puzzle_start"
+      },
+      {
+        "slideId": "P02",
+        "lang": "tr-TR",
+        "text": "Negatif üs sayının çarpmaya göre tersini alır; sıfır üs ise sonucu bir yapar.",
+        "sfxCue": "none"
+      },
+      {
+        "slideId": "P03",
+        "lang": "tr-TR",
+        "text": "Parantezin konumuna dikkat ederek ifadeleri pozitif ve negatif kovalarına yerleştir.",
+        "sfxCue": "none"
+      },
+      {
+        "slideId": "P04",
+        "lang": "tr-TR",
+        "text": "En küçük üslü terimi ortak çarpan parantezine alarak katsayıyı bul.",
+        "sfxCue": "none"
+      },
+      {
+        "slideId": "P05",
+        "lang": "tr-TR",
+        "text": "Üs dengesi atölyesinde pay ve payda tepsilerine kart ekleyerek üç görevi tamamla.",
+        "sfxCue": "game_start"
+      },
+      {
+        "slideId": "P06",
+        "lang": "tr-TR",
+        "text": "GeoGebra üzerinde bilimsel gösterim işlemlerini test et ve üç görevi doğrula.",
+        "sfxCue": "lab_open"
+      },
+      {
+        "slideId": "P07",
+        "lang": "tr-TR",
+        "text": "Veri merkezinin yıllık enerji tüketimini üç satırlı çözüm yapısında hesapla.",
+        "sfxCue": "none"
+      },
+      {
+        "slideId": "P08",
+        "lang": "tr-TR",
+        "text": "Kök derecesi kadar aynı asal çarpanı gruplayarak kök dışına çıkar.",
+        "sfxCue": "game_start"
+      },
+      {
+        "slideId": "P09",
+        "lang": "tr-TR",
+        "text": "Rasyonel üslerde önce kökü al, sonra kuvveti uygula ve eşleştir.",
+        "sfxCue": "none"
+      },
+      {
+        "slideId": "P10",
+        "lang": "tr-TR",
+        "text": "Çift dereceli kökte mutlak değer kuralını uygulayarak toplamı bul.",
+        "sfxCue": "none"
+      },
+      {
+        "slideId": "P11",
+        "lang": "tr-TR",
+        "text": "Kiriş uzunluklarını aynı kök türüne indirgeyip benzer terimleri topla.",
+        "sfxCue": "none"
+      },
+      {
+        "slideId": "P12",
+        "lang": "tr-TR",
+        "text": "Katsayıları kök içine alarak altı ifadeyi doğru aralık kovalarına bırak.",
+        "sfxCue": "none"
+      },
+      {
+        "slideId": "P13",
+        "lang": "tr-TR",
+        "text": "Tarım dronunun toplam uçuş süresini üç satırlı problemde çöz.",
+        "sfxCue": "none"
+      },
+      {
+        "slideId": "P14",
+        "lang": "tr-TR",
+        "text": "Doğru eşlenik kartına dokunarak üç kesrin paydasını rasyonel yap.",
+        "sfxCue": "game_start"
+      },
+      {
+        "slideId": "P15",
+        "lang": "tr-TR",
+        "text": "İki uydunun saniyedeki veri aktarım hızını kıyaslayarak hipotezi test et.",
+        "sfxCue": "none"
+      },
+      {
+        "slideId": "P16",
+        "lang": "tr-TR",
+        "text": "Tebrikler! Performans görevini ve öz değerlendirme tablosunu tamamlayarak üniteyi bitir.",
+        "sfxCue": "fanfare"
+      }
+    ],
+    "interactiveElements": [
+      {
+        "slideId": "P01",
+        "type": "conceptPuzzle",
+        "mode": "definition"
+      },
+      {
+        "slideId": "P03",
+        "type": "sortBuckets"
+      },
+      {
+        "slideId": "P05",
+        "type": "sandboxGame",
+        "missionsCount": 3
+      },
+      {
+        "slideId": "P06",
+        "type": "externalLab",
+        "provider": "GeoGebra",
+        "missionsCount": 3
+      },
+      {
+        "slideId": "P07",
+        "type": "problem3line"
+      },
+      {
+        "slideId": "P08",
+        "type": "sandboxGame",
+        "missionsCount": 3
+      },
+      {
+        "slideId": "P12",
+        "type": "sortBuckets"
+      },
+      {
+        "slideId": "P13",
+        "type": "problem3line"
+      },
+      {
+        "slideId": "P14",
+        "type": "sandboxGame",
+        "missionsCount": 3
+      },
+      {
+        "slideId": "P16",
+        "type": "performans"
+      }
+    ]
+  }
+}
