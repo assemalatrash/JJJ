@@ -1,23 +1,44 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>JJJ — Hakkımızda</title>
-  <link rel="stylesheet" href="css/theme.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hakkımızda ve İletişim — JJJ</title>
+  <link rel="stylesheet" href="css/theme.css?v=20261222b" />
 </head>
 <body>
-  <header class="jjj-header">
-    <a class="jjj-brand" href="index.html"><span class="jjj-brand-badge">JJJ</span><span>Hakkımızda</span></a>
-    <nav class="jjj-nav"><a href="index.html">← Ana Sayfa</a></nav>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <a href="index.html" class="btn btn-outline btn-sm">← Ana Sayfa</a>
+        <span style="font-weight:900;">JJJ • Hakkımızda ve İletişim</span>
+      </div>
+      <div class="hud-group"></div>
+    </div>
   </header>
-  <main class="jjj-container">
-    <article class="jjj-card">
-      <h1 style="margin-top:0;">JJJ Eğitim Platformu Hakkında</h1>
-      <p>JJJ, 1. sınıftan 12. sınıfa kadar öğrencilerin aktif katılım, doğrudan dokunmatik etkileşim ve sanal laboratuvar deneyimiyle kalıcı öğrenme sağlaması için geliştirilmiş özgün bir dijital eğitim platformudur.</p>
-      <p>Tüm içerikler %100 özgün olarak üretilir; çevrimdışı KaTeX matematik desteği, bulut ilerleme takibi ve Veli Portalı Sınıf İlerleme Haritası ile desteklenir.</p>
+
+  <main class="container">
+    <article class="card" style="max-width:860px;margin:0 auto;">
+      <h1 style="margin:0 0 12px;font-size:1.65rem;">Hakkımızda ve İletişim</h1>
+      <p style="color:var(--text-muted);font-size:0.9rem;margin:0 0 18px;">Son güncelleme: 2026 • Platform: <strong>JJJ</strong> • © 2026 Assem Alatrassh. Tüm hakları saklıdır.</p>
+      
+        <h2>JJJ Platformu Nedir?</h2>
+        <p><strong>JJJ</strong>, öğrencilerin dersleri pasif okumak yerine oyunlaştırılmış 3 aşamalı bir yolculukla (<strong>1. Hazırlık ve Ders</strong>, <strong>2. Alıştırmalar ve Etkinlikler</strong>, <strong>3. Değerlendirme Sınavı</strong>) severek öğrenmesini sağlayan modern bir kendi kendine öğrenme platformudur.</p>
+        <h2>Öne Çıkan Özellikler</h2>
+        <ul>
+          <li>Yıllık ders planıyla uyumlu haftalık takip ve tam serbest gezinme.</li>
+          <li>Uzun ders ve alıştırmalarda kaldığın yerden otomatik devam etme.</li>
+          <li>Arkadaşlarla, aileyle veya sınıfla oynanabilen KVKK güvenli Meydan Okuma Arenası.</li>
+          <li>Yabancı dil dersleri için yerleşik sesli dinleme ve telaffuz motoru.</li>
+        </ul>
+        <h2>İletişim</h2>
+        <p>Öneri, teknik destek, KVKK başvuruları veya iş birliği talepleriniz için <a href="parent-portal.html">Veli Portalındaki</a> görüş formunu kullanabilir veya doğrudan veri sorumlusu e-posta adresimize ulaşabilirsiniz: <a href="mailto:assem.atrash.aa@gmail.com"><strong>assem.atrash.aa@gmail.com</strong></a></p>
+        
     </article>
   </main>
-  <footer class="jjj-footer"><div>© 2026 Assem Alatrassh. Tüm hakları saklıdır.</div></footer>
+
+  <footer class="site-footer" id="siteFooter"></footer>
+  <script src="js/config.js?v=20261222b"></script>
+  <script src="js/engine-core.js?v=20261222b"></script>
 </body>
 </html>

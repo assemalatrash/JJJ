@@ -1,242 +1,517 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>JJJ — Etkileşimli Alıştırmalar</title>
-  <link rel="stylesheet" href="vendor/katex/katex.min.css">
-  <link rel="stylesheet" href="css/theme.css">
+  <meta charset="UTF-8" />
+  <meta name="referrer" content="no-referrer" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, interactive-widget=resizes-content" />
+  <title>2. Bölüm: Alıştırmalar ve Etkinlikler — JJJ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="vendor/katex/katex.min.css" />
+  <link rel="stylesheet" href="css/theme.css?v=20261222b" />
 </head>
-<body>
-  <header class="jjj-header">
-    <a class="jjj-brand" href="index.html">
-      <span class="jjj-brand-badge">JJJ</span>
-      <span id="practice-header-title">Etkileşimli Alıştırmalar</span>
-    </a>
-    <nav class="jjj-nav">
-      <a href="index.html">← Ana Sayfa</a>
-      <button type="button" id="btn-avatar">🎭 Avatar</button>
-    </nav>
-    <div class="jjj-hud">
-      <span class="hud-pill">⚡ <span id="hud-xp">0</span> XP</span>
-      <span class="hud-pill">🪙 <span id="hud-coins">0</span></span>
+<body class="arcade-student">
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <a href="index.html" class="btn btn-outline btn-sm">← Ana Sayfa</a>
+        <span id="pageTitle" style="font-weight:800;">Alıştırmalar ve Etkinlikler</span>
+      </div>
+      <div class="hud-group">
+        <span class="hud-pill" id="streakPill">🔥 Seri: 0</span>
+        <div class="hud-group" id="hudMount"></div>
+      </div>
     </div>
   </header>
 
-  <main class="jjj-container">
-    <div id="slide-strip" class="slide-strip" aria-label="Alıştırma İlerlemesi"></div>
-    <article id="practice-stage" class="jjj-card">
-      <p style="color:var(--muted);">Alıştırmalar yükleniyor...</p>
-    </article>
-    <div style="display:flex;justify-content:space-between;gap:12px;">
-      <button type="button" class="btn btn-outline" id="btn-prev">← Önceki</button>
-      <button type="button" class="btn btn-primary" id="btn-next">Sonraki →</button>
+  <main class="container">
+    <div id="slideMeta" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;"></div>
+    <div class="progress-wrap"><div class="progress-bar" id="progBar" style="width:0%"></div></div>
+    <div id="quickChallengeBarMount"></div>
+    <div id="learningToolkitMount"></div>
+    <div id="resumeMount"></div>
+    <div id="slideDotsMount" class="slide-dots" style="margin-bottom:14px;"></div>
+    <div id="slideMount"></div>
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-top:16px;gap:12px;">
+      <button class="btn btn-outline" id="btnPrev">← Önceki Etkinlik</button>
+      <button class="btn btn-primary" id="btnNext">Sonraki Etkinlik →</button>
     </div>
   </main>
 
-  <footer class="jjj-footer">
-    <div>© 2026 Assem Alatrassh. Tüm hakları saklıdır.</div>
-  </footer>
+  <footer class="site-footer" id="siteFooter"></footer>
 
   <script src="vendor/katex/katex.min.js"></script>
-  <script src="js/config.js"></script>
-  <script src="js/engine-core.js"></script>
-  <script src="js/live-sims.js"></script>
-  <script>
-    (function () {
-      "use strict";
-      const params = new URLSearchParams(window.location.search);
-      const unitId = params.get("unit") || "";
-      let slides = [];
-      let currentIdx = 0;
-      const completedSet = new Set();
+  <script src="js/config.js?v=20261222b"></script>
+  <script src="js/engine-core.js?v=20261222b"></script>
+  <script src="js/live-sims.js?v=20261222b"></script>
+<script>
+    (async function () {
+      const sectionStartedAt = Date.now();
+      const rawUnit = (new URLSearchParams(location.search).get("unit") || "G4-MAT-U3").trim().toUpperCase();
+      const unitKey = /^G\d+-[A-Z]+-U\d+$/.test(rawUnit) ? rawUnit : "G4-MAT-U3";
+      AssemEngine.renderTopbarHUD();
 
-      document.getElementById("hud-xp").textContent = localStorage.getItem(JJJ_CONFIG.STORAGE_KEYS.XP) || "0";
-      document.getElementById("hud-coins").textContent = localStorage.getItem(JJJ_CONFIG.STORAGE_KEYS.COINS) || "0";
-      document.getElementById("btn-avatar").addEventListener("click", function () {
-        JJJEngine.openAvatarModal(function () { renderSlide(); });
-      });
-
-      function markSlideSolved(rewards) {
-        completedSet.add(currentIdx);
-        if (unitId) {
-          JJJEngine.saveResumeState(unitId, "practice", currentIdx, slides.length);
-        }
-        const fb = document.getElementById("practice-solution-box");
-        if (fb) fb.style.display = "block";
-        JJJEngine.updateSlideStripAvatar(document.getElementById("slide-strip"), currentIdx, slides.length, completedSet, function (idx) {
-          currentIdx = idx;
-          renderSlide();
-        });
+      let data;
+      try {
+        data = await AssemEngine.loadLessonJson(`${unitKey}-PRACTICE.json`);
+      } catch (e) {
+        document.getElementById("slideMount").innerHTML = `<div class="card"><h2>Hata</h2><p>${AssemEngine.escapeHtml(e.message)}</p><a href="index.html" class="btn btn-primary">Ana Sayfaya Dön</a></div>`;
+        return;
       }
 
-      function renderSlide() {
-        const stage = document.getElementById("practice-stage");
-        const strip = document.getElementById("slide-strip");
-        if (!slides.length) {
-          stage.innerHTML = '<h2>Alıştırma Bulunamadı</h2><p><a href="index.html">Ana Sayfa</a>\'dan bir ünite seçin.</p>';
-          return;
+      const qcBar = document.getElementById("quickChallengeBarMount");
+      if (qcBar) {
+        qcBar.innerHTML = `<div class="quick-challenge-bar"><span>⚔️ <strong>Arkadaşınla veya sınıfınla bu bölümde yarışmak ister misin?</strong> <small style="color:var(--text-muted);">(+25% bonus altın 🪙)</small></span><a class="btn btn-purple btn-sm" href="${AssemEngine.getQuickChallengeUrl(unitKey, "PRACTICE")}">🚀 Bu Bölümde Meydan Oku</a></div>`;
+      }
+      AssemEngine.mountLearningToolkit(document.getElementById("learningToolkitMount"), data);
+      AssemEngine.mountAmbientBackground(data.meta && data.meta.subjectId);
+      document.getElementById("pageTitle").textContent = `2. Bölüm: ${data.meta.title}`;
+      let idx = 0;
+      let streak = 0;
+      let totalRetries = 0;
+      const solved = {};
+      const labDoneSlides = new Set();
+      const gameDoneSlides = new Set();
+
+      const CHEERS = [
+        "🎉 Vay canına! Zekân ışık hızında çalışıyor!",
+        "🚀 Süper şampiyonsun! Bir sonraki göreve hazırsın!",
+        "🌟 Harika hamle! Kitaptaki bu soru tipini tamamen çözdün!",
+        "🏆 Alkışlar sana! Hem hızlı hem hatasız!"
+      ];
+
+      function onCorrect(slideIdx) {
+        streak++;
+        const sp = document.getElementById("streakPill");
+        sp.textContent = `🔥 Seri: ${streak}`;
+        sp.classList.toggle("streak-hot", streak >= 3);
+        if (!solved[slideIdx]) {
+          solved[slideIdx] = true;
+          const sl = data.slides[slideIdx];
+          if (sl && sl.liveSim) labDoneSlides.add(slideIdx);
+          if (sl && sl.activity && (sl.activity.type === "crossword" || sl.activity.type === "conceptPuzzle")) {
+            gameDoneSlides.add(slideIdx);
+          }
+          AssemEngine.addRewards(30, 20);
         }
-        const s = slides[currentIdx];
-        const act = s.activity || {};
+        if (streak % 3 === 0) {
+          AssemEngine.fireFireworks(3);
+          AssemEngine.sfx.fanfare();
+        } else {
+          AssemEngine.sfx.correct(streak);
+          AssemEngine.fireConfetti(32);
+          AssemEngine.showMascotCheer && AssemEngine.showMascotCheer();
+        }
+      }
 
-        JJJEngine.updateSlideStripAvatar(strip, currentIdx, slides.length, completedSet, function (idx) {
-          currentIdx = idx;
-          renderSlide();
-        });
+      function onWrong() {
+        streak = 0;
+        totalRetries++;
+        const sp = document.getElementById("streakPill");
+        sp.textContent = `🔥 Seri: 0`;
+        sp.classList.remove("streak-hot");
+        AssemEngine.sfx.tryAgain();
+      }
 
-        let html = '<div style="font-size:0.85rem;color:var(--primary-dark);font-weight:700;">Alıştırma ' + (currentIdx + 1) + " / " + slides.length + "</div>";
-        html += '<h2 style="margin:6px 0 10px;">' + JJJEngine.formatMathHtml(s.title || "") + "</h2>";
+      function renderSlide(opts = {}) {
+        const s = data.slides[idx];
+        const total = data.slides.length;
+        if (!opts.skipSaveResume) {
+          AssemEngine.saveResumeState(unitKey, "PRACTICE", { slideIdx: idx, doneSlides: Object.keys(solved).map(Number), totalSlides: data.slides.length });
+        }
+        const dotsEl = document.getElementById("slideDotsMount");
+        if (dotsEl) {
+          dotsEl.innerHTML = data.slides.map((_, di) => {
+            const isDone = !!solved[di];
+            const isCur = di === idx;
+            return `<button type="button" class="slide-dot ${isDone ? "done" : ""} ${isCur ? "active" : ""}" data-jump="${di}" title="Slayt ${di + 1}">${isDone ? "✓" : (di + 1)}</button>`;
+          }).join("");
+          dotsEl.querySelectorAll("[data-jump]").forEach(db => {
+            db.onclick = () => { AssemEngine.tts.stop(); idx = Number(db.dataset.jump); AssemEngine.sfx.flip(); renderSlide(); window.scrollTo(0, 0); };
+          });
+          requestAnimationFrame(() => AssemEngine.updateSlideStripAvatar(dotsEl, idx));
+        }
+        document.getElementById("slideMeta").innerHTML = `
+          <div><span class="tag green">${s.badge || "Alıştırma"}</span> <span class="tag">${data.meta.grade}. Sınıf • ${data.meta.subject}</span></div>
+          <div style="font-weight:800;color:var(--text-muted);">Etkinlik ${idx + 1} / ${total}</div>
+        `;
+        document.getElementById("progBar").style.width = `${Math.round(((idx + 1) / total) * 100)}%`;
+
+        let html = `<article class="card slide-enter">`;
+        html += `<h1 style="margin:0 0 8px;font-size:1.5rem;">${AssemEngine.formatMathHtml(s.title)}</h1>`;
         if (s.funIntro) {
-          html += '<p style="color:var(--muted);margin-top:0;">' + JJJEngine.formatMathHtml(s.funIntro) + "</p>";
+          html += `<p style="margin:0 0 12px;color:var(--text-muted);font-style:italic;">😄 ${AssemEngine.formatMathHtml(s.funIntro)}</p>`;
+        }
+        if (s.tts) {
+          html += AssemEngine.tts.renderAudioBar(s.tts);
+        } else if (data.meta && data.meta.lang === "tr" && (s.funIntro || (s.activity && s.activity.prompt))) {
+          const readText = [s.title, s.funIntro, s.activity && s.activity.prompt].filter(Boolean).join(". ");
+          html += AssemEngine.tts.renderAudioBar({ text: readText, lang: "tr-TR", label: "Etkinliği Sesli Dinle (Türkçe)" });
         }
         if (s.image) {
-          html += '<figure class="slide-media"><img src="' + JJJEngine.escapeHtml(s.image) + '" alt="' + JJJEngine.escapeHtml(s.imageCaption || s.title || "") + '">' +
-            (s.imageCaption ? '<figcaption class="slide-caption">' + JJJEngine.formatMathHtml(s.imageCaption) + "</figcaption>" : "") + "</figure>";
+          html += `<div class="slide-img-box"><img src="${s.image}" alt="${AssemEngine.escapeHtml(s.title)}" />${s.imageCaption ? `<div class="slide-img-caption">${s.imageCaption}</div>` : ""}</div>`;
         }
-        if (s.svgHtml) html += '<div class="slide-svg-wrap">' + s.svgHtml + "</div>";
-        if (s.tableHtml) html += '<div class="slide-table-wrap">' + JJJEngine.formatMathHtml(s.tableHtml) + "</div>";
-
+        if (s.tableHtml) {
+          html += `<div style="overflow-x:auto;margin:10px 0;">${s.tableHtml}</div>`;
+        }
+        if (s.svgHtml) {
+          html += `<div class="svg-scene-wrap">${s.svgHtml}</div>`;
+        }
+        if (s.liveSim) {
+          html += `<div id="simMount"></div>`;
+        }
         if (s.externalLab) {
-          html += '<div id="pr-ext-lab">' + JJJEngine.renderExternalLabHtml(s.externalLab) + "</div>";
-        } else if (act.type === "sandboxGame") {
-          html += '<div id="pr-sandbox-game"></div>';
-        } else if (act.type === "matchPairs") {
-          html += '<div id="pr-match-pairs"></div>';
-        } else if (act.type === "numeric") {
-          html += '<div>' + JJJEngine.formatMathHtml(act.prompt || "") + "</div>";
-          html += JJJEngine.renderVerticalBoardHtml(act);
-          html += '<div style="display:flex;gap:10px;margin-top:12px;"><input id="pr-num-in" type="text" placeholder="Cevabını yaz..." style="padding:10px;border:1.5px solid var(--border);border-radius:10px;flex:1;"><button type="button" class="btn btn-primary" id="pr-num-btn">Kontrol Et</button></div>';
-        } else if (act.type === "fillBlank") {
-          html += '<div style="font-size:1.05rem;margin-bottom:10px;">' + JJJEngine.formatMathHtml(act.prompt || "") + "</div>";
-          if (Array.isArray(act.wordBank) && act.wordBank.length) {
-            html += '<div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px;">' + act.wordBank.map(function (w) {
-              return '<button type="button" class="btn btn-outline btn-sm wb-chip">' + JJJEngine.formatMathHtml(w) + "</button>";
-            }).join("") + "</div>";
-          }
-          html += '<div style="display:flex;gap:10px;"><input id="pr-fb-in" type="text" placeholder="Boşluğu doldur..." style="padding:10px;border:1.5px solid var(--border);border-radius:10px;flex:1;"><button type="button" class="btn btn-primary" id="pr-fb-btn">Kontrol Et</button></div>';
-        } else if (act.type === "mcq" || act.type === "tf") {
-          const opts = act.type === "tf" ? ["Doğru", "Yanlış"] : (act.options || []);
-          html += '<div style="margin-bottom:12px;">' + JJJEngine.formatMathHtml(act.prompt || "") + "</div>";
-          html += '<div style="display:grid;gap:8px;">' + opts.map(function (o, oi) {
-            return '<button type="button" class="btn btn-outline pr-opt" data-idx="' + oi + '" style="justify-content:flex-start;">' + JJJEngine.formatMathHtml(o) + "</button>";
-          }).join("") + "</div>";
-        } else if (act.type === "performans") {
-          html += '<div style="background:#f0fdfa;border:1.5px solid var(--primary);border-radius:12px;padding:16px;">' +
-            "<h4>🌟 Performans Görevi & Öz Değerlendirme</h4>" +
-            "<p>" + JJJEngine.formatMathHtml(act.prompt || "") + "</p>" +
-            '<button type="button" class="btn btn-primary" id="pr-perf-done">✓ Öz Değerlendirmeyi Tamamladım</button>' +
-            "</div>";
+          html += AssemEngine.renderExternalLabHtml(s.externalLab);
         }
-
-        if (s.hint) {
-          html += '<details style="margin-top:14px;"><summary style="cursor:pointer;font-weight:700;color:var(--primary-dark);">💡 İpucu Göster</summary><p>' +
-            JJJEngine.formatMathHtml(s.hint) + "</p></details>";
+        if (s.externalLabs) {
+          html += AssemEngine.renderExternalLabHtml(s.externalLabs);
         }
+        html += `<div id="activityMount"></div>`;
+        html += `</article>`;
 
-        html += '<div id="practice-solution-box" style="display:none;margin-top:14px;background:#f0fdf4;border:1.5px solid var(--success);border-radius:12px;padding:14px;">' +
-          "<strong>✅ Açıklama & Çözüm Adımları</strong>" +
-          (s.explanation ? "<p>" + JJJEngine.formatMathHtml(s.explanation) + "</p>" : "") +
-          (Array.isArray(s.solutionSteps) ? "<ol>" + s.solutionSteps.map(function (st) { return "<li>" + JJJEngine.formatMathHtml(st) + "</li>"; }).join("") + "</ol>" : "") +
-          "</div>";
-
-        stage.innerHTML = html;
-
-        if (s.externalLab) {
-          JJJEngine.bindExternalLabMissions(document.getElementById("pr-ext-lab"), s.externalLab, markSlideSolved);
-        } else if (act.type === "sandboxGame") {
-          JJJEngine.mountSandboxGame(document.getElementById("pr-sandbox-game"), act, "pr-" + currentIdx, markSlideSolved);
-        } else if (act.type === "matchPairs") {
-          JJJEngine.mountMatchPairs(document.getElementById("pr-match-pairs"), act, function (r) {
-            JJJEngine.addRewards(r.xp, r.coins);
-            JJJEngine.showMascotCheer("Tüm eşleştirmeler doğru!");
-            markSlideSolved(r);
-          });
-        } else if (act.type === "numeric") {
-          document.getElementById("pr-num-btn").addEventListener("click", function () {
-            const val = document.getElementById("pr-num-in").value;
-            if (JJJEngine.isNumericMatch(val, act.answer, act.tolerance)) {
-              JJJEngine.addRewards(20, 10);
-              JJJEngine.showMascotCheer("Doğru cevap!");
-              markSlideSolved();
-            } else {
-              JJJEngine.showMascotCheer("Tekrar dene, ipucuna bakabilirsin!");
-            }
-          });
-        } else if (act.type === "fillBlank") {
-          stage.querySelectorAll(".wb-chip").forEach(function (chip) {
-            chip.addEventListener("click", function () {
-              document.getElementById("pr-fb-in").value = chip.textContent;
-            });
-          });
-          document.getElementById("pr-fb-btn").addEventListener("click", function () {
-            const val = document.getElementById("pr-fb-in").value;
-            if (JJJEngine.checkFillBlankAnswer(val, act.answer)) {
-              JJJEngine.addRewards(20, 10);
-              JJJEngine.showMascotCheer("Harika!");
-              markSlideSolved();
-            } else {
-              JJJEngine.showMascotCheer("Cevabını tekrar kontrol et.");
-            }
-          });
-        } else if (act.type === "mcq" || act.type === "tf") {
-          stage.querySelectorAll(".pr-opt").forEach(function (btn) {
-            btn.addEventListener("click", function () {
-              const idx = parseInt(btn.getAttribute("data-idx"), 10);
-              const expected = act.type === "tf" ? (act.answer ? 0 : 1) : act.answerIndex;
-              if (idx === expected) {
-                JJJEngine.addRewards(15, 8);
-                JJJEngine.showMascotCheer("Doğru seçim!");
-                markSlideSolved();
-              } else {
-                JJJEngine.showMascotCheer("Bir kez daha düşün!");
-              }
-            });
-          });
-        } else if (act.type === "performans") {
-          document.getElementById("pr-perf-done").addEventListener("click", function () {
-            JJJEngine.addRewards(35, 20);
-            JJJEngine.showMascotCheer("Performans görevin kaydedildi!");
-            markSlideSolved();
+        document.getElementById("slideMount").innerHTML = html;
+        if (s.liveSim) {
+          AssemLiveSims.mount(document.getElementById("simMount"), s.liveSim, {
+            onMissionComplete: () => { labDoneSlides.add(idx); onCorrect(idx); }
           });
         }
+        AssemEngine.tts.bindAudioBars(document.getElementById("slideMount"));
+        AssemEngine.bindExternalLabMissions(document.getElementById("slideMount"), () => { solved[idx] = true; AssemEngine.saveResumeState(unitKey, "PRACTICE", { slideIdx: idx, doneSlides: Object.keys(solved).map(Number), totalSlides: data.slides.length }); });
+        mountActivity(document.getElementById("activityMount"), s.activity, idx);
 
-        document.getElementById("btn-prev").disabled = currentIdx === 0;
-        document.getElementById("btn-next").textContent = currentIdx === slides.length - 1 ? "Sınava Geç →" : "Sonraki →";
+        document.getElementById("btnPrev").disabled = idx === 0;
+        document.getElementById("btnNext").textContent = idx === total - 1 ? "🎆 Alıştırmaları Tamamla ve Sınava Geç!" : "Sonraki Etkinlik →";
       }
 
-      document.getElementById("btn-prev").addEventListener("click", function () {
-        if (currentIdx > 0) { currentIdx--; renderSlide(); }
-      });
-      document.getElementById("btn-next").addEventListener("click", function () {
-        if (currentIdx < slides.length - 1) {
-          currentIdx++;
-          renderSlide();
-        } else if (unitId) {
-          window.location.href = "quiz.html?unit=" + encodeURIComponent(unitId);
+      function renderHintAndSolutionControls(container, act) {
+        AssemEngine.renderSmartHintControls(container, act, data.slides[idx], {
+          mode: "full",
+          subjectId: (data.meta && data.meta.subjectId) || ""
+        });
+      }
+
+      function mountActivity(el, act, slideIdx) {
+        if (!act) return;
+        const cheer = CHEERS[slideIdx % CHEERS.length];
+        if (AssemEngine.mountExtraActivity(el, act, {
+          rewardLabel: "+30 XP • +20 🪙",
+          okPrefix: cheer + "<br>",
+          onCorrect: () => onCorrect(slideIdx),
+          onWrong: () => onWrong(),
+          afterRender: (box, a) => renderHintAndSolutionControls(box, a)
+        })) return;
+
+        if (act.type === "mcq" || act.type === "tf") {
+          const opts = act.type === "tf" ? ["Doğru", "Yanlış"] : act.options;
+          el.innerHTML = `
+            <div class="activity-box">
+              <div class="activity-header">
+                <div class="activity-title">🎮 ${act.title || "Etkileşimli Alıştırma"}</div>
+                <span class="tag green">+30 XP • +20 🪙</span>
+              </div>
+              ${act.tts ? AssemEngine.tts.renderAudioBar(act.tts) : ""}
+              <p style="margin:0 0 10px;font-weight:700;">${AssemEngine.formatMathHtml(act.prompt)}</p>
+              <div id="optsWrap"></div>
+              <div class="feedback-banner" id="fbBox"></div>
+            </div>
+          `;
+          const box = el.querySelector(".activity-box");
+          const wrap = el.querySelector("#optsWrap");
+          const fb = el.querySelector("#fbBox");
+          opts.forEach((opt, i) => {
+            const btn = document.createElement("button");
+            btn.className = "option-btn";
+            btn.innerHTML = `<span class="tag">${String.fromCharCode(65 + i)}</span> <span>${AssemEngine.formatMathHtml(opt)}</span>`;
+            btn.onclick = () => {
+              const isOk = act.type === "tf"
+                ? ((i === 0 && act.answer === true) || (i === 1 && act.answer === false))
+                : (i === act.answerIndex);
+              wrap.querySelectorAll("button").forEach(b => b.classList.remove("wrong", "correct"));
+              if (isOk) {
+                btn.classList.add("correct");
+                fb.className = "feedback-banner show ok";
+                fb.innerHTML = `${cheer}<br>${AssemEngine.formatMathHtml(act.explanation || "")}`;
+                onCorrect(slideIdx);
+              } else {
+                btn.classList.add("wrong");
+                fb.className = "feedback-banner show err";
+                fb.innerHTML = `😄 Neredeyse oluyordu! İpucuna göz atıp tekrar deneyebilirsin.`;
+                onWrong();
+              }
+            };
+            if (act.speakOptions) {
+              const row = document.createElement("div");
+              row.className = "option-row";
+              row.appendChild(btn);
+              const sp = document.createElement("span");
+              sp.innerHTML = AssemEngine.tts.renderInlineSpeakBtn({ text: opt, lang: (act.tts && act.tts.lang) || "en-US" });
+              if (sp.firstElementChild) row.appendChild(sp.firstElementChild);
+              wrap.appendChild(row);
+            } else {
+              wrap.appendChild(btn);
+            }
+          });
+          AssemEngine.tts.bindAudioBars(el);
+          renderHintAndSolutionControls(box, act);
+        } else if (act.type === "numeric") {
+          el.innerHTML = `
+            <div class="activity-box">
+              <div class="activity-header">
+                <div class="activity-title">🧮 ${act.title || "Sayısal Alıştırma"}</div>
+                <span class="tag green">+30 XP • +20 🪙</span>
+              </div>
+              <p style="margin:0 0 10px;font-weight:700;">${AssemEngine.formatMathHtml(act.prompt)}</p>
+              <div id="vmathMount"></div>
+              <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
+                <input type="text" class="num-input" id="numAns" placeholder="Cevabını yaz..." />
+                ${act.unit ? `<span class="tag">${act.unit}</span>` : ""}
+                <button class="btn btn-primary" id="btnCheckNum">Kontrol Et</button>
+              </div>
+              <div class="feedback-banner" id="fbBox"></div>
+            </div>
+          `;
+          if (act.showVerticalBoard === true || s.showVerticalBoard === true) {
+            AssemEngine.renderVerticalMathPad(el.querySelector("#vmathMount"), act.prompt, el.querySelector("#numAns"), { showVerticalBoard: true });
+          }
+          const box = el.querySelector(".activity-box");
+          const fb = el.querySelector("#fbBox");
+          el.querySelector("#btnCheckNum").onclick = () => {
+            const rawVal = el.querySelector("#numAns").value;
+            if (AssemEngine.isNumericMatch(rawVal, act.answer, act.tolerance || 0.01)) {
+              fb.className = "feedback-banner show ok";
+              fb.innerHTML = `${cheer}<br>${AssemEngine.formatMathHtml(act.explanation || "")}`;
+              onCorrect(slideIdx);
+            } else {
+              fb.className = "feedback-banner show err";
+              fb.innerHTML = `😄 Küçük bir hesap hatası olmuş olabilir! İpucunu açıp tekrar dene.`;
+              onWrong();
+            }
+          };
+          renderHintAndSolutionControls(box, act);
+        } else if (act.type === "sortBuckets") {
+          el.innerHTML = `
+            <div class="activity-box">
+              <div class="activity-header">
+                <div class="activity-title">🗂️ ${act.title || "Eşleştirme ve Sınıflandırma Oyunu"}</div>
+                <span class="tag green">+30 XP • +20 🪙</span>
+              </div>
+              <p style="margin:0 0 10px;font-weight:700;">${AssemEngine.formatMathHtml(act.prompt)} <small style="color:var(--text-muted);">(Karta tıkla, sonra doğru kutuya tıkla)</small></p>
+              <div id="chipPool" style="margin-bottom:10px;"></div>
+              <div class="bucket-grid" id="bucketsWrap"></div>
+              <div class="feedback-banner" id="fbBox"></div>
+            </div>
+          `;
+          const box = el.querySelector(".activity-box");
+          let selectedChip = null;
+          let remaining = act.items.length;
+          const pool = el.querySelector("#chipPool");
+          const bWrap = el.querySelector("#bucketsWrap");
+          const fb = el.querySelector("#fbBox");
+
+          act.items.forEach(it => {
+            const c = document.createElement("button");
+            c.className = "chip";
+            c.innerHTML = AssemEngine.formatMathHtml(AssemEngine.escapeHtml(it.label || it.text || it.name || it.title || it.left || ""));
+            c.dataset.bucket = it.bucket || it.bucketId || "";
+            c.onclick = () => {
+              pool.querySelectorAll(".chip").forEach(x => x.classList.remove("active"));
+              c.classList.add("active");
+              selectedChip = c;
+              AssemEngine.sfx.click();
+            };
+            pool.appendChild(c);
+          });
+          act.buckets.forEach(b => {
+            const card = document.createElement("div");
+            card.className = "bucket-card";
+            card.innerHTML = `<div style="font-weight:800;margin-bottom:8px;color:var(--primary);">${AssemEngine.formatMathHtml(AssemEngine.escapeHtml(b.label))}</div><div class="bucket-items"></div>`;
+            card.style.cursor = "pointer";
+            card.onclick = () => {
+              if (!selectedChip) return;
+              if (selectedChip.dataset.bucket === b.id) {
+                selectedChip.classList.remove("active");
+                selectedChip.classList.add("placed-ok");
+                selectedChip.disabled = true;
+                card.querySelector(".bucket-items").appendChild(selectedChip);
+                selectedChip = null;
+                remaining--;
+                AssemEngine.sfx.correct();
+                if (remaining === 0) {
+                  fb.className = "feedback-banner show ok";
+                  fb.innerHTML = `${cheer}<br>${AssemEngine.formatMathHtml(act.explanation || "")}`;
+                  onCorrect(slideIdx);
+                }
+              } else {
+                onWrong();
+                fb.className = "feedback-banner show err";
+                fb.textContent = "😄 O kart diğer kutuya göz kırpıyor! Tekrar dene.";
+              }
+            };
+            bWrap.appendChild(card);
+          });
+          renderHintAndSolutionControls(box, act);
+        } else if (act.type === "problem3line" && act.line3 && Array.isArray(act.line3.unitOptions)) {
+          el.innerHTML = `
+            <div class="activity-box">
+              <div class="activity-header">
+                <div class="activity-title">📐 ${act.title || "3 Adımlı Alıştırma Problemi"}</div>
+                <span class="tag green">+30 XP • +20 🪙</span>
+              </div>
+              <p style="margin:0 0 10px;font-weight:700;">${AssemEngine.formatMathHtml(act.prompt)}</p>
+              <div class="p3-wrap">
+                <div class="p3-line"><span class="p3-step-tag">1. Kural</span> ${renderP3Tokens(act.line1 || [])}</div>
+                <div class="p3-line"><span class="p3-step-tag">2. Yerleştirme</span> ${renderP3Tokens(act.line2 || [])}</div>
+                <div class="p3-line">
+                  <span class="p3-step-tag">3. Sonuç</span>
+                  <strong>${AssemEngine.formatMathHtml(act.line3.label || "")}</strong>
+                  <input type="text" class="p3-input" id="p3FinalVal" style="width:120px;" placeholder="Sayı" />
+                  <select class="select-input" id="p3FinalUnit">
+                    <option value="">Birim seç...</option>
+                    ${act.line3.unitOptions.map(u => `<option value="${AssemEngine.escapeHtml(u)}">${AssemEngine.escapeHtml(u)}</option>`).join("")}
+                  </select>
+                </div>
+              </div>
+              <button class="btn btn-primary" id="btnCheckP3" style="margin-top:12px;">Adımları Kontrol Et</button>
+              <div class="feedback-banner" id="fbBox"></div>
+            </div>
+          `;
+          const box = el.querySelector(".activity-box");
+          const fb = el.querySelector("#fbBox");
+          el.querySelector("#btnCheckP3").onclick = () => {
+            let allOk = true;
+            [...(act.line1 || []), ...(act.line2 || [])].forEach(tok => {
+              if (tok.t === "slot") {
+                const sel = el.querySelector(`[data-p3id="${tok.id}"]`);
+                if (!sel || sel.value !== tok.answer) allOk = false;
+              } else if (tok.t === "input") {
+                const inp = el.querySelector(`[data-p3id="${tok.id}"]`);
+                if (!AssemEngine.isNumericMatch(inp ? inp.value : "", tok.answer, 0.01)) allOk = false;
+              }
+            });
+            const fUnit = el.querySelector("#p3FinalUnit").value;
+            if (!AssemEngine.isNumericMatch(el.querySelector("#p3FinalVal").value, act.line3.answer, act.line3.tolerance || 0.01)) allOk = false;
+            if (fUnit !== act.line3.unit) allOk = false;
+            if (allOk) {
+              fb.className = "feedback-banner show ok";
+              fb.innerHTML = `${cheer}<br>${AssemEngine.formatMathHtml(act.explanation || "")}`;
+              onCorrect(slideIdx);
+            } else {
+              fb.className = "feedback-banner show err";
+              fb.innerHTML = `😄 Adımlardan birini tekrar kontrol et! İstersen ipucundan destek alabilirsin.`;
+              onWrong();
+            }
+          };
+          renderHintAndSolutionControls(box, act);
+        }
+      }
+
+      function renderP3Tokens(tokens) {
+        return tokens.map(tok => {
+          if (tok.t === "text") return `<span>${AssemEngine.formatMathHtml(tok.v)}</span>`;
+          if (tok.t === "slot") return `<select class="select-input" data-p3id="${tok.id}"><option value="">Seç...</option>${tok.options.map(o => `<option value="${o}">${o}</option>`).join("")}</select>`;
+          if (tok.t === "input") return `<input type="text" class="p3-input" data-p3id="${tok.id}" style="width:92px;" placeholder="?" />`;
+          return "";
+        }).join(" ");
+      }
+
+      document.getElementById("btnPrev").onclick = () => { AssemEngine.tts.stop(); if (idx > 0) { idx--; AssemEngine.sfx.flip(); renderSlide(); window.scrollTo(0, 0); } };
+      document.getElementById("btnNext").onclick = async () => {
+        AssemEngine.tts.stop();
+        if (idx < data.slides.length - 1) {
+          idx++; AssemEngine.sfx.flip(); renderSlide(); window.scrollTo(0, 0);
+        } else {
+          const doneCount = Object.keys(solved).length;
+          const actSlidesCount = data.slides.filter(sl => sl && sl.activity).length || data.slides.length;
+          const pct = Math.min(100, Math.round((doneCount / actSlidesCount) * 100));
+          AssemEngine.celebrateStage();
+          AssemEngine.clearResumeState(unitKey, "PRACTICE");
+          AssemEngine.markQuestDone("q_section");
+          if (doneCount > 0) {
+            AssemEngine.submitHonorEntry({ grade: data.meta.grade, unitKey, section: "PRACTICE", score: pct, doneCount, elapsedSec: Math.max(1, Math.round((Date.now() - sectionStartedAt) / 1000)) });
+          }
+          await AssemEngine.saveSectionProgress(unitKey, "PRACTICE", pct, {
+            doneCount,
+            totalSlides: data.slides.length,
+            totalRetries,
+            labsCompleted: labDoneSlides.size,
+            gamesCompleted: gameDoneSlides.size
+          });
+          document.getElementById("slideMount").innerHTML = `
+            <div class="card" style="text-align:center;padding:34px 20px;">
+              <div style="font-size:3.4rem;margin-bottom:8px;">🎆</div>
+              <h1 style="margin:0 0 8px;">Alıştırmalar ve Etkinlikler Tamamlandı!</h1>
+              <p style="font-size:1.05rem;color:var(--text-muted);max-width:580px;margin:0 auto 18px;">
+                ${data.slides.length} etkinlikten <strong>${doneCount}</strong> tanesini başarıyla tamamladın (Toplam tekrar denemesi: ${totalRetries}). Şimdi <strong>3. Bölüm: Değerlendirme Sınavı</strong> ile sertifikanı kapma zamanı!
+              </p>
+              <div style="display:flex;justify-content:center;gap:12px;flex-wrap:wrap;">
+                <a href="quiz.html?unit=${encodeURIComponent(unitKey)}" class="btn btn-purple">📝 3. Bölüme Geç: Değerlendirme Sınavı</a>
+                <a href="${AssemEngine.getQuickChallengeUrl(unitKey, "PRACTICE")}" class="btn btn-purple">⚔️ Bu Bölümü Arkadaşla Yarış</a>
+                <a href="honor-board.html?unit=${encodeURIComponent(unitKey)}&section=PRACTICE&grade=${encodeURIComponent(data.meta.grade)}" class="btn btn-primary">🏆 Onur Panosunu Gör</a>
+                <button type="button" class="btn btn-accent" id="btnShareResult">📤 Veliye Gönder &amp; Paylaş (+40 🪙 Bonus)</button>
+                <a href="index.html" class="btn btn-outline">🏠 Ana Sayfaya Dön</a>
+              </div>
+              <div style="margin-top:12px;font-size:0.88rem;font-weight:700;color:var(--accent);">🎁 İpucu: Başarı kartını velinle paylaştığında +50 XP ve +40 Altın 🪙 ek bakiye kazanırsın!</div>
+            </div>
+          `;
+          document.getElementById("btnPrev").style.display = "none";
+          document.getElementById("btnNext").style.display = "none";
+          const shBtn = document.getElementById("btnShareResult");
+          if (shBtn) shBtn.onclick = () => AssemEngine.openShareModal({ bonusKey: `${unitKey}_PRACTICE`, unitTitle: data.meta.title, scoreText: `%${pct}`, badgeText: "ALIŞTIRMALAR BİTTİ!" });
+        }
+      };
+
+      let hasResumeBanner = false;
+      const savedRes = await AssemEngine.fetchCloudResumeState(unitKey, "PRACTICE");
+      if (savedRes && (savedRes.slideIdx > 0 || (savedRes.doneSlides && savedRes.doneSlides.length > 0)) && savedRes.slideIdx < data.slides.length) {
+        hasResumeBanner = true;
+        (savedRes.doneSlides || []).forEach(i => { solved[i] = true; });
+        const rm = document.getElementById("resumeMount");
+        if (rm) {
+          rm.innerHTML = `
+            <div class="resume-banner">
+              <div>
+                <strong>📌 Kaldığın yer kaydedildi!</strong>
+                <div style="font-size:0.88rem;color:var(--text-muted);">En son <strong>Slayt ${savedRes.slideIdx + 1} / ${data.slides.length}</strong> konumundaydın (${(savedRes.doneSlides||[]).length} görev tamamlandı).</div>
+              </div>
+              <div style="display:flex;gap:8px;flex-wrap:wrap;">
+                <button type="button" class="btn btn-primary btn-sm" id="btnResumeYes">▶️ Kaldığım Yerden Devam Et</button>
+                <button type="button" class="btn btn-outline btn-sm" id="btnResumeRestart">🔄 Baştan Başla</button>
+              </div>
+            </div>
+          `;
+          document.getElementById("btnResumeYes").onclick = () => {
+            idx = savedRes.slideIdx;
+            rm.innerHTML = "";
+            AssemEngine.sfx.click();
+            renderSlide();
+          };
+          document.getElementById("btnResumeRestart").onclick = () => {
+            Object.keys(solved).forEach(k => delete solved[k]);
+            idx = 0;
+            AssemEngine.clearResumeState(unitKey, "PRACTICE");
+            rm.innerHTML = "";
+            AssemEngine.sfx.click();
+            renderSlide();
+          };
+        }
+      }
+      renderSlide({ skipSaveResume: hasResumeBanner });
+      document.addEventListener("keydown", (ev) => {
+        if (ev.target && /INPUT|TEXTAREA|SELECT/.test(ev.target.tagName)) return;
+        if (document.querySelector(".modal-backdrop.open")) return;
+        if (ev.key === "ArrowRight") {
+          const nb = document.getElementById("btnNext");
+          if (nb && nb.style.display !== "none" && idx < data.slides.length - 1) nb.click();
+        } else if (ev.key === "ArrowLeft") {
+          const pb = document.getElementById("btnPrev");
+          if (pb && pb.style.display !== "none" && idx > 0) pb.click();
+        } else if (/^[1-4]$/.test(ev.key)) {
+          const opts = document.querySelectorAll("#activityMount .option-btn");
+          const pick = Number(ev.key) - 1;
+          if (opts[pick]) opts[pick].click();
         }
       });
-
-      fetch("data/manifest.json")
-        .then(function (r) { return r.json(); })
-        .then(function (m) {
-          const unit = (m.units || []).find(function (u) { return u.id === unitId; });
-          if (!unit || !unit.files || !unit.files.practice) throw new Error("not found");
-          document.getElementById("practice-header-title").textContent = unit.title + " — Alıştırmalar";
-          return fetch(unit.files.practice).then(function (r) { return r.json(); });
-        })
-        .then(function (prJson) {
-          slides = prJson.slides || [];
-          return JJJEngine.fetchCloudResumeState(unitId, "practice").then(function (rec) {
-            if (rec && typeof rec.slideIndex === "number" && rec.slideIndex < slides.length) {
-              currentIdx = rec.slideIndex;
-            }
-            renderSlide();
-          });
-        })
-        .catch(function () {
-          renderSlide();
-        });
     })();
   </script>
 </body>

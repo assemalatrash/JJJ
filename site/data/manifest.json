@@ -1,37 +1,13 @@
 {
-  "schemaVersion": "4.0.0",
   "platform": "JJJ",
+  "schemaVersion": "4.0.0",
   "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
-  "gradesSupported": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-  ],
-  "visualStylePolicy": {
-    "grades_1_to_4": "Modern Flat Vector",
-    "grades_5_to_12": "Modern Isometric 2.5D EdTech"
-  },
-  "units": [
-    {
-      "id": "M5-U2-KESIRLER",
-      "grade": 5,
-      "subject": "Matematik",
-      "title": "Kesirler ve Denk Kesirler",
-      "visualStyle": "Modern Isometric 2.5D EdTech",
-      "files": {
-        "lesson": "data/M5-U2-KESIRLER-LESSON.json",
-        "practice": "data/M5-U2-KESIRLER-PRACTICE.json",
-        "quiz": "data/M5-U2-KESIRLER-QUIZ.json"
-      }
-    }
-  ]
+  "curriculumYear": "2026",
+  "curriculumNote": "TYMM 2026 (1–12. Sınıflar)",
+  "totalGrades": 0,
+  "totalSubjects": 0,
+  "totalUnits": 0,
+  "totalModuleFiles": 0,
+  "files": [],
+  "units": []
 }

@@ -1,7 +1,4 @@
-.DS_Store
-Thumbs.db
-node_modules/
-__pycache__/
-*.pyc
 backups/
-*.tmp
+*.zip
+Thumbs.db
+.DS_Store

@@ -1,133 +1,727 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>JJJ — Etkileşimli Eğitim Platformu (1–12. Sınıf)</title>
-  <link rel="stylesheet" href="css/theme.css">
+  <meta charset="UTF-8" />
+  <meta name="referrer" content="no-referrer" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, interactive-widget=resizes-content" />
+  <title>JJJ — Etkileşimli Öğrenme ve Macera Platformu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/theme.css?v=20261222b" />
 </head>
-<body>
-  <header class="jjj-header">
-    <a class="jjj-brand" href="index.html">
-      <span class="jjj-brand-badge">JJJ</span>
-      <span>Etkileşimli Eğitim Platformu</span>
-    </a>
-    <nav class="jjj-nav">
-      <a href="index.html">Ana Sayfa</a>
-      <a href="challenge.html">🏆 Yarışma</a>
-      <a href="honor-board.html">🌟 Onur Tablosu</a>
-      <a href="parent-portal.html">👨‍👩‍👧 Veli Portalı</a>
-      <button type="button" id="btn-avatar">🎭 Avatar</button>
-    </nav>
-    <div class="jjj-hud">
-      <span class="hud-pill">⚡ <span id="hud-xp">0</span> XP</span>
-      <span class="hud-pill">🪙 <span id="hud-coins">0</span></span>
+<body class="arcade-student">
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-badge">🚀</div>
+        <div>
+          <div>JJJ</div>
+          <small style="color:var(--text-muted);font-weight:600;font-size:0.78rem;">Kendi Kendine Öğrenme Platformu</small>
+        </div>
+      </div>
+      <div class="hud-group" id="hudMount"></div>
     </div>
   </header>
 
-  <main class="jjj-container">
-    <section class="jjj-card">
-      <h1 style="margin-top:0;">Keşfet, Oyna ve Öğren!</h1>
-      <p style="color:var(--muted);margin-bottom:12px;">
-        1. sınıftan 12. sınıfa kadar etkileşimli dersler, sanal laboratuvarlar, doğrudan dokunmatik oyunlar ve değerlendirme sınavları tek yerde.
-      </p>
-      <div class="grade-bar" id="grade-bar" aria-label="Sınıf Seçimi"></div>
+  <main class="container">
+    <!-- Hero Card -->
+    <section class="card card-hero">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;">
+        <div style="max-width:640px;">
+          <span class="tag" style="background:rgba(255,255,255,0.2);color:#fff;">✨ Açık ve Ücretsiz Erişim</span>
+          <h1 style="margin:10px 0 8px;font-size:1.85rem;line-height:1.2;">Oyunla Keşfet, Kendi Hızında Öğren, Şampiyon Ol!</h1>
+          <p style="margin:0 0 16px;">Okul müfredatına %100 uyumlu 3 aşamalı etkileşimli macera: <strong>1. Hazırlık ve Ders</strong>, <strong>2. Alıştırmalar ve Etkinlikler</strong> ve <strong>3. Değerlendirme Sınavı</strong>. Avatarını seç, puan ve altın topla, sertifikanı kazan!</p>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;">
+            <a class="btn btn-success" href="challenge.html">⚔️ Meydan Okuma Arenası</a>
+            <a class="btn btn-purple" href="honor-board.html">🏆 Onur Panosu</a>
+            <button class="btn btn-accent" id="btnOpenShop">🛍️ Ödül Mağazası</button>
+            <a class="btn btn-outline" href="parent-portal.html" style="background:rgba(255,255,255,0.14);color:#fff;border-color:rgba(255,255,255,0.35);">👨‍👩‍👧 Veli Takip Portalı</a>
+          </div>
+        </div>
+        <div id="heroAvatarPreview" style="text-align:center;background:rgba(255,255,255,0.12);padding:16px 22px;border-radius:18px;min-width:190px;"></div>
+      </div>
     </section>
 
-    <section id="units-section">
-      <div id="units-grid" class="jjj-grid"></div>
+    <!-- Personal Bento Progress, Daily Goal & Quick Resume Strip -->
+    <div class="dashboard-bento" id="dashboardBentoMount"></div>
+
+    <!-- Step 1: Student Profile & Avatar Selection -->
+    <section class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+        <h2 style="margin:0;">1. Adım: Kâşif Profilini ve Avatarını Seç</h2>
+        <span class="tag green">Sonuçlar otomatik kaydedilir</span>
+      </div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 10px;align-items:flex-end;">
+        <div style="flex:1;min-width:230px;">
+          <label style="display:block;font-weight:700;margin-bottom:4px;">Kahraman Takma Adın (🛡️ KVKK Çocuk Gizliliği):</label>
+          <small style="display:block;color:var(--text-muted);margin-bottom:6px;">Gerçek adını ve soyadını yazma! Hazır bir kahraman adı seç veya eğlenceli bir takma ad yaz.</small>
+          <input type="text" id="inpStudentName" class="text-input" style="width:100%;" placeholder="Örn: Cesur Kartal veya Hızlı Roket" />
+        </div>
+        <button type="button" class="btn btn-outline" id="btnRandomNick">🎲 Rastgele Ad</button>
+        <button class="btn btn-primary" id="btnSaveProfile">💾 Profili Kaydet</button>
+      </div>
+      <div id="presetNickWrap" style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;"></div>
+      <label style="display:inline-flex;align-items:center;gap:8px;font-size:0.88rem;color:var(--text-muted);margin-bottom:14px;cursor:pointer;">
+        <input type="checkbox" id="chkHonorOptIn" checked />
+        <span>🏆 Takma adımı genel <strong>Onur Panosunda</strong> göster (KVKK uyumlu — gerçek ad asla paylaşılmaz)</span>
+      </label>
+      <div class="grid-4" id="avatarGrid"></div>
+    </section>
+
+    <!-- Weekly Quests & Daily Streak -->
+    <section class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+        <h2 style="margin:0;font-size:1.18rem;">🎯 Haftalık Görevler &amp; 🔥 Günlük Seri</h2>
+        <span class="tag amber" id="streakSummaryTag">🔥 1 Günlük Seri</span>
+      </div>
+      <div class="grid-3" id="questsGrid"></div>
+    </section>
+
+    <!-- Step 2: Grade & Subject Selection -->
+    <section class="card">
+      <h2 style="margin:0 0 12px;">2. Adım: Sınıfını ve Dersini Seç (Kendi Kendine Öğrenme)</h2>
+      <div class="grid-3" id="gradeGrid" style="margin-bottom:16px;"></div>
+      <div id="subjectWrap">
+        <h3 style="margin:12px 0 10px;font-size:1.05rem;color:var(--text-muted);">Dersler:</h3>
+        <div class="grid-4" id="subjectGrid"></div>
+      </div>
+    </section>
+
+    <!-- Step 3: Unit & 3-Section Adventure Launcher -->
+    <section class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:12px;">
+        <h2 style="margin:0;">3. Adım: Üniteni Seç ve 3 Aşamalı Maceraya Başla</h2>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+          <input type="search" id="unitSearchInput" class="unit-search-input" placeholder="🔎 Ünite veya konu ara..." aria-label="Ünite ara" />
+          <span class="week-badge" id="schoolWeekTag">📅 Eğitim Haftası</span>
+          <span class="tag purple" id="selectedFilterTag">4. Sınıf • Tüm Aktif Üniteler</span>
+        </div>
+      </div>
+      <div id="subjectSubmenu" style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px;"></div>
+      <div id="unitsContainer"></div>
     </section>
   </main>
 
-  <footer class="jjj-footer">
-    <div class="jjj-footer-links">
-      <a href="hakkimizda.html">Hakkımızda</a>
-      <a href="kvkk.html">KVKK Aydınlatma Metni</a>
-      <a href="gizlilik.html">Gizlilik Politikası</a>
-      <a href="kullanim-kosullari.html">Kullanım Koşulları</a>
+  <!-- Virtual Reward Shop Modal -->
+  <div class="modal-backdrop" id="shopModal">
+    <div class="modal-card">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+        <h2 style="margin:0;">🛍️ Fahri Ödül Mağazası</h2>
+        <button class="btn btn-outline btn-sm" id="btnCloseShop">✕ Kapat</button>
+      </div>
+      <p style="margin:0 0 12px;color:var(--text-muted);">Derslerde ve sınavlarda kazandığın <strong>Ödül Altınları (🪙)</strong> ile 22 özel hediye, çerçeve, unvan ve dijital yol arkadaşını aç! (İpucu: Sonucunu velinle paylaştığında +40 🪙 ekstra kazanırsın!)</p>
+      <div id="shopFilterTabs" style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px;">
+        <button type="button" class="btn btn-primary btn-sm" data-shop-cat="all">🎁 Tümü (22)</button>
+        <button type="button" class="btn btn-outline btn-sm" data-shop-cat="frame">🖼️ Çerçeveler</button>
+        <button type="button" class="btn btn-outline btn-sm" data-shop-cat="companion">🐾 Yol Arkadaşları</button>
+        <button type="button" class="btn btn-outline btn-sm" data-shop-cat="title">🏆 Unvanlar</button>
+        <button type="button" class="btn btn-outline btn-sm" data-shop-cat="theme">🪐 Temalar</button>
+      </div>
+      <div class="grid-3" id="shopGrid"></div>
     </div>
-    <div>© 2026 Assem Alatrassh. Tüm hakları saklıdır.</div>
-  </footer>
+  </div>
 
-  <script src="js/config.js"></script>
-  <script src="js/engine-core.js"></script>
+  <footer class="site-footer" id="siteFooter"></footer>
+
+  <script src="js/config.js?v=20261222b"></script>
+  <script src="js/engine-core.js?v=20261222b"></script>
   <script>
-    (function () {
-      "use strict";
-      let selectedGrade = 5;
-      let manifestData = { units: [] };
+    (async function () {
+      const cfg = window.PLATFORM_CONFIG;
+      let profile = AssemEngine.loadProfile();
+      let selectedGrade = (cfg.GRADES.some(g => g.id === profile.grade) ? profile.grade : (cfg.GRADES[0] && cfg.GRADES[0].id)) || "4";
+      if (profile.grade !== selectedGrade) {
+        profile.grade = selectedGrade;
+        AssemEngine.saveProfile(profile);
+      }
+      let selectedSubject = "ALL";
+      let manifest = { units: [] };
 
-      const xpEl = document.getElementById("hud-xp");
-      const coinEl = document.getElementById("hud-coins");
-      if (xpEl) xpEl.textContent = localStorage.getItem(JJJ_CONFIG.STORAGE_KEYS.XP) || "0";
-      if (coinEl) coinEl.textContent = localStorage.getItem(JJJ_CONFIG.STORAGE_KEYS.COINS) || "0";
+      try {
+        manifest = await AssemEngine.loadLessonJson("manifest.json");
+      } catch (e) {
+        console.warn("Manifest yüklenemedi:", e);
+      }
+      // Otomatik GitHub İçerik Keşfi: data/ klasörüne yeni ünite JSON dosyası eklendiğinde otomatik algılar
+      if (cfg.GITHUB_OWNER && cfg.GITHUB_OWNER !== "KULLANICI_ADINIZ" && cfg.GITHUB_REPO) {
+        try {
+          const apiRes = await fetch(`https://api.github.com/repos/${cfg.GITHUB_OWNER}/${cfg.GITHUB_REPO}/contents/data`);
+          if (apiRes.ok) {
+            const files = await apiRes.json();
+            const existingKeys = new Set((manifest.units || []).map(u => u.unitKey));
+            const discovered = new Set();
+            files.forEach(f => {
+              const m = String(f.name || "").match(/^(G\d+-[A-Z]+-U\d+)-(LESSON|PRACTICE|QUIZ)\.json$/);
+              if (m && !existingKeys.has(m[1])) discovered.add(m[1]);
+            });
+            discovered.forEach(uk => {
+              const [gPart, sPart, uPart] = uk.split("-");
+              const gNum = gPart.replace("G", "");
+              const subjObj = (cfg.SUBJECTS[gNum] || []).find(s => s.id === sPart);
+              manifest.units.push({
+                unitKey: uk,
+                grade: gNum,
+                subjectId: sPart,
+                subjectName: subjObj ? subjObj.name : sPart,
+                title: `${uPart.replace("U", "")}. Ünite (${uk})`,
+                description: "Otomatik keşfedilen etkileşimli ünite — 3 aşamalı öğrenme yolculuğu hazır!",
+                coverImage: ""
+              });
+            });
+          }
+        } catch (err) { console.warn("GitHub otomatik keşif atlandı:", err); }
+      }
 
-      document.getElementById("btn-avatar").addEventListener("click", function () {
-        JJJEngine.openAvatarModal();
-      });
+      const nameInp = document.getElementById("inpStudentName");
+      nameInp.value = profile.name || "";
+      const currentWeek = AssemEngine.getCurrentSchoolWeek();
+      const wkEl = document.getElementById("schoolWeekTag");
+      if (wkEl) wkEl.textContent = `📅 Yıllık Plan: ${currentWeek}. Hafta`;
+
+      const nickWrap = document.getElementById("presetNickWrap");
+      const nicks = cfg.PRESET_NICKNAMES || [];
+      if (nickWrap && nicks.length) {
+        nickWrap.innerHTML = nicks.slice(0, 8).map(n => `<button type="button" class="chip" data-nick="${AssemEngine.escapeHtml(n)}">✨ ${AssemEngine.escapeHtml(n)}</button>`).join("");
+        nickWrap.querySelectorAll("[data-nick]").forEach(b => {
+          b.onclick = () => {
+            nameInp.value = b.dataset.nick;
+            profile.name = b.dataset.nick;
+            AssemEngine.saveProfile(profile);
+            AssemEngine.renderTopbarHUD();
+            renderHeroAvatar();
+            AssemEngine.sfx.click();
+          };
+        });
+      }
+      const chkHonor = document.getElementById("chkHonorOptIn");
+      if (chkHonor) {
+        chkHonor.checked = profile.showOnHonorBoard !== false;
+        chkHonor.onchange = () => {
+          profile.showOnHonorBoard = chkHonor.checked;
+          AssemEngine.saveProfile(profile);
+          AssemEngine.sfx.click();
+        };
+      }
+
+      function renderQuests() {
+        const qGrid = document.getElementById("questsGrid");
+        const stTag = document.getElementById("streakSummaryTag");
+        const pNow = AssemEngine.loadProfile();
+        if (stTag) stTag.textContent = `🔥 ${pNow.streakDays || 1} Günlük Seri`;
+        if (!qGrid) return;
+        const qState = AssemEngine.getWeeklyQuestState();
+        qGrid.innerHTML = (cfg.WEEKLY_QUESTS || []).map(q => {
+          const isDone = !!qState.done[q.id];
+          const isClaimed = !!qState.claimed[q.id];
+          const btnHtml = isClaimed
+            ? `<span class="tag green">✅ Ödül Alındı</span>`
+            : (isDone
+              ? `<button type="button" class="btn btn-success btn-sm" data-claim="${q.id}">🎁 +${q.rewardCoins} 🪙 Ödülü Al</button>`
+              : `<span class="tag">Ödül: +${q.rewardCoins} 🪙 • +${q.rewardXp} XP</span>`);
+          return `
+            <div class="quest-card ${isDone ? "done" : ""}">
+              <div>
+                <div style="font-weight:800;">${q.icon} ${AssemEngine.escapeHtml(q.title)}</div>
+                <div style="font-size:0.84rem;color:var(--text-muted);margin-top:3px;">${AssemEngine.escapeHtml(q.desc)}</div>
+              </div>
+              <div>${btnHtml}</div>
+            </div>
+          `;
+        }).join("");
+        qGrid.querySelectorAll("[data-claim]").forEach(b => {
+          b.onclick = () => {
+            if (AssemEngine.claimQuestReward(b.dataset.claim)) renderQuests();
+          };
+        });
+      }
+      renderQuests();
+
+      const btnRand = document.getElementById("btnRandomNick");
+      if (btnRand && nicks.length) {
+        btnRand.onclick = () => {
+          const pick = nicks[Math.floor(Math.random() * nicks.length)] + "-" + (Math.floor(Math.random() * 89) + 10);
+          nameInp.value = pick;
+          profile.name = pick;
+          AssemEngine.saveProfile(profile);
+          AssemEngine.renderTopbarHUD();
+          renderHeroAvatar();
+          AssemEngine.sfx.click();
+        };
+      }
+
+      function renderHeroAvatar() {
+        const av = AssemEngine.getAvatarObj(profile.avatarId);
+        const frame = AssemEngine.getEquippedFrameStyle(profile);
+        const title = AssemEngine.getEquippedTitle(profile);
+        const comp = AssemEngine.getEquippedCompanion(profile);
+        document.getElementById("heroAvatarPreview").innerHTML = `
+          <div style="width:74px;height:74px;margin:0 auto 8px;border-radius:50%;display:grid;place-items:center;font-size:2.3rem;background:${av.bg};${frame}">${av.emoji}</div>
+          <div style="font-weight:800;font-size:1.05rem;">${AssemEngine.escapeHtml(profile.name || av.name)} ${comp}</div>
+          <div style="font-size:0.84rem;opacity:0.9;">${title || av.desc}</div>
+        `;
+      }
+
+      function renderAvatars() {
+        const grid = document.getElementById("avatarGrid");
+        grid.innerHTML = cfg.AVATARS.map(av => {
+          const active = profile.avatarId === av.id;
+          return `
+            <button class="card" data-av="${av.id}" style="margin:0;padding:14px;text-align:center;cursor:pointer;border:2.5px solid ${active ? "var(--primary)" : "var(--border)"};background:${active ? "rgba(37,99,235,0.08)" : "var(--surface)"};">
+              <div style="width:52px;height:52px;margin:0 auto 8px;border-radius:50%;display:grid;place-items:center;font-size:1.7rem;background:${av.bg};">${av.emoji}</div>
+              <div style="font-weight:800;font-size:0.95rem;color:var(--text);">${av.name}</div>
+              <div style="font-size:0.78rem;color:var(--text-muted);margin-top:3px;">${av.desc}</div>
+            </button>
+          `;
+        }).join("");
+        grid.querySelectorAll("button").forEach(btn => {
+          btn.onclick = () => {
+            profile.avatarId = btn.dataset.av;
+            AssemEngine.saveProfile(profile);
+            AssemEngine.sfx.click();
+            renderAvatars();
+            renderHeroAvatar();
+            AssemEngine.renderTopbarHUD();
+          };
+        });
+      }
 
       function renderGrades() {
-        const bar = document.getElementById("grade-bar");
-        bar.innerHTML = JJJ_CONFIG.GRADES.map(function (g) {
-          return '<button type="button" class="grade-pill' + (g.grade === selectedGrade ? " active" : "") + '" data-grade="' + g.grade + '">' + g.label + "</button>";
+        const grid = document.getElementById("gradeGrid");
+        grid.innerHTML = cfg.GRADES.map(g => {
+          const active = selectedGrade === g.id;
+          return `
+            <button class="card" data-g="${g.id}" style="margin:0;padding:16px;text-align:left;cursor:pointer;border:2.5px solid ${active ? "var(--primary)" : "var(--border)"};background:${active ? "rgba(37,99,235,0.08)" : "var(--surface)"};">
+              <div style="display:flex;justify-content:space-between;align-items:center;">
+                <span style="font-size:1.8rem;">${g.icon}</span>
+                <span class="tag ${g.id === "4" ? "green" : "amber"}">${g.badge}</span>
+              </div>
+              <div style="font-weight:900;font-size:1.15rem;margin-top:6px;color:var(--text);">${g.label}</div>
+              <div style="font-size:0.85rem;color:var(--text-muted);">${g.level}</div>
+            </button>
+          `;
         }).join("");
-        bar.querySelectorAll(".grade-pill").forEach(function (btn) {
-          btn.addEventListener("click", function () {
-            selectedGrade = parseInt(btn.getAttribute("data-grade"), 10);
+        grid.querySelectorAll("button").forEach(btn => {
+          btn.onclick = () => {
+            selectedGrade = btn.dataset.g;
+            selectedSubject = "ALL";
+            profile.grade = selectedGrade;
+            AssemEngine.saveProfile(profile);
+            AssemEngine.sfx.click();
             renderGrades();
+            renderSubjects();
             renderUnits();
-          });
+          };
+        });
+      }
+
+      function renderSubjects() {
+        const activeSubjectIds = new Set(
+          (manifest.units || [])
+            .filter(u => String(u.grade) === String(selectedGrade))
+            .map(u => u.subjectId)
+        );
+        const list = (cfg.SUBJECTS[selectedGrade] || []).filter(s => !activeSubjectIds.size || activeSubjectIds.has(s.id));
+        const grid = document.getElementById("subjectGrid");
+        const allBtn = `
+          <button class="btn ${selectedSubject === "ALL" ? "btn-primary" : "btn-outline"}" data-s="ALL" style="justify-content:flex-start;">
+            ✨ Tüm Dersler
+          </button>`;
+        grid.innerHTML = allBtn + list.map(s => `
+          <button class="btn ${selectedSubject === s.id ? "btn-primary" : "btn-outline"}" data-s="${s.id}" style="justify-content:flex-start;">
+            <span>${s.icon}</span> <span>${s.name}</span>
+          </button>
+        `).join("");
+        grid.querySelectorAll("button").forEach(btn => {
+          btn.onclick = () => {
+            selectedSubject = btn.dataset.s;
+            AssemEngine.sfx.click();
+            renderSubjects();
+            renderUnits();
+          };
         });
       }
 
       function renderUnits() {
-        const grid = document.getElementById("units-grid");
-        const units = (manifestData.units || []).filter(function (u) { return u.grade === selectedGrade; });
-        if (units.length === 0) {
-          grid.innerHTML =
-            '<div class="jjj-card" style="grid-column:1/-1;text-align:center;">' +
-            "<h3>" + selectedGrade + ". Sınıf Üniteleri Hazırlanıyor</h3>" +
-            '<p style="color:var(--muted);">Yeni ünite paketlerini <code>site/data/manifest.json</code> dosyasına eklediğinizde burada otomatik olarak görünecektir.</p>' +
-            "</div>";
+        const container = document.getElementById("unitsContainer");
+        const tag = document.getElementById("selectedFilterTag");
+        const searchQ = ((document.getElementById("unitSearchInput") && document.getElementById("unitSearchInput").value) || "").trim().toLocaleLowerCase("tr-TR");
+        tag.textContent = `${selectedGrade}. Sınıf • ${selectedSubject === "ALL" ? "Tüm Dersler" : selectedSubject}`;
+
+        const units = (manifest.units || []).filter(u => {
+          if (String(u.grade) !== String(selectedGrade)) return false;
+          if (selectedSubject !== "ALL" && u.subjectId !== selectedSubject) return false;
+          if (searchQ) {
+            const hay = `${u.title || ""} ${u.subtitle || ""} ${u.subjectName || ""} ${u.unitKey || ""}`.toLocaleLowerCase("tr-TR");
+            if (!hay.includes(searchQ)) return false;
+          }
+          return true;
+        });
+
+        if (!units.length) {
+          container.innerHTML = `
+            <div style="padding:26px;text-align:center;background:var(--surface-2);border-radius:14px;border:1.5px dashed var(--border);">
+              <div style="font-size:2.2rem;margin-bottom:8px;">🛠️</div>
+              <h3 style="margin:0 0 6px;">Bu filtre için henüz ünite bulunamadı.</h3>
+              <p style="margin:0;color:var(--text-muted);">Yukarıdan aktif bir ders seçerek 3 aşamalı etkileşimli ünitelere başlayabilirsin.</p>
+            </div>
+          `;
           return;
         }
-        const localProg = JJJEngine.readLocalProgress();
-        grid.innerHTML = units.map(function (u) {
-          const p = localProg[u.id] || {};
-          const lPct = (p.lesson && p.lesson.percent) || 0;
-          const prPct = (p.practice && p.practice.percent) || 0;
-          const qScore = p.quiz && p.quiz.score != null ? p.quiz.score + "/100" : "—";
-          return (
-            '<article class="jjj-card" style="margin-bottom:0;display:flex;flex-direction:column;justify-content:space-between;">' +
-            "<div>" +
-            '<div style="font-size:0.82rem;font-weight:700;color:var(--primary-dark);">' + JJJEngine.escapeHtml(u.subject) + " • " + u.grade + ". Sınıf</div>" +
-            '<h3 style="margin:6px 0 8px;">' + JJJEngine.escapeHtml(u.title) + "</h3>" +
-            '<p style="font-size:0.86rem;color:var(--muted);margin:0 0 14px;">Ders: %' + lPct + " • Alıştırma: %" + prPct + " • Sınav: " + qScore + "</p>" +
-            "</div>" +
-            '<div style="display:flex;flex-wrap:wrap;gap:8px;">' +
-            '<a class="btn btn-primary btn-sm" href="lesson.html?unit=' + encodeURIComponent(u.id) + '">📘 Ders</a>' +
-            '<a class="btn btn-amber btn-sm" href="practice.html?unit=' + encodeURIComponent(u.id) + '">🎮 Alıştırma</a>' +
-            '<a class="btn btn-outline btn-sm" href="quiz.html?unit=' + encodeURIComponent(u.id) + '">📝 Sınav</a>' +
-            "</div>" +
-            "</article>"
-          );
+
+        // Ders seçildiğinde alt içerik menüsü (hızlı geçiş listesi)
+        const submenu = document.getElementById("subjectSubmenu");
+        if (submenu) {
+          submenu.innerHTML = units.length ? `
+            <span style="font-weight:800;font-size:0.9rem;color:var(--text-muted);align-self:center;">📑 Alt İçerikler:</span>
+            ${units.map(u => `<a href="#unit_${u.unitKey}" class="chip" style="text-decoration:none;">${u.subjectName} — ${AssemEngine.escapeHtml(u.title)}</a>`).join("")}
+          ` : "";
+        }
+
+        const fmtStat = (rec, isQuiz) => {
+          if (!rec) return "Başlanmadı";
+          const att = rec.attempts ? ` (${rec.attempts}. deneme)` : "";
+          return isQuiz ? `${rec.bestScore}/100${att}` : `%${rec.bestScore}${att}`;
+        };
+
+        container.innerHTML = units.map(u => {
+          const prog = (profile.progress && profile.progress[u.unitKey]) || {};
+          return `
+            <div class="card" id="unit_${u.unitKey}" style="background:var(--surface-2);margin-bottom:16px;">
+              <div style="display:flex;gap:18px;flex-wrap:wrap;align-items:center;">
+                ${u.coverImage ? `<img src="${u.coverImage}" alt="${AssemEngine.escapeHtml(u.title)}" style="width:220px;height:130px;object-fit:cover;border-radius:14px;border:2px solid var(--border);" />` : `<div style="width:220px;height:130px;border-radius:14px;border:2px solid var(--border);background:linear-gradient(135deg,#2563eb,#7c3aed);display:grid;place-items:center;font-size:2.6rem;color:#fff;">🚀</div>`}
+                <div style="flex:1;min-width:250px;">
+                  <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:6px;">
+                    <span class="tag">${u.grade}. Sınıf</span>
+                    <span class="tag amber">${u.subjectName}</span>
+                    <span class="tag green">3 Aşamalı Kendi Kendine Öğrenme</span>
+                    ${AssemEngine.isCurrentWeekUnit(u, currentWeek) ? `<span class="week-badge">📅 Bu Haftanın Ünitesi</span>` : (Array.isArray(u.weeks) && u.weeks.length >= 2 ? `<span class="tag">📅 ${u.weeks[0]}–${u.weeks[1]}. Hafta</span>` : "")}
+                  </div>
+                  <h3 style="margin:0 0 6px;font-size:1.25rem;">${u.title}</h3>
+                  <p style="margin:0 0 12px;color:var(--text-muted);font-size:0.93rem;">${u.description}</p>
+                  <div class="grid-3">
+                    <div class="stage-card-wrap">
+                      <a class="btn btn-primary" href="lesson.html?unit=${encodeURIComponent(u.unitKey)}" style="flex-direction:column;align-items:flex-start;gap:2px;padding:11px 13px;">
+                        <span>1. Hazırlık ve Ders</span>
+                        <small style="opacity:0.92;font-weight:600;">${fmtStat(prog.LESSON, false)}</small>
+                      </a>
+                      <a class="btn-challenge-mini" href="${AssemEngine.getQuickChallengeUrl(u.unitKey, "LESSON")}">⚔️ Bu Bölümü Arkadaşla Yarış (+25% 🪙)</a>
+                    </div>
+                    <div class="stage-card-wrap">
+                      <a class="btn btn-success" href="practice.html?unit=${encodeURIComponent(u.unitKey)}" style="flex-direction:column;align-items:flex-start;gap:2px;padding:11px 13px;">
+                        <span>2. Alıştırmalar ve Etkinlikler</span>
+                        <small style="opacity:0.92;font-weight:600;">${fmtStat(prog.PRACTICE, false)}</small>
+                      </a>
+                      <a class="btn-challenge-mini" href="${AssemEngine.getQuickChallengeUrl(u.unitKey, "PRACTICE")}">⚔️ Bu Bölümü Arkadaşla Yarış (+25% 🪙)</a>
+                    </div>
+                    <div class="stage-card-wrap">
+                      <a class="btn btn-purple" href="quiz.html?unit=${encodeURIComponent(u.unitKey)}" style="flex-direction:column;align-items:flex-start;gap:2px;padding:11px 13px;">
+                        <span>3. Değerlendirme Sınavı</span>
+                        <small style="opacity:0.92;font-weight:600;">${fmtStat(prog.QUIZ, true)}</small>
+                      </a>
+                      <a class="btn-challenge-mini" href="${AssemEngine.getQuickChallengeUrl(u.unitKey, "QUIZ")}">⚔️ Bu Bölümü Arkadaşla Yarış (+25% 🪙)</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          `;
         }).join("");
       }
 
-      renderGrades();
-      fetch("data/manifest.json")
-        .then(function (r) { return r.json(); })
-        .then(function (data) {
-          manifestData = data || { units: [] };
-          if (manifestData.units && manifestData.units.length > 0) {
-            selectedGrade = manifestData.units[0].grade || 5;
+      // Shop Logic (22 Unified Single-Object Collectible Gifts)
+      let activeShopCat = "all";
+      function getGiftArtHtml(item) {
+        if (item.image) {
+          return `<div style="width:100%;height:142px;border-radius:14px;overflow:hidden;border:1.5px solid var(--border);background:var(--surface-2);"><img src="${item.image}" alt="${AssemEngine.escapeHtml(item.name)}" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy" /></div>`;
+        }
+        const shapes = {
+          neon_ring: {
+            bg1: "#0f172a", bg2: "#1e3a8a", glow: "#38bdf8",
+            art: `<circle cx="100" cy="70" r="38" fill="none" stroke="#38bdf8" stroke-width="10"/><circle cx="100" cy="70" r="30" fill="none" stroke="#a855f7" stroke-width="4"/><circle cx="134" cy="40" r="5" fill="#fde047"/>`
+          },
+          emerald: {
+            bg1: "#064e3b", bg2: "#059669", glow: "#6ee7b7",
+            art: `<polygon points="74,40 126,40 144,62 100,112 56,62" fill="#10b981" stroke="#a7f3d0" stroke-width="3"/><polygon points="74,40 126,40 112,62 88,62" fill="#6ee7b7"/><polygon points="88,62 112,62 100,112" fill="#047857"/>`
+          },
+          ruby: {
+            bg1: "#7f1d1d", bg2: "#dc2626", glow: "#fca5a5",
+            art: `<path d="M100 108 L60 70 A22 22 0 0 1 100 50 A22 22 0 0 1 140 70 Z" fill="#ef4444" stroke="#fecaca" stroke-width="3"/><path d="M72 64 A12 12 0 0 1 92 54" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round"/>`
+          },
+          rainbow_frame: {
+            bg1: "#4c1d95", bg2: "#be185d", glow: "#f9a8d4",
+            art: `<circle cx="100" cy="70" r="38" fill="none" stroke="#f43f5e" stroke-width="7"/><circle cx="100" cy="70" r="31" fill="none" stroke="#facc15" stroke-width="6"/><circle cx="100" cy="70" r="24" fill="none" stroke="#38bdf8" stroke-width="5"/>`
+          },
+          dragon_crest: {
+            bg1: "#3b0764", bg2: "#7e22ce", glow: "#fde047",
+            art: `<path d="M100 28 L138 48 L130 92 L100 114 L70 92 L62 48 Z" fill="#a855f7" stroke="#fbbf24" stroke-width="4"/><polygon points="100,44 118,74 100,98 82,74" fill="#fde047"/>`
+          },
+          comet: {
+            bg1: "#0c4a6e", bg2: "#0284c7", glow: "#fde047",
+            art: `<path d="M50 102 Q82 88 122 54" stroke="#7dd3fc" stroke-width="14" stroke-linecap="round" opacity="0.6"/><polygon points="124,34 132,50 148,52 136,64 140,80 124,72 108,80 112,64 100,52 116,50" fill="#fde047" stroke="#f59e0b" stroke-width="2.5"/>`
+          },
+          owl: {
+            bg1: "#312e81", bg2: "#6d28d9", glow: "#fcd34d",
+            art: `<ellipse cx="100" cy="78" rx="34" ry="36" fill="#8b5cf6" stroke="#ddd6fe" stroke-width="2.5"/><ellipse cx="100" cy="90" rx="20" ry="20" fill="#ede9fe"/><circle cx="86" cy="66" r="10" fill="#fff"/><circle cx="114" cy="66" r="10" fill="#fff"/><circle cx="86" cy="66" r="5" fill="#0f172a"/><circle cx="114" cy="66" r="5" fill="#0f172a"/><polygon points="100,74 94,82 106,82" fill="#f59e0b"/><polygon points="100,34 72,44 100,52 128,44" fill="#fbbf24"/>`
+          },
+          robot: {
+            bg1: "#0f172a", bg2: "#0891b2", glow: "#67e8f9",
+            art: `<line x1="100" y1="26" x2="100" y2="42" stroke="#fde047" stroke-width="4"/><circle cx="100" cy="24" r="6" fill="#fde047"/><rect x="64" y="42" width="72" height="60" rx="16" fill="#e2e8f0" stroke="#38bdf8" stroke-width="3"/><rect x="74" y="54" width="52" height="26" rx="8" fill="#0f172a"/><circle cx="88" cy="67" r="6" fill="#38bdf8"/><circle cx="112" cy="67" r="6" fill="#38bdf8"/><rect x="84" y="88" width="32" height="6" rx="3" fill="#0284c7"/>`
+          },
+          dragon: {
+            bg1: "#064e3b", bg2: "#0d9488", glow: "#fde047",
+            art: `<circle cx="100" cy="74" r="32" fill="#10b981" stroke="#a7f3d0" stroke-width="3"/><polygon points="74,52 64,32 86,44" fill="#fbbf24"/><polygon points="126,52 136,32 114,44" fill="#fbbf24"/><circle cx="88" cy="68" r="6" fill="#fff"/><circle cx="112" cy="68" r="6" fill="#fff"/><circle cx="88" cy="68" r="3" fill="#0f172a"/><circle cx="112" cy="68" r="3" fill="#0f172a"/><path d="M88 86 Q100 94 112 86" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>`
+          },
+          dove: {
+            bg1: "#0369a1", bg2: "#38bdf8", glow: "#e0f2fe",
+            art: `<path d="M64 82 Q82 42 116 54 Q134 38 144 46 Q132 66 122 86 Q96 106 64 82 Z" fill="#ffffff" stroke="#bae6fd" stroke-width="2.5"/><circle cx="132" cy="52" r="2.5" fill="#0f172a"/><path d="M68 90 Q86 98 100 92" fill="none" stroke="#4ade80" stroke-width="3.5" stroke-linecap="round"/>`
+          },
+          pegasus: {
+            bg1: "#831843", bg2: "#db2777", glow: "#fbcfe8",
+            art: `<polygon points="100,26 106,52 136,48 112,68 126,96 100,82 74,96 88,68 64,48 94,52" fill="#f9a8d4" stroke="#fdf2f8" stroke-width="3"/><circle cx="100" cy="66" r="12" fill="#fde047"/>`
+          },
+          magnifier: {
+            bg1: "#1e3a8a", bg2: "#2563eb", glow: "#93c5fd",
+            art: `<circle cx="92" cy="60" r="28" fill="#bae6fd" stroke="#fbbf24" stroke-width="8"/><path d="M80 48 A16 16 0 0 1 98 42" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round"/><line x1="112" y1="80" x2="138" y2="108" stroke="#b45309" stroke-width="11" stroke-linecap="round"/>`
+          },
+          microscope: {
+            bg1: "#0f766e", bg2: "#0d9488", glow: "#99f6e4",
+            art: `<rect x="70" y="102" width="60" height="10" rx="5" fill="#e2e8f0"/><path d="M114 102 Q128 70 106 54" fill="none" stroke="#cbd5e1" stroke-width="8" stroke-linecap="round"/><rect x="82" y="34" width="16" height="40" rx="4" transform="rotate(20 90 54)" fill="#38bdf8" stroke="#fff" stroke-width="2"/><rect x="76" y="84" width="34" height="6" rx="3" fill="#fde047"/>`
+          },
+          abacus: {
+            bg1: "#78350f", bg2: "#d97706", glow: "#fde68a",
+            art: `<rect x="56" y="36" width="88" height="68" rx="10" fill="none" stroke="#fde68a" stroke-width="6"/><line x1="60" y1="56" x2="140" y2="56" stroke="#fef3c7" stroke-width="3"/><line x1="60" y1="82" x2="140" y2="82" stroke="#fef3c7" stroke-width="3"/><circle cx="78" cy="56" r="8" fill="#ef4444"/><circle cx="98" cy="56" r="8" fill="#38bdf8"/><circle cx="122" cy="82" r="8" fill="#22c55e"/><circle cx="84" cy="82" r="8" fill="#facc15"/>`
+          },
+          globe: {
+            bg1: "#1e3a8a", bg2: "#0284c7", glow: "#7dd3fc",
+            art: `<circle cx="100" cy="68" r="36" fill="#0ea5e9" stroke="#bae6fd" stroke-width="3"/><path d="M84 44 Q98 56 88 74 Q74 80 76 92" fill="#22c55e"/><path d="M110 46 Q126 56 122 76 Q112 88 104 72 Z" fill="#22c55e"/><path d="M74 108 L126 108" stroke="#fbbf24" stroke-width="5" stroke-linecap="round"/>`
+          },
+          trophy: {
+            bg1: "#78350f", bg2: "#b45309", glow: "#fde047",
+            art: `<path d="M72 38 L128 38 L120 76 Q100 94 80 76 Z" fill="#fbbf24" stroke="#fef08a" stroke-width="3"/><rect x="94" y="84" width="12" height="16" fill="#f59e0b"/><rect x="78" y="100" width="44" height="10" rx="4" fill="#fde047"/><path d="M72 44 Q56 44 58 60 Q60 72 76 70" fill="none" stroke="#fde047" stroke-width="4"/><path d="M128 44 Q144 44 142 60 Q140 72 124 70" fill="none" stroke="#fde047" stroke-width="4"/>`
+          },
+          diamond_crown: {
+            bg1: "#1e1b4b", bg2: "#4338ca", glow: "#a5f3fc",
+            art: `<polygon points="56,94 64,46 84,70 100,36 116,70 136,46 144,94" fill="#38bdf8" stroke="#e0f2fe" stroke-width="3" stroke-linejoin="round"/><rect x="56" y="94" width="88" height="12" rx="5" fill="#bae6fd"/><circle cx="100" cy="72" r="7" fill="#ffffff"/>`
+          },
+          planet: {
+            bg1: "#0f172a", bg2: "#312e81", glow: "#c084fc",
+            art: `<circle cx="100" cy="70" r="28" fill="#a855f7" stroke="#e9d5ff" stroke-width="2.5"/><ellipse cx="100" cy="70" rx="52" ry="14" transform="rotate(-18 100 70)" fill="none" stroke="#fde047" stroke-width="6"/>`
+          },
+          leaf_medal: {
+            bg1: "#064e3b", bg2: "#16a34a", glow: "#bbf7d0",
+            art: `<circle cx="100" cy="70" r="36" fill="#22c55e" stroke="#fde047" stroke-width="5"/><path d="M84 86 Q86 52 118 48 Q116 82 84 86 Z" fill="#ecfdf5"/><line x1="84" y1="86" x2="112" y2="56" stroke="#16a34a" stroke-width="3" stroke-linecap="round"/>`
+          },
+          compass: {
+            bg1: "#1e293b", bg2: "#0369a1", glow: "#fde047",
+            art: `<circle cx="100" cy="70" r="36" fill="#fef3c7" stroke="#f59e0b" stroke-width="6"/><polygon points="100,42 108,70 92,70" fill="#ef4444"/><polygon points="100,98 108,70 92,70" fill="#0284c7"/><circle cx="100" cy="70" r="5" fill="#0f172a"/>`
           }
-          renderGrades();
-          renderUnits();
-        })
-        .catch(function () {
-          renderUnits();
+        };
+        const sh = shapes[item.svgIcon] || shapes.trophy;
+        return `
+          <div style="width:100%;height:142px;border-radius:14px;overflow:hidden;border:1.5px solid var(--border);">
+            <svg viewBox="0 0 200 140" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <radialGradient id="rg_${item.id}" cx="50%" cy="48%" r="58%">
+                  <stop offset="0%" stop-color="${sh.bg2}"/>
+                  <stop offset="100%" stop-color="${sh.bg1}"/>
+                </radialGradient>
+              </defs>
+              <rect width="200" height="140" fill="url(#rg_${item.id})"/>
+              <circle cx="100" cy="70" r="48" fill="${sh.glow}" opacity="0.16"/>
+              ${sh.art}
+            </svg>
+          </div>
+        `;
+      }
+
+      document.querySelectorAll("[data-shop-cat]").forEach(btn => {
+        btn.onclick = () => {
+          activeShopCat = btn.dataset.shopCat || "all";
+          document.querySelectorAll("[data-shop-cat]").forEach(b => {
+            b.className = b === btn ? "btn btn-primary btn-sm" : "btn btn-outline btn-sm";
+          });
+          renderShop();
+          AssemEngine.sfx.click();
+        };
+      });
+
+      function renderShop() {
+        profile = AssemEngine.loadProfile();
+        const grid = document.getElementById("shopGrid");
+        const visibleItems = cfg.SHOP_ITEMS.filter(it => activeShopCat === "all" || it.type === activeShopCat);
+        grid.innerHTML = visibleItems.map(item => {
+          const owned = (profile.ownedItems || []).includes(item.id);
+          const equipped =
+            (item.type === "frame" && profile.equipped.frame === item.id) ||
+            (item.type === "title" && profile.equipped.title === item.id) ||
+            (item.type === "companion" && profile.equipped.companion === item.id) ||
+            (item.type === "theme" && profile.equipped.theme === item.themeKey);
+          let btnHtml = "";
+          if (equipped) {
+            btnHtml = `<button class="btn btn-success btn-sm" style="width:100%;" data-unequip="${item.id}">✅ Kullanımda (Çıkar)</button>`;
+          } else if (owned) {
+            btnHtml = `<button class="btn btn-primary btn-sm" style="width:100%;" data-equip="${item.id}">✨ Kuşan / Aktif Et</button>`;
+          } else {
+            const canBuy = (profile.coins || 0) >= item.price;
+            btnHtml = `<button class="btn btn-accent btn-sm" style="width:100%;" data-buy="${item.id}" ${canBuy ? "" : "disabled"}>🪙 ${item.price} Altına Al</button>`;
+          }
+          return `
+            <div class="card" style="margin:0;padding:12px;display:flex;flex-direction:column;justify-content:space-between;gap:10px;">
+              <div>
+                ${getGiftArtHtml(item)}
+                <div style="font-weight:800;margin-top:8px;">${item.icon} ${item.name} ${item.tier === "legendary" ? `<span class="legendary-badge">👑 EFSANEVİ</span>` : ""}</div>
+                <div style="font-size:0.82rem;color:var(--text-muted);margin-top:4px;">${item.desc}</div>
+              </div>
+              ${btnHtml}
+            </div>
+          `;
+        }).join("");
+
+        grid.querySelectorAll("[data-buy]").forEach(b => {
+          b.onclick = async () => {
+            const item = cfg.SHOP_ITEMS.find(i => i.id === b.dataset.buy);
+            if (!item || profile.coins < item.price) return;
+            profile.coins -= item.price;
+            profile.ownedItems.push(item.id);
+            equipItem(item);
+            AssemEngine.saveProfile(profile);
+            AssemEngine.sfx.fanfare();
+            AssemEngine.fireConfetti(45);
+            AssemEngine.syncToBackend("logShopPurchase", {
+              studentId: profile.studentId, studentName: profile.name || "Misafir",
+              itemId: item.id, itemName: item.name, price: item.price
+            });
+            if (item.tier === "legendary") {
+              AssemEngine.submitHonorEntry({
+                grade: profile.grade || "4",
+                section: "SHOP",
+                kind: "LEGENDARY",
+                score: 100,
+                doneCount: 1,
+                elapsedSec: 60,
+                legendaryItem: `${item.icon} ${item.name}`
+              });
+            }
+            renderShop(); renderHeroAvatar(); AssemEngine.renderTopbarHUD();
+          };
         });
+        grid.querySelectorAll("[data-equip]").forEach(b => {
+          b.onclick = () => {
+            const item = cfg.SHOP_ITEMS.find(i => i.id === b.dataset.equip);
+            if (!item) return;
+            equipItem(item);
+            AssemEngine.saveProfile(profile);
+            AssemEngine.sfx.click();
+            renderShop(); renderHeroAvatar(); AssemEngine.renderTopbarHUD();
+          };
+        });
+        grid.querySelectorAll("[data-unequip]").forEach(b => {
+          b.onclick = () => {
+            const item = cfg.SHOP_ITEMS.find(i => i.id === b.dataset.unequip);
+            if (!item) return;
+            if (item.type === "theme") profile.equipped.theme = "default";
+            else profile.equipped[item.type] = null;
+            AssemEngine.saveProfile(profile);
+            AssemEngine.sfx.click();
+            renderShop(); renderHeroAvatar(); AssemEngine.renderTopbarHUD();
+          };
+        });
+      }
+
+      function equipItem(item) {
+        if (item.type === "theme") profile.equipped.theme = item.themeKey;
+        else profile.equipped[item.type] = item.id;
+      }
+
+      document.getElementById("btnSaveProfile").onclick = () => {
+        const val = nameInp.value.trim();
+        if (val && !AssemEngine.isSafeName(val)) {
+          alert("Lütfen yalnızca harf, rakam, boşluk ve tire (-) içeren güvenli bir kahraman takma adı girin (KVKK gereği gerçek ad-soyad yazmayın).");
+          return;
+        }
+        profile.name = val;
+        AssemEngine.saveProfile(profile);
+        AssemEngine.sfx.correct();
+        renderHeroAvatar();
+        AssemEngine.renderTopbarHUD();
+      };
+
+      const modal = document.getElementById("shopModal");
+      document.getElementById("btnOpenShop").onclick = () => { renderShop(); modal.classList.add("open"); AssemEngine.sfx.click(); };
+      document.getElementById("btnCloseShop").onclick = () => modal.classList.remove("open");
+      modal.onclick = e => { if (e.target === modal) modal.classList.remove("open"); };
+
+      function renderDashboardBento() {
+        const mount = document.getElementById("dashboardBentoMount");
+        if (!mount) return;
+        const p = AssemEngine.loadProfile();
+        const lv = AssemEngine.getLevelInfo(p.xp || 0);
+        const dg = AssemEngine.getDailyGoalState();
+
+        let resumeTitle = "Haftanın Önerilen Ünitesi";
+        let resumeHref = "lesson.html?unit=G4-MAT-U1";
+        let resumeBtn = "🚀 Hemen Başla";
+        const allUnits = manifest.units || [];
+        const curWeekU = allUnits.find(u => AssemEngine.isCurrentWeekUnit(u));
+        if (curWeekU) {
+          resumeTitle = `${curWeekU.subjectName}: ${curWeekU.title}`;
+          resumeHref = `lesson.html?unit=${encodeURIComponent(curWeekU.unitKey)}`;
+        }
+        for (const u of allUnits) {
+          const rL = AssemEngine.loadResumeState(u.unitKey, "LESSON");
+          const rP = AssemEngine.loadResumeState(u.unitKey, "PRACTICE");
+          if (rP && rP.slideIdx > 0) {
+            resumeTitle = `${u.subjectName}: ${u.title} (Alıştırma ${rP.slideIdx + 1})`;
+            resumeHref = `practice.html?unit=${encodeURIComponent(u.unitKey)}`;
+            resumeBtn = "▶️ Kaldığın Yerden Devam Et";
+            break;
+          }
+          if (rL && rL.slideIdx > 0) {
+            resumeTitle = `${u.subjectName}: ${u.title} (Slayt ${rL.slideIdx + 1})`;
+            resumeHref = `lesson.html?unit=${encodeURIComponent(u.unitKey)}`;
+            resumeBtn = "▶️ Kaldığın Yerden Devam Et";
+            break;
+          }
+        }
+
+        mount.innerHTML = `
+          <div class="bento-tile">
+            <div style="display:flex;justify-content:space-between;align-items:center;">
+              <span style="font-weight:900;font-size:0.95rem;">🎖️ Seviye ${lv.level} • ${AssemEngine.escapeHtml(lv.rank)}</span>
+              <span class="tag purple">${lv.inLevelXp} / ${lv.step} XP</span>
+            </div>
+            <div class="level-meter-track"><div class="level-meter-fill" style="width:${lv.pct}%"></div></div>
+            <small style="color:var(--text-muted);font-weight:600;">Sonraki seviyeye <strong>${lv.step - lv.inLevelXp} XP</strong> kaldı (+25 🪙 ödül)</small>
+          </div>
+          <div class="bento-tile">
+            <div style="display:flex;justify-content:space-between;align-items:center;">
+              <span style="font-weight:900;font-size:0.95rem;">🎯 Günlük Öğrenme Hedefi</span>
+              <span class="tag ${dg.count >= dg.target ? "green" : "amber"}">${Math.min(dg.count, dg.target)} / ${dg.target} Görev</span>
+            </div>
+            <div class="level-meter-track"><div class="level-meter-fill" style="width:${dg.pct}%;background:linear-gradient(90deg,#10b981,#06b6d4);"></div></div>
+            <small style="color:var(--text-muted);font-weight:600;">${dg.count >= dg.target ? "✅ Bugünkü hedefin tamamlandı! Harikasın!" : "Günde 5 etkinlik çöz, +40 🪙 ekstra kazan!"}</small>
+          </div>
+          <div class="bento-tile">
+            <div style="font-weight:900;font-size:0.95rem;">⚡ Hızlı Öğrenme Başlatıcı</div>
+            <div style="font-size:0.84rem;color:var(--text-muted);font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;" title="${AssemEngine.escapeHtml(resumeTitle)}">${AssemEngine.escapeHtml(resumeTitle)}</div>
+            <a class="btn btn-primary btn-sm" href="${resumeHref}" style="text-decoration:none;">${resumeBtn}</a>
+          </div>
+        `;
+      }
+
+      const searchInp = document.getElementById("unitSearchInput");
+      if (searchInp) {
+        searchInp.addEventListener("input", () => renderUnits());
+      }
+
+      AssemEngine.renderTopbarHUD();
+      renderDashboardBento();
+      renderHeroAvatar();
+      renderAvatars();
+      renderGrades();
+      renderSubjects();
+      renderUnits();
     })();
   </script>
 </body>
