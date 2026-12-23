@@ -177,6 +177,7 @@
           });
         }
         AssemEngine.tts.bindAudioBars(document.getElementById("slideMount"));
+        if (AssemEngine.attachInteractiveSvgGraphs) AssemEngine.attachInteractiveSvgGraphs(document.getElementById("slideMount"));
         AssemEngine.bindExternalLabMissions(document.getElementById("slideMount"), () => { solved[idx] = true; AssemEngine.saveResumeState(unitKey, "PRACTICE", { slideIdx: idx, doneSlides: Object.keys(solved).map(Number), totalSlides: data.slides.length }); });
         mountActivity(document.getElementById("activityMount"), s.activity, idx);
         if (s.activity && s.activity.type !== "sandboxGame" && s.activity.type !== "conceptPuzzle" && s.activity.type !== "crossword") {

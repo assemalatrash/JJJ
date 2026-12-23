@@ -887,6 +887,7 @@ window.AssemEngine = (function () {
       }
       return {
     attachFreeMathSandbox,
+    attachInteractiveSvgGraphs,
         text: ttsCfg.text || "",
         lang: ttsCfg.lang || "en-US",
         label: ttsCfg.label || "Dinle / Listen",
@@ -1393,7 +1394,7 @@ window.AssemEngine = (function () {
           <p style="margin:0 0 10px;font-weight:700;font-size:1.05rem;">${promptHtml}</p>
           ${(act.wordBank && act.wordBank.length) ? `<div class="word-pool" id="bankWrap"></div>` : ""}
           <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
-            <input type="text" class="text-input" id="blankInp" placeholder="Kelimeyi yaz veya yukarıdan seç..." style="min-width:210px;" />
+            <input type="text" class="text-input" id="blankInp" placeholder="Sonucu yaz veya seç..." style="min-width:230px;" />
             <button type="button" class="btn btn-primary" id="btnCheckBlank">Kontrol Et</button>
           </div>
           <div class="feedback-banner" id="fbBox"></div>
@@ -4019,9 +4020,41 @@ window.AssemEngine = (function () {
     }, 1000);
   }
 
+  function syncScratchFabState(isOpen) {
+    const fab = document.getElementById("jjjScratchFab");
+    if (fab) {
+      fab.classList.toggle("is-open", !!isOpen);
+      fab.setAttribute("aria-expanded", isOpen ? "true" : "false");
+      const lbl = fab.querySelector(".sf-label");
+      if (lbl) lbl.textContent = isOpen ? "Tahtayı Gizle" : "Çizim & Çözüm Tahtası";
+      const ico = fab.querySelector(".sf-icon");
+      if (ico) ico.textContent = isOpen ? "✕" : "✏️";
+    }
+  }
+
+  function ensureScratchpadFab() {
+    if (document.getElementById("jjjScratchFab")) return;
+    const fab = document.createElement("button");
+    fab.type = "button";
+    fab.id = "jjjScratchFab";
+    fab.className = "scratchpad-fab no-print";
+    fab.setAttribute("aria-label", "Çizim ve Çözüm Tahtasını Aç/Kapat");
+    fab.setAttribute("aria-expanded", "false");
+    fab.title = "Çizim & Çözüm Tahtası (Her yerden açıp kapatabilirsin)";
+    fab.innerHTML = `<span class="sf-icon" aria-hidden="true">✏️</span><span class="sf-label">Çizim &amp; Çözüm Tahtası</span>`;
+    fab.onclick = () => { sfx.click(); toggleScratchpadDrawer(); };
+    document.body.appendChild(fab);
+  }
+
   function toggleScratchpadDrawer() {
+    ensureScratchpadFab();
     const existing = document.getElementById("jjjScratchDrawer");
-    if (existing) { existing.remove(); return; }
+    if (existing) {
+      const willOpen = existing.classList.contains("is-hidden");
+      existing.classList.toggle("is-hidden", !willOpen);
+      syncScratchFabState(willOpen);
+      return;
+    }
     const drawer = document.createElement("div");
     drawer.id = "jjjScratchDrawer";
     drawer.className = "scratchpad-drawer no-print";
@@ -4102,7 +4135,8 @@ window.AssemEngine = (function () {
       ctx.clearRect(0, 0, canvas.width, canvas.height);
       sfx.click();
     };
-    drawer.querySelector("#spClose").onclick = () => drawer.remove();
+    drawer.querySelector("#spClose").onclick = () => { drawer.classList.add("is-hidden"); syncScratchFabState(false); sfx.click(); };
+    syncScratchFabState(true);
   }
 
   let focusTimerId = null;
@@ -4142,7 +4176,23 @@ window.AssemEngine = (function () {
     }, 1000);
   }
 
+
+  if (typeof document !== "undefined") {
+    const _initScratchFab = () => {
+      const p = (location.pathname || "").toLowerCase();
+      if (p.endsWith("lesson.html") || p.endsWith("practice.html") || p.endsWith("quiz.html")) {
+        ensureScratchpadFab();
+      }
+    };
+    if (document.readyState === "loading") {
+      document.addEventListener("DOMContentLoaded", _initScratchFab);
+    } else {
+      _initScratchFab();
+    }
+  }
+
   function mountLearningToolkit(mountEl, unitData) {
+    ensureScratchpadFab();
     if (!mountEl || !unitData) return;
     mountEl.innerHTML = `
       <div class="learning-toolkit-bar no-print">
@@ -4537,6 +4587,104 @@ window.AssemEngine = (function () {
 
 
   // Free Math Sandbox / Yan Yana Hesaplama & Asal Çarpan Atölyesi (v4.2)
+
+  function attachInteractiveSvgGraphs(rootEl) {
+    const scope = rootEl || document;
+    scope.querySelectorAll('svg[data-jjj-graph="even-odd-roots"]').forEach(svg => {
+      if (svg.dataset.jjjBound === "1") return;
+      svg.dataset.jjjBound = "1";
+
+      const bindDrag = (dotId, guideXId, guideYId, lblId, msgId, originX, originY, scaleX, scaleY, isAbs) => {
+        const dot = svg.querySelector("#" + dotId);
+        const gx = svg.querySelector("#" + guideXId);
+        const gy = svg.querySelector("#" + guideYId);
+        const lbl = svg.querySelector("#" + lblId);
+        const msg = svg.querySelector("#" + msgId);
+        if (!dot) return;
+
+        const fmtNum = (n) => (n > 0 ? "+" : n < 0 ? "−" : "") + Math.abs(n);
+        const updateAt = (rawX) => {
+          const x = Math.max(-5, Math.min(5, Math.round(rawX * 2) / 2));
+          const y = isAbs ? Math.abs(x) : x;
+          const px = originX + x * scaleX;
+          const py = originY - y * scaleY;
+          dot.setAttribute("cx", px.toFixed(1));
+          dot.setAttribute("cy", py.toFixed(1));
+          if (gx) {
+            gx.setAttribute("x1", px.toFixed(1));
+            gx.setAttribute("x2", px.toFixed(1));
+            gx.setAttribute("y1", py.toFixed(1));
+            gx.setAttribute("y2", originY.toFixed(1));
+          }
+          if (gy) {
+            gy.setAttribute("x1", originX.toFixed(1));
+            gy.setAttribute("x2", px.toFixed(1));
+            gy.setAttribute("y1", py.toFixed(1));
+            gy.setAttribute("y2", py.toFixed(1));
+          }
+          if (lbl) {
+            const xTxt = Number.isInteger(x) ? fmtNum(x) : (x > 0 ? "+" : "−") + Math.abs(x).toFixed(1).replace(".", ",");
+            const yTxt = Number.isInteger(y) ? fmtNum(y) : (y > 0 ? "+" : "−") + Math.abs(y).toFixed(1).replace(".", ",");
+            lbl.textContent = `(${xTxt}, ${yTxt})`;
+            const offsetX = x < 0 ? -12 : 12;
+            lbl.setAttribute("x", (px + offsetX).toFixed(1));
+            lbl.setAttribute("y", (py - 8).toFixed(1));
+            lbl.setAttribute("text-anchor", x < 0 ? "end" : "start");
+          }
+          if (msg) {
+            const xTxt = Number.isInteger(x) ? fmtNum(x) : (x > 0 ? "+" : "−") + Math.abs(x).toFixed(1).replace(".", ",");
+            const yTxt = Number.isInteger(y) ? fmtNum(y) : (y > 0 ? "+" : "−") + Math.abs(y).toFixed(1).replace(".", ",");
+            msg.textContent = isAbs
+              ? `x = ${xTxt} için sonuç ${yTxt} olur (asla negatif olmaz!)`
+              : `x = ${xTxt} için sonuç ${yTxt} kalır (işaret korunur!)`;
+          }
+        };
+
+        let dragging = false;
+        const svgPointFromEvent = (ev) => {
+          const pt = svg.createSVGPoint();
+          pt.x = ev.clientX;
+          pt.y = ev.clientY;
+          const ctm = svg.getScreenCTM();
+          return ctm ? pt.matrixTransform(ctm.inverse()) : { x: originX, y: originY };
+        };
+
+        dot.style.cursor = "grab";
+        dot.style.touchAction = "none";
+        dot.addEventListener("pointerdown", (ev) => {
+          dragging = true;
+          dot.setPointerCapture(ev.pointerId);
+          dot.style.cursor = "grabbing";
+          ev.preventDefault();
+        });
+        dot.addEventListener("pointermove", (ev) => {
+          if (!dragging) return;
+          const sp = svgPointFromEvent(ev);
+          updateAt((sp.x - originX) / scaleX);
+        });
+        const endDrag = () => { dragging = false; dot.style.cursor = "grab"; };
+        dot.addEventListener("pointerup", endDrag);
+        dot.addEventListener("pointercancel", endDrag);
+
+        // Click anywhere in that subplot panel to jump the dot
+        const panel = svg.querySelector("#" + dotId + "Panel");
+        if (panel) {
+          panel.style.cursor = "pointer";
+          panel.addEventListener("click", (ev) => {
+            if (ev.target === dot) return;
+            const sp = svgPointFromEvent(ev);
+            updateAt((sp.x - originX) / scaleX);
+          });
+        }
+      };
+
+      // Left subplot: y = |x| centered at (195, 178), scale 19px/unit, x in [-5,5], y in [0,5]
+      bindDrag("jjjDragEven", "jjjGuideEvenX", "jjjGuideEvenY", "jjjLblEven", "jjjMsgEven", 195, 178, 19, 17, true);
+      // Right subplot: y = x centered at (565, 136), scale 19px/unit, x in [-5,5], y in [-5,5]
+      bindDrag("jjjDragOdd", "jjjGuideOddX", "jjjGuideOddY", "jjjLblOdd", "jjjMsgOdd", 565, 136, 19, 11, false);
+    });
+  }
+
   function attachFreeMathSandbox(containerEl, opts) {
     if (!containerEl || containerEl.querySelector(".free-sandbox-wrap")) return;
     const actBox = containerEl.querySelector(".activity-box");
@@ -4545,12 +4693,20 @@ window.AssemEngine = (function () {
     const id = "fsb_" + Math.random().toString(36).slice(2, 8);
     wrap.innerHTML = `
       <div class="fsb-head-row">
-        <strong>🧮 Hesap &amp; Analiz Laboratuvarı</strong>
-        <a href="https://www.geogebra.org/calculator" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm" style="padding:4px 9px;font-size:0.78rem;">↗️ GeoGebra</a>
+        <strong>🧮 Hesap &amp; Simülasyon Lab</strong>
+        <span style="font-size:0.72rem;color:#94a3b8;">Çevrimdışı + Dış Araçlar</span>
+      </div>
+      <div class="fsb-ext-bar" aria-label="Harici simülasyon ve hesap araçları">
+        <a href="https://www.geogebra.org/calculator" target="_blank" rel="noopener noreferrer" class="fsb-ext-link" title="GeoGebra Hesap Makinesi ve Geometri">GeoGebra ↗</a>
+        <a href="https://www.desmos.com/scientific" target="_blank" rel="noopener noreferrer" class="fsb-ext-link" title="Desmos Bilimsel Hesap Makinesi">Desmos ↗</a>
+        <a href="https://phet.colorado.edu/tr/simulations/filter?subjects=math" target="_blank" rel="noopener noreferrer" class="fsb-ext-link" title="PhET Etkileşimli Simülasyonlar">PhET ↗</a>
+        <a href="https://javalab.org/en/" target="_blank" rel="noopener noreferrer" class="fsb-ext-link" title="JavaLab İnteraktif Simülasyonlar">JavaLab ↗</a>
+        <a href="https://polypad.amplify.com/p" target="_blank" rel="noopener noreferrer" class="fsb-ext-link" title="Mathigon Polypad Sanal Matematik Araçları">Polypad ↗</a>
       </div>
       <div class="fsb-tabs">
         <button type="button" class="fsb-tab active" data-t="calc">🔢 Hesapla</button>
-        <button type="button" class="fsb-tab" data-t="factor">🌳 Asal Çarpan / Kök</button>
+        <button type="button" class="fsb-tab" data-t="factor">🌳 Çarpan / Kök</button>
+        <button type="button" class="fsb-tab" data-t="like">➕ Benzer Kök</button>
       </div>
       <div class="fsb-body" id="${id}_calc">
         <div class="fsb-quick">
@@ -4582,6 +4738,22 @@ window.AssemEngine = (function () {
         </div>
         <div class="fsb-preview" id="${id}_fout">Sonuç burada görünecek...</div>
       </div>
+      <div class="fsb-body" id="${id}_like" style="display:none;">
+        <div style="font-size:0.8rem;color:#94a3b8;margin-bottom:6px;">Önce kendi terimlerini sadeleştirip katsayıları aşağıda adım adım topla:</div>
+        <div class="fsb-like-row">
+          <input type="number" class="text-input" id="${id}_lc1" value="1" style="width:58px;" aria-label="1. katsayı" />
+          <span style="font-weight:800;">√</span>
+          <input type="number" class="text-input" id="${id}_lr1" value="3" min="1" style="width:60px;" aria-label="1. kök içi" />
+          <select class="text-input" id="${id}_lop1" style="width:54px;padding:4px 6px;">
+            <option value="+">+</option><option value="-">−</option>
+          </select>
+          <input type="number" class="text-input" id="${id}_lc2" value="1" style="width:58px;" aria-label="2. katsayı" />
+          <span style="font-weight:800;">√</span>
+          <input type="number" class="text-input" id="${id}_lr2" value="3" min="1" style="width:60px;" aria-label="2. kök içi" />
+          <button type="button" class="btn btn-primary btn-sm" id="${id}_lbtn">Birleştir</button>
+        </div>
+        <div class="fsb-preview" id="${id}_lout" style="margin-top:8px;">Aynı kök içi (ör. √3) olduğunda katsayılar toplanır veya çıkarılır.</div>
+      </div>
     `;
 
     // Place side-by-side next to activity-box on wide screens!
@@ -4601,11 +4773,41 @@ window.AssemEngine = (function () {
       tb.onclick = () => {
         wrap.querySelectorAll(".fsb-tab").forEach(x => x.classList.remove("active"));
         tb.classList.add("active");
-        const isCalc = tb.dataset.t === "calc";
-        wrap.querySelector(`#${id}_calc`).style.display = isCalc ? "block" : "none";
-        wrap.querySelector(`#${id}_factor`).style.display = isCalc ? "none" : "block";
+        const t = tb.dataset.t;
+        wrap.querySelector(`#${id}_calc`).style.display = t === "calc" ? "block" : "none";
+        wrap.querySelector(`#${id}_factor`).style.display = t === "factor" ? "block" : "none";
+        wrap.querySelector(`#${id}_like`).style.display = t === "like" ? "block" : "none";
       };
     });
+
+    // Like-Radicals Combiner (step-by-step helper)
+    const lbtn = wrap.querySelector(`#${id}_lbtn`);
+    if (lbtn) {
+      lbtn.onclick = () => {
+        const c1 = parseFloat(wrap.querySelector(`#${id}_lc1`).value || "0");
+        const r1 = Math.max(1, parseInt(wrap.querySelector(`#${id}_lr1`).value || "1", 10));
+        const op = wrap.querySelector(`#${id}_lop1`).value;
+        const c2 = parseFloat(wrap.querySelector(`#${id}_lc2`).value || "0");
+        const r2 = Math.max(1, parseInt(wrap.querySelector(`#${id}_lr2`).value || "1", 10));
+        const lout = wrap.querySelector(`#${id}_lout`);
+        const simp = (n) => {
+          let out = 1, rem = n;
+          for (let d = 2; d * d <= rem; d++) {
+            while (rem % (d * d) === 0) { out *= d; rem = rem / (d * d); }
+          }
+          return { out, rem };
+        };
+        const s1 = simp(r1), s2 = simp(r2);
+        const k1 = c1 * s1.out, k2 = c2 * s2.out;
+        const fmtTerm = (k, rem) => rem === 1 ? `${k}` : `${k}\sqrt{${rem}}`;
+        if (s1.rem === s2.rem) {
+          const sum = op === "+" ? k1 + k2 : k1 - k2;
+          lout.innerHTML = `${formatMathHtml(`$${fmtTerm(k1, s1.rem)} ${op} ${fmtTerm(k2, s2.rem)} = ${fmtTerm(sum, s1.rem)}$`)}<br><small style="color:#86efac;">Kök içleri eşit (√${s1.rem}) olduğu için katsayılar birleşti!</small>`;
+        } else {
+          lout.innerHTML = `${formatMathHtml(`$${fmtTerm(k1, s1.rem)} ${op} ${fmtTerm(k2, s2.rem)}$`)}<br><small style="color:#fcd34d;">Kök içleri farklı (${s1.rem} ≠ ${s2.rem}); doğrudan toplanamaz.</small>`;
+        }
+      };
+    }
 
     const inp = wrap.querySelector(`#${id}_inp`);
     const out = wrap.querySelector(`#${id}_out`);

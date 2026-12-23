@@ -1785,8 +1785,8 @@ body.theme-space .lt-btn:hover {
 /* Slide-over Interactive Drawing & Math Scratchpad */
 .scratchpad-drawer {
   position: fixed;
-  right: 16px;
-  bottom: 72px;
+  right: 18px;
+  bottom: 78px;
   z-index: 995;
   width: min(450px, calc(100vw - 32px));
   background: var(--surface);
@@ -2821,4 +2821,110 @@ html[data-theme="dark"] .katex { color: #f1f5f9; }
   bottom: auto !important;
   top: 76px !important;
   right: 18px !important;
+}
+
+/* Floating Scratchpad Action Button (Always accessible without scrolling up) */
+.scratchpad-drawer.is-hidden {
+  display: none !important;
+}
+.scratchpad-fab {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 996;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 18px;
+  border-radius: 999px;
+  border: 2px solid rgba(255, 255, 255, 0.25);
+  background: linear-gradient(135deg, #2563eb 0%, #4f46e5 100%);
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 0.92rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 10px 26px -6px rgba(37, 99, 235, 0.55), 0 4px 10px rgba(15, 23, 42, 0.18);
+  transition: transform 180ms ease, box-shadow 180ms ease, background 180ms ease;
+}
+.scratchpad-fab:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 14px 30px -6px rgba(37, 99, 235, 0.65), 0 6px 14px rgba(15, 23, 42, 0.22);
+}
+.scratchpad-fab:active {
+  transform: translateY(0) scale(0.98);
+}
+.scratchpad-fab.is-open {
+  background: linear-gradient(135deg, #0f172a 0%, #334155 100%);
+  border-color: #38bdf8;
+  box-shadow: 0 10px 24px -6px rgba(15, 23, 42, 0.55);
+}
+.scratchpad-fab .sf-icon {
+  font-size: 1.08rem;
+  line-height: 1;
+}
+@media (max-width: 640px) {
+  .scratchpad-fab {
+    right: 12px;
+    bottom: 12px;
+    padding: 10px 14px;
+    font-size: 0.82rem;
+  }
+  .scratchpad-fab .sf-label {
+    display: none;
+  }
+  .scratchpad-fab {
+    width: 50px;
+    height: 50px;
+    padding: 0;
+    justify-content: center;
+  }
+  .scratchpad-fab .sf-icon {
+    font-size: 1.25rem;
+  }
+  .scratchpad-drawer {
+    right: 12px;
+    bottom: 70px;
+    width: calc(100vw - 24px);
+  }
+}
+
+/* External Simulation Quick-Bar & Like-Radicals Helper */
+.fsb-ext-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-bottom: 8px;
+}
+.fsb-ext-link {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 8px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-decoration: none;
+  color: #38bdf8;
+  background: rgba(56, 189, 248, 0.12);
+  border: 1px solid rgba(56, 189, 248, 0.35);
+  transition: background 150ms ease, transform 150ms ease;
+}
+.fsb-ext-link:hover {
+  background: rgba(56, 189, 248, 0.24);
+  transform: translateY(-1px);
+}
+.fsb-like-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px;
+}
+.svg-scene-wrap svg[data-jjj-graph] .jjj-drag-pt {
+  cursor: grab;
+  touch-action: none;
+  filter: drop-shadow(0 0 6px rgba(255,255,255,0.45));
+  transition: r 120ms ease;
+}
+.svg-scene-wrap svg[data-jjj-graph] .jjj-drag-pt:hover {
+  filter: drop-shadow(0 0 10px rgba(255,255,255,0.8));
 }
