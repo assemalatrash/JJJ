@@ -228,7 +228,7 @@
             btn.innerHTML = `<span class="tag">${String.fromCharCode(65 + i)}</span> <span>${AssemEngine.formatMathHtml(opt)}</span>`;
             btn.onclick = () => {
               const isOk = act.type === "tf"
-                ? ((i === 0 && act.answer === true) || (i === 1 && act.answer === false))
+                ? (typeof act.answer === "boolean" ? ((i === 0 && act.answer === true) || (i === 1 && act.answer === false)) : (i === act.answerIndex))
                 : (i === act.answerIndex);
               wrap.querySelectorAll("button").forEach(b => b.classList.remove("wrong", "correct"));
               if (isOk) {
@@ -274,7 +274,7 @@
               <div class="feedback-banner" id="fbBox"></div>
             </div>
           `;
-          if (act.showVerticalBoard === true || s.showVerticalBoard === true) {
+          if (act.showVerticalBoard === true || (slideObj && slideObj.showVerticalBoard === true)) {
             AssemEngine.renderVerticalMathPad(el.querySelector("#vmathMount"), act.prompt, el.querySelector("#numAns"), { showVerticalBoard: true });
           }
           const box = el.querySelector(".activity-box");

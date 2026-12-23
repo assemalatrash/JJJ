@@ -2755,3 +2755,70 @@ html[data-theme="dark"] .katex { color: #f1f5f9; }
 .fsb-res { color: #2dd4bf; font-size: 1.15rem; }
 .fsb-hist { margin-top: 8px; display: flex; flex-direction: column; gap: 4px; }
 .fsb-hist-item { font-size: 0.88rem; color: #94a3b8; }
+
+
+/* === JJJ v4.2 Upgrades: Side-by-Side Sandbox, Bigger Fractions/MatchCards, Toast Position === */
+.jjj-split-activity {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+  align-items: start;
+}
+@media (min-width: 920px) {
+  .jjj-split-activity {
+    grid-template-columns: minmax(0, 1.55fr) minmax(260px, 0.85fr);
+  }
+}
+.free-sandbox-wrap.side-panel {
+  margin-top: 0;
+  border-top: none;
+  padding: 12px;
+  border: 1.5px solid rgba(56, 189, 248, 0.45);
+  border-radius: 14px;
+  background: rgba(15, 23, 42, 0.9);
+  color: #f1f5f9;
+}
+.fsb-head-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 8px;
+  font-size: 0.92rem;
+}
+.fsb-tabs {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+.fsb-tab {
+  flex: 1;
+  padding: 6px 8px;
+  border-radius: 8px;
+  border: 1px solid #475569;
+  background: #1e293b;
+  color: #cbd5e1;
+  font-weight: 700;
+  font-size: 0.82rem;
+  cursor: pointer;
+}
+.fsb-tab.active {
+  background: #0284c7;
+  border-color: #38bdf8;
+  color: #fff;
+}
+.activity-box p .katex {
+  font-size: 1.42em !important;
+}
+.mp-card .katex, .match-card .katex, .match-item .katex {
+  font-size: 1.5em !important;
+}
+.katex .mfrac {
+  font-size: 1.12em;
+}
+/* Move celebration toast to top-right so it never blocks bottom-right answer cards */
+.arcade-cheer-toast, .mascot-toast, #mascotToast {
+  bottom: auto !important;
+  top: 76px !important;
+  right: 18px !important;
+}

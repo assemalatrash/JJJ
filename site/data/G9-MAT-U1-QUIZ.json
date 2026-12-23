@@ -76,7 +76,8 @@
       "tableHtml": "<table class=\"data-table\"><thead><tr><th>Sol Taraf</th><th>Sağ Taraf</th></tr></thead><tbody>\n<tr><td>$\\sqrt{16} + \\sqrt{9}$</td><td>$\\sqrt{16 + 9}$</td></tr>\n</tbody></table>",
       "answerIndex": 1,
       "hint": "Sol ve sağ taraftaki karekökleri ayrı ayrı hesaplayıp birbirine eşit olup olmadığını kontrol et.",
-      "explanation": "Yanlış! Sol taraf $4 + 3 = 7$ iken sağ taraf $\\sqrt{25} = 5$'tir ($7 \\neq 5$)."
+      "explanation": "Yanlış! Sol taraf $4 + 3 = 7$ iken sağ taraf $\\sqrt{25} = 5$'tir ($7 \\neq 5$).",
+      "answer": false
     },
     {
       "id": "Q06",

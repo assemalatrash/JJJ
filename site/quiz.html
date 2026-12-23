@@ -404,7 +404,7 @@
             if (checked) {
               const idx = Number(checked.value);
               ok = q.type === "tf"
-                ? ((idx === 0 && q.answer === true) || (idx === 1 && q.answer === false))
+                ? (typeof q.answer === "boolean" ? ((idx === 0 && q.answer === true) || (idx === 1 && q.answer === false)) : (idx === q.answerIndex))
                 : (idx === q.answerIndex);
             }
           } else if (q.type === "numeric") {

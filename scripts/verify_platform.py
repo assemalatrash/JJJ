@@ -264,6 +264,41 @@ def check_6_zero_banned_and_assets():
         ok(f"All {len(img_refs)} referenced .webp image asset(s) exist on disk")
 
 
+
+def check_7_universal_quality_gates():
+    print("\n=== CHECK 7: Explicit Hints, Unique matchPairs & Safe slideObj ===")
+    les_txt = (SITE / "lesson.html").read_text(encoding="utf-8")
+    if "s.showVerticalBoard" in les_txt:
+        fail("site/lesson.html still references undeclared s.showVerticalBoard (must be slideObj.showVerticalBoard)")
+    missing_hints = []
+    dup_mp = []
+    for jf in sorted(DATA.glob("*.json")):
+        if not (jf.name.endswith("-LESSON.json") or jf.name.endswith("-PRACTICE.json") or jf.name.endswith("-QUIZ.json")):
+            continue
+        obj = json.loads(jf.read_text(encoding="utf-8"))
+        for s in obj.get("slides", []):
+            act = s.get("activity") or {}
+            if act and act.get("type") not in ("sandboxGame",):
+                h = str(act.get("hint") or s.get("hint") or "").strip()
+                if len(h) < 10:
+                    missing_hints.append(f"{jf.name}:{s.get('id')}")
+            if act.get("type") == "matchPairs":
+                rights = [p.get("right", "").strip() for p in act.get("pairs", [])]
+                if len(rights) != len(set(rights)):
+                    dup_mp.append(f"{jf.name}:{s.get('id')} has duplicate right values: {rights}")
+        for q in obj.get("questions", []):
+            h = str(q.get("hint") or "").strip()
+            if len(h) < 10:
+                missing_hints.append(f"{jf.name}:{q.get('id')}")
+    if missing_hints:
+        fail(f"Missing explicit hints in: {', '.join(missing_hints[:15])}")
+    else:
+        ok("All activities and quiz questions have explicit specific hints")
+    if dup_mp:
+        fail("; ".join(dup_mp))
+    else:
+        ok("All matchPairs right-hand targets are 100% unique")
+
 def main():
     print("JJJ Platform v4.0 — Automated Verification Suite")
     check_1_json_and_quiz()
@@ -272,11 +307,12 @@ def main():
     check_4_derangement()
     check_5_sandbox_and_engine_rules()
     check_6_zero_banned_and_assets()
+    check_7_universal_quality_gates()
     print("\n===========================================")
     print(f"Summary: {len(errors)} error(s), {len(warnings)} warning(s)")
     if errors:
         sys.exit(1)
-    print("ALL 6 AUTOMATED CHECKS PASSED 100%!")
+    print("ALL 7 AUTOMATED CHECKS PASSED 100%!")
 
 
 if __name__ == "__main__":

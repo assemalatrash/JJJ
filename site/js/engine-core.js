@@ -1153,20 +1153,35 @@ window.AssemEngine = (function () {
 
       function redrawLines() {
         if (!stage || !svgEl) return;
-        const sr = stage.getBoundingClientRect();
-        svgEl.setAttribute("viewBox", `0 0 ${Math.max(1, sr.width)} ${Math.max(1, sr.height)}`);
+        function relBox(el, root) {
+          let x = 0, y = 0, cur = el;
+          while (cur && cur !== root) {
+            x += cur.offsetLeft || 0;
+            y += cur.offsetTop || 0;
+            cur = cur.offsetParent;
+          }
+          if (cur === root) {
+            return { left: x, right: x + el.offsetWidth, top: y, height: el.offsetHeight };
+          }
+          const er = el.getBoundingClientRect();
+          const rr = root.getBoundingClientRect();
+          return { left: er.left - rr.left, right: er.right - rr.left, top: er.top - rr.top, height: er.height };
+        }
+        const sw = Math.max(1, stage.clientWidth || stage.getBoundingClientRect().width);
+        const sh = Math.max(1, stage.clientHeight || stage.getBoundingClientRect().height);
+        svgEl.setAttribute("viewBox", `0 0 ${sw} ${sh}`);
         svgEl.innerHTML = connectedPairs.map(cp => {
-          const lr = cp.lCard.getBoundingClientRect();
-          const rr = cp.rCard.getBoundingClientRect();
-          const x1 = lr.right - sr.left;
-          const y1 = lr.top + lr.height / 2 - sr.top;
-          const x2 = rr.left - sr.left;
-          const y2 = rr.top + rr.height / 2 - sr.top;
+          const lr = relBox(cp.lCard, stage);
+          const rr = relBox(cp.rCard, stage);
+          const x1 = lr.right;
+          const y1 = lr.top + lr.height / 2;
+          const x2 = rr.left;
+          const y2 = rr.top + rr.height / 2;
           const cx = (x1 + x2) / 2;
           return `
-            <path d="M ${x1} ${y1} C ${cx} ${y1}, ${cx} ${y2}, ${x2} ${y2}" fill="none" stroke="${cp.color}" stroke-width="4" stroke-linecap="round" opacity="0.9"/>
-            <circle cx="${x1}" cy="${y1}" r="5" fill="${cp.color}"/>
-            <circle cx="${x2}" cy="${y2}" r="5" fill="${cp.color}"/>
+            <path d="M ${x1} ${y1} C ${cx} ${y1}, ${cx} ${y2}, ${x2} ${y2}" fill="none" stroke="${cp.color}" stroke-width="4" stroke-linecap="round" opacity="0.95"/>
+            <circle cx="${x1}" cy="${y1}" r="5.5" fill="${cp.color}"/>
+            <circle cx="${x2}" cy="${y2}" r="5.5" fill="${cp.color}"/>
           `;
         }).join("");
       }
@@ -1189,6 +1204,8 @@ window.AssemEngine = (function () {
           redrawLines();
           pulseEl(lCard, "anim-pop");
           pulseEl(rCard, "anim-pop");
+          setTimeout(redrawLines, 260);
+          setTimeout(redrawLines, 520);
           selectedLeft = null;
           selectedRight = null;
           matchedCount++;
@@ -4519,49 +4536,80 @@ window.AssemEngine = (function () {
   });
 
 
-  // Free Math Sandbox / Hesaplama Tahtası (v4.1)
+  // Free Math Sandbox / Yan Yana Hesaplama & Asal Çarpan Atölyesi (v4.2)
   function attachFreeMathSandbox(containerEl, opts) {
     if (!containerEl || containerEl.querySelector(".free-sandbox-wrap")) return;
-    const o = opts || {};
+    const actBox = containerEl.querySelector(".activity-box");
     const wrap = document.createElement("div");
-    wrap.className = "free-sandbox-wrap";
+    wrap.className = "free-sandbox-wrap side-panel";
     const id = "fsb_" + Math.random().toString(36).slice(2, 8);
     wrap.innerHTML = `
-      <div class="fsb-bar">
-        <button type="button" class="btn btn-outline btn-sm fsb-toggle" id="${id}_btn">🧮 Serbest Hesaplama Tahtası (Sandbox)</button>
-        <a href="https://www.geogebra.org/calculator" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">↗️ GeoGebra Aç</a>
+      <div class="fsb-head-row">
+        <strong>🧮 Hesap &amp; Analiz Laboratuvarı</strong>
+        <a href="https://www.geogebra.org/calculator" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm" style="padding:4px 9px;font-size:0.78rem;">↗️ GeoGebra</a>
       </div>
-      <div class="fsb-panel" id="${id}_panel" style="display:none;">
-        <div class="fsb-head">İşlemini buraya yazarak anlık hesapla ve kontrol et (örnek: <code>(2^3 * 4^-1) / 2</code> veya <code>sqrt(18) * sqrt(8)</code>):</div>
+      <div class="fsb-tabs">
+        <button type="button" class="fsb-tab active" data-t="calc">🔢 Hesapla</button>
+        <button type="button" class="fsb-tab" data-t="factor">🌳 Asal Çarpan / Kök</button>
+      </div>
+      <div class="fsb-body" id="${id}_calc">
         <div class="fsb-quick">
           <button type="button" class="fsb-key" data-ins="sqrt()">√( )</button>
           <button type="button" class="fsb-key" data-ins="cbrt()">∛( )</button>
-          <button type="button" class="fsb-key" data-ins="^">xⁿ (^)</button>
+          <button type="button" class="fsb-key" data-ins="^">xⁿ</button>
           <button type="button" class="fsb-key" data-ins="10^">10ⁿ</button>
-          <button type="button" class="fsb-key" data-ins="( )">( )</button>
-          <button type="button" class="fsb-key" data-ins="/">Kesir (/)</button>
+          <button type="button" class="fsb-key" data-ins="/">Kesir</button>
           <button type="button" class="fsb-key" data-ins=" * ">×</button>
         </div>
         <div class="fsb-row">
-          <input type="text" class="text-input fsb-input" id="${id}_inp" placeholder="İşlem yaz... örn: 3^2 + sqrt(49)" />
-          <button type="button" class="btn btn-primary btn-sm" id="${id}_eval">Hesapla</button>
-          <button type="button" class="btn btn-outline btn-sm" id="${id}_clr">Temizle</button>
+          <input type="text" class="text-input fsb-input" id="${id}_inp" placeholder="Örn: sqrt(12) * sqrt(27)" />
+          <button type="button" class="btn btn-primary btn-sm" id="${id}_eval">=</button>
         </div>
-        <div class="fsb-preview" id="${id}_out">Sonuç burada görünecek...</div>
+        <div class="fsb-preview" id="${id}_out">İşlemini yazıp <strong>=</strong> tuşuna bas.</div>
         <div class="fsb-hist" id="${id}_hist"></div>
       </div>
+      <div class="fsb-body" id="${id}_factor" style="display:none;">
+        <div style="font-size:0.82rem;color:#94a3b8;margin-bottom:6px;">Sayıyı analiz et ve kökten çıkar veya katsayıyı kök içine al:</div>
+        <div class="fsb-row" style="margin-bottom:6px;">
+          <input type="number" class="text-input fsb-input" id="${id}_fnum" placeholder="Örn: 48, 27, 72" min="2" max="100000" />
+          <button type="button" class="btn btn-primary btn-sm" id="${id}_fbtn">Ayır</button>
+        </div>
+        <div class="fsb-row" style="margin-bottom:6px;">
+          <input type="number" class="text-input" id="${id}_coef" placeholder="a" style="width:68px;" />
+          <span style="font-weight:800;">√</span>
+          <input type="number" class="text-input" id="${id}_rad" placeholder="b" style="width:76px;" />
+          <button type="button" class="btn btn-outline btn-sm" id="${id}_inbtn">İçeri Al</button>
+        </div>
+        <div class="fsb-preview" id="${id}_fout">Sonuç burada görünecek...</div>
+      </div>
     `;
-    containerEl.appendChild(wrap);
-    const btn = wrap.querySelector(`#${id}_btn`);
-    const panel = wrap.querySelector(`#${id}_panel`);
+
+    // Place side-by-side next to activity-box on wide screens!
+    if (actBox && !containerEl.classList.contains("jjj-split-ready")) {
+      const grid = document.createElement("div");
+      grid.className = "jjj-split-activity";
+      actBox.parentNode.insertBefore(grid, actBox);
+      grid.appendChild(actBox);
+      grid.appendChild(wrap);
+      containerEl.classList.add("jjj-split-ready");
+    } else {
+      containerEl.appendChild(wrap);
+    }
+
+    // Tab switching
+    wrap.querySelectorAll(".fsb-tab").forEach(tb => {
+      tb.onclick = () => {
+        wrap.querySelectorAll(".fsb-tab").forEach(x => x.classList.remove("active"));
+        tb.classList.add("active");
+        const isCalc = tb.dataset.t === "calc";
+        wrap.querySelector(`#${id}_calc`).style.display = isCalc ? "block" : "none";
+        wrap.querySelector(`#${id}_factor`).style.display = isCalc ? "none" : "block";
+      };
+    });
+
     const inp = wrap.querySelector(`#${id}_inp`);
     const out = wrap.querySelector(`#${id}_out`);
     const hist = wrap.querySelector(`#${id}_hist`);
-    btn.onclick = () => {
-      const open = panel.style.display === "none";
-      panel.style.display = open ? "block" : "none";
-      btn.textContent = open ? "🧮 Hesaplama Tahtasını Gizle" : "🧮 Serbest Hesaplama Tahtası (Sandbox)";
-    };
     wrap.querySelectorAll(".fsb-key").forEach(k => {
       k.onclick = () => {
         const ins = k.dataset.ins || "";
@@ -4587,7 +4635,6 @@ window.AssemEngine = (function () {
       if (!/^[0-9+\-*/().\sA-Za-z_]+$/.test(e)) throw new Error("Geçersiz karakter");
       const stripped = e.replace(/Math\.(sqrt|cbrt|abs)/g, "");
       if (/[A-Za-z_]/.test(stripped)) throw new Error("Desteklenmeyen ifade");
-      // eslint-disable-next-line no-new-func
       const val = Function('"use strict"; return (' + e + ')')();
       if (typeof val !== "number" || !Number.isFinite(val)) throw new Error("Tanımsız sonuç");
       return val;
@@ -4603,16 +4650,56 @@ window.AssemEngine = (function () {
         row.className = "fsb-hist-item";
         row.innerHTML = `${formatMathHtml(raw)} = <strong>${pretty}</strong>`;
         hist.prepend(row);
-        while (hist.children.length > 5) hist.lastChild.remove();
+        while (hist.children.length > 4) hist.lastChild.remove();
       } catch (err) {
         out.innerHTML = `<span style="color:#fca5a5;">⚠️ İfadeyi kontrol et: ${escapeHtml(err.message)}</span>`;
       }
     }
     wrap.querySelector(`#${id}_eval`).onclick = runEval;
     inp.addEventListener("keydown", ev => { if (ev.key === "Enter") { ev.preventDefault(); runEval(); } });
-    wrap.querySelector(`#${id}_clr`).onclick = () => { inp.value = ""; out.textContent = "Sonuç burada görünecek..."; hist.innerHTML = ""; };
-  }
 
+    // Prime Factorizer & Radical Simplifier
+    function primeFactorize(n) {
+      const f = {};
+      let x = Math.floor(Math.abs(n)), d = 2;
+      while (d * d <= x) {
+        while (x % d === 0) { f[d] = (f[d] || 0) + 1; x /= d; }
+        d++;
+      }
+      if (x > 1) f[x] = (f[x] || 0) + 1;
+      return f;
+    }
+    wrap.querySelector(`#${id}_fbtn`).onclick = () => {
+      const n = parseInt(wrap.querySelector(`#${id}_fnum`).value, 10);
+      const fout = wrap.querySelector(`#${id}_fout`);
+      if (!n || n < 2 || n > 100000) {
+        fout.innerHTML = `<span style="color:#fca5a5;">2 ile 100.000 arasında bir tam sayı gir.</span>`;
+        return;
+      }
+      const pf = primeFactorize(n);
+      const texParts = Object.entries(pf).map(([p, e]) => e > 1 ? `${p}^{${e}}` : `${p}`);
+      let outC = 1, inR = 1;
+      Object.entries(pf).forEach(([p, e]) => {
+        const pn = Number(p);
+        outC *= Math.pow(pn, Math.floor(e / 2));
+        if (e % 2 === 1) inR *= pn;
+      });
+      const simpTex = inR === 1 ? `${outC}` : (outC === 1 ? `\\sqrt{${inR}}` : `${outC}\\sqrt{${inR}}`);
+      fout.innerHTML = `${formatMathHtml(`$${n} = ${texParts.join(" \\cdot ")}$`)}<br>${formatMathHtml(`$\\sqrt{${n}} = ${simpTex}$`)}`;
+    };
+    wrap.querySelector(`#${id}_inbtn`).onclick = () => {
+      const a = Number(wrap.querySelector(`#${id}_coef`).value);
+      const b = Number(wrap.querySelector(`#${id}_rad`).value);
+      const fout = wrap.querySelector(`#${id}_fout`);
+      if (!Number.isFinite(a) || !Number.isFinite(b) || b < 0) {
+        fout.innerHTML = `<span style="color:#fca5a5;">Geçerli a ve b ≥ 0 değerleri gir.</span>`;
+        return;
+      }
+      const inside = a * a * b;
+      const sign = a < 0 ? "-" : "";
+      fout.innerHTML = formatMathHtml(`$${a}\\sqrt{${b}} = ${sign}\\sqrt{${a}^2 \\cdot ${b}} = ${sign}\\sqrt{${inside}}$`);
+    };
+  }
   return {
     sfx,
     fireConfetti,
