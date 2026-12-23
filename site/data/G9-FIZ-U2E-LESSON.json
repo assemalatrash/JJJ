@@ -1,0 +1,144 @@
+{
+  "meta": {
+    "unitKey": "G9-FIZ-U2E",
+    "grade": 9,
+    "subject": "Fizik",
+    "subjectId": "fiz",
+    "theme": "2. Ünite: Kuvvet ve Hareket",
+    "unitTitle": "2.5 Hareket ve Hareket Türleri",
+    "outcomeCode": "FİZ.9.2.6 • FİZ.9.2.7",
+    "lang": "tr",
+    "schemaVersion": "4.4.0",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır."
+  },
+  "cheatSheetHtml": "<h3>📌 2.5 Hareket ve Hareket Türleri — Hızlı Başvuru Kartı</h3><ul><li><strong>Referans Noktası &amp; Konum ($\\vec{x}$):</strong> Hareketin tanımlandığı sabit başlangıç noktasıdır; konum referanstan cisme çizilen vektördür.</li><li><strong>Alınan Yol ($x$, Skaler) vs. Yer Değiştirme ($\\Delta\\vec{x}$, Vektörel):</strong> Alınan yol izlenen tüm yörüngenin uzunluğu; yer değiştirme ise ilk konumdan son konuma çizilen en kısa yönlü doğrudur.</li><li><strong>Sürat ($v = \\frac{x}{\\Delta t}$, Skaler) vs. Hız ($\\vec{v} = \\frac{\\Delta\\vec{x}}{\\Delta t}$, Vektörel):</strong> SI birimi $\\frac{\\text{m}}{\\text{s}}$'dir.</li><li><strong>İvme ($\\vec{a}$, Vektörel):</strong> Birim zamandaki hız değişimidir (SI birimi $\\frac{\\text{m}}{\\text{s}^2}$).</li><li><strong>3 Hareket Türü:</strong> <em>Öteleme</em> (düz ilerleme), <em>Dönme</em> (eksen etrafında), <em>Titreşim</em> (denge noktası etrafında gidip gelme) ve bunların birleşimi (ör. yuvarlanan tekerlek).</li></ul>",
+  "slides": [
+    {
+      "id": "L1",
+      "badge": "Giriş • Hareketin Göreceliliği",
+      "title": "Referans Noktası ve Konum Kavramı",
+      "img": "assets/img/g9_fiz_u2e.webp",
+      "contentHtml": "<p>Hareket eden bir trenin içinde oturan yolcu, yanındaki koltuğa göre <strong>durgun</strong>, dışarıdaki istasyona göre ise <strong>hareketlidir</strong>. Bu nedenle hareketi tanımlamak için önce sabit bir <strong>referans noktası</strong> seçilir.</p><p>Referans noktasından cismin bulunduğu yere çizilen yönlü doğru parçasına <strong>konum ($\\vec{x}$)</strong> denir ve vektöreldir.</p>",
+      "activity": {
+        "type": "mcq",
+        "title": "Referans Noktası",
+        "prompt": "Düz bir rayda sabit hızla giden trendeki bir masa için aşağıdakilerden hangisi doğrudur?",
+        "options": [
+          "Tüm gözlemcilere göre hareketsizdir.",
+          "Trenin içindeki yolcuya göre durgun, ray kenarındaki ağaca göre hareketlidir.",
+          "Ray kenarındaki ağaca göre durgundur.",
+          "Referans noktası seçilmeden hareket durumu kesin belirlenir."
+        ],
+        "answerIndex": 1,
+        "hint": "Hareket, seçilen referans noktasına göre değişir.",
+        "explanation": "Hareket görecelidir; masa tren içindeki yolcuya göre durgun, dışarıdaki ağaca göre hareketlidir."
+      }
+    },
+    {
+      "id": "L2",
+      "badge": "Kural • Alınan Yol vs. Yer Değiştirme",
+      "title": "Alınan Yol, Yer Değiştirme, Sürat ve Hız",
+      "contentHtml": "<p>Bir koşucu önce Doğu'ya $40\\,\\text{m}$ gidip sonra Batı'ya $10\\,\\text{m}$ geri dönerse toplam <strong>alınan yol</strong> $40 + 10 = 50\\,\\text{m}$ (skaler), <strong>yer değiştirme</strong> ise Doğu'ya $30\\,\\text{m}$ (vektörel) olur.</p>",
+      "formulaBoxHtml": "Ortalama Sürat $= \\frac{\\text{Alınan Yol}}{\\text{Geçen Zaman}}$ &nbsp;•&nbsp; Ortalama Hız $= \\frac{\\text{Yer Değiştirme}}{\\text{Geçen Zaman}}$",
+      "miniSandbox": {
+        "kind": "fiz_motion_track",
+        "title": "Mini Keşif: Alınan Yol vs. Yer Değiştirme & Sürat vs. Hız Parkuru"
+      },
+      "activity": {
+        "type": "mcq",
+        "title": "Tam Tur Atan Sporcu",
+        "prompt": "Çevresi $200\\,\\text{m}$ olan dairesel bir pistte başlayıp tam $1$ tur atarak aynı noktaya $25\\,\\text{s}$'de dönen bir sporcunun <strong>ortalama sürati</strong> ve <strong>ortalama hızının büyüklüğü</strong> sırasıyla nedir?",
+        "options": [
+          "$8\\,\\frac{\\text{m}}{\\text{s}}$ ve $8\\,\\frac{\\text{m}}{\\text{s}}$",
+          "$8\\,\\frac{\\text{m}}{\\text{s}}$ ve $0\\,\\frac{\\text{m}}{\\text{s}}$",
+          "$0\\,\\frac{\\text{m}}{\\text{s}}$ ve $8\\,\\frac{\\text{m}}{\\text{s}}$",
+          "$4\\,\\frac{\\text{m}}{\\text{s}}$ ve $0\\,\\frac{\\text{m}}{\\text{s}}$"
+        ],
+        "answerIndex": 1,
+        "hint": "Başladığı noktaya geri döndüğü için yer değiştirmesi sıfırdır!",
+        "explanation": "Alınan yol 200 m → Ortalama sürat = 200 / 25 = 8 m/s. Başladığı yere döndüğü için yer değiştirme 0 → Ortalama hız = 0 m/s."
+      }
+    },
+    {
+      "id": "L3",
+      "badge": "Kavram • İvme ve Yeşil Dalga",
+      "title": "Anlık Hız, İvme ve Trafikte Yeşil Dalga",
+      "contentHtml": "<p>Araç göstergesinin o an gösterdiği değer <strong>anlık sürattir</strong>. Bir cismin hızında birim zamanda meydana gelen değişime <strong>ivme ($\\vec{a}$)</strong> denir (SI birimi $\\frac{\\text{m}}{\\text{s}^2}$). Hızlanma, yavaşlama veya yön değiştirme ivmeli harekettir.</p><p><strong>Yeşil Dalga Sistemi:</strong> Trafikte önerilen sabit süratle gidildiğinde arka arkaya yeşil ışıklardan durmadan geçilir; bu sayede gereksiz fren-gaz (ivmelenme) azalır, <strong>yakıt tasarrufu</strong> ve <strong>daha düşük karbon salımı</strong> sağlanır.</p>",
+      "activity": {
+        "type": "tf",
+        "title": "Sürdürülebilir Ulaşım & Yeşil Dalga",
+        "prompt": "Trafikte yeşil dalga hız sınırına uyarak sabit süratle ilerlemek, dur-kalk sayısını azaltarak yakıt tüketimini ve egzoz emisyonunu düşürür.",
+        "answer": true,
+        "answerIndex": 0,
+        "hint": "Gereksiz frenleme ve yeniden hızlanma ekstra enerji harcar.",
+        "explanation": "Doğru! Yeşil dalga sistemine uymak gereksiz dur-kalkları önleyerek enerji verimliliği ve çevre koruması sağlar."
+      }
+    },
+    {
+      "id": "L4",
+      "badge": "Kural • 3 Hareket Türü",
+      "title": "Öteleme, Dönme ve Titreşim Hareketleri",
+      "contentHtml": "<p>Doğadaki hareketler üç temel türde incelenir:</p><ul><li><strong>Öteleme Hareketi:</strong> Cismin tüm noktaları aynı yönde aynı mesafe ilerler (ör. düz rayda kayan vagon).</li><li><strong>Dönme Hareketi:</strong> Cisim sabit bir eksen etrafında döner (ör. rüzgâr türbini pervanesi, dönme dolap).</li><li><strong>Titreşim Hareketi:</strong> İki nokta arasında gidip gelme hareketidir (ör. gitar teli, salıncak, diyapazon).</li></ul><p>Yolda yuvarlanan bir bisiklet tekerleği hem <strong>dönme</strong> hem <strong>öteleme</strong> hareketini birlikte yapar!</p>",
+      "activity": {
+        "type": "sortBuckets",
+        "title": "Hareket Türlerini Sınıflandır",
+        "prompt": "Aşağıdaki örnekleri baskın hareket türüne göre grupla:",
+        "buckets": [
+          {
+            "id": "oteleme",
+            "label": "Öteleme Hareketi"
+          },
+          {
+            "id": "donme",
+            "label": "Dönme Hareketi"
+          },
+          {
+            "id": "titresim",
+            "label": "Titreşim Hareketi"
+          }
+        ],
+        "items": [
+          {
+            "id": "h1",
+            "text": "Düz pistte kayan kızak",
+            "bucket": "oteleme"
+          },
+          {
+            "id": "h2",
+            "text": "Rüzgâr türbini kanatları",
+            "bucket": "donme"
+          },
+          {
+            "id": "h3",
+            "text": "Vurulan diyapazon kolları",
+            "bucket": "titresim"
+          },
+          {
+            "id": "h4",
+            "text": "Dikey yükselen asansör kabini",
+            "bucket": "oteleme"
+          },
+          {
+            "id": "h5",
+            "text": "Akrep ve yelkovan",
+            "bucket": "donme"
+          },
+          {
+            "id": "h6",
+            "text": "Sallanan park salıncağı",
+            "bucket": "titresim"
+          }
+        ],
+        "hint": "Düz ilerleme → Öteleme, eksen etrafında → Dönme, gidip gelme → Titreşim.",
+        "explanation": "Kızak ve asansör öteleme; türbin ve saat ibreleri dönme; diyapazon ve salıncak titreşim hareketi yapar."
+      }
+    }
+  ],
+  "assetManifest": [
+    {
+      "id": "g9_fiz_u2e",
+      "path": "assets/img/g9_fiz_u2e.webp",
+      "type": "image/webp"
+    }
+  ]
+}

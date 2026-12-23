@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "unitKey": "G9-FIZ-U2D",
+    "grade": 9,
+    "subject": "Fizik",
+    "subjectId": "fiz",
+    "theme": "2. Ünite: Kuvvet ve Hareket",
+    "unitTitle": "2.4 Doğadaki Temel Kuvvetler — Değerlendirme Sınavı",
+    "outcomeCode": "FİZ.9.2.5",
+    "lang": "tr",
+    "schemaVersion": "4.4.0",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "maxAttempts": 4,
+    "totalPoints": 100
+  },
+  "questions": [
+    {
+      "id": "Q1",
+      "type": "mcq",
+      "points": 20,
+      "prompt": "Doğadaki dört temel kuvvetin büyükten küçüğe doğru şiddet sıralaması hangisidir?",
+      "options": [
+        "Güçlü nükleer > Elektromanyetik > Zayıf nükleer > Kütle çekim",
+        "Elektromanyetik > Güçlü nükleer > Kütle çekim > Zayıf nükleer",
+        "Kütle çekim > Elektromanyetik > Güçlü nükleer > Zayıf nükleer",
+        "Güçlü nükleer > Zayıf nükleer > Elektromanyetik > Kütle çekim"
+      ],
+      "answerIndex": 0,
+      "hint": "En güçlüsü güçlü nükleer, en zayıfı kütle çekimdir.",
+      "explanation": "Şiddet sıralaması: Güçlü nükleer > Elektromanyetik > Zayıf nükleer > Kütle çekim şeklindedir."
+    },
+    {
+      "id": "Q2",
+      "type": "mcq",
+      "points": 15,
+      "prompt": "Atom çekirdeğindeki pozitif yüklü protonların birbirini itmesine rağmen çekirdeğin dağılmamasını sağlayan temel kuvvet hangisidir?",
+      "options": [
+        "Kütle çekim kuvveti",
+        "Güçlü nükleer kuvvet",
+        "Zayıf nükleer kuvvet",
+        "Elektromanyetik kuvvet"
+      ],
+      "answerIndex": 1,
+      "hint": "Çekirdek içindeki en şiddetli bağlayıcı kuvvettir.",
+      "explanation": "Güçlü nükleer kuvvet, çok kısa mesafede protonlar arasındaki elektriksel itmeyi yenerek çekirdeği bir arada tutar."
+    },
+    {
+      "id": "Q3",
+      "type": "mcq",
+      "points": 15,
+      "prompt": "Kararsız atom çekirdeklerinin radyoaktif bozunmaya uğramasında etkili olan temel kuvvet hangisidir?",
+      "options": [
+        "Kütle çekim kuvveti",
+        "Elektromanyetik kuvvet",
+        "Zayıf nükleer kuvvet",
+        "Güçlü nükleer kuvvet"
+      ],
+      "answerIndex": 2,
+      "hint": "Çekirdek içi dönüşüm ve radyoaktivite ile ilişkilidir.",
+      "explanation": "Zayıf nükleer kuvvet, atom çekirdeklerinin kararsızlığından ve radyoaktif bozunmalardan sorumludur."
+    },
+    {
+      "id": "Q4",
+      "type": "tf",
+      "points": 15,
+      "prompt": "Elektromanyetik kuvvet hem itme hem çekme özelliği gösterir ve etki menzili sonsuzdur.",
+      "answer": true,
+      "answerIndex": 0,
+      "hint": "Aynı yükler iter, zıt yükler çeker; menzili sonsuzdur.",
+      "explanation": "Doğru! Elektromanyetik kuvvet sonsuz menzillidir ve yüklerin/kutupların işaretine göre itme veya çekme uygular."
+    },
+    {
+      "id": "Q5",
+      "type": "mcq",
+      "points": 15,
+      "prompt": "Okyanuslardaki gelgit olayı ve gezegenlerin yıldızlar etrafındaki yörüngeleri hangi temel kuvvetin sonucudur?",
+      "options": [
+        "Güçlü nükleer kuvvet",
+        "Zayıf nükleer kuvvet",
+        "Elektromanyetik kuvvet",
+        "Kütle çekim kuvveti"
+      ],
+      "answerIndex": 3,
+      "hint": "Büyük gök cisimleri arasındaki çekme etkileşimidir.",
+      "explanation": "Gök cisimleri arasındaki yörünge hareketleri ve gelgitler kütle çekim kuvvetiyle gerçekleşir."
+    },
+    {
+      "id": "Q6",
+      "type": "mcq",
+      "points": 20,
+      "prompt": "Aşağıdaki ifadelerden hangisi <strong>yanlıştır</strong>?",
+      "options": [
+        "Güçlü nükleer kuvvet çok kısa menzillidir.",
+        "Kütle çekim kuvveti yalnızca çekme uygular.",
+        "Zayıf nükleer kuvvetin menzili sonsuzdur.",
+        "Kimyasal bağların temelinde elektromanyetik kuvvet vardır."
+      ],
+      "answerIndex": 2,
+      "hint": "Nükleer kuvvetlerin menzili sonsuz mudur, yoksa çekirdek boyutunda mıdır?",
+      "explanation": "Zayıf nükleer kuvvetin menzili sonsuz değil, atom çekirdeği ölçeğinde çok kısadır."
+    }
+  ],
+  "assetManifest": [
+    {
+      "id": "g9_fiz_u2d",
+      "path": "assets/img/g9_fiz_u2d.webp",
+      "type": "image/webp"
+    }
+  ]
+}

@@ -303,7 +303,7 @@ def check_7_universal_quality_gates():
         ok("All matchPairs right-hand targets are 100% unique")
 
 def main():
-    print("JJJ Platform v4.3 — Automated Verification Suite")
+    print("JJJ Platform v4.4 — Automated Verification Suite (9 Checks)")
     check_1_json_and_quiz()
     check_2_syntax()
     check_3_katex_offline()
@@ -371,8 +371,55 @@ def main():
     print(f"Summary: {len(errors)} error(s), {len(warnings)} warning(s)")
     if errors:
         sys.exit(1)
-    print("ALL 8 AUTOMATED CHECKS PASSED 100%!")
+    print("ALL 9 AUTOMATED CHECKS PASSED 100%!")
 
 
 if __name__ == "__main__":
     main()
+
+
+# === CHECK 9: v4.4 Generalized QA Gate (Zero ^, No (=4), Pure Fractions, Mini Sandbox, Phaser Games) ===
+print("\n[9] Checking v4.4 Generalized QA Gate (Notation, Mini Sandbox, Physics & Phaser)...")
+import re as _re
+q9_ok = True
+
+# 9a. Check games/*.html for forbidden ^ or (=4)
+games_dir = os.path.join(SITE, "games")
+for gfn in sorted(os.listdir(games_dir)):
+    if not gfn.endswith(".html"):
+        continue
+    gtxt = open(os.path.join(games_dir, gfn), encoding="utf-8").read()
+    if _re.search(r"\d+\^\(", gtxt) or "(=4)" in gtxt:
+        fail(f"Game {gfn} contains forbidden caret notation or (=4) chip")
+        q9_ok = False
+
+# 9b. Check all unit JSONs for forbidden visible ^ outside KaTeX/Desmos, (=4), or slash ratio buttons
+mini_sb_count = 0
+for dfn in sorted(os.listdir(DATA)):
+    if not dfn.endswith(".json") or dfn in ("manifest.json",):
+        continue
+    raw = open(os.path.join(DATA, dfn), encoding="utf-8").read()
+    if "(=4)" in raw or "(=8)" in raw or "(=9)" in raw or "(=25)" in raw:
+        fail(f"{dfn}: contains forbidden parenthetical value hint like (=4)")
+        q9_ok = False
+    if "√3 / √3" in raw or 'op + " / " + op' in raw:
+        fail(f"{dfn}: contains forbidden slash ratio card instead of pure vertical fraction")
+        q9_ok = False
+    if "(−a)^(çift)" in raw or "8^(2/3)" in raw or "a^(m/n)" in raw:
+        fail(f"{dfn}: contains forbidden visible caret ^ outside Desmos code")
+        q9_ok = False
+    if '"miniSandbox"' in raw:
+        mini_sb_count += raw.count('"miniSandbox"')
+
+if mini_sb_count < 8:
+    fail(f"Expected >= 8 miniSandbox instances across Math & Physics units, found {mini_sb_count}")
+    q9_ok = False
+
+# 9c. Check mini-sandbox.js and Phaser Vector Pilot exist
+for req_rel in ["js/mini-sandbox.js", "games/phaser-radical-runner.html", "games/phaser-vector-pilot.html"]:
+    if not os.path.exists(os.path.join(SITE, req_rel)):
+        fail(f"Missing required v4.4 file: {req_rel}")
+        q9_ok = False
+
+if q9_ok:
+    ok(f"v4.4 QA Gate PASSED (0 forbidden carets, 0 (=4) chips, 0 slash-ratio cards, {mini_sb_count} miniSandbox labs, 2 Phaser 3 games)")

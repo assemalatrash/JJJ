@@ -1,0 +1,97 @@
+{
+  "meta": {
+    "unitKey": "G9-FIZ-U2E",
+    "grade": 9,
+    "subject": "Fizik",
+    "subjectId": "fiz",
+    "theme": "2. Ünite: Kuvvet ve Hareket",
+    "unitTitle": "2.5 Hareket ve Hareket Türleri — Alıştırmalar",
+    "outcomeCode": "FİZ.9.2.6 • FİZ.9.2.7",
+    "lang": "tr",
+    "schemaVersion": "4.4.0",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır."
+  },
+  "slides": [
+    {
+      "id": "P1",
+      "badge": "Alıştırma 1",
+      "title": "Alınan Yol ve Yer Değiştirme",
+      "contentHtml": "<p>Bir kurye evden çıkıp Doğu'ya $60\\,\\text{m}$ yürüdükten sonra Batı'ya $20\\,\\text{m}$ geri dönüyor.</p>",
+      "miniSandbox": {
+        "kind": "fiz_motion_track",
+        "title": "Mini Keşif: Parkurda Değerleri Dene"
+      },
+      "activity": {
+        "type": "mcq",
+        "title": "Yol ve Yer Değiştirme Karşılaştırması",
+        "prompt": "Kuryenin aldığı yol ile yer değiştirmesinin büyüklüğü sırasıyla kaç metredir?",
+        "options": [
+          "$80\\,\\text{m}$ ve $40\\,\\text{m}$",
+          "$40\\,\\text{m}$ ve $80\\,\\text{m}$",
+          "$80\\,\\text{m}$ ve $80\\,\\text{m}$",
+          "$60\\,\\text{m}$ ve $20\\,\\text{m}$"
+        ],
+        "answerIndex": 0,
+        "hint": "Yukarıdaki Mini Keşif aracında Doğu=60 m, Batı=20 m ayarla!",
+        "explanation": "Alınan yol = 60 + 20 = 80 m; yer değiştirme büyüklüğü = 60 − 20 = 40 m (Doğu)."
+      }
+    },
+    {
+      "id": "P2",
+      "badge": "Alıştırma 2",
+      "title": "Ortalama Sürat Hesabı",
+      "contentHtml": "<p>Bir bisikletli $180\\,\\text{m}$ uzunluğundaki parkuru $15\\,\\text{s}$'de tamamlıyor.</p>",
+      "activity": {
+        "type": "numeric",
+        "title": "Ortalama Sürati Bul",
+        "prompt": "Bisikletlinin bu parkurdaki ortalama sürati kaç $\\frac{\\text{m}}{\\text{s}}$'dir?",
+        "answer": 12,
+        "tolerance": 0.01,
+        "hint": "Ortalama Sürat = Alınan Yol / Zaman = 180 / 15.",
+        "explanation": "180 m / 15 s = 12 m/s olarak bulunur."
+      }
+    },
+    {
+      "id": "P3",
+      "badge": "Alıştırma 3",
+      "title": "Birleşik Hareket",
+      "contentHtml": "<p>Düz bir yolda kaymadan ilerleyen bir otomobilin tekerleğini düşünelim.</p>",
+      "activity": {
+        "type": "mcq",
+        "title": "Tekerleğin Hareket Türü",
+        "prompt": "Yolda ilerleyen otomobil tekerleği hangi iki hareket türünü birlikte gerçekleştirir?",
+        "options": [
+          "Öteleme ve titreşim",
+          "Dönme ve öteleme",
+          "Yalnızca dönme",
+          "Yalnızca titreşim"
+        ],
+        "answerIndex": 1,
+        "hint": "Tekerlek hem kendi ekseni etrafında döner hem de ileri gider.",
+        "explanation": "Yuvarlanan tekerlek kendi ekseni etrafında dönme, yol boyunca ilerleyerek de öteleme hareketi yapar."
+      }
+    },
+    {
+      "id": "P4",
+      "badge": "Alıştırma 4",
+      "title": "İvme Kavramı",
+      "contentHtml": "<p>İvme, birim zamandaki hız değişimidir ve vektörel bir niceliktir.</p>",
+      "activity": {
+        "type": "tf",
+        "title": "Sabit Hızda İvme",
+        "prompt": "Doğrusal bir yolda yönünü ve süratini hiç değiştirmeden sabit hızla giden bir aracın ivmesi sıfırdır.",
+        "answer": true,
+        "answerIndex": 0,
+        "hint": "Hız değişimi yoksa ivme kaç olur?",
+        "explanation": "Doğru! Hız değişmediği (Δv = 0) için ivme sıfırdır."
+      }
+    }
+  ],
+  "assetManifest": [
+    {
+      "id": "g9_fiz_u2e",
+      "path": "assets/img/g9_fiz_u2e.webp",
+      "type": "image/webp"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "unitKey": "G9-FIZ-U2C",
+    "grade": 9,
+    "subject": "Fizik",
+    "subjectId": "fiz",
+    "theme": "2. Ünite: Kuvvet ve Hareket",
+    "unitTitle": "2.3 Vektörler: Özellikler ve 2B Toplama — Değerlendirme Sınavı",
+    "outcomeCode": "FİZ.9.2.3 • FİZ.9.2.4",
+    "lang": "tr",
+    "schemaVersion": "4.4.0",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "maxAttempts": 4,
+    "totalPoints": 100
+  },
+  "questions": [
+    {
+      "id": "Q1",
+      "type": "mcq",
+      "points": 15,
+      "prompt": "İki vektörün birbirine <strong>eşit</strong> olabilmesi için hangi özelliklerinin aynı olması gerekir?",
+      "options": [
+        "Yalnızca büyüklüklerinin",
+        "Yalnızca doğrultularının",
+        "Hem büyüklüklerinin hem yönlerinin",
+        "Yalnızca başlangıç noktalarının"
+      ],
+      "answerIndex": 2,
+      "hint": "Başlangıç noktası farklı olsa da vektör taşınabilir.",
+      "explanation": "Yönü ve büyüklüğü aynı olan tüm vektörler başlangıç noktaları farklı olsa bile eşittir."
+    },
+    {
+      "id": "Q2",
+      "type": "mcq",
+      "points": 15,
+      "prompt": "$\\vec{A} = (+2, -4)$ vektörü için $\\frac{1}{2}\\vec{A}$ vektörünün bileşenleri nedir?",
+      "options": [
+        "$(+1, -2)$",
+        "$(+4, -8)$",
+        "$(-1, +2)$",
+        "$(+1, +2)$"
+      ],
+      "answerIndex": 0,
+      "hint": "Her bileşeni 2'ye böl; işaret değişmez.",
+      "explanation": "Pozitif skaler 1/2 ile çarpım yönü korur, bileşenleri yarıya indirir: (+1, −2)."
+    },
+    {
+      "id": "Q3",
+      "type": "mcq",
+      "points": 20,
+      "prompt": "$\\vec{K} = (+5, +2)$ ve $\\vec{L} = (-2, +2)$ vektörlerinin bileşkesi $\\vec{R} = \\vec{K} + \\vec{L}$'nin büyüklüğü kaç birimdir?",
+      "options": [
+        "$3$",
+        "$4$",
+        "$5$",
+        "$7$"
+      ],
+      "answerIndex": 2,
+      "hint": "Önce Rx = 5 − 2 ve Ry = 2 + 2 bul, sonra √(Rx² + Ry²) hesapla.",
+      "explanation": "R = (+3, +4) bulunur; büyüklüğü √(3² + 4²) = √25 = 5 birimdir."
+    },
+    {
+      "id": "Q4",
+      "type": "tf",
+      "points": 15,
+      "prompt": "Bir vektör negatif bir gerçel sayı ile çarpıldığında doğrultusu değişmez ancak yönü tersine döner.",
+      "answer": true,
+      "answerIndex": 0,
+      "hint": "Doğu yönündeki vektör −2 ile çarpılınca Batı'ya döner; ikisi de Doğu-Batı doğrultusundadır.",
+      "explanation": "Doğru! Negatif skalerle çarpım aynı doğrultu üzerinde zıt yönlü bir vektör üretir."
+    },
+    {
+      "id": "Q5",
+      "type": "mcq",
+      "points": 15,
+      "prompt": "Paralelkenar yöntemiyle iki vektörün bileşkesi çizilirken vektörler nasıl yerleştirilir?",
+      "options": [
+        "Birinin ucu diğerinin ucuna getirilir.",
+        "İki vektörün başlangıç noktaları aynı noktada birleştirilir.",
+        "Vektörler birbirine dik olmak zorundadır.",
+        "Biri mutlaka ters çevrilir."
+      ],
+      "answerIndex": 1,
+      "hint": "Paralelkenarın iki komşu kenarı aynı köşeden çıkar.",
+      "explanation": "Paralelkenar yönteminde iki vektörün başlangıç noktaları çakıştırılır ve köşegen bileşkeyi verir."
+    },
+    {
+      "id": "Q6",
+      "type": "mcq",
+      "points": 20,
+      "prompt": "$\\vec{P} = (+4, -3)$ ve $\\vec{S} = (-4, +3)$ vektörlerinin bileşkesi nedir?",
+      "options": [
+        "$(+8, -6)$",
+        "$(+8, 0)$",
+        "$(0, +6)$",
+        "$(0, 0)$ (Sıfır vektörü)"
+      ],
+      "answerIndex": 3,
+      "hint": "P ve S birbirinin zıt vektörü müdür?",
+      "explanation": "S = −P olduğu için zıt iki vektörün toplamı sıfır vektörüdür: (0, 0)."
+    }
+  ],
+  "assetManifest": [
+    {
+      "id": "g9_fiz_u2c",
+      "path": "assets/img/g9_fiz_u2c.webp",
+      "type": "image/webp"
+    }
+  ]
+}

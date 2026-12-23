@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Vektör Pilotu 2D — JJJ Phaser Fizik Oyunu</title>
+  <style>
+    * { box-sizing: border-box; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+    html, body { margin: 0; padding: 0; max-width: 100%; overflow-x: hidden; background: #0b1220; color: #f1f5f9; }
+    .wrap { padding: 12px; max-width: 780px; margin: 0 auto; }
+    .hud { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; background: #1e293b; border: 1.5px solid #334155; border-radius: 12px; padding: 9px 13px; margin-bottom: 10px; }
+    .hud-title { font-size: 14px; font-weight: 800; color: #38bdf8; }
+    .hud-badge { padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 800; background: #0c4a6e; color: #bae6fd; }
+    .hud-badge.done { background: #064e3b; color: #a7f3d0; }
+    .mission-box { background: #0f172a; border: 1.5px solid #38bdf8; border-radius: 12px; padding: 10px 12px; margin-bottom: 10px; font-size: 13px; font-weight: 700; color: #fef08a; line-height: 1.45; }
+    .stage-box { background: #0f172a; border: 1.5px solid #334155; border-radius: 14px; overflow: hidden; display: flex; justify-content: center; align-items: center; min-height: 300px; }
+    canvas { display: block; max-width: 100%; height: auto; }
+    .controls { display: grid; grid-template-columns: repeat(auto-fit, minmax(185px, 1fr)); gap: 10px; margin-top: 10px; background: #1e293b; border: 1.5px solid #334155; border-radius: 12px; padding: 10px 12px; }
+    .ctrl-grp { display: flex; flex-direction: column; gap: 4px; font-size: 12px; font-weight: 700; color: #cbd5e1; }
+    .ctrl-row { display: flex; align-items: center; gap: 8px; }
+    .step-btn { width: 32px; height: 32px; border-radius: 8px; border: 1.5px solid #475569; background: #0f172a; color: #f8fafc; font-size: 16px; font-weight: 800; cursor: pointer; }
+    .step-btn:hover { border-color: #38bdf8; background: #0c2340; }
+    .val-pill { min-width: 44px; text-align: center; font-size: 15px; font-weight: 800; color: #fbbf24; }
+    .actions { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-top: 10px; }
+    .btn { padding: 9px 16px; border-radius: 10px; border: none; font-weight: 800; font-size: 13px; cursor: pointer; }
+    .btn-launch { background: #10b981; color: #052e16; }
+    .btn-launch:hover { background: #34d399; }
+    .btn-reset { background: #334155; color: #f1f5f9; }
+    .readout { font-size: 12px; color: #94a3b8; font-weight: 700; margin-left: auto; }
+    .fb { margin-top: 8px; padding: 9px 12px; border-radius: 10px; font-size: 13px; font-weight: 700; display: none; }
+    .fb.ok { display: block; background: #064e3b; color: #a7f3d0; border: 1px solid #10b981; }
+    .fb.err { display: block; background: #7f1d1d; color: #fecaca; border: 1px solid #ef4444; }
+  </style>
+  <script src="https://cdn.jsdelivr.net/npm/phaser@3.80.1/dist/phaser.min.js" defer></script>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hud">
+      <div class="hud-title">🚁 Vektör Pilotu 2D (Dik Kartezyen Laboratuvarı)</div>
+      <span class="hud-badge" id="engineTag">Motor: Yükleniyor...</span>
+      <span class="hud-badge" id="mBadge">Görev 1 / 4</span>
+    </div>
+    <div class="mission-box" id="mPrompt"></div>
+    <div class="stage-box" id="gameMount"></div>
+    <div class="controls">
+      <div class="ctrl-grp">
+        <span>Pilot Vektörü Yatay Bileşeni (B<sub>x</sub>):</span>
+        <div class="ctrl-row">
+          <button type="button" class="step-btn" id="bxMinus">−</button>
+          <span class="val-pill" id="bxVal">0</span>
+          <button type="button" class="step-btn" id="bxPlus">+</button>
+        </div>
+      </div>
+      <div class="ctrl-grp">
+        <span>Pilot Vektörü Düşey Bileşeni (B<sub>y</sub>):</span>
+        <div class="ctrl-row">
+          <button type="button" class="step-btn" id="byMinus">−</button>
+          <span class="val-pill" id="byVal">0</span>
+          <button type="button" class="step-btn" id="byPlus">+</button>
+        </div>
+      </div>
+    </div>
+    <div class="actions">
+      <button type="button" class="btn btn-launch" id="btnLaunch">🚀 Dronu Uçur ve Doğrula (Enter)</button>
+      <button type="button" class="btn btn-reset" id="btnZero">↺ Sıfırla</button>
+      <span class="readout" id="resReadout">Bileşke R = (0, 0)</span>
+    </div>
+    <div class="fb" id="fbBox"></div>
+  </div>
+
+  <script>
+    (function () {
+      const MISSIONS = [
+        {
+          prompt: "Görev 1 (Tek Vektör): Sabit akıntı yok (A = (0, 0)). Kurtarma dronunu (+3, +2) hedefine ulaştıracak B vektörünü ayarla!",
+          ax: 0, ay: 0, tx: 3, ty: 2,
+          ok: "Harika! B = (+3, +2) bileşenleriyle dron doğrudan hedefe ulaştı."
+        },
+        {
+          prompt: "Görev 2 (Uç Uca Ekleme): Rüzgâr vektörü A = (+2, +1) etki ediyor. Bileşkenin (+4, +3) olması için pilot vektörü B'yi ayarla!",
+          ax: 2, ay: 1, tx: 4, ty: 3,
+          ok: "Doğru! (+2, +1) + (+2, +2) = (+4, +3) uç uca eklendi!"
+        },
+        {
+          prompt: "Görev 3 (Zıt Bileşenli Toplama): Akıntı A = (+4, −1). Dronu tam (+1, +2) noktasına indirmek için B vektörünü kur!",
+          ax: 4, ay: -1, tx: 1, ty: 2,
+          ok: "Mükemmel! (+4, −1) + (−3, +3) = (+1, +2) hedefi tam isabet!"
+        },
+        {
+          prompt: "Görev 4 (Denge / Sıfır Bileşke): Rüzgâr A = (−3, +2) dronu sürüklüyor. Dronu (0, 0) merkezinde sabit tutacak zıt vektörü (−A) kur!",
+          ax: -3, ay: 2, tx: 0, ty: 0,
+          ok: "Süper! (−3, +2) + (+3, −2) = (0, 0) ile tam denge sağlandı!"
+        }
+      ];
+
+      let mIdx = 0;
+      let bx = 0, by = 0;
+      let done = [false, false, false, false];
+      let allSent = false;
+      let animT = 1;
+      let phaserScene = null;
+      let fallbackCanvas = null;
+
+      const W = 640, H = 310, OX = 320, OY = 155, CELL = 34;
+
+      function playTone(ok) {
+        try {
+          const ctx = new (window.AudioContext || window.webkitAudioContext)();
+          const o = ctx.createOscillator();
+          const g = ctx.createGain();
+          o.connect(g); g.connect(ctx.destination);
+          o.type = ok ? "triangle" : "sawtooth";
+          o.frequency.value = ok ? 587 : 185;
+          g.gain.setValueAtTime(0.08, ctx.currentTime);
+          g.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.22);
+          o.start(); o.stop(ctx.currentTime + 0.22);
+        } catch (e) {}
+      }
+
+      function toPx(x, y) { return { x: OX + x * CELL, y: OY - y * CELL }; }
+
+      function updateUI() {
+        const m = MISSIONS[mIdx];
+        const rx = m.ax + bx, ry = m.ay + by;
+        document.getElementById("bxVal").textContent = (bx > 0 ? "+" : "") + bx;
+        document.getElementById("byVal").textContent = (by > 0 ? "+" : "") + by;
+        document.getElementById("resReadout").textContent = `A = (${m.ax}, ${m.ay})  +  B = (${bx}, ${by})  →  R = (${rx}, ${ry})`;
+        const dc = done.filter(Boolean).length;
+        const badge = document.getElementById("mBadge");
+        if (dc === MISSIONS.length) {
+          document.getElementById("mPrompt").textContent = "🎉 Tüm 4 vektör uçuş görevi tamamlandı! 2B Dik Kartezyen ustası oldun!";
+          badge.textContent = "4 / 4 Tamamlandı ✓";
+          badge.className = "hud-badge done";
+        } else {
+          document.getElementById("mPrompt").textContent = m.prompt;
+          badge.textContent = `Görev ${mIdx + 1} / 4 (${dc} bitti)`;
+          badge.className = "hud-badge";
+        }
+        drawCurrent();
+        notifyResize();
+      }
+
+      function drawArrow2D(ctx, x1, y1, x2, y2, color, lw) {
+        if (Math.hypot(x2 - x1, y2 - y1) < 2) return;
+        const ang = Math.atan2(y2 - y1, x2 - x1);
+        ctx.save();
+        ctx.strokeStyle = color; ctx.fillStyle = color; ctx.lineWidth = lw;
+        ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x2, y2); ctx.stroke();
+        ctx.beginPath();
+        ctx.moveTo(x2, y2);
+        ctx.lineTo(x2 - 11 * Math.cos(ang - 0.42), y2 - 11 * Math.sin(ang - 0.42));
+        ctx.lineTo(x2 - 11 * Math.cos(ang + 0.42), y2 - 11 * Math.sin(ang + 0.42));
+        ctx.closePath(); ctx.fill();
+        ctx.restore();
+      }
+
+      function drawFallback() {
+        if (!fallbackCanvas) return;
+        const ctx = fallbackCanvas.getContext("2d");
+        const m = MISSIONS[mIdx];
+        const rx = m.ax + bx, ry = m.ay + by;
+        ctx.fillStyle = "#0b1220";
+        ctx.fillRect(0, 0, W, H);
+        for (let gx = -8; gx <= 8; gx++) {
+          const p = toPx(gx, 0);
+          ctx.strokeStyle = gx === 0 ? "#64748b" : "#1e293b";
+          ctx.lineWidth = gx === 0 ? 2 : 1;
+          ctx.beginPath(); ctx.moveTo(p.x, 12); ctx.lineTo(p.x, H - 12); ctx.stroke();
+        }
+        for (let gy = -4; gy <= 4; gy++) {
+          const p = toPx(0, gy);
+          ctx.strokeStyle = gy === 0 ? "#64748b" : "#1e293b";
+          ctx.lineWidth = gy === 0 ? 2 : 1;
+          ctx.beginPath(); ctx.moveTo(16, p.y); ctx.lineTo(W - 16, p.y); ctx.stroke();
+        }
+        // Axis labels
+        ctx.fillStyle = "#94a3b8"; ctx.font = "bold 12px system-ui";
+        ctx.fillText("+x", W - 32, OY - 6); ctx.fillText("+y", OX + 6, 24);
+        // Target beacon
+        const tp = toPx(m.tx, m.ty);
+        ctx.beginPath(); ctx.arc(tp.x, tp.y, 14, 0, Math.PI * 2);
+        ctx.strokeStyle = "#34d399"; ctx.lineWidth = 2.5; ctx.stroke();
+        ctx.fillStyle = "rgba(52,211,153,0.22)"; ctx.fill();
+        ctx.fillStyle = "#a7f3d0"; ctx.font = "bold 11px system-ui";
+        ctx.fillText(`Hedef (${m.tx},${m.ty})`, tp.x + 16, tp.y - 6);
+        // Vectors
+        const p0 = toPx(0, 0);
+        const pA = toPx(m.ax, m.ay);
+        const pR = toPx(rx, ry);
+        drawArrow2D(ctx, p0.x, p0.y, pA.x, pA.y, "#38bdf8", 3.5);
+        drawArrow2D(ctx, pA.x, pA.y, pR.x, pR.y, "#fbbf24", 3.5);
+        drawArrow2D(ctx, p0.x, p0.y, pR.x, pR.y, "#34d399", 4);
+        // Drone
+        const dx = p0.x + (pR.x - p0.x) * animT;
+        const dy = p0.y + (pR.y - p0.y) * animT;
+        ctx.beginPath(); ctx.arc(dx, dy, 8, 0, Math.PI * 2);
+        ctx.fillStyle = "#f8fafc"; ctx.fill();
+        ctx.strokeStyle = "#38bdf8"; ctx.lineWidth = 3; ctx.stroke();
+      }
+
+      function drawPhaser() {
+        if (!phaserScene || !phaserScene.gfx) return;
+        const g = phaserScene.gfx;
+        const m = MISSIONS[mIdx];
+        const rx = m.ax + bx, ry = m.ay + by;
+        g.clear();
+        // Grid
+        for (let gx = -8; gx <= 8; gx++) {
+          const p = toPx(gx, 0);
+          g.lineStyle(gx === 0 ? 2 : 1, gx === 0 ? 0x64748b : 0x1e293b, 1);
+          g.lineBetween(p.x, 12, p.x, H - 12);
+        }
+        for (let gy = -4; gy <= 4; gy++) {
+          const p = toPx(0, gy);
+          g.lineStyle(gy === 0 ? 2 : 1, gy === 0 ? 0x64748b : 0x1e293b, 1);
+          g.lineBetween(16, p.y, W - 16, p.y);
+        }
+        const tp = toPx(m.tx, m.ty);
+        g.fillStyle(0x34d399, 0.22); g.fillCircle(tp.x, tp.y, 14);
+        g.lineStyle(2.5, 0x34d399, 1); g.strokeCircle(tp.x, tp.y, 14);
+        if (phaserScene.lblTarget) {
+          phaserScene.lblTarget.setPosition(tp.x + 16, tp.y - 12).setText(`Hedef (${m.tx},${m.ty})`);
+        }
+        const p0 = toPx(0, 0), pA = toPx(m.ax, m.ay), pR = toPx(rx, ry);
+        const arrow = (a, b, col, lw) => {
+          if (Math.hypot(b.x - a.x, b.y - a.y) < 2) return;
+          const ang = Math.atan2(b.y - a.y, b.x - a.x);
+          g.lineStyle(lw, col, 1); g.lineBetween(a.x, a.y, b.x, b.y);
+          g.fillStyle(col, 1);
+          g.fillTriangle(
+            b.x, b.y,
+            b.x - 11 * Math.cos(ang - 0.42), b.y - 11 * Math.sin(ang - 0.42),
+            b.x - 11 * Math.cos(ang + 0.42), b.y - 11 * Math.sin(ang + 0.42)
+          );
+        };
+        arrow(p0, pA, 0x38bdf8, 3.5);
+        arrow(pA, pR, 0xfbbf24, 3.5);
+        arrow(p0, pR, 0x34d399, 4);
+        const dx = p0.x + (pR.x - p0.x) * animT;
+        const dy = p0.y + (pR.y - p0.y) * animT;
+        g.fillStyle(0xf8fafc, 1); g.fillCircle(dx, dy, 8);
+        g.lineStyle(3, 0x38bdf8, 1); g.strokeCircle(dx, dy, 8);
+      }
+
+      function drawCurrent() {
+        if (phaserScene) drawPhaser();
+        else drawFallback();
+      }
+
+      function animateDrone(cb) {
+        animT = 0;
+        const step = () => {
+          animT = Math.min(1, animT + 0.08);
+          drawCurrent();
+          if (animT < 1) requestAnimationFrame(step);
+          else if (cb) cb();
+        };
+        requestAnimationFrame(step);
+      }
+
+      function verify() {
+        const m = MISSIONS[mIdx];
+        const rx = m.ax + bx, ry = m.ay + by;
+        const fb = document.getElementById("fbBox");
+        animateDrone(() => {
+          if (rx === m.tx && ry === m.ty) {
+            playTone(true);
+            done[mIdx] = true;
+            const dc = done.filter(Boolean).length;
+            window.parent.postMessage({ type: "JJJ_MISSION_STEP", step: dc, total: MISSIONS.length }, "*");
+            fb.className = "fb ok";
+            fb.textContent = "✅ " + m.ok;
+            if (dc === MISSIONS.length && !allSent) {
+              allSent = true;
+              window.parent.postMessage({ type: "JJJ_MISSION_COMPLETE", score: 100 }, "*");
+            } else if (mIdx < MISSIONS.length - 1) {
+              setTimeout(() => { mIdx++; bx = 0; by = 0; fb.className = "fb"; updateUI(); }, 950);
+            }
+            updateUI();
+          } else {
+            playTone(false);
+            fb.className = "fb err";
+            fb.textContent = `Şu anki bileşke R = (${rx}, ${ry}), hedef ise (${m.tx}, ${m.ty}). x ve y bileşenlerini yeniden ayarla!`;
+            notifyResize();
+          }
+        });
+      }
+
+      function clamp(v) { return Math.max(-5, Math.min(5, v)); }
+      document.getElementById("bxMinus").onclick = () => { bx = clamp(bx - 1); updateUI(); };
+      document.getElementById("bxPlus").onclick = () => { bx = clamp(bx + 1); updateUI(); };
+      document.getElementById("byMinus").onclick = () => { by = clamp(by - 1); updateUI(); };
+      document.getElementById("byPlus").onclick = () => { by = clamp(by + 1); updateUI(); };
+      document.getElementById("btnZero").onclick = () => { bx = 0; by = 0; document.getElementById("fbBox").className = "fb"; updateUI(); };
+      document.getElementById("btnLaunch").onclick = verify;
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "ArrowLeft") { bx = clamp(bx - 1); updateUI(); }
+        else if (e.key === "ArrowRight") { bx = clamp(bx + 1); updateUI(); }
+        else if (e.key === "ArrowUp") { e.preventDefault(); by = clamp(by + 1); updateUI(); }
+        else if (e.key === "ArrowDown") { e.preventDefault(); by = clamp(by - 1); updateUI(); }
+        else if (e.key === "Enter") { verify(); }
+      });
+
+      function notifyResize() {
+        window.parent.postMessage({ type: "JJJ_RESIZE", height: Math.max(480, document.body.scrollHeight + 18) }, "*");
+      }
+
+      function initEngine() {
+        const mount = document.getElementById("gameMount");
+        if (window.Phaser && window.Phaser.Game) {
+          document.getElementById("engineTag").textContent = "Motor: Phaser 3.80";
+          new Phaser.Game({
+            type: Phaser.CANVAS,
+            width: W,
+            height: H,
+            parent: mount,
+            backgroundColor: "#0b1220",
+            scene: {
+              create: function () {
+                phaserScene = this;
+                this.gfx = this.add.graphics();
+                this.add.text(W - 30, OY - 18, "+x", { fontSize: "12px", color: "#94a3b8", fontStyle: "bold" });
+                this.add.text(OX + 6, 12, "+y", { fontSize: "12px", color: "#94a3b8", fontStyle: "bold" });
+                this.lblTarget = this.add.text(0, 0, "", { fontSize: "11px", color: "#a7f3d0", fontStyle: "bold" });
+                updateUI();
+              }
+            }
+          });
+        } else {
+          document.getElementById("engineTag").textContent = "Motor: Çevrimdışı Canvas 2D";
+          fallbackCanvas = document.createElement("canvas");
+          fallbackCanvas.width = W;
+          fallbackCanvas.height = H;
+          mount.appendChild(fallbackCanvas);
+          updateUI();
+        }
+      }
+
+      window.addEventListener("load", () => { initEngine(); setTimeout(notifyResize, 150); });
+    })();
+  </script>
+</body>
+</html>

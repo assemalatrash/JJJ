@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "unitKey": "G9-FIZ-U2A",
+    "grade": 9,
+    "subject": "Fizik",
+    "subjectId": "fiz",
+    "theme": "2. Ünite: Kuvvet ve Hareket",
+    "unitTitle": "2.1 Temel ve Türetilmiş Nicelikler — Değerlendirme Sınavı",
+    "outcomeCode": "FİZ.9.2.1",
+    "lang": "tr",
+    "schemaVersion": "4.4.0",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
+    "maxAttempts": 4,
+    "totalPoints": 100
+  },
+  "questions": [
+    {
+      "id": "Q1",
+      "type": "mcq",
+      "points": 15,
+      "prompt": "Aşağıdakilerden hangisi Uluslararası Birim Sistemi'nde (SI) yer alan <strong>7 temel nicelikten biri değildir</strong>?",
+      "options": [
+        "Işık şiddeti",
+        "Madde miktarı",
+        "Basınç",
+        "Akım şiddeti"
+      ],
+      "answerIndex": 2,
+      "hint": "KISA MUZ baş harflerini kontrol et.",
+      "explanation": "Basınç, kuvvetin yüzeye bölünmesiyle elde edilen türetilmiş bir niceliktir."
+    },
+    {
+      "id": "Q2",
+      "type": "mcq",
+      "points": 15,
+      "prompt": "Sıcaklık ve kütle niceliklerinin SI birimleri sırasıyla hangi seçenekte doğru verilmiştir?",
+      "options": [
+        "Kelvin ($\\text{K}$) – Kilogram ($\\text{kg}$)",
+        "Santigrat ($^\\circ\\text{C}$) – Gram ($\\text{g}$)",
+        "Kelvin ($\\text{K}$) – Gram ($\\text{g}$)",
+        "Santigrat ($^\\circ\\text{C}$) – Kilogram ($\\text{kg}$)"
+      ],
+      "answerIndex": 0,
+      "hint": "SI sisteminde gram ve Santigrat değil, kilogram ve Kelvin kullanılır.",
+      "explanation": "SI'da sıcaklığın birimi kelvin (K), kütlenin birimi kilogramdır (kg)."
+    },
+    {
+      "id": "Q3",
+      "type": "mcq",
+      "points": 20,
+      "prompt": "Bir laboratuvarda fotometre ve ampermetre kullanan bir araştırmacı sırasıyla hangi iki temel niceliği ölçmektedir?",
+      "options": [
+        "Sıcaklık ve uzunluk",
+        "Işık şiddeti ve akım şiddeti",
+        "Kütle ve zaman",
+        "Işık şiddeti ve kuvvet"
+      ],
+      "answerIndex": 1,
+      "hint": "Foto- ışıkla, amper- elektrik akımıyla ilgilidir.",
+      "explanation": "Fotometre ışık şiddetini (cd), ampermetre ise elektrik akım şiddetini (A) ölçer."
+    },
+    {
+      "id": "Q4",
+      "type": "tf",
+      "points": 15,
+      "prompt": "Özkütle ($\\frac{\\text{kg}}{\\text{m}^3}$) yalnızca kütle ve uzunluk temel niceliklerinden türetilmiş bir niceliktir.",
+      "answer": true,
+      "answerIndex": 0,
+      "hint": "Hacim ($\\text{m}^3$) uzunluğun küpüdür.",
+      "explanation": "Doğru! Özkütle = Kütle / Hacim olduğu için kg ve m temel birimlerinden türetilir."
+    },
+    {
+      "id": "Q5",
+      "type": "mcq",
+      "points": 15,
+      "prompt": "Aşağıdaki nicelik–ölçüm aracı eşleştirmelerinden hangisi <strong>yanlıştır</strong>?",
+      "options": [
+        "Zaman – Kronometre",
+        "Sıcaklık – Termometre",
+        "Kuvvet – Dinamometre",
+        "Kütle – Dinamometre"
+      ],
+      "answerIndex": 3,
+      "hint": "Dinamometre kuvveti (ve ağırlığı) ölçer; kütleyi değil!",
+      "explanation": "Kütle dinamometre ile değil, eşit kollu veya elektronik terazi ile ölçülür."
+    },
+    {
+      "id": "Q6",
+      "type": "mcq",
+      "points": 20,
+      "prompt": "Aşağıdaki gruplardan hangisinin <strong>tamamı türetilmiş niceliklerden</strong> oluşur?",
+      "options": [
+        "Alan, hacim, sürat, kuvvet",
+        "Kütle, alan, hacim, sürat",
+        "Zaman, enerji, basınç, kuvvet",
+        "Uzunluk, özkütle, kuvvet, enerji"
+      ],
+      "answerIndex": 0,
+      "hint": "KISA MUZ içindeki hiçbir niceliği barındırmayan grubu bul.",
+      "explanation": "Alan, hacim, sürat ve kuvvetin tamamı temel niceliklerden türetilmiş niceliklerdir."
+    }
+  ],
+  "assetManifest": [
+    {
+      "id": "g9_fiz_u2a",
+      "path": "assets/img/g9_fiz_u2a.webp",
+      "type": "image/webp"
+    }
+  ]
+}

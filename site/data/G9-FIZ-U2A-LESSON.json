@@ -1,0 +1,182 @@
+{
+  "meta": {
+    "unitKey": "G9-FIZ-U2A",
+    "grade": 9,
+    "subject": "Fizik",
+    "subjectId": "fiz",
+    "theme": "2. Ünite: Kuvvet ve Hareket",
+    "unitTitle": "2.1 Temel ve Türetilmiş Nicelikler",
+    "outcomeCode": "FİZ.9.2.1",
+    "lang": "tr",
+    "schemaVersion": "4.4.0",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır."
+  },
+  "cheatSheetHtml": "<h3>📌 2.1 Temel ve Türetilmiş Nicelikler — Hızlı Başvuru Kartı</h3><ul><li><strong>7 Temel Nicelik (KISA MUZ):</strong> <b>K</b>ütle ($\\text{kg}$), <b>I</b>şık şiddeti ($\\text{cd}$), <b>S</b>ıcaklık ($\\text{K}$), <b>A</b>kım şiddeti ($\\text{A}$), <b>M</b>adde miktarı ($\\text{mol}$), <b>U</b>zunluk ($\\text{m}$), <b>Z</b>aman ($\\text{s}$).</li><li><strong>Türetilmiş Nicelikler:</strong> En az iki temel niceliğin matematiksel ilişkisiyle tanımlanır: Alan ($\\text{m}^2$), Hacim ($\\text{m}^3$), Sürat ($\\frac{\\text{m}}{\\text{s}}$), Kuvvet ($\\text{N} = \\frac{\\text{kg}\\cdot\\text{m}}{\\text{s}^2}$), Özkütle ($\\frac{\\text{kg}}{\\text{m}^3}$).</li><li><strong>SI Birim Sistemi:</strong> Bilimsel ölçümlerde dünya genelinde ortak dil sağlar; sıcaklık birimi Santigrat değil <strong>Kelvin ($\\text{K}$)</strong> olarak kullanılır.</li></ul>",
+  "slides": [
+    {
+      "id": "L1",
+      "badge": "Giriş • Ölçme Bilimi",
+      "title": "Fizikte Neden Ortak Birim Sistemine İhtiyaç Duyarız?",
+      "img": "assets/img/g9_fiz_u2a.webp",
+      "contentHtml": "<p>Bir uzay aracının yakıt deposunu tasarlayan iki farklı ülkedeki mühendisler farklı uzunluk veya kütle birimleri kullanırsa ciddi hesaplama hataları doğar. Bu nedenle bilim insanları <strong>Uluslararası Birim Sistemi (SI)</strong> üzerinde uzlaşmıştır.</p><p>Fiziksel nicelikler ölçülme biçimlerine göre <strong>temel</strong> ve <strong>türetilmiş</strong> olmak üzere iki gruba ayrılır.</p>",
+      "activity": {
+        "type": "mcq",
+        "title": "SI Birim Sistemi Mantığı",
+        "prompt": "Uluslararası Birim Sistemi'nin (SI) bilim ve mühendislikte benimsenmesinin temel amacı aşağıdakilerden hangisidir?",
+        "options": [
+          "Her ülkenin kendi geleneksel ölçü birimini kullanmasını zorunlu kılmak",
+          "Dünya genelinde deney ve ölçümlerin aynı standartla tutarlı biçimde paylaşılmasını sağlamak",
+          "Yalnızca uzay araştırmalarında kullanılan özel cihazlar üretmek",
+          "Sıcaklık ölçümlerini yalnızca derece Santigrat ile sınırlamak"
+        ],
+        "answerIndex": 1,
+        "hint": "Farklı laboratuvarların aynı deney sonucunu karşılaştırabilmesi için ne gerekir?",
+        "explanation": "SI sistemi, dünyanın her yerindeki bilim insanlarının ölçümleri ortak ve tutarlı bir standartta ifade etmesini sağlar."
+      }
+    },
+    {
+      "id": "L2",
+      "badge": "Kural • KISA MUZ",
+      "title": "7 Temel Nicelik ve SI Birimleri (KISA MUZ)",
+      "contentHtml": "<p>Tek başına doğrudan tanımlanabilen ve başka niceliklere bağlı olmayan <strong>7 temel nicelik</strong> vardır. Baş harfleri <strong>KISA MUZ</strong> kısaltmasıyla kolayca akılda tutulur:</p>",
+      "tableHtml": "<table class=\"data-table\"><thead><tr><th>Temel Nicelik</th><th>Sembol</th><th>SI Birimi</th><th>Ölçüm Aracı</th></tr></thead><tbody><tr><td><strong>K</strong>ütle</td><td>$m$</td><td>kilogram ($\\text{kg}$)</td><td>Eşit kollu / Elektronik terazi</td></tr><tr><td><strong>I</strong>şık Şiddeti</td><td>$I$</td><td>kandela ($\\text{cd}$)</td><td>Fotometre</td></tr><tr><td><strong>S</strong>ıcaklık</td><td>$T$</td><td>kelvin ($\\text{K}$)</td><td>Termometre</td></tr><tr><td><strong>A</strong>kım Şiddeti</td><td>$i$</td><td>amper ($\\text{A}$)</td><td>Ampermetre</td></tr><tr><td><strong>M</strong>adde Miktarı</td><td>$n$</td><td>mol ($\\text{mol}$)</td><td>Hesaplama ile</td></tr><tr><td><strong>U</strong>zunluk</td><td>$l$</td><td>metre ($\\text{m}$)</td><td>Şerit metre / Kumpas</td></tr><tr><td><strong>Z</strong>aman</td><td>$t$</td><td>saniye ($\\text{s}$)</td><td>Kronometre</td></tr></tbody></table>",
+      "miniSandbox": {
+        "kind": "fiz_si_lab",
+        "title": "Mini Keşif: Temel ve Türetilmiş SI Birim Laboratuvarı"
+      },
+      "activity": {
+        "type": "mcq",
+        "title": "SI Sıcaklık Birimi Kontrolü",
+        "prompt": "Bir laboratuvar raporunda temel nicelikler SI birimleriyle yazılacaktır. Buna göre <strong>sıcaklık</strong> ve <strong>ışık şiddeti</strong> için hangi birim çifti kullanılmalıdır?",
+        "options": [
+          "Santigrat ($^\\circ\\text{C}$) ve Lümen ($\\text{lm}$)",
+          "Kelvin ($\\text{K}$) ve Kandela ($\\text{cd}$)",
+          "Fahrenhayt ($^\\circ\\text{F}$) ve Watt ($\\text{W}$)",
+          "Kelvin ($\\text{K}$) ve Amper ($\\text{A}$)"
+        ],
+        "answerIndex": 1,
+        "hint": "Mini Keşif aracında Sıcaklık ve Işık Şiddeti düğmelerine dokunarak SI birimlerini kontrol et.",
+        "explanation": "SI birim sisteminde sıcaklığın birimi kelvin (K), ışık şiddetinin birimi ise kandela (cd) olarak tanımlanır."
+      }
+    },
+    {
+      "id": "L3",
+      "badge": "Kural • Türetilmiş Nicelikler",
+      "title": "Türetilmiş Nicelikler Nasıl Oluşur?",
+      "contentHtml": "<p>Birden fazla temel niceliğin çarpımı veya bölümüyle elde edilen niceliklere <strong>türetilmiş nicelik</strong> denir. Örneğin bir cismin sürati, alınan uzunluğun geçen zamana bölünmesiyle ($\\frac{\\text{m}}{\\text{s}}$) bulunur.</p>",
+      "formulaBoxHtml": "Sürat: $\\frac{\\text{m}}{\\text{s}}$ &nbsp;•&nbsp; Özkütle: $\\frac{\\text{kg}}{\\text{m}^3}$ &nbsp;•&nbsp; Kuvvet: $1\\,\\text{N} = 1\\,\\frac{\\text{kg}\\cdot\\text{m}}{\\text{s}^2}$",
+      "miniSandbox": {
+        "kind": "fiz_si_lab",
+        "title": "Mini Keşif: Türetilmiş Birimlerin Temel Birimlere Ayrışımı"
+      },
+      "activity": {
+        "type": "sortBuckets",
+        "title": "Temel mi, Türetilmiş mi?",
+        "prompt": "Aşağıdaki fiziksel nicelikleri doğru kategoriye sürükle veya dokunarak yerleştir:",
+        "buckets": [
+          {
+            "id": "temel",
+            "label": "Temel Nicelik (KISA MUZ)"
+          },
+          {
+            "id": "turetilmis",
+            "label": "Türetilmiş Nicelik"
+          }
+        ],
+        "items": [
+          {
+            "id": "i1",
+            "text": "Akım şiddeti ($\\text{A}$)",
+            "bucket": "temel"
+          },
+          {
+            "id": "i2",
+            "text": "Kuvvet ($\\text{N}$)",
+            "bucket": "turetilmis"
+          },
+          {
+            "id": "i3",
+            "text": "Madde miktarı ($\\text{mol}$)",
+            "bucket": "temel"
+          },
+          {
+            "id": "i4",
+            "text": "Özkütle ($\\frac{\\text{kg}}{\\text{m}^3}$)",
+            "bucket": "turetilmis"
+          },
+          {
+            "id": "i5",
+            "text": "Zaman ($\\text{s}$)",
+            "bucket": "temel"
+          },
+          {
+            "id": "i6",
+            "text": "Hacim ($\\text{m}^3$)",
+            "bucket": "turetilmis"
+          }
+        ],
+        "hint": "KISA MUZ listesinde yer almayan her fiziksel nicelik türetilmiştir.",
+        "explanation": "Akım şiddeti, madde miktarı ve zaman temel (KISA MUZ); kuvvet, özkütle ve hacim ise türetilmiş niceliklerdir."
+      }
+    },
+    {
+      "id": "L4",
+      "badge": "Ölçüm Araçları",
+      "title": "Doğru Nicelik İçin Doğru Ölçüm Aracı",
+      "contentHtml": "<p>Günlük yaşamda sık karıştırılan iki nicelik <strong>kütle</strong> ve <strong>ağırlıktır</strong>. Kütle temel bir niceliktir ve <strong>terazi</strong> ile ölçülür; ağırlık ise bir kuvvettir (türetilmiş) ve <strong>dinamometre</strong> ile ölçülür.</p>",
+      "activity": {
+        "type": "matchPairs",
+        "title": "Nicelik – Ölçüm Aracı Eşleştirmesi",
+        "prompt": "Her fiziksel niceliği onu ölçen doğru araçla eşleştir:",
+        "pairs": [
+          {
+            "left": "Akım şiddeti ($\\text{A}$)",
+            "right": "Ampermetre"
+          },
+          {
+            "left": "Işık şiddeti ($\\text{cd}$)",
+            "right": "Fotometre"
+          },
+          {
+            "left": "Kuvvet ($\\text{N}$)",
+            "right": "Dinamometre"
+          },
+          {
+            "left": "Kütle ($\\text{kg}$)",
+            "right": "Eşit kollu terazi"
+          }
+        ],
+        "hint": "Kuvvetin dinamometre, ışık şiddetinin fotometre ile ölçüldüğünü hatırla.",
+        "explanation": "Akım ampermetre, ışık şiddeti fotometre, kuvvet dinamometre ve kütle terazi ile ölçülür."
+      }
+    },
+    {
+      "id": "L5",
+      "badge": "Sanal Laboratuvar",
+      "title": "SI Birimlerini Etkileşimli Simülasyonla Keşfet",
+      "contentHtml": "<p>Ölçüm kavramlarını pekiştirmek için aşağıdaki ücretsiz JavaLab mekanik ve ölçüm simülasyonlarını inceleyebilirsin.</p>",
+      "externalLab": {
+        "title": "JavaLab — Mekanik ve Ölçüm Simülasyonları",
+        "provider": "JavaLab",
+        "url": "https://javalab.org/en/category/mechanics_en/",
+        "prompt": "Simülasyon galerisinden kütle, uzunluk veya kuvvet ölçümüyle ilgili bir deneyi açıp birimlerin nasıl değiştiğini gözlemle."
+      },
+      "activity": {
+        "type": "tf",
+        "title": "Doğru mu, Yanlış mı?",
+        "prompt": "Ağırlık bir kuvvet türü olduğu için SI birimi newton ($\\text{N}$) olan <strong>türetilmiş</strong> bir niceliktir.",
+        "answer": true,
+        "answerIndex": 0,
+        "hint": "Ağırlık dinamometre ile ölçülür; KISA MUZ içinde yer alır mı?",
+        "explanation": "Doğru! Kütle temel bir nicelikken, ağırlık yer çekimi kuvveti olduğundan türetilmiş bir niceliktir ve birimi newtondur."
+      }
+    }
+  ],
+  "assetManifest": [
+    {
+      "id": "g9_fiz_u2a",
+      "path": "assets/img/g9_fiz_u2a.webp",
+      "type": "image/webp"
+    }
+  ]
+}

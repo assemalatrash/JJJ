@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "unitKey": "G9-FIZ-U2B",
+    "grade": 9,
+    "subject": "Fizik",
+    "subjectId": "fiz",
+    "theme": "2. Ünite: Kuvvet ve Hareket",
+    "unitTitle": "2.2 Skaler ve Vektörel Nicelikler — Alıştırmalar",
+    "outcomeCode": "FİZ.9.2.2",
+    "lang": "tr",
+    "schemaVersion": "4.4.0",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır."
+  },
+  "slides": [
+    {
+      "id": "P1",
+      "badge": "Alıştırma 1",
+      "title": "Skaler Toplama vs. Vektörel Toplama",
+      "contentHtml": "<p>Bir sepette $3\\,\\text{kg}$ elma ve $5\\,\\text{kg}$ armut vardır. Diğer yanda bir kutuya aynı doğrultuda zıt yönde $3\\,\\text{N}$ ve $5\\,\\text{N}$ kuvvet etki etmektedir.</p>",
+      "miniSandbox": {
+        "kind": "fiz_scalar_vector",
+        "title": "Mini Keşif: Kütle vs. Kuvvet Karşılaştırıcısı"
+      },
+      "activity": {
+        "type": "mcq",
+        "title": "Toplam Kütle ve Bileşke Kuvvet",
+        "prompt": "Sepetteki toplam meyve kütlesi ile kutuya etki eden bileşke kuvvetin büyüklüğü sırasıyla kaçtır?",
+        "options": [
+          "$8\\,\\text{kg}$ ve $8\\,\\text{N}$",
+          "$8\\,\\text{kg}$ ve $2\\,\\text{N}$",
+          "$2\\,\\text{kg}$ ve $8\\,\\text{N}$",
+          "$2\\,\\text{kg}$ ve $2\\,\\text{N}$"
+        ],
+        "answerIndex": 1,
+        "hint": "Kütle skaler olduğu için daima toplanır; zıt yönlü kuvvetler çıkarılır.",
+        "explanation": "Kütle skalerdir: 3 + 5 = 8 kg. Zıt yönlü kuvvetler vektöreldir: 5 − 3 = 2 N."
+      }
+    },
+    {
+      "id": "P2",
+      "badge": "Alıştırma 2",
+      "title": "Sürat ve Hız Ayrımı",
+      "contentHtml": "<p>Bir drone Kuzey yönünde $12\\,\\frac{\\text{m}}{\\text{s}}$ ile uçmaktadır.</p>",
+      "activity": {
+        "type": "mcq",
+        "title": "Yön Belirtilince Ne Değişir?",
+        "prompt": "\"Kuzey yönünde $12\\,\\frac{\\text{m}}{\\text{s}}$\" ifadesi aşağıdaki niceliklerden hangisini tanımlar?",
+        "options": [
+          "Yalnızca sürat (skaler)",
+          "Hız (vektörel)",
+          "Alınan yol (skaler)",
+          "Kütle (skaler)"
+        ],
+        "answerIndex": 1,
+        "hint": "Sayı + birim + yön birlikte verilmiş!",
+        "explanation": "Yön bilgisi (Kuzey) içerdiği için bu ifade vektörel bir nicelik olan hızı tanımlar."
+      }
+    },
+    {
+      "id": "P3",
+      "badge": "Alıştırma 3",
+      "title": "Doğrultu ve Yön",
+      "contentHtml": "<p>Doğu-Batı doğrultusundaki bir yolda iki araç ters yönde hareket ediyor.</p>",
+      "activity": {
+        "type": "tf",
+        "title": "Doğrultu Aynı Olabilir mi?",
+        "prompt": "Zıt yönlü iki vektör aynı doğrultu üzerinde bulunabilir.",
+        "answer": true,
+        "answerIndex": 0,
+        "hint": "Doğu ve Batı zıt yönlerdir ama aynı Doğu-Batı doğrultusundadır.",
+        "explanation": "Doğru! Aynı doğru üzerinde (aynı doğrultuda) iki zıt yön (örneğin Doğu ve Batı) vardır."
+      }
+    },
+    {
+      "id": "P4",
+      "badge": "Alıştırma 4",
+      "title": "Eşleştirme",
+      "contentHtml": "<p>Günlük cümleleri skaler veya vektörel niceliklerle eşleştir.</p>",
+      "activity": {
+        "type": "matchPairs",
+        "title": "Cümle – Nicelik Türü",
+        "prompt": "Her ifadeyi ait olduğu nicelik grubuyla eşleştir:",
+        "pairs": [
+          {
+            "left": "Derin dondurucu $255\\,\\text{K}$",
+            "right": "Skaler (Sıcaklık)"
+          },
+          {
+            "left": "Kuzeye doğru $60\\,\\text{N}$ çekme",
+            "right": "Vektörel (Kuvvet)"
+          },
+          {
+            "left": "Koşu süresi $45\\,\\text{s}$",
+            "right": "Skaler (Zaman)"
+          },
+          {
+            "left": "Yerin merkezine doğru $500\\,\\text{N}$",
+            "right": "Vektörel (Ağırlık)"
+          }
+        ],
+        "hint": "Yön ifadesi taşıyanlar vektöreldir.",
+        "explanation": "Sıcaklık ve zaman skaler; kuvvet ve yer çekimi kaynaklı ağırlık vektörel niceliklerdir."
+      }
+    }
+  ],
+  "assetManifest": [
+    {
+      "id": "g9_fiz_u2b",
+      "path": "assets/img/g9_fiz_u2b.webp",
+      "type": "image/webp"
+    }
+  ]
+}

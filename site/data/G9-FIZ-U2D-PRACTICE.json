@@ -1,0 +1,112 @@
+{
+  "meta": {
+    "unitKey": "G9-FIZ-U2D",
+    "grade": 9,
+    "subject": "Fizik",
+    "subjectId": "fiz",
+    "theme": "2. Ünite: Kuvvet ve Hareket",
+    "unitTitle": "2.4 Doğadaki Temel Kuvvetler — Alıştırmalar",
+    "outcomeCode": "FİZ.9.2.5",
+    "lang": "tr",
+    "schemaVersion": "4.4.0",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır."
+  },
+  "slides": [
+    {
+      "id": "P1",
+      "badge": "Alıştırma 1",
+      "title": "Şiddet Sıralaması",
+      "contentHtml": "<p>Doğadaki dört temel kuvveti en güçlüden en zayıfa doğru sıralayalım.</p>",
+      "miniSandbox": {
+        "kind": "fiz_forces_4",
+        "title": "Mini Keşif: Şiddet Çubuğunu Kıyasla"
+      },
+      "activity": {
+        "type": "mcq",
+        "title": "En Güçlü ve En Zayıf",
+        "prompt": "Doğadaki dört temel kuvvetin <strong>en güçlüsü</strong> ve <strong>en zayıfı</strong> sırasıyla hangileridir?",
+        "options": [
+          "Kütle çekim – Zayıf nükleer",
+          "Güçlü nükleer – Kütle çekim",
+          "Elektromanyetik – Kütle çekim",
+          "Güçlü nükleer – Zayıf nükleer"
+        ],
+        "answerIndex": 1,
+        "hint": "Sıralama: Güçlü Nükleer > Elektromanyetik > Zayıf Nükleer > Kütle Çekim.",
+        "explanation": "Atom çekirdeğindeki güçlü nükleer kuvvet en şiddetli, kütle çekim kuvveti ise en zayıf temel kuvvettir."
+      }
+    },
+    {
+      "id": "P2",
+      "badge": "Alıştırma 2",
+      "title": "Menzile Göre Sınıflandırma",
+      "contentHtml": "<p>Temel kuvvetleri etki menzillerine göre iki gruba ayıralım.</p>",
+      "activity": {
+        "type": "sortBuckets",
+        "title": "Kısa Menzilli mi, Sonsuz Menzilli mi?",
+        "prompt": "Her temel kuvveti doğru menzil grubuna yerleştir:",
+        "buckets": [
+          {
+            "id": "kisa",
+            "label": "Çok Kısa Menzilli (Çekirdek Ölçeği)"
+          },
+          {
+            "id": "sonsuz",
+            "label": "Sonsuz Menzilli"
+          }
+        ],
+        "items": [
+          {
+            "id": "f1",
+            "text": "Güçlü Nükleer Kuvvet",
+            "bucket": "kisa"
+          },
+          {
+            "id": "f2",
+            "text": "Elektromanyetik Kuvvet",
+            "bucket": "sonsuz"
+          },
+          {
+            "id": "f3",
+            "text": "Zayıf Nükleer Kuvvet",
+            "bucket": "kisa"
+          },
+          {
+            "id": "f4",
+            "text": "Kütle Çekim Kuvveti",
+            "bucket": "sonsuz"
+          }
+        ],
+        "hint": "Adında 'Nükleer' geçen iki kuvvet yalnızca atom çekirdeği boyutunda etkilidir.",
+        "explanation": "Güçlü ve zayıf nükleer kuvvetler çok kısa menzilli; elektromanyetik ve kütle çekim kuvvetleri sonsuz menzillidir."
+      }
+    },
+    {
+      "id": "P3",
+      "badge": "Alıştırma 3",
+      "title": "Günlük Yaşamda Elektromanyetik Kuvvet",
+      "contentHtml": "<p>Saçımızı taradıktan sonra tarağın küçük kâğıt parçalarını çekmesi ve ayakkabımızın yerle sürtünmesi aynı temel kuvvetten kaynaklanır.</p>",
+      "activity": {
+        "type": "mcq",
+        "title": "Hangi Temel Kuvvet?",
+        "prompt": "Yukarıda anlatılan olayların temelinde hangi kuvvet yer alır?",
+        "options": [
+          "Güçlü nükleer kuvvet",
+          "Zayıf nükleer kuvvet",
+          "Elektromanyetik kuvvet",
+          "Kütle çekim kuvveti"
+        ],
+        "answerIndex": 2,
+        "hint": "Elektrik yükleri ve atomlar arası temas kuvvetleri hangi gruptadır?",
+        "explanation": "Elektriklenme, manyetizma ve yüzeyler arası sürtünmenin tümü elektromanyetik kuvvet kaynaklıdır."
+      }
+    }
+  ],
+  "assetManifest": [
+    {
+      "id": "g9_fiz_u2d",
+      "path": "assets/img/g9_fiz_u2d.webp",
+      "type": "image/webp"
+    }
+  ]
+}

@@ -8,7 +8,7 @@ window.PLATFORM_CONFIG = {
   BRAND_NAME: "JJJ",
   PLATFORM_TITLE: "JJJ — Etkileşimli Öğrenme ve Macera Platformu",
   COPYRIGHT_TEXT: "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
-  VERSION: "4.3.0-JJJ-TR",
+  VERSION: "4.4.0-JJJ-TR",
 
   // GitHub Deposu Ayarları (Kendi GitHub kullanıcı adınızı ve depo adınızı buraya yazın)
   GITHUB_OWNER: "KULLANICI_ADINIZ",
@@ -35,7 +35,7 @@ window.PLATFORM_CONFIG = {
   // Aktif Sınıf Kapsamı (Yalnızca içeriği mevcut olan aktif sınıflar gösterilir)
   GRADES: [
     { id: "4", label: "4. Sınıf", level: "İlkokul (2026–2027 Güncel Müfredat)", icon: "🚀", badge: "8 Ders • 56 Ünite Aktif" },
-    { id: "9", label: "9. Sınıf", level: "Lise (Türkiye Yüzyılı Maarif Modeli)", icon: "🎓", badge: "Matematik • 1 Ünite Aktif" }
+    { id: "9", label: "9. Sınıf", level: "Lise (Türkiye Yüzyılı Maarif Modeli)", icon: "🎓", badge: "Matematik & Fizik • 6 Ünite Aktif" }
   ],
 
   // Dersler (Yalnızca içeriği mevcut aktif dersler; İngilizce ve Arapça kendi dil ve ses motorunu destekler)
@@ -51,7 +51,8 @@ window.PLATFORM_CONFIG = {
       { id: "TRF", name: "Trafik Güvenliği", icon: "🚦", color: "#ef4444", lang: "tr" }
     ],
     "9": [
-      { id: "MAT", name: "Matematik", icon: "🧮", color: "#f59e0b", lang: "tr" }
+      { id: "MAT", name: "Matematik", icon: "🧮", color: "#f59e0b", lang: "tr" },
+      { id: "FIZ", name: "Fizik", icon: "⚛️", color: "#06b6d4", lang: "tr" }
     ]
   },
 

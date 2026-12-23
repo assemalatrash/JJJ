@@ -1,0 +1,146 @@
+{
+  "meta": {
+    "unitKey": "G9-FIZ-U2B",
+    "grade": 9,
+    "subject": "Fizik",
+    "subjectId": "fiz",
+    "theme": "2. Ünite: Kuvvet ve Hareket",
+    "unitTitle": "2.2 Skaler ve Vektörel Nicelikler",
+    "outcomeCode": "FİZ.9.2.2",
+    "lang": "tr",
+    "schemaVersion": "4.4.0",
+    "copyright": "© 2026 Assem Alatrassh. Tüm hakları saklıdır."
+  },
+  "cheatSheetHtml": "<h3>📌 2.2 Skaler ve Vektörel Nicelikler — Hızlı Başvuru Kartı</h3><ul><li><strong>Skaler Nicelik:</strong> Yalnızca <em>sayısal değer + birim</em> ile tam tanımlanır (yön gerekmez). Örnek: Kütle, zaman, sıcaklık, uzunluk, hacim, özkütle, enerji, alınan yol, sürat.</li><li><strong>Vektörel Nicelik:</strong> <em>Sayısal değer + birim + yön</em> gerektirir; üzerinde ok işaretiyle ($\\vec{F}$, $\\vec{v}$, $\\vec{x}$) gösterilir. Örnek: Kuvvet, hız, konum, yer değiştirme, ivme, ağırlık.</li><li><strong>Ortak Özellik:</strong> Hem skaler hem vektörel niceliklerin sayısal bir büyüklüğü ve birimi vardır.</li></ul>",
+  "slides": [
+    {
+      "id": "L1",
+      "badge": "Giriş • Yönün Önemi",
+      "title": "Sadece Sayı ve Birim Her Zaman Yeterli midir?",
+      "img": "assets/img/g9_fiz_u2b.webp",
+      "contentHtml": "<p>\"Çantamın kütlesi $4\\,\\text{kg}$\" dediğimizde bilgi eksiksizdir; çantanın hangi yöne baktığı kütleyi değiştirmez. Ancak \"Masayı $20\\,\\text{N}$ kuvvetle ittim\" dediğimizde masanın nereye gideceğini bilmek için <strong>yön</strong> bilgisi şarttır!</p>",
+      "activity": {
+        "type": "mcq",
+        "title": "Yön Bilgisi Gerektiren Durum",
+        "prompt": "Bir kaptana limandan ayrılırken aşağıdaki bilgilerden hangisi verildiğinde <strong>yön</strong> belirtilmeden eksiksiz anlaşılır?",
+        "options": [
+          "Geminin yakıt deposundaki kütle $12\\,000\\,\\text{kg}$'dır.",
+          "Gemiyi iten akıntı kuvveti $500\\,\\text{N}$'dur.",
+          "Geminin yer değiştirmesi $3\\,\\text{km}$'dir.",
+          "Geminin hızı $15\\,\\frac{\\text{m}}{\\text{s}}$'dir."
+        ],
+        "answerIndex": 0,
+        "hint": "Kütle skaler midir, vektörel midir?",
+        "explanation": "Kütle skaler bir nicelik olduğu için yalnızca sayı ve birimle eksiksiz tanımlanır; kuvvet, yer değiştirme ve hız yön gerektirir."
+      }
+    },
+    {
+      "id": "L2",
+      "badge": "Karşılaştırma • Skaler vs. Vektörel",
+      "title": "Skaler ve Vektörel Niceliklerin Benzerlik ve Farkları",
+      "contentHtml": "<p>İki nicelik türünün de <strong>büyüklüğü</strong> ve <strong>birimi</strong> vardır. En kritik fark, vektörel niceliklerin <strong>yön</strong> taşıması ve toplama/çıkarma işlemlerinin yöne bağlı olmasıdır.</p>",
+      "tableHtml": "<table class=\"data-table\"><thead><tr><th>Özellik</th><th>Skaler Nicelik</th><th>Vektörel Nicelik</th></tr></thead><tbody><tr><td>Büyüklük &amp; Birim</td><td>Var</td><td>Var</td></tr><tr><td>Yön &amp; Doğrultu</td><td>Yok</td><td>Var (zorunlu)</td></tr><tr><td>Toplama Kuralı</td><td>Doğrudan aritmetik toplama</td><td>Yöne bağlı (vektörel toplama)</td></tr><tr><td>Örnekler</td><td>Kütle, zaman, sıcaklık, alınan yol, sürat, enerji</td><td>Kuvvet, ağırlık, hız, konum, yer değiştirme, ivme</td></tr></tbody></table>",
+      "miniSandbox": {
+        "kind": "fiz_scalar_vector",
+        "title": "Mini Keşif: Skaler ve Vektörel Toplama Farkını Dene"
+      },
+      "activity": {
+        "type": "mcq",
+        "title": "Zıt Yönlü Kuvvetler",
+        "prompt": "Aynı cisme Doğu yönünde $8\\,\\text{N}$ ve Batı yönünde $5\\,\\text{N}$ büyüklüğünde iki kuvvet uygulanıyor. Bileşke kuvvetin büyüklüğü ve yönü nedir?",
+        "options": [
+          "$13\\,\\text{N}$, Doğu",
+          "$3\\,\\text{N}$, Doğu",
+          "$3\\,\\text{N}$, Batı",
+          "$13\\,\\text{N}$, Batı"
+        ],
+        "answerIndex": 1,
+        "hint": "Yukarıdaki Mini Keşif aracında 8 ve 5 değerlerini seçip 'Zıt Yön' düğmesine bas!",
+        "explanation": "Kuvvet vektöreldir; zıt yönlü olduklarında büyükten küçük çıkarılır (8 − 5 = 3 N) ve büyük kuvvetin (Doğu) yönü alınır."
+      }
+    },
+    {
+      "id": "L3",
+      "badge": "Sınıflandırma",
+      "title": "Nicelikleri Skaler ve Vektörel Olarak Ayıralım",
+      "contentHtml": "<p>Not: <strong>7 temel niceliğin tamamı skalerdir!</strong> Ancak her skaler nicelik temel değildir (örneğin hacim, özkütle, enerji ve sürat hem türetilmiş hem skalerdir).</p>",
+      "activity": {
+        "type": "sortBuckets",
+        "title": "Skaler mi, Vektörel mi?",
+        "prompt": "Aşağıdaki nicelikleri doğru kutuya yerleştir:",
+        "buckets": [
+          {
+            "id": "skaler",
+            "label": "Skaler Nicelik"
+          },
+          {
+            "id": "vektorel",
+            "label": "Vektörel Nicelik"
+          }
+        ],
+        "items": [
+          {
+            "id": "s1",
+            "text": "Sıcaklık ($300\\,\\text{K}$)",
+            "bucket": "skaler"
+          },
+          {
+            "id": "s2",
+            "text": "Yer değiştirme ($\\Delta\\vec{x}$)",
+            "bucket": "vektorel"
+          },
+          {
+            "id": "s3",
+            "text": "Sürat ($v$)",
+            "bucket": "skaler"
+          },
+          {
+            "id": "s4",
+            "text": "Kuvvet ($\\vec{F}$)",
+            "bucket": "vektorel"
+          },
+          {
+            "id": "s5",
+            "text": "Alınan yol ($x$)",
+            "bucket": "skaler"
+          },
+          {
+            "id": "s6",
+            "text": "İvme ($\\vec{a}$)",
+            "bucket": "vektorel"
+          }
+        ],
+        "hint": "Yönü belirtilmesi gerekenler vektörel, gerekmeyenler skalerdir.",
+        "explanation": "Sıcaklık, sürat ve alınan yol skaler; yer değiştirme, kuvvet ve ivme vektörel niceliklerdir."
+      }
+    },
+    {
+      "id": "L4",
+      "badge": "Sanal Deney • PhET",
+      "title": "Halat Çekme ile Vektörel Kuvvetleri Gözlemle",
+      "contentHtml": "<p>PhET'in Türkçe <strong>Kuvvet ve Hareket: Temel Kavramlar</strong> simülasyonundaki halat çekme (Net Kuvvet) bölümünde aynı ve zıt yönlü kuvvetlerin bileşkesini dene!</p>",
+      "externalLab": {
+        "title": "PhET — Kuvvet ve Hareket: Temel Kavramlar (Türkçe)",
+        "provider": "PhET",
+        "url": "https://phet.colorado.edu/tr/simulations/forces-and-motion-basics",
+        "prompt": "Halat çekme oyununda sol ve sağ tarafa farklı kuvvetler yerleştirerek bileşke kuvvetin sıfır olduğu denge durumunu oluştur."
+      },
+      "activity": {
+        "type": "tf",
+        "title": "Kritik Kavram Kontrolü",
+        "prompt": "Bütün temel nicelikler skalerdir; ancak skaler olan her nicelik temel nicelik olmak zorunda değildir.",
+        "answer": true,
+        "answerIndex": 0,
+        "hint": "Enerji veya sürat skalerdir ama KISA MUZ içinde yer alır mı?",
+        "explanation": "Doğru! KISA MUZ'daki 7 temel niceliğin tamamı skalerdir; enerji, hacim ve sürat gibi nicelikler ise türetilmiş skalerlerdir."
+      }
+    }
+  ],
+  "assetManifest": [
+    {
+      "id": "g9_fiz_u2b",
+      "path": "assets/img/g9_fiz_u2b.webp",
+      "type": "image/webp"
+    }
+  ]
+}
