@@ -886,6 +886,7 @@ window.AssemEngine = (function () {
         return { text: ttsCfg, lang: "en-US", label: "Dinle / Listen", audioSrc: "" };
       }
       return {
+    attachFreeMathSandbox,
         text: ttsCfg.text || "",
         lang: ttsCfg.lang || "en-US",
         label: ttsCfg.label || "Dinle / Listen",
@@ -2022,7 +2023,11 @@ window.AssemEngine = (function () {
     s = s.replace(/`([^`<]+)`/g, "<code>$1</code>");
     s = s.replace(/\$\$([\s\S]+?)\$\$/g, (_, tex) => renderKatexSafe(tex, true));
     s = s.replace(/\\\(([\s\S]+?)\\\)/g, (_, tex) => renderKatexSafe(tex, false));
-    s = s.replace(/(?<!\\)\$([^$\n<>]+?)\$/g, (_, tex) => renderKatexSafe(tex, false));
+    s = s.replace(/(?<!\\)\$([^$\n]+?)\$/g, (full, tex) => {
+      if (/<\/?[a-zA-Z][a-zA-Z0-9]*\b[^>]*>/.test(tex)) return full;
+      const cleanTex = tex.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+      return renderKatexSafe(cleanTex, false);
+    });
 
     const parts = s.split(/(<span class="katex[\s\S]*?<\/span>|<svg[\s\S]*?<\/svg>|<bdi[\s\S]*?<\/bdi>|<code[\s\S]*?<\/code>|<[^>]+>)/gi);
     s = parts.map(part => {
@@ -4512,6 +4517,101 @@ window.AssemEngine = (function () {
       if (t) spawnSparkleBurst(e);
     });
   });
+
+
+  // Free Math Sandbox / Hesaplama Tahtası (v4.1)
+  function attachFreeMathSandbox(containerEl, opts) {
+    if (!containerEl || containerEl.querySelector(".free-sandbox-wrap")) return;
+    const o = opts || {};
+    const wrap = document.createElement("div");
+    wrap.className = "free-sandbox-wrap";
+    const id = "fsb_" + Math.random().toString(36).slice(2, 8);
+    wrap.innerHTML = `
+      <div class="fsb-bar">
+        <button type="button" class="btn btn-outline btn-sm fsb-toggle" id="${id}_btn">🧮 Serbest Hesaplama Tahtası (Sandbox)</button>
+        <a href="https://www.geogebra.org/calculator" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">↗️ GeoGebra Aç</a>
+      </div>
+      <div class="fsb-panel" id="${id}_panel" style="display:none;">
+        <div class="fsb-head">İşlemini buraya yazarak anlık hesapla ve kontrol et (örnek: <code>(2^3 * 4^-1) / 2</code> veya <code>sqrt(18) * sqrt(8)</code>):</div>
+        <div class="fsb-quick">
+          <button type="button" class="fsb-key" data-ins="sqrt()">√( )</button>
+          <button type="button" class="fsb-key" data-ins="cbrt()">∛( )</button>
+          <button type="button" class="fsb-key" data-ins="^">xⁿ (^)</button>
+          <button type="button" class="fsb-key" data-ins="10^">10ⁿ</button>
+          <button type="button" class="fsb-key" data-ins="( )">( )</button>
+          <button type="button" class="fsb-key" data-ins="/">Kesir (/)</button>
+          <button type="button" class="fsb-key" data-ins=" * ">×</button>
+        </div>
+        <div class="fsb-row">
+          <input type="text" class="text-input fsb-input" id="${id}_inp" placeholder="İşlem yaz... örn: 3^2 + sqrt(49)" />
+          <button type="button" class="btn btn-primary btn-sm" id="${id}_eval">Hesapla</button>
+          <button type="button" class="btn btn-outline btn-sm" id="${id}_clr">Temizle</button>
+        </div>
+        <div class="fsb-preview" id="${id}_out">Sonuç burada görünecek...</div>
+        <div class="fsb-hist" id="${id}_hist"></div>
+      </div>
+    `;
+    containerEl.appendChild(wrap);
+    const btn = wrap.querySelector(`#${id}_btn`);
+    const panel = wrap.querySelector(`#${id}_panel`);
+    const inp = wrap.querySelector(`#${id}_inp`);
+    const out = wrap.querySelector(`#${id}_out`);
+    const hist = wrap.querySelector(`#${id}_hist`);
+    btn.onclick = () => {
+      const open = panel.style.display === "none";
+      panel.style.display = open ? "block" : "none";
+      btn.textContent = open ? "🧮 Hesaplama Tahtasını Gizle" : "🧮 Serbest Hesaplama Tahtası (Sandbox)";
+    };
+    wrap.querySelectorAll(".fsb-key").forEach(k => {
+      k.onclick = () => {
+        const ins = k.dataset.ins || "";
+        const pos = inp.selectionStart != null ? inp.selectionStart : inp.value.length;
+        inp.value = inp.value.slice(0, pos) + ins + inp.value.slice(pos);
+        inp.focus();
+      };
+    });
+    function safeEval(expr) {
+      let e = String(expr || "").trim()
+        .replace(/,/g, ".")
+        .replace(/·|×/g, "*")
+        .replace(/÷/g, "/")
+        .replace(/−/g, "-")
+        .replace(/√\s*\(/g, "Math.sqrt(")
+        .replace(/√(\d+(\.\d+)?)/g, "Math.sqrt($1)")
+        .replace(/sqrt\s*\(/gi, "Math.sqrt(")
+        .replace(/cbrt\s*\(/gi, "Math.cbrt(")
+        .replace(/∛\s*\(/g, "Math.cbrt(")
+        .replace(/∛(\d+(\.\d+)?)/g, "Math.cbrt($1)")
+        .replace(/abs\s*\(/gi, "Math.abs(")
+        .replace(/\^/g, "**");
+      if (!/^[0-9+\-*/().\sA-Za-z_]+$/.test(e)) throw new Error("Geçersiz karakter");
+      const stripped = e.replace(/Math\.(sqrt|cbrt|abs)/g, "");
+      if (/[A-Za-z_]/.test(stripped)) throw new Error("Desteklenmeyen ifade");
+      // eslint-disable-next-line no-new-func
+      const val = Function('"use strict"; return (' + e + ')')();
+      if (typeof val !== "number" || !Number.isFinite(val)) throw new Error("Tanımsız sonuç");
+      return val;
+    }
+    function runEval() {
+      const raw = inp.value.trim();
+      if (!raw) return;
+      try {
+        const v = safeEval(raw);
+        const pretty = Number.isInteger(v) ? String(v) : Number(v.toFixed(6)).toString().replace(".", ",");
+        out.innerHTML = `<span class="fsb-expr">${formatMathHtml(raw)}</span> = <strong class="fsb-res">${pretty}</strong>`;
+        const row = document.createElement("div");
+        row.className = "fsb-hist-item";
+        row.innerHTML = `${formatMathHtml(raw)} = <strong>${pretty}</strong>`;
+        hist.prepend(row);
+        while (hist.children.length > 5) hist.lastChild.remove();
+      } catch (err) {
+        out.innerHTML = `<span style="color:#fca5a5;">⚠️ İfadeyi kontrol et: ${escapeHtml(err.message)}</span>`;
+      }
+    }
+    wrap.querySelector(`#${id}_eval`).onclick = runEval;
+    inp.addEventListener("keydown", ev => { if (ev.key === "Enter") { ev.preventDefault(); runEval(); } });
+    wrap.querySelector(`#${id}_clr`).onclick = () => { inp.value = ""; out.textContent = "Sonuç burada görünecek..."; hist.innerHTML = ""; };
+  }
 
   return {
     sfx,

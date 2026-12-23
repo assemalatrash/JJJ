@@ -131,11 +131,13 @@
         "buckets": [
           {
             "id": "pos",
-            "title": "Pozitif (+)"
+            "title": "Pozitif (+)",
+            "label": "Pozitif (+)"
           },
           {
             "id": "neg",
-            "title": "Negatif (−)"
+            "title": "Negatif (−)",
+            "label": "Negatif (−)"
           }
         ],
         "items": [
@@ -395,7 +397,7 @@
       "badge": "Alıştırma 10 / 16 • Sayısal Hesap",
       "title": "Çift ve Tek Dereceli Kök Hesabı",
       "funIntro": "Çift derecede mutlak değer kalkanı aktif, tek derecede işaret serbest! Sonucu tek seferde bul.",
-      "svgHtml": "<svg viewBox=\"0 0 760 190\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Çift ve tek dereceli kök kuralı\">\n  <rect x=\"6\" y=\"6\" width=\"748\" height=\"178\" rx=\"16\" fill=\"#0f172a\" stroke=\"#334155\" stroke-width=\"2\"/>\n  <text x=\"380\" y=\"34\" text-anchor=\"middle\" fill=\"#e2e8f0\" font-size=\"15\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">Kök Dışına Çıkarma: Çift Derece ile Tek Derece Farkı</text>\n  <rect x=\"34\" y=\"56\" width=\"332\" height=\"106\" rx=\"12\" fill=\"#1e293b\" stroke=\"#38bdf8\" stroke-width=\"1.5\"/>\n  <text x=\"200\" y=\"88\" text-anchor=\"middle\" fill=\"#38bdf8\" font-size=\"14\" font-weight=\"800\" font-family=\"system-ui, sans-serif\">Çift Derece (2, 4, 6, ...)</text>\n  <text x=\"200\" y=\"120\" text-anchor=\"middle\" fill=\"#f8fafc\" font-size=\"20\" font-weight=\"800\" font-family=\"Georgia, serif\">²ᵏ√(x²ᵏ) = |x|</text>\n  <text x=\"200\" y=\"146\" text-anchor=\"middle\" fill=\"#93c5fd\" font-size=\"12\" font-family=\"system-ui, sans-serif\">Sonuç asla negatif olamaz!</text>\n  <rect x=\"394\" y=\"56\" width=\"332\" height=\"106\" rx=\"12\" fill=\"#1e293b\" stroke=\"#fbbf24\" stroke-width=\"1.5\"/>\n  <text x=\"560\" y=\"88\" text-anchor=\"middle\" fill=\"#fbbf24\" font-size=\"14\" font-weight=\"800\" font-family=\"system-ui, sans-serif\">Tek Derece (3, 5, 7, ...)</text>\n  <text x=\"560\" y=\"120\" text-anchor=\"middle\" fill=\"#f8fafc\" font-size=\"20\" font-weight=\"800\" font-family=\"Georgia, serif\">²ᵏ⁺¹√(x²ᵏ⁺¹) = x</text>\n  <text x=\"560\" y=\"146\" text-anchor=\"middle\" fill=\"#fde68a\" font-size=\"12\" font-family=\"system-ui, sans-serif\">İşaret aynen dışarı çıkar!</text>\n</svg>",
+      "svgHtml": "<svg viewBox=\"0 0 760 200\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Çift ve tek dereceli kök kuralı\">\n  <rect x=\"6\" y=\"6\" width=\"748\" height=\"188\" rx=\"16\" fill=\"#0f172a\" stroke=\"#334155\" stroke-width=\"2\"/>\n  <text x=\"380\" y=\"34\" text-anchor=\"middle\" fill=\"#e2e8f0\" font-size=\"16\" font-weight=\"700\" font-family=\"system-ui, sans-serif\">Kök Dışına Çıkarma: Çift Derece ile Tek Derece Farkı</text>\n\n  <rect x=\"30\" y=\"54\" width=\"336\" height=\"122\" rx=\"12\" fill=\"#1e293b\" stroke=\"#38bdf8\" stroke-width=\"1.5\"/>\n  <text x=\"198\" y=\"80\" text-anchor=\"middle\" fill=\"#38bdf8\" font-size=\"14\" font-weight=\"800\" font-family=\"system-ui, sans-serif\">Çift Derece (2, 4, 6, ...)</text>\n  <g transform=\"translate(100,90)\">\n    <text x=\"16\" y=\"21\" text-anchor=\"middle\" fill=\"#fbbf24\" font-size=\"14\" font-weight=\"800\" font-family=\"Georgia, serif\">2k</text>\n    <path d=\"M 10 30 L 20 30 L 30 48 L 42 8 L 96 8\" fill=\"none\" stroke=\"#f8fafc\" stroke-width=\"2.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n    <text x=\"64\" y=\"40\" text-anchor=\"middle\" fill=\"#f8fafc\" font-size=\"25\" font-weight=\"800\" font-family=\"Georgia, serif\">x</text>\n    <text x=\"82\" y=\"26\" text-anchor=\"middle\" fill=\"#38bdf8\" font-size=\"14\" font-weight=\"800\" font-family=\"Georgia, serif\">2k</text>\n    <text x=\"136\" y=\"39\" text-anchor=\"middle\" fill=\"#5eead4\" font-size=\"24\" font-weight=\"800\" font-family=\"Georgia, serif\">= |x|</text>\n  </g>\n  <text x=\"198\" y=\"160\" text-anchor=\"middle\" fill=\"#93c5fd\" font-size=\"13\" font-family=\"system-ui, sans-serif\">Sonuç asla negatif olamaz!</text>\n\n  <rect x=\"394\" y=\"54\" width=\"336\" height=\"122\" rx=\"12\" fill=\"#1e293b\" stroke=\"#fbbf24\" stroke-width=\"1.5\"/>\n  <text x=\"562\" y=\"80\" text-anchor=\"middle\" fill=\"#fbbf24\" font-size=\"14\" font-weight=\"800\" font-family=\"system-ui, sans-serif\">Tek Derece (3, 5, 7, ...)</text>\n  <g transform=\"translate(450,90)\">\n    <text x=\"20\" y=\"20\" text-anchor=\"middle\" fill=\"#fbbf24\" font-size=\"12\" font-weight=\"800\" font-family=\"Georgia, serif\">2k+1</text>\n    <path d=\"M 22 30 L 32 30 L 42 48 L 54 8 L 122 8\" fill=\"none\" stroke=\"#f8fafc\" stroke-width=\"2.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n    <text x=\"76\" y=\"40\" text-anchor=\"middle\" fill=\"#f8fafc\" font-size=\"25\" font-weight=\"800\" font-family=\"Georgia, serif\">x</text>\n    <text x=\"103\" y=\"26\" text-anchor=\"middle\" fill=\"#38bdf8\" font-size=\"12\" font-weight=\"800\" font-family=\"Georgia, serif\">2k+1</text>\n    <text x=\"160\" y=\"39\" text-anchor=\"middle\" fill=\"#fde68a\" font-size=\"24\" font-weight=\"800\" font-family=\"Georgia, serif\">= x</text>\n  </g>\n  <text x=\"562\" y=\"160\" text-anchor=\"middle\" fill=\"#fde68a\" font-size=\"13\" font-family=\"system-ui, sans-serif\">İşaret aynen dışarı çıkar!</text>\n</svg>",
       "activity": {
         "type": "numeric",
         "title": "Kök Derecesi Testi",
@@ -458,15 +460,18 @@
         "buckets": [
           {
             "id": "lt3",
-            "title": "3'ten Küçük (< √9)"
+            "title": "3'ten Küçük (< √9)",
+            "label": "3'ten Küçük (< √9)"
           },
           {
             "id": "b34",
-            "title": "3 ile 4 Arası"
+            "title": "3 ile 4 Arası",
+            "label": "3 ile 4 Arası"
           },
           {
             "id": "gt4",
-            "title": "4'ten Büyük (> √16)"
+            "title": "4'ten Büyük (> √16)",
+            "label": "4'ten Büyük (> √16)"
           }
         ],
         "items": [
