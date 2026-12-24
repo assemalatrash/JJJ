@@ -15,8 +15,9 @@
   }
 
   function mount(el, cfg) {
-    if (!el || !cfg || !Array.isArray(cfg.labels) || !cfg.labels.length) return;
-    const labels = cfg.labels;
+    const labels = (cfg && (Array.isArray(cfg.labels) ? cfg.labels : (Array.isArray(cfg.hotspots) ? cfg.hotspots : []))) || [];
+    if (!el || !cfg || !labels.length) return;
+    const imgSrc = cfg.img || cfg.image || "";
     let mode = "explore"; // "explore" | "quiz"
     let showAll = true;
     let activeIdx = 0;
@@ -37,7 +38,7 @@
         </div>
         <div class="jjj-ad-prompt" id="adPrompt" style="display:none;"></div>
         <div class="jjj-ad-stage" id="adStage">
-          ${cfg.img ? `<img src="${esc(cfg.img)}" alt="${esc(cfg.title || "Şema")}" class="jjj-ad-img" />` : (cfg.svgHtml || "")}
+          ${imgSrc ? `<img src="${esc(imgSrc)}" alt="${esc(cfg.title || "Şema")}" class="jjj-ad-img" />` : (cfg.svgHtml || "")}
           <div class="jjj-ad-pins" id="adPins"></div>
         </div>
         <div class="jjj-ad-info" id="adInfo"></div>
@@ -75,7 +76,7 @@
                 infoEl.innerHTML = `<span style="color:#34d399;font-weight:800;">🎉 Harika! Tüm ${labels.length} etiketi doğru buldun!</span>`;
                 promptEl.textContent = "Etiket testi tamamlandı!";
               } else {
-                infoEl.innerHTML = `<span style="color:#34d399;font-weight:800;">✅ Doğru: ${esc(lb.label)}</span> — ${esc(lb.note || "")}`;
+                infoEl.innerHTML = `<span style="color:#34d399;font-weight:800;">✅ Doğru: ${esc(lb.label)}</span> — ${esc(lb.note || lb.detail || "")}`;
                 updateQuizPrompt();
               }
             } else {
@@ -89,7 +90,7 @@
       if (mode === "explore") {
         promptEl.style.display = "none";
         const cur = labels[activeIdx] || labels[0];
-        infoEl.innerHTML = `<strong style="color:#38bdf8;">${activeIdx + 1}. ${esc(cur.label)}:</strong> ${esc(cur.note || "")}`;
+        infoEl.innerHTML = `<strong style="color:#38bdf8;">${activeIdx + 1}. ${esc(cur.label)}:</strong> ${esc(cur.note || cur.detail || "")}`;
       }
     }
 
