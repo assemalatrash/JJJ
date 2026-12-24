@@ -1,0 +1,891 @@
+{
+  "meta": {
+    "unitKey": "G10-FIZ-U2-SENARYO-1",
+    "grade": "10",
+    "subjectId": "FIZ",
+    "subjectName": "Fizik",
+    "lang": "tr",
+    "title": "10. Sınıf Fizik — 2. Ünite: Enerji (Senaryo 1 Yazılı Simülasyonu)",
+    "subtitle": "Açık uçlu • Grafik çizme • Tablo doldurma • Otomatik kısmi puanlamalı 100 puanlık sınav (0% çoktan seçmeli)",
+    "totalPoints": 100,
+    "version": "5.7.0"
+  },
+  "questions": [
+    {
+      "number": 1,
+      "outcomeCode": "FİZ.10.2.1",
+      "skill": "FBAB10 • Tümevarımsal Akıl Yürütme",
+      "points": 18,
+      "title": "Depo Rampasında Kutu İtme ve F–x Grafiği",
+      "storyHtml": "Yatay ve uzun bir depo koridorunda hareket eden kutuya 0–14 m aralığında uygulanan yatay kuvvetin değişimi şekilde gösterilmiştir: <strong>0–4 m</strong> aralığında kuvvet 0 N'dan doğrusal olarak +20 N'a artmakta, <strong>4–10 m</strong> aralığında sabit +20 N olarak kalmakta, <strong>10–14 m</strong> aralığında ise harekete zıt yönde sabit −10 N frenleyici kuvvet uygulanmaktadır.",
+      "svgHtml": "<svg viewBox=\"0 0 640 205\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"640\" height=\"205\" rx=\"14\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/>\n  <text x=\"320\" y=\"26\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"800\" font-size=\"14\">Depo Yolunda 3 Bölgeli Kuvvet Uygulaması (0–14 m)</text>\n  <line x1=\"45\" y1=\"138\" x2=\"595\" y2=\"138\" stroke=\"#64748b\" stroke-width=\"4\"/>\n  <!-- Zones -->\n  <rect x=\"65\" y=\"138\" width=\"150\" height=\"10\" fill=\"#38bdf8\"/>\n  <rect x=\"215\" y=\"138\" width=\"210\" height=\"10\" fill=\"#22c55e\"/>\n  <rect x=\"425\" y=\"138\" width=\"145\" height=\"10\" fill=\"#f43f5e\"/>\n  <!-- Box at start -->\n  <rect x=\"85\" y=\"92\" width=\"52\" height=\"46\" rx=\"8\" fill=\"#f59e0b\" stroke=\"#78350f\" stroke-width=\"2\"/>\n  <text x=\"111\" y=\"120\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"800\" font-size=\"13\">Kutu</text>\n  <!-- Force arrows -->\n  <line x1=\"142\" y1=\"115\" x2=\"195\" y2=\"115\" stroke=\"#0284c7\" stroke-width=\"4\"/><polygon points=\"195,108 208,115 195,122\" fill=\"#0284c7\"/>\n  <text x=\"140\" y=\"74\" text-anchor=\"middle\" fill=\"#0369a1\" font-weight=\"800\" font-size=\"12\">0–4 m: 0 → +20 N</text>\n  <line x1=\"265\" y1=\"115\" x2=\"365\" y2=\"115\" stroke=\"#16a34a\" stroke-width=\"5\"/><polygon points=\"365,107 380,115 365,123\" fill=\"#16a34a\"/>\n  <text x=\"320\" y=\"74\" text-anchor=\"middle\" fill=\"#15803d\" font-weight=\"800\" font-size=\"12\">4–10 m: Sabit +20 N</text>\n  <line x1=\"525\" y1=\"115\" x2=\"465\" y2=\"115\" stroke=\"#e11d48\" stroke-width=\"5\"/><polygon points=\"465,107 450,115 465,123\" fill=\"#e11d48\"/>\n  <text x=\"498\" y=\"74\" text-anchor=\"middle\" fill=\"#be123c\" font-weight=\"800\" font-size=\"12\">10–14 m: Sabit −10 N</text>\n  <g font-weight=\"800\" font-size=\"12\" fill=\"#334155\" text-anchor=\"middle\">\n    <text x=\"65\" y=\"170\">0 m</text><text x=\"215\" y=\"170\">4 m</text><text x=\"425\" y=\"170\">10 m</text><text x=\"570\" y=\"170\">14 m</text>\n  </g>\n  <text x=\"320\" y=\"192\" text-anchor=\"middle\" fill=\"#475569\" font-size=\"11\" font-weight=\"700\">Hareket yönü daima SAĞA (+x) • 10–14 m arasında frenleyici zıt kuvvet uygulanır.</text>\n</svg>",
+      "parts": [
+        {
+          "id": "s1p1",
+          "label": "1.1",
+          "type": "graphPlot",
+          "points": 8,
+          "prompt": "Verilen bilgilere göre kutunun kuvvet–yer değiştirme (F–x) grafiğini oluşturmak için 4 kritik noktayı sırayla grafik üzerinde işaretleyiniz.",
+          "graph": {
+            "xMin": 0,
+            "xMax": 14,
+            "xStep": 2,
+            "yMin": -10,
+            "yMax": 20,
+            "yStep": 5,
+            "snapX": 1,
+            "snapY": 5,
+            "xLabel": "x (m)",
+            "yLabel": "F (N)"
+          },
+          "targetPoints": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 4,
+              "y": 20
+            },
+            {
+              "x": 10,
+              "y": 20
+            },
+            {
+              "x": 14,
+              "y": -10
+            }
+          ],
+          "tolX": 0.6,
+          "tolY": 2.5,
+          "modelAnswer": "(0, 0) → (4, 20) → (10, 20) → (14, −10) noktalarını birleştiren doğru parçaları çizilir.",
+          "rubric": {
+            "full": "4 kritik noktanın tamamı doğru işaretlendiğinde 8 puan.",
+            "partial": "Her doğru işaretlenen kritik nokta 2 kısmi puan kazandırır.",
+            "zero": "Grafik boş bırakıldığında veya ilgisiz nokta işaretlendiğinde 0 puan."
+          }
+        },
+        {
+          "id": "s1p2",
+          "label": "1.2",
+          "type": "tableFill",
+          "points": 6,
+          "prompt": "Her aralıkta grafiğin altında kalan alandan yararlanarak yapılan işin işaretini ve değerini tablodaki boşluklara yazınız.",
+          "headers": [
+            "Aralık",
+            "Geometrik Şekil",
+            "İşin İşareti",
+            "Yapılan İş (J)"
+          ],
+          "rows": [
+            [
+              "0–4 m",
+              "Üçgen",
+              "{{i1}}",
+              "{{w1}}"
+            ],
+            [
+              "4–10 m",
+              "Dikdörtgen",
+              "{{i2}}",
+              "{{w2}}"
+            ],
+            [
+              "10–14 m",
+              "Eksen altı dikdörtgen",
+              "{{i3}}",
+              "{{w3}}"
+            ]
+          ],
+          "cells": [
+            {
+              "key": "i1",
+              "inputType": "select",
+              "options": [
+                "Pozitif (+)",
+                "Negatif (−)"
+              ],
+              "answer": "Pozitif (+)"
+            },
+            {
+              "key": "w1",
+              "inputType": "number",
+              "answer": 40,
+              "tolerance": 0.5,
+              "placeholder": "J"
+            },
+            {
+              "key": "i2",
+              "inputType": "select",
+              "options": [
+                "Pozitif (+)",
+                "Negatif (−)"
+              ],
+              "answer": "Pozitif (+)"
+            },
+            {
+              "key": "w2",
+              "inputType": "number",
+              "answer": 120,
+              "tolerance": 0.5,
+              "placeholder": "J"
+            },
+            {
+              "key": "i3",
+              "inputType": "select",
+              "options": [
+                "Pozitif (+)",
+                "Negatif (−)"
+              ],
+              "answer": "Negatif (−)"
+            },
+            {
+              "key": "w3",
+              "inputType": "number",
+              "answer": -40,
+              "tolerance": 0.5,
+              "placeholder": "J"
+            }
+          ],
+          "modelAnswer": "0–4 m: +, 40 J • 4–10 m: +, 120 J • 10–14 m: −, −40 J.",
+          "rubric": {
+            "full": "Tablodaki 6 hücrenin tamamı doğru doldurulduğunda 6 puan.",
+            "partial": "Doğru doldurulan her bir hücre 1 kısmi puandır.",
+            "zero": "Tüm hücreler boş veya yanlış ise 0 puan."
+          }
+        },
+        {
+          "id": "s1p3",
+          "label": "1.3",
+          "type": "numeric",
+          "points": 4,
+          "prompt": "0–14 m aralığının tamamında kutu üzerinde yapılan net işi ($W_{\\text{net}}$) hesaplayınız.",
+          "answer": 120,
+          "tolerance": 0.5,
+          "units": [
+            "J",
+            "N",
+            "W",
+            "kWh"
+          ],
+          "unitAnswer": "J",
+          "modelAnswer": "W_net = 40 + 120 − 40 = 120 J.",
+          "rubric": {
+            "full": "120 J (değer ve birim doğru) için 4 puan.",
+            "partial": "Değer doğru fakat birim hatalıysa 3 kısmi puan.",
+            "zero": "Yanlış sonuç veya boş yanıt 0 puan."
+          }
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "outcomeCode": "FİZ.10.2.2",
+      "skill": "KB2.14 • Yorumlama",
+      "points": 16,
+      "title": "İki Vinç ile Yük Kaldırma ve Güç Analizi",
+      "storyHtml": "İnşaat sahasında K ve L vinçleri, her biri <strong>200 kg</strong> kütleli özdeş yükleri yerden <strong>10 m</strong> yüksekliğe sabit hızla çıkarmaktadır. K vinci bu işlemi <strong>20 s</strong>'de, L vinci ise <strong>50 s</strong>'de tamamlamaktadır. ($g = 10\\text{ m/s}^2$)",
+      "svgHtml": "<svg viewBox=\"0 0 640 215\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"640\" height=\"215\" rx=\"14\" fill=\"#eff6ff\" stroke=\"#93c5fd\"/>\n  <text x=\"320\" y=\"26\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-weight=\"800\" font-size=\"14\">K ve L Vinçleri — Aynı Yük, Aynı Yükseklik (g = 10 m/s²)</text>\n  <!-- Ground & top dashed -->\n  <line x1=\"40\" y1=\"180\" x2=\"600\" y2=\"180\" stroke=\"#475569\" stroke-width=\"4\"/>\n  <line x1=\"40\" y1=\"68\" x2=\"600\" y2=\"68\" stroke=\"#0284c7\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/>\n  <text x=\"320\" y=\"60\" text-anchor=\"middle\" fill=\"#0369a1\" font-weight=\"800\" font-size=\"12\">Hedef yükseklik: h = 10 m</text>\n  <!-- Crane K -->\n  <rect x=\"130\" y=\"68\" width=\"66\" height=\"44\" rx=\"8\" fill=\"#16a34a\"/>\n  <text x=\"163\" y=\"95\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"800\" font-size=\"13\">200 kg</text>\n  <line x1=\"163\" y1=\"178\" x2=\"163\" y2=\"116\" stroke=\"#15803d\" stroke-width=\"4\"/><polygon points=\"155,120 163,108 171,120\" fill=\"#15803d\"/>\n  <text x=\"163\" y=\"198\" text-anchor=\"middle\" fill=\"#14532d\" font-weight=\"800\" font-size=\"13\">K Vinci • t = 20 s</text>\n  <!-- Crane L -->\n  <rect x=\"444\" y=\"68\" width=\"66\" height=\"44\" rx=\"8\" fill=\"#f59e0b\"/>\n  <text x=\"477\" y=\"95\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"800\" font-size=\"13\">200 kg</text>\n  <line x1=\"477\" y1=\"178\" x2=\"477\" y2=\"116\" stroke=\"#d97706\" stroke-width=\"4\"/><polygon points=\"469,120 477,108 485,120\" fill=\"#d97706\"/>\n  <text x=\"477\" y=\"198\" text-anchor=\"middle\" fill=\"#92400e\" font-weight=\"800\" font-size=\"13\">L Vinci • t = 50 s</text>\n</svg>",
+      "parts": [
+        {
+          "id": "s2p1",
+          "label": "2.1",
+          "type": "numeric",
+          "points": 4,
+          "prompt": "Her bir vincin yer çekimine karşı yaptığı işi hesaplayınız.",
+          "answer": 20000,
+          "tolerance": 10,
+          "units": [
+            "J",
+            "W",
+            "N",
+            "kWh"
+          ],
+          "unitAnswer": "J",
+          "modelAnswer": "W = m·g·h = 200 × 10 × 10 = 20.000 J.",
+          "rubric": {
+            "full": "20000 J doğru yazıldığında 4 puan.",
+            "partial": "Değer doğru, birim hatalıysa 3 kısmi puan.",
+            "zero": "Yanlış hesaplama veya boş yanıt 0 puan."
+          }
+        },
+        {
+          "id": "s2p2",
+          "label": "2.2",
+          "type": "tableFill",
+          "points": 6,
+          "prompt": "K ve L vinçlerinin güçlerini hesaplayarak tabloyu doldurunuz ve hangi vincin daha güçlü olduğunu seçiniz.",
+          "headers": [
+            "Vinç",
+            "Yapılan İş (J)",
+            "Süre (s)",
+            "Güç P (W)"
+          ],
+          "rows": [
+            [
+              "K Vinci",
+              "20000",
+              "20",
+              "{{pk}}"
+            ],
+            [
+              "L Vinci",
+              "20000",
+              "50",
+              "{{pl}}"
+            ],
+            [
+              "Daha güçlü vinç",
+              "—",
+              "—",
+              "{{fast}}"
+            ]
+          ],
+          "cells": [
+            {
+              "key": "pk",
+              "inputType": "number",
+              "answer": 1000,
+              "tolerance": 1,
+              "placeholder": "W"
+            },
+            {
+              "key": "pl",
+              "inputType": "number",
+              "answer": 400,
+              "tolerance": 1,
+              "placeholder": "W"
+            },
+            {
+              "key": "fast",
+              "inputType": "select",
+              "options": [
+                "K Vinci",
+                "L Vinci",
+                "Eşittir"
+              ],
+              "answer": "K Vinci"
+            }
+          ],
+          "modelAnswer": "P_K = 20000/20 = 1000 W • P_L = 20000/50 = 400 W • Daha güçlü: K Vinci.",
+          "rubric": {
+            "full": "3 hücrenin tamamı doğruysa 6 puan.",
+            "partial": "Her doğru hücre 2 kısmi puandır.",
+            "zero": "Yanlış veya boş yanıt 0 puan."
+          }
+        },
+        {
+          "id": "s2p3",
+          "label": "2.3",
+          "type": "keywordReasoning",
+          "points": 6,
+          "prompt": "İki vincin yaptığı işler eşit olduğu hâlde güçlerinin neden farklı olduğunu gerekçesiyle açıklayınız.",
+          "quickChips": [
+            "aynı iş",
+            "daha kısa süre",
+            "ters orantılı",
+            "P = W/t"
+          ],
+          "conceptGroups": [
+            {
+              "label": "Yapılan işlerin eşit olması",
+              "keywords": [
+                "aynı iş",
+                "eşit iş",
+                "işler eşit",
+                "yükseklik aynı"
+              ],
+              "points": 2
+            },
+            {
+              "label": "Sürenin farklı/kısa olması",
+              "keywords": [
+                "kısa süre",
+                "daha az zaman",
+                "20 s",
+                "süre farklı",
+                "zaman"
+              ],
+              "points": 2
+            },
+            {
+              "label": "Güç–süre ilişkisi (P = W/t)",
+              "keywords": [
+                "ters orantılı",
+                "p = w/t",
+                "birim zaman",
+                "bölüm"
+              ],
+              "points": 2
+            }
+          ],
+          "modelAnswer": "Her iki vinç de aynı yükü aynı yüksekliğe çıkardığı için yapılan işler eşittir (20.000 J). Ancak güç birim zamanda yapılan iş olduğundan (P = W/t) ve süreyle ters orantılı olduğundan, işi daha kısa sürede (20 s) bitiren K vinci daha güçlüdür.",
+          "rubric": {
+            "full": "Aynı iş, farklı süre ve P = W/t (ters orantı) ilişkisini birlikte açıkladığında 6 puan.",
+            "partial": "Her doğru kavram grubu 2 kısmi puandır.",
+            "zero": "İlgisiz veya boş yanıt 0 puan."
+          }
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "outcomeCode": "FİZ.10.2.2",
+      "skill": "KB2.14 • Yorumlama",
+      "points": 14,
+      "title": "Evde Elektrik Tasarrufu ve Fatura Hesabı",
+      "storyHtml": "Bir evde <strong>2 kW</strong> gücündeki elektrikli ısıtıcı günde <strong>3 saat</strong> çalıştırılmaktadır. Ayrıca aynı evde aylık 30 kWh tüketen A sınıfı buzdolabı yerine D sınıfı (60 kWh/ay) buzdolabı kullanılsaydı faturanın nasıl değişeceği incelenmektedir. (Elektrik birim fiyatı: <strong>1,5 TL/kWh</strong>)",
+      "svgHtml": "<svg viewBox=\"0 0 640 185\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"640\" height=\"185\" rx=\"14\" fill=\"#fefce8\" stroke=\"#fde047\"/>\n  <text x=\"320\" y=\"26\" text-anchor=\"middle\" fill=\"#713f12\" font-weight=\"800\" font-size=\"14\">Evde Elektrik Tüketimi (1 kWh = 1,5 TL)</text>\n  <g transform=\"translate(42,44)\">\n    <rect width=\"255\" height=\"106\" rx=\"12\" fill=\"#fff\" stroke=\"#eab308\" stroke-width=\"2\"/>\n    <text x=\"127\" y=\"28\" text-anchor=\"middle\" font-weight=\"800\" fill=\"#854d0e\" font-size=\"14\">🔥 Elektrikli Isıtıcı</text>\n    <text x=\"127\" y=\"56\" text-anchor=\"middle\" font-weight=\"800\" fill=\"#0f172a\" font-size=\"16\">Güç: 2 kW</text>\n    <text x=\"127\" y=\"84\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#475569\" font-size=\"13\">Çalışma süresi: 3 saat</text>\n  </g>\n  <g transform=\"translate(342,44)\">\n    <rect width=\"255\" height=\"106\" rx=\"12\" fill=\"#fff\" stroke=\"#16a34a\" stroke-width=\"2\"/>\n    <text x=\"127\" y=\"28\" text-anchor=\"middle\" font-weight=\"800\" fill=\"#14532d\" font-size=\"14\">❄️ Buzdolabı (Aylık)</text>\n    <text x=\"127\" y=\"56\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#15803d\" font-size=\"13\">A Sınıfı: 30 kWh/ay</text>\n    <text x=\"127\" y=\"84\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#b91c1c\" font-size=\"13\">D Sınıfı: 60 kWh/ay</text>\n  </g>\n  <text x=\"320\" y=\"170\" text-anchor=\"middle\" fill=\"#713f12\" font-size=\"12\" font-weight=\"700\">Formül: Tüketilen Enerji W = P (kW) × t (saat)</text>\n</svg>",
+      "parts": [
+        {
+          "id": "s3p1",
+          "label": "3.1",
+          "type": "numeric",
+          "points": 4,
+          "prompt": "Isıtıcının 1 günde tükettiği elektrik enerjisini ($W = P \\cdot t$) kWh cinsinden bulunuz.",
+          "answer": 6,
+          "tolerance": 0.1,
+          "units": [
+            "kWh",
+            "W",
+            "J",
+            "TL"
+          ],
+          "unitAnswer": "kWh",
+          "modelAnswer": "W = 2 kW × 3 saat = 6 kWh.",
+          "rubric": {
+            "full": "6 kWh için 4 puan.",
+            "partial": "Sayı doğru birim hatalıysa 3 puan.",
+            "zero": "Yanlış veya boş 0 puan."
+          }
+        },
+        {
+          "id": "s3p2",
+          "label": "3.2",
+          "type": "numeric",
+          "points": 4,
+          "prompt": "A sınıfı yerine D sınıfı buzdolabı kullanılması aylık faturayı kaç TL artırır?",
+          "answer": 45,
+          "tolerance": 0.5,
+          "units": [
+            "TL",
+            "kWh",
+            "W",
+            "J"
+          ],
+          "unitAnswer": "TL",
+          "modelAnswer": "Fark = 60 − 30 = 30 kWh → 30 × 1,5 TL = 45 TL artış.",
+          "rubric": {
+            "full": "45 TL için 4 puan.",
+            "partial": "Sayı doğru birim hatalıysa 3 puan.",
+            "zero": "Yanlış veya boş 0 puan."
+          }
+        },
+        {
+          "id": "s3p3",
+          "label": "3.3",
+          "type": "keywordReasoning",
+          "points": 6,
+          "prompt": "Elektrik faturasındaki kWh biriminin neden güç değil de enerji birimi olduğunu ve vampir cihazların faturaya etkisini açıklayınız.",
+          "quickChips": [
+            "güç × zaman",
+            "enerji birimidir",
+            "bekleme modu",
+            "prizden çekmek"
+          ],
+          "conceptGroups": [
+            {
+              "label": "kWh = güç × zaman",
+              "keywords": [
+                "güç × zaman",
+                "p·t",
+                "kw",
+                "saat çarpımı",
+                "çarpım"
+              ],
+              "points": 2
+            },
+            {
+              "label": "kWh'ın enerji birimi olması",
+              "keywords": [
+                "enerji birimi",
+                "harcanan enerji",
+                "tüketilen enerji"
+              ],
+              "points": 2
+            },
+            {
+              "label": "Vampir cihaz (bekleme modu) etkisi",
+              "keywords": [
+                "bekleme modu",
+                "standby",
+                "vampir",
+                "prizden çek",
+                "gereksiz tüketim"
+              ],
+              "points": 2
+            }
+          ],
+          "modelAnswer": "kWh birimi, gücün (kW) zamanla (saat) çarpımı (W = P·t) olduğu için güç değil harcanan toplam enerji birimidir. Bekleme modunda (standby) bırakılan vampir cihazlar kullanılmasa bile elektrik tüketmeye devam ederek faturayı artırır.",
+          "rubric": {
+            "full": "3 kavram grubu da açıklandığında 6 puan.",
+            "partial": "Her doğru kavram grubu 2 puan.",
+            "zero": "Boş veya ilgisiz 0 puan."
+          }
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "outcomeCode": "FİZ.10.2.3",
+      "skill": "FBAB10 • Tümevarımsal Akıl Yürütme",
+      "points": 16,
+      "title": "Enerji Biçimleri, Görünür Tayf ve Sesin Yayılması",
+      "storyHtml": "Bir bilim sergisinde güneş paneli pili şarj etmekte, pil ise LED lambayı yakmaktadır. Aynı sergide bir hoparlör havasız (boşluk) fanusun içine yerleştirilerek test edilmektedir.",
+      "svgHtml": "<svg viewBox=\"0 0 640 190\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"640\" height=\"190\" rx=\"14\" fill=\"#f5f3ff\" stroke=\"#c4b5fd\"/>\n  <text x=\"320\" y=\"26\" text-anchor=\"middle\" fill=\"#5b21b6\" font-weight=\"800\" font-size=\"14\">Enerji Dönüşüm İstasyonu ve Uzayda Dalga Testi</text>\n  <g transform=\"translate(35,44)\" font-weight=\"800\" font-size=\"12\" text-anchor=\"middle\">\n    <rect x=\"0\" y=\"0\" width=\"120\" height=\"62\" rx=\"10\" fill=\"#fef08a\" stroke=\"#ca8a04\"/><text x=\"60\" y=\"26\" fill=\"#713f12\">☀️ Güneş Paneli</text><text x=\"60\" y=\"46\" fill=\"#334155\" font-size=\"11\">Işık → Elektrik</text>\n    <text x=\"137\" y=\"36\" font-size=\"18\" fill=\"#5b21b6\">→</text>\n    <rect x=\"154\" y=\"0\" width=\"115\" height=\"62\" rx=\"10\" fill=\"#dcfce7\" stroke=\"#16a34a\"/><text x=\"211\" y=\"26\" fill=\"#14532d\">🔋 Pil</text><text x=\"211\" y=\"46\" fill=\"#334155\" font-size=\"11\">Kimyasal depo</text>\n    <text x=\"286\" y=\"36\" font-size=\"18\" fill=\"#5b21b6\">→</text>\n    <rect x=\"303\" y=\"0\" width=\"120\" height=\"62\" rx=\"10\" fill=\"#dbeafe\" stroke=\"#2563eb\"/><text x=\"363\" y=\"26\" fill=\"#1e3a8a\">💡 LED Lamba</text><text x=\"363\" y=\"46\" fill=\"#334155\" font-size=\"11\">Işık (+ az ısı)</text>\n    <rect x=\"442\" y=\"0\" width=\"128\" height=\"62\" rx=\"10\" fill=\"#fce7f3\" stroke=\"#db2777\"/><text x=\"506\" y=\"26\" fill=\"#9d174d\">🔊 Uzayda Ses?</text><text x=\"506\" y=\"46\" fill=\"#be123c\" font-size=\"11\">Boşluk ortamı</text>\n  </g>\n  <rect x=\"90\" y=\"128\" width=\"460\" height=\"40\" rx=\"10\" fill=\"#0f172a\"/>\n  <text x=\"320\" y=\"153\" text-anchor=\"middle\" fill=\"#e2e8f0\" font-weight=\"800\" font-size=\"12\">Görünür Işık: 380–700 nm  •  Mutlak Sıfır: 0 K = −273,15 °C</text>\n</svg>",
+      "parts": [
+        {
+          "id": "s4p1",
+          "label": "4.1",
+          "type": "tableFill",
+          "points": 8,
+          "prompt": "Aşağıdaki örneklerin ilişkili olduğu temel enerji biçimini seçiniz.",
+          "headers": [
+            "Örnek",
+            "Enerji Biçimi"
+          ],
+          "rows": [
+            [
+              "Güneş'ten gelen fotonlar (380–700 nm)",
+              "{{e1}}"
+            ],
+            [
+              "Pilin ve besinlerin molekül bağları",
+              "{{e2}}"
+            ],
+            [
+              "Atom çekirdeğindeki fisyon/füzyon",
+              "{{e3}}"
+            ],
+            [
+              "Ultrason ve gitar teli titreşimi",
+              "{{e4}}"
+            ]
+          ],
+          "cells": [
+            {
+              "key": "e1",
+              "inputType": "select",
+              "options": [
+                "Işık",
+                "Kimyasal",
+                "Nükleer",
+                "Ses"
+              ],
+              "answer": "Işık"
+            },
+            {
+              "key": "e2",
+              "inputType": "select",
+              "options": [
+                "Işık",
+                "Kimyasal",
+                "Nükleer",
+                "Ses"
+              ],
+              "answer": "Kimyasal"
+            },
+            {
+              "key": "e3",
+              "inputType": "select",
+              "options": [
+                "Işık",
+                "Kimyasal",
+                "Nükleer",
+                "Ses"
+              ],
+              "answer": "Nükleer"
+            },
+            {
+              "key": "e4",
+              "inputType": "select",
+              "options": [
+                "Işık",
+                "Kimyasal",
+                "Nükleer",
+                "Ses"
+              ],
+              "answer": "Ses"
+            }
+          ],
+          "modelAnswer": "1: Işık • 2: Kimyasal • 3: Nükleer • 4: Ses.",
+          "rubric": {
+            "full": "4 eşleştirme doğruysa 8 puan.",
+            "partial": "Her doğru hücre 2 kısmi puandır.",
+            "zero": "Boş veya tamamen yanlış 0 puan."
+          }
+        },
+        {
+          "id": "s4p2",
+          "label": "4.2",
+          "type": "keywordReasoning",
+          "points": 8,
+          "prompt": "Havasız fanus içindeki ışığın dışarıdan görülüp sesin neden duyulamadığını ve mutlak sıfırın (0 K) anlamını açıklayınız.",
+          "quickChips": [
+            "elektromanyetik dalga",
+            "mekanik dalga",
+            "maddesel ortam",
+            "boşlukta yayılmaz",
+            "−273,15 °C"
+          ],
+          "conceptGroups": [
+            {
+              "label": "Işığın boşlukta yayılması (EM dalga)",
+              "keywords": [
+                "elektromanyetik",
+                "boşlukta yayılır",
+                "ortam gerekmez",
+                "foton"
+              ],
+              "points": 3
+            },
+            {
+              "label": "Sesin maddesel ortam gerektirmesi",
+              "keywords": [
+                "mekanik dalga",
+                "maddesel ortam",
+                "boşlukta yayılmaz",
+                "titreşim"
+              ],
+              "points": 3
+            },
+            {
+              "label": "Mutlak sıfır (0 K = −273,15 °C)",
+              "keywords": [
+                "273",
+                "en düşük sıcaklık",
+                "mutlak sıfır",
+                "hareket durur"
+              ],
+              "points": 2
+            }
+          ],
+          "modelAnswer": "Işık elektromanyetik dalga olduğu için maddesel ortama ihtiyaç duymadan boşlukta yayılır ve görülür. Ses ise mekanik bir dalga olup yalnızca katı, sıvı veya gaz gibi maddesel ortamlarda yayılabilir; boşlukta yayılamaz. Mutlak sıfır (0 K = −273,15 °C) ulaşılabilecek teorik en düşük sıcaklıktır.",
+          "rubric": {
+            "full": "Işık (3p) + Ses (3p) + Mutlak sıfır (2p) = 8 puan.",
+            "partial": "Eksik kalan kavram grubu kadar kısmi puan düşülür.",
+            "zero": "Boş veya ilgisiz 0 puan."
+          }
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "outcomeCode": "FİZ.10.2.4",
+      "skill": "KB2.14 • Yorumlama",
+      "points": 20,
+      "title": "Su Kaydırağı ve Sürtünmeli Rampada Mekanik Enerji",
+      "storyHtml": "Kütlesi <strong>2 kg</strong> olan bir top, yüksekliği <strong>5 m</strong> olan A noktasından serbest ($v = 0$) bırakılmaktadır. B noktasının yerden yüksekliği <strong>2,5 m</strong>, C noktasının yüksekliği ise <strong>0 m</strong> (referans düzeyi) olarak seçilmiştir. ($g = 10\\text{ m/s}^2$)",
+      "svgHtml": "<svg viewBox=\"0 0 640 220\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"640\" height=\"220\" rx=\"14\" fill=\"#ecfdf5\" stroke=\"#6ee7b7\"/>\n  <text x=\"320\" y=\"26\" text-anchor=\"middle\" fill=\"#065f46\" font-weight=\"800\" font-size=\"14\">Su Kaydırağı — 2 kg Topun Hareketi (g = 10 m/s²)</text>\n  <path d=\"M90 66 Q 210 68, 290 128 T 520 176 L580 176\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n  <line x1=\"60\" y1=\"176\" x2=\"590\" y2=\"176\" stroke=\"#475569\" stroke-width=\"3\"/>\n  <!-- Point A -->\n  <circle cx=\"96\" cy=\"58\" r=\"14\" fill=\"#ef4444\" stroke=\"#fff\" stroke-width=\"2\"/>\n  <text x=\"96\" y=\"63\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"800\" font-size=\"12\">A</text>\n  <text x=\"155\" y=\"54\" fill=\"#991b1b\" font-weight=\"800\" font-size=\"12\">h_A = 5 m, v = 0</text>\n  <!-- Point B -->\n  <circle cx=\"290\" cy=\"120\" r=\"14\" fill=\"#f59e0b\" stroke=\"#fff\" stroke-width=\"2\"/>\n  <text x=\"290\" y=\"125\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"800\" font-size=\"12\">B</text>\n  <text x=\"355\" y=\"114\" fill=\"#92400e\" font-weight=\"800\" font-size=\"12\">h_B = 2,5 m</text>\n  <!-- Point C -->\n  <circle cx=\"520\" cy=\"168\" r=\"14\" fill=\"#16a34a\" stroke=\"#fff\" stroke-width=\"2\"/>\n  <text x=\"520\" y=\"173\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"800\" font-size=\"12\">C</text>\n  <text x=\"520\" y=\"200\" text-anchor=\"middle\" fill=\"#14532d\" font-weight=\"800\" font-size=\"12\">h_C = 0 m (referans)</text>\n  <text x=\"150\" y=\"202\" text-anchor=\"middle\" fill=\"#065f46\" font-weight=\"700\" font-size=\"12\">5.1 Sürtünmesiz  •  5.2 Sürtünmeli (C'de Eₖ = 70 J)</text>\n</svg>",
+      "parts": [
+        {
+          "id": "s5p1",
+          "label": "5.1",
+          "type": "tableFill",
+          "points": 8,
+          "prompt": "Önce sürtünmenin ihmal edildiğini varsayarak A, B ve C noktalarındaki enerji değerlerini tabloya yazınız.",
+          "headers": [
+            "Nokta",
+            "Potansiyel Eₚ (J)",
+            "Kinetik Eₖ (J)",
+            "Mekanik Eₘ (J)"
+          ],
+          "rows": [
+            [
+              "A (h = 5 m)",
+              "{{epA}}",
+              "0",
+              "{{emA}}"
+            ],
+            [
+              "B (h = 2,5 m)",
+              "{{epB}}",
+              "{{ekB}}",
+              "100"
+            ],
+            [
+              "C (h = 0 m)",
+              "0",
+              "{{ekC}}",
+              "100"
+            ]
+          ],
+          "cells": [
+            {
+              "key": "epA",
+              "inputType": "number",
+              "answer": 100,
+              "tolerance": 0.5,
+              "placeholder": "J"
+            },
+            {
+              "key": "emA",
+              "inputType": "number",
+              "answer": 100,
+              "tolerance": 0.5,
+              "placeholder": "J"
+            },
+            {
+              "key": "epB",
+              "inputType": "number",
+              "answer": 50,
+              "tolerance": 0.5,
+              "placeholder": "J"
+            },
+            {
+              "key": "ekB",
+              "inputType": "number",
+              "answer": 50,
+              "tolerance": 0.5,
+              "placeholder": "J"
+            },
+            {
+              "key": "ekC",
+              "inputType": "number",
+              "answer": 100,
+              "tolerance": 0.5,
+              "placeholder": "J"
+            }
+          ],
+          "modelAnswer": "A: 100, 0, 100 • B: 50, 50, 100 • C: 0, 100, 100 J.",
+          "rubric": {
+            "full": "5 hücrenin tamamı doğruysa 8 puan.",
+            "partial": "Her doğru hücre 1,6 kısmi puandır.",
+            "zero": "Boş veya yanlış 0 puan."
+          }
+        },
+        {
+          "id": "s5p2",
+          "label": "5.2",
+          "type": "numeric",
+          "points": 6,
+          "prompt": "Aynı rampa sürtünmeli olsaydı ve top C noktasına <strong>70 J</strong> kinetik enerjiyle ulaşsaydı, sürtünme nedeniyle ısıya dönüşen enerji ($W_s$) kaç J olurdu?",
+          "answer": 30,
+          "tolerance": 0.5,
+          "units": [
+            "J",
+            "W",
+            "N",
+            "m"
+          ],
+          "unitAnswer": "J",
+          "modelAnswer": "Eₚ = Eₖ + Wₛ → 100 = 70 + Wₛ → Wₛ = 30 J.",
+          "rubric": {
+            "full": "30 J için 6 puan.",
+            "partial": "Değer doğru birim hatalıysa 4,5 kısmi puan.",
+            "zero": "Yanlış veya boş 0 puan."
+          }
+        },
+        {
+          "id": "s5p3",
+          "label": "5.3",
+          "type": "keywordReasoning",
+          "points": 6,
+          "prompt": "Sürtünmeli durumda mekanik enerji azaldığı hâlde toplam enerjinin neden korunduğunu açıklayınız.",
+          "quickChips": [
+            "ısıya dönüşür",
+            "yok olmaz",
+            "sürtünme",
+            "toplam enerji korunur"
+          ],
+          "conceptGroups": [
+            {
+              "label": "Mekanik enerjinin ısıya dönüşmesi",
+              "keywords": [
+                "ısıya dönüşür",
+                "ısı enerjisi",
+                "ısı olarak",
+                "sürtünme"
+              ],
+              "points": 3
+            },
+            {
+              "label": "Toplam enerjinin yok olmaması / korunumu",
+              "keywords": [
+                "yok olmaz",
+                "toplam enerji",
+                "korunur",
+                "sabit kalır",
+                "biçim değiştirir"
+              ],
+              "points": 3
+            }
+          ],
+          "modelAnswer": "Sürtünme kuvveti nedeniyle kaybolan 30 J'lük mekanik enerji yok olmaz, ısı enerjisine dönüşür. Enerji yalnızca biçim değiştirdiği için evrendeki toplam enerji her zaman korunur.",
+          "rubric": {
+            "full": "İki kavram grubu da açıklandığında 6 puan.",
+            "partial": "Her kavram grubu 3 puan.",
+            "zero": "Boş veya ilgisiz 0 puan."
+          }
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "outcomeCode": "FİZ.10.2.5",
+      "skill": "KB2.14 • Yorumlama",
+      "points": 16,
+      "title": "Türkiye 2023 Elektrik Üretimi ve Enerji Kaynakları",
+      "storyHtml": "Şekildeki grafikte Türkiye'nin 2023 yılı elektrik üretim payları ve 1 kg yakıttan elde edilen yaklaşık elektrik enerjisi değerleri verilmiştir.",
+      "svgHtml": "<svg viewBox=\"0 0 640 205\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"640\" height=\"205\" rx=\"14\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/>\n  <text x=\"320\" y=\"26\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"800\" font-size=\"14\">Türkiye 2023 Elektrik Üretim Payları ve Kaynak Türleri</text>\n  <g transform=\"translate(38,44)\" font-weight=\"700\" font-size=\"12\">\n    <text y=\"16\" fill=\"#0f172a\">Fosil Yakıtlar</text><rect x=\"120\" y=\"2\" width=\"320\" height=\"17\" rx=\"5\" fill=\"#64748b\"/><text x=\"450\" y=\"16\" fill=\"#334155\">%57,7</text>\n    <text y=\"42\" fill=\"#0f172a\">Hidrolik (HES)</text><rect x=\"120\" y=\"28\" width=\"110\" height=\"17\" rx=\"5\" fill=\"#2563eb\"/><text x=\"240\" y=\"42\" fill=\"#1e3a8a\">%19,6</text>\n    <text y=\"68\" fill=\"#0f172a\">Rüzgâr (RES)</text><rect x=\"120\" y=\"54\" width=\"58\" height=\"17\" rx=\"5\" fill=\"#06b6d4\"/><text x=\"188\" y=\"68\" fill=\"#155e75\">%10,4</text>\n    <text y=\"94\" fill=\"#0f172a\">Güneş (GES)</text><rect x=\"120\" y=\"80\" width=\"32\" height=\"17\" rx=\"5\" fill=\"#eab308\"/><text x=\"162\" y=\"94\" fill=\"#713f12\">%5,7</text>\n    <text y=\"120\" fill=\"#0f172a\">Jeotermal</text><rect x=\"120\" y=\"106\" width=\"20\" height=\"17\" rx=\"5\" fill=\"#dc2626\"/><text x=\"150\" y=\"120\" fill=\"#991b1b\">%3,4</text>\n    <text y=\"146\" fill=\"#0f172a\">Biyokütle</text><rect x=\"120\" y=\"132\" width=\"13\" height=\"17\" rx=\"5\" fill=\"#16a34a\"/><text x=\"143\" y=\"146\" fill=\"#14532d\">%2,14</text>\n  </g>\n  <rect x=\"498\" y=\"56\" width=\"118\" height=\"96\" rx=\"10\" fill=\"#f3e8ff\" stroke=\"#9333ea\" stroke-width=\"2\"/>\n  <text x=\"557\" y=\"80\" text-anchor=\"middle\" fill=\"#581c87\" font-weight=\"800\" font-size=\"11\">1 kg Yakıt Enerjisi</text>\n  <text x=\"557\" y=\"102\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\" font-weight=\"700\">Kömür: ~3 kWh</text>\n  <text x=\"557\" y=\"122\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\" font-weight=\"700\">Petrol: ~4,5 kWh</text>\n  <text x=\"557\" y=\"142\" text-anchor=\"middle\" fill=\"#6b21a8\" font-size=\"11\" font-weight=\"800\">U-235: ~50.000 kWh</text>\n</svg>",
+      "parts": [
+        {
+          "id": "s6p1",
+          "label": "6.1",
+          "type": "tableFill",
+          "points": 6,
+          "prompt": "Verilen enerji kaynaklarını yenilenebilirlik durumuna göre sınıflandırınız.",
+          "headers": [
+            "Enerji Kaynağı",
+            "Sınıfı"
+          ],
+          "rows": [
+            [
+              "Kömür",
+              "{{k1}}"
+            ],
+            [
+              "Rüzgâr (RES)",
+              "{{k2}}"
+            ],
+            [
+              "Uranyum-235 (Nükleer)",
+              "{{k3}}"
+            ],
+            [
+              "Hidrolik (HES)",
+              "{{k4}}"
+            ]
+          ],
+          "cells": [
+            {
+              "key": "k1",
+              "inputType": "select",
+              "options": [
+                "Yenilenebilir",
+                "Yenilenemeyen"
+              ],
+              "answer": "Yenilenemeyen"
+            },
+            {
+              "key": "k2",
+              "inputType": "select",
+              "options": [
+                "Yenilenebilir",
+                "Yenilenemeyen"
+              ],
+              "answer": "Yenilenebilir"
+            },
+            {
+              "key": "k3",
+              "inputType": "select",
+              "options": [
+                "Yenilenebilir",
+                "Yenilenemeyen"
+              ],
+              "answer": "Yenilenemeyen"
+            },
+            {
+              "key": "k4",
+              "inputType": "select",
+              "options": [
+                "Yenilenebilir",
+                "Yenilenemeyen"
+              ],
+              "answer": "Yenilenebilir"
+            }
+          ],
+          "modelAnswer": "Kömür: Yenilenemeyen • Rüzgâr: Yenilenebilir • Uranyum-235: Yenilenemeyen • Hidrolik: Yenilenebilir.",
+          "rubric": {
+            "full": "4 sınıflandırma doğruysa 6 puan.",
+            "partial": "Her doğru hücre 1,5 kısmi puandır.",
+            "zero": "Boş veya yanlış 0 puan."
+          }
+        },
+        {
+          "id": "s6p2",
+          "label": "6.2",
+          "type": "numeric",
+          "points": 4,
+          "prompt": "2023 yılında Türkiye'de <strong>rüzgâr + güneş</strong> enerjisinin toplam elektrik üretim payı yüzde kaçtır?",
+          "answer": 16.1,
+          "tolerance": 0.2,
+          "units": [
+            "%",
+            "kWh",
+            "W"
+          ],
+          "unitAnswer": "%",
+          "modelAnswer": "Rüzgâr (%10,4) + Güneş (%5,7) = %16,1.",
+          "rubric": {
+            "full": "16,1 % için 4 puan.",
+            "partial": "Sayı doğru birim hatalıysa 3 puan.",
+            "zero": "Yanlış veya boş 0 puan."
+          }
+        },
+        {
+          "id": "s6p3",
+          "label": "6.3",
+          "type": "keywordReasoning",
+          "points": 6,
+          "prompt": "Nükleer enerjiyi fosil yakıtlarla enerji yoğunluğu, sera gazı salımı ve atık riski açısından karşılaştırınız.",
+          "quickChips": [
+            "50.000 kWh",
+            "sera gazı salmaz",
+            "radyoaktif atık",
+            "kömür/petrol"
+          ],
+          "conceptGroups": [
+            {
+              "label": "Çok yüksek enerji yoğunluğu",
+              "keywords": [
+                "50.000",
+                "50000",
+                "çok daha fazla",
+                "yüksek enerji",
+                "yoğun"
+              ],
+              "points": 2
+            },
+            {
+              "label": "Çalışma sırasında sera gazı salmaması",
+              "keywords": [
+                "sera gazı salmaz",
+                "co2 salmaz",
+                "karbon salmaz",
+                "sera etkisi yapmaz"
+              ],
+              "points": 2
+            },
+            {
+              "label": "Radyoaktif atık yönetimi riski",
+              "keywords": [
+                "radyoaktif atık",
+                "atık riski",
+                "güvenlik",
+                "radyasyon"
+              ],
+              "points": 2
+            }
+          ],
+          "modelAnswer": "1 kg Uranyum-235 (~50.000 kWh), 1 kg kömüre (~3 kWh) göre çok daha yüksek enerji üretir. Nükleer santraller çalışırken sera gazı salmaz; ancak radyoaktif atıkların güvenli yönetimi kritik bir risk oluşturur.",
+          "rubric": {
+            "full": "Enerji yoğunluğu + sera gazı + atık riski (2+2+2) = 6 puan.",
+            "partial": "Her doğru kavram grubu 2 puan.",
+            "zero": "Boş veya ilgisiz 0 puan."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -8,7 +8,8 @@
     "lang": "tr",
     "title": "2.1 Alıştırmalar ve Kaçış Odası",
     "unitTitle": "2.1 İş, Enerji ve Güç",
-    "version": "5.6.0"
+    "version": "5.7.0",
+    "outcomeCode": "FİZ.10.2.1 • FİZ.10.2.2"
   },
   "slides": [
     {
@@ -110,6 +111,20 @@
         "title": "🔐 İş–Güç Laboratuvar Kaçış Odası",
         "subtitle": "Fiziksel iş, güç ve kWh kilitlerini kır!",
         "src": "games/escape-lock.html?data=../data/games/g10-fiz-u2a-escape.json"
+      }
+    },
+    {
+      "id": "F10-2A-P07",
+      "badge": "Senaryo Antrenmanı",
+      "title": "Hızlı Senaryo Kontrolü: Vinç Gücü",
+      "funIntro": "Yazılı öncesi son prova: Aynı işi daha kısa sürede yapan vincin gücünü bul!",
+      "svgHtml": "<svg viewBox=\"0 0 640 215\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"640\" height=\"215\" rx=\"14\" fill=\"#eff6ff\" stroke=\"#93c5fd\"/>\n  <text x=\"320\" y=\"26\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-weight=\"800\" font-size=\"14\">K ve L Vinçleri — Aynı Yük, Aynı Yükseklik (g = 10 m/s²)</text>\n  <!-- Ground & top dashed -->\n  <line x1=\"40\" y1=\"180\" x2=\"600\" y2=\"180\" stroke=\"#475569\" stroke-width=\"4\"/>\n  <line x1=\"40\" y1=\"68\" x2=\"600\" y2=\"68\" stroke=\"#0284c7\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/>\n  <text x=\"320\" y=\"60\" text-anchor=\"middle\" fill=\"#0369a1\" font-weight=\"800\" font-size=\"12\">Hedef yükseklik: h = 10 m</text>\n  <!-- Crane K -->\n  <rect x=\"130\" y=\"68\" width=\"66\" height=\"44\" rx=\"8\" fill=\"#16a34a\"/>\n  <text x=\"163\" y=\"95\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"800\" font-size=\"13\">200 kg</text>\n  <line x1=\"163\" y1=\"178\" x2=\"163\" y2=\"116\" stroke=\"#15803d\" stroke-width=\"4\"/><polygon points=\"155,120 163,108 171,120\" fill=\"#15803d\"/>\n  <text x=\"163\" y=\"198\" text-anchor=\"middle\" fill=\"#14532d\" font-weight=\"800\" font-size=\"13\">K Vinci • t = 20 s</text>\n  <!-- Crane L -->\n  <rect x=\"444\" y=\"68\" width=\"66\" height=\"44\" rx=\"8\" fill=\"#f59e0b\"/>\n  <text x=\"477\" y=\"95\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"800\" font-size=\"13\">200 kg</text>\n  <line x1=\"477\" y1=\"178\" x2=\"477\" y2=\"116\" stroke=\"#d97706\" stroke-width=\"4\"/><polygon points=\"469,120 477,108 485,120\" fill=\"#d97706\"/>\n  <text x=\"477\" y=\"198\" text-anchor=\"middle\" fill=\"#92400e\" font-weight=\"800\" font-size=\"13\">L Vinci • t = 50 s</text>\n</svg>",
+      "activity": {
+        "type": "numeric",
+        "prompt": "200 kg yükü 10 m yükseğe 25 s'de çıkaran vincin gücü kaç W'tır? ($g = 10\\text{ m/s}^2$)",
+        "answer": 800,
+        "tolerance": 1,
+        "explanation": "W = 200 × 10 × 10 = 20.000 J → P = 20.000 / 25 = 800 W."
       }
     }
   ]

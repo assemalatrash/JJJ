@@ -8,7 +8,8 @@
     "lang": "tr",
     "title": "2.2 Alıştırmalar ve Bilgi Labirenti",
     "unitTitle": "2.2 Enerji Biçimleri",
-    "version": "5.6.0"
+    "version": "5.7.0",
+    "outcomeCode": "FİZ.10.2.3"
   },
   "slides": [
     {
@@ -115,6 +116,25 @@
         "title": "🧭 Enerji Dönüşümü Bilgi Labirenti",
         "subtitle": "3 enerji dönüşüm kapısını geç!",
         "src": "games/knowledge-maze.html?data=../data/games/g10-fiz-u2b-maze.json"
+      }
+    },
+    {
+      "id": "F10-2B-P07",
+      "badge": "Senaryo Antrenmanı",
+      "title": "Hızlı Senaryo Kontrolü: Dalga Ortamı",
+      "funIntro": "Işık ve ses arasındaki temel farkı pekiştir!",
+      "svgHtml": "<svg viewBox=\"0 0 640 190\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"640\" height=\"190\" rx=\"14\" fill=\"#f5f3ff\" stroke=\"#c4b5fd\"/>\n  <text x=\"320\" y=\"26\" text-anchor=\"middle\" fill=\"#5b21b6\" font-weight=\"800\" font-size=\"14\">Enerji Dönüşüm İstasyonu ve Uzayda Dalga Testi</text>\n  <g transform=\"translate(35,44)\" font-weight=\"800\" font-size=\"12\" text-anchor=\"middle\">\n    <rect x=\"0\" y=\"0\" width=\"120\" height=\"62\" rx=\"10\" fill=\"#fef08a\" stroke=\"#ca8a04\"/><text x=\"60\" y=\"26\" fill=\"#713f12\">☀️ Güneş Paneli</text><text x=\"60\" y=\"46\" fill=\"#334155\" font-size=\"11\">Işık → Elektrik</text>\n    <text x=\"137\" y=\"36\" font-size=\"18\" fill=\"#5b21b6\">→</text>\n    <rect x=\"154\" y=\"0\" width=\"115\" height=\"62\" rx=\"10\" fill=\"#dcfce7\" stroke=\"#16a34a\"/><text x=\"211\" y=\"26\" fill=\"#14532d\">🔋 Pil</text><text x=\"211\" y=\"46\" fill=\"#334155\" font-size=\"11\">Kimyasal depo</text>\n    <text x=\"286\" y=\"36\" font-size=\"18\" fill=\"#5b21b6\">→</text>\n    <rect x=\"303\" y=\"0\" width=\"120\" height=\"62\" rx=\"10\" fill=\"#dbeafe\" stroke=\"#2563eb\"/><text x=\"363\" y=\"26\" fill=\"#1e3a8a\">💡 LED Lamba</text><text x=\"363\" y=\"46\" fill=\"#334155\" font-size=\"11\">Işık (+ az ısı)</text>\n    <rect x=\"442\" y=\"0\" width=\"128\" height=\"62\" rx=\"10\" fill=\"#fce7f3\" stroke=\"#db2777\"/><text x=\"506\" y=\"26\" fill=\"#9d174d\">🔊 Uzayda Ses?</text><text x=\"506\" y=\"46\" fill=\"#be123c\" font-size=\"11\">Boşluk ortamı</text>\n  </g>\n  <rect x=\"90\" y=\"128\" width=\"460\" height=\"40\" rx=\"10\" fill=\"#0f172a\"/>\n  <text x=\"320\" y=\"153\" text-anchor=\"middle\" fill=\"#e2e8f0\" font-weight=\"800\" font-size=\"12\">Görünür Işık: 380–700 nm  •  Mutlak Sıfır: 0 K = −273,15 °C</text>\n</svg>",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "Ses dalgaları yayılmak için mutlaka ___ ortama ihtiyaç duyar.",
+        "wordBank": [
+          "maddesel",
+          "vakumlu",
+          "manyetik",
+          "karanlık"
+        ],
+        "answer": "maddesel",
+        "explanation": "Ses mekanik dalga olduğundan katı, sıvı veya gaz gibi maddesel ortam gerektirir."
       }
     }
   ]

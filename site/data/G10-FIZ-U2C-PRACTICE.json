@@ -8,7 +8,8 @@
     "lang": "tr",
     "title": "2.3 Alıştırmalar ve Şema Yapbozu",
     "unitTitle": "2.3 Mekanik Enerji",
-    "version": "5.6.0"
+    "version": "5.7.0",
+    "outcomeCode": "FİZ.10.2.4"
   },
   "slides": [
     {
@@ -110,6 +111,20 @@
         "title": "🧩 Mekanik Enerji Şema Yapbozu",
         "subtitle": "Enerji formüllerini şema yuvalarına sürükle!",
         "src": "games/diagram-puzzle.html?data=../data/games/g10-fiz-u2c-puzzle.json"
+      }
+    },
+    {
+      "id": "F10-2C-P07",
+      "badge": "Senaryo Antrenmanı",
+      "title": "Hızlı Senaryo Kontrolü: Isı Kaybı",
+      "funIntro": "Sürtünmeli rampada kaybolan mekanik enerjiyi hesapla!",
+      "svgHtml": "<svg viewBox=\"0 0 640 220\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"640\" height=\"220\" rx=\"14\" fill=\"#ecfdf5\" stroke=\"#6ee7b7\"/>\n  <text x=\"320\" y=\"26\" text-anchor=\"middle\" fill=\"#065f46\" font-weight=\"800\" font-size=\"14\">Su Kaydırağı — 2 kg Topun Hareketi (g = 10 m/s²)</text>\n  <path d=\"M90 66 Q 210 68, 290 128 T 520 176 L580 176\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n  <line x1=\"60\" y1=\"176\" x2=\"590\" y2=\"176\" stroke=\"#475569\" stroke-width=\"3\"/>\n  <!-- Point A -->\n  <circle cx=\"96\" cy=\"58\" r=\"14\" fill=\"#ef4444\" stroke=\"#fff\" stroke-width=\"2\"/>\n  <text x=\"96\" y=\"63\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"800\" font-size=\"12\">A</text>\n  <text x=\"155\" y=\"54\" fill=\"#991b1b\" font-weight=\"800\" font-size=\"12\">h_A = 5 m, v = 0</text>\n  <!-- Point B -->\n  <circle cx=\"290\" cy=\"120\" r=\"14\" fill=\"#f59e0b\" stroke=\"#fff\" stroke-width=\"2\"/>\n  <text x=\"290\" y=\"125\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"800\" font-size=\"12\">B</text>\n  <text x=\"355\" y=\"114\" fill=\"#92400e\" font-weight=\"800\" font-size=\"12\">h_B = 2,5 m</text>\n  <!-- Point C -->\n  <circle cx=\"520\" cy=\"168\" r=\"14\" fill=\"#16a34a\" stroke=\"#fff\" stroke-width=\"2\"/>\n  <text x=\"520\" y=\"173\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"800\" font-size=\"12\">C</text>\n  <text x=\"520\" y=\"200\" text-anchor=\"middle\" fill=\"#14532d\" font-weight=\"800\" font-size=\"12\">h_C = 0 m (referans)</text>\n  <text x=\"150\" y=\"202\" text-anchor=\"middle\" fill=\"#065f46\" font-weight=\"700\" font-size=\"12\">5.1 Sürtünmesiz  •  5.2 Sürtünmeli (C'de Eₖ = 70 J)</text>\n</svg>",
+      "activity": {
+        "type": "numeric",
+        "prompt": "A noktasında 100 J Eₚ ile bırakılan top C'ye 70 J Eₖ ile ulaşıyorsa ısıya giden enerji kaç J'dur?",
+        "answer": 30,
+        "tolerance": 0.5,
+        "explanation": "Wₛ = 100 − 70 = 30 J."
       }
     }
   ]

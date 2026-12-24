@@ -8,9 +8,9 @@
     "lang": "tr",
     "title": "2.2 Enerji Biçimleri",
     "unitTitle": "2.2 Enerji Biçimleri",
-    "outcomeCode": "FİZ.10.2.2",
+    "outcomeCode": "FİZ.10.2.3",
     "theme": "Enerji",
-    "version": "5.6.0"
+    "version": "5.7.0"
   },
   "slides": [
     {
@@ -113,6 +113,20 @@
         "title": "🐔 Enerji Biçimleri Göktaşı / Hayvan Avcısı",
         "subtitle": "Doğru cevabı taşıyan hedefi vur!",
         "src": "games/meteor-hunter.html?data=../data/games/g10-fiz-u2b-meteor.json"
+      }
+    },
+    {
+      "id": "F10-2B-L07",
+      "badge": "Senaryo İpucu",
+      "title": "Sınavda Nasıl Çıkar? (Işık, Ses ve Mutlak Sıfır)",
+      "curiosityHook": "Boşlukta ışık ve ses farkı, Senaryo 1–5'te en sık sorulan açık uçlu karşılaştırmalardandır.",
+      "bodyHtml": "<p><strong>Puanlama Stratejisi:</strong> Işık <em>elektromanyetik dalga</em> olduğu için boşlukta yayılır; ses <em>mekanik dalga</em> olduğu için maddesel ortam olmadan yayılamaz. Mutlak sıfır sorulduğunda $0\\text{ K} = -273{,}15\\text{ °C}$ yazmayı unutma!</p>",
+      "svgHtml": "<svg viewBox=\"0 0 640 190\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"640\" height=\"190\" rx=\"14\" fill=\"#f5f3ff\" stroke=\"#c4b5fd\"/>\n  <text x=\"320\" y=\"26\" text-anchor=\"middle\" fill=\"#5b21b6\" font-weight=\"800\" font-size=\"14\">Enerji Dönüşüm İstasyonu ve Uzayda Dalga Testi</text>\n  <g transform=\"translate(35,44)\" font-weight=\"800\" font-size=\"12\" text-anchor=\"middle\">\n    <rect x=\"0\" y=\"0\" width=\"120\" height=\"62\" rx=\"10\" fill=\"#fef08a\" stroke=\"#ca8a04\"/><text x=\"60\" y=\"26\" fill=\"#713f12\">☀️ Güneş Paneli</text><text x=\"60\" y=\"46\" fill=\"#334155\" font-size=\"11\">Işık → Elektrik</text>\n    <text x=\"137\" y=\"36\" font-size=\"18\" fill=\"#5b21b6\">→</text>\n    <rect x=\"154\" y=\"0\" width=\"115\" height=\"62\" rx=\"10\" fill=\"#dcfce7\" stroke=\"#16a34a\"/><text x=\"211\" y=\"26\" fill=\"#14532d\">🔋 Pil</text><text x=\"211\" y=\"46\" fill=\"#334155\" font-size=\"11\">Kimyasal depo</text>\n    <text x=\"286\" y=\"36\" font-size=\"18\" fill=\"#5b21b6\">→</text>\n    <rect x=\"303\" y=\"0\" width=\"120\" height=\"62\" rx=\"10\" fill=\"#dbeafe\" stroke=\"#2563eb\"/><text x=\"363\" y=\"26\" fill=\"#1e3a8a\">💡 LED Lamba</text><text x=\"363\" y=\"46\" fill=\"#334155\" font-size=\"11\">Işık (+ az ısı)</text>\n    <rect x=\"442\" y=\"0\" width=\"128\" height=\"62\" rx=\"10\" fill=\"#fce7f3\" stroke=\"#db2777\"/><text x=\"506\" y=\"26\" fill=\"#9d174d\">🔊 Uzayda Ses?</text><text x=\"506\" y=\"46\" fill=\"#be123c\" font-size=\"11\">Boşluk ortamı</text>\n  </g>\n  <rect x=\"90\" y=\"128\" width=\"460\" height=\"40\" rx=\"10\" fill=\"#0f172a\"/>\n  <text x=\"320\" y=\"153\" text-anchor=\"middle\" fill=\"#e2e8f0\" font-weight=\"800\" font-size=\"12\">Görünür Işık: 380–700 nm  •  Mutlak Sıfır: 0 K = −273,15 °C</text>\n</svg>",
+      "activity": {
+        "type": "tf",
+        "prompt": "Açık uçlu soruda 'Ses uzayda yayılmaz çünkü mekanik dalgadır' ifadesi fiziksel olarak doğru bir gerekçedir.",
+        "answer": true,
+        "explanation": "Doğru! Mekanik dalga vurgusu tam puan için kritik kavramdır."
       }
     }
   ]

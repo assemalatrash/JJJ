@@ -8,9 +8,9 @@
     "lang": "tr",
     "title": "2.4 Enerji Kaynakları",
     "unitTitle": "2.4 Enerji Kaynakları",
-    "outcomeCode": "FİZ.10.2.4",
+    "outcomeCode": "FİZ.10.2.5",
     "theme": "Enerji",
-    "version": "5.6.0"
+    "version": "5.7.0"
   },
   "slides": [
     {
@@ -113,6 +113,20 @@
         "title": "🃏 Enerji Kaynakları 3D Hafıza Kartları",
         "subtitle": "Yenilenebilir kaynaklar ve tasarruf kavramlarını eşleştir!",
         "src": "games/memory-match.html?data=../data/games/g10-fiz-u2d-memory.json"
+      }
+    },
+    {
+      "id": "F10-2D-L07",
+      "badge": "Senaryo İpucu",
+      "title": "Sınavda Nasıl Çıkar? (Nükleer vs Fosil Karşılaştırması)",
+      "curiosityHook": "Açık uçlu karşılaştırma sorularında hem avantajı hem de riski birlikte yazmak tam puan getirir!",
+      "bodyHtml": "<p><strong>Tam Puan Formülü (6 Puan):</strong> (1) Yüksek enerji yoğunluğu ($1\\text{ kg}$ U-235 $\\approx 50.000\\text{ kWh}$), (2) Çalışma sırasında sera gazı salmaması, (3) Radyoaktif atık yönetimi riski.</p>",
+      "svgHtml": "<svg viewBox=\"0 0 640 205\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"640\" height=\"205\" rx=\"14\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/>\n  <text x=\"320\" y=\"26\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"800\" font-size=\"14\">Türkiye 2023 Elektrik Üretim Payları ve Kaynak Türleri</text>\n  <g transform=\"translate(38,44)\" font-weight=\"700\" font-size=\"12\">\n    <text y=\"16\" fill=\"#0f172a\">Fosil Yakıtlar</text><rect x=\"120\" y=\"2\" width=\"320\" height=\"17\" rx=\"5\" fill=\"#64748b\"/><text x=\"450\" y=\"16\" fill=\"#334155\">%57,7</text>\n    <text y=\"42\" fill=\"#0f172a\">Hidrolik (HES)</text><rect x=\"120\" y=\"28\" width=\"110\" height=\"17\" rx=\"5\" fill=\"#2563eb\"/><text x=\"240\" y=\"42\" fill=\"#1e3a8a\">%19,6</text>\n    <text y=\"68\" fill=\"#0f172a\">Rüzgâr (RES)</text><rect x=\"120\" y=\"54\" width=\"58\" height=\"17\" rx=\"5\" fill=\"#06b6d4\"/><text x=\"188\" y=\"68\" fill=\"#155e75\">%10,4</text>\n    <text y=\"94\" fill=\"#0f172a\">Güneş (GES)</text><rect x=\"120\" y=\"80\" width=\"32\" height=\"17\" rx=\"5\" fill=\"#eab308\"/><text x=\"162\" y=\"94\" fill=\"#713f12\">%5,7</text>\n    <text y=\"120\" fill=\"#0f172a\">Jeotermal</text><rect x=\"120\" y=\"106\" width=\"20\" height=\"17\" rx=\"5\" fill=\"#dc2626\"/><text x=\"150\" y=\"120\" fill=\"#991b1b\">%3,4</text>\n    <text y=\"146\" fill=\"#0f172a\">Biyokütle</text><rect x=\"120\" y=\"132\" width=\"13\" height=\"17\" rx=\"5\" fill=\"#16a34a\"/><text x=\"143\" y=\"146\" fill=\"#14532d\">%2,14</text>\n  </g>\n  <rect x=\"498\" y=\"56\" width=\"118\" height=\"96\" rx=\"10\" fill=\"#f3e8ff\" stroke=\"#9333ea\" stroke-width=\"2\"/>\n  <text x=\"557\" y=\"80\" text-anchor=\"middle\" fill=\"#581c87\" font-weight=\"800\" font-size=\"11\">1 kg Yakıt Enerjisi</text>\n  <text x=\"557\" y=\"102\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\" font-weight=\"700\">Kömür: ~3 kWh</text>\n  <text x=\"557\" y=\"122\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\" font-weight=\"700\">Petrol: ~4,5 kWh</text>\n  <text x=\"557\" y=\"142\" text-anchor=\"middle\" fill=\"#6b21a8\" font-size=\"11\" font-weight=\"800\">U-235: ~50.000 kWh</text>\n</svg>",
+      "activity": {
+        "type": "tf",
+        "prompt": "Enerji kaynakları karşılaştırmasında yalnızca avantaj yazıp riskleri (ör. radyoaktif atık) belirtmemek tam puan almaya yeterlidir.",
+        "answer": false,
+        "explanation": "Yanlış! Dengeli karşılaştırma için hem avantaj hem risk/dezavantaj belirtilmelidir."
       }
     }
   ]

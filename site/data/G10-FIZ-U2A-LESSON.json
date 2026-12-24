@@ -8,9 +8,9 @@
     "lang": "tr",
     "title": "2.1 İş, Enerji ve Güç",
     "unitTitle": "2.1 İş, Enerji ve Güç",
-    "outcomeCode": "FİZ.10.2.1",
+    "outcomeCode": "FİZ.10.2.1 • FİZ.10.2.2",
     "theme": "Enerji",
-    "version": "5.6.0"
+    "version": "5.7.0"
   },
   "slides": [
     {
@@ -127,6 +127,26 @@
         "title": "🃏 İş, Enerji ve Güç 3D Hafıza Kartları",
         "subtitle": "Nicelik–birim ve formül çiftlerini eşleştir!",
         "src": "games/memory-match.html?data=../data/games/g10-fiz-u2a-memory.json"
+      }
+    },
+    {
+      "id": "F10-2A-L07",
+      "badge": "Senaryo İpucu",
+      "title": "Sınavda Nasıl Çıkar? (F–x ve Güç Senaryosu)",
+      "curiosityHook": "Ortak yazılıda tek soru içinde hem grafik çizme hem tablo doldurma hem de güç yorumu istenir!",
+      "bodyHtml": "<p><strong>Örnek Senaryo (18 Puan):</strong> Bir kutunun 0–14 m aralığındaki $F–x$ grafiğinde alanlar sırasıyla $+40\\text{ J}$, $+120\\text{ J}$ ve $-40\\text{ J}$ bulunur. Toplam net iş $W_{\\text{net}} = 120\\text{ J}$'dur. <strong>Puanlama Anahtarı:</strong> TAM PUAN (grafik + her aralık + net iş), KISMİ PUAN (her doğru aralık/hücre).</p>",
+      "svgHtml": "<svg viewBox=\"0 0 640 205\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"640\" height=\"205\" rx=\"14\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/>\n  <text x=\"320\" y=\"26\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"800\" font-size=\"14\">Depo Yolunda 3 Bölgeli Kuvvet Uygulaması (0–14 m)</text>\n  <line x1=\"45\" y1=\"138\" x2=\"595\" y2=\"138\" stroke=\"#64748b\" stroke-width=\"4\"/>\n  <!-- Zones -->\n  <rect x=\"65\" y=\"138\" width=\"150\" height=\"10\" fill=\"#38bdf8\"/>\n  <rect x=\"215\" y=\"138\" width=\"210\" height=\"10\" fill=\"#22c55e\"/>\n  <rect x=\"425\" y=\"138\" width=\"145\" height=\"10\" fill=\"#f43f5e\"/>\n  <!-- Box at start -->\n  <rect x=\"85\" y=\"92\" width=\"52\" height=\"46\" rx=\"8\" fill=\"#f59e0b\" stroke=\"#78350f\" stroke-width=\"2\"/>\n  <text x=\"111\" y=\"120\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"800\" font-size=\"13\">Kutu</text>\n  <!-- Force arrows -->\n  <line x1=\"142\" y1=\"115\" x2=\"195\" y2=\"115\" stroke=\"#0284c7\" stroke-width=\"4\"/><polygon points=\"195,108 208,115 195,122\" fill=\"#0284c7\"/>\n  <text x=\"140\" y=\"74\" text-anchor=\"middle\" fill=\"#0369a1\" font-weight=\"800\" font-size=\"12\">0–4 m: 0 → +20 N</text>\n  <line x1=\"265\" y1=\"115\" x2=\"365\" y2=\"115\" stroke=\"#16a34a\" stroke-width=\"5\"/><polygon points=\"365,107 380,115 365,123\" fill=\"#16a34a\"/>\n  <text x=\"320\" y=\"74\" text-anchor=\"middle\" fill=\"#15803d\" font-weight=\"800\" font-size=\"12\">4–10 m: Sabit +20 N</text>\n  <line x1=\"525\" y1=\"115\" x2=\"465\" y2=\"115\" stroke=\"#e11d48\" stroke-width=\"5\"/><polygon points=\"465,107 450,115 465,123\" fill=\"#e11d48\"/>\n  <text x=\"498\" y=\"74\" text-anchor=\"middle\" fill=\"#be123c\" font-weight=\"800\" font-size=\"12\">10–14 m: Sabit −10 N</text>\n  <g font-weight=\"800\" font-size=\"12\" fill=\"#334155\" text-anchor=\"middle\">\n    <text x=\"65\" y=\"170\">0 m</text><text x=\"215\" y=\"170\">4 m</text><text x=\"425\" y=\"170\">10 m</text><text x=\"570\" y=\"170\">14 m</text>\n  </g>\n  <text x=\"320\" y=\"192\" text-anchor=\"middle\" fill=\"#475569\" font-size=\"11\" font-weight=\"700\">Hareket yönü daima SAĞA (+x) • 10–14 m arasında frenleyici zıt kuvvet uygulanır.</text>\n</svg>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Senaryo sınavında 'K vinci daha güçlüdür' yargısına TAM PUAN almak için hangisi mutlaka belirtilmelidir?",
+        "options": [
+          "Aynı işin daha kısa sürede yapıldığı (P = W/t)",
+          "Sadece rengi güzel olduğu",
+          "Yalnızca kütlenin 200 kg olduğu",
+          "Hiçbir gerekçe gerekmez"
+        ],
+        "answerIndex": 0,
+        "explanation": "Açık uçlu sınavlarda 'gerekçesiyle' sorularında aynı iş + kısa süre + P = W/t bağlantısı tam puan getirir."
       }
     }
   ]
