@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;700;800;900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="vendor/katex/katex.min.css" />
-  <link rel="stylesheet" href="css/theme.css?v=5.3.0" />
+  <link rel="stylesheet" href="css/theme.css?v=5.5.0" />
 </head>
 <body class="arcade-student">
   <header class="topbar">
@@ -124,10 +124,10 @@
   <footer class="site-footer" id="siteFooter"></footer>
 
   <script src="vendor/katex/katex.min.js"></script>
-  <script src="js/config.js?v=5.3.0"></script>
-  <script src="js/svg-radicals.js?v=5.3.0"></script>
-  <script src="js/engine-core.js?v=5.3.0"></script>
-  <script src="js/challenge-engine.js?v=5.3.0"></script>
+  <script src="js/config.js?v=5.5.0"></script>
+  <script src="js/svg-radicals.js?v=5.5.0"></script>
+  <script src="js/engine-core.js?v=5.5.0"></script>
+  <script src="js/challenge-engine.js?v=5.5.0"></script>
   <script>
     (async function () {
       AssemEngine.renderTopbarHUD();
@@ -227,6 +227,7 @@
         let score = 0;
         let correctCount = 0;
         let streak = 0;
+        let bestStreak = 0;
         let hearts = 3;
         const startedAt = Date.now();
         let timerInt = null;
@@ -282,10 +283,31 @@
 
           const pinTilesHtml = String(roomCfg.roomCode).split("").map(ch => `<span class="pin-display-tile">${AssemEngine.escapeHtml(ch)}</span>`).join("");
 
+          const accPct = Math.round((correctCount / Math.max(1, qs.length)) * 100);
+          const avgSec = (elapsedSec / Math.max(1, qs.length)).toFixed(1);
+          const sortedTop = (Array.isArray(latestBoard) && latestBoard.length ? latestBoard.slice() : [{ nickname: nick, avatar: av, score }])
+            .sort((a, b) => Number(b.score || 0) - Number(a.score || 0))
+            .slice(0, 3);
+          const p1 = sortedTop[0] || { nickname: nick, avatar: av, score };
+          const p2 = sortedTop[1] || null;
+          const p3 = sortedTop[2] || null;
+          const podiumHtml = `
+            <div class="jjj-podium-wrap">
+              ${p2 ? `<div class="jjj-podium-col p2"><div class="jjj-podium-av">${AssemEngine.escapeHtml(p2.avatar || "🦊")}</div><div class="jjj-podium-name">${AssemEngine.escapeHtml(p2.nickname)}</div><div class="jjj-podium-bar"><span>🥈</span><strong>${Number(p2.score || 0)}</strong></div></div>` : ""}
+              <div class="jjj-podium-col p1"><div class="jjj-podium-crown">👑</div><div class="jjj-podium-av">${AssemEngine.escapeHtml(p1.avatar || av)}</div><div class="jjj-podium-name">${AssemEngine.escapeHtml(p1.nickname)}</div><div class="jjj-podium-bar"><span>🥇</span><strong>${Number(p1.score || 0)}</strong></div></div>
+              ${p3 ? `<div class="jjj-podium-col p3"><div class="jjj-podium-av">${AssemEngine.escapeHtml(p3.avatar || "🐼")}</div><div class="jjj-podium-name">${AssemEngine.escapeHtml(p3.nickname)}</div><div class="jjj-podium-bar"><span>🥉</span><strong>${Number(p3.score || 0)}</strong></div></div>` : ""}
+            </div>
+            <div class="jjj-podium-stats">
+              <span class="tag green">🎯 Doğruluk: %${accPct}</span>
+              <span class="tag amber">🔥 En İyi Seri: x${bestStreak}</span>
+              <span class="tag">⏱️ Ort. Hız: ${avgSec} sn/soru</span>
+            </div>
+          `;
+
           arena.innerHTML = `
             <div style="text-align:center;padding:18px 8px;">
-              <div style="font-size:3rem;">🏆</div>
-              <h2 style="margin:6px 0;">${reason || "Meydan Okuma Tamamlandı!"}</h2>
+              <h2 style="margin:6px 0 4px;">🏆 ${reason || "Meydan Okuma Tamamlandı!"}</h2>
+              ${podiumHtml}
               <div style="margin:10px 0;">
                 <div style="font-size:0.84rem;font-weight:800;color:var(--text-muted);margin-bottom:4px;">🔢 Arkadaşların bu 5 haneli kodla aynı yarışmaya katılabilir:</div>
                 <div class="pin-display-strip">${pinTilesHtml}</div>
@@ -428,8 +450,11 @@
             ${q.image ? `<div class="slide-img-box"><img src="${AssemEngine.escapeHtml(q.image)}" alt="Soru Görseli" /></div>` : ""}
             ${q.svgHtml ? `<div style="text-align:center;margin:10px 0;">${q.svgHtml}</div>` : ""}
             ${q.tts ? AssemEngine.tts.renderAudioBar(q.tts) : ""}
-            <h2 style="margin:8px 0 14px;font-size:1.25rem;">${AssemEngine.formatMathHtml(q.prompt)}</h2>
-            <div id="arenaOpts"></div>
+            <div class="arcade-timebar-wrap"><div class="arcade-timebar-fill" id="arcadeTimeFill" style="width:100%;"></div></div>
+            <div class="arcade-q-box">
+              <h2 style="margin:0;font-size:1.24rem;line-height:1.4;">${AssemEngine.formatMathHtml(q.prompt)}</h2>
+            </div>
+            <div id="arenaOpts" class="arcade-tile-grid"></div>
             <div class="feedback-banner" id="arenaFb" style="margin-top:10px;"></div>
             <div class="emoji-bar" title="Güvenli Hazır Tepkiler (Açık sohbet kapalıdır)">
               ${["👏","🔥","🚀","⭐","🎉"].map(em => `<button type="button" class="emoji-btn" data-em="${em}">${em}</button>`).join("")}
@@ -486,33 +511,51 @@
             }
           }
 
+          const TILE_SHAPES = [
+            { sym: "▲", cls: "tile-red" },
+            { sym: "◆", cls: "tile-blue" },
+            { sym: "●", cls: "tile-amber" },
+            { sym: "■", cls: "tile-green" }
+          ];
+          const qStartMs = Date.now();
+          const maxQSec = Number(roomCfg.timerSec || 20);
           q.options.forEach((opt, oi) => {
+            const st = TILE_SHAPES[oi % TILE_SHAPES.length];
             const btn = document.createElement("button");
             btn.type = "button";
-            btn.className = "option-btn";
-            btn.innerHTML = `<span class="tag">${String.fromCharCode(65 + oi)}</span> <span>${AssemEngine.formatMathHtml(opt)}</span>`;
+            btn.className = `arcade-tile ${st.cls}`;
+            btn.innerHTML = `<span class="arcade-shape">${st.sym}</span><span class="arcade-tile-txt">${AssemEngine.formatMathHtml(opt)}</span>`;
             btn.onclick = () => {
               if (answered) return;
               answered = true;
               clearTimers();
+              const allBtns = Array.from(optsWrap.querySelectorAll(".arcade-tile"));
+              allBtns.forEach((b, bi) => {
+                if (bi !== oi && bi !== q.answerIndex) b.classList.add("dimmed");
+              });
               if (oi === q.answerIndex) {
-                btn.classList.add("correct");
+                btn.classList.add("is-correct");
                 AssemEngine.pulseEl(btn, "anim-pop");
                 correctCount++;
                 streak++;
-                const speedBonus = roomCfg.mode === "live_timer" ? Math.round(qTimeLeft * 2) : 0;
-                const gain = 100 + speedBonus + (streak > 1 ? 20 : 0);
+                if (streak > bestStreak) bestStreak = streak;
+                const usedSec = Math.max(0.4, (Date.now() - qStartMs) / 1000);
+                const speedRatio = Math.max(0, 1 - usedSec / maxQSec);
+                const speedBonus = Math.round(speedRatio * 80);
+                const streakBonus = streak >= 2 ? streak * 20 : 0;
+                const gain = 100 + speedBonus + streakBonus;
                 score += gain;
                 fb.className = "feedback-banner show ok";
-                fb.textContent = `✅ Harika! +${gain} Puan (Seri: ${streak})`;
+                fb.textContent = `⚡ SÜPER! +${gain} Puan (Hız +${speedBonus}${streak >= 2 ? ` • 🔥 Seri x${streak}` : ""})`;
                 AssemEngine.celebrateStep();
               } else {
-                btn.classList.add("wrong");
+                btn.classList.add("is-wrong");
+                if (allBtns[q.answerIndex]) allBtns[q.answerIndex].classList.add("is-correct");
                 AssemEngine.pulseEl(btn, "anim-shake");
                 streak = 0;
                 if (roomCfg.mode === "survival_3hearts") hearts--;
                 fb.className = "feedback-banner show err";
-                fb.textContent = "❌ Bu kez olmadı, sonraki soruda şansın bol olsun!";
+                fb.textContent = "❌ Bu kez olmadı! Doğru seçenek yeşil çerçeveyle işaretlendi.";
                 AssemEngine.sfx.wrong();
               }
               advance();
@@ -520,19 +563,35 @@
             optsWrap.appendChild(btn);
           });
 
-          // Timers
+          // Timers + Smooth Animated Countdown Bar
+          const barFill = document.getElementById("arcadeTimeFill");
+          const maxTotalSec = roomCfg.timerSec === 15 ? 120 : roomCfg.timerSec === 30 ? 300 : 180;
+          function updateTimeBar(rem, tot) {
+            if (!barFill) return;
+            const pct = Math.max(0, Math.min(100, (rem / Math.max(1, tot)) * 100));
+            barFill.style.width = pct + "%";
+            barFill.classList.toggle("warn", pct <= 45 && pct > 20);
+            barFill.classList.toggle("danger", pct <= 20);
+          }
           if (roomCfg.mode === "time_attack") {
+            updateTimeBar(totalTimeLeft, maxTotalSec);
             timerInt = setInterval(() => {
               totalTimeLeft--;
+              updateTimeBar(totalTimeLeft, maxTotalSec);
               const tEl = document.getElementById("arenaTimer");
               if (tEl) tEl.textContent = `⏱️ ${totalTimeLeft} sn`;
+              if (totalTimeLeft <= 5 && totalTimeLeft > 0) AssemEngine.sfx.click();
               if (totalTimeLeft <= 0) finishChallenge("⏱️ Süre Doldu!");
             }, 1000);
           } else if (roomCfg.mode === "live_timer") {
+            const qMax = roomCfg.timerSec || 20;
+            updateTimeBar(qTimeLeft, qMax);
             timerInt = setInterval(() => {
               qTimeLeft--;
+              updateTimeBar(qTimeLeft, qMax);
               const tEl = document.getElementById("arenaTimer");
               if (tEl) tEl.textContent = `⏱️ ${qTimeLeft} sn`;
+              if (qTimeLeft <= 4 && qTimeLeft > 0) AssemEngine.sfx.click();
               if (qTimeLeft <= 0 && !answered) {
                 answered = true;
                 clearTimers();
@@ -541,6 +600,15 @@
                 AssemEngine.sfx.wrong();
                 advance();
               }
+            }, 1000);
+          } else {
+            // Visual speed-bonus indicator bar for standard async_duel / coop_boss / survival
+            let bonusLeft = roomCfg.timerSec || 20;
+            const bMax = bonusLeft;
+            updateTimeBar(bonusLeft, bMax);
+            timerInt = setInterval(() => {
+              bonusLeft = Math.max(0, bonusLeft - 1);
+              updateTimeBar(bonusLeft, bMax);
             }, 1000);
           }
         }

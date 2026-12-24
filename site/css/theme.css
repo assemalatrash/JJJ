@@ -3740,3 +3740,267 @@ body.jjj-fs-open {
     display: none;
   }
 }
+
+
+/* ============================================================================
+   JJJ v5.5 ARCADE CHALLENGE ARENA (2x2 Colored Tiles, Timebar, Podium)
+   + VISUAL GLOSSARY POPOVER & INFINITE PRACTICE GENERATOR
+   ============================================================================ */
+.arcade-timebar-wrap {
+  width: 100%;
+  height: 10px;
+  border-radius: 999px;
+  background: rgba(148, 163, 184, 0.25);
+  overflow: hidden;
+  margin: 10px 0 12px;
+}
+.arcade-timebar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #10b981, #38bdf8);
+  border-radius: 999px;
+  transition: width 0.9s linear, background 0.25s ease;
+}
+.arcade-timebar-fill.warn {
+  background: linear-gradient(90deg, #f59e0b, #fb923c);
+}
+.arcade-timebar-fill.danger {
+  background: linear-gradient(90deg, #ef4444, #dc2626);
+}
+.arcade-q-box {
+  background: linear-gradient(135deg, #f8fafc, #eff6ff);
+  border: 2px solid rgba(59, 130, 246, 0.28);
+  border-radius: 16px;
+  padding: 16px 18px;
+  margin-bottom: 14px;
+  text-align: center;
+}
+.arcade-tile-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+.arcade-tile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 76px;
+  padding: 14px 16px;
+  border-radius: 16px;
+  border: none;
+  color: #ffffff;
+  font-weight: 800;
+  font-size: 1rem;
+  text-align: left;
+  cursor: pointer;
+  box-shadow: 0 6px 0 rgba(0, 0, 0, 0.24), 0 10px 18px rgba(15, 23, 42, 0.14);
+  transition: transform 0.12s ease, opacity 0.2s ease, box-shadow 0.12s ease;
+}
+.arcade-tile:hover { transform: translateY(-2px); }
+.arcade-tile:active { transform: translateY(3px); box-shadow: 0 2px 0 rgba(0, 0, 0, 0.24); }
+.arcade-tile.tile-red   { background: linear-gradient(135deg, #e11d48, #be123c); }
+.arcade-tile.tile-blue  { background: linear-gradient(135deg, #2563eb, #1d4ed8); }
+.arcade-tile.tile-amber { background: linear-gradient(135deg, #d97706, #b45309); }
+.arcade-tile.tile-green { background: linear-gradient(135deg, #059669, #047857); }
+.arcade-shape {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.22);
+  display: grid;
+  place-items: center;
+  font-size: 1.2rem;
+  flex-shrink: 0;
+}
+.arcade-tile-txt {
+  flex: 1;
+  line-height: 1.3;
+}
+.arcade-tile.dimmed {
+  opacity: 0.35;
+  transform: scale(0.97);
+}
+.arcade-tile.is-correct {
+  outline: 4px solid #34d399;
+  box-shadow: 0 0 24px rgba(16, 185, 129, 0.65);
+  opacity: 1 !important;
+}
+.arcade-tile.is-wrong {
+  outline: 4px solid #fca5a5;
+  opacity: 0.85;
+}
+
+/* Celebratory Animated Podium */
+.jjj-podium-wrap {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 12px;
+  margin: 18px auto 12px;
+  max-width: 440px;
+  padding-top: 14px;
+}
+.jjj-podium-col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  animation: podiumRise 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.jjj-podium-col.p2 { animation-delay: 0.12s; }
+.jjj-podium-col.p3 { animation-delay: 0.24s; }
+@keyframes podiumRise {
+  from { opacity: 0; transform: translateY(28px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.jjj-podium-crown { font-size: 1.4rem; margin-bottom: -4px; }
+.jjj-podium-av { font-size: 2.1rem; line-height: 1.1; }
+.jjj-podium-name {
+  font-size: 0.84rem;
+  font-weight: 800;
+  margin: 4px 0 6px;
+  max-width: 115px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.jjj-podium-bar {
+  width: 100%;
+  border-radius: 14px 14px 6px 6px;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 10px 6px;
+  font-weight: 900;
+}
+.jjj-podium-col.p1 .jjj-podium-bar { height: 108px; background: linear-gradient(180deg, #f59e0b, #d97706); }
+.jjj-podium-col.p2 .jjj-podium-bar { height: 82px;  background: linear-gradient(180deg, #64748b, #475569); }
+.jjj-podium-col.p3 .jjj-podium-bar { height: 64px;  background: linear-gradient(180deg, #b45309, #92400e); }
+.jjj-podium-stats {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 8px 0 14px;
+}
+
+/* Visual Glossary Popover & Highlighted Terms */
+.jjj-gloss-term {
+  appearance: none;
+  background: rgba(59, 130, 246, 0.1);
+  border: none;
+  border-bottom: 2px dotted #2563eb;
+  border-radius: 4px;
+  color: inherit;
+  font: inherit;
+  font-weight: 800;
+  padding: 0 3px;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+.jjj-gloss-term:hover {
+  background: rgba(59, 130, 246, 0.22);
+}
+.jjj-gloss-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 10050;
+  background: rgba(15, 23, 42, 0.72);
+  backdrop-filter: blur(5px);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 14px;
+}
+.jjj-gloss-modal.open { display: flex; }
+.jjj-gloss-card {
+  background: #ffffff;
+  color: #0f172a;
+  border-radius: 20px;
+  padding: 18px;
+  width: 100%;
+  max-width: 440px;
+  max-height: 86vh;
+  overflow-y: auto;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+  border: 2px solid #93c5fd;
+}
+.jjj-gloss-browser-card { max-width: 560px; }
+.jjj-gloss-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+.jjj-gloss-ex {
+  background: #f0fdf4;
+  border: 1.5px solid #86efac;
+  border-radius: 12px;
+  padding: 8px 11px;
+  font-size: 0.88rem;
+  color: #166534;
+  margin-top: 8px;
+}
+.jjj-gloss-br-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.jjj-gloss-row {
+  border: 1.5px solid var(--border);
+  border-radius: 14px;
+  padding: 10px 12px;
+  background: #f8fafc;
+}
+
+/* MathFun Toolkit Bar & Infinite Practice Generator */
+.jjj-mf-bar {
+  margin: 10px 0 12px;
+}
+.jjj-mf-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.jjj-inf-card {
+  margin-top: 10px;
+  padding: 16px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #f8fafc, #ecfdf5);
+  border: 2px solid #34d399;
+  box-shadow: 0 8px 24px rgba(16, 185, 129, 0.12);
+}
+.jjj-inf-opts {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+.jjj-inf-steps {
+  margin-top: 10px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: #ffffff;
+  border: 1.5px solid #93c5fd;
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+@media (max-width: 640px) {
+  .arcade-tile-grid,
+  .jjj-inf-opts {
+    grid-template-columns: 1fr !important;
+    gap: 9px !important;
+  }
+  .arcade-tile {
+    min-height: 60px;
+    padding: 12px 13px;
+    font-size: 0.95rem;
+  }
+  .jjj-mf-actions .btn {
+    flex: 1 1 100%;
+    justify-content: center;
+    min-height: 44px;
+  }
+}
