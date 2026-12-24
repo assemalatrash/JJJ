@@ -422,11 +422,19 @@
                       <a class="btn-challenge-mini" href="${AssemEngine.getQuickChallengeUrl(u.unitKey, "PRACTICE")}">⚔️ Bu Bölümü Arkadaşla Yarış (+25% 🪙)</a>
                     </div>
                     <div class="stage-card-wrap">
+                      ${u.unitKey.startsWith("G10-FIZ-U2") ? `
+                      <a class="btn btn-purple" href="senaryo.html?id=G10-FIZ-U2-SENARYO-1" style="flex-direction:column;align-items:flex-start;gap:2px;padding:11px 13px;background:linear-gradient(135deg,#d97706,#b45309);border-color:#f59e0b;">
+                        <span>3. Senaryo Yazılı (100 Puan)</span>
+                        <small style="opacity:0.95;font-weight:600;">Açık Uçlu • Grafik • Tablo</small>
+                      </a>
+                      <a class="btn-challenge-mini" href="quiz.html?unit=${encodeURIComponent(u.unitKey)}">⚡ Hızlı Çoktan Seçmeli Test</a>
+                      ` : `
                       <a class="btn btn-purple" href="quiz.html?unit=${encodeURIComponent(u.unitKey)}" style="flex-direction:column;align-items:flex-start;gap:2px;padding:11px 13px;">
                         <span>3. Değerlendirme Sınavı</span>
                         <small style="opacity:0.92;font-weight:600;">${fmtStat(prog.QUIZ, true)}</small>
                       </a>
                       <a class="btn-challenge-mini" href="${AssemEngine.getQuickChallengeUrl(u.unitKey, "QUIZ")}">⚔️ Bu Bölümü Arkadaşla Yarış (+25% 🪙)</a>
+                      `}
                     </div>
                   </div>
                 </div>
