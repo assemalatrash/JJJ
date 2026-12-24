@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;700;800;900&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/theme.css?v=5.3.0" />
+  <link rel="stylesheet" href="css/theme.css?v=5.4.0" />
 </head>
 <body class="arcade-student">
   <header class="topbar">
@@ -27,19 +27,19 @@
   <main class="container">
     <!-- Hero Card -->
     <section class="card card-hero">
-      <div style="display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;">
+      <div class="hero-flex-row" style="display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;">
         <div style="max-width:640px;">
           <span class="tag" style="background:rgba(255,255,255,0.2);color:#fff;">✨ Açık ve Ücretsiz Erişim</span>
           <h1 style="margin:10px 0 8px;font-size:1.85rem;line-height:1.2;">Oyunla Keşfet, Kendi Hızında Öğren, Şampiyon Ol!</h1>
           <p style="margin:0 0 16px;">Okul müfredatına %100 uyumlu 3 aşamalı etkileşimli macera: <strong>1. Hazırlık ve Ders</strong>, <strong>2. Alıştırmalar ve Etkinlikler</strong> ve <strong>3. Değerlendirme Sınavı</strong>. Avatarını seç, puan ve altın topla, sertifikanı kazan!</p>
-          <div style="display:flex;gap:10px;flex-wrap:wrap;">
+          <div class="hero-actions-grid" style="display:flex;gap:10px;flex-wrap:wrap;">
             <a class="btn btn-success" href="challenge.html">⚔️ Meydan Okuma Arenası</a>
             <a class="btn btn-purple" href="honor-board.html">🏆 Onur Panosu</a>
             <button class="btn btn-accent" id="btnOpenShop">🛍️ Ödül Mağazası</button>
             <a class="btn btn-outline" href="parent-portal.html" style="background:rgba(255,255,255,0.14);color:#fff;border-color:rgba(255,255,255,0.35);">👨‍👩‍👧 Veli Takip Portalı</a>
           </div>
         </div>
-        <div id="heroAvatarPreview" style="text-align:center;background:rgba(255,255,255,0.12);padding:16px 22px;border-radius:18px;min-width:190px;"></div>
+        <div id="heroAvatarPreview" class="hero-avatar-box"></div>
       </div>
     </section>
 
@@ -53,7 +53,7 @@
         <span class="tag green">Sonuçlar otomatik kaydedilir</span>
       </div>
       <div style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 10px;align-items:flex-end;">
-        <div style="flex:1;min-width:230px;">
+        <div class="profile-input-wrap">
           <label style="display:block;font-weight:700;margin-bottom:4px;">Kahraman Takma Adın (🛡️ KVKK Çocuk Gizliliği):</label>
           <small style="display:block;color:var(--text-muted);margin-bottom:6px;">Gerçek adını ve soyadını yazma! Hazır bir kahraman adı seç veya eğlenceli bir takma ad yaz.</small>
           <input type="text" id="inpStudentName" class="text-input" style="width:100%;" placeholder="Örn: Cesur Kartal veya Hızlı Roket" />
@@ -124,9 +124,9 @@
 
   <footer class="site-footer" id="siteFooter"></footer>
 
-  <script src="js/config.js?v=5.3.0"></script>
-  <script src="js/svg-radicals.js?v=5.3.0"></script>
-  <script src="js/engine-core.js?v=5.3.0"></script>
+  <script src="js/config.js?v=5.4.0"></script>
+  <script src="js/svg-radicals.js?v=5.4.0"></script>
+  <script src="js/engine-core.js?v=5.4.0"></script>
   <script>
     (async function () {
       const cfg = window.PLATFORM_CONFIG;
@@ -389,9 +389,9 @@
           const prog = (profile.progress && profile.progress[u.unitKey]) || {};
           return `
             <div class="card" id="unit_${u.unitKey}" style="background:var(--surface-2);margin-bottom:16px;">
-              <div style="display:flex;gap:18px;flex-wrap:wrap;align-items:center;">
-                ${u.coverImage ? `<img src="${u.coverImage}" alt="${AssemEngine.escapeHtml(u.title || u.unitTitle || u.unitKey)}" style="width:220px;height:130px;object-fit:cover;border-radius:14px;border:2px solid var(--border);" />` : `<div style="width:220px;height:130px;border-radius:14px;border:2px solid var(--border);background:linear-gradient(135deg,#2563eb,#7c3aed);display:grid;place-items:center;font-size:2.6rem;color:#fff;">🚀</div>`}
-                <div style="flex:1;min-width:250px;">
+              <div class="unit-card-row">
+                ${u.coverImage ? `<img class="unit-cover-img" src="${u.coverImage}" alt="${AssemEngine.escapeHtml(u.title || u.unitTitle || u.unitKey)}" />` : `<div class="unit-cover-fallback">🚀</div>`}
+                <div class="unit-card-body">
                   <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:6px;">
                     <span class="tag">${u.grade}. Sınıf</span>
                     <span class="tag amber">${u.subjectName}</span>

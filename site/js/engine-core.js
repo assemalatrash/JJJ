@@ -469,8 +469,21 @@ window.AssemEngine = (function () {
       const shouldEmbed = lab.embeddable !== false && Boolean(lab.embedUrl || lab.url);
       const iframeSrc = lab.embedUrl || lab.url;
       const iframeHeight = Number(lab.height || 500);
+      const labFsId = "labfs_" + labIdx + "_" + Math.random().toString(36).slice(2, 7);
       const iframeHtml = shouldEmbed ? `
-        <div style="border-radius:14px;overflow:hidden;border:2px solid var(--border);background:#0f172a;margin-top:10px;position:relative;">
+        <div class="mobile-fs-launch-card" data-fs-target="${labFsId}">
+          <div class="mobile-fs-launch-info">
+            <span class="mobile-fs-launch-badge">🔬 ${escapeHtml(lab.provider || "Sanal Laboratuvar")}</span>
+            <strong>${escapeHtml(lab.title || "Etkileşimli Simülasyon")}</strong>
+            <small>Mobilde en rahat kullanım için tam ekranda açılır.</small>
+          </div>
+          <button type="button" class="btn btn-primary mobile-fs-launch-btn" data-fs-open="${labFsId}">🚀 Tam Ekran Başlat</button>
+        </div>
+        <div class="mobile-fs-iframe-host" id="${labFsId}" style="border-radius:14px;overflow:hidden;border:2px solid var(--border);background:#0f172a;margin-top:10px;position:relative;">
+          <div class="mobile-fs-topbar">
+            <span class="mobile-fs-title">🔬 ${escapeHtml(lab.title || "Etkileşimli Laboratuvar")}</span>
+            <button type="button" class="btn btn-outline btn-sm mobile-fs-close-btn" data-fs-close="${labFsId}">✕ Derse Dön</button>
+          </div>
           <iframe src="${escapeHtml(iframeSrc)}" title="${escapeHtml(lab.title || "Etkileşimli Laboratuvar")}"
             style="width:100%;height:${iframeHeight}px;border:none;display:block;background:#fff;"
             allow="fullscreen; accelerometer; autoplay" allowfullscreen loading="lazy"
@@ -487,7 +500,7 @@ window.AssemEngine = (function () {
           <div class="feedback-banner" data-lab-fb="1"></div>
         </div>` : "";
       return `
-        <div class="card" style="background:linear-gradient(135deg,rgba(6,182,212,0.08),rgba(37,99,235,0.08));border:2px solid #38bdf8;margin:14px 0;padding:16px;">
+        <div class="card external-lab-card" style="background:linear-gradient(135deg,rgba(6,182,212,0.08),rgba(37,99,235,0.08));border:2px solid #38bdf8;margin:14px 0;padding:16px;">
           <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
             <div>
               <span class="tag">${escapeHtml(lab.provider || "Sanal Laboratuvar")}</span>
@@ -1064,7 +1077,21 @@ window.AssemEngine = (function () {
               <button type="button" class="btn btn-outline btn-sm" id="${gameId}_reset" title="Oyunu Sıfırla">🔄 Sıfırla</button>
             </div>
           </div>
-          <iframe class="sandbox-game-iframe" id="${gameId}_frame" sandbox="allow-scripts allow-same-origin allow-popups allow-forms" style="height:${heightPx}px;" title="${escapeHtml(act.title || "Sandbox Game")}" loading="lazy"></iframe>
+          <div class="mobile-fs-launch-card is-game" data-fs-target="${gameId}_fshost">
+            <div class="mobile-fs-launch-info">
+              <span class="mobile-fs-launch-badge">🎮 Etkileşimli Oyun</span>
+              <strong>${escapeHtml(act.title || "Etkileşimli Oyun")}</strong>
+              <small>Tam ekranda dokunmatik kontrollerle oyna ve ödülü kazan!</small>
+            </div>
+            <button type="button" class="btn btn-primary mobile-fs-launch-btn" data-fs-open="${gameId}_fshost">🚀 Tam Ekran Oyna</button>
+          </div>
+          <div class="mobile-fs-iframe-host" id="${gameId}_fshost">
+            <div class="mobile-fs-topbar">
+              <span class="mobile-fs-title">🎮 ${escapeHtml(act.title || "Etkileşimli Oyun")}</span>
+              <button type="button" class="btn btn-outline btn-sm mobile-fs-close-btn" data-fs-close="${gameId}_fshost">✕ Derse Dön</button>
+            </div>
+            <iframe class="sandbox-game-iframe" id="${gameId}_frame" sandbox="allow-scripts allow-same-origin allow-popups allow-forms" style="height:${heightPx}px;" title="${escapeHtml(act.title || "Sandbox Game")}" loading="lazy"></iframe>
+          </div>
           <div class="feedback-banner" id="${gameId}_fb" style="margin:10px 14px;"></div>
         </div>
       `;
@@ -5044,4 +5071,235 @@ window.AssemEngine = (function () {
     submitHonorEntry,
     fetchHonorBoard
   };
+})();
+
+/* ============================================================================
+   JJJ v5.4 MOBILE PRO UX ENGINE (Non-intrusive, Zero Desktop Regression)
+   1) Mobile Fullscreen Overlay for Embedded Labs & Games (100dvh, preserves state)
+   2) Automatic Responsive Card-Tables (data-label injection from <th>)
+   3) Tap-to-Zoom Lightbox for SVG Diagrams (1x / 1.5x / 2.2x + pan)
+   4) Sticky Mobile Bottom Bar Quick-Actions (Audio & Hint/CheatSheet)
+   ============================================================================ */
+(function initJJJMobileUX() {
+  if (typeof window === "undefined" || window.__JJJ_MOBILE_UX_INIT__) return;
+  window.__JJJ_MOBILE_UX_INIT__ = true;
+
+  let lightboxEl = null;
+  let currentZoom = 1;
+
+  function ensureLightbox() {
+    if (lightboxEl) return lightboxEl;
+    lightboxEl = document.createElement("div");
+    lightboxEl.className = "jjj-svg-lightbox";
+    lightboxEl.setAttribute("role", "dialog");
+    lightboxEl.setAttribute("aria-modal", "true");
+    lightboxEl.innerHTML = `
+      <div class="jjj-svg-lb-bar">
+        <span class="jjj-svg-lb-title">🔍 Görsel İnceleme</span>
+        <div class="jjj-svg-lb-controls">
+          <button type="button" class="jjj-lb-btn" data-lb-zoom="out" aria-label="Küçült">−</button>
+          <button type="button" class="jjj-lb-btn" data-lb-zoom="reset">100%</button>
+          <button type="button" class="jjj-lb-btn" data-lb-zoom="in" aria-label="Büyüt">+</button>
+          <button type="button" class="jjj-lb-btn jjj-lb-close" data-lb-close="1">✕ Kapat</button>
+        </div>
+      </div>
+      <div class="jjj-svg-lb-stage">
+        <div class="jjj-svg-lb-canvas" id="jjjLbCanvas"></div>
+      </div>
+    `;
+    document.body.appendChild(lightboxEl);
+
+    const canvas = lightboxEl.querySelector("#jjjLbCanvas");
+    const resetBtn = lightboxEl.querySelector('[data-lb-zoom="reset"]');
+
+    function applyZoom(z) {
+      currentZoom = Math.max(1, Math.min(2.6, Number(z.toFixed(2))));
+      const svg = canvas.querySelector("svg");
+      if (svg) {
+        svg.style.width = Math.round(currentZoom * 100) + "%";
+        svg.style.maxWidth = "none";
+      }
+      resetBtn.textContent = Math.round(currentZoom * 100) + "%";
+    }
+
+    lightboxEl.addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-lb-zoom],[data-lb-close]");
+      if (btn) {
+        if (btn.dataset.lbClose) {
+          lightboxEl.classList.remove("open");
+          document.body.classList.remove("jjj-fs-open");
+          return;
+        }
+        const action = btn.dataset.lbZoom;
+        if (action === "in") applyZoom(currentZoom + 0.5);
+        else if (action === "out") applyZoom(currentZoom - 0.5);
+        else applyZoom(1);
+        return;
+      }
+      if (e.target === lightboxEl) {
+        lightboxEl.classList.remove("open");
+        document.body.classList.remove("jjj-fs-open");
+      }
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && lightboxEl.classList.contains("open")) {
+        lightboxEl.classList.remove("open");
+        document.body.classList.remove("jjj-fs-open");
+      }
+    });
+
+    lightboxEl._openWithSvg = (svgNode) => {
+      const clone = svgNode.cloneNode(true);
+      clone.removeAttribute("width");
+      clone.removeAttribute("height");
+      clone.style.width = "100%";
+      clone.style.height = "auto";
+      clone.style.display = "block";
+      canvas.innerHTML = "";
+      canvas.appendChild(clone);
+      applyZoom(1.35);
+      lightboxEl.classList.add("open");
+      document.body.classList.add("jjj-fs-open");
+    };
+    return lightboxEl;
+  }
+
+  function enhanceTables(root) {
+    const scope = root || document;
+    scope.querySelectorAll("table").forEach((tbl) => {
+      if (tbl.dataset.jjjMobTable === "1") return;
+      const headers = Array.from(tbl.querySelectorAll("thead th, tr:first-child th")).map((th) =>
+        (th.textContent || "").trim()
+      );
+      if (headers.length < 3) return;
+      const bodyRows = tbl.querySelectorAll("tbody tr");
+      if (!bodyRows.length) return;
+      tbl.classList.add("mobile-card-table");
+      bodyRows.forEach((tr) => {
+        Array.from(tr.children).forEach((td, idx) => {
+          if (td.tagName === "TD" && headers[idx] && !td.getAttribute("data-label")) {
+            td.setAttribute("data-label", headers[idx]);
+          }
+        });
+      });
+      tbl.dataset.jjjMobTable = "1";
+    });
+  }
+
+  function enhanceSvgs(root) {
+    const scope = root || document;
+    scope.querySelectorAll("svg").forEach((svg) => {
+      if (svg.dataset.jjjZoomBound === "1") return;
+      if (svg.closest(".svg-rad, .jjj-svg-lightbox, .card-icon, button, .btn, .brand-badge")) return;
+      const vb = svg.getAttribute("viewBox") || "";
+      const vbParts = vb.trim().split(/[\s,]+/).map(Number);
+      const vbW = vbParts.length === 4 ? vbParts[2] : 0;
+      const rectW = svg.getBoundingClientRect ? svg.getBoundingClientRect().width : 0;
+      if (Math.max(vbW, rectW) < 180) return;
+
+      svg.dataset.jjjZoomBound = "1";
+      svg.classList.add("jjj-zoomable-svg");
+      const parent = svg.parentElement;
+      if (parent && !parent.querySelector(".jjj-zoom-badge")) {
+        if (getComputedStyle(parent).position === "static") {
+          parent.style.position = "relative";
+        }
+        const badge = document.createElement("button");
+        badge.type = "button";
+        badge.className = "jjj-zoom-badge";
+        badge.textContent = "🔍 Büyüt";
+        badge.setAttribute("aria-label", "Görseli tam ekranda büyüt");
+        badge.addEventListener("click", (e) => {
+          e.stopPropagation();
+          ensureLightbox()._openWithSvg(svg);
+        });
+        parent.appendChild(badge);
+      }
+      svg.addEventListener("click", () => {
+        if (window.innerWidth <= 768) {
+          ensureLightbox()._openWithSvg(svg);
+        }
+      });
+    });
+  }
+
+  function syncMobileNavExtras() {
+    const navBar = document.getElementById("slideNavBar");
+    if (!navBar) return;
+    let mid = navBar.querySelector(".mobile-nav-mid");
+    if (!mid) {
+      mid = document.createElement("div");
+      mid.className = "mobile-nav-mid";
+      const nextBtn = document.getElementById("btnNext");
+      if (nextBtn) navBar.insertBefore(mid, nextBtn);
+      else navBar.appendChild(mid);
+    }
+    mid.innerHTML = "";
+    const audioPlay = document.querySelector('#slideMount .audio-bar button[data-tts-rate="0.94"]');
+    if (audioPlay) {
+      const aBtn = document.createElement("button");
+      aBtn.type = "button";
+      aBtn.className = "btn btn-outline mobile-nav-util-btn";
+      aBtn.title = "Slaytı Sesli Dinle";
+      aBtn.textContent = "🔊";
+      aBtn.onclick = () => audioPlay.click();
+      mid.appendChild(aBtn);
+    }
+    const hintBtn = document.querySelector("#slideMount .hint-toggle-btn, #slideMount button[data-hint], #btnCheatSheet");
+    if (hintBtn) {
+      const hBtn = document.createElement("button");
+      hBtn.type = "button";
+      hBtn.className = "btn btn-outline mobile-nav-util-btn";
+      hBtn.title = hintBtn.id === "btnCheatSheet" ? "Özet Bilgi Kartı" : "İpucu Göster";
+      hBtn.textContent = hintBtn.id === "btnCheatSheet" ? "📘" : "💡";
+      hBtn.onclick = () => hintBtn.click();
+      mid.appendChild(hBtn);
+    }
+  }
+
+  // Delegate clicks for Mobile Fullscreen Overlay (Labs & Games)
+  document.addEventListener("click", (e) => {
+    const openBtn = e.target.closest("[data-fs-open]");
+    if (openBtn) {
+      const host = document.getElementById(openBtn.dataset.fsOpen);
+      if (host) {
+        host.classList.add("is-mobile-fullscreen");
+        document.body.classList.add("jjj-fs-open");
+      }
+      return;
+    }
+    const closeBtn = e.target.closest("[data-fs-close]");
+    if (closeBtn) {
+      const host = document.getElementById(closeBtn.dataset.fsClose);
+      if (host) {
+        host.classList.remove("is-mobile-fullscreen");
+        document.body.classList.remove("jjj-fs-open");
+      }
+      return;
+    }
+  });
+
+  function runAll(root) {
+    enhanceTables(root);
+    enhanceSvgs(root);
+    syncMobileNavExtras();
+  }
+
+  function boot() {
+    runAll(document);
+    const targets = ["slideMount", "quizBody", "cheatBody"].map((id) => document.getElementById(id)).filter(Boolean);
+    targets.forEach((el) => {
+      const obs = new MutationObserver(() => {
+        requestAnimationFrame(() => runAll(el));
+      });
+      obs.observe(el, { childList: true, subtree: true });
+    });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", boot);
+  } else {
+    boot();
+  }
 })();

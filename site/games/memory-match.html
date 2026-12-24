@@ -251,6 +251,22 @@
       border-color: #34d399;
       color: #a7f3d0;
     }
+
+    @media (max-width: 640px) {
+      body { padding: 8px 6px 14px; }
+      .header { padding: 8px 10px; gap: 6px; margin-bottom: 10px; }
+      .title { font-size: 0.95rem; }
+      .pill { padding: 4px 8px; font-size: 0.75rem; }
+      .grid {
+        grid-template-columns: repeat(3, 1fr) !important;
+        gap: 8px !important;
+      }
+      .card-slot { height: 96px !important; }
+      .card-face { padding: 6px 5px !important; border-radius: 13px !important; }
+      .card-icon { width: 26px !important; height: 26px !important; margin-bottom: 3px !important; }
+      .card-label { font-size: 0.78rem !important; line-height: 1.18 !important; }
+      .banner { font-size: 0.84rem; padding: 10px 12px; margin-top: 10px; }
+    }
   </style>
 </head>
 <body>

@@ -3192,3 +3192,551 @@ html[data-theme="dark"] .katex { color: #f1f5f9; }
   margin-top: 10px; padding: 9px 12px; border-radius: 10px;
   background: #0b1220; border: 1px solid #334155; font-size: 13px; color: #e2e8f0; line-height: 1.45;
 }
+
+
+/* ============================================================================
+   JJJ v5.4 MOBILE PRO UX LAYER (Desktop/Tablet > 640px Unchanged)
+   ============================================================================ */
+.unit-card-row {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.unit-cover-img {
+  width: 220px;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 14px;
+  border: 2px solid var(--border);
+  flex-shrink: 0;
+}
+.unit-cover-fallback {
+  width: 220px;
+  height: 130px;
+  border-radius: 14px;
+  border: 2px solid var(--border);
+  background: linear-gradient(135deg, #2563eb, #7c3aed);
+  display: grid;
+  place-items: center;
+  font-size: 2.6rem;
+  color: #fff;
+  flex-shrink: 0;
+}
+.unit-card-body {
+  flex: 1;
+  min-width: 250px;
+}
+.hero-avatar-box {
+  text-align: center;
+  background: rgba(255, 255, 255, 0.12);
+  padding: 16px 22px;
+  border-radius: 18px;
+  min-width: 190px;
+}
+.profile-input-wrap {
+  flex: 1;
+  min-width: 230px;
+}
+.slide-nav-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 16px;
+  gap: 12px;
+}
+.mobile-nav-mid {
+  display: none;
+}
+.quiz-submit-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* Mobile Fullscreen Launch Card: hidden on desktop/tablet */
+.mobile-fs-launch-card {
+  display: none;
+}
+.mobile-fs-topbar {
+  display: none;
+}
+body.jjj-fs-open {
+  overflow: hidden !important;
+}
+
+/* SVG Tap-to-Zoom Badge (mobile-only visibility) & Lightbox */
+.jjj-zoom-badge {
+  display: none;
+}
+.jjj-svg-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  background: rgba(6, 11, 25, 0.92);
+  backdrop-filter: blur(8px);
+  display: none;
+  flex-direction: column;
+}
+.jjj-svg-lightbox.open {
+  display: flex;
+}
+.jjj-svg-lb-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  background: #0f172a;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.25);
+  color: #f8fafc;
+  flex-shrink: 0;
+}
+.jjj-svg-lb-title {
+  font-weight: 800;
+  font-size: 0.92rem;
+}
+.jjj-svg-lb-controls {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+.jjj-lb-btn {
+  background: rgba(51, 65, 85, 0.9);
+  color: #fff;
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  border-radius: 10px;
+  padding: 6px 11px;
+  font-weight: 800;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+.jjj-lb-close {
+  background: #dc2626;
+  border-color: #f87171;
+}
+.jjj-svg-lb-stage {
+  flex: 1;
+  overflow: auto;
+  -webkit-overflow-scrolling: touch;
+  padding: 16px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+.jjj-svg-lb-canvas {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 12px;
+  min-width: 100%;
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.45);
+}
+
+/* Smooth horizontal scroll for wide formulas on any screen */
+.formula-box,
+.katex-display {
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* ==================== MOBILE BREAKPOINT (<= 640px) ==================== */
+@media (max-width: 640px) {
+  html, body {
+    overflow-x: hidden;
+    font-size: 16px;
+  }
+
+  /* 1. Compact Single-Row Topbar */
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 80;
+  }
+  .topbar-inner {
+    padding: 8px 10px !important;
+    gap: 6px !important;
+    flex-wrap: nowrap !important;
+  }
+  .topbar .brand {
+    min-width: 0;
+    gap: 8px !important;
+    flex: 1;
+  }
+  .topbar .brand small {
+    display: none;
+  }
+  #pageTitle {
+    font-size: 0.92rem !important;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 145px;
+    display: inline-block;
+  }
+  .topbar .hud-group {
+    gap: 4px !important;
+    flex-wrap: nowrap !important;
+  }
+  .topbar .hud-pill {
+    padding: 4px 7px !important;
+    font-size: 0.74rem !important;
+    white-space: nowrap;
+  }
+  #btnCheatSheet {
+    display: none !important; /* Moved to sticky bottom thumb bar */
+  }
+
+  /* Container spacing + room for sticky bottom bar */
+  main.container {
+    padding: 10px 10px 96px !important;
+  }
+  .card {
+    padding: 14px 13px !important;
+    border-radius: 16px !important;
+  }
+
+  /* Slide dots: single scrollable strip instead of 3-row clutter */
+  .slide-dots {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    overflow-x: auto !important;
+    -webkit-overflow-scrolling: touch;
+    gap: 6px !important;
+    padding: 4px 2px 8px !important;
+    margin-bottom: 10px !important;
+    scrollbar-width: none;
+  }
+  .slide-dots::-webkit-scrollbar {
+    display: none;
+  }
+  .slide-dots > * {
+    flex-shrink: 0;
+  }
+
+  /* Sticky Bottom Thumb-Zone Navigation Bar */
+  .slide-nav-bar {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 90;
+    margin: 0 !important;
+    padding: 9px 10px calc(9px + env(safe-area-inset-bottom, 0px));
+    background: rgba(255, 255, 255, 0.96);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-top: 1.5px solid var(--border);
+    box-shadow: 0 -6px 24px rgba(15, 23, 42, 0.12);
+    gap: 8px !important;
+  }
+  .slide-nav-bar #btnPrev,
+  .slide-nav-bar #btnNext {
+    flex: 1;
+    min-height: 46px;
+    padding: 10px 10px !important;
+    font-size: 0.88rem !important;
+    justify-content: center;
+    white-space: nowrap;
+  }
+  .mobile-nav-mid {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+    flex-shrink: 0;
+  }
+  .mobile-nav-util-btn {
+    min-width: 44px;
+    min-height: 46px;
+    padding: 0 10px !important;
+    font-size: 1.05rem !important;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+  }
+
+  /* Quiz sticky submit bar */
+  .quiz-submit-bar {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 90;
+    margin: 0 !important;
+    border-radius: 0 !important;
+    border-left: none !important;
+    border-right: none !important;
+    border-bottom: none !important;
+    padding: 10px 12px calc(10px + env(safe-area-inset-bottom, 0px)) !important;
+    background: rgba(255, 255, 255, 0.97) !important;
+    box-shadow: 0 -6px 24px rgba(15, 23, 42, 0.12) !important;
+    flex-direction: column;
+    align-items: stretch !important;
+    gap: 6px !important;
+  }
+  .quiz-submit-bar #quizStatusText {
+    font-size: 0.8rem !important;
+    text-align: center;
+  }
+  .quiz-submit-bar #btnSubmitQuiz {
+    width: 100%;
+    min-height: 46px;
+  }
+
+  /* 2. Index.html 100% Responsive Hero & Unit Cards */
+  .card-hero h1 {
+    font-size: 1.35rem !important;
+  }
+  .hero-actions-grid {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px !important;
+    width: 100%;
+  }
+  .hero-actions-grid .btn {
+    width: 100%;
+    justify-content: center;
+    min-height: 44px;
+    font-size: 0.84rem !important;
+    padding: 8px 8px !important;
+  }
+  .hero-avatar-box {
+    width: 100%;
+    min-width: 0;
+    padding: 12px 14px;
+  }
+  .profile-input-wrap {
+    min-width: 0;
+    width: 100%;
+  }
+  .unit-card-row {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+  .unit-cover-img,
+  .unit-cover-fallback {
+    width: 100%;
+    height: 150px;
+  }
+  .unit-card-body {
+    min-width: 0;
+    width: 100%;
+  }
+  .unit-card-body .btn {
+    min-height: 44px;
+    flex: 1 1 100%;
+    justify-content: center;
+  }
+
+  /* Grids & Touch Targets */
+  .grid-2, .grid-3, .grid-4, .idea-grid {
+    grid-template-columns: 1fr !important;
+    gap: 10px !important;
+  }
+  #avatarGrid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+  .choice-btn,
+  .opt-btn,
+  .mcq-option {
+    min-height: 52px !important;
+    padding: 12px 13px !important;
+    font-size: 0.96rem !important;
+  }
+  .audio-bar {
+    flex-direction: column;
+    align-items: stretch !important;
+    gap: 8px !important;
+    padding: 10px 12px !important;
+  }
+  .audio-bar-btns {
+    display: flex;
+    gap: 6px;
+  }
+  .audio-bar-btns .btn {
+    flex: 1;
+    min-height: 40px;
+    justify-content: center;
+  }
+
+  /* 3. Smart Fullscreen Launch Card for Labs & Games */
+  .mobile-fs-launch-card {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 10px;
+    padding: 14px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+    color: #f8fafc;
+    border: 1.5px solid rgba(56, 189, 248, 0.45);
+    box-shadow: 0 8px 20px rgba(15, 23, 42, 0.22);
+  }
+  .mobile-fs-launch-card.is-game {
+    background: linear-gradient(135deg, #1e1b4b 0%, #312e81 100%);
+    border-color: rgba(167, 139, 250, 0.55);
+  }
+  .mobile-fs-launch-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .mobile-fs-launch-badge {
+    font-size: 0.76rem;
+    font-weight: 800;
+    color: #7dd3fc;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .mobile-fs-launch-info strong {
+    font-size: 1rem;
+    color: #ffffff;
+  }
+  .mobile-fs-launch-info small {
+    font-size: 0.82rem;
+    color: #cbd5e1;
+  }
+  .mobile-fs-launch-btn {
+    width: 100%;
+    min-height: 48px;
+    font-size: 0.98rem !important;
+    justify-content: center;
+  }
+  .mobile-fs-iframe-host {
+    display: none !important;
+  }
+  .mobile-fs-iframe-host.is-mobile-fullscreen {
+    display: flex !important;
+    flex-direction: column;
+    position: fixed !important;
+    inset: 0 !important;
+    z-index: 9999 !important;
+    width: 100vw !important;
+    height: 100dvh !important;
+    margin: 0 !important;
+    border-radius: 0 !important;
+    border: none !important;
+    background: #060919 !important;
+  }
+  .mobile-fs-iframe-host.is-mobile-fullscreen .mobile-fs-topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 12px;
+    background: #0f172a;
+    border-bottom: 1.5px solid rgba(56, 189, 248, 0.4);
+    color: #f8fafc;
+    flex-shrink: 0;
+  }
+  .mobile-fs-title {
+    font-weight: 800;
+    font-size: 0.88rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .mobile-fs-close-btn {
+    background: #dc2626 !important;
+    color: #fff !important;
+    border-color: #f87171 !important;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+  .mobile-fs-iframe-host.is-mobile-fullscreen iframe {
+    flex: 1 !important;
+    width: 100% !important;
+    height: 100% !important;
+  }
+  .sandbox-game-head {
+    flex-direction: column;
+    align-items: flex-start !important;
+    gap: 8px !important;
+  }
+
+  /* 4. Tap-to-Zoom SVG Badge */
+  .jjj-zoom-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    z-index: 5;
+    background: rgba(15, 23, 42, 0.82);
+    color: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    border-radius: 999px;
+    padding: 4px 10px;
+    font-size: 0.74rem;
+    font-weight: 800;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.22);
+  }
+  .jjj-zoomable-svg {
+    cursor: zoom-in;
+  }
+
+  /* 5. Automatic Responsive Card-Tables */
+  table.mobile-card-table {
+    border: none !important;
+    background: transparent !important;
+    width: 100% !important;
+    display: block !important;
+  }
+  table.mobile-card-table thead {
+    display: none !important;
+  }
+  table.mobile-card-table tbody {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+  }
+  table.mobile-card-table tr {
+    display: block;
+    background: #ffffff;
+    border: 1.5px solid var(--border);
+    border-radius: 14px;
+    padding: 10px 12px;
+    box-shadow: 0 3px 10px rgba(15, 23, 42, 0.05);
+  }
+  table.mobile-card-table td {
+    display: block !important;
+    width: 100% !important;
+    border: none !important;
+    padding: 5px 0 !important;
+    text-align: left !important;
+    font-size: 0.93rem !important;
+    border-bottom: 1px dashed rgba(148, 163, 184, 0.3) !important;
+  }
+  table.mobile-card-table td:last-child {
+    border-bottom: none !important;
+  }
+  table.mobile-card-table td:first-child {
+    font-weight: 800;
+    font-size: 1rem !important;
+    color: var(--primary, #2563eb);
+    padding-bottom: 7px !important;
+    margin-bottom: 4px;
+    border-bottom: 1.5px solid rgba(37, 99, 235, 0.2) !important;
+  }
+  table.mobile-card-table td::before {
+    content: attr(data-label);
+    display: block;
+    font-size: 0.74rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    color: var(--text-muted, #64748b);
+    margin-bottom: 2px;
+  }
+  table.mobile-card-table td:first-child::before {
+    display: none;
+  }
+}
