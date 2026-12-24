@@ -1,0 +1,119 @@
+{
+  "meta": {
+    "unitKey": "G10-FIZ-U2B",
+    "grade": "10",
+    "subjectId": "FIZ",
+    "subject": "Fizik",
+    "subjectName": "Fizik",
+    "lang": "tr",
+    "title": "2.2 Enerji Biçimleri",
+    "unitTitle": "2.2 Enerji Biçimleri",
+    "outcomeCode": "FİZ.10.2.2",
+    "theme": "Enerji",
+    "version": "5.6.0"
+  },
+  "slides": [
+    {
+      "id": "F10-2B-L01",
+      "badge": "Harita",
+      "title": "Enerji Nedir ve 7 Temel Enerji Biçimi",
+      "curiosityHook": "Telefonunun ekranı yanarken, hoparlöründen ses çıkarken ve bataryası ısınırken aynı anda kaç farklı enerji biçimi devrede?",
+      "bodyHtml": "<p><strong>Enerji</strong> iş yapabilme yeteneğidir (SI birimi Joule, J). Doğada enerji yoktan var olmaz, var olan enerji yok olmaz; yalnızca <strong>biçim değiştirir</strong>. Başlıca 7 enerji biçimi: mekanik, kimyasal, nükleer, ısı, ışık, ses ve elektrik enerjisidir.</p>",
+      "svgHtml": "<svg viewBox=\"0 0 640 230\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"640\" height=\"230\" rx=\"16\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/>\n  <text x=\"320\" y=\"28\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"800\" font-size=\"15\">7 Temel Enerji Biçimi</text>\n  <g font-family=\"system-ui,sans-serif\" text-anchor=\"middle\">\n    <rect x=\"20\" y=\"48\" width=\"142\" height=\"72\" rx=\"10\" fill=\"#dbeafe\" stroke=\"#2563eb\"/><text x=\"91\" y=\"76\" font-size=\"22\">⚙️</text><text x=\"91\" y=\"102\" font-weight=\"800\" fill=\"#1e3a8a\" font-size=\"13\">Mekanik</text>\n    <rect x=\"174\" y=\"48\" width=\"142\" height=\"72\" rx=\"10\" fill=\"#dcfce7\" stroke=\"#16a34a\"/><text x=\"245\" y=\"76\" font-size=\"22\">🔋</text><text x=\"245\" y=\"102\" font-weight=\"800\" fill=\"#14532d\" font-size=\"13\">Kimyasal</text>\n    <rect x=\"328\" y=\"48\" width=\"142\" height=\"72\" rx=\"10\" fill=\"#f3e8ff\" stroke=\"#9333ea\"/><text x=\"399\" y=\"76\" font-size=\"22\">⚛️</text><text x=\"399\" y=\"102\" font-weight=\"800\" fill=\"#581c87\" font-size=\"13\">Nükleer</text>\n    <rect x=\"482\" y=\"48\" width=\"138\" height=\"72\" rx=\"10\" fill=\"#fee2e2\" stroke=\"#dc2626\"/><text x=\"551\" y=\"76\" font-size=\"22\">🔥</text><text x=\"551\" y=\"102\" font-weight=\"800\" fill=\"#7f1d1d\" font-size=\"13\">Isı</text>\n    <rect x=\"96\" y=\"136\" width=\"142\" height=\"72\" rx=\"10\" fill=\"#fef9c3\" stroke=\"#ca8a04\"/><text x=\"167\" y=\"164\" font-size=\"22\">💡</text><text x=\"167\" y=\"190\" font-weight=\"800\" fill=\"#713f12\" font-size=\"13\">Işık</text>\n    <rect x=\"250\" y=\"136\" width=\"142\" height=\"72\" rx=\"10\" fill=\"#fce7f3\" stroke=\"#db2777\"/><text x=\"321\" y=\"164\" font-size=\"22\">🔊</text><text x=\"321\" y=\"190\" font-weight=\"800\" fill=\"#831843\" font-size=\"13\">Ses</text>\n    <rect x=\"404\" y=\"136\" width=\"142\" height=\"72\" rx=\"10\" fill=\"#ccfbf1\" stroke=\"#0d9488\"/><text x=\"475\" y=\"164\" font-size=\"22\">⚡</text><text x=\"475\" y=\"190\" font-weight=\"800\" fill=\"#134e4a\" font-size=\"13\">Elektrik</text>\n  </g>\n</svg>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Aşağıdakilerden hangisi 7 temel enerji biçiminden biri DEĞİLDİR?",
+        "options": [
+          "Kimyasal enerji",
+          "Nükleer enerji",
+          "Kuvvet enerjisi",
+          "Ses enerjisi"
+        ],
+        "answerIndex": 2,
+        "explanation": "Kuvvet (N) bir etkileşimdir; enerji biçimi değildir."
+      }
+    },
+    {
+      "id": "F10-2B-L02",
+      "badge": "Keşif",
+      "title": "Kimyasal, Nükleer ve Elektrik Enerjisi",
+      "curiosityHook": "Bir avuç uranyumun çekirdeğindeki enerji, tonlarca kömürün kimyasal enerjisine denktir. Fark bağların gücünde saklı!",
+      "bodyHtml": "<p><strong>Kimyasal enerji</strong> atomları bir arada tutan molekül bağlarında depolanır (pil, besin, fosil yakıt). <strong>Nükleer enerji</strong> atom çekirdeğindeki tepkimelerden (fisyon ve füzyon) açığa çıkar. <strong>Elektrik enerjisi</strong> ise elektron veya iyon hareketiyle taşınan ikincil bir enerjidir.</p>",
+      "svgHtml": "<svg viewBox=\"0 0 640 200\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"640\" height=\"200\" rx=\"16\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/>\n  <g transform=\"translate(26,28)\" font-family=\"system-ui,sans-serif\" text-anchor=\"middle\">\n    <rect width=\"180\" height=\"144\" rx=\"12\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"2\"/>\n    <text x=\"90\" y=\"28\" fill=\"#14532d\" font-weight=\"800\" font-size=\"14\">Kimyasal Enerji</text>\n    <text x=\"90\" y=\"64\" font-size=\"30\">🔋</text>\n    <text x=\"90\" y=\"96\" fill=\"#166534\" font-size=\"12\" font-weight=\"700\">Molekül bağlarında depolanır</text>\n    <text x=\"90\" y=\"120\" fill=\"#334155\" font-size=\"11\">Pil • Besin • Yakıt</text>\n  </g>\n  <g transform=\"translate(230,28)\" font-family=\"system-ui,sans-serif\" text-anchor=\"middle\">\n    <rect width=\"180\" height=\"144\" rx=\"12\" fill=\"#f3e8ff\" stroke=\"#9333ea\" stroke-width=\"2\"/>\n    <text x=\"90\" y=\"28\" fill=\"#581c87\" font-weight=\"800\" font-size=\"14\">Nükleer Enerji</text>\n    <text x=\"90\" y=\"64\" font-size=\"30\">⚛️</text>\n    <text x=\"90\" y=\"96\" fill=\"#6b21a8\" font-size=\"12\" font-weight=\"700\">Atom çekirdeğindeki bağlar</text>\n    <text x=\"90\" y=\"120\" fill=\"#334155\" font-size=\"11\">Fisyon (bölünme) • Füzyon</text>\n  </g>\n  <g transform=\"translate(434,28)\" font-family=\"system-ui,sans-serif\" text-anchor=\"middle\">\n    <rect width=\"180\" height=\"144\" rx=\"12\" fill=\"#ccfbf1\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n    <text x=\"90\" y=\"28\" fill=\"#134e4a\" font-weight=\"800\" font-size=\"14\">Elektrik Enerjisi</text>\n    <text x=\"90\" y=\"64\" font-size=\"30\">⚡</text>\n    <text x=\"90\" y=\"96\" fill=\"#0f766e\" font-size=\"12\" font-weight=\"700\">İkincil enerji taşıyıcısı</text>\n    <text x=\"90\" y=\"120\" fill=\"#334155\" font-size=\"11\">Elektron / İyon hareketi</text>\n  </g>\n</svg>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Yıldızların ve Güneş'in temel enerji kaynağı hangi çekirdek tepkimesidir?",
+        "options": [
+          "Kimyasal yanma",
+          "Füzyon (birleşme)",
+          "Mekanik sürtünme",
+          "Statik elektrik"
+        ],
+        "answerIndex": 1,
+        "explanation": "Güneş'te hidrojen çekirdeklerinin birleşmesi (füzyon) devasa nükleer enerji üretir."
+      }
+    },
+    {
+      "id": "F10-2B-L03",
+      "badge": "Sıcaklık",
+      "title": "Isı Enerjisi, İç Enerji ve Mutlak Sıfır",
+      "curiosityHook": "Evrende ulaşılabilecek en düşük sıcaklık sınırı nedir? Termometrelerin inemediği o nokta: 0 Kelvin!",
+      "bodyHtml": "<p>Bir maddenin tüm taneciklerinin kinetik ve potansiyel enerjileri toplamına <strong>iç enerji</strong> denir. Sıcaklık farkından dolayı yüksek sıcaklıktan düşüğe aktarılan enerji ise <strong>ısıdır</strong> (Joule veya kalori). Teorik alt sınır <strong>mutlak sıfır</strong>: $0\\text{ K} = -273{,}15\\text{ °C}$.</p>",
+      "svgHtml": "<svg viewBox=\"0 0 640 200\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"640\" height=\"200\" rx=\"16\" fill=\"#fff7ed\" stroke=\"#fdba74\"/>\n  <text x=\"320\" y=\"28\" text-anchor=\"middle\" fill=\"#9a3412\" font-weight=\"800\" font-size=\"15\">Sıcaklık Ölçekleri ve Mutlak Sıfır</text>\n  <line x1=\"90\" y1=\"90\" x2=\"550\" y2=\"90\" stroke=\"#ea580c\" stroke-width=\"10\" stroke-linecap=\"round\"/>\n  <circle cx=\"90\" cy=\"90\" r=\"10\" fill=\"#1d4ed8\"/><circle cx=\"360\" cy=\"90\" r=\"10\" fill=\"#0ea5e9\"/><circle cx=\"520\" cy=\"90\" r=\"10\" fill=\"#dc2626\"/>\n  <g font-family=\"system-ui,sans-serif\" text-anchor=\"middle\" font-weight=\"800\">\n    <text x=\"90\" y=\"68\" fill=\"#1e3a8a\" font-size=\"13\">0 K</text><text x=\"90\" y=\"122\" fill=\"#1e3a8a\" font-size=\"12\">−273,15 °C</text><text x=\"90\" y=\"140\" fill=\"#475569\" font-size=\"11\">Mutlak Sıfır</text>\n    <text x=\"360\" y=\"68\" fill=\"#0369a1\" font-size=\"13\">273,15 K</text><text x=\"360\" y=\"122\" fill=\"#0369a1\" font-size=\"12\">0 °C</text><text x=\"360\" y=\"140\" fill=\"#475569\" font-size=\"11\">Suyun Donması</text>\n    <text x=\"520\" y=\"68\" fill=\"#991b1b\" font-size=\"13\">373,15 K</text><text x=\"520\" y=\"122\" fill=\"#991b1b\" font-size=\"12\">100 °C</text><text x=\"520\" y=\"140\" fill=\"#475569\" font-size=\"11\">Suyun Kaynaması</text>\n  </g>\n  <text x=\"320\" y=\"178\" text-anchor=\"middle\" fill=\"#7c2d12\" font-weight=\"700\" font-size=\"12\">Isı = Sıcaklık farkından dolayı aktarılan enerji (SI birimi: Joule, J)</text>\n</svg>",
+      "activity": {
+        "type": "numeric",
+        "prompt": "Suyun donma noktası olan 0 °C, yaklaşık kaç Kelvin'dir?",
+        "answer": 273,
+        "tolerance": 0.5,
+        "explanation": "T(K) ≈ t(°C) + 273 → 0 + 273 = 273 K."
+      }
+    },
+    {
+      "id": "F10-2B-L04",
+      "badge": "Tayf",
+      "title": "Işık Enerjisi ve Görünür Tayf",
+      "curiosityHook": "Güneş'ten Dünya'ya ulaşan ışık 150 milyon km boşluğu sadece 8 dakikada aşar ve fotosentezi başlatır!",
+      "bodyHtml": "<p><strong>Işık</strong> elektromanyetik dalga olarak yayılır ve enerjisini <strong>foton</strong> adı verilen paketlerle taşır. İnsan gözünün algıladığı görünür tayf yaklaşık <strong>380 nm (mor) – 700 nm (kırmızı)</strong> dalga boyları arasındadır. Dalga boyu kısaldıkça fotonun enerjisi artar.</p>",
+      "svgHtml": "<svg viewBox=\"0 0 640 200\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs>\n    <linearGradient id=\"visSpec\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\">\n      <stop offset=\"0%\" stop-color=\"#6d28d9\"/><stop offset=\"18%\" stop-color=\"#2563eb\"/>\n      <stop offset=\"38%\" stop-color=\"#06b6d4\"/><stop offset=\"56%\" stop-color=\"#22c55e\"/>\n      <stop offset=\"76%\" stop-color=\"#eab308\"/><stop offset=\"100%\" stop-color=\"#dc2626\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"640\" height=\"200\" rx=\"16\" fill=\"#0f172a\"/>\n  <text x=\"320\" y=\"34\" text-anchor=\"middle\" fill=\"#f8fafc\" font-weight=\"800\" font-size=\"16\">Görünür Işık Tayfı (380 nm – 700 nm)</text>\n  <rect x=\"60\" y=\"70\" width=\"520\" height=\"46\" rx=\"12\" fill=\"url(#visSpec)\" stroke=\"#e2e8f0\" stroke-width=\"2\"/>\n  <g font-family=\"system-ui,sans-serif\" fill=\"#e2e8f0\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\">\n    <text x=\"80\" y=\"140\">380 nm</text><text x=\"80\" y=\"158\" fill=\"#c4b5fd\">Mor (Yüksek E)</text>\n    <text x=\"230\" y=\"140\">490 nm</text><text x=\"230\" y=\"158\" fill=\"#67e8f9\">Mavi/Camgöbeği</text>\n    <text x=\"355\" y=\"140\">550 nm</text><text x=\"355\" y=\"158\" fill=\"#86efac\">Yeşil</text>\n    <text x=\"455\" y=\"140\">590 nm</text><text x=\"455\" y=\"158\" fill=\"#fde047\">Sarı</text>\n    <text x=\"560\" y=\"140\">700 nm</text><text x=\"560\" y=\"158\" fill=\"#fca5a5\">Kırmızı (Düşük E)</text>\n  </g>\n  <text x=\"320\" y=\"185\" text-anchor=\"middle\" fill=\"#94a3b8\" font-size=\"12\" font-weight=\"600\">Işık elektromanyetik dalgadır • Boşlukta yayılır • Enerjisi foton paketleriyle taşınır</text>\n</svg>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Görünür ışık tayfında hangi rengin enerjisi en YÜKSEKTİR?",
+        "options": [
+          "Kırmızı (700 nm)",
+          "Sarı (590 nm)",
+          "Yeşil (550 nm)",
+          "Mor (380 nm)"
+        ],
+        "answerIndex": 3,
+        "explanation": "Dalga boyu en kısa olan mor ışığın foton enerjisi en yüksektir."
+      }
+    },
+    {
+      "id": "F10-2B-L05",
+      "badge": "Karşılaştırma",
+      "title": "Ses Enerjisi ve Enerji Dönüşümleri",
+      "curiosityHook": "Bilim kurgu filmlerindeki dev uzay patlamaları aslında tamamen SESSİZ olmalıdır! Neden mi?",
+      "bodyHtml": "<p><strong>Ses</strong> titreşimle oluşan mekanik bir dalgadır; yayılmak için katı, sıvı veya gaz gibi <strong>maddesel ortama ihtiyaç duyar</strong>, boşlukta yayılmaz. Günlük sistemlerde (panel, ampul, motor) enerji dönüşürken bir kısmı her zaman <strong>ısı kaybına</strong> uğrar.</p>",
+      "svgHtml": "<svg viewBox=\"0 0 640 200\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"640\" height=\"200\" rx=\"16\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/>\n  <text x=\"320\" y=\"28\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"800\" font-size=\"15\">Ses Dalgası vs Boşluk • Enerji Dönüşüm Zinciri</text>\n  <rect x=\"28\" y=\"48\" width=\"270\" height=\"72\" rx=\"12\" fill=\"#fce7f3\" stroke=\"#db2777\"/>\n  <text x=\"163\" y=\"72\" text-anchor=\"middle\" fill=\"#9d174d\" font-weight=\"800\" font-size=\"13\">Ses (Mekanik Dalga)</text>\n  <text x=\"163\" y=\"94\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"12\">Katı • Sıvı • Gazda yayılır</text>\n  <text x=\"163\" y=\"110\" text-anchor=\"middle\" fill=\"#be123c\" font-weight=\"800\" font-size=\"11\">Boşlukta (Uzayda) YAYILMAZ!</text>\n  <rect x=\"342\" y=\"48\" width=\"270\" height=\"72\" rx=\"12\" fill=\"#e0f2fe\" stroke=\"#0284c7\"/>\n  <text x=\"477\" y=\"72\" text-anchor=\"middle\" fill=\"#075985\" font-weight=\"800\" font-size=\"13\">Işık (EM Dalga)</text>\n  <text x=\"477\" y=\"94\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"12\">Maddesel ortam gerekmez</text>\n  <text x=\"477\" y=\"110\" text-anchor=\"middle\" fill=\"#0369a1\" font-weight=\"800\" font-size=\"11\">Boşlukta 300.000 km/s hızla yayılır</text>\n  <!-- Conversion chain -->\n  <g transform=\"translate(55,140)\" font-family=\"system-ui,sans-serif\" font-weight=\"800\" font-size=\"12\" text-anchor=\"middle\">\n    <rect x=\"0\" y=\"0\" width=\"115\" height=\"36\" rx=\"8\" fill=\"#fef08a\" stroke=\"#ca8a04\"/><text x=\"57\" y=\"23\" fill=\"#713f12\">Güneş (Işık)</text>\n    <text x=\"132\" y=\"23\" fill=\"#0f172a\" font-size=\"16\">→</text>\n    <rect x=\"148\" y=\"0\" width=\"115\" height=\"36\" rx=\"8\" fill=\"#bbf7d0\" stroke=\"#16a34a\"/><text x=\"205\" y=\"23\" fill=\"#14532d\">Panel (Elektrik)</text>\n    <text x=\"280\" y=\"23\" fill=\"#0f172a\" font-size=\"16\">→</text>\n    <rect x=\"296\" y=\"0\" width=\"115\" height=\"36\" rx=\"8\" fill=\"#bfdbfe\" stroke=\"#2563eb\"/><text x=\"353\" y=\"23\" fill=\"#1e3a8a\">Ampul (Işık)</text>\n    <text x=\"428\" y=\"23\" fill=\"#0f172a\" font-size=\"16\">+</text>\n    <rect x=\"444\" y=\"0\" width=\"90\" height=\"36\" rx=\"8\" fill=\"#fecaca\" stroke=\"#dc2626\"/><text x=\"489\" y=\"23\" fill=\"#7f1d1d\">Isı Kaybı</text>\n  </g>\n</svg>",
+      "activity": {
+        "type": "tf",
+        "prompt": "Işık ve ses dalgalarının ikisi de boşlukta (uzayda) yayılabilir.",
+        "answer": false,
+        "explanation": "Yanlış! Işık boşlukta yayılır, ancak ses maddesel ortam olmadan yayılamaz."
+      }
+    },
+    {
+      "id": "F10-2B-L06",
+      "badge": "Oyun",
+      "title": "Enerji Biçimleri Avcısı (Hayvan / Göktaşı)",
+      "curiosityHook": "Uzay tavuğu mu göktaşı mı? Modunu seç ve doğru enerji biçimini vur!",
+      "bodyHtml": "<p>4 dalga boyunca doğru enerji biçimini seçip yüksek skor yap.</p>",
+      "activity": {
+        "type": "sandboxGame",
+        "title": "🐔 Enerji Biçimleri Göktaşı / Hayvan Avcısı",
+        "subtitle": "Doğru cevabı taşıyan hedefi vur!",
+        "src": "games/meteor-hunter.html?data=../data/games/g10-fiz-u2b-meteor.json"
+      }
+    }
+  ]
+}

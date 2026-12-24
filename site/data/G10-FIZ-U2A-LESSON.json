@@ -1,0 +1,133 @@
+{
+  "meta": {
+    "unitKey": "G10-FIZ-U2A",
+    "grade": "10",
+    "subjectId": "FIZ",
+    "subject": "Fizik",
+    "subjectName": "Fizik",
+    "lang": "tr",
+    "title": "2.1 İş, Enerji ve Güç",
+    "unitTitle": "2.1 İş, Enerji ve Güç",
+    "outcomeCode": "FİZ.10.2.1",
+    "theme": "Enerji",
+    "version": "5.6.0"
+  },
+  "slides": [
+    {
+      "id": "F10-2A-L01",
+      "badge": "Kavram",
+      "title": "Fiziksel Anlamda İş Nedir?",
+      "curiosityHook": "Ağır bir duvarı 10 dakika boyunca tüm gücünle ittin ve terledin. Fizik bilimine göre hiç iş yaptın mı? Cevap: 0 Joule!",
+      "bodyHtml": "<p>Fizikte <strong>iş</strong> ($W$), bir cisme etki eden kuvvetin cismi <strong>kendi doğrultusunda yer değiştirtmesi</strong> sonucu yapılan enerji aktarımıdır. Formülü $W = F_{\\text{net}} \\cdot \\Delta x$ olup <strong>skaler</strong> bir niceliktir. SI birimi <strong>joule (J)</strong>'dur ($1\\text{ J} = 1\\text{ N}\\cdot\\text{m}$).</p>",
+      "ideaCards": [
+        {
+          "icon": "✅",
+          "title": "İş Yapılır",
+          "text": "Kuvvet ile yer değiştirme aynı veya zıt doğrultuda ise iş yapılır."
+        },
+        {
+          "icon": "⚠️",
+          "title": "Dik Kuvvet = 0",
+          "text": "Çantayı yatayda taşırken yukarı yönlü taşıma kuvveti yola dik olduğu için iş yapmaz."
+        },
+        {
+          "icon": "❌",
+          "title": "Δx = 0 ise İş Yok",
+          "text": "Sabit bir duvarı ne kadar itersen it, yer değiştirme sıfırsa $W = 0$ olur."
+        }
+      ],
+      "svgHtml": "<svg viewBox=\"0 0 640 230\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Fiziksel iş koşulları\">\n  <rect width=\"640\" height=\"230\" rx=\"16\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/>\n  <text x=\"320\" y=\"28\" text-anchor=\"middle\" fill=\"#0f172a\" font-family=\"system-ui,sans-serif\" font-weight=\"800\" font-size=\"15\">Fiziksel İş Ne Zaman Yapılır?</text>\n  <!-- Case 1: Positive Work -->\n  <g transform=\"translate(20,46)\">\n    <rect width=\"188\" height=\"162\" rx=\"12\" fill=\"#ecfdf5\" stroke=\"#10b981\" stroke-width=\"2\"/>\n    <text x=\"94\" y=\"22\" text-anchor=\"middle\" fill=\"#065f46\" font-weight=\"800\" font-size=\"13\">✅ İŞ YAPILIR (W &gt; 0)</text>\n    <line x1=\"20\" y1=\"115\" x2=\"168\" y2=\"115\" stroke=\"#64748b\" stroke-width=\"3\"/>\n    <rect x=\"40\" y=\"75\" width=\"44\" height=\"40\" rx=\"6\" fill=\"#10b981\"/>\n    <line x1=\"88\" y1=\"95\" x2=\"132\" y2=\"95\" stroke=\"#059669\" stroke-width=\"5\"/><polygon points=\"132,87 148,95 132,103\" fill=\"#059669\"/>\n    <text x=\"116\" y=\"84\" text-anchor=\"middle\" fill=\"#065f46\" font-weight=\"800\" font-size=\"12\">F</text>\n    <text x=\"94\" y=\"136\" text-anchor=\"middle\" fill=\"#334155\" font-weight=\"700\" font-size=\"12\">→ Δx (Aynı yön)</text>\n    <text x=\"94\" y=\"152\" text-anchor=\"middle\" fill=\"#065f46\" font-size=\"11\">W = F · Δx</text>\n  </g>\n  <!-- Case 2: Zero Work (perpendicular) -->\n  <g transform=\"translate(226,46)\">\n    <rect width=\"188\" height=\"162\" rx=\"12\" fill=\"#fef3c7\" stroke=\"#f59e0b\" stroke-width=\"2\"/>\n    <text x=\"94\" y=\"22\" text-anchor=\"middle\" fill=\"#92400e\" font-weight=\"800\" font-size=\"13\">⚠️ İŞ = 0 (F ⊥ Δx)</text>\n    <line x1=\"20\" y1=\"115\" x2=\"168\" y2=\"115\" stroke=\"#64748b\" stroke-width=\"3\"/>\n    <rect x=\"68\" y=\"78\" width=\"44\" height=\"36\" rx=\"6\" fill=\"#f59e0b\"/>\n    <line x1=\"90\" y1=\"76\" x2=\"90\" y2=\"44\" stroke=\"#d97706\" stroke-width=\"5\"/><polygon points=\"82,46 90,32 98,46\" fill=\"#d97706\"/>\n    <text x=\"108\" y=\"54\" fill=\"#92400e\" font-weight=\"800\" font-size=\"12\">F (yukarı)</text>\n    <text x=\"94\" y=\"136\" text-anchor=\"middle\" fill=\"#334155\" font-weight=\"700\" font-size=\"12\">→ Δx (yatay taşıma)</text>\n    <text x=\"94\" y=\"152\" text-anchor=\"middle\" fill=\"#92400e\" font-size=\"11\">Kuvvet yola dik</text>\n  </g>\n  <!-- Case 3: Zero Work (wall) -->\n  <g transform=\"translate(432,46)\">\n    <rect width=\"188\" height=\"162\" rx=\"12\" fill=\"#fef2f2\" stroke=\"#ef4444\" stroke-width=\"2\"/>\n    <text x=\"94\" y=\"22\" text-anchor=\"middle\" fill=\"#991b1b\" font-weight=\"800\" font-size=\"13\">❌ İŞ = 0 (Δx = 0)</text>\n    <rect x=\"115\" y=\"45\" width=\"38\" height=\"75\" fill=\"#94a3b8\" stroke=\"#475569\" stroke-width=\"2\"/>\n    <line x1=\"50\" y1=\"84\" x2=\"102\" y2=\"84\" stroke=\"#dc2626\" stroke-width=\"5\"/><polygon points=\"100,76 114,84 100,92\" fill=\"#dc2626\"/>\n    <text x=\"76\" y=\"74\" text-anchor=\"middle\" fill=\"#991b1b\" font-weight=\"800\" font-size=\"12\">F</text>\n    <text x=\"94\" y=\"136\" text-anchor=\"middle\" fill=\"#334155\" font-weight=\"700\" font-size=\"12\">Sabit Duvar (Δx = 0)</text>\n    <text x=\"94\" y=\"152\" text-anchor=\"middle\" fill=\"#991b1b\" font-size=\"11\">Yer değiştirme yok</text>\n  </g>\n</svg>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Aşağıdaki durumlardan hangisinde fiziksel anlamda İŞ yapılır?",
+        "options": [
+          "Çantayı düz yolda sabit yükseklikte taşımak",
+          "Sabit duvarı itmek",
+          "Kitabı yerden kaldırıp rafa koymak",
+          "Sandalye üzerinde oturmak"
+        ],
+        "answerIndex": 2,
+        "explanation": "Kitabı yukarı kaldırırken yer çekimine karşı uygulanan kuvvet ile yer değiştirme aynı doğrultudadır."
+      }
+    },
+    {
+      "id": "F10-2A-L02",
+      "badge": "Analiz",
+      "title": "Pozitif İş, Negatif İş ve Yoldan Bağımsızlık",
+      "curiosityHook": "Bir sandığı rampadan iterek 2 m yukarı çıkarmakla doğrudan dik kaldırmak arasında yer çekimine karşı yapılan iş açısından fark var mıdır?",
+      "bodyHtml": "<p>Kuvvet hareket yönünde ise <strong>pozitif iş</strong> ($+W$, hızlandırır), harekete zıt yönde (örneğin sürtünme kuvveti) ise <strong>negatif iş</strong> ($-W$, yavaşlatır) yapılır. Yer çekimine karşı yapılan iş ise izlenen yolun şekline değil, yalnızca <strong>düşey yükseklik farkına ($\\Delta h$)</strong> bağlıdır.</p>",
+      "formulaBoxHtml": "$$W_{\\text{net}} = (F - f_s) \\cdot \\Delta x \\qquad W_1 = W_2 = W_3 \\text{ (aynı } \\Delta h \\text{ için)}$$",
+      "svgHtml": "<svg viewBox=\"0 0 640 220\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"640\" height=\"220\" rx=\"16\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/>\n  <text x=\"165\" y=\"28\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"800\" font-size=\"14\">Pozitif ve Negatif İş</text>\n  <line x1=\"30\" y1=\"120\" x2=\"300\" y2=\"120\" stroke=\"#64748b\" stroke-width=\"4\"/>\n  <rect x=\"130\" y=\"74\" width=\"60\" height=\"46\" rx=\"8\" fill=\"#3b82f6\"/>\n  <line x1=\"192\" y1=\"97\" x2=\"255\" y2=\"97\" stroke=\"#10b981\" stroke-width=\"5\"/><polygon points=\"255,89 272,97 255,105\" fill=\"#10b981\"/>\n  <text x=\"234\" y=\"84\" text-anchor=\"middle\" fill=\"#047857\" font-weight=\"800\" font-size=\"12\">F (+W)</text>\n  <line x1=\"128\" y1=\"108\" x2=\"72\" y2=\"108\" stroke=\"#ef4444\" stroke-width=\"5\"/><polygon points=\"72,100 55,108 72,116\" fill=\"#ef4444\"/>\n  <text x=\"90\" y=\"96\" text-anchor=\"middle\" fill=\"#b91c1c\" font-weight=\"800\" font-size=\"12\">fₛ (−W)</text>\n  <text x=\"165\" y=\"150\" text-anchor=\"middle\" fill=\"#334155\" font-weight=\"700\" font-size=\"12\">Hareket yönü: SAĞA →</text>\n  <text x=\"165\" y=\"176\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"700\" font-size=\"12\">W_net = (F − fₛ) · Δx</text>\n  <!-- Divider -->\n  <line x1=\"325\" y1=\"22\" x2=\"325\" y2=\"198\" stroke=\"#cbd5e1\" stroke-width=\"2\" stroke-dasharray=\"5 5\"/>\n  <!-- Path Independence -->\n  <text x=\"480\" y=\"28\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"800\" font-size=\"14\">Yoldan Bağımsızlık (Aynı Δh)</text>\n  <line x1=\"360\" y1=\"168\" x2=\"600\" y2=\"168\" stroke=\"#64748b\" stroke-width=\"3\"/>\n  <line x1=\"360\" y1=\"70\" x2=\"600\" y2=\"70\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/>\n  <text x=\"580\" y=\"64\" fill=\"#475569\" font-size=\"11\" font-weight=\"700\">h</text>\n  <path d=\"M390 168 L390 70\" stroke=\"#2563eb\" stroke-width=\"4\" fill=\"none\"/>\n  <path d=\"M410 168 L510 70\" stroke=\"#10b981\" stroke-width=\"4\" fill=\"none\"/>\n  <path d=\"M440 168 Q 520 150, 560 70\" stroke=\"#f59e0b\" stroke-width=\"4\" fill=\"none\"/>\n  <text x=\"480\" y=\"196\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"800\" font-size=\"13\">Yer çekimine karşı: W₁ = W₂ = W₃</text>\n</svg>",
+      "activity": {
+        "type": "tf",
+        "prompt": "Hareket eden bir kutuya etki eden sürtünme kuvveti pozitif iş yapar.",
+        "answer": false,
+        "explanation": "Yanlış! Sürtünme kuvveti harekete zıt yönde olduğu için negatif iş ($-W$) yapar."
+      }
+    },
+    {
+      "id": "F10-2A-L03",
+      "badge": "Grafik",
+      "title": "Kuvvet–Yer Değiştirme (F–x) Grafiği",
+      "curiosityHook": "Kuvvet sabit değilse ve her metrede değişiyorsa yapılan işi tek tek çarparak değil, tek bir geometri hilesiyle buluruz: ALAN!",
+      "bodyHtml": "<p>Bir cismin <strong>F–x grafiğinin altında kalan alan</strong> yapılan işi verir. Eksenin <strong>üstündeki</strong> alanlar pozitif ($+W$), <strong>altındaki</strong> alanlar negatif ($-W$) iş olarak toplanır. Doğrusal değişen kuvvetlerde ortalama kuvvet $F_{\\text{ort}} = \\dfrac{F_{\\text{ilk}} + F_{\\text{son}}}{2}$ kullanılır.</p>",
+      "svgHtml": "<svg viewBox=\"0 0 640 240\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"640\" height=\"240\" rx=\"16\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/>\n  <text x=\"320\" y=\"28\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"800\" font-size=\"15\">Kuvvet–Yer Değiştirme (F–x) Grafiği: Alan = Yapılan İş</text>\n  <!-- Axes -->\n  <line x1=\"90\" y1=\"145\" x2=\"570\" y2=\"145\" stroke=\"#1e293b\" stroke-width=\"3\"/>\n  <line x1=\"90\" y1=\"45\" x2=\"90\" y2=\"215\" stroke=\"#1e293b\" stroke-width=\"3\"/>\n  <text x=\"580\" y=\"149\" fill=\"#0f172a\" font-weight=\"800\" font-size=\"13\">x (m)</text>\n  <text x=\"68\" y=\"54\" fill=\"#0f172a\" font-weight=\"800\" font-size=\"13\">F (N)</text>\n  <!-- Area 1: Triangle +20N x 4m / 2 = +40J -->\n  <polygon points=\"90,145 210,75 210,145\" fill=\"#38bdf8\" fill-opacity=\"0.45\" stroke=\"#0284c7\" stroke-width=\"2.5\"/>\n  <text x=\"170\" y=\"128\" text-anchor=\"middle\" fill=\"#0c4a6e\" font-weight=\"800\" font-size=\"12\">+W₁</text>\n  <!-- Area 2: Rectangle +20N x 6m = +120J -->\n  <rect x=\"210\" y=\"75\" width=\"170\" height=\"70\" fill=\"#4ade80\" fill-opacity=\"0.45\" stroke=\"#16a34a\" stroke-width=\"2.5\"/>\n  <text x=\"295\" y=\"114\" text-anchor=\"middle\" fill=\"#14532d\" font-weight=\"800\" font-size=\"13\">+W₂ = 120 J</text>\n  <!-- Area 3: Negative Rectangle -10N x 4m = -40J -->\n  <rect x=\"380\" y=\"145\" width=\"140\" height=\"45\" fill=\"#fb7185\" fill-opacity=\"0.45\" stroke=\"#e11d48\" stroke-width=\"2.5\"/>\n  <text x=\"450\" y=\"172\" text-anchor=\"middle\" fill=\"#881337\" font-weight=\"800\" font-size=\"12\">−W₃ = −40 J</text>\n  <!-- Ticks -->\n  <g fill=\"#475569\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\">\n    <text x=\"90\" y=\"162\">0</text><text x=\"210\" y=\"162\">4</text><text x=\"380\" y=\"162\">10</text><text x=\"520\" y=\"162\">14</text>\n    <text x=\"72\" y=\"79\">+20</text><text x=\"72\" y=\"194\">−10</text>\n  </g>\n  <text x=\"320\" y=\"226\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"800\" font-size=\"13\">W_net = W₁ + W₂ − W₃ = 40 + 120 − 40 = +120 J</text>\n</svg>",
+      "activity": {
+        "type": "numeric",
+        "prompt": "Yukarıdaki grafiğe göre 0–14 m aralığında yapılan net iş ($W_{\\text{net}}$) kaç J'dur?",
+        "answer": 120,
+        "tolerance": 0.5,
+        "explanation": "Üçgen (+40 J) + dikdörtgen (+120 J) − alt dikdörtgen (40 J) = +120 J."
+      }
+    },
+    {
+      "id": "F10-2A-L04",
+      "badge": "Laboratuvar",
+      "title": "Güç ve İş–Enerji Teoremi",
+      "curiosityHook": "İki vinç de aynı 1000 kg'lık yükü aynı kata çıkarıyor; biri 10 s'de, diğeri 50 s'de. Yaptıkları iş aynı ama güçleri 5 kat farklı!",
+      "bodyHtml": "<p><strong>Güç</strong> ($P$), birim zamanda yapılan iştir: $P = \\dfrac{W}{t}$. SI birimi <strong>watt (W)</strong>'tır ($1\\text{ W} = 1\\text{ J/s}$, $1\\text{ kW} = 1000\\text{ W}$, $1\\text{ BG} = 746\\text{ W}$). <strong>İş–Enerji Teoremi</strong>'ne göre net iş, enerjideki değişime eşittir: $W_{\\text{net}} = \\Delta E = E_{\\text{son}} - E_{\\text{ilk}}$.</p>",
+      "externalLab": {
+        "title": "Desmos Bilimsel Hesap Makinesi (Gömülü)",
+        "subtitle": "Güç (P = W/t) ve enerji (W = P·t) hesaplarını hemen test et!",
+        "url": "https://www.desmos.com/scientific?embed&lang=tr",
+        "height": 340
+      },
+      "activity": {
+        "type": "numeric",
+        "prompt": "2400 J'luk işi 8 saniyede yapan bir motorun gücü kaç W'tır?",
+        "answer": 300,
+        "tolerance": 0.5,
+        "explanation": "P = W / t = 2400 / 8 = 300 W."
+      }
+    },
+    {
+      "id": "F10-2A-L05",
+      "badge": "Günlük Hayat",
+      "title": "Elektrik Tüketimi (kWh) ve Enerji Faturası",
+      "curiosityHook": "Elektrik faturamızda gördüğümüz kWh birimi aslında güç değil, harcanan toplam ENERJİ miktarıdır!",
+      "bodyHtml": "<p>Elektrikli ev aletlerinin tükettiği enerji $W = P \\cdot t$ bağıntısıyla <strong>kilowattsaat (kWh)</strong> cinsinden hesaplanır. Aynı işi daha düşük güçle yapan A sınıfı cihazlar faturayı yarı yarıya düşürebilir.</p>",
+      "tableHtml": "<table><thead><tr><th>Cihaz</th><th>Güç (kW)</th><th>Aylık Süre</th><th>Tüketim (kWh)</th><th>Maliyet (1,5 TL/kWh)</th></tr></thead><tbody><tr><td>A Sınıfı Buzdolabı</td><td>0,04 kW</td><td>—</td><td>30 kWh</td><td>45 TL</td></tr><tr><td>D Sınıfı Buzdolabı</td><td>0,08 kW</td><td>—</td><td>60 kWh</td><td>90 TL</td></tr><tr><td>Klima (Örnek)</td><td>2,0 kW</td><td>60 saat</td><td>120 kWh</td><td>180 TL</td></tr></tbody></table>",
+      "svgHtml": "<svg viewBox=\"0 0 640 210\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"640\" height=\"210\" rx=\"16\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/>\n  <text x=\"320\" y=\"28\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"800\" font-size=\"15\">Aylık Elektrik Faturası Karşılaştırması (Örnek: 1,5 TL / kWh)</text>\n  <g transform=\"translate(55,52)\" font-family=\"system-ui,sans-serif\">\n    <text x=\"0\" y=\"22\" fill=\"#0f172a\" font-weight=\"700\" font-size=\"13\">A Sınıfı Buzdolabı (30 kWh/ay)</text>\n    <rect x=\"260\" y=\"6\" width=\"110\" height=\"24\" rx=\"6\" fill=\"#16a34a\"/>\n    <text x=\"380\" y=\"23\" fill=\"#14532d\" font-weight=\"800\" font-size=\"13\">45 TL</text>\n    <text x=\"0\" y=\"66\" fill=\"#0f172a\" font-weight=\"700\" font-size=\"13\">D Sınıfı Buzdolabı (60 kWh/ay)</text>\n    <rect x=\"260\" y=\"50\" width=\"220\" height=\"24\" rx=\"6\" fill=\"#f59e0b\"/>\n    <text x=\"490\" y=\"67\" fill=\"#92400e\" font-weight=\"800\" font-size=\"13\">90 TL</text>\n    <text x=\"0\" y=\"110\" fill=\"#0f172a\" font-weight=\"700\" font-size=\"13\">Klima (2000 W × 2 saat/gün × 30 gün)</text>\n    <rect x=\"260\" y=\"94\" width=\"250\" height=\"24\" rx=\"6\" fill=\"#ef4444\"/>\n    <text x=\"518\" y=\"111\" fill=\"#991b1b\" font-weight=\"800\" font-size=\"13\">180 TL</text>\n  </g>\n  <text x=\"320\" y=\"192\" text-anchor=\"middle\" fill=\"#334155\" font-weight=\"700\" font-size=\"12\">Tüketilen Enerji: W = P (kW) × t (saat) = kWh</text>\n</svg>",
+      "activity": {
+        "type": "numeric",
+        "prompt": "1,5 kW gücündeki bir fırın 4 saat çalıştırılırsa kaç kWh enerji tüketir?",
+        "answer": 6,
+        "tolerance": 0.1,
+        "explanation": "W = 1,5 kW × 4 saat = 6 kWh."
+      }
+    },
+    {
+      "id": "F10-2A-L06",
+      "badge": "Oyun",
+      "title": "3D İş–Güç Hafıza Kartları",
+      "curiosityHook": "Birimler, formüller ve grafik kurallarını hafıza kartlarında eşleştirerek kilidi aç!",
+      "bodyHtml": "<p>Tüm 6 çifti eşleştirerek 2.1 konusunu pekiştir ve ekstra XP kazan.</p>",
+      "activity": {
+        "type": "sandboxGame",
+        "title": "🃏 İş, Enerji ve Güç 3D Hafıza Kartları",
+        "subtitle": "Nicelik–birim ve formül çiftlerini eşleştir!",
+        "src": "games/memory-match.html?data=../data/games/g10-fiz-u2a-memory.json"
+      }
+    }
+  ]
+}

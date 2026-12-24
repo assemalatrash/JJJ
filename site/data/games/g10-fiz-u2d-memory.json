@@ -1,0 +1,31 @@
+{
+  "gameType": "memory_match",
+  "unitKey": "G10-FIZ-U2D",
+  "title": "🃏 Enerji Kaynakları 3D Hafıza Kartları",
+  "pairs": [
+    {
+      "a": "HES (Yusufeli Barajı)",
+      "b": "Hidrolik Enerji"
+    },
+    {
+      "a": "RES (Aliağa)",
+      "b": "Rüzgâr Enerjisi"
+    },
+    {
+      "a": "GES (Güneş Paneli)",
+      "b": "Güneş Enerjisi"
+    },
+    {
+      "a": "Uranyum-235 (~50.000 kWh)",
+      "b": "Nükleer Enerji"
+    },
+    {
+      "a": "A Sınıfı Etiket",
+      "b": "En Yüksek Verim"
+    },
+    {
+      "a": "Vampir Cihazlar",
+      "b": "Bekleme Modu Tüketimi"
+    }
+  ]
+}

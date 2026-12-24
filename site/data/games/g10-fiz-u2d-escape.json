@@ -1,0 +1,46 @@
+{
+  "gameType": "escape_lock",
+  "unitKey": "G10-FIZ-U2D",
+  "title": "🔐 Yeşil Enerji Kaçış Odası",
+  "locks": [
+    {
+      "label": "Kilit 1 • Yenilenebilir Kaynak",
+      "prompt": "Aşağıdakilerden hangisi YENİLENEMEYEN bir enerji kaynağıdır?",
+      "hint": "Tükenebilen fosil veya çekirdek kaynağını seç.",
+      "options": [
+        "Rüzgâr",
+        "Doğal gaz",
+        "Jeotermal",
+        "Dalga"
+      ],
+      "answerIndex": 1,
+      "explain": "Doğal gaz bir fosil yakıttır ve yenilenemeyen enerji kaynağıdır."
+    },
+    {
+      "label": "Kilit 2 • Aydınlatma Verimi",
+      "prompt": "Aynı ışık miktarını en AZ elektrik gücüyle veren ampul hangisidir?",
+      "hint": "6 W harcayan modern teknoloji!",
+      "options": [
+        "Akkor flamanlı (50 W)",
+        "Halojen (40 W)",
+        "CFL tasarruflu (11 W)",
+        "LED (6 W)"
+      ],
+      "answerIndex": 3,
+      "explain": "LED ampuller en az enerjiyle en yüksek ışık verimini sağlar."
+    },
+    {
+      "label": "Kilit 3 • Türkiye 2023 Payı",
+      "prompt": "2023 yılında Türkiye'de elektrik üretiminde EN BÜYÜK yenilenebilir pay hangi kaynağa aitti?",
+      "hint": "Barajlar (%19,6).",
+      "options": [
+        "Güneş (%5,7)",
+        "Jeotermal (%3,4)",
+        "Hidrolik (%19,6)",
+        "Biyokütle (%2,14)"
+      ],
+      "answerIndex": 2,
+      "explain": "2023 verilerine göre en yüksek yenilenebilir pay %19,6 ile hidrolik (HES) enerjisidir."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "gameType": "diagram_puzzle",
+  "unitKey": "G10-FIZ-U2C",
+  "title": "🧩 Mekanik Enerji Şema Yapbozu",
+  "slots": [
+    {
+      "id": "ek",
+      "label": "Hareket kaynaklı enerji",
+      "answer": "Eₖ = ½·m·v²"
+    },
+    {
+      "id": "ep",
+      "label": "Yükseklik kaynaklı enerji",
+      "answer": "Eₚ = m·g·h"
+    },
+    {
+      "id": "em",
+      "label": "Toplam mekanik enerji",
+      "answer": "Eₘ = Eₖ + Eₚ"
+    },
+    {
+      "id": "ws",
+      "label": "Sürtünme ısı kaybı",
+      "answer": "Wₛ = Fₛ · Δx"
+    }
+  ]
+}

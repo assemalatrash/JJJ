@@ -1,0 +1,51 @@
+{
+  "gameType": "meteor_hunter",
+  "unitKey": "G10-FIZ-U2B",
+  "title": "🐔 Enerji Biçimleri Avcısı",
+  "waves": [
+    {
+      "prompt": "Pilde ve besinlerde depolanan enerji biçimi hangisidir?",
+      "options": [
+        "Kimyasal",
+        "Nükleer",
+        "Ses",
+        "Işık"
+      ],
+      "answerIndex": 0,
+      "explain": "Pil ve besinlerde molekül bağları arasında kimyasal enerji depolanır."
+    },
+    {
+      "prompt": "Aşağıdakilerden hangisi BOŞLUKTA (uzayda) yayılamaz?",
+      "options": [
+        "Işık",
+        "Radyo dalgası",
+        "Ses",
+        "X-ışını"
+      ],
+      "answerIndex": 2,
+      "explain": "Ses mekanik bir dalgadır; yayılmak için katı, sıvı veya gaz ortam gerektirir."
+    },
+    {
+      "prompt": "Mutlak sıfır sıcaklığı Kelvin ölçeğinde kaç K'dir?",
+      "options": [
+        "273 K",
+        "−273 K",
+        "0 K",
+        "100 K"
+      ],
+      "answerIndex": 2,
+      "explain": "Mutlak sıfır 0 K = −273,15 °C değeridir."
+    },
+    {
+      "prompt": "Görünür ışık tayfı yaklaşık hangi dalga boyu aralığındadır?",
+      "options": [
+        "10–100 nm",
+        "380–700 nm",
+        "1000–2000 nm",
+        "1–10 mm"
+      ],
+      "answerIndex": 1,
+      "explain": "İnsan gözü yaklaşık 380 nm (mor) ile 700 nm (kırmızı) arasını görür."
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "meta": {
+    "unitKey": "G10-FIZ-U2A",
+    "grade": "10",
+    "subjectId": "FIZ",
+    "subject": "Fizik",
+    "subjectName": "Fizik",
+    "lang": "tr",
+    "title": "2.1 Değerlendirme Sınavı — İş, Enerji ve Güç",
+    "unitTitle": "2.1 İş, Enerji ve Güç",
+    "durationMinutes": 20,
+    "maxAttempts": 4,
+    "version": "5.6.0"
+  },
+  "questions": [
+    {
+      "id": "Q102A01",
+      "type": "mcq",
+      "points": 8,
+      "prompt": "Fiziksel işin SI birimi aşağıdakilerden hangisidir?",
+      "options": [
+        "Newton (N)",
+        "Watt (W)",
+        "Joule (J)",
+        "Pascal (Pa)"
+      ],
+      "answerIndex": 2,
+      "hint": "1 N·m'ye eşittir.",
+      "explanation": "İşin SI birimi Joule (J)'dur."
+    },
+    {
+      "id": "Q102A02",
+      "type": "mcq",
+      "points": 8,
+      "prompt": "Aşağıdakilerden hangisi fiziksel anlamda İŞ YAPMAZ?",
+      "options": [
+        "Kutuyu rampada itmek",
+        "Topu havaya fırlatmak",
+        "Sabit duvarı itmek",
+        "Ağırlığı yukarı kaldırmak"
+      ],
+      "answerIndex": 2,
+      "hint": "Yer değiştirme Δx = 0 olmalı.",
+      "explanation": "Duvar hareket etmediği için Δx = 0 ve W = 0'dır."
+    },
+    {
+      "id": "Q102A03",
+      "type": "mcq",
+      "points": 8,
+      "prompt": "50 N net kuvvetle 6 m yol aldırılan cisme yapılan iş kaç J'dur?",
+      "options": [
+        "56 J",
+        "150 J",
+        "300 J",
+        "600 J"
+      ],
+      "answerIndex": 2,
+      "hint": "W = F·Δx.",
+      "explanation": "W = 50 × 6 = 300 J."
+    },
+    {
+      "id": "Q102A04",
+      "type": "mcq",
+      "points": 8,
+      "prompt": "Sürtünme kuvvetinin yaptığı iş neden negatiftir?",
+      "options": [
+        "Kuvvet büyük olduğu için",
+        "Hareket yönüne zıt olduğu için",
+        "Skaler olduğu için",
+        "Yola dik olduğu için"
+      ],
+      "answerIndex": 1,
+      "hint": "Cismi yavaşlatır.",
+      "explanation": "Sürtünme harekete zıt yönde etki eder."
+    },
+    {
+      "id": "Q102A05",
+      "type": "mcq",
+      "points": 8,
+      "prompt": "F–x grafiğinin altında kalan alan hangi fiziksel niceliği verir?",
+      "options": [
+        "Güç",
+        "Hız",
+        "Yapılan iş",
+        "İvme"
+      ],
+      "answerIndex": 2,
+      "hint": "N × m çarpımını düşün.",
+      "explanation": "Kuvvet × yer değiştirme alanı yapılan işi (J) verir."
+    },
+    {
+      "id": "Q102A06",
+      "type": "mcq",
+      "points": 8,
+      "prompt": "1000 J işi 20 s'de yapan bir motorun gücü kaç W'tır?",
+      "options": [
+        "50 W",
+        "100 W",
+        "200 W",
+        "500 W"
+      ],
+      "answerIndex": 0,
+      "hint": "P = W/t.",
+      "explanation": "P = 1000 / 20 = 50 W."
+    },
+    {
+      "id": "Q102A07",
+      "type": "mcq",
+      "points": 8,
+      "prompt": "1 Beygir Gücü (BG) yaklaşık kaç watt'a eşittir?",
+      "options": [
+        "100 W",
+        "500 W",
+        "746 W",
+        "1000 W"
+      ],
+      "answerIndex": 2,
+      "hint": "James Watt'ın ölçümü.",
+      "explanation": "1 BG ≈ 746 W."
+    },
+    {
+      "id": "Q102A08",
+      "type": "mcq",
+      "points": 8,
+      "prompt": "Kilowattsaat (kWh) neyin birimidir?",
+      "options": [
+        "Güç",
+        "Kuvvet",
+        "Enerji",
+        "Sürat"
+      ],
+      "answerIndex": 2,
+      "hint": "W = P·t.",
+      "explanation": "kWh, güç ile zamanın çarpımı olduğundan enerji birimidir."
+    },
+    {
+      "id": "Q102A09",
+      "type": "mcq",
+      "points": 9,
+      "prompt": "3 kW gücündeki cihaz 2 saat çalışırsa (1,5 TL/kWh) fatura katkısı ne olur?",
+      "options": [
+        "4,5 TL",
+        "6 TL",
+        "9 TL",
+        "12 TL"
+      ],
+      "answerIndex": 2,
+      "hint": "Önce kWh, sonra 1,5 ile çarp.",
+      "explanation": "W = 3 × 2 = 6 kWh; 6 × 1,5 = 9 TL."
+    },
+    {
+      "id": "Q102A10",
+      "type": "mcq",
+      "points": 9,
+      "prompt": "Doğrusal olarak 10 N'dan 30 N'a çıkan kuvvetin ortalama değeri kaç N'dur?",
+      "options": [
+        "15 N",
+        "20 N",
+        "25 N",
+        "40 N"
+      ],
+      "answerIndex": 1,
+      "hint": "F_ort = (F_ilk + F_son)/2.",
+      "explanation": "(10 + 30) / 2 = 20 N."
+    },
+    {
+      "id": "Q102A11",
+      "type": "mcq",
+      "points": 9,
+      "prompt": "Yer çekimine karşı aynı h yüksekliğine farklı yollardan çıkarılan özdeş cisimlere yapılan işler nasıldır?",
+      "options": [
+        "Eşittir",
+        "En uzun yolda en büyüktür",
+        "En kısa yolda en büyüktür",
+        "Sıfırdır"
+      ],
+      "answerIndex": 0,
+      "hint": "Yoldan bağımsızlık.",
+      "explanation": "Yer çekimine karşı yapılan iş yalnızca düşey yüksekliğe (Δh) bağlıdır."
+    },
+    {
+      "id": "Q102A12",
+      "type": "mcq",
+      "points": 9,
+      "prompt": "İş ve güç nicelikleri için aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "İkisi de vektöreldir",
+        "İkisi de skalerdir",
+        "İş vektörel, güç skalerdir",
+        "İş skaler, güç vektöreldir"
+      ],
+      "answerIndex": 1,
+      "hint": "İkisinin de yönü yoktur.",
+      "explanation": "Hem iş hem de güç skaler niceliklerdir."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "gameType": "memory_match",
+  "unitKey": "G10-FIZ-U2A",
+  "title": "🃏 İş, Enerji ve Güç 3D Hafıza Kartları",
+  "pairs": [
+    {
+      "a": "İş (W)",
+      "b": "F_net · Δx (Joule)"
+    },
+    {
+      "a": "Güç (P)",
+      "b": "W / t (Watt)"
+    },
+    {
+      "a": "1 Joule (J)",
+      "b": "1 N·m"
+    },
+    {
+      "a": "1 Watt (W)",
+      "b": "1 J/s"
+    },
+    {
+      "a": "1 Beygir Gücü (BG)",
+      "b": "746 W"
+    },
+    {
+      "a": "F–x Grafiğinin Alanı",
+      "b": "Yapılan İş (W)"
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "meta": {
+    "unitKey": "G10-FIZ-U2C",
+    "grade": "10",
+    "subjectId": "FIZ",
+    "subject": "Fizik",
+    "subjectName": "Fizik",
+    "lang": "tr",
+    "title": "2.3 Değerlendirme Sınavı — Mekanik Enerji",
+    "unitTitle": "2.3 Mekanik Enerji",
+    "durationMinutes": 20,
+    "maxAttempts": 4,
+    "version": "5.6.0"
+  },
+  "questions": [
+    {
+      "id": "Q102C01",
+      "type": "mcq",
+      "points": 8,
+      "prompt": "Mekanik enerji aşağıdakilerden hangisinin toplamıdır?",
+      "options": [
+        "Kinetik + Potansiyel",
+        "Isı + Ses",
+        "Işık + Elektrik",
+        "Kimyasal + Nükleer"
+      ],
+      "answerIndex": 0,
+      "hint": "Eₘ = Eₖ + Eₚ.",
+      "explanation": "Kinetik ve potansiyel enerjinin toplamıdır."
+    },
+    {
+      "id": "Q102C02",
+      "type": "mcq",
+      "points": 8,
+      "prompt": "2 kg kütleli cisim 3 m yükseklikteyse Eₚ kaç J'dur? (g = 10 m/s²)",
+      "options": [
+        "6 J",
+        "30 J",
+        "60 J",
+        "90 J"
+      ],
+      "answerIndex": 2,
+      "hint": "m·g·h.",
+      "explanation": "2 × 10 × 3 = 60 J."
+    },
+    {
+      "id": "Q102C03",
+      "type": "mcq",
+      "points": 8,
+      "prompt": "Referans düzeyinin ALTINDA kalan bir cismin potansiyel enerjisi nasıldır?",
+      "options": [
+        "Pozitif",
+        "Sıfır",
+        "Negatif",
+        "Sonsuz"
+      ],
+      "answerIndex": 2,
+      "hint": "h < 0.",
+      "explanation": "Referans düzeyinin altında Eₚ negatif işaretlidir."
+    },
+    {
+      "id": "Q102C04",
+      "type": "mcq",
+      "points": 8,
+      "prompt": "Hız 3 katına çıkarsa aynı kütlenin kinetik enerjisi kaç katına çıkar?",
+      "options": [
+        "3 kat",
+        "6 kat",
+        "9 kat",
+        "12 kat"
+      ],
+      "answerIndex": 2,
+      "hint": "v² ile orantılı.",
+      "explanation": "3² = 9 katına çıkar."
+    },
+    {
+      "id": "Q102C05",
+      "type": "mcq",
+      "points": 8,
+      "prompt": "4 kg kütleli cisim 5 m/s hızla giderken Eₖ kaç J'dur?",
+      "options": [
+        "20 J",
+        "40 J",
+        "50 J",
+        "100 J"
+      ],
+      "answerIndex": 2,
+      "hint": "½·m·v².",
+      "explanation": "½ × 4 × 25 = 50 J."
+    },
+    {
+      "id": "Q102C06",
+      "type": "mcq",
+      "points": 8,
+      "prompt": "Sıkıştırılmış bir yayda depolanan enerji türü nedir?",
+      "options": [
+        "Kinetik enerji",
+        "Esneklik potansiyel enerjisi",
+        "Kimyasal enerji",
+        "Isı enerjisi"
+      ],
+      "answerIndex": 1,
+      "hint": "Yay gerildiğinde depolanır.",
+      "explanation": "Esneklik potansiyel enerjisi depolanır."
+    },
+    {
+      "id": "Q102C07",
+      "type": "mcq",
+      "points": 8,
+      "prompt": "Sürtünmesiz ortamda yukarı atılan topun çıkışta enerjisi nasıl değişir?",
+      "options": [
+        "Eₖ artar, Eₚ azalır",
+        "Eₖ azalır, Eₚ artar",
+        "İkisi de artar",
+        "İkisi de azalır"
+      ],
+      "answerIndex": 1,
+      "hint": "Yükseldikçe yavaşlar.",
+      "explanation": "Kinetik enerji potansiyel enerjiye dönüşür."
+    },
+    {
+      "id": "Q102C08",
+      "type": "mcq",
+      "points": 8,
+      "prompt": "Sürtünmesiz sistemde 120 J Eₚ ile bırakılan cisim en alt noktada kaç J Eₖ kazanır?",
+      "options": [
+        "60 J",
+        "90 J",
+        "120 J",
+        "240 J"
+      ],
+      "answerIndex": 2,
+      "hint": "Eₘ korunur.",
+      "explanation": "Tamamı kinetik enerjiye dönüşür: 120 J."
+    },
+    {
+      "id": "Q102C09",
+      "type": "mcq",
+      "points": 9,
+      "prompt": "200 J Eₚ ile bırakılan cisim aşağıya 140 J Eₖ ile ulaşıyorsa ısıya giden enerji kaç J'dur?",
+      "options": [
+        "40 J",
+        "60 J",
+        "80 J",
+        "140 J"
+      ],
+      "answerIndex": 1,
+      "hint": "Wₛ = Eₚ − Eₖ.",
+      "explanation": "200 − 140 = 60 J sürtünmeye gitmiştir."
+    },
+    {
+      "id": "Q102C10",
+      "type": "mcq",
+      "points": 9,
+      "prompt": "Bir yayın geri çağırıcı kuvveti daima hangi yöne doğrudur?",
+      "options": [
+        "Denge konumuna",
+        "Uzama yönüne",
+        "Yukarıya",
+        "Aşağıya"
+      ],
+      "answerIndex": 0,
+      "hint": "Yayı eski haline getirir.",
+      "explanation": "Denge konumuna doğrudur."
+    },
+    {
+      "id": "Q102C11",
+      "type": "mcq",
+      "points": 9,
+      "prompt": "Net iş–kinetik enerji teoremine göre $W_{\\text{net}}$ neye eşittir?",
+      "options": [
+        "$E_P$",
+        "$\\Delta E_K$",
+        "$P \\cdot t$",
+        "$m \\cdot g$"
+      ],
+      "answerIndex": 1,
+      "hint": "Hız değişiminden doğar.",
+      "explanation": "Net iş kinetik enerjideki değişime (ΔEₖ) eşittir."
+    },
+    {
+      "id": "Q102C12",
+      "type": "mcq",
+      "points": 9,
+      "prompt": "Aşağıdakilerden hangisi mekanik enerjinin korunumuna günlük bir örnektir (sürtünmesiz kabul edilirse)?",
+      "options": [
+        "Salıncağın salınımı",
+        "Buzun erimesi",
+        "Pilin bitmesi",
+        "Lambanın ısınması"
+      ],
+      "answerIndex": 0,
+      "hint": "Eₖ ↔ Eₚ dönüşümü.",
+      "explanation": "Salıncakta kinetik ve potansiyel enerji sürekli birbirine dönüşür."
+    }
+  ]
+}

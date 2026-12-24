@@ -1,0 +1,51 @@
+{
+  "gameType": "meteor_hunter",
+  "unitKey": "G10-FIZ-U2C",
+  "title": "🐔 Mekanik Enerji Avcısı",
+  "waves": [
+    {
+      "prompt": "Hız 2 katına çıkarılırsa kinetik enerji kaç katına çıkar?",
+      "options": [
+        "2 kat",
+        "3 kat",
+        "4 kat",
+        "8 kat"
+      ],
+      "answerIndex": 2,
+      "explain": "Eₖ = ½·m·v² olduğu için hız 2 katına çıkınca Eₖ = 2² = 4 katına çıkar."
+    },
+    {
+      "prompt": "2 kg kütleli cisim 5 m yükseklikteyse Eₚ kaç J'dur? (g = 10 m/s²)",
+      "options": [
+        "10 J",
+        "50 J",
+        "100 J",
+        "200 J"
+      ],
+      "answerIndex": 2,
+      "explain": "Eₚ = m·g·h = 2 × 10 × 5 = 100 J."
+    },
+    {
+      "prompt": "Sürtünmesiz ortamda mekanik enerji için ne doğrudur?",
+      "options": [
+        "Sürekli artar",
+        "Sürekli azalır",
+        "Sabit kalır",
+        "Sıfır olur"
+      ],
+      "answerIndex": 2,
+      "explain": "Sürtünme yoksa Eₘ = Eₖ + Eₚ toplamı değişmez, sabit kalır."
+    },
+    {
+      "prompt": "Denge konumundaki yüksüz bir yayın esneklik potansiyel enerjisi nedir?",
+      "options": [
+        "Maksimum",
+        "Sıfır",
+        "Negatif",
+        "Sabit 10 J"
+      ],
+      "answerIndex": 1,
+      "explain": "Denge konumunda sıkışma veya uzama olmadığı için E_esnek = 0'dır."
+    }
+  ]
+}

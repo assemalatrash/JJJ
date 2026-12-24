@@ -1,0 +1,40 @@
+{
+  "gameType": "knowledge_maze",
+  "unitKey": "G10-FIZ-U2B",
+  "title": "🧭 Enerji Dönüşümü Bilgi Labirenti",
+  "gates": [
+    {
+      "prompt": "Güneş paneli hangi enerji dönüşümünü gerçekleştirir?",
+      "options": [
+        "Isı → Ses",
+        "Işık → Elektrik",
+        "Kimyasal → Nükleer",
+        "Ses → Işık"
+      ],
+      "answerIndex": 1,
+      "explain": "Fotovoltaik güneş panelleri ışık enerjisini doğrudan elektrik enerjisine dönüştürür."
+    },
+    {
+      "prompt": "Atom çekirdeğindeki bağların bölünmesi (fisyon) hangi enerjiyi açığa çıkarır?",
+      "options": [
+        "Kimyasal",
+        "Mekanik",
+        "Nükleer",
+        "Ses"
+      ],
+      "answerIndex": 2,
+      "explain": "Fisyon ve füzyon çekirdek tepkimeleridir; nükleer enerji üretir."
+    },
+    {
+      "prompt": "Sürtünmeli bir cihaz çalışırken kaybolan enerjinin büyük kısmı neye dönüşür?",
+      "options": [
+        "Işığa",
+        "Isıya",
+        "Nükleere",
+        "Elektriğe"
+      ],
+      "answerIndex": 1,
+      "explain": "Sürtünme nedeniyle mekanik enerjinin bir bölümü ısı enerjisine dönüşür."
+    }
+  ]
+}

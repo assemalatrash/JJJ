@@ -1,0 +1,46 @@
+{
+  "gameType": "escape_lock",
+  "unitKey": "G10-FIZ-U2A",
+  "title": "🔐 İş–Güç Laboratuvar Kaçış Odası",
+  "locks": [
+    {
+      "label": "Kilit 1 • Fiziksel İş",
+      "prompt": "Aşağıdaki durumlardan hangisinde fiziksel anlamda İŞ yapılır?",
+      "hint": "Kuvvet ile yer değiştirme paralel olmalı!",
+      "options": [
+        "Sırt çantasını düz yolda taşımak",
+        "Sabit duvarı tüm güçle itmek",
+        "Kutuyu yatayda iterek kaydırmak",
+        "Kitabı masanın üzerinde sabit tutmak"
+      ],
+      "answerIndex": 2,
+      "explain": "Yatayda itilen kutu kuvvet yönünde yer değiştirdiği için fiziksel iş yapılır."
+    },
+    {
+      "label": "Kilit 2 • Güç Hesabı",
+      "prompt": "600 J işi 12 saniyede yapan bir motorun gücü kaç W'tır?",
+      "hint": "P = W / t formülünü kullan.",
+      "options": [
+        "25 W",
+        "50 W",
+        "72 W",
+        "100 W"
+      ],
+      "answerIndex": 1,
+      "explain": "P = 600 J / 12 s = 50 W."
+    },
+    {
+      "label": "Kilit 3 • Elektrik Tüketimi",
+      "prompt": "2 kW gücündeki bir ısıtıcı 3 saat çalıştırılırsa kaç kWh enerji tüketir?",
+      "hint": "W = P × t.",
+      "options": [
+        "5 kWh",
+        "6 kWh",
+        "1,5 kWh",
+        "9 kWh"
+      ],
+      "answerIndex": 1,
+      "explain": "W = 2 kW × 3 saat = 6 kWh."
+    }
+  ]
+}

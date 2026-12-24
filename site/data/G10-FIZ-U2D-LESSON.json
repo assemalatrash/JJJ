@@ -1,0 +1,119 @@
+{
+  "meta": {
+    "unitKey": "G10-FIZ-U2D",
+    "grade": "10",
+    "subjectId": "FIZ",
+    "subject": "Fizik",
+    "subjectName": "Fizik",
+    "lang": "tr",
+    "title": "2.4 Enerji Kaynakları",
+    "unitTitle": "2.4 Enerji Kaynakları",
+    "outcomeCode": "FİZ.10.2.4",
+    "theme": "Enerji",
+    "version": "5.6.0"
+  },
+  "slides": [
+    {
+      "id": "F10-2D-L01",
+      "badge": "Yenilenemeyen",
+      "title": "Fosil Yakıtlar ve Nükleer Enerji",
+      "curiosityHook": "Sadece 1 kg Uranyum-235, 1 kg kömürden 15.000 kat daha fazla elektrik enerjisi üretebilir!",
+      "bodyHtml": "<p><strong>Yenilenemeyen</strong> kaynaklar kullanıldıkça tükenir: <strong>fosil yakıtlar</strong> (kömür, petrol, doğal gaz) ve <strong>nükleer enerji</strong>. Nükleer santraller (ör. Akkuyu) çalışma sırasında sera gazı salmaz; ancak radyoaktif atık yönetimi yüksek güvenlik gerektirir.</p>",
+      "svgHtml": "<svg viewBox=\"0 0 640 210\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"640\" height=\"210\" rx=\"16\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/>\n  <text x=\"320\" y=\"28\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"800\" font-size=\"15\">1 kg Yakıttan Elde Edilen Elektrik Enerjisi (Yaklaşık)</text>\n  <g transform=\"translate(50,55)\" font-family=\"system-ui,sans-serif\" font-weight=\"800\">\n    <text x=\"0\" y=\"24\" fill=\"#0f172a\" font-size=\"13\">Kömür (1 kg)</text>\n    <rect x=\"160\" y=\"6\" width=\"16\" height=\"24\" rx=\"4\" fill=\"#64748b\"/>\n    <text x=\"186\" y=\"24\" fill=\"#334155\" font-size=\"13\">~3 kWh</text>\n    <text x=\"0\" y=\"66\" fill=\"#0f172a\" font-size=\"13\">Petrol (1 kg)</text>\n    <rect x=\"160\" y=\"48\" width=\"24\" height=\"24\" rx=\"4\" fill=\"#f59e0b\"/>\n    <text x=\"194\" y=\"66\" fill=\"#92400e\" font-size=\"13\">~4,5 kWh</text>\n    <text x=\"0\" y=\"108\" fill=\"#0f172a\" font-size=\"13\">Uranyum-235 (1 kg)</text>\n    <rect x=\"160\" y=\"90\" width=\"380\" height=\"24\" rx=\"6\" fill=\"#7c3aed\"/>\n    <text x=\"350\" y=\"107\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"13\">~50.000 kWh (Ölçek Dışı Dev Fark!)</text>\n  </g>\n  <text x=\"320\" y=\"192\" text-anchor=\"middle\" fill=\"#475569\" font-size=\"12\" font-weight=\"700\">Nükleer santraller çalışma sırasında sera gazı salmaz; radyoaktif atık yönetimi kritiktir.</text>\n</svg>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Aşağıdakilerden hangisi yenilenemeyen enerji kaynaklarının bir dezavantajıdır?",
+        "options": [
+          "Tükenebilir olmaları",
+          "Hava kirliliği veya atık riski oluşturmaları",
+          "Mevsimlerden tamamen bağımsız olmamaları",
+          "A ve B birlikte"
+        ],
+        "answerIndex": 3,
+        "explanation": "Yenilenemeyen kaynaklar tükenebilir olup fosil yakıtlarda sera gazı, nükleerde radyoaktif atık riski taşır."
+      }
+    },
+    {
+      "id": "F10-2D-L02",
+      "badge": "Yenilenebilir",
+      "title": "Yenilenebilen (Temiz) Enerji Kaynakları",
+      "curiosityHook": "Doğada kendini sürekli yenileyen güneş, rüzgâr ve su enerjisi fosil yakıtların yerini giderek daha hızlı alıyor!",
+      "bodyHtml": "<p>Doğada tükenmeyen ve çevre dostu kaynaklar: <strong>hidrolik (HES)</strong>, <strong>rüzgâr (RES)</strong>, <strong>güneş (GES/PV)</strong>, <strong>jeotermal</strong>, <strong>biyokütle/biyogaz</strong>, <strong>dalga</strong> ve <strong>hidrojen</strong> (yakıt hücresi).</p>",
+      "svgHtml": "<svg viewBox=\"0 0 640 220\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"640\" height=\"220\" rx=\"16\" fill=\"#f0fdf4\" stroke=\"#86efac\"/>\n  <text x=\"320\" y=\"28\" text-anchor=\"middle\" fill=\"#14532d\" font-weight=\"800\" font-size=\"15\">7 Yenilenebilir (Temiz) Enerji Kaynağı</text>\n  <g font-family=\"system-ui,sans-serif\" text-anchor=\"middle\" font-weight=\"800\" font-size=\"12\">\n    <rect x=\"20\" y=\"48\" width=\"142\" height=\"68\" rx=\"10\" fill=\"#dbeafe\" stroke=\"#2563eb\"/><text x=\"91\" y=\"74\" font-size=\"22\">💧</text><text x=\"91\" y=\"100\" fill=\"#1e3a8a\">Hidrolik (HES)</text>\n    <rect x=\"174\" y=\"48\" width=\"142\" height=\"68\" rx=\"10\" fill=\"#e0f2fe\" stroke=\"#0284c7\"/><text x=\"245\" y=\"74\" font-size=\"22\">🌬️</text><text x=\"245\" y=\"100\" fill=\"#075985\">Rüzgâr (RES)</text>\n    <rect x=\"328\" y=\"48\" width=\"142\" height=\"68\" rx=\"10\" fill=\"#fef9c3\" stroke=\"#ca8a04\"/><text x=\"399\" y=\"74\" font-size=\"22\">☀️</text><text x=\"399\" y=\"100\" fill=\"#713f12\">Güneş (GES)</text>\n    <rect x=\"482\" y=\"48\" width=\"138\" height=\"68\" rx=\"10\" fill=\"#fee2e2\" stroke=\"#dc2626\"/><text x=\"551\" y=\"74\" font-size=\"22\">🌋</text><text x=\"551\" y=\"100\" fill=\"#7f1d1d\">Jeotermal</text>\n    <rect x=\"96\" y=\"132\" width=\"142\" height=\"68\" rx=\"10\" fill=\"#dcfce7\" stroke=\"#16a34a\"/><text x=\"167\" y=\"158\" font-size=\"22\">🌿</text><text x=\"167\" y=\"184\" fill=\"#14532d\">Biyokütle</text>\n    <rect x=\"250\" y=\"132\" width=\"142\" height=\"68\" rx=\"10\" fill=\"#cffafe\" stroke=\"#0891b2\"/><text x=\"321\" y=\"158\" font-size=\"22\">🌊</text><text x=\"321\" y=\"184\" fill=\"#155e75\">Dalga</text>\n    <rect x=\"404\" y=\"132\" width=\"142\" height=\"68\" rx=\"10\" fill=\"#f3e8ff\" stroke=\"#9333ea\"/><text x=\"475\" y=\"158\" font-size=\"22\">🧪</text><text x=\"475\" y=\"184\" fill=\"#581c87\">Hidrojen</text>\n  </g>\n</svg>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Yer altındaki sıcak su ve buhar enerjisinden elektrik üreten yenilenebilir kaynak hangisidir?",
+        "options": [
+          "Jeotermal",
+          "Biyokütle",
+          "Dalga",
+          "Fosil yakıt"
+        ],
+        "answerIndex": 0,
+        "explanation": "Jeotermal enerji yer altındaki sıcak su/buhar kaynaklarından elde edilir."
+      }
+    },
+    {
+      "id": "F10-2D-L03",
+      "badge": "Veri",
+      "title": "Türkiye'nin 2023 Elektrik Üretim Payları",
+      "curiosityHook": "Türkiye'de 2023 yılında elektriğimizin %40'tan fazlası yenilenebilir kaynaklardan üretildi!",
+      "bodyHtml": "<p>2023 verilerine göre elektrik üretim payları: fosil yakıtlar <strong>%57,7</strong>, hidrolik <strong>%19,6</strong> (Yusufeli Barajı 275 m), rüzgâr <strong>%10,4</strong> (Aliağa), güneş <strong>%5,7</strong>, jeotermal <strong>%3,4</strong> ve biyokütle <strong>%2,14</strong>.</p>",
+      "svgHtml": "<svg viewBox=\"0 0 640 235\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"640\" height=\"235\" rx=\"16\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/>\n  <text x=\"320\" y=\"28\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"800\" font-size=\"15\">Türkiye Elektrik Üretim Payları (2023)</text>\n  <g transform=\"translate(40,46)\" font-family=\"system-ui,sans-serif\" font-weight=\"700\" font-size=\"12\">\n    <text x=\"0\" y=\"18\" fill=\"#0f172a\">Fosil Yakıtlar</text><rect x=\"130\" y=\"4\" width=\"346\" height=\"18\" rx=\"5\" fill=\"#64748b\"/><text x=\"486\" y=\"18\" fill=\"#334155\">%57,7</text>\n    <text x=\"0\" y=\"46\" fill=\"#0f172a\">Hidrolik (HES)</text><rect x=\"130\" y=\"32\" width=\"118\" height=\"18\" rx=\"5\" fill=\"#2563eb\"/><text x=\"258\" y=\"46\" fill=\"#1e3a8a\">%19,6 (Yusufeli 275 m)</text>\n    <text x=\"0\" y=\"74\" fill=\"#0f172a\">Rüzgâr (RES)</text><rect x=\"130\" y=\"60\" width=\"62\" height=\"18\" rx=\"5\" fill=\"#06b6d4\"/><text x=\"202\" y=\"74\" fill=\"#155e75\">%10,4 (Aliağa)</text>\n    <text x=\"0\" y=\"102\" fill=\"#0f172a\">Güneş (GES)</text><rect x=\"130\" y=\"88\" width=\"34\" height=\"18\" rx=\"5\" fill=\"#eab308\"/><text x=\"174\" y=\"102\" fill=\"#713f12\">%5,7</text>\n    <text x=\"0\" y=\"130\" fill=\"#0f172a\">Jeotermal</text><rect x=\"130\" y=\"116\" width=\"21\" height=\"18\" rx=\"5\" fill=\"#dc2626\"/><text x=\"160\" y=\"130\" fill=\"#991b1b\">%3,4</text>\n    <text x=\"0\" y=\"158\" fill=\"#0f172a\">Biyokütle</text><rect x=\"130\" y=\"144\" width=\"14\" height=\"18\" rx=\"5\" fill=\"#16a34a\"/><text x=\"154\" y=\"158\" fill=\"#14532d\">%2,14</text>\n  </g>\n</svg>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "2023 verilerine göre Türkiye'de rüzgâr enerjisinin (RES) yaklaşık elektrik üretim payı kaçtır?",
+        "options": [
+          "%3,4",
+          "%5,7",
+          "%10,4",
+          "%19,6"
+        ],
+        "answerIndex": 2,
+        "explanation": "Grafiğe göre rüzgâr enerjisinin payı %10,4'tür."
+      }
+    },
+    {
+      "id": "F10-2D-L04",
+      "badge": "Tasarruf",
+      "title": "Enerji Etiketleri (A–G), LED ve Vampir Cihazlar",
+      "curiosityHook": "Televizyonu kumandayla kapatıp kırmızı ışıkta bırakmak faturana gizlice yazan bir 'vampir cihaz' tüketimidir!",
+      "bodyHtml": "<p><strong>Enerji etiketleri</strong> cihazları <strong>A (en verimli)</strong>'den <strong>G (en düşük)</strong>'ye sıralar. Aynı ışığı veren <strong>LED ampul (6 W)</strong>, akkor ampule (50 W) göre ~8 kat daha az elektrik tüketir. <strong>YEKA</strong> projeleri yerli yenilenebilir üretimi büyütür.</p>",
+      "svgHtml": "<svg viewBox=\"0 0 640 220\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"640\" height=\"220\" rx=\"16\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/>\n  <text x=\"175\" y=\"28\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"800\" font-size=\"14\">Enerji Verimlilik Etiketi (A → G)</text>\n  <g transform=\"translate(45,42)\" font-family=\"system-ui,sans-serif\" font-weight=\"800\" font-size=\"12\" fill=\"#fff\">\n    <rect y=\"0\" width=\"90\" height=\"20\" rx=\"4\" fill=\"#15803d\"/><text x=\"12\" y=\"14\">A (En Verimli)</text>\n    <rect y=\"23\" width=\"118\" height=\"20\" rx=\"4\" fill=\"#22c55e\"/><text x=\"12\" y=\"37\">B</text>\n    <rect y=\"46\" width=\"146\" height=\"20\" rx=\"4\" fill=\"#84cc16\"/><text x=\"12\" y=\"60\" fill=\"#0f172a\">C</text>\n    <rect y=\"69\" width=\"174\" height=\"20\" rx=\"4\" fill=\"#eab308\"/><text x=\"12\" y=\"83\" fill=\"#0f172a\">D</text>\n    <rect y=\"92\" width=\"202\" height=\"20\" rx=\"4\" fill=\"#f97316\"/><text x=\"12\" y=\"106\">E</text>\n    <rect y=\"115\" width=\"230\" height=\"20\" rx=\"4\" fill=\"#ef4444\"/><text x=\"12\" y=\"129\">F</text>\n    <rect y=\"138\" width=\"258\" height=\"20\" rx=\"4\" fill=\"#991b1b\"/><text x=\"12\" y=\"152\">G (En Düşük)</text>\n  </g>\n  <line x1=\"335\" y1=\"24\" x2=\"335\" y2=\"196\" stroke=\"#cbd5e1\" stroke-width=\"2\" stroke-dasharray=\"5 5\"/>\n  <text x=\"488\" y=\"28\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"800\" font-size=\"14\">Aynı Işık İçin Ampul Gücü</text>\n  <g transform=\"translate(365,56)\" font-family=\"system-ui,sans-serif\" font-weight=\"800\" font-size=\"12\">\n    <text y=\"20\" fill=\"#15803d\">LED: 6 W</text><rect x=\"85\" y=\"6\" width=\"24\" height=\"20\" rx=\"4\" fill=\"#16a34a\"/>\n    <text y=\"62\" fill=\"#0369a1\">CFL: 11 W</text><rect x=\"85\" y=\"48\" width=\"44\" height=\"20\" rx=\"4\" fill=\"#0ea5e9\"/>\n    <text y=\"104\" fill=\"#991b1b\">Akkor: 50 W</text><rect x=\"85\" y=\"90\" width=\"170\" height=\"20\" rx=\"4\" fill=\"#ef4444\"/>\n  </g>\n  <text x=\"488\" y=\"192\" text-anchor=\"middle\" fill=\"#475569\" font-size=\"11\" font-weight=\"700\">Vampir cihazları prizden çekmek %5–10 tasarruf sağlar!</text>\n</svg>",
+      "activity": {
+        "type": "numeric",
+        "prompt": "50 W akkor ampul yerine 6 W LED ampul kullanıldığında güç tüketimi kaç W azalır?",
+        "answer": 44,
+        "tolerance": 0.1,
+        "explanation": "50 W − 6 W = 44 W tasarruf edilir."
+      }
+    },
+    {
+      "id": "F10-2D-L05",
+      "badge": "İklim",
+      "title": "Sera Etkisi ve Karbon Ayak İzi",
+      "curiosityHook": "Her gün kullandığımız elektrik, ulaşım ve ısınma tercihleri atmosferde görünmez bir 'karbon ayak izi' bırakır.",
+      "bodyHtml": "<p>Fosil yakıtların yanmasıyla oluşan $CO_2$ gibi gazlar atmosferde <strong>sera etkisi</strong> yaparak yansıyan ısının uzaya kaçmasını engeller ve küresel ısınmaya yol açar. Tasarruf, geri dönüşüm ve yenilenebilir enerji <strong>karbon ayak izini</strong> küçültür.</p>",
+      "svgHtml": "<svg viewBox=\"0 0 640 205\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"640\" height=\"205\" rx=\"16\" fill=\"#eff6ff\" stroke=\"#93c5fd\"/>\n  <text x=\"320\" y=\"28\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-weight=\"800\" font-size=\"15\">Sera Etkisi ve Karbon Ayak İzi</text>\n  <circle cx=\"95\" cy=\"95\" r=\"34\" fill=\"#facc15\"/>\n  <path d=\"M220 175 Q 420 90, 620 175 Z\" fill=\"#16a34a\"/>\n  <path d=\"M180 175 Q 420 45, 620 175\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"5\" stroke-dasharray=\"7 5\" opacity=\"0.8\"/>\n  <line x1=\"132\" y1=\"95\" x2=\"360\" y2=\"145\" stroke=\"#eab308\" stroke-width=\"4\"/><polygon points=\"356,136 372,148 352,152\" fill=\"#eab308\"/>\n  <path d=\"M400 140 Q 450 95, 420 82 Q 395 100, 445 145\" fill=\"none\" stroke=\"#ef4444\" stroke-width=\"3.5\"/>\n  <text x=\"495\" y=\"75\" fill=\"#991b1b\" font-weight=\"800\" font-size=\"12\">CO₂ tabakası ısıyı</text>\n  <text x=\"495\" y=\"92\" fill=\"#991b1b\" font-weight=\"800\" font-size=\"12\">geri yansıtır</text>\n  <text x=\"320\" y=\"192\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-weight=\"700\" font-size=\"12\">Güneş ışığı girer → Kızılötesi ısının bir kısmı sera gazlarıyla atmosferde tutulur</text>\n</svg>",
+      "activity": {
+        "type": "tf",
+        "prompt": "Toplu taşıma kullanmak ve gereksiz lambaları kapatmak karbon ayak izini küçültür.",
+        "answer": true,
+        "explanation": "Doğru! Daha az fosil yakıt tüketimi sera gazı salımını azaltır."
+      }
+    },
+    {
+      "id": "F10-2D-L06",
+      "badge": "Oyun",
+      "title": "Enerji Kaynakları 3D Hafıza Kartları",
+      "curiosityHook": "Santraller, etiketler ve verileri 3D kartlarda eşleştir!",
+      "bodyHtml": "<p>6 çiftin tamamını bularak 2. Ünite: Enerji macerasını tamamla.</p>",
+      "activity": {
+        "type": "sandboxGame",
+        "title": "🃏 Enerji Kaynakları 3D Hafıza Kartları",
+        "subtitle": "Yenilenebilir kaynaklar ve tasarruf kavramlarını eşleştir!",
+        "src": "games/memory-match.html?data=../data/games/g10-fiz-u2d-memory.json"
+      }
+    }
+  ]
+}
