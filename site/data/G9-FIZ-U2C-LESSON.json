@@ -3,44 +3,111 @@
     "unitKey": "G9-FIZ-U2C",
     "grade": "9",
     "subjectId": "FIZ",
+    "subject": "Fizik",
     "subjectName": "Fizik",
+    "lang": "tr",
     "title": "2.3 Vektörler: Özellikler ve 2B Toplama",
     "unitTitle": "2.3 Vektörler: Özellikler ve 2B Toplama",
     "outcomeCode": "FİZ.9.2.3 • FİZ.9.2.4",
     "theme": "Kuvvet ve Hareket",
-    "version": "5.1.0"
+    "version": "5.2.0"
   },
   "slides": [
     {
-      "id": "FIZ2C-L1",
-      "title": "2B Kartezyen Bileşenler, Uç Uca ve Paralelkenar Yöntemi",
-      "subtitle": "Trigonometri olmadan yatay (x) ve dikey (y) koordinatlarla toplama",
-      "story": "İki boyutlu bir haritada önce 3 birim Doğu'ya, sonra 4 birim Kuzey'e gidersen toplam bileşke vektörünü kareli ızgara üzerinde hem uç uca ekleyerek hem de (x, y) bileşenlerini toplayarak kolayca bulabilirsin.",
-      "rules": [
-        "Uç uca ekleme: İkinci vektörün başlangıcı birincinin ucuna eklenir; ilk başlangıçtan son uca çizilen ok bileşke vektördür (R).",
-        "Paralelkenar yöntemi: İki vektörün başlangıçları birleştirilir, paralelkenar tamamlanır ve ortak başlangıçtan çizilen köşegen bileşkeyi verir.",
-        "Kartezyen bileşen toplama: $\\vec{A} = (x_1, y_1)$ ve $\\vec{B} = (x_2, y_2)$ ise $\\vec{R} = (x_1 + x_2, y_1 + y_2)$ olur.",
-        "Dik bileşenlerden büyüklük (Pisagor): $|\\vec{R}| = \\sqrt{R_x^2 + R_y^2}$ (ör. 3–4–5 ve 6–8–10 üçgenleri)."
+      "id": "F2C-L01",
+      "badge": "Bölüm 1 • Bir Boyutta Bileşke",
+      "title": "Aynı Doğrultuda Vektör Toplama ve Çıkarma",
+      "curiosityHook": "İki kişi aynı arabayı aynı yöne iterse iş kolaylaşır, karşılıklı iterse araba yerinden kımıldamaz! Tek eksende vektör toplamanın kuralı ne kadar basittir?",
+      "bodyHtml": "<p>İki veya daha fazla vektörün yerine geçebilen, onlarla aynı fiziksel etkiyi yapan tek vektöre <strong>bileşke vektör ($\\vec{R}$)</strong> denir.</p><ul><li><strong>Aynı yönlü vektörler:</strong> Büyüklükler toplanır, ortak yön korunur. Örnek: Doğu'ya 8 N + Doğu'ya 5 N = <strong>13 N Doğu</strong>.</li><li><strong>Zıt yönlü vektörler:</strong> Büyükten küçük çıkarılır, bileşke <strong>büyük vektörün yönünde</strong> olur. Örnek: Doğu'ya 8 N + Batı'ya 12 N = <strong>4 N Batı</strong>.</li><li><strong>Vektör çıkarma:</strong> $\\vec{A} - \\vec{B}$ işlemi, $\\vec{A}$ vektörü ile $\\vec{B}$'nin zıttı olan $(-\\vec{B})$ vektörünü toplamak demektir: $\\vec{A} - \\vec{B} = \\vec{A} + (-\\vec{B})$.</li></ul>",
+      "formulaBoxHtml": "$\\vec{R} = \\vec{F}_1 + \\vec{F}_2 + \\dots + \\vec{F}_n \\qquad | \\qquad \\vec{A} - \\vec{B} = \\vec{A} + (-\\vec{B})$",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Aynı doğrultuda Doğu'ya 18 N, Batı'ya 7 N ve Batı'ya 15 N kuvvetler etki ederse bileşke kuvvet nedir?",
+        "options": [
+          "4 N Batı",
+          "4 N Doğu",
+          "40 N Batı",
+          "10 N Doğu"
+        ],
+        "answerIndex": 0,
+        "explanation": "Batı toplamı 7 + 15 = 22 N; Doğu 18 N → 22 − 18 = 4 N Batı."
+      }
+    },
+    {
+      "id": "F2C-L02",
+      "badge": "Bölüm 2 • Skalerle Çarpım",
+      "title": "Bir Vektörün Skaler Bir Sayı ile Çarpılması",
+      "curiosityHook": "Bir vektörü −2 sayısıyla çarptığında yalnızca boyu mu değişir, yoksa yönü de ters mi döner?",
+      "bodyHtml": "<p>Bir $\\vec{A}$ vektörü sıfırdan farklı bir $k$ gerçek (skaler) sayısıyla çarpıldığında yeni vektör $k\\vec{A}$ olur:</p><ul><li><strong>$k > 0$ (Pozitif skaler):</strong> Vektörün <strong>yönü ve doğrultusu değişmez</strong>; yalnızca büyüklüğü $k$ katına çıkar (ör. $2\\vec{A}$ iki kat uzun, $\\frac{1}{2}\\vec{A}$ yarı uzunlukta).</li><li><strong>$k < 0$ (Negatif skaler):</strong> Vektörün <strong>doğrultusu aynı kalır ama yönü ters döner</strong>; büyüklüğü $|k|$ katına çıkar (ör. $-3\\vec{A}$ ters yönde 3 kat uzun).</li></ul><p><strong>Çözümlü Örnek:</strong> $\\vec{A} = (+3, -2)$ ise $2\\vec{A} = (+6, -4)$ ve $-2\\vec{A} = (-6, +4)$ olur.</p>",
+      "ideaCards": [
+        {
+          "icon": "📈",
+          "title": "Pozitif Sayı ($k > 0$)",
+          "text": "Yön aynı kalır, boy $k$ kat ölçeklenir."
+        },
+        {
+          "icon": "🔄",
+          "title": "Negatif Sayı ($k < 0$)",
+          "text": "Yön 180° ters döner, boy $|k|$ kat ölçeklenir."
+        },
+        {
+          "icon": "⚖️",
+          "title": "Doğrultu Değişmez",
+          "text": "Skalerle çarpım vektörü hiçbir zaman başka bir eksene döndürmez; doğrultu hep aynı kalır!"
+        }
       ],
+      "activity": {
+        "type": "mcq",
+        "prompt": "Doğu yönünde 6 br uzunluğundaki $\\vec{A}$ vektörü için $-\\frac{1}{2}\\vec{A}$ vektörü nasıl tanımlanır?",
+        "options": [
+          "Batı yönünde 3 br",
+          "Doğu yönünde 3 br",
+          "Batı yönünde 12 br",
+          "Kuzey yönünde 3 br"
+        ],
+        "answerIndex": 0,
+        "explanation": "Eksi işareti yönü Batı'ya çevirir; $\\frac{1}{2}$ ise boyu 6'dan 3 br'ye indirir."
+      }
+    },
+    {
+      "id": "F2C-L03",
+      "badge": "Bölüm 3 • Uç Uca Ekleme",
+      "title": "İki Boyutta Uç Uca Ekleme ve Kapalı Çokgen Kuralı",
+      "curiosityHook": "Bir define haritasında 4 farklı yön okunu uç uca takip ettiğinde başladığın noktaya geri dönersen toplam yer değiştirmen ne olur?",
+      "bodyHtml": "<p>Aynı düzlemdeki birden fazla vektörü <strong>uç uca ekleme yöntemi</strong> ile toplamak için şu 3 adımı uygularız:</p><ol><li>Birinci vektör doğrultusu, yönü ve boyu bozulmadan çizilir.</li><li>İkinci vektörün <strong>başlangıç noktası</strong>, birincinin <strong>ok ucuna</strong> eklenir (diğer vektörler için de aynı işlem sürdürülür).</li><li>İlk vektörün başlangıcından son vektörün ok ucuna çizilen vektör <strong>bileşke vektördür ($\\vec{R}$)</strong>.</li></ol><p><strong>Kapalı Çokgen Kuralı:</strong> Uç uca eklenen vektörler kapalı bir üçgen, dörtgen veya çokgen oluşturup başlangıç noktasına geri dönüyorsa bileşke vektör kesinlikle <strong>sıfırdır ($\\vec{R} = \\vec{0}$)</strong>!</p>",
+      "activity": {
+        "type": "tf",
+        "prompt": "Uç uca eklenen vektörlerin toplama sırası değiştirilirse ($\\vec{A} + \\vec{B}$ yerine $\\vec{B} + \\vec{A}$) bileşke vektör değişir.",
+        "answer": false,
+        "explanation": "Yanlış! Vektör toplama işleminin değişme özelliği vardır: $\\vec{A} + \\vec{B} = \\vec{B} + \\vec{A}$."
+      }
+    },
+    {
+      "id": "F2C-L04",
+      "badge": "Bölüm 4 • Paralelkenar & Kartezyen Bileşenler",
+      "title": "Paralelkenar Yöntemi ve 2B Kartezyen (x, y) Bileşenler",
+      "curiosityHook": "Trigonometri (sin, cos) kullanmadan yalnızca kareli kâğıt koordinatlarıyla her 2B vektör toplamını saniyeler içinde nasıl buluruz?",
+      "bodyHtml": "<p><strong>Paralelkenar Yöntemi:</strong> İki vektörün başlangıç noktaları tek noktada birleştirilir. Her vektörün ucundan diğerine paralel çizilerek paralelkenar tamamlanır. Ortak başlangıçtan karşı köşeye çizilen köşegen bileşke vektördür ($\\vec{R}$).</p><p><strong>Kartezyen Bileşenlerle Toplama (Trigonometrisiz):</strong> Kareli koordinat düzleminde her vektör yatay ($x$) ve dikey ($y$) birim adımlarıyla yazılır: $\\vec{A} = (x_1, y_1)$ ve $\\vec{B} = (x_2, y_2)$. Bileşke vektör basitçe x'lerin kendi arasında, y'lerin kendi arasında toplanmasıdır!</p>",
+      "formulaBoxHtml": "$R_x = x_1 + x_2 + \\dots \\qquad | \\qquad R_y = y_1 + y_2 + \\dots \\qquad | \\qquad \\vec{R} = (R_x, R_y)$",
       "diagram": {
         "type": "vector_diagram",
         "title": "📐 2B Kartezyen Vektör Toplama Şeması"
       },
       "annotatedDiagram": {
-        "title": "🔍 2B Vektör Bileşenleri Etkileşimli Şema",
+        "title": "🔍 2B Vektör Bileşenleri Etkileşimli Şeması",
         "image": "assets/img/g9_fiz_u2c.webp",
         "hotspots": [
           {
             "x": 28,
             "y": 66,
             "label": "Yatay Bileşen (Rx)",
-            "detail": "x ekseni boyunca (+Doğu / −Batı) toplam birim sayısı."
+            "detail": "x ekseni boyunca (+Doğu / −Batı) net birim toplamı."
           },
           {
             "x": 66,
             "y": 42,
             "label": "Dikey Bileşen (Ry)",
-            "detail": "y ekseni boyunca (+Kuzey / −Güney) toplam birim sayısı."
+            "detail": "y ekseni boyunca (+Kuzey / −Güney) net birim toplamı."
           },
           {
             "x": 50,
@@ -52,28 +119,45 @@
             "x": 22,
             "y": 30,
             "label": "Skalerle Çarpım",
-            "detail": "Pozitif sayı boyu ölçekler; negatif sayı yönü de ters çevirir."
+            "detail": "Negatif skaler yönü ters çevirir, mutlak değer boyu ölçekler."
           }
         ]
       },
       "activity": {
         "type": "mcq",
-        "prompt": "$\\vec{A} = (+2, +1)$ ve $\\vec{B} = (+4, +7)$ vektörlerinin bileşkesi $\\vec{R} = \\vec{A} + \\vec{B}$ hangi koordinata sahiptir ve büyüklüğü kaç birimdir?",
+        "prompt": "$\\vec{A} = (+5, -2)$ ve $\\vec{B} = (-1, +5)$ vektörlerinin bileşkesi $\\vec{R} = \\vec{A} + \\vec{B}$ hangi koordinata sahiptir?",
         "options": [
-          "(+6, +8) ve 10 br",
-          "(+6, +8) ve 14 br",
-          "(+2, +6) ve 8 br",
-          "(+8, +6) ve 12 br"
+          "(+4, +3)",
+          "(+6, +3)",
+          "(+4, −7)",
+          "(−4, +3)"
         ],
         "answerIndex": 0,
-        "explanation": "$R_x = 2 + 4 = 6$, $R_y = 1 + 7 = 8$; Pisagor ile $\\sqrt{6^2 + 8^2} = \\sqrt{100} = 10$ br."
+        "explanation": "$R_x = 5 + (-1) = +4$ ve $R_y = -2 + 5 = +3 \\implies \\vec{R} = (+4, +3)$."
       }
     },
     {
-      "id": "FIZ2C-L2",
+      "id": "F2C-L05",
+      "badge": "Bölüm 5 • Dik Bileşenlerden Büyüklük",
+      "title": "Pisagor ile Bileşke Büyüklüğü ve Özel Dik Üçgenler",
+      "curiosityHook": "Yatayda 6 birim, dikeyde 8 birim ilerleyen bir dronun başlangıçtan kuş uçuşu uzaklığı 14 birim değil, 10 birimdir! Neden?",
+      "bodyHtml": "<p>Bileşke vektörün yatay ($R_x$) ve dikey ($R_y$) bileşenleri birbirine dik (90°) olduğu için bileşkenin büyüklüğü <strong>Pisagor Bağıntısı</strong> ile doğrudan bulunur.</p><p><strong>Çözümlü Örnek:</strong> $\\vec{R} = (+6, +8)$ ise $|\\vec{R}| = \\sqrt{6^2 + 8^2} = \\sqrt{36 + 64} = \\sqrt{100} = 10$ br.</p>",
+      "tableHtml": "<table class='data-table'><thead><tr><th>Yatay Bileşen ($|R_x|$)</th><th>Dikey Bileşen ($|R_y|$)</th><th>Bileşke Büyüklüğü ($|\\vec{R}|$)</th><th>Özel Üçgen</th></tr></thead><tbody><tr><td>3 br</td><td>4 br</td><td><strong>5 br</strong></td><td>3–4–5</td></tr><tr><td>6 br</td><td>8 br</td><td><strong>10 br</strong></td><td>6–8–10 (2 katı)</td></tr><tr><td>5 br</td><td>12 br</td><td><strong>13 br</strong></td><td>5–12–13</td></tr><tr><td>8 br</td><td>15 br</td><td><strong>17 br</strong></td><td>8–15–17</td></tr></tbody></table>",
+      "formulaBoxHtml": "$|\\vec{R}| = \\sqrt{R_x^2 + R_y^2}$",
+      "activity": {
+        "type": "numeric",
+        "prompt": "$\\vec{A} = (+2, +7)$ ve $\\vec{B} = (+3, +5)$ vektörlerinin bileşkesinin büyüklüğü $|\\vec{A} + \\vec{B}|$ kaç birimdir?",
+        "answer": 13,
+        "tolerance": 0.1,
+        "explanation": "$\\vec{R} = (5, 12)$; 5–12–13 özel dik üçgeninden $|\\vec{R}| = 13$ br."
+      }
+    },
+    {
+      "id": "F2C-L06",
+      "badge": "Bölüm 6 • Gömülü PhET Laboratuvarı",
       "title": "Gömülü PhET Laboratuvarı: 2B Vektör Toplama",
-      "subtitle": "Gerçek koordinat ızgarasında vektörleri sürükle, bileşkeyi ölç!",
-      "story": "Aşağıdaki gömülü PhET Vektör Toplama simülasyonu bu konunun tüm hedeflerini birebir karşılar. 'Keşfet 2B' (Explore 2D) sekmesini seç, sağ üstten 'Toplam' (Sum) ve 'Değerler' kutularını aç ve 3 görevi tamamla!",
+      "curiosityHook": "Gerçek koordinat ızgarasında vektörleri sürükle, uç uca ekle ve bileşke büyüklüğünü canlı ölç!",
+      "bodyHtml": "<p>Aşağıdaki gömülü PhET Vektör Toplama simülasyonu bu konunun tüm kazanımlarını %100 karşılar. <strong>'Keşfet 2B'</strong> sekmesini seç, sağ üstten <em>'Toplam'</em> (s) ve <em>'Değerler'</em> kutucuklarını işaretle ve aşağıdaki 4 ölçüm görevini doğrula!</p>",
       "externalLab": {
         "provider": "PhET Interactive Simulations (Türkçe)",
         "title": "PhET Vektör Toplama — 2B Kartezyen Laboratuvarı",
@@ -81,47 +165,55 @@
         "embedUrl": "https://phet.colorado.edu/sims/html/vector-addition/latest/vector-addition_tr.html",
         "embeddable": true,
         "height": 520,
-        "prompt": "Gömülü PhET simülasyonunda 'Keşfet 2B' sekmesini aç. 'Toplam' (s) ve 'Değerler' kutularını işaretle, ardından aşağıdaki 3 ölçüm görevini yap:",
+        "prompt": "Gömülü PhET ekranında 'Keşfet 2B' sekmesine gir. 'Toplam' (s) ve 'Değerler' kutularını açarak 4 ölçümü tamamla:",
         "missions": [
           {
             "type": "numeric",
-            "prompt": "Bir 'a' vektörünü ızgaraya sürükle ve bileşenlerini a_x = 3, a_y = 4 olacak şekilde ayarla. Üst çubukta görünen |a| büyüklüğü kaçtır?",
+            "prompt": "Bir 'a' vektörünü ızgaraya sürükle ve bileşenlerini a_x = 3, a_y = 4 yap. Üst çubuktaki |a| değeri kaçtır?",
             "answer": 5,
             "tolerance": 0.1
           },
           {
             "type": "numeric",
-            "prompt": "Şimdi bir 'b' vektörü ekle ve b_x = 3, b_y = 4 yap (a ile aynı). Toplam vektör 's' için |s| büyüklüğü kaç olur?",
+            "prompt": "Bir 'b' vektörü ekle ve b_x = 3, b_y = 4 yap (a ile eşit). Toplam vektör |s| kaç olur?",
             "answer": 10,
             "tolerance": 0.1
           },
           {
             "type": "numeric",
-            "prompt": "Şimdi 'b' vektörünü ters çevirip b_x = −3, b_y = −4 yap. Toplam vektörün büyüklüğü |s| kaç olur?",
+            "prompt": "Şimdi 'b' vektörünü ters çevirip b_x = −3, b_y = −4 yap. Toplam vektör |s| kaç olur?",
             "answer": 0,
+            "tolerance": 0.1
+          },
+          {
+            "type": "numeric",
+            "prompt": "Son olarak a = (8, 0) ve b = (0, 6) dik vektörlerini kur. Bileşke |s| kaç birim çıkar?",
+            "answer": 10,
             "tolerance": 0.1
           }
         ]
       },
       "activity": {
         "type": "numeric",
-        "prompt": "Bir drone önce 6 br Doğu'ya, sonra 8 br Kuzey'e uçuyor. Başlangıç noktasından kuş uçuşu uzaklığı (bileşke büyüklüğü) kaç birimdir?",
-        "answer": 10,
+        "prompt": "Bir robot önce 9 br Doğu'ya, sonra 12 br Kuzey'e gidiyor. Başlangıçtan kuş uçuşu uzaklığı kaç birimdir?",
+        "answer": 15,
         "tolerance": 0.1,
-        "explanation": "6–8–10 dik üçgeninden $\\sqrt{6^2 + 8^2} = 10$ br."
+        "explanation": "9–12–15 üçgeni (3–4–5'in 3 katı): $\\sqrt{9^2 + 12^2} = 15$ br."
       }
     },
     {
-      "id": "FIZ2C-L3",
+      "id": "F2C-L07",
+      "badge": "🧭 Ders Oyunu",
       "title": "Ders Oyunu: 2B Kartezyen Vektör Labirenti",
-      "subtitle": "Vektör kapılarını çözerek labirentten çıkışa ulaş!",
+      "curiosityHook": "3 vektör kapısını çözerek labirentten çıkış yıldızına ulaş!",
+      "bodyHtml": "<p>Yön tuşlarıyla labirentte ilerle ve kapılardaki 2B vektör sorularını çözerek ders rozetini kazan!</p>",
       "activity": {
         "type": "sandboxGame",
         "title": "🧭 2B Kartezyen Vektör Labirenti",
-        "subtitle": "3 vektör kapısını aç ve çıkış yıldızına ulaş!",
+        "subtitle": "3 vektör kapısını aç ve çıkışa ulaş!",
         "src": "games/knowledge-maze.html?data=../data/games/g9-fiz-u2c-maze.json",
         "height": 580,
-        "xp": 45,
+        "xp": 50,
         "coins": 25
       }
     }

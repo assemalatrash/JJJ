@@ -155,6 +155,52 @@ if "logGameEvent" not in code_gs or "SHEET_LAB_GAMES" not in code_gs:
     fail("backend/Code.gs missing logGameEvent / SHEET_LAB_GAMES")
 print("[CHECK 12] backend/Code.gs OyunAnalitigi verified.")
 
+
+# CHECK 13: Engine schema fidelity (meta.subject, meta.lang, bodyHtml on lessons, q.type on quizzes)
+total_lesson_slides = 0
+total_practice_slides = 0
+total_quiz_questions = 0
+for u in units:
+    uk = u["unitKey"]
+    for kind in ("LESSON", "PRACTICE", "QUIZ"):
+        d = parsed.get(DATA / f"{uk}-{kind}.json", {})
+        meta = d.get("meta", {})
+        if not meta.get("subject") or meta.get("lang") != "tr":
+            fail(f"{uk}-{kind}.json missing meta.subject or meta.lang=='tr'")
+    l_slides = parsed.get(DATA / f"{uk}-LESSON.json", {}).get("slides", [])
+    p_slides = parsed.get(DATA / f"{uk}-PRACTICE.json", {}).get("slides", [])
+    q_data = parsed.get(DATA / f"{uk}-QUIZ.json", {})
+    q_list = []
+    if q_data.get("sections"):
+        for sec in q_data["sections"]:
+            q_list.extend(sec.get("questions", []))
+    else:
+        q_list = q_data.get("questions", [])
+    for sl in l_slides:
+        if not (sl.get("bodyHtml") or sl.get("externalLab") or sl.get("miniSandbox") or (isinstance(sl.get("activity"), dict) and sl["activity"].get("type") == "sandboxGame")):
+            fail(f"{uk}-LESSON.json slide {sl.get('id')} has no rendered bodyHtml/lab/game!")
+    for q in q_list:
+        if q.get("type") not in ("mcq", "tf", "numeric", "fillBlank", "matchPairs", "sortBuckets"):
+            fail(f"{uk}-QUIZ.json question {q.get('id')} missing valid q.type!")
+    total_lesson_slides += len(l_slides)
+    total_practice_slides += len(p_slides)
+    total_quiz_questions += len(q_list)
+print(f"[CHECK 13] Engine schema fidelity: {total_lesson_slides} lesson slides, {total_practice_slides} practice slides, {total_quiz_questions} typed quiz questions verified.")
+
+# CHECK 14: Content richness minimums
+if len(parsed[DATA / "G9-MAT-U1-LESSON.json"]["slides"]) < 12:
+    fail("G9-MAT-U1-LESSON.json has fewer than 12 slides")
+if len(parsed[DATA / "G9-MAT-U1-PRACTICE.json"]["slides"]) < 10:
+    fail("G9-MAT-U1-PRACTICE.json has fewer than 10 practice activities")
+for sub in ("U2A", "U2B", "U2C", "U2D", "U2E"):
+    if len(parsed[DATA / f"G9-FIZ-{sub}-LESSON.json"]["slides"]) < 6:
+        fail(f"G9-FIZ-{sub}-LESSON.json has fewer than 6 slides")
+    if len(parsed[DATA / f"G9-FIZ-{sub}-PRACTICE.json"]["slides"]) < 6:
+        fail(f"G9-FIZ-{sub}-PRACTICE.json has fewer than 6 practice activities")
+    if len(parsed[DATA / f"G9-FIZ-{sub}-QUIZ.json"].get("questions", [])) < 12:
+        fail(f"G9-FIZ-{sub}-QUIZ.json has fewer than 12 quiz questions")
+print("[CHECK 14] Content richness minimums verified.")
+
 print(f"\nSUMMARY: {len(errors)} error(s), {len(warnings)} warning(s)")
 for w in warnings: print("  WARN:", w)
 for e in errors: print("  ERROR:", e)

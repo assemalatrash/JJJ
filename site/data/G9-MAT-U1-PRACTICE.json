@@ -3,21 +3,23 @@
     "unitKey": "G9-MAT-U1",
     "grade": "9",
     "subjectId": "MAT",
+    "subject": "Matematik",
     "subjectName": "Matematik",
-    "title": "1.1 Alıştırmalar ve Etkileşimli Oyunlar",
+    "lang": "tr",
+    "title": "1.1 Alıştırmalar, Gerçek Hayat Problemleri ve Oyunlar",
     "unitTitle": "1.1 Gerçek Sayıların Üslü ve Köklü Gösterimleri",
-    "version": "5.1.0"
+    "version": "5.2.0"
   },
   "slides": [
     {
-      "id": "MAT-P1",
-      "title": "Alıştırma 1: Eşdeğerlik Hafıza Oyunu",
-      "subtitle": "Üslü ve köklü ifadelerin eşitlerini eşleştir!",
-      "story": "Kartları aç ve çizilmiş köklü ifadeler ile karşılık gelen gerçek sayı değerlerini en az hamlede eşleştir.",
+      "id": "MAT-P01",
+      "badge": "🎮 Isınma Oyunu",
+      "title": "Isınma Oyunu: Üslü–Köklü Eşdeğerlik Hafızası",
+      "funIntro": "Alıştırmalara başlamadan önce 6 üslü–köklü çifti eşleştirerek zihnini ısıt!",
       "activity": {
         "type": "sandboxGame",
         "title": "🃏 Üslü–Köklü Eşdeğerlik Hafızası",
-        "subtitle": "6 çifti eşleştir!",
+        "subtitle": "6 çifti en az hamlede eşleştir!",
         "src": "games/memory-match.html?data=../data/games/g9-mat-u1-memory.json",
         "height": 520,
         "xp": 40,
@@ -25,64 +27,212 @@
       }
     },
     {
-      "id": "MAT-P2",
-      "title": "Alıştırma 2: Rasyonel Üs ve Karmaşık Kökler",
-      "subtitle": "Çizilmiş kökleri üslü biçime dönüştür",
+      "id": "MAT-P02",
+      "badge": "Alıştırma 1 • İşaret & Negatif Üs",
+      "title": "Parantez Farkı ve Negatif Kuvvet Testi",
+      "funIntro": "İşaret tuzaklarına düşmeden doğru değeri bul!",
       "activity": {
         "type": "mcq",
-        "prompt": "{{rad:3|64}} + {{rad:4|16|3}} işleminin sonucu kaçtır?",
+        "prompt": "$(-2)^4 - 2^4 + 3^{-2} \\cdot 9$ işleminin sonucu kaçtır?",
         "options": [
-          "10",
-          "12",
-          "14",
-          "16"
-        ],
-        "answerIndex": 1,
-        "explanation": "64'ün küpkökü 4, 16'nın 4. dereceden kökünün küpü $2^3 = 8$; toplam $4 + 8 = 12$."
-      }
-    },
-    {
-      "id": "MAT-P3",
-      "title": "Alıştırma 3: Negatif Üs ve Üssün Üssü",
-      "subtitle": "Sayısal cevap girişi",
-      "activity": {
-        "type": "numeric",
-        "prompt": "$(3^{-2})^{-1} + 2^3$ işleminin sayısal sonucunu yazınız:",
-        "answer": 17,
-        "tolerance": 0.01,
-        "explanation": "$(3^{-2})^{-1} = 3^2 = 9$ ve $2^3 = 8$; $9 + 8 = 17$."
-      }
-    },
-    {
-      "id": "MAT-P4",
-      "title": "Alıştırma 4: Paydayı Rasyonel Yapma",
-      "subtitle": "Eşlenik çarpımı ile sadeleştirme",
-      "activity": {
-        "type": "mcq",
-        "prompt": "$\\frac{12}{\\sqrt{6}}$ kesrinin en sade hali hangisidir?",
-        "options": [
-          "$2\\sqrt{6}$",
-          "$6\\sqrt{2}$",
-          "$3\\sqrt{6}$",
-          "$\\sqrt{6}$"
+          "1",
+          "33",
+          "-1",
+          "0"
         ],
         "answerIndex": 0,
-        "explanation": "$\\frac{12\\sqrt{6}}{6} = 2\\sqrt{6}$."
+        "explanation": "$(-2)^4 = 16$, $-2^4 = -16$ (birbirini sıfırlar); $3^{-2} \\cdot 9 = \\frac{1}{9} \\cdot 9 = 1$."
       }
     },
     {
-      "id": "MAT-P5",
-      "title": "Final Aksiyon Oyunu: Phaser Köklü Koşucu",
-      "subtitle": "Doğru köklü ve üslü eşdeğerleri toplayarak parkuru tamamla!",
-      "story": "Ünite alıştırmalarının büyük finalinde reflekslerini ve matematik hızını birleştir!",
+      "id": "MAT-P03",
+      "badge": "Alıştırma 2 • Doğru / Yanlış",
+      "title": "Hızlı Kural Kontrolü",
+      "funIntro": "Aşağıdaki matematiksel ifadenin doğruluğunu anında değerlendir.",
+      "activity": {
+        "type": "tf",
+        "prompt": "Her gerçek $a$ sayısı için {{rad:2|a|2}} $= a$ eşitliği daima doğrudur.",
+        "answer": false,
+        "explanation": "Yanlış! $a < 0$ olduğunda çift dereceli kök pozitif çıkar; doğru kural {{rad:2|a|2}} $= |a|$ şeklindedir."
+      }
+    },
+    {
+      "id": "MAT-P04",
+      "badge": "Alıştırma 3 • Üs Denklemi",
+      "title": "Taban Eşitleyerek Sayısal Çözüm",
+      "funIntro": "Tüm tabanları 2'nin kuvveti olarak yaz ve sonucu gir.",
+      "activity": {
+        "type": "numeric",
+        "prompt": "$\\frac{16^2 \\cdot 2^{-3}}{8^1}$ işleminin sayısal sonucu kaçtır?",
+        "answer": 4,
+        "tolerance": 0.01,
+        "explanation": "$16^2 = 2^8$, $8^1 = 2^3$; $\\frac{2^8 \\cdot 2^{-3}}{2^3} = \\frac{2^5}{2^3} = 2^2 = 4$."
+      }
+    },
+    {
+      "id": "MAT-P05",
+      "badge": "Alıştırma 4 • Eşleştirme",
+      "title": "Karmaşık Kökler ve Değerlerini Eşleştir",
+      "funIntro": "Çizilmiş kökleri doğru tam sayı değerleriyle eşleştir!",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Sol sütundaki köklü ifadeleri sağ sütundaki gerçek sayı değerleriyle eşleştir:",
+        "pairs": [
+          {
+            "left": "{{rad:3|64}}",
+            "right": "4"
+          },
+          {
+            "left": "{{rad:4|81}}",
+            "right": "3"
+          },
+          {
+            "left": "{{rad:5|-32}}",
+            "right": "−2"
+          },
+          {
+            "left": "{{rad:3|8|2}}",
+            "right": "4 (2²)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "MAT-P06",
+      "badge": "Alıştırma 5 • Veri Merkezi Senaryosu",
+      "title": "Gerçek Hayat: Veri Merkezi Depolama Hesabı",
+      "funIntro": "Bilimsel gösterim kullanarak devasa sunucu kapasitesini hesapla!",
+      "image": "assets/img/g9_mat_u1_p07_datacenter.webp",
+      "imageCaption": "Yüksek kapasiteli sunucu odasında $10$'un kuvvetleriyle depolama planlaması",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Bir veri merkezinde her biri $2,5 \\cdot 10^3$ GB kapasiteli $4 \\cdot 10^2$ adet disk bulunmaktadır. Toplam kapasitenin bilimsel gösterimi nedir?",
+        "options": [
+          "$1 \\cdot 10^6$ GB",
+          "$10 \\cdot 10^5$ GB",
+          "$1 \\cdot 10^5$ GB",
+          "$2,5 \\cdot 10^6$ GB"
+        ],
+        "answerIndex": 0,
+        "explanation": "$(2,5 \\cdot 4) \\cdot 10^{3+2} = 10 \\cdot 10^5 = 1 \\cdot 10^6$ GB."
+      }
+    },
+    {
+      "id": "MAT-P07",
+      "badge": "Alıştırma 6 • Köprü Mühendisliği",
+      "title": "Gerçek Hayat: Köprü Kirişlerinde Köklü Uzunluklar",
+      "funIntro": "Çelik kirişlerin toplam uzunluğunu köklü toplama ile sadeleştir!",
+      "image": "assets/img/g9_mat_u1_p11_bridge_beams.webp",
+      "imageCaption": "Köprü kafes sisteminde köklü uzunlukların toplamı",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Bir köprü makasında uzunlukları $\\sqrt{32}$ m, $\\sqrt{50}$ m ve $\\sqrt{18}$ m olan üç çelik çubuk uç uca ekleniyor. Toplam uzunluk kaç metredir?",
+        "options": [
+          "$12\\sqrt{2}$ m",
+          "$10\\sqrt{2}$ m",
+          "$\\sqrt{100}$ m",
+          "$14\\sqrt{2}$ m"
+        ],
+        "answerIndex": 0,
+        "explanation": "$4\\sqrt{2} + 5\\sqrt{2} + 3\\sqrt{2} = 12\\sqrt{2}$ m."
+      }
+    },
+    {
+      "id": "MAT-P08",
+      "badge": "Alıştırma 7 • Boşluk Doldurma",
+      "title": "Rasyonel Üs Kuralını Tamamla",
+      "funIntro": "Doğru kavramı seçerek kuralı tamamla.",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "$a^{\\frac{m}{n}}$ rasyonel üslü gösteriminde paydadaki $n$ sayısı kökün ___ belirler.",
+        "wordBank": [
+          "derecesini",
+          "işaretini",
+          "katsayısını",
+          "tabanını"
+        ],
+        "answer": "derecesini",
+        "explanation": "$a^{\\frac{m}{n}} =$ {{rad:n|a|m}} olduğundan paydadaki $n$ kökün derecesidir."
+      }
+    },
+    {
+      "id": "MAT-P09",
+      "badge": "Alıştırma 8 • Tarım Dronu",
+      "title": "Gerçek Hayat: Kare Tarla ve Dron Uçuş Rotası",
+      "funIntro": "Alanı verilen kare tarlanın çevresini köklü ifadelerle hesapla!",
+      "image": "assets/img/g9_mat_u1_p13_agri_drone.webp",
+      "imageCaption": "Akıllı tarım dronunun kare parsel çevresindeki uçuşu",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Alanı $128\\text{ m}^2$ olan kare şeklindeki bir seranın çevresi kaç metredir?",
+        "options": [
+          "$32\\sqrt{2}$ m",
+          "$16\\sqrt{2}$ m",
+          "$8\\sqrt{2}$ m",
+          "$64\\sqrt{2}$ m"
+        ],
+        "answerIndex": 0,
+        "explanation": "Bir kenar $= \\sqrt{128} = 8\\sqrt{2}$ m; çevre $= 4 \\cdot 8\\sqrt{2} = 32\\sqrt{2}$ m."
+      }
+    },
+    {
+      "id": "MAT-P10",
+      "badge": "Alıştırma 9 • Eşlenik Uygulaması",
+      "title": "Paydayı Rasyonel Yap ve Sadeleştir",
+      "funIntro": "İki kare farkıyla paydayı tam sayıya dönüştür!",
+      "activity": {
+        "type": "numeric",
+        "prompt": "$\\frac{6}{\\sqrt{5} - \\sqrt{2}} - \\frac{6}{\\sqrt{5} + \\sqrt{2}}$ işleminin sonucu $k\\sqrt{2}$ biçimindedir. $k$ tam sayısı kaçtır?",
+        "answer": 4,
+        "tolerance": 0.01,
+        "explanation": "İlk kesir $2(\\sqrt{5}+\\sqrt{2})$, ikinci kesir $2(\\sqrt{5}-\\sqrt{2})$; farkları $4\\sqrt{2} \\implies k = 4$."
+      }
+    },
+    {
+      "id": "MAT-P11",
+      "badge": "Alıştırma 10 • Yeşil Kampüs & Desmos",
+      "title": "Yeşil Kampüs Enerji Hesabı (Gömülü Desmos Desteği)",
+      "funIntro": "Kampüs verilerini Desmos ile doğrulayarak çöz!",
+      "image": "assets/img/g9_mat_u1_p16_green_campus.webp",
+      "imageCaption": "Sürdürülebilir yeşil kampüs enerji ve alan planlaması",
+      "externalLab": {
+        "provider": "Desmos Bilimsel (Türkçe)",
+        "title": "Desmos Bilimsel — Hızlı Doğrulama",
+        "url": "https://www.desmos.com/scientific?lang=tr",
+        "embedUrl": "https://www.desmos.com/scientific?embed&lang=tr",
+        "embeddable": true,
+        "height": 380,
+        "prompt": "Aşağıdaki rasyonel üs toplamını Desmos üzerinde <code>27^(2/3) + 64^(1/2)</code> yazarak doğrula:",
+        "missions": [
+          {
+            "type": "numeric",
+            "prompt": "{{rad:3|27|2}} + $\\sqrt{64}$ toplamının sonucunu gir:",
+            "answer": 17,
+            "tolerance": 0.01
+          }
+        ]
+      },
+      "activity": {
+        "type": "numeric",
+        "prompt": "{{rad:3|64|2}} + {{rad:4|81}} işleminin sayısal sonucu kaçtır?",
+        "answer": 19,
+        "tolerance": 0.01,
+        "explanation": "$4^2 + 3 = 16 + 3 = 19$."
+      }
+    },
+    {
+      "id": "MAT-P12",
+      "badge": "⚡ Final Aksiyon Oyunu",
+      "title": "Büyük Final: Phaser Köklü Koşucu (Radical Runner)",
+      "funIntro": "Üslü ve köklü reflekslerini aksiyon parkurunda kanıtla!",
       "activity": {
         "type": "sandboxGame",
         "title": "⚡ Phaser Köklü Koşucu (Radical Runner)",
-        "subtitle": "Doğru köklü eşdeğerlere atla, yanlış tuzaklardan kaç!",
+        "subtitle": "Doğru üslü–köklü eşdeğerlere atla, yanlış tuzaklardan kaç!",
         "src": "games/phaser-radical-runner.html",
         "height": 560,
-        "xp": 60,
-        "coins": 35
+        "xp": 65,
+        "coins": 40
       }
     }
   ]

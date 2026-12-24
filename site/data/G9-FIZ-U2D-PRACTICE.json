@@ -3,39 +3,120 @@
     "unitKey": "G9-FIZ-U2D",
     "grade": "9",
     "subjectId": "FIZ",
+    "subject": "Fizik",
     "subjectName": "Fizik",
+    "lang": "tr",
     "title": "2.4 Alıştırmalar ve Temel Kuvvetler Hafızası",
     "unitTitle": "2.4 Doğadaki Temel Kuvvetler",
-    "version": "5.1.0"
+    "version": "5.2.0"
   },
   "slides": [
     {
-      "id": "FIZ2D-P1",
-      "title": "Alıştırma 1: Menzil Eşleştirmesi",
+      "id": "F2D-P01",
+      "badge": "Alıştırma 1 • Menzil",
+      "title": "Kısa Menzilli Kuvvetler",
+      "funIntro": "Atom çekirdeği sınırında kalanları seç!",
       "activity": {
         "type": "mcq",
-        "prompt": "Aşağıdaki temel kuvvet çiftlerinden hangilerinin HER İKİSİNİN DE menzili sonsuzdur?",
+        "prompt": "Hangi temel kuvvetler yalnızca atom çekirdeği ölçeğinde (çok kısa menzilde) etkilidir?",
         "options": [
           "Güçlü Nükleer ve Zayıf Nükleer",
           "Elektromanyetik ve Kütle Çekim",
-          "Güçlü Nükleer ve Kütle Çekim",
-          "Zayıf Nükleer ve Elektromanyetik"
+          "Yalnızca Kütle Çekim",
+          "Güçlü Nükleer ve Elektromanyetik"
         ],
-        "answerIndex": 1,
-        "explanation": "Elektromanyetik ve kütle çekim kuvvetlerinin menzili sonsuzdur."
+        "answerIndex": 0,
+        "explanation": "Her iki nükleer kuvvet de çok kısa menzillidir."
       }
     },
     {
-      "id": "FIZ2D-P2",
+      "id": "F2D-P02",
+      "badge": "Alıştırma 2 • Eşleştirme",
+      "title": "Doğa Olayı — Temel Kuvvet Eşleştirmesi",
+      "funIntro": "Her doğa olayını arkasındaki temel kuvvetle eşleştir!",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Doğa olaylarını ilgili temel kuvvetle eşleştiriniz:",
+        "pairs": [
+          {
+            "left": "Ay'ın gelgit oluşturması",
+            "right": "Kütle Çekim"
+          },
+          {
+            "left": "Radyoaktif bozunma",
+            "right": "Zayıf Nükleer"
+          },
+          {
+            "left": "Kimyasal bağlar ve mıknatıslar",
+            "right": "Elektromanyetik"
+          },
+          {
+            "left": "Protonların çekirdekte tutulması",
+            "right": "Güçlü Nükleer"
+          }
+        ]
+      }
+    },
+    {
+      "id": "F2D-P03",
+      "badge": "Alıştırma 3 • Doğru / Yanlış",
+      "title": "Alan Kuvveti Kontrolü",
+      "funIntro": "Temas gerekip gerekmediğini kontrol et!",
+      "activity": {
+        "type": "tf",
+        "prompt": "Doğadaki 4 temel kuvvetin tamamı temas gerektirmeyen alan kuvvetleridir.",
+        "answer": true,
+        "explanation": "Doğru; dört temel kuvvetin tamamı alan kuvvetidir."
+      }
+    },
+    {
+      "id": "F2D-P04",
+      "badge": "Alıştırma 4 • Boşluk Doldurma",
+      "title": "Yalnızca Çekici Kuvvet",
+      "funIntro": "Doğru temel kuvveti seç.",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "Sonsuz menzilli olup yalnızca çekme özelliği gösteren en zayıf temel kuvvet ___ kuvvetidir.",
+        "wordBank": [
+          "kütle çekim",
+          "elektromanyetik",
+          "güçlü nükleer",
+          "zayıf nükleer"
+        ],
+        "answer": "kütle çekim",
+        "explanation": "Kütle çekim kuvveti daima çekicidir."
+      }
+    },
+    {
+      "id": "F2D-P05",
+      "badge": "Alıştırma 5 • Gerçek Yaşam",
+      "title": "Sürtünme Kuvvetinin Atomik Kökeni",
+      "funIntro": "Günlük temas kuvvetlerinin arkasında hangi temel kuvvet vardır?",
+      "activity": {
+        "type": "mcq",
+        "prompt": "İki yüzeyin temasından doğan sürtünme ve normal kuvvetleri, atom düzeyinde hangi temel kuvvetten kaynaklanır?",
+        "options": [
+          "Elektromanyetik Kuvvet",
+          "Zayıf Nükleer Kuvvet",
+          "Güçlü Nükleer Kuvvet",
+          "Kütle Çekim Kuvveti"
+        ],
+        "answerIndex": 0,
+        "explanation": "Yüzey atomlarının elektron bulutları arasındaki elektromanyetik etkileşim temas kuvvetlerini doğurur."
+      }
+    },
+    {
+      "id": "F2D-P06",
+      "badge": "🃏 Final Oyunu",
       "title": "Final Oyunu: 4 Temel Kuvvet Hafıza Eşleştirme",
-      "subtitle": "Her temel kuvveti ayırt edici özelliğiyle eşleştir!",
+      "funIntro": "Tüm 4 temel kuvveti ayırt edici özellikleriyle eşleştir!",
       "activity": {
         "type": "sandboxGame",
         "title": "🃏 4 Temel Kuvvet Eşleştirme",
         "subtitle": "Tüm çiftleri en az hamlede bul!",
         "src": "games/memory-match.html?data=../data/games/g9-fiz-u2d-memory.json",
         "height": 500,
-        "xp": 50,
+        "xp": 55,
         "coins": 30
       }
     }

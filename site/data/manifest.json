@@ -1,5 +1,5 @@
 {
-  "schemaVersion": "5.1.0",
+  "schemaVersion": "5.2.0",
   "platform": "JJJ",
   "units": [
     {
@@ -9,7 +9,7 @@
       "subjectName": "Matematik",
       "title": "1.1 Gerçek Sayıların Üslü ve Köklü Gösterimleri",
       "unitTitle": "1.1 Gerçek Sayıların Üslü ve Köklü Gösterimleri",
-      "description": "Üslü ve köklü gösterimler, çizilmiş karmaşık kökler (SVG), gömülü Desmos laboratuvarı ve 4 etkileşimli oyun.",
+      "description": "14 kapsamlı ders slaytı, 12 alıştırma, 15 sınav sorusu • Çizilmiş karmaşık kökler (SVG), gömülü Desmos laboratuvarı ve 4 oyun.",
       "theme": "Sayılar",
       "outcomeCode": "MAT.9.1.1",
       "weeks": [
@@ -34,7 +34,7 @@
       "subjectName": "Fizik",
       "title": "2.1 Temel ve Türetilmiş Nicelikler",
       "unitTitle": "2.1 Temel ve Türetilmiş Nicelikler",
-      "description": "SI 7 temel nicelik (KISAMUZ), türetilmiş oran birimleri (m/s, kg/m³), etkileşimli şema ve 2 oyun.",
+      "description": "7 ders slaytı, 6 alıştırma, 12 sınav sorusu • KISAMUZ tablosu, oran birimleri (m/s, kg/m³), SI piramidi ve 2 oyun.",
       "theme": "Kuvvet ve Hareket",
       "outcomeCode": "FİZ.9.2.1",
       "weeks": [
@@ -57,7 +57,7 @@
       "subjectName": "Fizik",
       "title": "2.2 Skaler ve Vektörel Nicelikler",
       "unitTitle": "2.2 Skaler ve Vektörel Nicelikler",
-      "description": "Skaler ve vektörel büyüklükler, gömülü PhET halat çekme laboratuvarı, vektör yapbozu ve labirent.",
+      "description": "6 ders slaytı, 6 alıştırma, 12 sınav sorusu • 2×2 çapraz analiz, gömülü PhET halat çekme laboratuvarı ve 2 oyun.",
       "theme": "Kuvvet ve Hareket",
       "outcomeCode": "FİZ.9.2.2",
       "weeks": [
@@ -80,7 +80,7 @@
       "subjectName": "Fizik",
       "title": "2.3 Vektörler: Özellikler ve 2B Toplama",
       "unitTitle": "2.3 Vektörler: Özellikler ve 2B Toplama",
-      "description": "Trigonometrisiz 2B Kartezyen bileşenler, gömülü PhET Vektör Toplama simülasyonu ve Phaser Vektör Pilotu.",
+      "description": "7 ders slaytı, 7 alıştırma, 12 sınav sorusu • Trigonometrisiz 2B Kartezyen bileşenler, gömülü PhET Vektör Toplama ve 2 oyun.",
       "theme": "Kuvvet ve Hareket",
       "outcomeCode": "FİZ.9.2.3 • FİZ.9.2.4",
       "weeks": [
@@ -103,7 +103,7 @@
       "subjectName": "Fizik",
       "title": "2.4 Doğadaki Temel Kuvvetler",
       "unitTitle": "2.4 Doğadaki Temel Kuvvetler",
-      "description": "Dört temel kuvvetin menzil ve şiddet bakımından nitel karşılaştırması, etkileşimli ölçek ve 2 oyun.",
+      "description": "6 ders slaytı, 6 alıştırma, 12 sınav sorusu • Formülsüz nitel karşılaştırma, 4 temel kuvvet ölçeği ve 2 oyun.",
       "theme": "Kuvvet ve Hareket",
       "outcomeCode": "FİZ.9.2.5",
       "weeks": [
@@ -126,7 +126,7 @@
       "subjectName": "Fizik",
       "title": "2.5 Hareket ve Hareket Türleri",
       "unitTitle": "2.5 Hareket ve Hareket Türleri",
-      "description": "Referans noktası, yörünge, sürat–hız (m/s), öteleme–dönme–titreşim, gömülü PhET simülasyonu ve 2 oyun.",
+      "description": "7 ders slaytı, 6 alıştırma, 12 sınav sorusu • Referans noktası, sürat–hız (m/s), öteleme–dönme–titreşim, gömülü PhET ve 2 oyun.",
       "theme": "Kuvvet ve Hareket",
       "outcomeCode": "FİZ.9.2.6 • FİZ.9.2.7",
       "weeks": [

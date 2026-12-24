@@ -3,14 +3,20 @@
     "unitKey": "G9-FIZ-U2A",
     "grade": "9",
     "subjectId": "FIZ",
+    "subject": "Fizik",
     "subjectName": "Fizik",
-    "title": "2.1 Değerlendirme Sınavı",
+    "lang": "tr",
+    "title": "2.1 Değerlendirme Sınavı — Temel ve Türetilmiş Nicelikler",
     "unitTitle": "2.1 Temel ve Türetilmiş Nicelikler",
-    "version": "5.1.0"
+    "durationMinutes": 20,
+    "maxAttempts": 4,
+    "version": "5.2.0"
   },
   "questions": [
     {
-      "id": "Q2A1",
+      "id": "Q2A01",
+      "type": "mcq",
+      "points": 8,
       "prompt": "SI sisteminde kaç tane temel nicelik vardır?",
       "options": [
         "5",
@@ -19,10 +25,13 @@
         "9"
       ],
       "answerIndex": 2,
-      "explanation": "SI sisteminde 7 temel nicelik (KISAMUZ) vardır."
+      "hint": "KISAMUZ harflerini say.",
+      "explanation": "7 temel nicelik vardır."
     },
     {
-      "id": "Q2A2",
+      "id": "Q2A02",
+      "type": "mcq",
+      "points": 8,
       "prompt": "Sıcaklığın SI birimi aşağıdakilerden hangisidir?",
       "options": [
         "Santigrat (°C)",
@@ -31,35 +40,44 @@
         "Joule (J)"
       ],
       "answerIndex": 2,
+      "hint": "Günlük birim değil, mutlak sıcaklık birimi.",
       "explanation": "SI sıcaklık birimi Kelvin (K)'dir."
     },
     {
-      "id": "Q2A3",
-      "prompt": "Işık şiddetinin SI birimi nedir?",
+      "id": "Q2A03",
+      "type": "mcq",
+      "points": 8,
+      "prompt": "Işık şiddetinin SI birimi ve ölçüm aleti hangisidir?",
       "options": [
-        "Lümen",
-        "Kandela (cd)",
-        "Watt (W)",
-        "Amper (A)"
+        "Kandela (cd) — Fotometre",
+        "Amper (A) — Ampermetre",
+        "Watt (W) — Dinamometre",
+        "Mol — Terazi"
       ],
-      "answerIndex": 1,
-      "explanation": "Işık şiddeti birimi kandela (cd)'dır."
+      "answerIndex": 0,
+      "hint": "KISAMUZ'daki 'I' harfini hatırla.",
+      "explanation": "Işık şiddeti kandela (cd) olup fotometre ile ölçülür."
     },
     {
-      "id": "Q2A4",
-      "prompt": "Dinamometre ile hangi nicelik ölçülür?",
+      "id": "Q2A04",
+      "type": "mcq",
+      "points": 8,
+      "prompt": "Dinamometre hangi niceliği ölçer ve bu nicelik hangi gruptadır?",
       "options": [
-        "Kütle",
-        "Kuvvet",
-        "Zaman",
-        "Akım şiddeti"
+        "Kuvvet — Türetilmiş",
+        "Kütle — Temel",
+        "Basınç — Temel",
+        "Zaman — Temel"
       ],
-      "answerIndex": 1,
-      "explanation": "Dinamometre kuvveti (N) ölçer."
+      "answerIndex": 0,
+      "hint": "Yaylı kantar kuvveti ölçer.",
+      "explanation": "Dinamometre türetilmiş nicelik olan kuvveti (N) ölçer."
     },
     {
-      "id": "Q2A5",
-      "prompt": "Aşağıdakilerden hangisi türetilmiş niceliktir?",
+      "id": "Q2A05",
+      "type": "mcq",
+      "points": 8,
+      "prompt": "Aşağıdakilerden hangisi türetilmiş bir niceliktir?",
       "options": [
         "Uzunluk (m)",
         "Zaman (s)",
@@ -67,10 +85,13 @@
         "Kütle (kg)"
       ],
       "answerIndex": 2,
-      "explanation": "Özkütle (kg/m³), kütle ve hacimden türetilir."
+      "hint": "Birden fazla temel birimin oranıdır.",
+      "explanation": "Özkütle (kg/m³) türetilmiştir."
     },
     {
-      "id": "Q2A6",
+      "id": "Q2A06",
+      "type": "mcq",
+      "points": 8,
       "prompt": "Süratin SI birimi hangisidir?",
       "options": [
         "km/h",
@@ -79,11 +100,14 @@
         "m/dk"
       ],
       "answerIndex": 1,
-      "explanation": "SI'da uzunluk metre, zaman saniye olduğu için sürat birimi m/s'dir."
+      "hint": "SI uzunluk birimi m, zaman birimi s'dir.",
+      "explanation": "Süratin SI birimi m/s'dir."
     },
     {
-      "id": "Q2A7",
-      "prompt": "Akım şiddeti hangi aletle ölçülür?",
+      "id": "Q2A07",
+      "type": "mcq",
+      "points": 8,
+      "prompt": "Elektrik akım şiddeti hangi aletle ölçülür?",
       "options": [
         "Voltmetre",
         "Ampermetre",
@@ -91,10 +115,13 @@
         "Termometre"
       ],
       "answerIndex": 1,
-      "explanation": "Akım şiddeti ampermetre ile ölçülür."
+      "hint": "Birimi amper (A) ile aynı kökten gelir.",
+      "explanation": "Ampermetre ile ölçülür."
     },
     {
-      "id": "Q2A8",
+      "id": "Q2A08",
+      "type": "mcq",
+      "points": 8,
       "prompt": "Eşit kollu terazi ile ölçülen temel nicelik hangisidir?",
       "options": [
         "Ağırlık",
@@ -103,23 +130,14 @@
         "Hacim"
       ],
       "answerIndex": 1,
-      "explanation": "Eşit kollu terazi kütleyi (kg) ölçer."
+      "hint": "SI birimi kg'dır.",
+      "explanation": "Kütle (kg) ölçülür."
     },
     {
-      "id": "Q2A9",
-      "prompt": "Aşağıdakilerden hangisi KISAMUZ içinde yer ALMAZ?",
-      "options": [
-        "Kütle",
-        "Madde miktarı",
-        "Kuvvet",
-        "Zaman"
-      ],
-      "answerIndex": 2,
-      "explanation": "Kuvvet türetilmiş bir niceliktir (N = kg·m/s²)."
-    },
-    {
-      "id": "Q2A10",
-      "prompt": "1 Newton (N) kuvvetinin temel birimler cinsinden eşiti hangisidir?",
+      "id": "Q2A09",
+      "type": "mcq",
+      "points": 9,
+      "prompt": "1 Newton (N) kuvvetinin temel SI birimleri cinsinden eşiti hangisidir?",
       "options": [
         "kg·m/s²",
         "kg/m³",
@@ -127,7 +145,42 @@
         "N/m²"
       ],
       "answerIndex": 0,
-      "explanation": "Kuvvet birimi 1 N = 1 kg·m/s² şeklinde türetilir."
+      "hint": "Kuvvet = kütle × ivme.",
+      "explanation": "1 N = 1 kg·m/s²."
+    },
+    {
+      "id": "Q2A10",
+      "type": "numeric",
+      "points": 9,
+      "prompt": "72 km/h süratle ilerleyen bir aracın sürati kaç m/s'dir?",
+      "answer": 20,
+      "tolerance": 0.1,
+      "hint": "3,6'ya böl.",
+      "explanation": "72 / 3,6 = 20 m/s."
+    },
+    {
+      "id": "Q2A11",
+      "type": "tf",
+      "points": 9,
+      "prompt": "Güç (W = J/s) ve basınç (Pa = N/m²) niceliklerinin her ikisi de türetilmiştir.",
+      "answer": true,
+      "hint": "KISAMUZ listesinde varlar mı?",
+      "explanation": "Doğru; her ikisi de temel niceliklerden türetilir."
+    },
+    {
+      "id": "Q2A12",
+      "type": "mcq",
+      "points": 9,
+      "prompt": "Aşağıdakilerden hangisi KISAMUZ temel niceliklerinden biri DEĞİLDİR?",
+      "options": [
+        "Madde miktarı (mol)",
+        "Zaman (s)",
+        "Enerji (J)",
+        "Uzunluk (m)"
+      ],
+      "answerIndex": 2,
+      "hint": "Joule = N·m'dir.",
+      "explanation": "Enerji (J) türetilmiş niceliktir."
     }
   ]
 }

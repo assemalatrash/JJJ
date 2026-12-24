@@ -3,68 +3,147 @@
     "unitKey": "G9-FIZ-U2C",
     "grade": "9",
     "subjectId": "FIZ",
+    "subject": "Fizik",
     "subjectName": "Fizik",
+    "lang": "tr",
     "title": "2.3 Alıştırmalar ve Phaser Vektör Pilotu",
     "unitTitle": "2.3 Vektörler: Özellikler ve 2B Toplama",
-    "version": "5.1.0"
+    "version": "5.2.0"
   },
   "slides": [
     {
-      "id": "FIZ2C-P1",
-      "title": "Alıştırma 1: Skaler ile Çarpma",
+      "id": "F2C-P01",
+      "badge": "Alıştırma 1 • Skaler Çarpım",
+      "title": "Negatif Skalerle Vektör Çarpımı",
+      "funIntro": "Hem işareti hem boyu dikkatle güncelle!",
       "activity": {
         "type": "mcq",
-        "prompt": "$\\vec{K} = (+3, -2)$ vektörü için $-2\\vec{K}$ vektörünün bileşenleri hangisidir?",
+        "prompt": "$\\vec{K} = (+4, -3)$ vektörü için $-2\\vec{K}$ vektörünün bileşenleri hangisidir?",
         "options": [
-          "(−6, +4)",
-          "(+6, −4)",
-          "(−6, −4)",
-          "(+1, −4)"
+          "(−8, +6)",
+          "(+8, −6)",
+          "(−8, −6)",
+          "(+2, −5)"
         ],
         "answerIndex": 0,
-        "explanation": "Her bileşen −2 ile çarpılır: $(3 \\cdot (-2), (-2) \\cdot (-2)) = (-6, +4)$."
+        "explanation": "$(4 \\cdot (-2), (-3) \\cdot (-2)) = (-8, +6)$."
       }
     },
     {
-      "id": "FIZ2C-P2",
-      "title": "Alıştırma 2: PhET İleri 2B Bileşke Görevi",
+      "id": "F2C-P02",
+      "badge": "Alıştırma 2 • Kapalı Çokgen",
+      "title": "Kapalı Üçgende Bileşke",
+      "funIntro": "Başladığın noktaya geri dönersen ne olur?",
+      "activity": {
+        "type": "numeric",
+        "prompt": "Uç uca eklenen 4 vektör kapalı bir kare oluşturuyorsa bileşke vektörün büyüklüğü kaç birimdir?",
+        "answer": 0,
+        "tolerance": 0.1,
+        "explanation": "Kapalı çokgende başlangıç ve bitiş çakışır: $|\\vec{R}| = 0$."
+      }
+    },
+    {
+      "id": "F2C-P03",
+      "badge": "Alıştırma 3 • 2B Bileşke",
+      "title": "Üç Vektörün Kartezyen Toplamı",
+      "funIntro": "x'leri ve y'leri ayrı ayrı topla, sonra Pisagor uygula!",
+      "activity": {
+        "type": "numeric",
+        "prompt": "$\\vec{A} = (4, 1)$, $\\vec{B} = (-1, 5)$ ve $\\vec{C} = (0, -2)$ vektörlerinin bileşkesinin büyüklüğü kaç birimdir?",
+        "answer": 5,
+        "tolerance": 0.1,
+        "explanation": "$R_x = 4 - 1 + 0 = 3$, $R_y = 1 + 5 - 2 = 4 \\implies |\\vec{R}| = 5$ br."
+      }
+    },
+    {
+      "id": "F2C-P04",
+      "badge": "Alıştırma 4 • Eşleştirme",
+      "title": "Özel Dik Üçgenler ve Bileşkeler",
+      "funIntro": "Dik bileşen çiftlerini doğru bileşke büyüklüğüyle eşleştir!",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Dik bileşenleri bileşke büyüklükleriyle eşleştir:",
+        "pairs": [
+          {
+            "left": "(3, 4)",
+            "right": "5 br"
+          },
+          {
+            "left": "(6, 8)",
+            "right": "10 br"
+          },
+          {
+            "left": "(5, 12)",
+            "right": "13 br"
+          },
+          {
+            "left": "(0, −7)",
+            "right": "7 br (Güney)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "F2C-P05",
+      "badge": "Alıştırma 5 • Boşluk Doldurma",
+      "title": "Paralelkenar Yöntemi Kuralı",
+      "funIntro": "Eksik kavramı seç.",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "Paralelkenar yönteminde iki vektörün ___ noktaları ortak bir noktada birleştirilir.",
+        "wordBank": [
+          "başlangıç",
+          "bitiş",
+          "orta",
+          "rastgele"
+        ],
+        "answer": "başlangıç",
+        "explanation": "Paralelkenar yönteminde vektörlerin başlangıç noktaları birleştirilir."
+      }
+    },
+    {
+      "id": "F2C-P06",
+      "badge": "Alıştırma 6 • PhET İleri Uygulama",
+      "title": "Gömülü PhET: 3 Vektörlü 2B Bileşke Meydan Okuması",
+      "funIntro": "PhET simülasyonunda üç vektörü kur ve bileşkeyi doğrula!",
       "externalLab": {
         "provider": "PhET Interactive Simulations (Türkçe)",
-        "title": "PhET Vektör Toplama — İleri Uygulama",
+        "title": "PhET Vektör Toplama — İleri 2B Görev",
         "url": "https://phet.colorado.edu/tr/simulations/vector-addition",
         "embedUrl": "https://phet.colorado.edu/sims/html/vector-addition/latest/vector-addition_tr.html",
         "embeddable": true,
-        "height": 480,
-        "prompt": "'Keşfet 2B' sekmesinde a = (8, 0) ve b = (0, 6) vektörlerini kur ve bileşke vektörü doğrula:",
+        "height": 460,
+        "prompt": "'Keşfet 2B' sekmesinde a = (5, 0), b = (0, 12) kurarak bileşkeyi ölç:",
         "missions": [
           {
             "type": "numeric",
-            "prompt": "a = (8, 0) ve b = (0, 6) vektörlerinin bileşkesi |s| kaç birimdir?",
-            "answer": 10,
+            "prompt": "a = (5, 0) ve b = (0, 12) için |s| bileşke büyüklüğü kaçtır?",
+            "answer": 13,
             "tolerance": 0.1
           }
         ]
       },
       "activity": {
         "type": "numeric",
-        "prompt": "$\\vec{A} = (5, 0)$, $\\vec{B} = (-2, 4)$ ise bileşke vektör $|\\vec{A} + \\vec{B}|$ kaç birimdir?",
-        "answer": 5,
+        "prompt": "$\\vec{A} = (10, 2)$ ve $\\vec{B} = (-4, 6)$ ise $|\\vec{A} + \\vec{B}|$ kaç birimdir?",
+        "answer": 10,
         "tolerance": 0.1,
-        "explanation": "Bileşke $(5-2, 0+4) = (3, 4)$; büyüklük $\\sqrt{3^2+4^2} = 5$ br."
+        "explanation": "$\\vec{R} = (6, 8) \\implies |\\vec{R}| = 10$ br."
       }
     },
     {
-      "id": "FIZ2C-P3",
-      "title": "Final Aksiyon Oyunu: Phaser Vektör Pilotu",
-      "subtitle": "2B Kartezyen itici vektörlerini birleştirerek uzay aracını hedefe ulaştır!",
+      "id": "F2C-P07",
+      "badge": "🚀 Final Aksiyon Oyunu",
+      "title": "Büyük Final: Phaser Vektör Pilotu (Vector Pilot)",
+      "funIntro": "2B Kartezyen itici vektörlerini birleştirerek uzay aracını hedef koordinata indir!",
       "activity": {
         "type": "sandboxGame",
         "title": "🚀 Phaser Vektör Pilotu (Vector Pilot)",
-        "subtitle": "x ve y bileşenlerini ayarlayarak hedef koordinata ulaş!",
+        "subtitle": "x ve y bileşenlerini birleştirerek hedefe ulaş!",
         "src": "games/phaser-vector-pilot.html",
         "height": 580,
-        "xp": 60,
-        "coins": 35
+        "xp": 65,
+        "coins": 40
       }
     }
   ]

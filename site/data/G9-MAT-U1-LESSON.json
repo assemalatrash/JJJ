@@ -3,58 +3,214 @@
     "unitKey": "G9-MAT-U1",
     "grade": "9",
     "subjectId": "MAT",
+    "subject": "Matematik",
     "subjectName": "Matematik",
+    "lang": "tr",
     "title": "1.1 Gerçek Sayıların Üslü ve Köklü Gösterimleri",
     "unitTitle": "1.1 Gerçek Sayıların Üslü ve Köklü Gösterimleri",
     "outcomeCode": "MAT.9.1.1",
     "theme": "Sayılar",
-    "version": "5.1.0"
+    "version": "5.2.0"
   },
   "slides": [
     {
-      "id": "MAT-L1",
-      "title": "Üslü Gösterim ve Temel Kurallar",
-      "subtitle": "Tekrarlı çarpımdan negatif ve sıfır üsse geçiş",
+      "id": "MAT-L01",
+      "badge": "Bölüm 1 • Üslü Gösterim",
+      "title": "Üslü İfadeler, Sıfır Kuvvet ve İşaret Analizi",
+      "curiosityHook": "Bir kâğıdı 42 kez ortadan ikiye katlayabilseydin, oluşan kalınlık Dünya'dan Ay'a olan uzaklığı aşardı! Üslü ifadeler bu olağanüstü büyümeyi tek bir satırda anlatır.",
       "image": "assets/img/g9_mat_u1_l01_scale.webp",
-      "story": "Mikroçiplerdeki transistör sayısından galaksiler arası uzaklıklara kadar çok büyük ve çok küçük sayıları hızlıca ifade etmek için üslü gösterimleri kullanırız.",
-      "rules": [
-        "a sıfırdan farklı bir gerçek sayı ve n pozitif tam sayı olmak üzere $a^n$, tabanın n kez çarpımıdır.",
-        "Sıfır kuvvet kuralı: $a \\neq 0$ için $a^0 = 1$ olur.",
-        "Negatif üs kuralı: $a^{-n} = \\frac{1}{a^n}$ (tabanı çarpmaya göre tersine çevirir, işareti değiştirmez!).",
-        "Çarpma ve bölme: $a^m \\cdot a^n = a^{m+n}$ ve $\\frac{a^m}{a^n} = a^{m-n}$ ($a \\neq 0$)."
+      "imageCaption": "Tekrarlı çarpımın katlanarak büyümesi — Üslü gösterimin geometrik ölçeği",
+      "bodyHtml": "<p>Bir <strong>a</strong> gerçek sayısının <strong>n</strong> tane ($n \\in \\mathbb{Z}^+$) tekrarlı çarpımına <strong>üslü ifade</strong> denir ve $a^n$ biçiminde gösterilir. Burada <strong>a</strong> sayısına <em>taban</em>, <strong>n</strong> sayısına ise <em>üs (kuvvet)</em> adı verilir.</p><p><strong>Çözümlü Örnek 1 (Parantez Farkı):</strong></p><ul><li>$(-2)^4 = (-2) \\cdot (-2) \\cdot (-2) \\cdot (-2) = +16$ (Çift kuvvet parantezin içindeki eksiyi de etkiler!)</li><li>$-2^4 = -(2 \\cdot 2 \\cdot 2 \\cdot 2) = -16$ (Kuvvet yalnızca 2'nin üzerindedir, eksi işareti dışarıda kalır!)</li><li>$(-3)^3 = (-3) \\cdot (-3) \\cdot (-3) = -27$ (Negatif tabanın tek kuvveti daima negatiftir.)</li></ul><p><strong>⚠️ Sık Yapılan Hata:</strong> Öğrenciler çoğu zaman $-5^2$ ifadesini $+25$ sanır. Oysa parantez olmadığında $-5^2 = -25$, parantez olduğunda $(-5)^2 = +25$ olur.</p>",
+      "ideaCards": [
+        {
+          "icon": "1️⃣",
+          "title": "Birinci Kuvvet",
+          "text": "Her gerçek sayının 1. kuvveti kendisine eşittir: $a^1 = a$."
+        },
+        {
+          "icon": "0️⃣",
+          "title": "Sıfırıncı Kuvvet",
+          "text": "$a \\neq 0$ olmak üzere her gerçek sayının 0. kuvveti 1'dir: $a^0 = 1$. ($0^0$ belirsizdir!)"
+        },
+        {
+          "icon": "➕",
+          "title": "İşaret Kuralı",
+          "text": "Pozitif tabanın tüm kuvvetleri pozitiftir. Negatif tabanın parantezli çift kuvveti pozitif, tek kuvveti negatiftir."
+        }
       ],
+      "formulaBoxHtml": "$a^n = \\underbrace{a \\cdot a \\cdot \\dots \\cdot a}_{n \\text{ tane}} \\qquad | \\qquad a^0 = 1 \\; (a \\neq 0) \\qquad | \\qquad (-a)^{2k} = +a^{2k} \\quad \\text{ama} \\quad -a^{2k} < 0$",
       "activity": {
         "type": "mcq",
-        "prompt": "$2^{-3} + 5^0$ işleminin sonucu aşağıdakilerden hangisidir?",
+        "prompt": "$(-3)^2 - 3^2 + (-1)^5 + 7^0$ işleminin sonucu aşağıdakilerden hangisidir?",
         "options": [
-          "$\\frac{9}{8}$",
-          "$\\frac{7}{8}$",
-          "$-7$",
-          "$\\frac{1}{8}$"
+          "0",
+          "1",
+          "-2",
+          "18"
         ],
         "answerIndex": 0,
-        "explanation": "$2^{-3} = \\frac{1}{8}$ ve $5^0 = 1$ olduğundan toplam $\\frac{1}{8} + 1 = \\frac{9}{8}$ olur."
+        "explanation": "$(-3)^2 = +9$, $-3^2 = -9$, $(-1)^5 = -1$ ve $7^0 = 1$ olur. Toplam: $9 - 9 - 1 + 1 = 0$."
       }
     },
     {
-      "id": "MAT-L2",
-      "title": "Rasyonel Üsler ve Çizilmiş Köklü Gösterimler",
-      "subtitle": "Desmos Bilimsel Hesap Makinesi ile canlı doğrulama",
-      "story": "Bir sayının kesirli üssü, o sayının köklü gösteriminin başka bir yazılımıdır. Karmaşık dereceli kökleri ekran uyumu için net vektör çizimleriyle inceleyelim: {{rad:n|a|m}} = $a^{\\frac{m}{n}}$.",
-      "rules": [
-        "Genel dönüşüm: {{rad:n|a|m}} ifadesi, $a^{\\frac{m}{n}}$ rasyonel üssüne eşittir ($n \\ge 2$ tam sayı).",
-        "Örnek 1: {{rad:3|8|2}} = $8^{\\frac{2}{3}} = (2^3)^{\\frac{2}{3}} = 2^2 = 4$.",
-        "Örnek 2: {{rad:4|81|3}} = $81^{\\frac{3}{4}} = (3^4)^{\\frac{3}{4}} = 3^3 = 27$.",
-        "Önemli: Çift dereceli kökün içi gerçek sayılarda negatif olamaz; tek dereceli kökte negatif olabilir: {{rad:3|-27}} = $-3$."
+      "id": "MAT-L02",
+      "badge": "Bölüm 2 • Negatif Üs",
+      "title": "Negatif Tam Sayı Üsler ve Çarpmaya Göre Ters",
+      "curiosityHook": "Bir sayının üssü negatif olduğunda sonuç negatif mi olur? Hayır! Negatif üs işareti değil, sayının pay ile payda arasındaki yerini değiştirir.",
+      "bodyHtml": "<p>$a \\neq 0$ ve $n \\in \\mathbb{Z}^+$ olmak üzere, bir gerçek sayının negatif kuvveti, o sayının pozitif kuvvetinin <strong>çarpmaya göre tersine</strong> eşittir.</p><p><strong>Çözümlü Örnekler:</strong></p><ul><li>$2^{-3} = \\frac{1}{2^3} = \\frac{1}{8}$ (Sonuç pozitiftir!)</li><li>$\\left(\\frac{2}{3}\\right)^{-2} = \\left(\\frac{3}{2}\\right)^2 = \\frac{9}{4}$ (Kesir ters çevrilir ve üs pozitif olur.)</li><li>$\\frac{1}{5^{-2}} = 5^2 = 25$ (Paydadaki negatif üslü ifade paya geçerken üssün işareti değişir.)</li><li>$(-2)^{-3} = \\frac{1}{(-2)^3} = -\\frac{1}{8}$ (İşaret tabandan gelir, üsten değil!)</li></ul>",
+      "formulaBoxHtml": "$a^{-n} = \\frac{1}{a^n} \\qquad | \\qquad \\left(\\frac{a}{b}\\right)^{-n} = \\left(\\frac{b}{a}\\right)^n \\qquad (a, b \\neq 0)$",
+      "tableHtml": "<table class='data-table'><thead><tr><th>Üslü İfade</th><th>Dönüşüm Adımı</th><th>Kesir Değeri</th><th>Ondalık Değer</th></tr></thead><tbody><tr><td>$10^{-1}$</td><td>$\\frac{1}{10^1}$</td><td>$\\frac{1}{10}$</td><td>$0,1$</td></tr><tr><td>$2^{-4}$</td><td>$\\frac{1}{2^4}$</td><td>$\\frac{1}{16}$</td><td>$0,0625$</td></tr><tr><td>$5^{-2}$</td><td>$\\frac{1}{5^2}$</td><td>$\\frac{1}{25}$</td><td>$0,04$</td></tr><tr><td>$\\left(\\frac{3}{4}\\right)^{-1}$</td><td>$\\left(\\frac{4}{3}\\right)^1$</td><td>$\\frac{4}{3}$</td><td>$1,\\overline{3}$</td></tr></tbody></table>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "$\\left(\\frac{1}{3}\\right)^{-2} + 2^{-1} \\cdot 4$ işleminin sonucu kaçtır?",
+        "options": [
+          "11",
+          "7",
+          "5",
+          "13"
+        ],
+        "answerIndex": 0,
+        "explanation": "$\\left(\\frac{1}{3}\\right)^{-2} = 3^2 = 9$ ve $2^{-1} \\cdot 4 = \\frac{1}{2} \\cdot 4 = 2$; toplam $9 + 2 = 11$."
+      }
+    },
+    {
+      "id": "MAT-L03",
+      "badge": "Bölüm 3 • Üs İşlemleri",
+      "title": "Üslü İfadelerde Çarpma, Bölme ve Üssün Üssü",
+      "curiosityHook": "Bilgisayar bellek kapasitelerini hesaplarken $2^{10} \\cdot 2^{10} \\cdot 2^{10}$ gibi devasa çarpımları saniyeler içinde $2^{30}$ olarak nasıl birleştiririz?",
+      "bodyHtml": "<p>Üslü ifadelerle hızlı işlem yapmanın anahtarı <strong>tabanları</strong> veya <strong>üsleri</strong> eşitlemektir. Dört temel kuralı adım adım inceleyelim:</p><ol><li><strong>Tabanlar aynıysa çarpma:</strong> Üsler toplanır → $a^m \\cdot a^n = a^{m+n}$. Örnek: $3^5 \\cdot 3^{-2} = 3^{5-2} = 3^3 = 27$.</li><li><strong>Tabanlar aynıysa bölme:</strong> Payın üssünden paydanın üssü çıkarılır → $\\frac{a^m}{a^n} = a^{m-n}$. Örnek: $\\frac{5^4}{5^{-1}} = 5^{4 - (-1)} = 5^5$.</li><li><strong>Üssün üssü:</strong> Üsler çarpılır → $(a^m)^n = a^{m \\cdot n}$. Örnek: $8^4 = (2^3)^4 = 2^{12}$.</li><li><strong>Üsler aynıysa çarpma/bölme:</strong> Tabanlar çarpılır/bölünür, ortak üs yazılır → $a^n \\cdot b^n = (a \\cdot b)^n$. Örnek: $2^5 \\cdot 5^5 = 10^5 = 100.000$.</li></ol>",
+      "formulaBoxHtml": "$a^m \\cdot a^n = a^{m+n} \\quad | \\quad \\frac{a^m}{a^n} = a^{m-n} \\quad | \\quad (a^m)^n = a^{m \\cdot n} \\quad | \\quad a^n \\cdot b^n = (a \\cdot b)^n$",
+      "ideaCards": [
+        {
+          "icon": "⚡",
+          "title": "10'un Kuvveti İpucu",
+          "text": "$2^k \\cdot 5^k = 10^k$ çarpımı, bir sayının sonunda kaç sıfır olduğunu bulmanın en hızlı yoludur!"
+        },
+        {
+          "icon": "🔄",
+          "title": "Taban Dönüştürme",
+          "text": "$4 = 2^2$, $8 = 2^3$, $16 = 2^4$, $9 = 3^2$, $27 = 3^3$, $25 = 5^2$, $125 = 5^3$ dönüşümlerini refleks haline getir."
+        }
       ],
+      "activity": {
+        "type": "numeric",
+        "prompt": "$\\frac{4^3 \\cdot 8^2}{2^9}$ işleminin sayısal sonucunu hesaplayınız:",
+        "answer": 8,
+        "tolerance": 0.01,
+        "explanation": "$4^3 = (2^2)^3 = 2^6$, $8^2 = (2^3)^2 = 2^6$. Pay = $2^{12}$; $\\frac{2^{12}}{2^9} = 2^3 = 8$."
+      }
+    },
+    {
+      "id": "MAT-L04",
+      "badge": "Bölüm 4 • Toplama ve Sıralama",
+      "title": "Üslü İfadelerde Toplama, Ortak Parantez ve Sıralama",
+      "curiosityHook": "$2^{10} + 2^{10}$ toplamı $2^{20}$ değildir! Peki neden $2^{11}$ olur? Gel birlikte keşfedelim.",
+      "bodyHtml": "<p>Üslü ifadelerde toplama ve çıkarma yapabilmek için hem <strong>tabanların</strong> hem de <strong>üslerin</strong> tamamen aynı olması gerekir. Farklı üslere sahip terimleri ise en küçük üssün ortak parantezine alırız.</p><p><strong>Çözümlü Örnek 1 (Toplama):</strong><br>$3 \\cdot 2^5 + 5 \\cdot 2^5 - 4 \\cdot 2^5 = (3 + 5 - 4) \\cdot 2^5 = 4 \\cdot 2^5 = 2^2 \\cdot 2^5 = 2^7 = 128$.</p><p><strong>Çözümlü Örnek 2 (Ortak Parantez):</strong><br>$\\frac{5^{12} + 5^{11}}{5^{10}} = \\frac{5^{10} \\cdot (5^2 + 5^1)}{5^{10}} = 25 + 5 = 30$.</p><p><strong>Çözümlü Örnek 3 (Büyük Üslü Sayıları Sıralama):</strong><br>$x = 2^{30}$, $y = 3^{20}$, $z = 5^{10}$ sayılarını sıralamak için ortak üs 10 yapılır:<br>$x = (2^3)^{10} = 8^{10}$, $y = (3^2)^{10} = 9^{10}$, $z = 5^{10} \\implies z < x < y$.</p>",
+      "formulaBoxHtml": "$k \\cdot a^n + m \\cdot a^n = (k + m) \\cdot a^n \\qquad | \\qquad a^n + a^n = 2 \\cdot a^n$",
+      "activity": {
+        "type": "mcq",
+        "prompt": "$a = 2^{40}$, $b = 3^{30}$ ve $c = 5^{20}$ sayılarının küçükten büyüğe doğru sıralaması hangisidir?",
+        "options": [
+          "$a < c < b$",
+          "$c < a < b$",
+          "$a < b < c$",
+          "$b < a < c$"
+        ],
+        "answerIndex": 0,
+        "explanation": "Ortak üs 10 yapılır: $a = (2^4)^{10} = 16^{10}$, $b = (3^3)^{10} = 27^{10}$, $c = (5^2)^{10} = 25^{10}$. Dolayısıyla $16^{10} < 25^{10} < 27^{10} \\implies a < c < b$."
+      }
+    },
+    {
+      "id": "MAT-L05",
+      "badge": "Bölüm 5 • Bilimsel Gösterim",
+      "title": "Bilimsel Gösterim ve Çok Büyük / Çok Küçük Sayılar",
+      "curiosityHook": "Güneş'in kütlesi yaklaşık $1,989 \\cdot 10^{30}$ kg iken bir hidrojen atomunun çapı $1,06 \\cdot 10^{-10}$ m'dir. Bilim insanları bu sıfırları saymadan nasıl işlem yapar?",
+      "image": "assets/img/g9_mat_u1_l08_scientific.webp",
+      "imageCaption": "Makro evrenden nano ölçeğe: 10'un kuvvetleriyle bilimsel gösterim",
+      "bodyHtml": "<p>Bir gerçek sayının $1 \\le |a| < 10$ ve $n \\in \\mathbb{Z}$ olmak üzere $a \\cdot 10^n$ biçiminde yazılmasına <strong>bilimsel gösterim</strong> denir.</p><p><strong>Virgül Kaydırma Kuralı (Altın Denge):</strong></p><ul><li>Katsayıyı (<strong>a</strong>) küçültmek için virgül <strong>sola</strong> kaydırılırsa, 10'un üssü (<strong>n</strong>) aynı miktarda <strong>artar</strong>.<br>Örnek: $450.000 = 4,5 \\cdot 10^5$.</li><li>Katsayıyı büyütmek için virgül <strong>sağa</strong> kaydırılırsa, 10'un üssü aynı miktarda <strong>azalır</strong>.<br>Örnek: $0,00032 = 3,2 \\cdot 10^{-4}$.</li></ul>",
+      "tableHtml": "<table class='data-table'><thead><tr><th>Ön Ek</th><th>Sembol</th><th>10'un Kuvveti</th><th>Günlük Yaşam Örneği</th></tr></thead><tbody><tr><td>Giga</td><td>G</td><td>$10^9$</td><td>1 GB veri $\\approx 10^9$ bayt</td></tr><tr><td>Mega</td><td>M</td><td>$10^6$</td><td>1 MW elektrik gücü = $10^6$ W</td></tr><tr><td>Kilo</td><td>k</td><td>$10^3$</td><td>1 km = $10^3$ m</td></tr><tr><td>Mikro</td><td>$\\mu$</td><td>$10^{-6}$</td><td>Kırmızı kan hücresi $\\approx 7 \\cdot 10^{-6}$ m</td></tr><tr><td>Nano</td><td>n</td><td>$10^{-9}$</td><td>İşlemci transistörü $\\approx 3 \\cdot 10^{-9}$ m</td></tr></tbody></table>",
+      "formulaBoxHtml": "$a \\cdot 10^n \\qquad \\text{şart: } 1 \\le |a| < 10 \\; \\text{ ve } \\; n \\in \\mathbb{Z}$",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Bir mikroskopta ölçülen 0,000075 m uzunluğunun bilimsel gösterimi aşağıdakilerden hangisidir?",
+        "options": [
+          "$7,5 \\cdot 10^{-5}$ m",
+          "$75 \\cdot 10^{-6}$ m",
+          "$0,75 \\cdot 10^{-4}$ m",
+          "$7,5 \\cdot 10^5$ m"
+        ],
+        "answerIndex": 0,
+        "explanation": "Katsayı $1 \\le a < 10$ şartını sağlamalıdır ($7,5$). Virgül 5 basamak sağa kaydığı için üs $-5$ olur: $7,5 \\cdot 10^{-5}$ m."
+      }
+    },
+    {
+      "id": "MAT-L06",
+      "badge": "🎮 Ders İçi Ara Oyun",
+      "title": "Ara Oyun: Üslü ve Köklü Bilgi Labirenti",
+      "curiosityHook": "İlk 5 bölümü tamamladın! Şimdi bilgilerini canlı bir labirent macerasında test et, 3 bilgi kapısını aç ve çıkış yıldızına ulaş!",
+      "bodyHtml": "<p>Yön tuşlarını veya ekran üzerindeki düğmeleri kullanarak karakterini labirentte ilerlet. Kilitli kapılara ulaştığında karşına çıkan üslü ve köklü soruları doğru yanıtlayarak yolunu aç!</p>",
+      "activity": {
+        "type": "sandboxGame",
+        "title": "🧭 Üslü ve Köklü Bilgi Labirenti",
+        "subtitle": "3 kapıyı çözerek labirentten çıkışa ulaş!",
+        "src": "games/knowledge-maze.html?data=../data/games/g9-mat-u1-maze.json",
+        "height": 580,
+        "xp": 45,
+        "coins": 25
+      }
+    },
+    {
+      "id": "MAT-L07",
+      "badge": "Bölüm 6 • n. Dereceden Kök",
+      "title": "n. Dereceden Kök Kavramı ve Çizilmiş Karmaşık Kökler",
+      "curiosityHook": "Hacmi $64\\text{ cm}^3$ olan bir küpün bir ayrıtını bulmak için hangi sayının küpü 64'tür sorusunu sorarız. İşte bu ters işlem bizi n. dereceden köklere taşır!",
+      "image": "assets/img/g9_mat_u1_l04_cube_root.webp",
+      "imageCaption": "Küpün hacminden ayrıt uzunluğuna: Küpkök geometrisi",
+      "bodyHtml": "<p>$n \\ge 2$ bir tam sayı olmak üzere $x^n = a$ denklemini sağlayan $x$ gerçek sayısına <strong>a sayısının n. dereceden kökü</strong> denir ve vektör çizimiyle net biçimde {{rad:n|a}} şeklinde gösterilir.</p><p><strong>Çözümlü Örnekler (Çizilmiş Köklerle):</strong></p><ul><li>{{rad:3|27}} = $3$, çünkü $3^3 = 27$.</li><li>{{rad:4|81}} = $3$, çünkü $3^4 = 81$.</li><li>{{rad:5|-32}} = $-2$, çünkü $(-2)^5 = -32$.</li><li>{{rad:3|-64}} = $-4$, çünkü $(-4)^3 = -64$.</li></ul><p>Kök derecesi 2 olduğunda derece yazılmaz: $\\sqrt{49} = 7$ (karekök). Derece 3 veya daha büyük olduğunda ise kök derecesi daima sol üstte belirtilir.</p>",
+      "formulaBoxHtml": "$x^n = a \\iff x = $ {{rad:n|a}} $\\qquad (n \\in \\mathbb{Z}, \\; n \\ge 2)$",
+      "activity": {
+        "type": "numeric",
+        "prompt": "{{rad:3|125}} + {{rad:4|16}} + {{rad:5|-1}} işleminin sayısal sonucunu giriniz:",
+        "answer": 6,
+        "tolerance": 0.01,
+        "explanation": "5 + 2 + (−1) = 6."
+      }
+    },
+    {
+      "id": "MAT-L08",
+      "badge": "Bölüm 7 • Tanım Kümesi ve Mutlak Değer",
+      "title": "Çift ve Tek Dereceli Köklerde Tanım Kümesi ve Mutlak Değer",
+      "curiosityHook": "{{rad:2|(-5)|2}} ifadesinin sonucu neden −5 değil de +5 çıkar? Matematikteki en kritik tuzaklardan birini şimdi tamamen çözelim!",
+      "bodyHtml": "<p>Köklü bir ifadenin gerçek sayı belirtebilmesi kökün derecesinin <strong>çift</strong> ya da <strong>tek</strong> olmasına bağlıdır:</p><ul><li><strong>Çift dereceli kök ($n = 2, 4, 6, \\dots$):</strong> Kök içi kesinlikle <strong>sıfır veya pozitif</strong> ($a \\ge 0$) olmalıdır. Örneğin $\\sqrt{-9}$ veya {{rad:4|-16}} gerçek sayı DEĞİLDİR!</li><li><strong>Tek dereceli kök ($n = 3, 5, 7, \\dots$):</strong> Kök içi her gerçek sayı (pozitif, sıfır veya negatif) olabilir. Örneğin {{rad:3|-8}} = $-2$.</li></ul><p><strong>Kökten Dışarı Çıkarma Kuralı:</strong></p><ul><li><strong>Çift derece:</strong> {{rad:2|a|2}} = $|a|$ ve genel olarak {{rad:2n|a|2n}} = $|a|$ (daima mutlak değerle çıkar!).</li><li><strong>Tek derece:</strong> {{rad:3|a|3}} = $a$ (işaretiyle birlikte aynen çıkar!).</li></ul><p><strong>Çözümlü Örnek:</strong> $x < 0$ için {{rad:2|x|2}} + {{rad:3|x|3}} = $|x| + x = (-x) + x = 0$ olur.</p>",
+      "formulaBoxHtml": "{{rad:2n|a|2n}} $= |a| \\qquad | \\qquad$ {{rad:2n+1|a|2n+1}} $= a$",
+      "activity": {
+        "type": "mcq",
+        "prompt": "{{rad:4|(-3)|4}} + {{rad:3|(-5)|3}} + {{rad:2|(-2)|2}} işleminin sonucu kaçtır?",
+        "options": [
+          "0",
+          "-10",
+          "10",
+          "4"
+        ],
+        "answerIndex": 0,
+        "explanation": "Çift dereceli kökler mutlak değer verir: $|-3| = 3$ ve $|-2| = 2$. Tek dereceli kök aynen çıkar: $-5$. Toplam: $3 + (-5) + 2 = 0$."
+      }
+    },
+    {
+      "id": "MAT-L09",
+      "badge": "Bölüm 8 • Rasyonel Üsler & Gömülü Laboratuvar",
+      "title": "Rasyonel Üsler ve Gömülü Desmos Bilimsel Laboratuvarı",
+      "curiosityHook": "Bir sayının üssü tam sayı değil de $\\frac{2}{3}$ gibi bir kesir olursa ne anlama gelir? Kesirli üsler aslında köklü sayıların üslü kimliğidir!",
+      "bodyHtml": "<p>Her köklü ifade rasyonel (kesirli) bir üs olarak, her rasyonel üslü ifade de bir köklü gösterim olarak yazılabilir. Kural son derece basittir: <strong>Üssün paydası kökün derecesi, payı ise içerdeki kuvvet olur!</strong></p><p><strong>Çözümlü Örnekler:</strong></p><ul><li>{{rad:3|8|2}} = $8^{\\frac{2}{3}} = (2^3)^{\\frac{2}{3}} = 2^2 = 4$</li><li>{{rad:4|81|3}} = $81^{\\frac{3}{4}} = (3^4)^{\\frac{3}{4}} = 3^3 = 27$</li><li>$32^{\\frac{2}{5}} =$ {{rad:5|32|2}} = $(2^5)^{\\frac{2}{5}} = 2^2 = 4$</li></ul>",
+      "formulaBoxHtml": "{{rad:n|a|m}} $= a^{\\frac{m}{n}} \\qquad (a > 0, \\; n \\ge 2)$",
       "externalLab": {
-        "provider": "Desmos (Türkçe)",
-        "title": "Desmos Bilimsel Hesap Makinesi — Üs ve Kök Doğrulama",
+        "provider": "Desmos Bilimsel (Türkçe)",
+        "title": "Desmos Bilimsel Hesap Makinesi — Rasyonel Üs & Kök Doğrulama",
         "url": "https://www.desmos.com/scientific?lang=tr",
         "embedUrl": "https://www.desmos.com/scientific?embed&lang=tr",
         "embeddable": true,
         "height": 460,
-        "prompt": "Aşağıdaki gömülü Desmos hesap makinesinde üs (<code>a^b</code>) ve n. dereceden kök (<code>ⁿ√</code>) tuşlarını kullanarak aşağıdaki 3 görevi hesapla ve sonuçları doğrula.",
+        "prompt": "Aşağıdaki gömülü Desmos hesap makinesinde üs (<code>a^b</code>) ve n. dereceden kök (<code>ⁿ√</code>) tuşlarını kullanarak 3 doğrulama görevini tamamla:",
         "missions": [
           {
             "type": "numeric",
@@ -83,57 +239,54 @@
       },
       "activity": {
         "type": "mcq",
-        "prompt": "{{rad:3|27|2}} ifadesinin değeri kaçtır?",
+        "prompt": "{{rad:3|27|2}} + {{rad:4|16|3}} toplamının değeri kaçtır?",
         "options": [
-          "6",
-          "9",
-          "18",
-          "27"
+          "17",
+          "15",
+          "11",
+          "21"
         ],
-        "answerIndex": 1,
-        "explanation": "27'nin küpkökü 3'tür; $3^2 = 9$ bulunur."
+        "answerIndex": 0,
+        "explanation": "$27^{\\frac{2}{3}} = 3^2 = 9$ ve $16^{\\frac{3}{4}} = 2^3 = 8$; toplam $9 + 8 = 17$."
       }
     },
     {
-      "id": "MAT-L3",
-      "title": "Etkileşimli Ara Oyun: Üslü ve Köklü Bilgi Labirenti",
-      "subtitle": "3 bilgi kapısını çözerek labirentten çıkışa ulaş!",
-      "story": "Şimdi öğrendiğin rasyonel üs ve köklü ifade kurallarını canlı bir labirent macerasında test etme zamanı. Ok tuşlarıyla veya ekrandaki yön düğmeleriyle hareket et, kapıları aç!",
+      "id": "MAT-L10",
+      "badge": "Bölüm 9 • Köklü İşlemler",
+      "title": "Köklü İfadelerde Kök Dışına Çıkarma, Çarpma ve Bölme",
+      "curiosityHook": "$\\sqrt{72}$ sayısını daha sade bir biçimde nasıl yazarız? Sayıyı tam kare çarpanlarına ayırarak kökten kurtarabiliriz!",
+      "image": "assets/img/g9_mat_u1_l13_radicals_ops.webp",
+      "imageCaption": "Köklü ifadelerde sadeleştirme, çarpma ve bölme kuralları",
+      "bodyHtml": "<p>Aynı dereceli köklü ifadeler tek bir kök altında çarpılabilir veya bölünebilir. Dereceleri farklı ise önce kök dereceleri EKOK ile eşitlenir.</p><p><strong>Çözümlü Örnekler:</strong></p><ul><li><strong>Kök dışına çıkarma:</strong> $\\sqrt{72} = \\sqrt{36 \\cdot 2} = 6\\sqrt{2}$ ve {{rad:3|54}} = {{rad:3|27·2}} = $3 \\cdot$ {{rad:3|2}}.</li><li><strong>Kök içine alma:</strong> $3\\sqrt{5} = \\sqrt{3^2 \\cdot 5} = \\sqrt{45}$ (Sayı kök derecesini üs olarak alıp içeri girer!).</li><li><strong>Çarpma:</strong> $2\\sqrt{3} \\cdot 4\\sqrt{6} = 8\\sqrt{18} = 8 \\cdot 3\\sqrt{2} = 24\\sqrt{2}$.</li><li><strong>Bölme:</strong> $\\frac{\\sqrt{48}}{\\sqrt{3}} = \\sqrt{\\frac{48}{3}} = \\sqrt{16} = 4$.</li></ul>",
+      "formulaBoxHtml": "{{rad:n|a}} $\\cdot$ {{rad:n|b}} $=$ {{rad:n|a·b}} $\\qquad | \\qquad \\frac{\\sqrt{a}}{\\sqrt{b}} = \\sqrt{\\frac{a}{b}} \\; (b > 0)$",
       "activity": {
-        "type": "sandboxGame",
-        "title": "🧭 Üslü ve Köklü Bilgi Labirenti",
-        "subtitle": "3 kapıyı açarak çıkış yıldızına ulaş!",
-        "src": "games/knowledge-maze.html?data=../data/games/g9-mat-u1-maze.json",
-        "height": 580,
-        "xp": 45,
-        "coins": 25
+        "type": "numeric",
+        "prompt": "$\\sqrt{12} \\cdot \\sqrt{27}$ çarpımının tam sayı sonucunu giriniz:",
+        "answer": 18,
+        "tolerance": 0.01,
+        "explanation": "$\\sqrt{12} = 2\\sqrt{3}$, $\\sqrt{27} = 3\\sqrt{3}$; çarpım $6 \\cdot 3 = 18$."
       }
     },
     {
-      "id": "MAT-L4",
-      "title": "Köklü İfadelerde Çarpma, Bölme ve Grafiksel İnceleme",
-      "subtitle": "Desmos Grafik Hesap Makinesi ile büyüme karşılaştırması",
-      "story": "Aynı dereceli kökler tek kök altında çarpılıp bölünebilir. Ayrıca $y = \\sqrt{x}$ ve $y = x^2$ eğrilerinin nasıl ters davranış gösterdiğini doğrudan gömülü grafik üzerinde keşfedebilirsin.",
-      "rules": [
-        "Aynı dereceli köklerin çarpımı: {{rad:n|a}} $\\cdot$ {{rad:n|b}} = {{rad:n|a·b}}.",
-        "Aynı dereceli köklerin bölümü: $\\frac{\\sqrt{a}}{\\sqrt{b}} = \\sqrt{\\frac{a}{b}}$ ($b > 0$).",
-        "Çift dereceden kökte mutlak değer kuralı: {{rad:2|a|2}} = $|a|$ (örneğin {{rad:2|(-5)|2}} = $|-5| = 5$).",
-        "Tek dereceden kökte sayı aynen çıkar: {{rad:3|a|3}} = $a$."
-      ],
+      "id": "MAT-L11",
+      "badge": "Bölüm 10 • Toplama & Desmos Grafik",
+      "title": "Köklü Toplama–Çıkarma ve Desmos Grafik İncelemesi",
+      "curiosityHook": "$\\sqrt{2} + \\sqrt{3}$ neden $\\sqrt{5}$ etmez? Gömülü Desmos grafiğinde karekök ve küpkök eğrilerini karşılaştırarak görsel olarak kanıtlayalım!",
+      "bodyHtml": "<p>Köklü ifadelerde toplama ve çıkarma yapabilmek için <strong>kök dereceleri ve kök içleri tamamen aynı</strong> olmalıdır. Önce her terimi en sade biçimine getirip ardından katsayıları toplar veya çıkarırız.</p><p><strong>Çözümlü Örnek:</strong> $\\sqrt{50} + \\sqrt{18} - \\sqrt{8} = 5\\sqrt{2} + 3\\sqrt{2} - 2\\sqrt{2} = (5 + 3 - 2)\\sqrt{2} = 6\\sqrt{2}$.</p><p><strong>⚠️ Yaygın Hata:</strong> $\\sqrt{9 + 16} = \\sqrt{25} = 5$ iken $\\sqrt{9} + \\sqrt{16} = 3 + 4 = 7$ olur. Yani $\\sqrt{a + b} \\neq \\sqrt{a} + \\sqrt{b}$!</p>",
       "externalLab": {
         "provider": "Desmos Grafik (Türkçe)",
-        "title": "Desmos Grafik Laboratuvarı — Kök ve Kuvvet Eğrileri",
+        "title": "Desmos Grafik Laboratuvarı — Karekök ve Küpkök Eğrileri",
         "url": "https://www.desmos.com/calculator?lang=tr",
         "embedUrl": "https://www.desmos.com/calculator?embed&lang=tr",
         "embeddable": true,
         "height": 480,
-        "prompt": "Gömülü Desmos grafik ekranına 1. satıra <code>y = sqrt(x)</code> ve 2. satıra <code>y = cbrt(x)</code> yazarak grafiklerin negatif x bölgesindeki davranışını gözlemle.",
+        "prompt": "Gömülü Desmos grafik ekranında 1. satıra <code>y = sqrt(x)</code> ve 2. satıra <code>y = cbrt(x)</code> yazarak iki grafiğin tanım kümelerini ve kesişim noktalarını incele:",
         "missions": [
           {
             "type": "mcq",
-            "prompt": "Desmos grafiğinde <code>y = sqrt(x)</code> eğrisi x ekseninin negatif tarafında (x < 0) çiziliyor mu?",
+            "prompt": "Desmos grafiğinde <code>y = sqrt(x)</code> eğrisi x < 0 bölgesinde çiziliyor mu?",
             "options": [
-              "Hayır, yalnızca x ≥ 0 için çizilir",
+              "Hayır, yalnızca x ≥ 0 için tanımlıdır",
               "Evet, tüm gerçek sayılarda çizilir"
             ],
             "answerIndex": 0
@@ -143,8 +296,18 @@
             "prompt": "<code>y = cbrt(x)</code> (küpkök) grafiği x = −8 noktasında y ekseninde hangi değerden geçer?",
             "options": [
               "y = −2",
-              "y = 2",
+              "y = +2",
               "Tanımsızdır"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "mcq",
+            "prompt": "İki eğri (<code>sqrt(x)</code> ve <code>cbrt(x)</code>) x ≥ 0 bölgesinde hangi x değerlerinde kesişir?",
+            "options": [
+              "x = 0 ve x = 1",
+              "Yalnızca x = 0",
+              "x = 2 ve x = 4"
             ],
             "answerIndex": 0
           }
@@ -152,57 +315,88 @@
       },
       "activity": {
         "type": "mcq",
-        "prompt": "{{rad:2|(-6)|2}} + {{rad:3|(-2)|3}} işleminin sonucu kaçtır?",
+        "prompt": "$\\sqrt{75} - \\sqrt{27} + \\sqrt{12}$ işleminin en sade sonucu hangisidir?",
         "options": [
-          "4",
-          "-8",
-          "8",
-          "-4"
+          "$4\\sqrt{3}$",
+          "$6\\sqrt{3}$",
+          "$2\\sqrt{3}$",
+          "$\\sqrt{60}$"
         ],
         "answerIndex": 0,
-        "explanation": "Çift dereceli kök $|-6| = 6$ verir; tek dereceli kök $-2$ verir. $6 + (-2) = 4$."
+        "explanation": "$5\\sqrt{3} - 3\\sqrt{3} + 2\\sqrt{3} = 4\\sqrt{3}$."
       }
     },
     {
-      "id": "MAT-L5",
-      "title": "Paydayı Rasyonel Yapma ve Eşlenik Laboratuvarı",
-      "subtitle": "Kökten kurtarma adım adım görsel atölye",
-      "story": "Paydasında köklü sayı bulunan kesirleri standart biçime getirmek için pay ve paydayı uygun eşlenik ile çarparız. İki kare farkı $(a - b)(a + b) = a^2 - b^2$ burada en büyük yardımcımızdır.",
-      "rules": [
-        "Tek terimli payda: $\\frac{k}{\\sqrt{a}}$ kesri $\\sqrt{a}$ ile genişletilerek $\\frac{k\\sqrt{a}}{a}$ yazılır.",
-        "İki terimli payda: $\\sqrt{a} - \\sqrt{b}$ ifadesinin eşleniği $\\sqrt{a} + \\sqrt{b}$ olur.",
-        "Çarpım sonucu kökten kurtulur: $(\\sqrt{a} - \\sqrt{b})(\\sqrt{a} + \\sqrt{b}) = a - b$."
-      ],
+      "id": "MAT-L12",
+      "badge": "Bölüm 11 • Paydayı Rasyonel Yapma",
+      "title": "Eşlenik Kavramı ve Paydayı Rasyonel Yapma Atölyesi",
+      "curiosityHook": "Bir kesrin paydasında $\\sqrt{5} - \\sqrt{2}$ gibi irrasyonel bir ifade varsa bölmeyi kolaylaştırmak için paydadaki kökü nasıl yok ederiz?",
+      "bodyHtml": "<p>İki köklü ifadenin çarpımı rasyonel bir sayı veriyorsa bu iki ifadeye birbirinin <strong>eşleniği</strong> denir. Paydayı rasyonel yapmak için kesrin payı ve paydası, paydanın eşleniği ile genişletilir.</p><ul><li><strong>Tek terimli payda:</strong> $\\sqrt{a}$'nın eşleniği $\\sqrt{a}$'dır. Örnek: $\\frac{6}{\\sqrt{3}} = \\frac{6\\sqrt{3}}{3} = 2\\sqrt{3}$.</li><li><strong>İki terimli payda (İki kare farkı):</strong> $\\sqrt{a} - \\sqrt{b}$ ile $\\sqrt{a} + \\sqrt{b}$ birbirinin eşleniğidir; çarpımları $a - b$ tam sayısını verir!</li><li><strong>Çözümlü Örnek:</strong> $\\frac{12}{\\sqrt{7} - \\sqrt{3}} = \\frac{12(\\sqrt{7} + \\sqrt{3})}{7 - 3} = \\frac{12(\\sqrt{7} + \\sqrt{3})}{4} = 3(\\sqrt{7} + \\sqrt{3})$.</li></ul>",
+      "formulaBoxHtml": "$(\\sqrt{a} - \\sqrt{b})(\\sqrt{a} + \\sqrt{b}) = a - b \\qquad | \\qquad \\frac{k}{\\sqrt{a}} = \\frac{k\\sqrt{a}}{a}$",
       "miniSandbox": {
         "mode": "math_conjugate",
         "title": "🧪 Eşlenik Laboratuvarı — Adım Adım Payda Rasyonelleştirme",
-        "subtitle": "Kesri seç ve eşlenikle çarpım sonucunda paydanın nasıl tam sayıya dönüştüğünü gör!"
+        "subtitle": "Kesri seç ve eşlenik çarpımı sonucunda paydanın nasıl rasyonel tam sayıya dönüştüğünü adım adım izle!"
       },
       "activity": {
         "type": "mcq",
-        "prompt": "$\\frac{10}{\\sqrt{7} - \\sqrt{2}}$ ifadesinin en sade hali aşağıdakilerden hangisidir?",
+        "prompt": "$\\frac{10}{\\sqrt{6} - 1} - 2\\sqrt{6}$ işleminin sonucu kaçtır?",
         "options": [
-          "$2(\\sqrt{7} + \\sqrt{2})$",
-          "$5(\\sqrt{7} - \\sqrt{2})$",
-          "$\\sqrt{7} + \\sqrt{2}$",
-          "$2(\\sqrt{7} - \\sqrt{2})$"
+          "2",
+          "4",
+          "$2\\sqrt{6}$",
+          "-2"
         ],
         "answerIndex": 0,
-        "explanation": "Payda $(\\sqrt{7} - \\sqrt{2})(\\sqrt{7} + \\sqrt{2}) = 7 - 2 = 5$ olur; $\\frac{10}{5} = 2$ kaldığından cevap $2(\\sqrt{7} + \\sqrt{2})$."
+        "explanation": "İlk kesir $\\frac{10(\\sqrt{6}+1)}{6-1} = 2\\sqrt{6} + 2$ olur. Bundan $2\\sqrt{6}$ çıkarılınca sonuç 2 kalır."
       }
     },
     {
-      "id": "MAT-L6",
-      "title": "Ders Final Oyunu: 3 Kilitli Üslü–Köklü Kaçış Odası",
-      "subtitle": "Tüm kilitleri kır ve ders rozetini kazan!",
-      "story": "Ünite dersini tamamlamadan önce kasanın 3 matematiksel kilidini aç. Her kilit farklı bir kazanımı (rasyonel üs, tek/çift kök, eşlenik) sınar!",
+      "id": "MAT-L13",
+      "badge": "Bölüm 12 • Gerçek Hayat Modellemesi",
+      "title": "Güneş Enerjisi Tarlası ve Mühendislik Uygulamaları",
+      "curiosityHook": "Bir güneş enerji santralinin yıllık elektrik üretimi ve kare biçimli panellerin kenar uzunlukları üslü ve köklü gösterimlerle nasıl planlanır?",
+      "image": "assets/img/g9_mat_u1_l17_solar_farm.webp",
+      "imageCaption": "Yenilenebilir enerji mühendisliğinde üslü ve köklü modelleme",
+      "bodyHtml": "<p><strong>Gerçek Hayat Problemi:</strong> Bir güneş tarlasında her biri $2^8$ Watt güç üreten $5^4$ adet panel kurulmuştur. Toplam kurulu gücü bilimsel gösterimle hesaplayalım:</p><ol><li>Toplam güç: $P = 2^8 \\cdot 5^4 = 2^4 \\cdot (2^4 \\cdot 5^4) = 16 \\cdot 10^4$ W.</li><li>Bilimsel gösterime çevirme: $16 \\cdot 10^4 = 1,6 \\cdot 10^5$ W ($160$ kW).</li><li>Alanı $72\\text{ m}^2$ olan kare biçimli bir panel dizisinin bir kenar uzunluğu ise $\\sqrt{72} = 6\\sqrt{2}$ m olarak bulunur!</li></ol>",
+      "ideaCards": [
+        {
+          "icon": "☀️",
+          "title": "Üslü Güç Hesabı",
+          "text": "$2^k \\cdot 5^k = 10^k$ eşleşmesi mühendislik hesaplarını saniyelere indirir."
+        },
+        {
+          "icon": "📐",
+          "title": "Köklü Alan–Kenar İlişkisi",
+          "text": "Alanı $A$ olan karenin kenarı $\\sqrt{A}$, hacmi $V$ olan küpün ayrıtı {{rad:3|V}} olarak hesaplanır."
+        }
+      ],
+      "activity": {
+        "type": "mcq",
+        "prompt": "Her biri $2^5$ GB kapasiteli $5^3$ adet sunucu diskinin toplam kapasitesi kaç GB'dır?",
+        "options": [
+          "$4 \\cdot 10^3$ GB",
+          "$2 \\cdot 10^5$ GB",
+          "$10^8$ GB",
+          "$8 \\cdot 10^3$ GB"
+        ],
+        "answerIndex": 0,
+        "explanation": "$2^5 \\cdot 5^3 = 2^2 \\cdot (2^3 \\cdot 5^3) = 4 \\cdot 10^3 = 4000$ GB."
+      }
+    },
+    {
+      "id": "MAT-L14",
+      "badge": "🔐 Ders Final Oyunu",
+      "title": "Ders Finali: 3 Kilitli Üslü–Köklü Kaçış Odası",
+      "curiosityHook": "Tüm 12 dersi başarıyla tamamladın! Şimdi kasanın 3 matematiksel kilidini aç ve 1.1 Ünite Ders Rozetini kazan!",
+      "bodyHtml": "<p>Her kilit bu ünitenin farklı bir temel kazanımını (rasyonel üs, tek/çift dereceli kök ve eşlenik) sınar. İpuçlarından yararlanabilirsin!</p>",
       "activity": {
         "type": "sandboxGame",
         "title": "🔐 3 Kilitli Üslü–Köklü Kaçış Odası",
-        "subtitle": "3 şifreyi çözerek kasayı aç!",
+        "subtitle": "3 şifreyi kırarak kasayı aç!",
         "src": "games/escape-lock.html?data=../data/games/g9-mat-u1-escape.json",
         "height": 540,
-        "xp": 50,
+        "xp": 55,
         "coins": 30
       }
     }

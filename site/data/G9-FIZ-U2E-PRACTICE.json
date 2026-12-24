@@ -3,34 +3,110 @@
     "unitKey": "G9-FIZ-U2E",
     "grade": "9",
     "subjectId": "FIZ",
+    "subject": "Fizik",
     "subjectName": "Fizik",
+    "lang": "tr",
     "title": "2.5 Alıştırmalar ve Hareket Labirenti",
     "unitTitle": "2.5 Hareket ve Hareket Türleri",
-    "version": "5.1.0"
+    "version": "5.2.0"
   },
   "slides": [
     {
-      "id": "FIZ2E-P1",
-      "title": "Alıştırma 1: Sürat Hesabı (m/s)",
+      "id": "F2E-P01",
+      "badge": "Alıştırma 1 • Referans Noktası",
+      "title": "Göreceli Hareket Analizi",
+      "funIntro": "Kime göre hareketli, kime göre durgun?",
       "activity": {
-        "type": "numeric",
-        "prompt": "Doğrusal pistte 240 m yolu 12 saniyede alan bir bisikletlinin ortalama sürati kaç m/s'dir?",
-        "answer": 20,
-        "tolerance": 0.1,
-        "explanation": "Sürat = 240 m / 12 s = 20 m/s."
+        "type": "mcq",
+        "prompt": "Hareket eden otobüsteki bir yolcu, yanındaki koltukta oturan arkadaşına göre ___, kaldırımdaki ağaca göre ___ durumdadır.",
+        "options": [
+          "durgun — hareketli",
+          "hareketli — durgun",
+          "her ikisine göre durgun",
+          "her ikisine göre hareketli"
+        ],
+        "answerIndex": 0,
+        "explanation": "Arkadaşıyla konumu değişmediğinden durgun, ağaca göre hareketlidir."
       }
     },
     {
-      "id": "FIZ2E-P2",
+      "id": "F2E-P02",
+      "badge": "Alıştırma 2 • Sürat Hesabı",
+      "title": "Ortalama Sürat (m/s)",
+      "funIntro": "Alınan yolu zamana böl!",
+      "activity": {
+        "type": "numeric",
+        "prompt": "Doğrusal pistte 240 m yolu 12 saniyede alan bisikletlinin ortalama sürati kaç m/s'dir?",
+        "answer": 20,
+        "tolerance": 0.1,
+        "explanation": "240 m / 12 s = 20 m/s."
+      }
+    },
+    {
+      "id": "F2E-P03",
+      "badge": "Alıştırma 3 • Yol vs Yer Değiştirme",
+      "title": "Gidiş–Dönüş Parkuru",
+      "funIntro": "Geri dönünce alınan yol artar ama yer değiştirme azalır!",
+      "activity": {
+        "type": "numeric",
+        "prompt": "Bir koşucu düz bir yolda 90 m Doğu'ya koşup hemen ardından 40 m Batı'ya geri dönüyor. Koşucunun yer değiştirmesinin büyüklüğü kaç metredir?",
+        "answer": 50,
+        "tolerance": 0.1,
+        "explanation": "90 − 40 = 50 m Doğu (alınan yol ise 130 m'dir)."
+      }
+    },
+    {
+      "id": "F2E-P04",
+      "badge": "Alıştırma 4 • Eşleştirme",
+      "title": "Hareket Türlerini Eşleştir",
+      "funIntro": "Her örneği doğru hareket türüyle eşleştir!",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Günlük örnekleri hareket türleriyle eşleştiriniz:",
+        "pairs": [
+          {
+            "left": "Asansör kabini",
+            "right": "Öteleme"
+          },
+          {
+            "left": "Dönme dolap",
+            "right": "Dönme"
+          },
+          {
+            "left": "Gitar teli",
+            "right": "Titreşim"
+          },
+          {
+            "left": "Yuvarlanan tekerlek",
+            "right": "Öteleme + Dönme"
+          }
+        ]
+      }
+    },
+    {
+      "id": "F2E-P05",
+      "badge": "Alıştırma 5 • Doğru / Yanlış",
+      "title": "Araba Göstergesi Testi",
+      "funIntro": "Skaler mi vektörel mi?",
+      "activity": {
+        "type": "tf",
+        "prompt": "Otomobilin ön panelindeki gösterge yön bilgisi vermediği için hızı değil, sürati gösterir.",
+        "answer": true,
+        "explanation": "Doğru; yalnızca büyüklüğü (km/h) gösterdiği için sürattir."
+      }
+    },
+    {
+      "id": "F2E-P06",
+      "badge": "🧭 Final Oyunu",
       "title": "Final Oyunu: Hareket ve Referans Noktası Labirenti",
-      "subtitle": "3 hareket kapısını çözerek çıkışa ulaş!",
+      "funIntro": "3 hareket kapısını çözerek çıkış yıldızına ulaş!",
       "activity": {
         "type": "sandboxGame",
         "title": "🧭 Hareket ve Referans Noktası Labirenti",
         "subtitle": "Doğru yanıtlarla 3 kapıyı aç!",
         "src": "games/knowledge-maze.html?data=../data/games/g9-fiz-u2e-maze.json",
         "height": 580,
-        "xp": 50,
+        "xp": 55,
         "coins": 30
       }
     }

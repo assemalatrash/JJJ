@@ -3,55 +3,115 @@
     "unitKey": "G9-FIZ-U2A",
     "grade": "9",
     "subjectId": "FIZ",
+    "subject": "Fizik",
     "subjectName": "Fizik",
+    "lang": "tr",
     "title": "2.1 Alıştırmalar ve SI Kaçış Odası",
     "unitTitle": "2.1 Temel ve Türetilmiş Nicelikler",
-    "version": "5.1.0"
+    "version": "5.2.0"
   },
   "slides": [
     {
-      "id": "FIZ2A-P1",
-      "title": "Alıştırma 1: KISAMUZ Sınıflandırması",
+      "id": "F2A-P01",
+      "badge": "Alıştırma 1 • KISAMUZ",
+      "title": "Laboratuvar Raporunda Temel Nicelik Avı",
+      "funIntro": "Ölçüm listesi içindeki temel nicelikleri türetilmişlerden ayır!",
       "activity": {
         "type": "mcq",
-        "prompt": "Bir laboratuvar raporunda '250 g, 300 K, 15 m/s, 2 A' ölçümleri yer alıyor. Bu ölçümlerden kaç tanesi TEMEL bir niceliğe aittir?",
+        "prompt": "Bir deney raporunda '4 kg, 300 K, 18 m/s, 2 A, 100 N/m²' ölçümleri yer alıyor. Bu ölçümlerden kaç tanesi TEMEL niceliktir?",
         "options": [
-          "1",
           "2",
           "3",
-          "4"
+          "4",
+          "5"
         ],
-        "answerIndex": 2,
-        "explanation": "Kütle (250 g), sıcaklık (300 K) ve akım şiddeti (2 A) temel niceliktir; sürat (15 m/s) türetilmiştir. Toplam 3 tanedir."
+        "answerIndex": 1,
+        "explanation": "4 kg (kütle), 300 K (sıcaklık) ve 2 A (akım şiddeti) temel niceliktir. 18 m/s ve 100 N/m² türetilmiştir. Toplam 3 tanedir."
       }
     },
     {
-      "id": "FIZ2A-P2",
-      "title": "Alıştırma 2: Birim Oranları",
+      "id": "F2A-P02",
+      "badge": "Alıştırma 2 • Eşleştirme",
+      "title": "Nicelik ve Ölçüm Aleti Eşleştirmesi",
+      "funIntro": "Her fiziksel niceliği doğru ölçüm aletiyle eşleştir!",
       "activity": {
-        "type": "mcq",
-        "prompt": "Basınç, birim yüzeye etki eden dik kuvvettir. Buna göre basıncın SI türetilmiş oran birimi hangisidir?",
-        "options": [
-          "N/m²",
-          "kg/m",
-          "m/s",
-          "A/s"
-        ],
-        "answerIndex": 0,
-        "explanation": "Kuvvet (N) / Alan (m²) = N/m² (Pascal)."
+        "type": "matchPairs",
+        "prompt": "Fiziksel nicelikleri ölçüm araçlarıyla eşleştiriniz:",
+        "pairs": [
+          {
+            "left": "Kütle (kg)",
+            "right": "Eşit kollu terazi"
+          },
+          {
+            "left": "Kuvvet (N)",
+            "right": "Dinamometre"
+          },
+          {
+            "left": "Akım Şiddeti (A)",
+            "right": "Ampermetre"
+          },
+          {
+            "left": "Işık Şiddeti (cd)",
+            "right": "Fotometre"
+          }
+        ]
       }
     },
     {
-      "id": "FIZ2A-P3",
+      "id": "F2A-P03",
+      "badge": "Alıştırma 3 • Boşluk Doldurma",
+      "title": "Türetilmiş Oran Birimi Kuralı",
+      "funIntro": "Doğru oran birimini boşluğa yerleştir.",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "Birim hacimdeki madde miktarına özkütle denir ve SI birimi ___ olarak yazılır.",
+        "wordBank": [
+          "kg/m³",
+          "m/s",
+          "N/m²",
+          "K"
+        ],
+        "answer": "kg/m³",
+        "explanation": "Özkütle = Kütle / Hacim → kg/m³."
+      }
+    },
+    {
+      "id": "F2A-P04",
+      "badge": "Alıştırma 4 • Birim Dönüşümü",
+      "title": "Sayısal Dönüşüm: km/h → m/s",
+      "funIntro": "Pratik 3,6 kuralını uygula!",
+      "activity": {
+        "type": "numeric",
+        "prompt": "90 km/h süratle giden bir otobüsün sürati kaç m/s'dir?",
+        "answer": 25,
+        "tolerance": 0.1,
+        "explanation": "90 / 3,6 = 25 m/s."
+      }
+    },
+    {
+      "id": "F2A-P05",
+      "badge": "Alıştırma 5 • Doğru / Yanlış",
+      "title": "Sıcaklık SI Birimi Kontrolü",
+      "funIntro": "Kavram yanılgısına düşme!",
+      "activity": {
+        "type": "tf",
+        "prompt": "SI birim sisteminde sıcaklığın temel birimi Santigrat (°C) derecedir.",
+        "answer": false,
+        "explanation": "Yanlış! SI birim sisteminde sıcaklığın temel birimi Kelvin (K)'dir."
+      }
+    },
+    {
+      "id": "F2A-P06",
+      "badge": "🔐 Final Oyunu",
       "title": "Final Oyunu: SI Laboratuvar Kaçış Odası",
-      "subtitle": "3 laboratuvar kilidini kırarak çıkışa ulaş!",
+      "funIntro": "3 laboratuvar kilidini kırarak çıkış kapısını aç!",
       "activity": {
         "type": "sandboxGame",
         "title": "🔐 SI Laboratuvar Kaçış Odası",
-        "subtitle": "3 soruyu çözerek laboratuvar kasasını aç!",
+        "subtitle": "3 şifreyi çözerek laboratuvardan çıkış yap!",
         "src": "games/escape-lock.html?data=../data/games/g9-fiz-u2a-escape.json",
         "height": 540,
-        "xp": 50,
+        "xp": 55,
         "coins": 30
       }
     }

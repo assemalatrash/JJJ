@@ -3,109 +3,189 @@
     "unitKey": "G9-FIZ-U2A",
     "grade": "9",
     "subjectId": "FIZ",
+    "subject": "Fizik",
     "subjectName": "Fizik",
+    "lang": "tr",
     "title": "2.1 Temel ve Türetilmiş Nicelikler",
     "unitTitle": "2.1 Temel ve Türetilmiş Nicelikler",
     "outcomeCode": "FİZ.9.2.1",
     "theme": "Kuvvet ve Hareket",
-    "version": "5.1.0"
+    "version": "5.2.0"
   },
   "slides": [
     {
-      "id": "FIZ2A-L1",
-      "title": "SI Sisteminde 7 Temel Nicelik (KISAMUZ)",
-      "subtitle": "Tek başına anlam taşıyan evrensel ölçüm standartları",
-      "story": "Dünya genelinde bilim insanlarının aynı dili konuşabilmesi için Uluslararası Birim Sistemi (SI) 7 temel nicelik tanımlamıştır. Diğer tüm fiziksel büyüklükler bu 7 yapı taşından türetilir.",
-      "rules": [
-        "KISAMUZ kodu: Kütle (kg), Işık Şiddeti (cd), Sıcaklık (K), Akım Şiddeti (A), Madde Miktarı (mol), Uzunluk (m), Zaman (s).",
-        "Ölçüm araçları: Kütle → eşit kollu terazi, Sıcaklık → termometre, Akım → ampermetre, Zaman → kronometre, Uzunluk → şerit metre.",
-        "Sıcaklığın SI birimi Santigrat (°C) değil, Kelvin (K)'dir!"
+      "id": "F2A-L01",
+      "badge": "Bölüm 1 • Ölçme ve SI",
+      "title": "Fizikte Ölçme ve Uluslararası Birim Sistemi (SI)",
+      "curiosityHook": "1999 yılında bir Mars uzay aracı, mühendislik ekiplerinden biri metrik birim (Newton), diğeri ise İngiliz birimi kullandığı için yörüngede kayboldu! Ortak bir bilim dili neden hayati önem taşır?",
+      "bodyHtml": "<p>Fizik, gözlem ve <strong>ölçmeye</strong> dayanan bir doğa bilimidir. Bir büyüklüğü ölçmek, onu kendi cinsinden kabul edilmiş standart bir birimle karşılaştırmak demektir. Birimsiz bir sayı fizikte anlam taşımaz: <em>'Masam 2 uzunluğunda'</em> ifadesi eksiktir; <strong>2 m</strong> dendiğinde anlam kazanır.</p><p>Dünya genelinde bilim insanları, mühendisler ve ticaret kurumları arasında tam uyum sağlamak amacıyla <strong>Uluslararası Birim Sistemi (SI — Système International)</strong> kabul edilmiştir. Fiziksel nicelikler yapılarına göre <strong>temel nicelikler</strong> ve <strong>türetilmiş nicelikler</strong> olarak iki ana gruba ayrılır.</p>",
+      "ideaCards": [
+        {
+          "icon": "📏",
+          "title": "Ölçüm = Sayı + Birim",
+          "text": "Her fiziksel ölçüm sonucu mutlaka sayısal bir değer ve standart bir birim içerir (ör. 12 kg, 25 m/s)."
+        },
+        {
+          "icon": "🌍",
+          "title": "Evrensel Standart (SI)",
+          "text": "SI sistemi sayesinde Türkiye'de yapılan bir deneyin sonucu Japonya'da veya Almanya'da birebir aynı şekilde yorumlanır."
+        },
+        {
+          "icon": "🧱",
+          "title": "7 Yapı Taşı",
+          "text": "Tüm fiziksel büyüklükler, SI sisteminde tanımlanan yalnızca 7 temel niceliğin birleşiminden oluşur."
+        }
       ],
-      "diagram": {
-        "type": "si_pyramid",
-        "title": "🔺 SI 7 Temel Nicelik Piramidi"
-      },
       "activity": {
         "type": "mcq",
-        "prompt": "Aşağıdaki nicelik–SI birimi eşleştirmelerinden hangisi DOĞRUDUR?",
+        "prompt": "Uluslararası Birim Sistemi (SI) kullanımının temel amacı aşağıdakilerden hangisidir?",
         "options": [
-          "Sıcaklık — kelvin (K)",
-          "Kütle — gram (g)",
-          "Zaman — dakika (dk)",
-          "Uzunluk — santimetre (cm)"
+          "Dünya genelinde bilimsel ölçümlerde ortak ve hatasız bir standart sağlamak",
+          "Her ülkenin kendi yerel uzunluk birimini kullanmasını zorunlu kılmak",
+          "Yalnızca uzay araştırmalarında kullanılmak",
+          "Sayıların yanından birimleri tamamen kaldırmak"
         ],
         "answerIndex": 0,
-        "explanation": "SI sisteminde sıcaklığın birimi kelvin (K), kütlenin kilogram (kg), zamanın saniye (s), uzunluğun metre (m)'dir."
+        "explanation": "SI sistemi, tüm dünyada ortak ve standart bir ölçüm dili oluşturarak birim uyumsuzluğu hatalarını önler."
       }
     },
     {
-      "id": "FIZ2A-L2",
-      "title": "Türetilmiş Nicelikler ve Oran Birimleri",
-      "subtitle": "Temel birimlerin birleşimiyle oluşan büyüklükler",
-      "story": "Sürat (m/s), özkütle (kg/m³), basınç (N/m²) ve kuvvet (N = kg·m/s²) gibi nicelikler birden fazla temel niceliğin çarpım veya oranıyla elde edilir. Ölçüm birimleri her zaman m/s gibi temiz oran biçiminde yazılır.",
-      "rules": [
-        "Sürat ve hız: alınan yolun zamana oranı → SI birimi m/s (günlük yaşamda km/h).",
-        "Özkütle: kütlenin hacme oranı → SI birimi kg/m³.",
-        "Kuvvet: SI birimi Newton (N = kg·m/s²), dinamometre ile ölçülür.",
-        "Basınç: dik kuvvetin yüzey alanına oranı → SI birimi Pascal (Pa = N/m²)."
-      ],
+      "id": "F2A-L02",
+      "badge": "Bölüm 2 • 7 Temel Nicelik",
+      "title": "SI Sistemindeki 7 Temel Nicelik (KISAMUZ)",
+      "curiosityHook": "Evrendeki bütün hızları, kuvvetleri, enerjileri ve basınçları yalnızca 7 temel kelimeyle inşa edebileceğini biliyor muydun?",
+      "bodyHtml": "<p>Tek başına ifade edildiğinde anlam taşıyan, başka niceliklerin yardımı olmadan doğrudan tanımlanan büyüklüklere <strong>temel nicelik</strong> denir. SI sisteminde tam <strong>7 temel nicelik</strong> vardır ve bunları <strong>K-I-S-A-M-U-Z</strong> kısaltmasıyla kolayca hatırlayabilirsin.</p>",
+      "tableHtml": "<table class='data-table'><thead><tr><th>Kod</th><th>Temel Nicelik</th><th>Sembol</th><th>SI Birimi</th><th>Birim Sembolü</th><th>Ölçüm Aleti</th></tr></thead><tbody><tr><td><strong>K</strong></td><td>Kütle</td><td>m</td><td>kilogram</td><td>kg</td><td>Eşit kollu terazi</td></tr><tr><td><strong>I</strong></td><td>Işık Şiddeti</td><td>I</td><td>kandela</td><td>cd</td><td>Fotometre</td></tr><tr><td><strong>S</strong></td><td>Sıcaklık</td><td>T</td><td>kelvin</td><td>K</td><td>Termometre</td></tr><tr><td><strong>A</strong></td><td>Akım Şiddeti</td><td>i / I</td><td>amper</td><td>A</td><td>Ampermetre</td></tr><tr><td><strong>M</strong></td><td>Madde Miktarı</td><td>n</td><td>mol</td><td>mol</td><td>Hesaplama (Avogadro)</td></tr><tr><td><strong>U</strong></td><td>Uzunluk</td><td>l</td><td>metre</td><td>m</td><td>Şerit metre / Cetvel</td></tr><tr><td><strong>Z</strong></td><td>Zaman</td><td>t</td><td>saniye</td><td>s</td><td>Kronometre / Saat</td></tr></tbody></table>",
+      "diagram": {
+        "type": "si_pyramid",
+        "title": "🔺 SI 7 Temel Nicelik Piramidi (Etkileşimli Özet)"
+      },
+      "activity": {
+        "type": "mcq",
+        "prompt": "Aşağıdaki temel nicelik — SI birimi eşleştirmelerinden hangisi DOĞRUDUR?",
+        "options": [
+          "Sıcaklık — kelvin (K)",
+          "Kütle — gram (g)",
+          "Zaman — saat (h)",
+          "Uzunluk — kilometre (km)"
+        ],
+        "answerIndex": 0,
+        "explanation": "SI sisteminde temel birimler: sıcaklık kelvin (K), kütle kilogram (kg), zaman saniye (s), uzunluk metre (m)'dir."
+      }
+    },
+    {
+      "id": "F2A-L03",
+      "badge": "Bölüm 3 • Ölçüm Araçları & Yanılgılar",
+      "title": "Ölçüm Araçları ve Sık Yapılan Kavram Yanılgıları",
+      "curiosityHook": "Günlük hayatta hava sıcaklığını '25 °C' diye söyleriz, peki fizik sınavında sıcaklığın SI birimi sorulduğunda neden °C yazarsak yanlış olur?",
+      "bodyHtml": "<p>Fizikte en çok karıştırılan üç kritik noktayı netleştirelim:</p><ul><li><strong>Kütle ile Ağırlık Farkı:</strong> Kütle (kg) madde miktarının ölçüsüdür, <em>temel niceliktir</em> ve <strong>eşit kollu terazi</strong> ile ölçülür. Ağırlık (N) ise yer çekimi kuvvetidir, <em>türetilmiş niceliktir</em> ve <strong>dinamometre</strong> ile ölçülür!</li><li><strong>Sıcaklık Birimi:</strong> Günlük yaşamda Santigrat (°C) kullanırız ama SI sistemindeki standart sıcaklık birimi <strong>Kelvin (K)</strong>'dir.</li><li><strong>Madde Miktarı:</strong> Mol (mol) doğrudan bir terazi veya kapla değil, parçacık sayısına (Avogadro sayısı) dayalı hesaplamayla belirlenir.</li></ul>",
       "annotatedDiagram": {
-        "title": "🔍 Etkileşimli SI Laboratuvar Şeması (Keşfet ve Etiket Testi)",
+        "title": "🔍 Etkileşimli SI Laboratuvar Şeması (Noktalara Tıkla ve Etiket Testini Çöz!)",
         "image": "assets/img/g9_fiz_u2a.webp",
         "hotspots": [
           {
             "x": 22,
             "y": 42,
             "label": "Eşit Kollu Terazi",
-            "detail": "Temel nicelik olan kütleyi (kg) ölçer."
+            "detail": "Temel nicelik olan kütleyi (kg) ölçer; dinamometre ile karıştırılmamalıdır."
           },
           {
             "x": 48,
             "y": 35,
             "label": "Kronometre",
-            "detail": "Temel nicelik olan zamanı (s) ölçer."
+            "detail": "Temel nicelik olan zamanı (saniye, s) hassas biçimde ölçer."
           },
           {
             "x": 74,
             "y": 45,
             "label": "Ampermetre",
-            "detail": "Temel nicelik olan elektrik akım şiddetini (A) ölçer."
+            "detail": "Devreden geçen elektrik akım şiddetini (amper, A) ölçer."
           },
           {
             "x": 55,
             "y": 72,
             "label": "Türetilmiş Sürat (m/s)",
-            "detail": "Uzunluk (m) ve zaman (s) oranından türetilir."
+            "detail": "Uzunluk (m) ve zaman (s) temel birimlerinin oranıyla oluşur."
           }
         ]
       },
-      "miniSandbox": {
-        "mode": "fiz_si_synthesizer",
-        "title": "🧪 SI Birim Sentezleyici",
-        "subtitle": "Temel birimleri birleştirerek türetilmiş nicelikleri ve oran birimlerini (m/s, kg/m³) oluştur!"
-      },
+      "activity": {
+        "type": "tf",
+        "prompt": "Dinamometre ile ölçülen ağırlık, SI sistemindeki 7 temel nicelikten biridir.",
+        "answer": false,
+        "explanation": "Yanlış! Ağırlık bir kuvvettir (birimi Newton, N) ve türetilmiş niceliktir. Temel nicelik olan kütledir (kg)."
+      }
+    },
+    {
+      "id": "F2A-L04",
+      "badge": "Bölüm 4 • Türetilmiş Nicelikler",
+      "title": "Türetilmiş Nicelikler ve Oran Birimleri (m/s, kg/m³, N/m²)",
+      "curiosityHook": "Bir otomobilin göstergesindeki '90 km/h' ifadesi aslında iki temel niceliğin (uzunluk ve zaman) birleşimidir!",
+      "bodyHtml": "<p>Birden fazla temel niceliğin çarpım veya bölümüyle elde edilen büyüklüklere <strong>türetilmiş nicelik</strong> denir. Fizikte ölçüm birimleri her zaman <strong>m/s</strong>, <strong>m/s²</strong>, <strong>kg/m³</strong>, <strong>N/m²</strong> gibi sade oran biçiminde yazılır.</p>",
+      "tableHtml": "<table class='data-table'><thead><tr><th>Türetilmiş Nicelik</th><th>Sembol</th><th>SI Birimi</th><th>Temel Birimler Cinsinden Oran</th><th>Ölçüm / İlişki</th></tr></thead><tbody><tr><td>Sürat / Hız</td><td>v</td><td>m/s</td><td>m/s</td><td>Yol / Zaman</td></tr><tr><td>Özkütle (Yoğunluk)</td><td>d</td><td>kg/m³</td><td>kg/m³</td><td>Kütle / Hacim</td></tr><tr><td>Kuvvet</td><td>F</td><td>Newton (N)</td><td>kg·m/s²</td><td>Dinamometre</td></tr><tr><td>Basınç</td><td>P</td><td>Pascal (Pa)</td><td>N/m²</td><td>Kuvvet / Alan</td></tr><tr><td>Enerji / İş</td><td>E / W</td><td>Joule (J)</td><td>N·m = kg·m²/s²</td><td>Kuvvet × Yol</td></tr><tr><td>Güç</td><td>P</td><td>Watt (W)</td><td>J/s</td><td>Enerji / Zaman</td></tr></tbody></table>",
+      "formulaBoxHtml": "Sürat: m/s &nbsp;|&nbsp; Özkütle: kg/m³ &nbsp;|&nbsp; Kuvvet: N = kg·m/s² &nbsp;|&nbsp; Basınç: Pa = N/m² &nbsp;|&nbsp; Güç: W = J/s",
       "activity": {
         "type": "mcq",
         "prompt": "Aşağıdaki niceliklerden hangisi TÜRETİLMİŞ bir niceliktir?",
         "options": [
+          "Basınç (N/m²)",
           "Madde miktarı (mol)",
           "Işık şiddeti (cd)",
-          "Sürat (m/s)",
           "Akım şiddeti (A)"
         ],
-        "answerIndex": 2,
-        "explanation": "Sürat (m/s), uzunluk (m) ve zaman (s) temel niceliklerinden türetilmiştir."
+        "answerIndex": 0,
+        "explanation": "Basınç (N/m²), kuvvet ve yüzey alanından türetilmiş bir niceliktir; diğer üçü KISAMUZ temel nicelikleridir."
       }
     },
     {
-      "id": "FIZ2A-L3",
+      "id": "F2A-L05",
+      "badge": "Bölüm 5 • Etkileşimli Atölye",
+      "title": "SI Birim Sentezleyici Atölyesi",
+      "curiosityHook": "Temel SI birimlerini bir araya getirerek hız, özkütle, kuvvet ve basınç gibi türetilmiş nicelikleri kendi ellerinle inşa et!",
+      "bodyHtml": "<p>Aşağıdaki etkileşimli SI Birim Sentezleyici atölyesinde farklı temel nicelikleri seçerek hangi türetilmiş oran biriminin oluştuğunu canlı olarak gözlemle.</p>",
+      "miniSandbox": {
+        "mode": "fiz_si_synthesizer",
+        "title": "🧪 SI Birim Sentezleyici — Temelden Türetilmişe",
+        "subtitle": "Temel SI birimlerini birleştir ve türetilmiş oran birimlerini (m/s, kg/m³, N/m²) keşfet!"
+      },
+      "activity": {
+        "type": "mcq",
+        "prompt": "Uzunluk (m) ve zaman (s) temel niceliklerinin oranı olan m/s hangi türetilmiş niceliğin SI birimidir?",
+        "options": [
+          "Sürat / Hız",
+          "Özkütle",
+          "Basınç",
+          "Akım şiddeti"
+        ],
+        "answerIndex": 0,
+        "explanation": "m/s, alınan yolun (m) zamana (s) oranı olan sürat ve hızın SI birimidir."
+      }
+    },
+    {
+      "id": "F2A-L06",
+      "badge": "Bölüm 6 • Günlük Yaşam & Birim Dönüşümü",
+      "title": "Günlük Yaşamda Birim Dönüşümleri (km/h ↔ m/s)",
+      "curiosityHook": "Otoyolda 72 km/h hızla giden bir otomobil, saniyede kaç metre yol alır? Tek bir 3,6 bölmesiyle anında hesaplayabilirsin!",
+      "bodyHtml": "<p>Günlük yaşamda araç hızları genellikle <strong>km/h</strong> ile ölçülürken, fizik problemlerinde SI birimi olan <strong>m/s</strong> kullanılır.</p><p><strong>Adım Adım Dönüşüm:</strong></p><ul><li>$1\\text{ km} = 1000\\text{ m}$ ve $1\\text{ saat (h)} = 3600\\text{ s}$.</li><li>$72\\text{ km/h} = \\frac{72 \\cdot 1000\\text{ m}}{3600\\text{ s}} = 20\\text{ m/s}$.</li><li><strong>Pratik Kural:</strong> km/h değerini m/s yapmak için <strong>3,6'ya böl</strong>; m/s değerini km/h yapmak için <strong>3,6 ile çarp</strong>!</li></ul>",
+      "formulaBoxHtml": "36 km/h = 10 m/s &nbsp;|&nbsp; 72 km/h = 20 m/s &nbsp;|&nbsp; 108 km/h = 30 m/s",
+      "activity": {
+        "type": "numeric",
+        "prompt": "108 km/h süratle ilerleyen bir hızlı trenin sürati kaç m/s'dir?",
+        "answer": 30,
+        "tolerance": 0.1,
+        "explanation": "108 / 3,6 = 30 m/s."
+      }
+    },
+    {
+      "id": "F2A-L07",
+      "badge": "🃏 Ders Oyunu",
       "title": "Ders Oyunu: SI Temel Nicelik–Birim Hafızası",
-      "subtitle": "Nicelikleri doğru SI birimleriyle en az hamlede eşleştir!",
-      "story": "Kartları çevirerek 7 temel nicelik ve türetilmiş oran birimleri arasındaki eşleşmeleri hafızana kalıcı olarak yerleştir.",
+      "curiosityHook": "Öğrendiğin tüm SI temel ve türetilmiş birimleri hafıza oyunuyla pekiştir!",
+      "bodyHtml": "<p>Kartları çevirerek fiziksel nicelikleri doğru SI birimleriyle en az hamlede eşleştir ve ders rozetini kazan!</p>",
       "activity": {
         "type": "sandboxGame",
         "title": "🃏 SI Temel Nicelik–Birim Hafızası",
-        "subtitle": "6 çifti eşleştirerek ders rozetini kazan!",
+        "subtitle": "6 nicelik–birim çiftini eşleştir!",
         "src": "games/memory-match.html?data=../data/games/g9-fiz-u2a-memory.json",
         "height": 520,
         "xp": 45,

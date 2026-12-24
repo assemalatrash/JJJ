@@ -3,71 +3,127 @@
     "unitKey": "G9-FIZ-U2D",
     "grade": "9",
     "subjectId": "FIZ",
+    "subject": "Fizik",
     "subjectName": "Fizik",
+    "lang": "tr",
     "title": "2.4 Doğadaki Temel Kuvvetler",
     "unitTitle": "2.4 Doğadaki Temel Kuvvetler",
     "outcomeCode": "FİZ.9.2.5",
     "theme": "Kuvvet ve Hareket",
-    "version": "5.1.0"
+    "version": "5.2.0"
   },
   "slides": [
     {
-      "id": "FIZ2D-L1",
-      "title": "Evreni Yöneten 4 Temel Kuvvet (Nitel Karşılaştırma)",
-      "subtitle": "Atom çekirdeğinden galaksilere şiddet ve menzil sıralaması",
-      "story": "Günlük yaşamda gördüğümüz sürtünme, ip gerilmesi veya esneklik gibi tüm temas kuvvetleri aslında atom düzeyindeki 4 temel etkileşimden doğar. Bu bölümde 4 temel kuvveti formül olmadan menzil ve göreli şiddetlerine göre karşılaştırıyoruz.",
-      "rules": [
-        "1. Güçlü Nükleer Kuvvet: En şiddetli kuvvettir; menzili çok kısadır (atom çekirdeği boyutu). Proton ve nötronları bir arada tutar.",
-        "2. Elektromanyetik Kuvvet: Şiddette 2. sıradadır; menzili sonsuzdur. Hem itme hem çekme özelliği vardır; kimyasal bağlar ve mıknatıslardan sorumludur.",
-        "3. Zayıf Nükleer Kuvvet: Şiddette 3. sıradadır; menzili çok kısadır. Kararsız çekirdeklerin radyoaktif bozunmasından sorumludur.",
-        "4. Kütle Çekim Kuvveti: En zayıf temel kuvvettir; menzili sonsuzdur ve yalnızca ÇEKME özelliğine sahiptir. Gezegen yörüngelerini belirler."
+      "id": "F2D-L01",
+      "badge": "Bölüm 1 • Temas ve Alan Kuvvetleri",
+      "title": "Temas Gerektiren ve Temas Gerektirmeyen Kuvvetler",
+      "curiosityHook": "Güneş ile Dünya arasında hiçbir ip veya temas olmadığı hâlde Dünya yörüngesinden neden fırlayıp gitmez?",
+      "bodyHtml": "<p>Kuvvet, duran bir cismi harekete geçirebilen, hareketli cismi durdurabilen, yönünü veya şeklini değiştirebilen etkidir. Etkileşim biçimine göre kuvvetler ikiye ayrılır:</p><ul><li><strong>Temas Gerektiren Kuvvetler:</strong> İki cismin fiziksel olarak birbirine dokunması gerekir (itme–çekme, sürtünme, rüzgâr kuvveti, sıvıların kaldırma kuvveti, ip gerilmesi).</li><li><strong>Temas Gerektirmeyen (Alan) Kuvvetleri:</strong> Cisimler birbirine dokunmadan uzaktan etki eder (kütle çekim, manyetik kuvvet, elektriksel kuvvet, nükleer kuvvetler).</li></ul><p><strong>Önemli Gerçek:</strong> Doğadaki <strong>4 temel kuvvetin TAMAMI temas gerektirmeyen alan kuvvetidir</strong>; günlük hayatta gördüğümüz sürtünme ve esneklik gibi temas kuvvetleri bile aslında atom düzeyindeki elektromanyetik etkileşimden doğar!</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Aşağıdakilerden hangisi temas gerektirmeyen (alan) bir kuvvettir?",
+        "options": [
+          "Mıknatısın toplu iğneyi çekmesi",
+          "Rüzgârın yelkeni itmesi",
+          "Zeminin kayan kutuya uyguladığı sürtünme",
+          "İpin sarkan lambayı tutması"
+        ],
+        "answerIndex": 0,
+        "explanation": "Manyetik kuvvet cisimler birbirine dokunmadan uzaktan etki eder."
+      }
+    },
+    {
+      "id": "F2D-L02",
+      "badge": "Bölüm 2 • Nükleer Kuvvetler",
+      "title": "Atom Çekirdeğinin İki Gücü: Güçlü ve Zayıf Nükleer Kuvvet",
+      "curiosityHook": "Aynı yüklü (+) protonlar birbirini şiddetle itiyorsa, atom çekirdeği neden anında patlayıp dağılmıyor?",
+      "bodyHtml": "<p>Atom çekirdeğinin içinde, yalnızca atom altı çok kısa mesafelerde etkili olan iki temel kuvvet görev yapar:</p><ul><li><strong>1. Güçlü Nükleer Kuvvet:</strong> Doğadaki dört temel kuvvetin <strong>EN ŞİDDETLİSİDİR</strong>. Menzili çok kısadır (yaklaşık çekirdek çapı kadar). Proton ve nötronları bir arada tutarak protonlar arasındaki elektriksel itmeyi yener ve çekirdeğin dağılmasını önler.</li><li><strong>2. Zayıf Nükleer Kuvvet:</strong> Menzili çok kısadır; şiddette 3. sıradadır. Bazı ağır veya kararsız atom çekirdeklerinin <strong>radyoaktif bozunmaya</strong> uğramasından ve Güneş'in enerji üretimindeki nükleer dönüşümlerden sorumludur.</li></ul>",
+      "ideaCards": [
+        {
+          "icon": "⚛️",
+          "title": "Güçlü Nükleer = 1. Sıra",
+          "text": "En şiddetli kuvvettir • Çok kısa menzil • Atom çekirdeğini bir arada tutar."
+        },
+        {
+          "icon": "☢️",
+          "title": "Zayıf Nükleer = 3. Sıra",
+          "text": "Çok kısa menzil • Radyoaktif bozunma ve yıldız içi dönüşümleri yönetir."
+        }
       ],
+      "activity": {
+        "type": "mcq",
+        "prompt": "Protonların birbirini itmesine rağmen atom çekirdeğinin dağılmamasını sağlayan temel kuvvet hangisidir?",
+        "options": [
+          "Güçlü Nükleer Kuvvet",
+          "Kütle Çekim Kuvveti",
+          "Zayıf Nükleer Kuvvet",
+          "Sürtünme Kuvveti"
+        ],
+        "answerIndex": 0,
+        "explanation": "Güçlü nükleer kuvvet çekirdekteki proton ve nötronları sıkıca bir arada tutar."
+      }
+    },
+    {
+      "id": "F2D-L03",
+      "badge": "Bölüm 3 • Sonsuz Menzilli Kuvvetler",
+      "title": "Elektromanyetik Kuvvet ve Kütle Çekim Kuvveti",
+      "curiosityHook": "Kütle çekim kuvveti doğadaki en zayıf temel kuvvet olduğu hâlde koca galaksileri nasıl bir arada tutabiliyor?",
+      "bodyHtml": "<p>Menzilleri <strong>sonsuz</strong> olan (mesafe arttıkça etkileri zayıflasa da asla tamamen sıfırlanmayan) iki temel kuvvet vardır:</p><ul><li><strong>Elektromanyetik Kuvvet (Şiddette 2. sıra):</strong> Elektrik yükleri ve mıknatıslar arasında etki eder. Hem <strong>itme</strong> hem <strong>çekme</strong> özelliğine sahiptir. Elektronları çekirdek çevresinde tutar, kimyasal bağları oluşturur, elektrik motorları ve günlük hayattaki sürtünme–normal kuvvetlerin kökenidir.</li><li><strong>Kütle Çekim Kuvveti (Şiddette 4. sıra — En zayıf):</strong> Kütlesi olan tüm cisimler arasında etki eder ve <strong>YALNIZCA ÇEKME</strong> özelliğine sahiptir (itme yoktur!). Büyük kütleler (gezegenler, yıldızlar, galaksiler) söz konusu olduğunda yalnızca çekici ve sonsuz menzilli olduğu için evrende baskın hâle gelir; gelgit olaylarını ve gezegen yörüngelerini belirler.</li></ul>",
+      "activity": {
+        "type": "tf",
+        "prompt": "Kütle çekim kuvveti hem itme hem de çekme özelliğine sahiptir.",
+        "answer": false,
+        "explanation": "Yanlış! Hem itme hem çekme özelliği elektromanyetik kuvvete aittir; kütle çekim kuvveti yalnızca ÇEKİCİDİR."
+      }
+    },
+    {
+      "id": "F2D-L04",
+      "badge": "Bölüm 4 • Karşılaştırma & Etkileşimli Şema",
+      "title": "4 Temel Kuvvetin Nitel Karşılaştırması",
+      "curiosityHook": "Tüm 4 temel kuvveti şiddet, menzil ve etki alanı bakımından tek bir tabloda ve etkileşimli ölçekte karşılaştıralım!",
+      "bodyHtml": "<p>Bu bölümde herhangi bir matematiksel formül kullanmadan 4 temel kuvvetin nitel özelliklerini karşılaştırıyoruz:</p>",
+      "tableHtml": "<table class='data-table'><thead><tr><th>Sıra (Şiddet)</th><th>Temel Kuvvet</th><th>Menzil</th><th>Özellik</th><th>Etki Alanı / Örnek</th></tr></thead><tbody><tr><td><strong>1 (En Şiddetli)</strong></td><td>Güçlü Nükleer</td><td>Çok kısa</td><td>Çekici (çekirdek içinde)</td><td>Proton ve nötronları bir arada tutar</td></tr><tr><td><strong>2</strong></td><td>Elektromanyetik</td><td>Sonsuz</td><td>Hem itme hem çekme</td><td>Mıknatıslar, kimyasal bağlar, elektrik</td></tr><tr><td><strong>3</strong></td><td>Zayıf Nükleer</td><td>Çok kısa</td><td>Dönüştürücü</td><td>Radyoaktif bozunma, Güneş füzyonu</td></tr><tr><td><strong>4 (En Zayıf)</strong></td><td>Kütle Çekim</td><td>Sonsuz</td><td>Yalnızca çekme</td><td>Gezegen yörüngeleri, gelgit, ağırlık</td></tr></tbody></table>",
       "diagram": {
         "type": "fundamental_forces_scale",
         "title": "🌌 4 Temel Kuvvet: Şiddet ve Menzil Ölçeği"
       },
       "annotatedDiagram": {
-        "title": "🔍 4 Temel Kuvvet Etkileşimli Şeması",
+        "title": "🔍 4 Temel Kuvvet Etkileşimli Şeması (Keşfet + Etiket Testi)",
         "image": "assets/img/g9_fiz_u2d.webp",
         "hotspots": [
           {
             "x": 22,
             "y": 42,
             "label": "Güçlü Nükleer",
-            "detail": "En şiddetli • Çok kısa menzil • Atom çekirdeğini bir arada tutar."
+            "detail": "En şiddetli • Çok kısa menzil • Çekirdeği bir arada tutar."
           },
           {
             "x": 45,
             "y": 55,
             "label": "Elektromanyetik",
-            "detail": "2. en şiddetli • Sonsuz menzil • Elektrik yükleri ve mıknatıslar (itme/çekme)."
+            "detail": "2. sırada • Sonsuz menzil • İtme ve çekme, kimyasal bağlar."
           },
           {
             "x": 66,
             "y": 42,
             "label": "Zayıf Nükleer",
-            "detail": "3. sırada • Çok kısa menzil • Radyoaktif bozunma süreçleri."
+            "detail": "3. sırada • Çok kısa menzil • Radyoaktif bozunma."
           },
           {
             "x": 82,
             "y": 65,
             "label": "Kütle Çekim",
-            "detail": "En zayıf • Sonsuz menzil • Yalnızca çekici, gezegenler ve yıldızlar."
+            "detail": "En zayıf • Sonsuz menzil • Yalnızca çekme, gezegenler."
           }
         ]
       },
-      "miniSandbox": {
-        "mode": "fiz_fundamental_forces",
-        "title": "🧪 4 Temel Kuvvet Karşılaştırma Laboratuvarı",
-        "subtitle": "Ölçek seç ve hangi temel kuvvetin baskın olduğunu anında gözlemle!"
-      },
       "activity": {
         "type": "mcq",
-        "prompt": "Doğadaki dört temel kuvvetin en şiddetliden en zayıfa doğru sıralaması hangisidir?",
+        "prompt": "En şiddetliden en zayıfa doğru 4 temel kuvvet sıralaması hangisidir?",
         "options": [
           "Güçlü Nükleer > Elektromanyetik > Zayıf Nükleer > Kütle Çekim",
-          "Kütle Çekim > Güçlü Nükleer > Elektromanyetik > Zayıf Nükleer",
-          "Elektromanyetik > Güçlü Nükleer > Kütle Çekim > Zayıf Nükleer",
+          "Kütle Çekim > Elektromanyetik > Güçlü Nükleer > Zayıf Nükleer",
+          "Elektromanyetik > Güçlü Nükleer > Zayıf Nükleer > Kütle Çekim",
           "Güçlü Nükleer > Zayıf Nükleer > Elektromanyetik > Kütle Çekim"
         ],
         "answerIndex": 0,
@@ -75,16 +131,42 @@
       }
     },
     {
-      "id": "FIZ2D-L2",
+      "id": "F2D-L05",
+      "badge": "Bölüm 5 • Etkileşimli Laboratuvar",
+      "title": "4 Temel Kuvvet Ölçek Laboratuvarı",
+      "curiosityHook": "Atom çekirdeğinden galaksi kümesine kadar ölçeği kaydır ve hangi temel kuvvetin sahneye çıktığını gör!",
+      "bodyHtml": "<p>Aşağıdaki etkileşimli atölyede farklı evren ölçeklerini seçerek o ölçekte baskın olan temel kuvveti ve nitel özelliklerini incele.</p>",
+      "miniSandbox": {
+        "mode": "fiz_fundamental_forces",
+        "title": "🧪 4 Temel Kuvvet Karşılaştırma Laboratuvarı",
+        "subtitle": "Ölçek seç ve hangi temel kuvvetin baskın olduğunu gözlemle!"
+      },
+      "activity": {
+        "type": "mcq",
+        "prompt": "Aşağıdaki temel kuvvet çiftlerinden hangilerinin HER İKİSİNİN DE menzili sonsuzdur?",
+        "options": [
+          "Elektromanyetik ve Kütle Çekim",
+          "Güçlü ve Zayıf Nükleer",
+          "Güçlü Nükleer ve Kütle Çekim",
+          "Zayıf Nükleer ve Elektromanyetik"
+        ],
+        "answerIndex": 0,
+        "explanation": "Elektromanyetik ve kütle çekim kuvvetleri sonsuz menzillidir."
+      }
+    },
+    {
+      "id": "F2D-L06",
+      "badge": "🔐 Ders Oyunu",
       "title": "Ders Oyunu: 4 Temel Kuvvet Kaçış Odası",
-      "subtitle": "3 temel kuvvet kilidini çözerek kasayı aç!",
+      "curiosityHook": "3 temel kuvvet kilidini çözerek kasayı aç ve ders rozetini kazan!",
+      "bodyHtml": "<p>Kilitleri sırayla çözerek 4 temel kuvvet hakkındaki tüm kazanımları pekiştir.</p>",
       "activity": {
         "type": "sandboxGame",
         "title": "🔐 Doğadaki 4 Temel Kuvvet Kaçış Odası",
-        "subtitle": "3 kilidi aç ve temel kuvvetler rozetini kazan!",
+        "subtitle": "3 kilidi açarak kasayı kır!",
         "src": "games/escape-lock.html?data=../data/games/g9-fiz-u2d-escape.json",
         "height": 540,
-        "xp": 45,
+        "xp": 50,
         "coins": 25
       }
     }

@@ -3,32 +3,81 @@
     "unitKey": "G9-FIZ-U2E",
     "grade": "9",
     "subjectId": "FIZ",
+    "subject": "Fizik",
     "subjectName": "Fizik",
+    "lang": "tr",
     "title": "2.5 Hareket ve Hareket Türleri",
     "unitTitle": "2.5 Hareket ve Hareket Türleri",
     "outcomeCode": "FİZ.9.2.6 • FİZ.9.2.7",
     "theme": "Kuvvet ve Hareket",
-    "version": "5.1.0"
+    "version": "5.2.0"
   },
   "slides": [
     {
-      "id": "FIZ2E-L1",
-      "title": "Referans Noktası, Alınan Yol vs Yer Değiştirme ve Sürat–Hız",
-      "subtitle": "Hareketin temel kavramları (oran birimleri: m/s ve km/h)",
-      "story": "Hareket eden bir trende yanında oturan arkadaşın sana göre durgun, istasyonda bekleyen kişiye göre ise hareketlidir. Bu yüzden hareketi tanımlamak için daima bir REFERANS NOKTASI seçeriz.",
-      "rules": [
-        "Alınan yol (skaler): Cismin izlediği yörüngenin toplam uzunluğudur.",
-        "Yer değiştirme (vektörel): Başlangıç noktasından bitiş noktasına çizilen en kısa yönlü doğrudur.",
-        "Sürat (skaler) = Alınan yol / Zaman → SI birimi m/s (günlük yaşamda km/h).",
-        "Hız (vektörel) = Yer değiştirme / Zaman → SI birimi m/s (yön bilgisi içerir!).",
-        "Hareket türleri: Öteleme (kayma/ilerleme), Dönme (eksen etrafında), Titreşim (ileri–geri salınım)."
-      ],
+      "id": "F2E-L01",
+      "badge": "Bölüm 1 • Referans Noktası",
+      "title": "Referans Noktası ve Hareketin Göreceliliği",
+      "curiosityHook": "Şu an sandalyende hareketsiz oturuyorsun; peki Güneş'e göre saatte yaklaşık 107.000 km/h süratle uzayda yol aldığını biliyor muydun?",
+      "bodyHtml": "<p>Bir cismin zamanla yer değiştirmesine <strong>hareket</strong> denir. Ancak bir cismin hareketli mi yoksa durgun mu olduğunu söyleyebilmek için önce sabit kabul ettiğimiz bir <strong>referans noktası</strong> seçmemiz gerekir.</p><p><strong>Örnek:</strong> Hareket hâlindeki bir trende karşında oturan arkadaşın:</p><ul><li><strong>Sana (trene) göre:</strong> Durgun (konumu değişmiyor).</li><li><strong>İstasyonda bekleyen yolcuya (yere) göre:</strong> Hareketli (trenle birlikte uzaklaşıyor).</li></ul><p>Bu nedenle fizikte <strong>mutlak durgunluk veya mutlak hareket yoktur</strong>; tüm hareketler seçilen referans noktasına göre <strong>görecelidir</strong>.</p>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Aynı yönde ve aynı 60 km/h süratle yan yana giden iki otomobilin sürücüleri birbirlerini nasıl görür?",
+        "options": [
+          "Durgun (hareketsiz) görürler",
+          "120 km/h ile uzaklaşıyor görürler",
+          "60 km/h ile geriye gidiyor görürler",
+          "Titreşim yapıyor görürler"
+        ],
+        "answerIndex": 0,
+        "explanation": "Aralarındaki konum farkı değişmediği için birbirlerini referans aldıklarında durgun görünürler."
+      }
+    },
+    {
+      "id": "F2E-L02",
+      "badge": "Bölüm 2 • Konum, Alınan Yol ve Yer Değiştirme",
+      "title": "Konum, Yörünge, Alınan Yol ve Yer Değiştirme",
+      "curiosityHook": "400 metrelik dairesel atletizm pistinde 1 tam tur koşup başladığın çizgiye döndüğünde ne kadar yol aldın ve yer değiştirmen ne kadar oldu?",
+      "bodyHtml": "<ul><li><strong>Konum ($\\vec{x}$):</strong> Cismin seçilen referans noktasına göre yönlü uzaklığıdır (vektörel).</li><li><strong>Yörünge:</strong> Hareketli cismin izlediği geometrik yoldur.</li><li><strong>Alınan Yol ($x$):</strong> Cismin izlediği yörüngenin toplam uzunluğudur (<strong>skaler</strong>, birimi m).</li><li><strong>Yer Değiştirme ($\\Delta\\vec{x}$):</strong> İlk konumdan son konuma çizilen en kısa yönlü doğrudur (<strong>vektörel</strong>, birimi m).</li></ul><p><strong>Çözümlü Örnek:</strong> 400 m pistte 1 tam tur atan koşucunun aldığı yol <strong>400 m</strong>, başlangıç ve bitiş noktası aynı olduğu için yer değiştirmesi <strong>0 m</strong>'dir!</p>",
       "diagram": {
         "type": "motion_path",
         "title": "🛣️ Alınan Yol (Yörünge) ve Yer Değiştirme Karşılaştırması"
       },
+      "activity": {
+        "type": "numeric",
+        "prompt": "Bir yürüyüşçü önce 60 m Doğu'ya, ardından 80 m Kuzey'e yürüyor. Yürüyüşçünün yer değiştirme büyüklüğü kaç metredir?",
+        "answer": 100,
+        "tolerance": 0.1,
+        "explanation": "60–80–100 dik üçgeninden yer değiştirme = 100 m (alınan yol ise 140 m'dir)."
+      }
+    },
+    {
+      "id": "F2E-L03",
+      "badge": "Bölüm 3 • Sürat ve Hız",
+      "title": "Sürat ve Hız Kavramları (m/s ve km/h)",
+      "curiosityHook": "Arabanın ön panelindeki gösterge hızı mı yoksa sürati mi ölçer? Neden ikisi aynı şey değildir?",
+      "bodyHtml": "<p>Günlük hayatta çoğu kez birbirinin yerine kullanılsa da fizikte <strong>sürat</strong> ve <strong>hız</strong> farklı kavramlardır. Her ikisinin de SI birimi oran biçiminde <strong>m/s</strong> (günlük yaşamda <strong>km/h</strong>) olarak yazılır.</p><ul><li><strong>Sürat (Skaler):</strong> Birim zamanda alınan yoldur → $\\text{Sürat} = \\text{Alınan Yol} / \\text{Zaman}$. Araba göstergesi yön bildirmediği için <strong>sürati</strong> ölçer!</li><li><strong>Hız (Vektörel):</strong> Birim zamandaki yer değiştirmedir → $\\text{Hız} = \\text{Yer Değiştirme} / \\text{Zaman}$. Mutlaka yön bilgisi içerir (ör. 15 m/s Doğu).</li></ul><p><strong>Çözümlü Örnek:</strong> 30 m Doğu'ya ve 40 m Kuzey'e toplam 10 saniyede giden koşucunun:<br>• Ortalama sürati = $70\\text{ m} / 10\\text{ s} = 7\\text{ m/s}$.<br>• Ortalama hız büyüklüğü = $50\\text{ m} / 10\\text{ s} = 5\\text{ m/s}$.</p>",
+      "formulaBoxHtml": "Sürat (skaler) = Alınan Yol / Zaman (m/s) &nbsp;|&nbsp; Hız (vektörel) = Yer Değiştirme / Zaman (m/s)",
+      "activity": {
+        "type": "mcq",
+        "prompt": "400 m çevreli dairesel pistte 1 tam turu 50 saniyede tamamlayıp başlangıç çizgisine dönen atletin ortalama sürati ve ortalama hızı nedir?",
+        "options": [
+          "Sürat = 8 m/s, Hız = 0 m/s",
+          "Sürat = 8 m/s, Hız = 8 m/s",
+          "Sürat = 0 m/s, Hız = 8 m/s",
+          "Sürat = 20 m/s, Hız = 0 m/s"
+        ],
+        "answerIndex": 0,
+        "explanation": "Alınan yol 400 m → sürat = 400 / 50 = 8 m/s. Yer değiştirme 0 m → hız = 0 / 50 = 0 m/s."
+      }
+    },
+    {
+      "id": "F2E-L04",
+      "badge": "Bölüm 4 • Hareket Türleri",
+      "title": "Hareket Türleri: Öteleme, Dönme ve Titreşim",
+      "curiosityHook": "Bir bisiklet yolda ilerlerken tekerlekleri yalnızca dönme hareketi mi yapar, yoksa aynı anda ileriye doğru ötelenir mi?",
+      "bodyHtml": "<p>Evrendeki hareketler temel olarak <strong>3 ana türe</strong> ayrılır (ve bir cisim aynı anda birden fazla hareket türü yapabilir):</p><ol><li><strong>Öteleme Hareketi:</strong> Cismin tüm noktalarının aynı doğrultuda ve aynı miktarda ilerlemesidir (ör. düz rayda kayan asansör kabini, düz yolda kayan kızak).</li><li><strong>Dönme Hareketi:</strong> Cismin sabit bir eksen etrafında dairesel yörünge izlemesidir (ör. saat yelkovanı, dönme dolap, rüzgâr türbini kanatları).</li><li><strong>Titreşim (Salınım) Hareketi:</strong> Cismin sabit bir denge konumu etrafında tekrarlanan ileri–geri hareketidir (ör. gitar teli, salıncak, kalp atışı, atomların termal titreşimi).</li></ol>",
       "annotatedDiagram": {
-        "title": "🔍 Hareket Türleri Etkileşimli Şeması",
+        "title": "🔍 Hareket Türleri Etkileşimli Şeması (Keşfet + Etiket Testi)",
         "image": "assets/img/g9_fiz_u2e.webp",
         "hotspots": [
           {
@@ -41,13 +90,13 @@
             "x": 52,
             "y": 40,
             "label": "Dönme Hareketi",
-            "detail": "Cisim sabit bir eksen etrafında dairesel yol izler (ör. dönme dolap)."
+            "detail": "Cisim sabit bir merkez/eksen etrafında tur atar."
           },
           {
             "x": 78,
             "y": 54,
             "label": "Titreşim Hareketi",
-            "detail": "Denge konumu etrafında tekrarlanan ileri–geri hareket (ör. gitar teli)."
+            "detail": "Denge konumu etrafında ileri–geri salınım (ör. gitar teli)."
           },
           {
             "x": 50,
@@ -59,22 +108,43 @@
       },
       "activity": {
         "type": "mcq",
-        "prompt": "Bir koşucu 30 m Doğu'ya, ardından 40 m Kuzey'e toplam 10 saniyede koşuyor. Koşucunun ortalama sürati ve ortalama hızının büyüklüğü sırasıyla kaç m/s'dir?",
+        "prompt": "Gitar teli ve salıncak sırasıyla hangi temel hareket türünü yapar?",
         "options": [
-          "7 m/s ve 5 m/s",
-          "5 m/s ve 7 m/s",
-          "7 m/s ve 7 m/s",
-          "3 m/s ve 4 m/s"
+          "Her ikisi de titreşim (salınım)",
+          "Öteleme ve dönme",
+          "Dönme ve öteleme",
+          "Titreşim ve öteleme"
         ],
         "answerIndex": 0,
-        "explanation": "Alınan yol = 30 + 40 = 70 m → sürat = 70/10 = 7 m/s. Yer değiştirme = 50 m (30–40–50 üçgeni) → hız büyüklüğü = 50/10 = 5 m/s."
+        "explanation": "Her ikisi de sabit bir denge konumu etrafında ileri–geri salındığı için titreşim hareketidir."
       }
     },
     {
-      "id": "FIZ2E-L2",
+      "id": "F2E-L05",
+      "badge": "Bölüm 5 • Günlük Yaşam Tablosu",
+      "title": "Günlük Yaşam ve Doğada Hareket Türleri Karşılaştırması",
+      "curiosityHook": "Dünya'mız Güneş etrafında dolanırken aynı anda kendi ekseni etrafında döner; peki günlük hayatımızdaki hangi nesneler bileşik hareket yapar?",
+      "bodyHtml": "<p>Aşağıdaki özet tablo sınavlarda en sık karşılaşılan hareket örneklerini tek bakışta sınıflandırır:</p>",
+      "tableHtml": "<table class='data-table'><thead><tr><th>Örnek Cisim / Olay</th><th>Öteleme</th><th>Dönme</th><th>Titreşim</th></tr></thead><tbody><tr><td>Düz yolda kayan kızak / asansör</td><td>✅ Evet</td><td>—</td><td>—</td></tr><tr><td>Saat akrebi ve yelkovanı</td><td>—</td><td>✅ Evet</td><td>—</td></tr><tr><td>Gitar teli / davul zarı / salıncak</td><td>—</td><td>—</td><td>✅ Evet</td></tr><tr><td>Yolda yuvarlanan bisiklet tekerleği</td><td>✅ Evet</td><td>✅ Evet</td><td>—</td></tr><tr><td>Uçan arının kanatları ve gövdesi</td><td>✅ Evet</td><td>—</td><td>✅ Evet</td></tr></tbody></table>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Aşağıdaki örneklerden hangisi HEM öteleme HEM DE dönme hareketini birlikte yapar?",
+        "options": [
+          "Yolda yuvarlanan futbol topu",
+          "Sabit duvardaki saat yelkovanı",
+          "Düz rayda kayan asansör",
+          "Gitarın titreşen teli"
+        ],
+        "answerIndex": 0,
+        "explanation": "Yuvarlanan futbol topu kendi ekseni etrafında dönerken aynı zamanda ileriye doğru ötelenir."
+      }
+    },
+    {
+      "id": "F2E-L06",
+      "badge": "Bölüm 6 • Gömülü PhET Laboratuvarı",
       "title": "Gömülü PhET Laboratuvarı: Hareket ve Sürat (m/s) Gözlemi",
-      "subtitle": "Sürtünmesiz ortamda sabit hızlı öteleme hareketini gözlemle!",
-      "story": "Aşağıdaki gömülü PhET simülasyonunda 'Hareket' (Motion) sekmesini aç. Üstten 'Değerler' ve 'Hız' göstergelerini işaretle ve kutuya kısa süreli itme uygulayıp bıraktıktan sonraki hareketi incele.",
+      "curiosityHook": "Sürtünmesiz ortamda bir kutuyu itip bıraktığında kutu hemen durur mu, yoksa sabit m/s süratiyle öteleme hareketine devam mı eder?",
+      "bodyHtml": "<p>Aşağıdaki gömülü PhET simülasyonunda alttan <strong>'Hareket'</strong> (Motion) sekmesini aç. Sağ üstten <em>'Değerler'</em> ve <em>'Hız'</em> göstergelerini işaretle ve aşağıdaki 3 gözlem görevini doğrula!</p>",
       "externalLab": {
         "provider": "PhET Interactive Simulations (Türkçe)",
         "title": "PhET Kuvvetler ve Hareket — Hareket Sekmesi",
@@ -82,54 +152,61 @@
         "embedUrl": "https://phet.colorado.edu/sims/html/forces-and-motion-basics/latest/forces-and-motion-basics_tr.html",
         "embeddable": true,
         "height": 500,
-        "prompt": "Gömülü PhET ekranında alttan 'Hareket' sekmesine geç. Sağ üstten 'Değerler' ve 'Hız' kutucuklarını aç, ardından şu 2 gözlem görevini doğrula:",
+        "prompt": "Gömülü PhET ekranında alttan 'Hareket' sekmesine geç. 'Değerler' ve 'Hız' kutucuklarını açıp 3 gözlemi doğrula:",
         "missions": [
           {
             "type": "mcq",
-            "prompt": "50 kg'lık kutuyu sağa doğru itip hız göstergesi 10 m/s civarına gelince itmeyi tamamen bıraktığında (kuvvet = 0 N), sürtünmesiz kaykay üzerindeki kutu ne yapar?",
+            "prompt": "50 kg'lık kutuyu sağa itip hız göstergesi yaklaşık 10 m/s olunca itmeyi bıraktığında (kuvvet = 0 N), sürtünmesiz kaykay üzerindeki kutu ne yapar?",
             "options": [
               "Sabit hızla (m/s değeri değişmeden) öteleme hareketine devam eder",
               "Hemen anında durur",
-              "Geriye doğru döner"
+              "Kendiliğinden geri döner"
             ],
             "answerIndex": 0
           },
           {
             "type": "mcq",
-            "prompt": "Kaykayın tekerlekleri bu hareket sırasında hangi hareket türlerini birlikte yapar?",
+            "prompt": "Kaykayın tekerlekleri ilerlerken hangi iki hareket türünü birlikte yapar?",
             "options": [
               "Hem öteleme hem dönme",
               "Yalnızca titreşim",
               "Yalnızca dönme"
             ],
             "answerIndex": 0
+          },
+          {
+            "type": "mcq",
+            "prompt": "Kutunun üzerinde oturan hayali bir gözlemciye göre kutu nasıl görünür?",
+            "options": [
+              "Durgun (referans noktası kutunun kendisidir)",
+              "10 m/s hızla hareketli",
+              "Dönme hareketi yapıyor"
+            ],
+            "answerIndex": 0
           }
         ]
       },
       "activity": {
-        "type": "mcq",
-        "prompt": "Bir salıncakta sallanan çocuğun yaptığı temel hareket türü hangisidir?",
-        "options": [
-          "Öteleme",
-          "Titreşim (salınım)",
-          "Tam tur dönme",
-          "Doğrusal öteleme"
-        ],
-        "answerIndex": 1,
-        "explanation": "Salıncak denge konumu etrafında ileri–geri gidip geldiği için titreşim (salınım) hareketi yapar."
+        "type": "numeric",
+        "prompt": "Sabit 15 m/s süratle ilerleyen bir kaykay 8 saniyede kaç metre yol alır?",
+        "answer": 120,
+        "tolerance": 0.1,
+        "explanation": "Alınan yol = 15 m/s × 8 s = 120 m."
       }
     },
     {
-      "id": "FIZ2E-L3",
+      "id": "F2E-L07",
+      "badge": "🧩 Ders Oyunu",
       "title": "Ders Oyunu: Hareket Türleri Şema Yapbozu",
-      "subtitle": "Günlük yaşam örneklerini doğru hareket türleriyle eşleştir!",
+      "curiosityHook": "Günlük yaşam örneklerini doğru hareket türleriyle eşleştirerek dersi tamamla!",
+      "bodyHtml": "<p>4 hareket örneğini doğru kavram yuvalarına yerleştir ve ders rozetini kazan!</p>",
       "activity": {
         "type": "sandboxGame",
         "title": "🧩 Hareket Türleri Şema Yapbozu",
         "subtitle": "4 hareket örneğini doğru kavramlarla eşleştir!",
         "src": "games/diagram-puzzle.html?data=../data/games/g9-fiz-u2e-puzzle.json",
         "height": 500,
-        "xp": 45,
+        "xp": 50,
         "coins": 25
       }
     }

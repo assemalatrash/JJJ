@@ -3,50 +3,115 @@
     "unitKey": "G9-FIZ-U2B",
     "grade": "9",
     "subjectId": "FIZ",
+    "subject": "Fizik",
     "subjectName": "Fizik",
+    "lang": "tr",
     "title": "2.2 Alıştırmalar ve Skaler–Vektörel Labirent",
     "unitTitle": "2.2 Skaler ve Vektörel Nicelikler",
-    "version": "5.1.0"
+    "version": "5.2.0"
   },
   "slides": [
     {
-      "id": "FIZ2B-P1",
-      "title": "Alıştırma 1: Temel Nicelikler Skaler midir?",
+      "id": "F2B-P01",
+      "badge": "Alıştırma 1 • Çapraz Matris",
+      "title": "Temel Niceliklerin Yön Özellikleri",
+      "funIntro": "2×2 sınıflandırma tablosunu hatırla!",
       "activity": {
         "type": "mcq",
         "prompt": "SI sistemindeki 7 temel niceliğin tamamı için hangi yargı DOĞRUDUR?",
         "options": [
           "Tamamı skalerdir",
           "Tamamı vektöreldir",
-          "Yarısı skaler yarısı vektöreldir",
-          "Yalnızca kütle skalerdir"
+          "Yalnızca uzunluk vektöreldir",
+          "Kuvvet temel ve vektöreldir"
         ],
         "answerIndex": 0,
-        "explanation": "7 temel niceliğin tamamı (kütle, ışık şiddeti, sıcaklık, akım şiddeti, madde miktarı, uzunluk, zaman) skalerdir."
+        "explanation": "7 temel niceliğin tamamı yönsüzdür, yani skalerdir."
       }
     },
     {
-      "id": "FIZ2B-P2",
-      "title": "Alıştırma 2: Aynı ve Zıt Yönlü Net Kuvvet",
+      "id": "F2B-P02",
+      "badge": "Alıştırma 2 • Eşleştirme",
+      "title": "Skaler ve Vektörel İkizleri Ayırt Et",
+      "funIntro": "Fizikte birbirine çok benzeyen ama biri skaler diğeri vektörel olan kavramları eşleştir!",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Kavramları doğru nitelikleriyle eşleştiriniz:",
+        "pairs": [
+          {
+            "left": "Sürat (20 m/s)",
+            "right": "Türetilmiş • Skaler"
+          },
+          {
+            "left": "Hız (20 m/s Doğu)",
+            "right": "Türetilmiş • Vektörel"
+          },
+          {
+            "left": "Kütle (60 kg)",
+            "right": "Temel • Skaler"
+          },
+          {
+            "left": "Ağırlık (600 N Aşağı)",
+            "right": "Vektörel Kuvvet"
+          }
+        ]
+      }
+    },
+    {
+      "id": "F2B-P03",
+      "badge": "Alıştırma 3 • Net Kuvvet",
+      "title": "Aynı Doğrultuda Net Kuvvet Hesabı",
+      "funIntro": "Aynı yönlüleri topla, zıt yönlüyü çıkar!",
       "activity": {
         "type": "numeric",
-        "prompt": "Bir kutuya Doğu yönünde 35 N ve 25 N, Batı yönünde ise 15 N kuvvet uygulanıyor. Net kuvvetin büyüklüğü kaç N olur?",
-        "answer": 45,
+        "prompt": "Bir kızağa Doğu yönünde 45 N ve 20 N, Batı yönünde 30 N kuvvet etki ediyor. Net kuvvetin büyüklüğü kaç N'dur?",
+        "answer": 35,
         "tolerance": 0.1,
-        "explanation": "Doğu toplamı 35 + 25 = 60 N; zıt yönlü 15 N çıkarılır → 60 − 15 = 45 N Doğu."
+        "explanation": "Doğu: 45 + 20 = 65 N; Batı: 30 N → 65 − 30 = 35 N Doğu."
       }
     },
     {
-      "id": "FIZ2B-P3",
+      "id": "F2B-P04",
+      "badge": "Alıştırma 4 • Boşluk Doldurma",
+      "title": "Zıt Vektör Tanımını Tamamla",
+      "funIntro": "Uygun kelimeyi seç.",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "Doğrultuları ve büyüklükleri aynı, ancak ___ birbirine ters olan vektörlere zıt vektörler denir.",
+        "wordBank": [
+          "yönleri",
+          "birimleri",
+          "kütleleri",
+          "sıcaklıkları"
+        ],
+        "answer": "yönleri",
+        "explanation": "Zıt vektörlerin doğrultu ve şiddetleri aynı, yönleri terstir."
+      }
+    },
+    {
+      "id": "F2B-P05",
+      "badge": "Alıştırma 5 • Doğru / Yanlış",
+      "title": "Vektör Taşıma Kuralı",
+      "funIntro": "Serbest vektör kuralını test et!",
+      "activity": {
+        "type": "tf",
+        "prompt": "Bir vektör doğrultusu, yönü ve büyüklüğü değiştirilmeden başka bir noktaya taşınırsa aynı vektör olarak kalır.",
+        "answer": true,
+        "explanation": "Doğru! Paralel taşıma vektörün eşitliğini bozmaz."
+      }
+    },
+    {
+      "id": "F2B-P06",
+      "badge": "🧭 Final Oyunu",
       "title": "Final Oyunu: Skaler–Vektörel Bilgi Labirenti",
-      "subtitle": "3 kapıyı çözerek labirentten çık!",
+      "funIntro": "3 bilgi kapısını açarak labirentten çık!",
       "activity": {
         "type": "sandboxGame",
         "title": "🧭 Skaler–Vektörel Bilgi Labirenti",
         "subtitle": "Doğru anahtarlarla 3 kapıyı aç!",
         "src": "games/knowledge-maze.html?data=../data/games/g9-fiz-u2b-maze.json",
         "height": 580,
-        "xp": 50,
+        "xp": 55,
         "coins": 30
       }
     }
