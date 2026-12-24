@@ -1,0 +1,62 @@
+{
+  "gameType": "meteor_hunter",
+  "unitKey": "G9-FIZ-U2B",
+  "title": "☄️ Skaler–Vektörel Göktaşı Avcısı",
+  "waves": [
+    {
+      "prompt": "Hangisi yalnızca sayı ve birimle anlatılan SKALER niceliktir?",
+      "options": [
+        "Kuvvet",
+        "Hız",
+        "Kütle",
+        "Yer değiştirme"
+      ],
+      "answerIndex": 2,
+      "explain": "Kütle (kg) yönsüz skaler bir niceliktir."
+    },
+    {
+      "prompt": "Hangisi yön bilgisi gerektiren VEKTÖREL niceliktir?",
+      "options": [
+        "Sıcaklık",
+        "Zaman",
+        "Ağırlık",
+        "Sürat"
+      ],
+      "answerIndex": 2,
+      "explain": "Ağırlık yerin merkezine doğru yönlü bir kuvvettir."
+    },
+    {
+      "prompt": "7 temel SI niceliğinden kaç tanesi vektöreldir?",
+      "options": [
+        "0",
+        "2",
+        "4",
+        "7"
+      ],
+      "answerIndex": 0,
+      "explain": "7 temel niceliğin tamamı skalerdir (0 vektörel)."
+    },
+    {
+      "prompt": "Doğu'ya 25 N ve Batı'ya 25 N kuvvetlerin ilişkisi nedir?",
+      "options": [
+        "Eşit vektör",
+        "Zıt vektör",
+        "Skaler",
+        "Dik vektör"
+      ],
+      "answerIndex": 1,
+      "explain": "Aynı büyüklük ve doğrultuda ters yönlü vektörler zıt vektörlerdir."
+    },
+    {
+      "prompt": "Doğu'ya 40 N ve Batı'ya 15 N kuvvetlerin net bileşkesi nedir?",
+      "options": [
+        "55 N Doğu",
+        "25 N Doğu",
+        "25 N Batı",
+        "55 N Batı"
+      ],
+      "answerIndex": 1,
+      "explain": "40 − 15 = 25 N Doğu."
+    }
+  ]
+}

@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>☄️ Göktaşı Avcısı — JJJ</title>
+  <script src="../js/svg-radicals.js?v=5.3.0"></script>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: #060919;
+      color: #f8fafc;
+      overflow: hidden;
+      user-select: none;
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+    }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding: 8px 14px;
+      background: linear-gradient(90deg, #0f172a, #1e1b4b);
+      border-bottom: 1.5px solid rgba(56, 189, 248, 0.35);
+      z-index: 10;
+    }
+    .title {
+      font-weight: 900;
+      font-size: 0.96rem;
+      background: linear-gradient(90deg, #38bdf8, #f472b6, #fbbf24);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .stats {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .pill {
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 800;
+      background: rgba(15, 23, 42, 0.85);
+      border: 1px solid rgba(148, 163, 184, 0.3);
+      color: #e2e8f0;
+    }
+    .pill.combo {
+      background: linear-gradient(135deg, #f59e0b, #ef4444);
+      color: #fff;
+      border-color: #fde68a;
+    }
+    .icon-btn {
+      background: rgba(51, 65, 85, 0.8);
+      border: 1px solid rgba(148, 163, 184, 0.35);
+      color: #f8fafc;
+      border-radius: 8px;
+      padding: 4px 9px;
+      cursor: pointer;
+      font-weight: 800;
+      font-size: 0.8rem;
+    }
+    .icon-btn:hover { background: #4f46e5; }
+
+    .prompt-bar {
+      background: linear-gradient(135deg, rgba(30, 41, 59, 0.96), rgba(49, 46, 129, 0.92));
+      border-bottom: 2px solid rgba(129, 140, 248, 0.45);
+      padding: 10px 16px;
+      text-align: center;
+      font-size: 1rem;
+      font-weight: 800;
+      color: #f8fafc;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-height: 52px;
+      z-index: 10;
+    }
+    .wave-badge {
+      background: #0284c7;
+      color: #fff;
+      padding: 3px 9px;
+      border-radius: 8px;
+      font-size: 0.78rem;
+      font-weight: 900;
+      flex-shrink: 0;
+    }
+    .arena-wrap {
+      position: relative;
+      flex: 1;
+      width: 100%;
+      overflow: hidden;
+    }
+    canvas#gameCanvas {
+      width: 100%;
+      height: 100%;
+      display: block;
+      cursor: crosshair;
+    }
+    .toast {
+      position: absolute;
+      bottom: 12px;
+      left: 50%;
+      transform: translateX(-50%);
+      padding: 8px 16px;
+      border-radius: 12px;
+      font-weight: 800;
+      font-size: 0.88rem;
+      max-width: 92%;
+      text-align: center;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.25s ease;
+      z-index: 20;
+    }
+    .toast.show { opacity: 1; }
+    .toast.ok { background: rgba(6, 78, 59, 0.94); border: 1.5px solid #34d399; color: #a7f3d0; }
+    .toast.err { background: rgba(127, 29, 29, 0.94); border: 1.5px solid #f87171; color: #fecaca; }
+
+    .overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(6, 9, 25, 0.86);
+      backdrop-filter: blur(6px);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      padding: 20px;
+      text-align: center;
+      z-index: 30;
+    }
+    .overlay.hidden { display: none; }
+    .overlay h2 { font-size: 1.5rem; font-weight: 900; color: #38bdf8; }
+    .overlay p { max-width: 480px; color: #cbd5e1; font-size: 0.95rem; line-height: 1.45; }
+    .btn-play {
+      background: linear-gradient(135deg, #2563eb, #7c3aed);
+      color: #fff;
+      border: 2px solid #93c5fd;
+      border-radius: 14px;
+      padding: 11px 26px;
+      font-size: 1rem;
+      font-weight: 900;
+      cursor: pointer;
+      box-shadow: 0 8px 24px rgba(59, 130, 246, 0.45);
+      transition: transform 0.15s ease;
+    }
+    .btn-play:hover { transform: scale(1.05); }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="title" id="gTitle">☄️ Göktaşı Avcısı</div>
+    <div class="stats">
+      <span class="pill" id="stHearts">❤️❤️❤️</span>
+      <span class="pill" id="stWave">Dalga: 1 / 5</span>
+      <span class="pill" id="stScore">Puan: 0</span>
+      <span class="pill combo" id="stCombo" style="display:none;">🔥 x2</span>
+      <button type="button" class="icon-btn" id="btnMute">🔊</button>
+      <button type="button" class="icon-btn" id="btnReset">🔄</button>
+    </div>
+  </div>
+  <div class="prompt-bar">
+    <span class="wave-badge" id="waveTag">GÖREV 1</span>
+    <span id="promptText">Doğru cevabı taşıyan göktaşını lazerle vur!</span>
+  </div>
+  <div class="arena-wrap" id="arenaWrap">
+    <canvas id="gameCanvas"></canvas>
+    <div class="toast" id="toast"></div>
+    <div class="overlay" id="startOverlay">
+      <h2 id="ovTitle">☄️ Göktaşı Avcısı: Cevap Avı</h2>
+      <p id="ovDesc">Üstteki sorunun <strong>DOĞRU cevabını</strong> taşıyan göktaşına tıkla veya dokunarak plazma lazerini ateşle! Yanlış göktaşları kalkanına zarar verir. Tüm dalgaları temizle ve istasyonu koru!</p>
+      <button type="button" class="btn-play" id="btnStart">🚀 Görevi Başlat</button>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      "use strict";
+      let muted = false;
+      let audioCtx = null;
+      function playSfx(kind) {
+        if (muted) return;
+        try {
+          const Ctx = window.AudioContext || window.webkitAudioContext;
+          if (!Ctx) return;
+          if (!audioCtx) audioCtx = new Ctx();
+          if (audioCtx.state === "suspended") audioCtx.resume();
+          const now = audioCtx.currentTime;
+          if (kind === "laser") {
+            const o = audioCtx.createOscillator(), g = audioCtx.createGain();
+            o.type = "sawtooth"; o.frequency.setValueAtTime(880, now); o.frequency.exponentialRampToValueAtTime(220, now + 0.12);
+            g.gain.setValueAtTime(0.07, now); g.gain.exponentialRampToValueAtTime(0.001, now + 0.13);
+            o.connect(g); g.connect(audioCtx.destination); o.start(); o.stop(now + 0.14);
+          } else if (kind === "hit") {
+            [523, 784, 1046].forEach((f, i) => {
+              const o = audioCtx.createOscillator(), g = audioCtx.createGain();
+              o.type = "triangle"; o.frequency.setValueAtTime(f, now + i * 0.05);
+              g.gain.setValueAtTime(0.09, now + i * 0.05); g.gain.exponentialRampToValueAtTime(0.001, now + i * 0.05 + 0.18);
+              o.connect(g); g.connect(audioCtx.destination); o.start(now + i * 0.05); o.stop(now + i * 0.05 + 0.2);
+            });
+          } else if (kind === "wrong") {
+            const o = audioCtx.createOscillator(), g = audioCtx.createGain();
+            o.type = "sawtooth"; o.frequency.setValueAtTime(170, now); o.frequency.linearRampToValueAtTime(95, now + 0.22);
+            g.gain.setValueAtTime(0.09, now); g.gain.exponentialRampToValueAtTime(0.001, now + 0.24);
+            o.connect(g); g.connect(audioCtx.destination); o.start(); o.stop(now + 0.25);
+          } else if (kind === "win") {
+            [523, 659, 784, 1046, 1318].forEach((f, i) => {
+              const o = audioCtx.createOscillator(), g = audioCtx.createGain();
+              o.type = "triangle"; o.frequency.setValueAtTime(f, now + i * 0.08);
+              g.gain.setValueAtTime(0.1, now + i * 0.08); g.gain.exponentialRampToValueAtTime(0.001, now + i * 0.08 + 0.3);
+              o.connect(g); g.connect(audioCtx.destination); o.start(now + i * 0.08); o.stop(now + i * 0.08 + 0.32);
+            });
+          }
+        } catch (e) {}
+      }
+
+      function fmtRad(s) {
+        const raw = String(s == null ? "" : s);
+        return (window.JJJSvgRadicals && typeof window.JJJSvgRadicals.replaceTokens === "function")
+          ? window.JJJSvgRadicals.replaceTokens(raw) : raw;
+      }
+
+      const canvas = document.getElementById("gameCanvas");
+      const ctx = canvas.getContext("2d");
+      const wrap = document.getElementById("arenaWrap");
+      let W = 720, H = 420;
+
+      function resize() {
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        W = Math.max(320, wrap.clientWidth);
+        H = Math.max(300, wrap.clientHeight);
+        canvas.width = Math.floor(W * dpr);
+        canvas.height = Math.floor(H * dpr);
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      }
+      window.addEventListener("resize", resize);
+      resize();
+
+      const stars = Array.from({ length: 70 }, () => ({
+        x: Math.random() * 1200, y: Math.random() * 600,
+        r: 0.7 + Math.random() * 1.8, sp: 0.2 + Math.random() * 0.7, a: 0.3 + Math.random() * 0.7
+      }));
+
+      let cfg = null, waves = [], waveIdx = 0, running = false, finished = false;
+      let hearts = 3, score = 0, combo = 0, mistakes = 0, startTs = Date.now();
+      let meteors = [], lasers = [], particles = [], rings = [], floatTexts = [];
+      let turretAngle = -Math.PI / 2, shake = 0, shieldFlash = 0, toastTimer = null;
+
+      function showToast(msg, ok) {
+        const el = document.getElementById("toast");
+        el.innerHTML = fmtRad(msg);
+        el.className = "toast show " + (ok ? "ok" : "err");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => el.classList.remove("show"), 2300);
+      }
+
+      function updateHud() {
+        document.getElementById("stHearts").textContent = "❤️".repeat(Math.max(0, hearts)) + "🖤".repeat(Math.max(0, 3 - hearts));
+        document.getElementById("stWave").textContent = `Dalga: ${Math.min(waveIdx + 1, waves.length)} / ${waves.length}`;
+        document.getElementById("stScore").textContent = `Puan: ${score}`;
+        const cEl = document.getElementById("stCombo");
+        if (combo >= 2) { cEl.style.display = "inline-block"; cEl.textContent = `🔥 x${combo}`; }
+        else cEl.style.display = "none";
+      }
+
+      function spawnWave() {
+        if (waveIdx >= waves.length) {
+          endGame(true);
+          return;
+        }
+        const w = waves[waveIdx];
+        document.getElementById("waveTag").textContent = `DALGA ${waveIdx + 1}/${waves.length}`;
+        document.getElementById("promptText").innerHTML = fmtRad(w.prompt);
+        updateHud();
+
+        const opts = w.options || [];
+        const cols = opts.length;
+        const margin = Math.min(72, W * 0.11);
+        const span = Math.max(120, W - margin * 2);
+        const palette = [
+          { fill: "#1e3a8a", rim: "#38bdf8", glow: "rgba(56,189,248,0.45)" },
+          { fill: "#4c1d95", rim: "#a78bfa", glow: "rgba(167,139,250,0.45)" },
+          { fill: "#064e3b", rim: "#34d399", glow: "rgba(52,211,153,0.45)" },
+          { fill: "#7c2d12", rim: "#fb923c", glow: "rgba(251,146,60,0.45)" }
+        ];
+
+        meteors = opts.map((label, i) => {
+          const cx = cols === 1 ? W / 2 : margin + (span * i) / (cols - 1);
+          const rad = Math.max(36, Math.min(48, W / (cols * 3.1)));
+          const pts = [];
+          for (let k = 0; k < 10; k++) {
+            const ang = (k / 10) * Math.PI * 2;
+            const jitter = 0.86 + Math.sin(k * 2.3 + i) * 0.14;
+            pts.push({ a: ang, r: rad * jitter });
+          }
+          return {
+            idx: i,
+            label: String(label),
+            correct: i === Number(w.answerIndex || 0),
+            x: cx,
+            y: -rad - 20 - (i % 2) * 34,
+            r: rad,
+            vy: 0.42 + waveIdx * 0.06,
+            vx: (Math.random() - 0.5) * 0.16,
+            rot: Math.random() * Math.PI * 2,
+            vrot: (Math.random() - 0.5) * 0.015,
+            pal: palette[i % palette.length],
+            pts,
+            alive: true
+          };
+        });
+      }
+
+      function explode(x, y, color, count) {
+        rings.push({ x, y, r: 10, maxR: 85, color, life: 1 });
+        for (let i = 0; i < count; i++) {
+          const ang = Math.random() * Math.PI * 2;
+          const spd = 1.5 + Math.random() * 5.5;
+          particles.push({
+            x, y, vx: Math.cos(ang) * spd, vy: Math.sin(ang) * spd,
+            r: 2 + Math.random() * 4, color, life: 1
+          });
+        }
+      }
+
+      function fireAt(tx, ty) {
+        if (!running || finished) return;
+        const sx = W / 2, sy = H - 38;
+        turretAngle = Math.atan2(ty - sy, tx - sx);
+        playSfx("laser");
+        lasers.push({ x1: sx, y1: sy, x2: tx, y2: ty, life: 1 });
+
+        // Check meteor hit (generous hitbox)
+        let hit = null;
+        for (const m of meteors) {
+          if (!m.alive) continue;
+          const d = Math.hypot(tx - m.x, ty - m.y);
+          if (d <= m.r + 16) { hit = m; break; }
+        }
+        if (!hit) return;
+
+        hit.alive = false;
+        if (hit.correct) {
+          combo++;
+          const pts = 100 + combo * 25;
+          score += pts;
+          playSfx("hit");
+          explode(hit.x, hit.y, "#34d399", 30);
+          floatTexts.push({ x: hit.x, y: hit.y, text: `+${pts}`, color: "#6ee7b7", life: 1 });
+          const explain = (waves[waveIdx] && waves[waveIdx].explain) || "Doğru hedef imha edildi!";
+          showToast(`✅ Harika! ${explain}`, true);
+          meteors.forEach(m => { if (m.alive) { explode(m.x, m.y, "#64748b", 8); m.alive = false; } });
+          waveIdx++;
+          try { window.parent.postMessage({ type: "JJJ_MISSION_STEP", done: waveIdx, total: waves.length }, "*"); } catch (e) {}
+          updateHud();
+          setTimeout(() => { if (running) spawnWave(); }, 850);
+        } else {
+          combo = 0;
+          mistakes++;
+          hearts = Math.max(0, hearts - 1);
+          shake = 12;
+          playSfx("wrong");
+          explode(hit.x, hit.y, "#f87171", 20);
+          floatTexts.push({ x: hit.x, y: hit.y, text: "−1 ❤️", color: "#fca5a5", life: 1 });
+          showToast("❌ Yanlış göktaşı! Doğru cevabı taşıyan göktaşını hedefle.", false);
+          updateHud();
+          if (hearts <= 0) {
+            endGame(false);
+          }
+        }
+      }
+
+      function endGame(won) {
+        running = false;
+        finished = true;
+        const dur = Math.max(1, Math.round((Date.now() - startTs) / 1000));
+        const ov = document.getElementById("startOverlay");
+        ov.classList.remove("hidden");
+        if (won) {
+          playSfx("win");
+          const starsTxt = mistakes === 0 ? "⭐⭐⭐" : (mistakes <= 2 ? "⭐⭐" : "⭐");
+          document.getElementById("ovTitle").textContent = `🏆 Görev Tamamlandı! ${starsTxt}`;
+          document.getElementById("ovDesc").innerHTML = `Tüm <strong>${waves.length} dalgayı</strong> başarıyla temizledin!<br>Puan: <strong>${score}</strong> • Süre: <strong>${dur} sn</strong> • Hata: <strong>${mistakes}</strong>`;
+          document.getElementById("btnStart").textContent = "🔄 Tekrar Oyna";
+          try {
+            window.parent.postMessage({ type: "JJJ_MISSION_COMPLETE", score: 100, summary: `${waves.length} dalga temizlendi!` }, "*");
+            window.parent.postMessage({ type: "JJJ_GAME_TELEMETRY", gameType: "meteor_hunter", unitKey: (cfg && cfg.unitKey) || "", score, durationSec: dur, mistakes, missionsDone: waves.length, totalMissions: waves.length }, "*");
+          } catch (e) {}
+        } else {
+          document.getElementById("ovTitle").textContent = "🛡️ Kalkan Tükendi!";
+          document.getElementById("ovDesc").innerHTML = `Dalga <strong>${waveIdx + 1}/${waves.length}</strong> aşamasında kalkan enerjin bitti. Puan: <strong>${score}</strong>. Tekrar dene ve tüm dalgaları temizle!`;
+          document.getElementById("btnStart").textContent = "🚀 Yeniden Başla";
+        }
+      }
+
+      function startGame() {
+        hearts = 3; score = 0; combo = 0; mistakes = 0; waveIdx = 0;
+        running = true; finished = false; startTs = Date.now();
+        meteors = []; lasers = []; particles = []; rings = []; floatTexts = [];
+        document.getElementById("startOverlay").classList.add("hidden");
+        spawnWave();
+      }
+
+      function draw() {
+        ctx.save();
+        if (shake > 0.2) {
+          ctx.translate((Math.random() - 0.5) * shake, (Math.random() - 0.5) * shake);
+          shake *= 0.85;
+        }
+        // Deep space gradient
+        const bg = ctx.createLinearGradient(0, 0, 0, H);
+        bg.addColorStop(0, "#050816");
+        bg.addColorStop(0.65, "#0d1330");
+        bg.addColorStop(1, "#172047");
+        ctx.fillStyle = bg;
+        ctx.fillRect(0, 0, W, H);
+
+        // Stars
+        for (const s of stars) {
+          s.y += s.sp;
+          if (s.y > H) { s.y = -4; s.x = Math.random() * W; }
+          ctx.fillStyle = `rgba(226, 232, 240, ${s.a})`;
+          ctx.beginPath();
+          ctx.arc(s.x % W, s.y, s.r, 0, Math.PI * 2);
+          ctx.fill();
+        }
+
+        // Orbital Shield Dome at bottom
+        const domeY = H + 75;
+        ctx.beginPath();
+        ctx.arc(W / 2, domeY, 130, Math.PI * 1.15, Math.PI * 1.85);
+        ctx.strokeStyle = shieldFlash > 0 ? `rgba(248, 113, 113, ${0.4 + shieldFlash})` : "rgba(56, 189, 248, 0.55)";
+        ctx.lineWidth = 4;
+        ctx.stroke();
+        if (shieldFlash > 0) shieldFlash *= 0.9;
+
+        // Meteors update + draw
+        let missedCorrect = false;
+        for (const m of meteors) {
+          if (!m.alive) continue;
+          if (running) {
+            m.y += m.vy;
+            m.x += m.vx;
+            if (m.x < m.r + 10 || m.x > W - m.r - 10) m.vx *= -1;
+            m.rot += m.vrot;
+            if (m.y > H - 56) {
+              m.alive = false;
+              if (m.correct) missedCorrect = true;
+            }
+          }
+          // Fiery trail
+          const tr = ctx.createLinearGradient(m.x, m.y - m.r * 2.1, m.x, m.y);
+          tr.addColorStop(0, "rgba(251, 146, 60, 0)");
+          tr.addColorStop(1, m.pal.glow);
+          ctx.fillStyle = tr;
+          ctx.beginPath();
+          ctx.moveTo(m.x - m.r * 0.65, m.y);
+          ctx.lineTo(m.x, m.y - m.r * 2.1);
+          ctx.lineTo(m.x + m.r * 0.65, m.y);
+          ctx.closePath();
+          ctx.fill();
+
+          // Textured rock polygon
+          ctx.save();
+          ctx.translate(m.x, m.y);
+          ctx.rotate(m.rot);
+          ctx.beginPath();
+          m.pts.forEach((pt, idx) => {
+            const px = Math.cos(pt.a) * pt.r, py = Math.sin(pt.a) * pt.r;
+            if (idx === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py);
+          });
+          ctx.closePath();
+          ctx.fillStyle = m.pal.fill;
+          ctx.fill();
+          ctx.lineWidth = 2.6;
+          ctx.strokeStyle = m.pal.rim;
+          ctx.stroke();
+          ctx.restore();
+
+          // Crisp answer badge inside meteor (upright & easy to read)
+          ctx.fillStyle = "rgba(15, 23, 42, 0.88)";
+          ctx.beginPath();
+          const bw = Math.max(m.r * 1.65, ctx.measureText(m.label).width + 20);
+          const bh = 28;
+          ctx.roundRect(m.x - bw / 2, m.y - bh / 2, bw, bh, 9);
+          ctx.fill();
+          ctx.strokeStyle = m.pal.rim;
+          ctx.lineWidth = 1.4;
+          ctx.stroke();
+
+          ctx.fillStyle = "#ffffff";
+          ctx.font = "800 13.5px 'Segoe UI', system-ui, sans-serif";
+          ctx.textAlign = "center";
+          ctx.textBaseline = "middle";
+          ctx.fillText(m.label, m.x, m.y + 0.5);
+        }
+
+        if (missedCorrect && running) {
+          combo = 0;
+          mistakes++;
+          hearts = Math.max(0, hearts - 1);
+          shieldFlash = 0.8;
+          shake = 10;
+          playSfx("wrong");
+          showToast("🛡️ Doğru göktaşı kalkana çarptı! Dalga yeniden geliyor...", false);
+          updateHud();
+          if (hearts <= 0) endGame(false);
+          else spawnWave();
+        }
+
+        // Lasers
+        lasers = lasers.filter(l => l.life > 0.05);
+        for (const l of lasers) {
+          ctx.strokeStyle = `rgba(56, 189, 248, ${l.life})`;
+          ctx.lineWidth = 5 * l.life;
+          ctx.beginPath();
+          ctx.moveTo(l.x1, l.y1);
+          ctx.lineTo(l.x2, l.y2);
+          ctx.stroke();
+          ctx.strokeStyle = `rgba(255, 255, 255, ${l.life})`;
+          ctx.lineWidth = 2 * l.life;
+          ctx.stroke();
+          l.life -= 0.14;
+        }
+
+        // Shockwave rings
+        rings = rings.filter(r => r.life > 0.04);
+        for (const r of rings) {
+          r.r += (r.maxR - r.r) * 0.18;
+          r.life -= 0.06;
+          ctx.strokeStyle = r.color;
+          ctx.globalAlpha = r.life;
+          ctx.lineWidth = 3;
+          ctx.beginPath();
+          ctx.arc(r.x, r.y, r.r, 0, Math.PI * 2);
+          ctx.stroke();
+          ctx.globalAlpha = 1;
+        }
+
+        // Particles
+        particles = particles.filter(p => p.life > 0.03);
+        for (const p of particles) {
+          p.x += p.vx; p.y += p.vy; p.life -= 0.03;
+          ctx.globalAlpha = p.life;
+          ctx.fillStyle = p.color;
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+          ctx.fill();
+        }
+        ctx.globalAlpha = 1;
+
+        // Floating score texts
+        floatTexts = floatTexts.filter(f => f.life > 0.04);
+        for (const f of floatTexts) {
+          f.y -= 1.2; f.life -= 0.025;
+          ctx.globalAlpha = f.life;
+          ctx.fillStyle = f.color;
+          ctx.font = "900 18px 'Segoe UI', system-ui, sans-serif";
+          ctx.textAlign = "center";
+          ctx.fillText(f.text, f.x, f.y);
+        }
+        ctx.globalAlpha = 1;
+
+        // Plasma Turret at bottom center
+        const tx = W / 2, ty = H - 32;
+        ctx.save();
+        ctx.translate(tx, ty);
+        ctx.rotate(turretAngle + Math.PI / 2);
+        ctx.fillStyle = "#38bdf8";
+        ctx.fillRect(-5, -26, 10, 24);
+        ctx.fillStyle = "#e0f2fe";
+        ctx.fillRect(-2, -28, 4, 14);
+        ctx.restore();
+        ctx.beginPath();
+        ctx.arc(tx, ty, 18, Math.PI, 0);
+        ctx.fillStyle = "#1e3a8a";
+        ctx.fill();
+        ctx.strokeStyle = "#60a5fa";
+        ctx.lineWidth = 2.5;
+        ctx.stroke();
+
+        ctx.restore();
+        requestAnimationFrame(draw);
+      }
+
+      canvas.addEventListener("mousemove", e => {
+        const rect = canvas.getBoundingClientRect();
+        turretAngle = Math.atan2(e.clientY - rect.top - (H - 32), e.clientX - rect.left - W / 2);
+      });
+      canvas.addEventListener("pointerdown", e => {
+        const rect = canvas.getBoundingClientRect();
+        fireAt(e.clientX - rect.left, e.clientY - rect.top);
+      });
+      document.getElementById("btnStart").onclick = startGame;
+      document.getElementById("btnReset").onclick = startGame;
+      document.getElementById("btnMute").onclick = () => {
+        muted = !muted;
+        document.getElementById("btnMute").textContent = muted ? "🔇" : "🔊";
+      };
+
+      const params = new URLSearchParams(window.location.search);
+      const dataUrl = params.get("data");
+      function initWith(d) {
+        cfg = d || {};
+        waves = cfg.waves || cfg.gates || [
+          { prompt: "2³ + 5⁰ işleminin sonucu kaçtır?", options: ["8", "9", "7", "13"], answerIndex: 1, explain: "8 + 1 = 9." }
+        ];
+        document.getElementById("gTitle").textContent = cfg.title || "☄️ Göktaşı Avcısı";
+        document.getElementById("ovTitle").textContent = cfg.title || "☄️ Göktaşı Avcısı";
+        updateHud();
+      }
+      if (dataUrl) {
+        fetch(dataUrl).then(r => r.json()).then(initWith).catch(() => initWith({}));
+      } else {
+        initWith({});
+      }
+      requestAnimationFrame(draw);
+    })();
+  </script>
+</body>
+</html>

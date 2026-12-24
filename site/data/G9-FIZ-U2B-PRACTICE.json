@@ -8,7 +8,7 @@
     "lang": "tr",
     "title": "2.2 Alıştırmalar ve Skaler–Vektörel Labirent",
     "unitTitle": "2.2 Skaler ve Vektörel Nicelikler",
-    "version": "5.2.0"
+    "version": "5.3.0"
   },
   "slides": [
     {
@@ -27,7 +27,8 @@
         ],
         "answerIndex": 0,
         "explanation": "7 temel niceliğin tamamı yönsüzdür, yani skalerdir."
-      }
+      },
+      "svgHtml": "<svg viewBox=\"0 0 680 112\" width=\"100%\" style=\"max-width:680px;display:block;margin:10px auto;border-radius:16px;box-shadow:0 8px 24px rgba(15,23,42,0.12);\" role=\"img\" aria-label=\"Temel Niceliklerin Yön Özellikleri\">\n      <defs><linearGradient id=\"gp_F2B-P01\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0%\" stop-color=\"#0f172a\"/><stop offset=\"100%\" stop-color=\"#0284c7\"/></linearGradient></defs>\n      <rect width=\"680\" height=\"112\" rx=\"14\" fill=\"url(#gp_F2B-P01)\"/>\n      <circle cx=\"56\" cy=\"56\" r=\"30\" fill=\"rgba(255,255,255,0.14)\" stroke=\"rgba(255,255,255,0.35)\" stroke-width=\"2\"/>\n      <text x=\"56\" y=\"65\" text-anchor=\"middle\" font-size=\"26\">🔬</text>\n      <text x=\"104\" y=\"44\" fill=\"#93c5fd\" font-size=\"12\" font-weight=\"800\">Alıştırma 1 • Çapraz Matris</text>\n      <text x=\"104\" y=\"72\" fill=\"#ffffff\" font-size=\"16\" font-weight=\"900\">Temel Niceliklerin Yön Özellikleri</text>\n      <rect x=\"556\" y=\"38\" width=\"100\" height=\"34\" rx=\"10\" fill=\"rgba(52,211,153,0.22)\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n      <text x=\"606\" y=\"60\" text-anchor=\"middle\" fill=\"#6ee7b7\" font-size=\"12\" font-weight=\"900\">🎯 Uygulama</text>\n    </svg>"
     },
     {
       "id": "F2B-P02",
@@ -55,7 +56,8 @@
             "right": "Vektörel Kuvvet"
           }
         ]
-      }
+      },
+      "svgHtml": "<svg viewBox=\"0 0 680 112\" width=\"100%\" style=\"max-width:680px;display:block;margin:10px auto;border-radius:16px;box-shadow:0 8px 24px rgba(15,23,42,0.12);\" role=\"img\" aria-label=\"Skaler ve Vektörel İkizleri Ayırt Et\">\n      <defs><linearGradient id=\"gp_F2B-P02\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0%\" stop-color=\"#0f172a\"/><stop offset=\"100%\" stop-color=\"#0284c7\"/></linearGradient></defs>\n      <rect width=\"680\" height=\"112\" rx=\"14\" fill=\"url(#gp_F2B-P02)\"/>\n      <circle cx=\"56\" cy=\"56\" r=\"30\" fill=\"rgba(255,255,255,0.14)\" stroke=\"rgba(255,255,255,0.35)\" stroke-width=\"2\"/>\n      <text x=\"56\" y=\"65\" text-anchor=\"middle\" font-size=\"26\">🔬</text>\n      <text x=\"104\" y=\"44\" fill=\"#93c5fd\" font-size=\"12\" font-weight=\"800\">Alıştırma 2 • Eşleştirme</text>\n      <text x=\"104\" y=\"72\" fill=\"#ffffff\" font-size=\"16\" font-weight=\"900\">Skaler ve Vektörel İkizleri Ayırt Et</text>\n      <rect x=\"556\" y=\"38\" width=\"100\" height=\"34\" rx=\"10\" fill=\"rgba(52,211,153,0.22)\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n      <text x=\"606\" y=\"60\" text-anchor=\"middle\" fill=\"#6ee7b7\" font-size=\"12\" font-weight=\"900\">🎯 Uygulama</text>\n    </svg>"
     },
     {
       "id": "F2B-P03",
@@ -68,7 +70,8 @@
         "answer": 35,
         "tolerance": 0.1,
         "explanation": "Doğu: 45 + 20 = 65 N; Batı: 30 N → 65 − 30 = 35 N Doğu."
-      }
+      },
+      "svgHtml": "<svg viewBox=\"0 0 680 112\" width=\"100%\" style=\"max-width:680px;display:block;margin:10px auto;border-radius:16px;box-shadow:0 8px 24px rgba(15,23,42,0.12);\" role=\"img\" aria-label=\"Aynı Doğrultuda Net Kuvvet Hesabı\">\n      <defs><linearGradient id=\"gp_F2B-P03\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0%\" stop-color=\"#0f172a\"/><stop offset=\"100%\" stop-color=\"#0284c7\"/></linearGradient></defs>\n      <rect width=\"680\" height=\"112\" rx=\"14\" fill=\"url(#gp_F2B-P03)\"/>\n      <circle cx=\"56\" cy=\"56\" r=\"30\" fill=\"rgba(255,255,255,0.14)\" stroke=\"rgba(255,255,255,0.35)\" stroke-width=\"2\"/>\n      <text x=\"56\" y=\"65\" text-anchor=\"middle\" font-size=\"26\">🔬</text>\n      <text x=\"104\" y=\"44\" fill=\"#93c5fd\" font-size=\"12\" font-weight=\"800\">Alıştırma 3 • Net Kuvvet</text>\n      <text x=\"104\" y=\"72\" fill=\"#ffffff\" font-size=\"16\" font-weight=\"900\">Aynı Doğrultuda Net Kuvvet Hesabı</text>\n      <rect x=\"556\" y=\"38\" width=\"100\" height=\"34\" rx=\"10\" fill=\"rgba(52,211,153,0.22)\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n      <text x=\"606\" y=\"60\" text-anchor=\"middle\" fill=\"#6ee7b7\" font-size=\"12\" font-weight=\"900\">🎯 Uygulama</text>\n    </svg>"
     },
     {
       "id": "F2B-P04",
@@ -86,7 +89,8 @@
         ],
         "answer": "yönleri",
         "explanation": "Zıt vektörlerin doğrultu ve şiddetleri aynı, yönleri terstir."
-      }
+      },
+      "svgHtml": "<svg viewBox=\"0 0 680 112\" width=\"100%\" style=\"max-width:680px;display:block;margin:10px auto;border-radius:16px;box-shadow:0 8px 24px rgba(15,23,42,0.12);\" role=\"img\" aria-label=\"Zıt Vektör Tanımını Tamamla\">\n      <defs><linearGradient id=\"gp_F2B-P04\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0%\" stop-color=\"#0f172a\"/><stop offset=\"100%\" stop-color=\"#0284c7\"/></linearGradient></defs>\n      <rect width=\"680\" height=\"112\" rx=\"14\" fill=\"url(#gp_F2B-P04)\"/>\n      <circle cx=\"56\" cy=\"56\" r=\"30\" fill=\"rgba(255,255,255,0.14)\" stroke=\"rgba(255,255,255,0.35)\" stroke-width=\"2\"/>\n      <text x=\"56\" y=\"65\" text-anchor=\"middle\" font-size=\"26\">🔬</text>\n      <text x=\"104\" y=\"44\" fill=\"#93c5fd\" font-size=\"12\" font-weight=\"800\">Alıştırma 4 • Boşluk Doldurma</text>\n      <text x=\"104\" y=\"72\" fill=\"#ffffff\" font-size=\"16\" font-weight=\"900\">Zıt Vektör Tanımını Tamamla</text>\n      <rect x=\"556\" y=\"38\" width=\"100\" height=\"34\" rx=\"10\" fill=\"rgba(52,211,153,0.22)\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n      <text x=\"606\" y=\"60\" text-anchor=\"middle\" fill=\"#6ee7b7\" font-size=\"12\" font-weight=\"900\">🎯 Uygulama</text>\n    </svg>"
     },
     {
       "id": "F2B-P05",
@@ -98,19 +102,20 @@
         "prompt": "Bir vektör doğrultusu, yönü ve büyüklüğü değiştirilmeden başka bir noktaya taşınırsa aynı vektör olarak kalır.",
         "answer": true,
         "explanation": "Doğru! Paralel taşıma vektörün eşitliğini bozmaz."
-      }
+      },
+      "svgHtml": "<svg viewBox=\"0 0 680 112\" width=\"100%\" style=\"max-width:680px;display:block;margin:10px auto;border-radius:16px;box-shadow:0 8px 24px rgba(15,23,42,0.12);\" role=\"img\" aria-label=\"Vektör Taşıma Kuralı\">\n      <defs><linearGradient id=\"gp_F2B-P05\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0%\" stop-color=\"#0f172a\"/><stop offset=\"100%\" stop-color=\"#0284c7\"/></linearGradient></defs>\n      <rect width=\"680\" height=\"112\" rx=\"14\" fill=\"url(#gp_F2B-P05)\"/>\n      <circle cx=\"56\" cy=\"56\" r=\"30\" fill=\"rgba(255,255,255,0.14)\" stroke=\"rgba(255,255,255,0.35)\" stroke-width=\"2\"/>\n      <text x=\"56\" y=\"65\" text-anchor=\"middle\" font-size=\"26\">🔬</text>\n      <text x=\"104\" y=\"44\" fill=\"#93c5fd\" font-size=\"12\" font-weight=\"800\">Alıştırma 5 • Doğru / Yanlış</text>\n      <text x=\"104\" y=\"72\" fill=\"#ffffff\" font-size=\"16\" font-weight=\"900\">Vektör Taşıma Kuralı</text>\n      <rect x=\"556\" y=\"38\" width=\"100\" height=\"34\" rx=\"10\" fill=\"rgba(52,211,153,0.22)\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n      <text x=\"606\" y=\"60\" text-anchor=\"middle\" fill=\"#6ee7b7\" font-size=\"12\" font-weight=\"900\">🎯 Uygulama</text>\n    </svg>"
     },
     {
       "id": "F2B-P06",
       "badge": "🧭 Final Oyunu",
-      "title": "Final Oyunu: Skaler–Vektörel Bilgi Labirenti",
-      "funIntro": "3 bilgi kapısını açarak labirentten çık!",
+      "title": "Final Oyunu: Skaler–Vektörel Göktaşı Avcısı (Aksiyon Oyunu)",
+      "funIntro": "Doğru cevabı taşıyan göktaşını lazerle vur, 5 dalgayı temizle ve yüksek kombo yap!",
       "activity": {
         "type": "sandboxGame",
-        "title": "🧭 Skaler–Vektörel Bilgi Labirenti",
-        "subtitle": "Doğru anahtarlarla 3 kapıyı aç!",
-        "src": "games/knowledge-maze.html?data=../data/games/g9-fiz-u2b-maze.json",
-        "height": 580,
+        "title": "☄️ Skaler–Vektörel Göktaşı Avcısı",
+        "subtitle": "Doğru cevabı taşıyan göktaşını lazerle vur!",
+        "src": "games/meteor-hunter.html?data=../data/games/g9-fiz-u2b-meteor.json",
+        "height": 560,
         "xp": 55,
         "coins": 30
       }

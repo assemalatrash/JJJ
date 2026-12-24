@@ -548,7 +548,51 @@
     render();
   }
 
+
+  function mountMathConjugate(el, cfg) {
+    const cases = [
+      { label: "10 / (√7 − √2)", num: "10", a: 7, b: 2, sign: "-", conjSign: "+", diff: 5, res: "2(√7 + √2)" },
+      { label: "12 / (√7 − √3)", num: "12", a: 7, b: 3, sign: "-", conjSign: "+", diff: 4, res: "3(√7 + √3)" },
+      { label: "8 / (√5 − 1)", num: "8", a: 5, b: 1, sign: "-", conjSign: "+", diff: 4, res: "2(√5 + 1)" },
+      { label: "6 / (√5 + √2)", num: "6", a: 5, b: 2, sign: "+", conjSign: "-", diff: 3, res: "2(√5 − √2)" }
+    ];
+    let ci = 0;
+    function vfrac(top, bot) {
+      return `<span style="display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;margin:0 6px;line-height:1.15;"><span style="padding:0 6px 3px;border-bottom:2px solid currentColor;font-weight:800;">${top}</span><span style="padding:3px 6px 0;font-weight:800;">${bot}</span></span>`;
+    }
+    function render() {
+      const c = cases[ci];
+      const den1 = c.b === 1 ? `√${c.a} ${c.sign} 1` : `√${c.a} ${c.sign} √${c.b}`;
+      const conj = c.b === 1 ? `√${c.a} ${c.conjSign} 1` : `√${c.a} ${c.conjSign} √${c.b}`;
+      el.innerHTML = `
+        <div class="card" style="background:linear-gradient(135deg,#eef2ff,#f0fdfa);border:2px solid #6366f1;padding:16px;margin:12px 0;">
+          <div style="font-weight:900;font-size:1.05rem;color:#312e81;margin-bottom:6px;">${cfg.title || "🧪 Eşlenik Laboratuvarı"}</div>
+          <div style="font-size:0.88rem;color:#475569;margin-bottom:10px;">${cfg.subtitle || "Bir kesir seç ve eşlenik çarpımıyla paydanın nasıl rasyonel tam sayıya dönüştüğünü izle:"}</div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px;">
+            ${cases.map((it, idx) => `<button type="button" class="btn ${idx === ci ? "btn-primary" : "btn-outline"} btn-sm" data-ci="${idx}">${it.label}</button>`).join("")}
+          </div>
+          <div style="background:#fff;border:1.5px solid #cbd5e1;border-radius:12px;padding:14px;display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-size:1.05rem;color:#0f172a;">
+            ${vfrac(c.num, den1)}
+            <strong>×</strong>
+            ${vfrac(`<span style="color:#4f46e5;">${conj}</span>`, `<span style="color:#4f46e5;">${conj}</span>`)}
+            <strong>=</strong>
+            ${vfrac(`${c.num}(${conj})`, `<span style="color:#0f766e5;">${c.a} − ${c.b} = ${c.diff}</span>`)}
+            <strong>=</strong>
+            <span style="background:#dcfce7;color:#166534;padding:6px 12px;border-radius:10px;font-weight:900;border:1.5px solid #86efac;">${c.res}</span>
+          </div>
+        </div>
+      `;
+      el.querySelectorAll("[data-ci]").forEach(b => {
+        b.onclick = () => { ci = Number(b.dataset.ci); render(); };
+      });
+    }
+    render();
+  }
+
   const HANDLERS = {
+    math_conjugate: mountMathConjugate,
+    fiz_si_synthesizer: mountFizSiLab,
+    fiz_fundamental_forces: mountFizForces4,
     exp_sign: mountExpSign,
     exp_common_factor: mountExpCommonFactor,
     exp_power_law: mountExpPowerLaw,
@@ -562,8 +606,9 @@
 
   global.JJJMiniSandbox = {
     mount: function (el, cfg) {
-      if (!el || !cfg || !cfg.kind) return;
-      const fn = HANDLERS[cfg.kind];
+      const k = cfg && (cfg.kind || cfg.mode || cfg.type);
+      if (!el || !k) return;
+      const fn = HANDLERS[k];
       if (fn) fn(el, cfg);
     }
   };

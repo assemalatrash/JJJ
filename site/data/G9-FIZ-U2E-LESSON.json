@@ -10,7 +10,7 @@
     "unitTitle": "2.5 Hareket ve Hareket Türleri",
     "outcomeCode": "FİZ.9.2.6 • FİZ.9.2.7",
     "theme": "Kuvvet ve Hareket",
-    "version": "5.2.0"
+    "version": "5.3.0"
   },
   "slides": [
     {
@@ -30,7 +30,8 @@
         ],
         "answerIndex": 0,
         "explanation": "Aralarındaki konum farkı değişmediği için birbirlerini referans aldıklarında durgun görünürler."
-      }
+      },
+      "svgHtml": "<svg viewBox=\"0 0 680 180\" width=\"100%\" style=\"max-width:680px;display:block;margin:10px auto;border-radius:16px;box-shadow:0 8px 24px rgba(15,23,42,0.12);\" role=\"img\" aria-label=\"Referans Noktası Tren Örneği\">\n      <rect width=\"680\" height=\"180\" rx=\"16\" fill=\"#0f172a\"/>\n      <text x=\"340\" y=\"26\" text-anchor=\"middle\" fill=\"#38bdf8\" font-size=\"14\" font-weight=\"900\">🚆 Referans Noktası: Hareket Neden Görecelidir?</text>\n      <rect x=\"75\" y=\"54\" width=\"320\" height=\"72\" rx=\"14\" fill=\"#1d4ed8\" stroke=\"#60a5fa\" stroke-width=\"2.5\"/>\n      <rect x=\"105\" y=\"68\" width=\"60\" height=\"32\" rx=\"6\" fill=\"#bae6fd\"/><text x=\"135\" y=\"89\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"12\" font-weight=\"900\">Ali</text>\n      <rect x=\"200\" y=\"68\" width=\"60\" height=\"32\" rx=\"6\" fill=\"#bae6fd\"/><text x=\"230\" y=\"89\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"12\" font-weight=\"900\">Ece</text>\n      <circle cx=\"135\" cy=\"130\" r=\"10\" fill=\"#94a3b8\"/><circle cx=\"335\" cy=\"130\" r=\"10\" fill=\"#94a3b8\"/>\n      <path d=\"M406 90 L460 90\" stroke=\"#fbbf24\" stroke-width=\"4.5\"/><polygon points=\"472,90 456,81 456,99\" fill=\"#fbbf24\"/>\n      <text x=\"435\" y=\"76\" text-anchor=\"middle\" fill=\"#fde047\" font-size=\"12\" font-weight=\"900\">60 km/h</text>\n      <circle cx=\"560\" cy=\"82\" r=\"14\" fill=\"#34d399\"/><rect x=\"548\" y=\"98\" width=\"24\" height=\"34\" rx=\"6\" fill=\"#059669\"/>\n      <text x=\"560\" y=\"148\" text-anchor=\"middle\" fill=\"#6ee7b7\" font-size=\"11.5\" font-weight=\"800\">İstasyondaki Gözlemci</text>\n      <text x=\"235\" y=\"164\" text-anchor=\"middle\" fill=\"#e2e8f0\" font-size=\"11.5\">Ali'ye göre Ece: DURGUN • İstasyona göre Ece: HAREKETLİ</text>\n    </svg>"
     },
     {
       "id": "F2E-L02",
@@ -40,7 +41,8 @@
       "bodyHtml": "<ul><li><strong>Konum ($\\vec{x}$):</strong> Cismin seçilen referans noktasına göre yönlü uzaklığıdır (vektörel).</li><li><strong>Yörünge:</strong> Hareketli cismin izlediği geometrik yoldur.</li><li><strong>Alınan Yol ($x$):</strong> Cismin izlediği yörüngenin toplam uzunluğudur (<strong>skaler</strong>, birimi m).</li><li><strong>Yer Değiştirme ($\\Delta\\vec{x}$):</strong> İlk konumdan son konuma çizilen en kısa yönlü doğrudur (<strong>vektörel</strong>, birimi m).</li></ul><p><strong>Çözümlü Örnek:</strong> 400 m pistte 1 tam tur atan koşucunun aldığı yol <strong>400 m</strong>, başlangıç ve bitiş noktası aynı olduğu için yer değiştirmesi <strong>0 m</strong>'dir!</p>",
       "diagram": {
         "type": "motion_path",
-        "title": "🛣️ Alınan Yol (Yörünge) ve Yer Değiştirme Karşılaştırması"
+        "title": "🛣️ Alınan Yol (Yörünge) ve Yer Değiştirme Karşılaştırması",
+        "kind": "motion_path"
       },
       "activity": {
         "type": "numeric",
@@ -68,7 +70,8 @@
         ],
         "answerIndex": 0,
         "explanation": "Alınan yol 400 m → sürat = 400 / 50 = 8 m/s. Yer değiştirme 0 m → hız = 0 / 50 = 0 m/s."
-      }
+      },
+      "svgHtml": "<svg viewBox=\"0 0 680 180\" width=\"100%\" style=\"max-width:680px;display:block;margin:10px auto;border-radius:16px;box-shadow:0 8px 24px rgba(15,23,42,0.12);\" role=\"img\" aria-label=\"Sürat ve Hız Farkı\">\n      <rect width=\"680\" height=\"180\" rx=\"16\" fill=\"#0f172a\"/>\n      <text x=\"340\" y=\"26\" text-anchor=\"middle\" fill=\"#fbbf24\" font-size=\"14\" font-weight=\"900\">🏁 400 m Pistte 1 Tam Tur: Sürat (8 m/s) vs Hız (0 m/s)!</text>\n      <ellipse cx=\"185\" cy=\"108\" rx=\"110\" ry=\"48\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"8\"/>\n      <circle cx=\"75\" cy=\"108\" r=\"10\" fill=\"#34d399\"/><text x=\"75\" y=\"138\" text-anchor=\"middle\" fill=\"#6ee7b7\" font-size=\"11\" font-weight=\"900\">Başla & Bitir</text>\n      <text x=\"185\" y=\"112\" text-anchor=\"middle\" fill=\"#e2e8f0\" font-size=\"13\" font-weight=\"900\">Çevre = 400 m (t = 50 s)</text>\n      <rect x=\"340\" y=\"46\" width=\"310\" height=\"54\" rx=\"10\" fill=\"#064e3b\" stroke=\"#34d399\" stroke-width=\"2\"/>\n      <text x=\"495\" y=\"70\" text-anchor=\"middle\" fill=\"#6ee7b7\" font-size=\"13\" font-weight=\"900\">🏎️ Ortalama Sürat = 400 m / 50 s = 8 m/s</text>\n      <text x=\"495\" y=\"90\" text-anchor=\"middle\" fill=\"#a7f3d0\" font-size=\"11\">Skaler (Alınan toplam yol ÷ zaman)</text>\n      <rect x=\"340\" y=\"110\" width=\"310\" height=\"54\" rx=\"10\" fill=\"#7c2d12\" stroke=\"#fb923c\" stroke-width=\"2\"/>\n      <text x=\"495\" y=\"134\" text-anchor=\"middle\" fill=\"#fed7aa\" font-size=\"13\" font-weight=\"900\">🧭 Ortalama Hız = 0 m / 50 s = 0 m/s</text>\n      <text x=\"495\" y=\"154\" text-anchor=\"middle\" fill=\"#fdba74\" font-size=\"11\">Vektörel (Yer değiştirme 0 m olduğu için!)</text>\n    </svg>"
     },
     {
       "id": "F2E-L04",

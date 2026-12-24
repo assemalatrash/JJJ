@@ -8,7 +8,7 @@
     "lang": "tr",
     "title": "1.1 Alıştırmalar, Gerçek Hayat Problemleri ve Oyunlar",
     "unitTitle": "1.1 Gerçek Sayıların Üslü ve Köklü Gösterimleri",
-    "version": "5.2.0"
+    "version": "5.3.0"
   },
   "slides": [
     {
@@ -42,6 +42,23 @@
         ],
         "answerIndex": 0,
         "explanation": "$(-2)^4 = 16$, $-2^4 = -16$ (birbirini sıfırlar); $3^{-2} \\cdot 9 = \\frac{1}{9} \\cdot 9 = 1$."
+      },
+      "externalLab": {
+        "provider": "Desmos Bilimsel (Türkçe • Gömülü)",
+        "title": "Desmos Bilimsel Hesap Makinesi — İşlemi Canlı Doğrula",
+        "url": "https://www.desmos.com/scientific?lang=tr",
+        "embedUrl": "https://www.desmos.com/scientific?embed&lang=tr",
+        "embeddable": true,
+        "height": 390,
+        "prompt": "İşlemi çözmeden önce veya sonra gömülü Desmos ile doğrulayabilirsin:",
+        "missions": [
+          {
+            "type": "numeric",
+            "prompt": "Desmos'ta <code>(-2)^4 - 2^4 + 3^(-2)*9</code> sonucunu doğrula:",
+            "answer": 1,
+            "tolerance": 0.05
+          }
+        ]
       }
     },
     {
@@ -54,7 +71,8 @@
         "prompt": "Her gerçek $a$ sayısı için {{rad:2|a|2}} $= a$ eşitliği daima doğrudur.",
         "answer": false,
         "explanation": "Yanlış! $a < 0$ olduğunda çift dereceli kök pozitif çıkar; doğru kural {{rad:2|a|2}} $= |a|$ şeklindedir."
-      }
+      },
+      "svgHtml": "<svg viewBox=\"0 0 680 112\" width=\"100%\" style=\"max-width:680px;display:block;margin:10px auto;border-radius:16px;box-shadow:0 8px 24px rgba(15,23,42,0.12);\" role=\"img\" aria-label=\"Hızlı Kural Kontrolü\">\n      <defs><linearGradient id=\"gp_MAT-P03\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0%\" stop-color=\"#0f172a\"/><stop offset=\"100%\" stop-color=\"#4f46e5\"/></linearGradient></defs>\n      <rect width=\"680\" height=\"112\" rx=\"14\" fill=\"url(#gp_MAT-P03)\"/>\n      <circle cx=\"56\" cy=\"56\" r=\"30\" fill=\"rgba(255,255,255,0.14)\" stroke=\"rgba(255,255,255,0.35)\" stroke-width=\"2\"/>\n      <text x=\"56\" y=\"65\" text-anchor=\"middle\" font-size=\"26\">🧮</text>\n      <text x=\"104\" y=\"44\" fill=\"#93c5fd\" font-size=\"12\" font-weight=\"800\">Alıştırma 2 • Doğru / Yanlış</text>\n      <text x=\"104\" y=\"72\" fill=\"#ffffff\" font-size=\"16\" font-weight=\"900\">Hızlı Kural Kontrolü</text>\n      <rect x=\"556\" y=\"38\" width=\"100\" height=\"34\" rx=\"10\" fill=\"rgba(52,211,153,0.22)\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n      <text x=\"606\" y=\"60\" text-anchor=\"middle\" fill=\"#6ee7b7\" font-size=\"12\" font-weight=\"900\">🎯 Uygulama</text>\n    </svg>"
     },
     {
       "id": "MAT-P04",
@@ -67,6 +85,23 @@
         "answer": 4,
         "tolerance": 0.01,
         "explanation": "$16^2 = 2^8$, $8^1 = 2^3$; $\\frac{2^8 \\cdot 2^{-3}}{2^3} = \\frac{2^5}{2^3} = 2^2 = 4$."
+      },
+      "externalLab": {
+        "provider": "Desmos Bilimsel (Türkçe • Gömülü)",
+        "title": "Desmos Bilimsel Hesap Makinesi — İşlemi Canlı Doğrula",
+        "url": "https://www.desmos.com/scientific?lang=tr",
+        "embedUrl": "https://www.desmos.com/scientific?embed&lang=tr",
+        "embeddable": true,
+        "height": 390,
+        "prompt": "Taban eşitleme hesabını gömülü Desmos ile kontrol et:",
+        "missions": [
+          {
+            "type": "numeric",
+            "prompt": "Desmos'ta <code>(16^2 * 2^(-3)) / 8</code> değerini doğrula:",
+            "answer": 4,
+            "tolerance": 0.05
+          }
+        ]
       }
     },
     {
@@ -95,7 +130,8 @@
             "right": "4 (2²)"
           }
         ]
-      }
+      },
+      "svgHtml": "<svg viewBox=\"0 0 680 112\" width=\"100%\" style=\"max-width:680px;display:block;margin:10px auto;border-radius:16px;box-shadow:0 8px 24px rgba(15,23,42,0.12);\" role=\"img\" aria-label=\"Karmaşık Kökler ve Değerlerini Eşleştir\">\n      <defs><linearGradient id=\"gp_MAT-P05\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0%\" stop-color=\"#0f172a\"/><stop offset=\"100%\" stop-color=\"#4f46e5\"/></linearGradient></defs>\n      <rect width=\"680\" height=\"112\" rx=\"14\" fill=\"url(#gp_MAT-P05)\"/>\n      <circle cx=\"56\" cy=\"56\" r=\"30\" fill=\"rgba(255,255,255,0.14)\" stroke=\"rgba(255,255,255,0.35)\" stroke-width=\"2\"/>\n      <text x=\"56\" y=\"65\" text-anchor=\"middle\" font-size=\"26\">🧮</text>\n      <text x=\"104\" y=\"44\" fill=\"#93c5fd\" font-size=\"12\" font-weight=\"800\">Alıştırma 4 • Eşleştirme</text>\n      <text x=\"104\" y=\"72\" fill=\"#ffffff\" font-size=\"16\" font-weight=\"900\">Karmaşık Kökler ve Değerlerini Eşleştir</text>\n      <rect x=\"556\" y=\"38\" width=\"100\" height=\"34\" rx=\"10\" fill=\"rgba(52,211,153,0.22)\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n      <text x=\"606\" y=\"60\" text-anchor=\"middle\" fill=\"#6ee7b7\" font-size=\"12\" font-weight=\"900\">🎯 Uygulama</text>\n    </svg>"
     },
     {
       "id": "MAT-P06",
@@ -153,7 +189,8 @@
         ],
         "answer": "derecesini",
         "explanation": "$a^{\\frac{m}{n}} =$ {{rad:n|a|m}} olduğundan paydadaki $n$ kökün derecesidir."
-      }
+      },
+      "svgHtml": "<svg viewBox=\"0 0 680 112\" width=\"100%\" style=\"max-width:680px;display:block;margin:10px auto;border-radius:16px;box-shadow:0 8px 24px rgba(15,23,42,0.12);\" role=\"img\" aria-label=\"Rasyonel Üs Kuralını Tamamla\">\n      <defs><linearGradient id=\"gp_MAT-P08\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0%\" stop-color=\"#0f172a\"/><stop offset=\"100%\" stop-color=\"#4f46e5\"/></linearGradient></defs>\n      <rect width=\"680\" height=\"112\" rx=\"14\" fill=\"url(#gp_MAT-P08)\"/>\n      <circle cx=\"56\" cy=\"56\" r=\"30\" fill=\"rgba(255,255,255,0.14)\" stroke=\"rgba(255,255,255,0.35)\" stroke-width=\"2\"/>\n      <text x=\"56\" y=\"65\" text-anchor=\"middle\" font-size=\"26\">🧮</text>\n      <text x=\"104\" y=\"44\" fill=\"#93c5fd\" font-size=\"12\" font-weight=\"800\">Alıştırma 7 • Boşluk Doldurma</text>\n      <text x=\"104\" y=\"72\" fill=\"#ffffff\" font-size=\"16\" font-weight=\"900\">Rasyonel Üs Kuralını Tamamla</text>\n      <rect x=\"556\" y=\"38\" width=\"100\" height=\"34\" rx=\"10\" fill=\"rgba(52,211,153,0.22)\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n      <text x=\"606\" y=\"60\" text-anchor=\"middle\" fill=\"#6ee7b7\" font-size=\"12\" font-weight=\"900\">🎯 Uygulama</text>\n    </svg>"
     },
     {
       "id": "MAT-P09",
@@ -186,7 +223,8 @@
         "answer": 4,
         "tolerance": 0.01,
         "explanation": "İlk kesir $2(\\sqrt{5}+\\sqrt{2})$, ikinci kesir $2(\\sqrt{5}-\\sqrt{2})$; farkları $4\\sqrt{2} \\implies k = 4$."
-      }
+      },
+      "svgHtml": "<svg viewBox=\"0 0 680 112\" width=\"100%\" style=\"max-width:680px;display:block;margin:10px auto;border-radius:16px;box-shadow:0 8px 24px rgba(15,23,42,0.12);\" role=\"img\" aria-label=\"Paydayı Rasyonel Yap ve Sadeleştir\">\n      <defs><linearGradient id=\"gp_MAT-P10\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0%\" stop-color=\"#0f172a\"/><stop offset=\"100%\" stop-color=\"#4f46e5\"/></linearGradient></defs>\n      <rect width=\"680\" height=\"112\" rx=\"14\" fill=\"url(#gp_MAT-P10)\"/>\n      <circle cx=\"56\" cy=\"56\" r=\"30\" fill=\"rgba(255,255,255,0.14)\" stroke=\"rgba(255,255,255,0.35)\" stroke-width=\"2\"/>\n      <text x=\"56\" y=\"65\" text-anchor=\"middle\" font-size=\"26\">🧮</text>\n      <text x=\"104\" y=\"44\" fill=\"#93c5fd\" font-size=\"12\" font-weight=\"800\">Alıştırma 9 • Eşlenik Uygulaması</text>\n      <text x=\"104\" y=\"72\" fill=\"#ffffff\" font-size=\"16\" font-weight=\"900\">Paydayı Rasyonel Yap ve Sadeleştir</text>\n      <rect x=\"556\" y=\"38\" width=\"100\" height=\"34\" rx=\"10\" fill=\"rgba(52,211,153,0.22)\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n      <text x=\"606\" y=\"60\" text-anchor=\"middle\" fill=\"#6ee7b7\" font-size=\"12\" font-weight=\"900\">🎯 Uygulama</text>\n    </svg>"
     },
     {
       "id": "MAT-P11",

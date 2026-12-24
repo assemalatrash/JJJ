@@ -1,0 +1,62 @@
+{
+  "gameType": "meteor_hunter",
+  "unitKey": "G9-MAT-U1",
+  "title": "☄️ Üslü ve Köklü Göktaşı Avcısı",
+  "waves": [
+    {
+      "prompt": "{{rad:3|8|2}} ifadesinin en sade değeri kaçtır?",
+      "options": [
+        "2",
+        "4",
+        "8",
+        "16"
+      ],
+      "answerIndex": 1,
+      "explain": "8'in küpkökü 2, karesi 4'tür."
+    },
+    {
+      "prompt": "(-2)⁴ − 2⁴ + 5⁰ işleminin sonucu kaçtır?",
+      "options": [
+        "0",
+        "1",
+        "33",
+        "-1"
+      ],
+      "answerIndex": 1,
+      "explain": "16 − 16 + 1 = 1."
+    },
+    {
+      "prompt": "{{rad:4|81}} + {{rad:3|-27}} toplamı kaçtır?",
+      "options": [
+        "0",
+        "6",
+        "-6",
+        "3"
+      ],
+      "answerIndex": 0,
+      "explain": "3 + (−3) = 0."
+    },
+    {
+      "prompt": "5⁻² ifadesinin kesir değeri hangisidir?",
+      "options": [
+        "-25",
+        "1/10",
+        "1/25",
+        "-1/25"
+      ],
+      "answerIndex": 2,
+      "explain": "5⁻² = 1/(5²) = 1/25."
+    },
+    {
+      "prompt": "{{rad:5|-32}} + {{rad:2|(-4)|2}} işleminin sonucu kaçtır?",
+      "options": [
+        "-6",
+        "2",
+        "6",
+        "-2"
+      ],
+      "answerIndex": 1,
+      "explain": "−2 + |−4| = −2 + 4 = 2."
+    }
+  ]
+}

@@ -8,7 +8,7 @@
     "lang": "tr",
     "title": "2.5 Alıştırmalar ve Hareket Labirenti",
     "unitTitle": "2.5 Hareket ve Hareket Türleri",
-    "version": "5.2.0"
+    "version": "5.3.0"
   },
   "slides": [
     {
@@ -27,7 +27,8 @@
         ],
         "answerIndex": 0,
         "explanation": "Arkadaşıyla konumu değişmediğinden durgun, ağaca göre hareketlidir."
-      }
+      },
+      "svgHtml": "<svg viewBox=\"0 0 680 112\" width=\"100%\" style=\"max-width:680px;display:block;margin:10px auto;border-radius:16px;box-shadow:0 8px 24px rgba(15,23,42,0.12);\" role=\"img\" aria-label=\"Göreceli Hareket Analizi\">\n      <defs><linearGradient id=\"gp_F2E-P01\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0%\" stop-color=\"#0f172a\"/><stop offset=\"100%\" stop-color=\"#0284c7\"/></linearGradient></defs>\n      <rect width=\"680\" height=\"112\" rx=\"14\" fill=\"url(#gp_F2E-P01)\"/>\n      <circle cx=\"56\" cy=\"56\" r=\"30\" fill=\"rgba(255,255,255,0.14)\" stroke=\"rgba(255,255,255,0.35)\" stroke-width=\"2\"/>\n      <text x=\"56\" y=\"65\" text-anchor=\"middle\" font-size=\"26\">🔬</text>\n      <text x=\"104\" y=\"44\" fill=\"#93c5fd\" font-size=\"12\" font-weight=\"800\">Alıştırma 1 • Referans Noktası</text>\n      <text x=\"104\" y=\"72\" fill=\"#ffffff\" font-size=\"16\" font-weight=\"900\">Göreceli Hareket Analizi</text>\n      <rect x=\"556\" y=\"38\" width=\"100\" height=\"34\" rx=\"10\" fill=\"rgba(52,211,153,0.22)\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n      <text x=\"606\" y=\"60\" text-anchor=\"middle\" fill=\"#6ee7b7\" font-size=\"12\" font-weight=\"900\">🎯 Uygulama</text>\n    </svg>"
     },
     {
       "id": "F2E-P02",
@@ -40,7 +41,8 @@
         "answer": 20,
         "tolerance": 0.1,
         "explanation": "240 m / 12 s = 20 m/s."
-      }
+      },
+      "svgHtml": "<svg viewBox=\"0 0 680 112\" width=\"100%\" style=\"max-width:680px;display:block;margin:10px auto;border-radius:16px;box-shadow:0 8px 24px rgba(15,23,42,0.12);\" role=\"img\" aria-label=\"Ortalama Sürat (m/s)\">\n      <defs><linearGradient id=\"gp_F2E-P02\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0%\" stop-color=\"#0f172a\"/><stop offset=\"100%\" stop-color=\"#0284c7\"/></linearGradient></defs>\n      <rect width=\"680\" height=\"112\" rx=\"14\" fill=\"url(#gp_F2E-P02)\"/>\n      <circle cx=\"56\" cy=\"56\" r=\"30\" fill=\"rgba(255,255,255,0.14)\" stroke=\"rgba(255,255,255,0.35)\" stroke-width=\"2\"/>\n      <text x=\"56\" y=\"65\" text-anchor=\"middle\" font-size=\"26\">🔬</text>\n      <text x=\"104\" y=\"44\" fill=\"#93c5fd\" font-size=\"12\" font-weight=\"800\">Alıştırma 2 • Sürat Hesabı</text>\n      <text x=\"104\" y=\"72\" fill=\"#ffffff\" font-size=\"16\" font-weight=\"900\">Ortalama Sürat (m/s)</text>\n      <rect x=\"556\" y=\"38\" width=\"100\" height=\"34\" rx=\"10\" fill=\"rgba(52,211,153,0.22)\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n      <text x=\"606\" y=\"60\" text-anchor=\"middle\" fill=\"#6ee7b7\" font-size=\"12\" font-weight=\"900\">🎯 Uygulama</text>\n    </svg>"
     },
     {
       "id": "F2E-P03",
@@ -53,7 +55,8 @@
         "answer": 50,
         "tolerance": 0.1,
         "explanation": "90 − 40 = 50 m Doğu (alınan yol ise 130 m'dir)."
-      }
+      },
+      "svgHtml": "<svg viewBox=\"0 0 680 112\" width=\"100%\" style=\"max-width:680px;display:block;margin:10px auto;border-radius:16px;box-shadow:0 8px 24px rgba(15,23,42,0.12);\" role=\"img\" aria-label=\"Gidiş–Dönüş Parkuru\">\n      <defs><linearGradient id=\"gp_F2E-P03\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0%\" stop-color=\"#0f172a\"/><stop offset=\"100%\" stop-color=\"#0284c7\"/></linearGradient></defs>\n      <rect width=\"680\" height=\"112\" rx=\"14\" fill=\"url(#gp_F2E-P03)\"/>\n      <circle cx=\"56\" cy=\"56\" r=\"30\" fill=\"rgba(255,255,255,0.14)\" stroke=\"rgba(255,255,255,0.35)\" stroke-width=\"2\"/>\n      <text x=\"56\" y=\"65\" text-anchor=\"middle\" font-size=\"26\">🔬</text>\n      <text x=\"104\" y=\"44\" fill=\"#93c5fd\" font-size=\"12\" font-weight=\"800\">Alıştırma 3 • Yol vs Yer Değiştirme</text>\n      <text x=\"104\" y=\"72\" fill=\"#ffffff\" font-size=\"16\" font-weight=\"900\">Gidiş–Dönüş Parkuru</text>\n      <rect x=\"556\" y=\"38\" width=\"100\" height=\"34\" rx=\"10\" fill=\"rgba(52,211,153,0.22)\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n      <text x=\"606\" y=\"60\" text-anchor=\"middle\" fill=\"#6ee7b7\" font-size=\"12\" font-weight=\"900\">🎯 Uygulama</text>\n    </svg>"
     },
     {
       "id": "F2E-P04",
@@ -81,7 +84,8 @@
             "right": "Öteleme + Dönme"
           }
         ]
-      }
+      },
+      "svgHtml": "<svg viewBox=\"0 0 680 112\" width=\"100%\" style=\"max-width:680px;display:block;margin:10px auto;border-radius:16px;box-shadow:0 8px 24px rgba(15,23,42,0.12);\" role=\"img\" aria-label=\"Hareket Türlerini Eşleştir\">\n      <defs><linearGradient id=\"gp_F2E-P04\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0%\" stop-color=\"#0f172a\"/><stop offset=\"100%\" stop-color=\"#0284c7\"/></linearGradient></defs>\n      <rect width=\"680\" height=\"112\" rx=\"14\" fill=\"url(#gp_F2E-P04)\"/>\n      <circle cx=\"56\" cy=\"56\" r=\"30\" fill=\"rgba(255,255,255,0.14)\" stroke=\"rgba(255,255,255,0.35)\" stroke-width=\"2\"/>\n      <text x=\"56\" y=\"65\" text-anchor=\"middle\" font-size=\"26\">🔬</text>\n      <text x=\"104\" y=\"44\" fill=\"#93c5fd\" font-size=\"12\" font-weight=\"800\">Alıştırma 4 • Eşleştirme</text>\n      <text x=\"104\" y=\"72\" fill=\"#ffffff\" font-size=\"16\" font-weight=\"900\">Hareket Türlerini Eşleştir</text>\n      <rect x=\"556\" y=\"38\" width=\"100\" height=\"34\" rx=\"10\" fill=\"rgba(52,211,153,0.22)\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n      <text x=\"606\" y=\"60\" text-anchor=\"middle\" fill=\"#6ee7b7\" font-size=\"12\" font-weight=\"900\">🎯 Uygulama</text>\n    </svg>"
     },
     {
       "id": "F2E-P05",
@@ -93,19 +97,20 @@
         "prompt": "Otomobilin ön panelindeki gösterge yön bilgisi vermediği için hızı değil, sürati gösterir.",
         "answer": true,
         "explanation": "Doğru; yalnızca büyüklüğü (km/h) gösterdiği için sürattir."
-      }
+      },
+      "svgHtml": "<svg viewBox=\"0 0 680 112\" width=\"100%\" style=\"max-width:680px;display:block;margin:10px auto;border-radius:16px;box-shadow:0 8px 24px rgba(15,23,42,0.12);\" role=\"img\" aria-label=\"Araba Göstergesi Testi\">\n      <defs><linearGradient id=\"gp_F2E-P05\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0%\" stop-color=\"#0f172a\"/><stop offset=\"100%\" stop-color=\"#0284c7\"/></linearGradient></defs>\n      <rect width=\"680\" height=\"112\" rx=\"14\" fill=\"url(#gp_F2E-P05)\"/>\n      <circle cx=\"56\" cy=\"56\" r=\"30\" fill=\"rgba(255,255,255,0.14)\" stroke=\"rgba(255,255,255,0.35)\" stroke-width=\"2\"/>\n      <text x=\"56\" y=\"65\" text-anchor=\"middle\" font-size=\"26\">🔬</text>\n      <text x=\"104\" y=\"44\" fill=\"#93c5fd\" font-size=\"12\" font-weight=\"800\">Alıştırma 5 • Doğru / Yanlış</text>\n      <text x=\"104\" y=\"72\" fill=\"#ffffff\" font-size=\"16\" font-weight=\"900\">Araba Göstergesi Testi</text>\n      <rect x=\"556\" y=\"38\" width=\"100\" height=\"34\" rx=\"10\" fill=\"rgba(52,211,153,0.22)\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n      <text x=\"606\" y=\"60\" text-anchor=\"middle\" fill=\"#6ee7b7\" font-size=\"12\" font-weight=\"900\">🎯 Uygulama</text>\n    </svg>"
     },
     {
       "id": "F2E-P06",
       "badge": "🧭 Final Oyunu",
-      "title": "Final Oyunu: Hareket ve Referans Noktası Labirenti",
-      "funIntro": "3 hareket kapısını çözerek çıkış yıldızına ulaş!",
+      "title": "Final Oyunu: Hareket ve Referans Noktası Göktaşı Avcısı",
+      "funIntro": "Doğru cevabı taşıyan göktaşını lazerle vur, 5 dalgayı temizle ve yüksek kombo yap!",
       "activity": {
         "type": "sandboxGame",
-        "title": "🧭 Hareket ve Referans Noktası Labirenti",
-        "subtitle": "Doğru yanıtlarla 3 kapıyı aç!",
-        "src": "games/knowledge-maze.html?data=../data/games/g9-fiz-u2e-maze.json",
-        "height": 580,
+        "title": "☄️ Hareket ve Hız Göktaşı Avcısı",
+        "subtitle": "Doğru cevabı taşıyan göktaşını lazerle vur!",
+        "src": "games/meteor-hunter.html?data=../data/games/g9-fiz-u2e-meteor.json",
+        "height": 560,
         "xp": 55,
         "coins": 30
       }

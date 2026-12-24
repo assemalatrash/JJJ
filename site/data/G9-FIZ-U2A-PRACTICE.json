@@ -8,7 +8,7 @@
     "lang": "tr",
     "title": "2.1 Alıştırmalar ve SI Kaçış Odası",
     "unitTitle": "2.1 Temel ve Türetilmiş Nicelikler",
-    "version": "5.2.0"
+    "version": "5.3.0"
   },
   "slides": [
     {
@@ -27,7 +27,8 @@
         ],
         "answerIndex": 1,
         "explanation": "4 kg (kütle), 300 K (sıcaklık) ve 2 A (akım şiddeti) temel niceliktir. 18 m/s ve 100 N/m² türetilmiştir. Toplam 3 tanedir."
-      }
+      },
+      "svgHtml": "<svg viewBox=\"0 0 680 112\" width=\"100%\" style=\"max-width:680px;display:block;margin:10px auto;border-radius:16px;box-shadow:0 8px 24px rgba(15,23,42,0.12);\" role=\"img\" aria-label=\"Laboratuvar Raporunda Temel Nicelik Avı\">\n      <defs><linearGradient id=\"gp_F2A-P01\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0%\" stop-color=\"#0f172a\"/><stop offset=\"100%\" stop-color=\"#0284c7\"/></linearGradient></defs>\n      <rect width=\"680\" height=\"112\" rx=\"14\" fill=\"url(#gp_F2A-P01)\"/>\n      <circle cx=\"56\" cy=\"56\" r=\"30\" fill=\"rgba(255,255,255,0.14)\" stroke=\"rgba(255,255,255,0.35)\" stroke-width=\"2\"/>\n      <text x=\"56\" y=\"65\" text-anchor=\"middle\" font-size=\"26\">🔬</text>\n      <text x=\"104\" y=\"44\" fill=\"#93c5fd\" font-size=\"12\" font-weight=\"800\">Alıştırma 1 • KISAMUZ</text>\n      <text x=\"104\" y=\"72\" fill=\"#ffffff\" font-size=\"16\" font-weight=\"900\">Laboratuvar Raporunda Temel Nicelik Avı</text>\n      <rect x=\"556\" y=\"38\" width=\"100\" height=\"34\" rx=\"10\" fill=\"rgba(52,211,153,0.22)\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n      <text x=\"606\" y=\"60\" text-anchor=\"middle\" fill=\"#6ee7b7\" font-size=\"12\" font-weight=\"900\">🎯 Uygulama</text>\n    </svg>"
     },
     {
       "id": "F2A-P02",
@@ -55,7 +56,8 @@
             "right": "Fotometre"
           }
         ]
-      }
+      },
+      "svgHtml": "<svg viewBox=\"0 0 680 112\" width=\"100%\" style=\"max-width:680px;display:block;margin:10px auto;border-radius:16px;box-shadow:0 8px 24px rgba(15,23,42,0.12);\" role=\"img\" aria-label=\"Nicelik ve Ölçüm Aleti Eşleştirmesi\">\n      <defs><linearGradient id=\"gp_F2A-P02\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0%\" stop-color=\"#0f172a\"/><stop offset=\"100%\" stop-color=\"#0284c7\"/></linearGradient></defs>\n      <rect width=\"680\" height=\"112\" rx=\"14\" fill=\"url(#gp_F2A-P02)\"/>\n      <circle cx=\"56\" cy=\"56\" r=\"30\" fill=\"rgba(255,255,255,0.14)\" stroke=\"rgba(255,255,255,0.35)\" stroke-width=\"2\"/>\n      <text x=\"56\" y=\"65\" text-anchor=\"middle\" font-size=\"26\">🔬</text>\n      <text x=\"104\" y=\"44\" fill=\"#93c5fd\" font-size=\"12\" font-weight=\"800\">Alıştırma 2 • Eşleştirme</text>\n      <text x=\"104\" y=\"72\" fill=\"#ffffff\" font-size=\"16\" font-weight=\"900\">Nicelik ve Ölçüm Aleti Eşleştirmesi</text>\n      <rect x=\"556\" y=\"38\" width=\"100\" height=\"34\" rx=\"10\" fill=\"rgba(52,211,153,0.22)\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n      <text x=\"606\" y=\"60\" text-anchor=\"middle\" fill=\"#6ee7b7\" font-size=\"12\" font-weight=\"900\">🎯 Uygulama</text>\n    </svg>"
     },
     {
       "id": "F2A-P03",
@@ -73,7 +75,8 @@
         ],
         "answer": "kg/m³",
         "explanation": "Özkütle = Kütle / Hacim → kg/m³."
-      }
+      },
+      "svgHtml": "<svg viewBox=\"0 0 680 112\" width=\"100%\" style=\"max-width:680px;display:block;margin:10px auto;border-radius:16px;box-shadow:0 8px 24px rgba(15,23,42,0.12);\" role=\"img\" aria-label=\"Türetilmiş Oran Birimi Kuralı\">\n      <defs><linearGradient id=\"gp_F2A-P03\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0%\" stop-color=\"#0f172a\"/><stop offset=\"100%\" stop-color=\"#0284c7\"/></linearGradient></defs>\n      <rect width=\"680\" height=\"112\" rx=\"14\" fill=\"url(#gp_F2A-P03)\"/>\n      <circle cx=\"56\" cy=\"56\" r=\"30\" fill=\"rgba(255,255,255,0.14)\" stroke=\"rgba(255,255,255,0.35)\" stroke-width=\"2\"/>\n      <text x=\"56\" y=\"65\" text-anchor=\"middle\" font-size=\"26\">🔬</text>\n      <text x=\"104\" y=\"44\" fill=\"#93c5fd\" font-size=\"12\" font-weight=\"800\">Alıştırma 3 • Boşluk Doldurma</text>\n      <text x=\"104\" y=\"72\" fill=\"#ffffff\" font-size=\"16\" font-weight=\"900\">Türetilmiş Oran Birimi Kuralı</text>\n      <rect x=\"556\" y=\"38\" width=\"100\" height=\"34\" rx=\"10\" fill=\"rgba(52,211,153,0.22)\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n      <text x=\"606\" y=\"60\" text-anchor=\"middle\" fill=\"#6ee7b7\" font-size=\"12\" font-weight=\"900\">🎯 Uygulama</text>\n    </svg>"
     },
     {
       "id": "F2A-P04",
@@ -86,7 +89,8 @@
         "answer": 25,
         "tolerance": 0.1,
         "explanation": "90 / 3,6 = 25 m/s."
-      }
+      },
+      "svgHtml": "<svg viewBox=\"0 0 680 112\" width=\"100%\" style=\"max-width:680px;display:block;margin:10px auto;border-radius:16px;box-shadow:0 8px 24px rgba(15,23,42,0.12);\" role=\"img\" aria-label=\"Sayısal Dönüşüm: km/h → m/s\">\n      <defs><linearGradient id=\"gp_F2A-P04\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0%\" stop-color=\"#0f172a\"/><stop offset=\"100%\" stop-color=\"#0284c7\"/></linearGradient></defs>\n      <rect width=\"680\" height=\"112\" rx=\"14\" fill=\"url(#gp_F2A-P04)\"/>\n      <circle cx=\"56\" cy=\"56\" r=\"30\" fill=\"rgba(255,255,255,0.14)\" stroke=\"rgba(255,255,255,0.35)\" stroke-width=\"2\"/>\n      <text x=\"56\" y=\"65\" text-anchor=\"middle\" font-size=\"26\">🔬</text>\n      <text x=\"104\" y=\"44\" fill=\"#93c5fd\" font-size=\"12\" font-weight=\"800\">Alıştırma 4 • Birim Dönüşümü</text>\n      <text x=\"104\" y=\"72\" fill=\"#ffffff\" font-size=\"16\" font-weight=\"900\">Sayısal Dönüşüm: km/h → m/s</text>\n      <rect x=\"556\" y=\"38\" width=\"100\" height=\"34\" rx=\"10\" fill=\"rgba(52,211,153,0.22)\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n      <text x=\"606\" y=\"60\" text-anchor=\"middle\" fill=\"#6ee7b7\" font-size=\"12\" font-weight=\"900\">🎯 Uygulama</text>\n    </svg>"
     },
     {
       "id": "F2A-P05",
@@ -98,7 +102,8 @@
         "prompt": "SI birim sisteminde sıcaklığın temel birimi Santigrat (°C) derecedir.",
         "answer": false,
         "explanation": "Yanlış! SI birim sisteminde sıcaklığın temel birimi Kelvin (K)'dir."
-      }
+      },
+      "svgHtml": "<svg viewBox=\"0 0 680 112\" width=\"100%\" style=\"max-width:680px;display:block;margin:10px auto;border-radius:16px;box-shadow:0 8px 24px rgba(15,23,42,0.12);\" role=\"img\" aria-label=\"Sıcaklık SI Birimi Kontrolü\">\n      <defs><linearGradient id=\"gp_F2A-P05\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0%\" stop-color=\"#0f172a\"/><stop offset=\"100%\" stop-color=\"#0284c7\"/></linearGradient></defs>\n      <rect width=\"680\" height=\"112\" rx=\"14\" fill=\"url(#gp_F2A-P05)\"/>\n      <circle cx=\"56\" cy=\"56\" r=\"30\" fill=\"rgba(255,255,255,0.14)\" stroke=\"rgba(255,255,255,0.35)\" stroke-width=\"2\"/>\n      <text x=\"56\" y=\"65\" text-anchor=\"middle\" font-size=\"26\">🔬</text>\n      <text x=\"104\" y=\"44\" fill=\"#93c5fd\" font-size=\"12\" font-weight=\"800\">Alıştırma 5 • Doğru / Yanlış</text>\n      <text x=\"104\" y=\"72\" fill=\"#ffffff\" font-size=\"16\" font-weight=\"900\">Sıcaklık SI Birimi Kontrolü</text>\n      <rect x=\"556\" y=\"38\" width=\"100\" height=\"34\" rx=\"10\" fill=\"rgba(52,211,153,0.22)\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n      <text x=\"606\" y=\"60\" text-anchor=\"middle\" fill=\"#6ee7b7\" font-size=\"12\" font-weight=\"900\">🎯 Uygulama</text>\n    </svg>"
     },
     {
       "id": "F2A-P06",

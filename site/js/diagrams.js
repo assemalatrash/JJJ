@@ -165,8 +165,9 @@
 
   global.JJJDiagrams = {
     render: function (cfg) {
-      if (!cfg || !cfg.kind || !RENDERERS[cfg.kind]) return "";
-      return RENDERERS[cfg.kind](cfg);
+      const k = cfg && (cfg.kind || cfg.type);
+      if (!k || !RENDERERS[k]) return "";
+      return RENDERERS[k](cfg);
     },
     mount: function (el, cfg) {
       if (!el || !cfg) return;

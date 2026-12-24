@@ -8,7 +8,7 @@
     "lang": "tr",
     "title": "2.4 Alıştırmalar ve Temel Kuvvetler Hafızası",
     "unitTitle": "2.4 Doğadaki Temel Kuvvetler",
-    "version": "5.2.0"
+    "version": "5.3.0"
   },
   "slides": [
     {
@@ -27,7 +27,8 @@
         ],
         "answerIndex": 0,
         "explanation": "Her iki nükleer kuvvet de çok kısa menzillidir."
-      }
+      },
+      "svgHtml": "<svg viewBox=\"0 0 680 112\" width=\"100%\" style=\"max-width:680px;display:block;margin:10px auto;border-radius:16px;box-shadow:0 8px 24px rgba(15,23,42,0.12);\" role=\"img\" aria-label=\"Kısa Menzilli Kuvvetler\">\n      <defs><linearGradient id=\"gp_F2D-P01\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0%\" stop-color=\"#0f172a\"/><stop offset=\"100%\" stop-color=\"#0284c7\"/></linearGradient></defs>\n      <rect width=\"680\" height=\"112\" rx=\"14\" fill=\"url(#gp_F2D-P01)\"/>\n      <circle cx=\"56\" cy=\"56\" r=\"30\" fill=\"rgba(255,255,255,0.14)\" stroke=\"rgba(255,255,255,0.35)\" stroke-width=\"2\"/>\n      <text x=\"56\" y=\"65\" text-anchor=\"middle\" font-size=\"26\">🔬</text>\n      <text x=\"104\" y=\"44\" fill=\"#93c5fd\" font-size=\"12\" font-weight=\"800\">Alıştırma 1 • Menzil</text>\n      <text x=\"104\" y=\"72\" fill=\"#ffffff\" font-size=\"16\" font-weight=\"900\">Kısa Menzilli Kuvvetler</text>\n      <rect x=\"556\" y=\"38\" width=\"100\" height=\"34\" rx=\"10\" fill=\"rgba(52,211,153,0.22)\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n      <text x=\"606\" y=\"60\" text-anchor=\"middle\" fill=\"#6ee7b7\" font-size=\"12\" font-weight=\"900\">🎯 Uygulama</text>\n    </svg>"
     },
     {
       "id": "F2D-P02",
@@ -55,7 +56,8 @@
             "right": "Güçlü Nükleer"
           }
         ]
-      }
+      },
+      "svgHtml": "<svg viewBox=\"0 0 680 112\" width=\"100%\" style=\"max-width:680px;display:block;margin:10px auto;border-radius:16px;box-shadow:0 8px 24px rgba(15,23,42,0.12);\" role=\"img\" aria-label=\"Doğa Olayı — Temel Kuvvet Eşleştirmesi\">\n      <defs><linearGradient id=\"gp_F2D-P02\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0%\" stop-color=\"#0f172a\"/><stop offset=\"100%\" stop-color=\"#0284c7\"/></linearGradient></defs>\n      <rect width=\"680\" height=\"112\" rx=\"14\" fill=\"url(#gp_F2D-P02)\"/>\n      <circle cx=\"56\" cy=\"56\" r=\"30\" fill=\"rgba(255,255,255,0.14)\" stroke=\"rgba(255,255,255,0.35)\" stroke-width=\"2\"/>\n      <text x=\"56\" y=\"65\" text-anchor=\"middle\" font-size=\"26\">🔬</text>\n      <text x=\"104\" y=\"44\" fill=\"#93c5fd\" font-size=\"12\" font-weight=\"800\">Alıştırma 2 • Eşleştirme</text>\n      <text x=\"104\" y=\"72\" fill=\"#ffffff\" font-size=\"16\" font-weight=\"900\">Doğa Olayı — Temel Kuvvet Eşleştirmesi</text>\n      <rect x=\"556\" y=\"38\" width=\"100\" height=\"34\" rx=\"10\" fill=\"rgba(52,211,153,0.22)\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n      <text x=\"606\" y=\"60\" text-anchor=\"middle\" fill=\"#6ee7b7\" font-size=\"12\" font-weight=\"900\">🎯 Uygulama</text>\n    </svg>"
     },
     {
       "id": "F2D-P03",
@@ -67,7 +69,8 @@
         "prompt": "Doğadaki 4 temel kuvvetin tamamı temas gerektirmeyen alan kuvvetleridir.",
         "answer": true,
         "explanation": "Doğru; dört temel kuvvetin tamamı alan kuvvetidir."
-      }
+      },
+      "svgHtml": "<svg viewBox=\"0 0 680 112\" width=\"100%\" style=\"max-width:680px;display:block;margin:10px auto;border-radius:16px;box-shadow:0 8px 24px rgba(15,23,42,0.12);\" role=\"img\" aria-label=\"Alan Kuvveti Kontrolü\">\n      <defs><linearGradient id=\"gp_F2D-P03\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0%\" stop-color=\"#0f172a\"/><stop offset=\"100%\" stop-color=\"#0284c7\"/></linearGradient></defs>\n      <rect width=\"680\" height=\"112\" rx=\"14\" fill=\"url(#gp_F2D-P03)\"/>\n      <circle cx=\"56\" cy=\"56\" r=\"30\" fill=\"rgba(255,255,255,0.14)\" stroke=\"rgba(255,255,255,0.35)\" stroke-width=\"2\"/>\n      <text x=\"56\" y=\"65\" text-anchor=\"middle\" font-size=\"26\">🔬</text>\n      <text x=\"104\" y=\"44\" fill=\"#93c5fd\" font-size=\"12\" font-weight=\"800\">Alıştırma 3 • Doğru / Yanlış</text>\n      <text x=\"104\" y=\"72\" fill=\"#ffffff\" font-size=\"16\" font-weight=\"900\">Alan Kuvveti Kontrolü</text>\n      <rect x=\"556\" y=\"38\" width=\"100\" height=\"34\" rx=\"10\" fill=\"rgba(52,211,153,0.22)\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n      <text x=\"606\" y=\"60\" text-anchor=\"middle\" fill=\"#6ee7b7\" font-size=\"12\" font-weight=\"900\">🎯 Uygulama</text>\n    </svg>"
     },
     {
       "id": "F2D-P04",
@@ -85,7 +88,8 @@
         ],
         "answer": "kütle çekim",
         "explanation": "Kütle çekim kuvveti daima çekicidir."
-      }
+      },
+      "svgHtml": "<svg viewBox=\"0 0 680 112\" width=\"100%\" style=\"max-width:680px;display:block;margin:10px auto;border-radius:16px;box-shadow:0 8px 24px rgba(15,23,42,0.12);\" role=\"img\" aria-label=\"Yalnızca Çekici Kuvvet\">\n      <defs><linearGradient id=\"gp_F2D-P04\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0%\" stop-color=\"#0f172a\"/><stop offset=\"100%\" stop-color=\"#0284c7\"/></linearGradient></defs>\n      <rect width=\"680\" height=\"112\" rx=\"14\" fill=\"url(#gp_F2D-P04)\"/>\n      <circle cx=\"56\" cy=\"56\" r=\"30\" fill=\"rgba(255,255,255,0.14)\" stroke=\"rgba(255,255,255,0.35)\" stroke-width=\"2\"/>\n      <text x=\"56\" y=\"65\" text-anchor=\"middle\" font-size=\"26\">🔬</text>\n      <text x=\"104\" y=\"44\" fill=\"#93c5fd\" font-size=\"12\" font-weight=\"800\">Alıştırma 4 • Boşluk Doldurma</text>\n      <text x=\"104\" y=\"72\" fill=\"#ffffff\" font-size=\"16\" font-weight=\"900\">Yalnızca Çekici Kuvvet</text>\n      <rect x=\"556\" y=\"38\" width=\"100\" height=\"34\" rx=\"10\" fill=\"rgba(52,211,153,0.22)\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n      <text x=\"606\" y=\"60\" text-anchor=\"middle\" fill=\"#6ee7b7\" font-size=\"12\" font-weight=\"900\">🎯 Uygulama</text>\n    </svg>"
     },
     {
       "id": "F2D-P05",
@@ -103,7 +107,8 @@
         ],
         "answerIndex": 0,
         "explanation": "Yüzey atomlarının elektron bulutları arasındaki elektromanyetik etkileşim temas kuvvetlerini doğurur."
-      }
+      },
+      "svgHtml": "<svg viewBox=\"0 0 680 112\" width=\"100%\" style=\"max-width:680px;display:block;margin:10px auto;border-radius:16px;box-shadow:0 8px 24px rgba(15,23,42,0.12);\" role=\"img\" aria-label=\"Sürtünme Kuvvetinin Atomik Kökeni\">\n      <defs><linearGradient id=\"gp_F2D-P05\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0%\" stop-color=\"#0f172a\"/><stop offset=\"100%\" stop-color=\"#0284c7\"/></linearGradient></defs>\n      <rect width=\"680\" height=\"112\" rx=\"14\" fill=\"url(#gp_F2D-P05)\"/>\n      <circle cx=\"56\" cy=\"56\" r=\"30\" fill=\"rgba(255,255,255,0.14)\" stroke=\"rgba(255,255,255,0.35)\" stroke-width=\"2\"/>\n      <text x=\"56\" y=\"65\" text-anchor=\"middle\" font-size=\"26\">🔬</text>\n      <text x=\"104\" y=\"44\" fill=\"#93c5fd\" font-size=\"12\" font-weight=\"800\">Alıştırma 5 • Gerçek Yaşam</text>\n      <text x=\"104\" y=\"72\" fill=\"#ffffff\" font-size=\"16\" font-weight=\"900\">Sürtünme Kuvvetinin Atomik Kökeni</text>\n      <rect x=\"556\" y=\"38\" width=\"100\" height=\"34\" rx=\"10\" fill=\"rgba(52,211,153,0.22)\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n      <text x=\"606\" y=\"60\" text-anchor=\"middle\" fill=\"#6ee7b7\" font-size=\"12\" font-weight=\"900\">🎯 Uygulama</text>\n    </svg>"
     },
     {
       "id": "F2D-P06",

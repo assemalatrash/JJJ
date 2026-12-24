@@ -1,5 +1,5 @@
 {
-  "schemaVersion": "5.2.0",
+  "schemaVersion": "5.3.0",
   "platform": "JJJ",
   "units": [
     {
@@ -18,9 +18,9 @@
       ],
       "coverImage": "assets/img/g9_mat_u1_l01_scale.webp",
       "games": [
-        "Bilgi Labirenti",
+        "Göktaşı Avcısı",
         "Kaçış Odası",
-        "Hafıza Oyunu",
+        "3D Hafıza Kartları",
         "Phaser Köklü Koşucu"
       ],
       "labs": [
@@ -43,7 +43,7 @@
       ],
       "coverImage": "assets/img/g9_fiz_u2a.webp",
       "games": [
-        "SI Hafıza Oyunu",
+        "SI 3D Hafıza Kartları",
         "Laboratuvar Kaçış Odası"
       ],
       "labs": [
@@ -67,7 +67,7 @@
       "coverImage": "assets/img/g9_fiz_u2b.webp",
       "games": [
         "Vektör Yapbozu",
-        "Bilgi Labirenti"
+        "Göktaşı Avcısı"
       ],
       "labs": [
         "PhET Kuvvetler & Hareket (Gömülü)"
@@ -89,7 +89,7 @@
       ],
       "coverImage": "assets/img/g9_fiz_u2c.webp",
       "games": [
-        "2B Vektör Labirenti",
+        "2B Göktaşı Avcısı",
         "Phaser Vektör Pilotu"
       ],
       "labs": [
@@ -113,7 +113,7 @@
       "coverImage": "assets/img/g9_fiz_u2d.webp",
       "games": [
         "Temel Kuvvetler Kaçış Odası",
-        "Kuvvetler Hafızası"
+        "3D Kuvvetler Hafızası"
       ],
       "labs": [
         "4 Temel Kuvvet Ölçeği + Etiketli Şema"
@@ -136,7 +136,7 @@
       "coverImage": "assets/img/g9_fiz_u2e.webp",
       "games": [
         "Hareket Şema Yapbozu",
-        "Hareket Labirenti"
+        "Hareket Göktaşı Avcısı"
       ],
       "labs": [
         "PhET Hareket Laboratuvarı (Gömülü)"

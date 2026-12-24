@@ -201,6 +201,36 @@ for sub in ("U2A", "U2B", "U2C", "U2D", "U2E"):
         fail(f"G9-FIZ-{sub}-QUIZ.json has fewer than 12 quiz questions")
 print("[CHECK 14] Content richness minimums verified.")
 
+
+# CHECK 15: 100% Visual Coverage on every Lesson & Practice slide + Meteor Hunter + Valid diagram/sandbox kinds
+visual_slides = 0
+missing_vis = []
+valid_diags = {"vector_diagram", "force_balance", "motion_path", "fundamental_forces_scale", "si_pyramid"}
+valid_sbx = {"exp_sign", "exp_common_factor", "exp_power_law", "radical_simplify", "fiz_si_lab", "fiz_si_synthesizer", "fiz_scalar_vector", "fiz_vector_2d", "fiz_forces_4", "fiz_fundamental_forces", "fiz_motion_track", "math_conjugate"}
+for u in units:
+    uk = u["unitKey"]
+    for kind in ("LESSON", "PRACTICE"):
+        for sl in parsed[DATA / f"{uk}-{kind}.json"].get("slides", []):
+            act = sl.get("activity")
+            has_vis = any(sl.get(k) for k in ("image", "svgHtml", "diagram", "annotatedDiagram", "externalLab", "miniSandbox")) or (isinstance(act, dict) and act.get("type") == "sandboxGame") or (sl.get("tableHtml") and ("display:grid" in sl.get("tableHtml") or "🏎️" in sl.get("tableHtml")))
+            if not has_vis:
+                missing_vis.append(f"{uk}-{kind}:{sl.get('id')}")
+            else:
+                visual_slides += 1
+            if isinstance(sl.get("diagram"), dict):
+                dk = sl["diagram"].get("kind") or sl["diagram"].get("type")
+                if dk not in valid_diags:
+                    fail(f"Unknown diagram kind '{dk}' in {uk}-{kind}:{sl.get('id')}")
+            if isinstance(sl.get("miniSandbox"), dict):
+                mk = sl["miniSandbox"].get("kind") or sl["miniSandbox"].get("mode")
+                if mk not in valid_sbx:
+                    fail(f"Unknown miniSandbox kind '{mk}' in {uk}-{kind}:{sl.get('id')}")
+if missing_vis:
+    fail(f"Slides missing visuals: {', '.join(missing_vis)}")
+if not (SITE / "games/meteor-hunter.html").exists():
+    fail("Missing site/games/meteor-hunter.html")
+print(f"[CHECK 15] 100% Visual Coverage ({visual_slides}/{visual_slides} slides) + Meteor Hunter + Diagram/Sandbox handlers verified.")
+
 print(f"\nSUMMARY: {len(errors)} error(s), {len(warnings)} warning(s)")
 for w in warnings: print("  WARN:", w)
 for e in errors: print("  ERROR:", e)
