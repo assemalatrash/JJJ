@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>☄️ Göktaşı Avcısı — JJJ</title>
-  <script src="../js/svg-radicals.js?v=5.3.0"></script>
+  <title>🐔 Uzay Hayvanları & Göktaşı Avcısı — JJJ</title>
+  <script src="../js/svg-radicals.js?v=5.4.0"></script>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
@@ -38,7 +38,7 @@
     }
     .stats {
       display: flex;
-      gap: 8px;
+      gap: 7px;
       align-items: center;
       flex-wrap: wrap;
     }
@@ -57,16 +57,29 @@
       border-color: #fde68a;
     }
     .icon-btn {
-      background: rgba(51, 65, 85, 0.8);
-      border: 1px solid rgba(148, 163, 184, 0.35);
+      background: rgba(51, 65, 85, 0.85);
+      border: 1px solid rgba(148, 163, 184, 0.38);
       color: #f8fafc;
       border-radius: 8px;
       padding: 4px 9px;
       cursor: pointer;
       font-weight: 800;
       font-size: 0.8rem;
+      transition: background 0.15s ease, transform 0.12s ease;
     }
     .icon-btn:hover { background: #4f46e5; }
+    .icon-btn:active { transform: scale(0.95); }
+    .theme-btn {
+      background: linear-gradient(135deg, #f59e0b, #ec4899);
+      border-color: #fde68a;
+      color: #fff;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+    .theme-btn.meteor-mode {
+      background: linear-gradient(135deg, #0284c7, #6366f1);
+      border-color: #7dd3fc;
+    }
 
     .prompt-bar {
       background: linear-gradient(135deg, rgba(30, 41, 59, 0.96), rgba(49, 46, 129, 0.92));
@@ -140,8 +153,32 @@
       z-index: 30;
     }
     .overlay.hidden { display: none; }
-    .overlay h2 { font-size: 1.5rem; font-weight: 900; color: #38bdf8; }
-    .overlay p { max-width: 480px; color: #cbd5e1; font-size: 0.95rem; line-height: 1.45; }
+    .overlay h2 { font-size: 1.45rem; font-weight: 900; color: #38bdf8; }
+    .overlay p { max-width: 490px; color: #cbd5e1; font-size: 0.95rem; line-height: 1.45; }
+    .mode-switch-row {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-top: 2px;
+    }
+    .mode-chip {
+      padding: 7px 14px;
+      border-radius: 999px;
+      border: 1.5px solid rgba(148, 163, 184, 0.4);
+      background: rgba(30, 41, 59, 0.85);
+      color: #e2e8f0;
+      font-weight: 800;
+      font-size: 0.85rem;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .mode-chip.active {
+      background: linear-gradient(135deg, #f59e0b, #ec4899);
+      border-color: #fde68a;
+      color: #fff;
+      box-shadow: 0 4px 14px rgba(236, 72, 153, 0.4);
+    }
     .btn-play {
       background: linear-gradient(135deg, #2563eb, #7c3aed);
       color: #fff;
@@ -158,10 +195,10 @@
 
     @media (max-width: 640px) {
       .topbar { padding: 6px 8px; gap: 5px; }
-      .title { font-size: 0.84rem; }
+      .title { font-size: 0.82rem; }
       .stats { gap: 4px; }
       .pill { padding: 3px 7px; font-size: 0.72rem; }
-      .icon-btn { padding: 4px 7px; font-size: 0.74rem; }
+      .icon-btn { padding: 4px 7px; font-size: 0.72rem; }
       .prompt-bar {
         padding: 8px 10px;
         font-size: 0.88rem;
@@ -170,7 +207,7 @@
         flex-wrap: wrap;
       }
       .wave-badge { font-size: 0.7rem; padding: 2px 7px; }
-      .overlay h2 { font-size: 1.25rem; }
+      .overlay h2 { font-size: 1.2rem; }
       .overlay p { font-size: 0.86rem; }
       .btn-play { padding: 12px 24px; font-size: 0.96rem; }
     }
@@ -178,26 +215,31 @@
 </head>
 <body>
   <div class="topbar">
-    <div class="title" id="gTitle">☄️ Göktaşı Avcısı</div>
+    <div class="title" id="gTitle">🐔 Uzay Hayvanları Avı</div>
     <div class="stats">
       <span class="pill" id="stHearts">❤️❤️❤️</span>
       <span class="pill" id="stWave">Dalga: 1 / 5</span>
       <span class="pill" id="stScore">Puan: 0</span>
       <span class="pill combo" id="stCombo" style="display:none;">🔥 x2</span>
-      <button type="button" class="icon-btn" id="btnMute">🔊</button>
-      <button type="button" class="icon-btn" id="btnReset">🔄</button>
+      <button type="button" class="icon-btn theme-btn" id="btnTheme" title="Hayvanlar / Göktaşları modunu değiştir">🐔 Hayvanlar</button>
+      <button type="button" class="icon-btn" id="btnMute" title="Sesi Aç / Kapat">🔊</button>
+      <button type="button" class="icon-btn" id="btnReset" title="Yeniden Başlat">🔄</button>
     </div>
   </div>
   <div class="prompt-bar">
     <span class="wave-badge" id="waveTag">GÖREV 1</span>
-    <span id="promptText">Doğru cevabı taşıyan göktaşını lazerle vur!</span>
+    <span id="promptText">Doğru cevabı taşıyan uzay hayvanını yakala!</span>
   </div>
   <div class="arena-wrap" id="arenaWrap">
     <canvas id="gameCanvas"></canvas>
     <div class="toast" id="toast"></div>
     <div class="overlay" id="startOverlay">
-      <h2 id="ovTitle">☄️ Göktaşı Avcısı: Cevap Avı</h2>
-      <p id="ovDesc">Üstteki sorunun <strong>DOĞRU cevabını</strong> taşıyan göktaşına tıkla veya dokunarak plazma lazerini ateşle! Yanlış göktaşları kalkanına zarar verir. Tüm dalgaları temizle ve istasyonu koru!</p>
+      <h2 id="ovTitle">🐔 Uzay Hayvanları: Cevap Avı</h2>
+      <p id="ovDesc">Üstteki sorunun <strong>DOĞRU cevabını</strong> taşıyan komik uzay hayvanına tıkla veya dokun! Her hayvanın kendine özel komik sesi ve tepkisi var. Yanlış hedefler kalkanına zarar verir!</p>
+      <div class="mode-switch-row">
+        <button type="button" class="mode-chip active" id="chipAnimals">🐔 Komik Hayvanlar</button>
+        <button type="button" class="mode-chip" id="chipMeteors">☄️ Göktaşları</button>
+      </div>
       <button type="button" class="btn-play" id="btnStart">🚀 Görevi Başlat</button>
     </div>
   </div>
@@ -205,42 +247,200 @@
   <script>
     (function () {
       "use strict";
+
+      // Theme state: "animals" (default) or "meteors"
+      let themeMode = "animals";
+      try {
+        const saved = localStorage.getItem("jjj_hunter_theme");
+        if (saved === "animals" || saved === "meteors") themeMode = saved;
+      } catch (e) {}
+
+      const ANIMAL_TYPES = [
+        { id: "chicken", name: "Tavuk", cry: "Gıdak!", pColor: "#fef3c7", pShape: "feather" },
+        { id: "cat",     name: "Kedi",  cry: "Miyav!", pColor: "#f472b6", pShape: "star" },
+        { id: "duck",    name: "Ördek", cry: "Vak Vak!", pColor: "#fde047", pShape: "feather" },
+        { id: "frog",    name: "Kurbağa", cry: "Vrak!", pColor: "#4ade80", pShape: "bubble" },
+        { id: "cow",     name: "İnek",  cry: "Mööö!",  pColor: "#e2e8f0", pShape: "star" },
+        { id: "penguin", name: "Penguen", cry: "Piiip!", pColor: "#7dd3fc", pShape: "bubble" }
+      ];
+
       let muted = false;
       let audioCtx = null;
-      function playSfx(kind) {
-        if (muted) return;
+
+      function getAudio() {
+        if (muted) return null;
         try {
           const Ctx = window.AudioContext || window.webkitAudioContext;
-          if (!Ctx) return;
+          if (!Ctx) return null;
           if (!audioCtx) audioCtx = new Ctx();
           if (audioCtx.state === "suspended") audioCtx.resume();
-          const now = audioCtx.currentTime;
-          if (kind === "laser") {
-            const o = audioCtx.createOscillator(), g = audioCtx.createGain();
-            o.type = "sawtooth"; o.frequency.setValueAtTime(880, now); o.frequency.exponentialRampToValueAtTime(220, now + 0.12);
-            g.gain.setValueAtTime(0.07, now); g.gain.exponentialRampToValueAtTime(0.001, now + 0.13);
-            o.connect(g); g.connect(audioCtx.destination); o.start(); o.stop(now + 0.14);
-          } else if (kind === "hit") {
-            [523, 784, 1046].forEach((f, i) => {
-              const o = audioCtx.createOscillator(), g = audioCtx.createGain();
-              o.type = "triangle"; o.frequency.setValueAtTime(f, now + i * 0.05);
-              g.gain.setValueAtTime(0.09, now + i * 0.05); g.gain.exponentialRampToValueAtTime(0.001, now + i * 0.05 + 0.18);
-              o.connect(g); g.connect(audioCtx.destination); o.start(now + i * 0.05); o.stop(now + i * 0.05 + 0.2);
-            });
-          } else if (kind === "wrong") {
-            const o = audioCtx.createOscillator(), g = audioCtx.createGain();
+          return audioCtx;
+        } catch (e) { return null; }
+      }
+
+      // Expressive procedural Web Audio animal SFX (100% offline, zero latency)
+      function playAnimalSfx(animalId) {
+        const ac = getAudio();
+        if (!ac) return;
+        const now = ac.currentTime;
+
+        if (animalId === "chicken") {
+          // Comical "Bawk-bawk-baaawk!"
+          [0, 0.095, 0.20].forEach((offset, idx) => {
+            const o = ac.createOscillator();
+            const f = ac.createBiquadFilter();
+            const g = ac.createGain();
+            o.type = "sawtooth";
+            f.type = "bandpass";
+            f.frequency.setValueAtTime(idx === 2 ? 1250 : 980, now + offset);
+            f.Q.value = 3.2;
+            const dur = idx === 2 ? 0.22 : 0.08;
+            o.frequency.setValueAtTime(idx === 2 ? 520 : 440, now + offset);
+            o.frequency.exponentialRampToValueAtTime(idx === 2 ? 960 : 760, now + offset + dur * 0.45);
+            o.frequency.exponentialRampToValueAtTime(340, now + offset + dur);
+            g.gain.setValueAtTime(0.001, now + offset);
+            g.gain.linearRampToValueAtTime(0.16, now + offset + 0.015);
+            g.gain.exponentialRampToValueAtTime(0.001, now + offset + dur);
+            o.connect(f); f.connect(g); g.connect(ac.destination);
+            o.start(now + offset); o.stop(now + offset + dur + 0.02);
+          });
+        } else if (animalId === "cat") {
+          // Expressive "Meee-oooow!"
+          const o = ac.createOscillator();
+          const o2 = ac.createOscillator();
+          const f = ac.createBiquadFilter();
+          const g = ac.createGain();
+          o.type = "triangle";
+          o2.type = "sine";
+          f.type = "bandpass";
+          f.frequency.setValueAtTime(1400, now);
+          f.Q.value = 1.6;
+          o.frequency.setValueAtTime(480, now);
+          o.frequency.exponentialRampToValueAtTime(920, now + 0.14);
+          o.frequency.exponentialRampToValueAtTime(430, now + 0.44);
+          o2.frequency.setValueAtTime(960, now);
+          o2.frequency.exponentialRampToValueAtTime(1840, now + 0.14);
+          o2.frequency.exponentialRampToValueAtTime(860, now + 0.44);
+          g.gain.setValueAtTime(0.001, now);
+          g.gain.linearRampToValueAtTime(0.14, now + 0.06);
+          g.gain.exponentialRampToValueAtTime(0.001, now + 0.46);
+          o.connect(f); o2.connect(f); f.connect(g); g.connect(ac.destination);
+          o.start(now); o2.start(now); o.stop(now + 0.48); o2.stop(now + 0.48);
+        } else if (animalId === "duck") {
+          // Nasal comical "Quack-quack!"
+          [0, 0.14].forEach((offset) => {
+            const o = ac.createOscillator();
+            const f = ac.createBiquadFilter();
+            const g = ac.createGain();
+            o.type = "sawtooth";
+            f.type = "bandpass";
+            f.frequency.setValueAtTime(1350, now + offset);
+            f.frequency.exponentialRampToValueAtTime(680, now + offset + 0.11);
+            f.Q.value = 4.5;
+            o.frequency.setValueAtTime(340, now + offset);
+            o.frequency.exponentialRampToValueAtTime(220, now + offset + 0.11);
+            g.gain.setValueAtTime(0.001, now + offset);
+            g.gain.linearRampToValueAtTime(0.19, now + offset + 0.015);
+            g.gain.exponentialRampToValueAtTime(0.001, now + offset + 0.12);
+            o.connect(f); f.connect(g); g.connect(ac.destination);
+            o.start(now + offset); o.stop(now + offset + 0.13);
+          });
+        } else if (animalId === "frog") {
+          // Double "Rib-bit!"
+          [0, 0.14].forEach((offset, idx) => {
+            const o = ac.createOscillator();
+            const g = ac.createGain();
+            o.type = "sawtooth";
+            const f = ac.createBiquadFilter();
+            f.type = "lowpass";
+            f.frequency.setValueAtTime(750, now + offset);
+            o.frequency.setValueAtTime(idx === 0 ? 140 : 175, now + offset);
+            o.frequency.exponentialRampToValueAtTime(idx === 0 ? 310 : 420, now + offset + 0.09);
+            g.gain.setValueAtTime(0.001, now + offset);
+            g.gain.linearRampToValueAtTime(0.15, now + offset + 0.015);
+            g.gain.exponentialRampToValueAtTime(0.001, now + offset + 0.11);
+            o.connect(f); f.connect(g); g.connect(ac.destination);
+            o.start(now + offset); o.stop(now + offset + 0.12);
+          });
+        } else if (animalId === "cow") {
+          // Funny warm "Moooo!"
+          const o = ac.createOscillator();
+          const f = ac.createBiquadFilter();
+          const g = ac.createGain();
+          o.type = "sawtooth";
+          f.type = "lowpass";
+          f.frequency.setValueAtTime(420, now);
+          f.frequency.linearRampToValueAtTime(620, now + 0.18);
+          f.frequency.linearRampToValueAtTime(290, now + 0.48);
+          o.frequency.setValueAtTime(132, now);
+          o.frequency.linearRampToValueAtTime(156, now + 0.18);
+          o.frequency.linearRampToValueAtTime(112, now + 0.48);
+          g.gain.setValueAtTime(0.001, now);
+          g.gain.linearRampToValueAtTime(0.16, now + 0.06);
+          g.gain.exponentialRampToValueAtTime(0.001, now + 0.5);
+          o.connect(f); f.connect(g); g.connect(ac.destination);
+          o.start(now); o.stop(now + 0.52);
+        } else if (animalId === "penguin") {
+          // Playful "Peep-peep-peep!"
+          [0, 0.08, 0.16].forEach((offset, idx) => {
+            const o = ac.createOscillator();
+            const g = ac.createGain();
+            o.type = "sine";
+            o.frequency.setValueAtTime(1050 + idx * 140, now + offset);
+            o.frequency.exponentialRampToValueAtTime(1650 + idx * 120, now + offset + 0.06);
+            g.gain.setValueAtTime(0.001, now + offset);
+            g.gain.linearRampToValueAtTime(0.12, now + offset + 0.01);
+            g.gain.exponentialRampToValueAtTime(0.001, now + offset + 0.075);
+            o.connect(g); g.connect(ac.destination);
+            o.start(now + offset); o.stop(now + offset + 0.08);
+          });
+        }
+      }
+
+      function playSfx(kind) {
+        const ac = getAudio();
+        if (!ac) return;
+        const now = ac.currentTime;
+        if (kind === "laser") {
+          const o = ac.createOscillator(), g = ac.createGain();
+          o.type = themeMode === "animals" ? "triangle" : "sawtooth";
+          o.frequency.setValueAtTime(themeMode === "animals" ? 720 : 880, now);
+          o.frequency.exponentialRampToValueAtTime(220, now + 0.11);
+          g.gain.setValueAtTime(0.06, now); g.gain.exponentialRampToValueAtTime(0.001, now + 0.12);
+          o.connect(g); g.connect(ac.destination); o.start(); o.stop(now + 0.13);
+        } else if (kind === "hit") {
+          [523, 784, 1046].forEach((f, i) => {
+            const o = ac.createOscillator(), g = ac.createGain();
+            o.type = "triangle"; o.frequency.setValueAtTime(f, now + i * 0.05);
+            g.gain.setValueAtTime(0.08, now + i * 0.05); g.gain.exponentialRampToValueAtTime(0.001, now + i * 0.05 + 0.18);
+            o.connect(g); g.connect(ac.destination); o.start(now + i * 0.05); o.stop(now + i * 0.05 + 0.2);
+          });
+        } else if (kind === "wrong") {
+          if (themeMode === "animals") {
+            // Cartoon "BOING!" spring wobble
+            const o = ac.createOscillator(), g = ac.createGain();
+            o.type = "sine";
+            o.frequency.setValueAtTime(160, now);
+            o.frequency.exponentialRampToValueAtTime(340, now + 0.07);
+            o.frequency.exponentialRampToValueAtTime(130, now + 0.16);
+            o.frequency.exponentialRampToValueAtTime(240, now + 0.24);
+            o.frequency.exponentialRampToValueAtTime(110, now + 0.34);
+            g.gain.setValueAtTime(0.14, now); g.gain.exponentialRampToValueAtTime(0.001, now + 0.36);
+            o.connect(g); g.connect(ac.destination); o.start(); o.stop(now + 0.38);
+          } else {
+            const o = ac.createOscillator(), g = ac.createGain();
             o.type = "sawtooth"; o.frequency.setValueAtTime(170, now); o.frequency.linearRampToValueAtTime(95, now + 0.22);
             g.gain.setValueAtTime(0.09, now); g.gain.exponentialRampToValueAtTime(0.001, now + 0.24);
-            o.connect(g); g.connect(audioCtx.destination); o.start(); o.stop(now + 0.25);
-          } else if (kind === "win") {
-            [523, 659, 784, 1046, 1318].forEach((f, i) => {
-              const o = audioCtx.createOscillator(), g = audioCtx.createGain();
-              o.type = "triangle"; o.frequency.setValueAtTime(f, now + i * 0.08);
-              g.gain.setValueAtTime(0.1, now + i * 0.08); g.gain.exponentialRampToValueAtTime(0.001, now + i * 0.08 + 0.3);
-              o.connect(g); g.connect(audioCtx.destination); o.start(now + i * 0.08); o.stop(now + i * 0.08 + 0.32);
-            });
+            o.connect(g); g.connect(ac.destination); o.start(); o.stop(now + 0.25);
           }
-        } catch (e) {}
+        } else if (kind === "win") {
+          [523, 659, 784, 1046, 1318].forEach((f, i) => {
+            const o = ac.createOscillator(), g = ac.createGain();
+            o.type = "triangle"; o.frequency.setValueAtTime(f, now + i * 0.08);
+            g.gain.setValueAtTime(0.1, now + i * 0.08); g.gain.exponentialRampToValueAtTime(0.001, now + i * 0.08 + 0.3);
+            o.connect(g); g.connect(ac.destination); o.start(now + i * 0.08); o.stop(now + i * 0.08 + 0.32);
+          });
+        }
       }
 
       function fmtRad(s) {
@@ -252,7 +452,7 @@
       const canvas = document.getElementById("gameCanvas");
       const ctx = canvas.getContext("2d");
       const wrap = document.getElementById("arenaWrap");
-      let W = 720, H = 420;
+      let W = 720, H = 420, frameTick = 0;
 
       function resize() {
         const dpr = Math.min(window.devicePixelRatio || 1, 2);
@@ -274,6 +474,30 @@
       let hearts = 3, score = 0, combo = 0, mistakes = 0, startTs = Date.now();
       let meteors = [], lasers = [], particles = [], rings = [], floatTexts = [];
       let turretAngle = -Math.PI / 2, shake = 0, shieldFlash = 0, toastTimer = null;
+
+      function syncThemeUi() {
+        const btn = document.getElementById("btnTheme");
+        const cA = document.getElementById("chipAnimals");
+        const cM = document.getElementById("chipMeteors");
+        if (themeMode === "animals") {
+          btn.textContent = "🐔 Hayvanlar";
+          btn.classList.remove("meteor-mode");
+          if (cA) cA.classList.add("active");
+          if (cM) cM.classList.remove("active");
+          if (!running && !finished) {
+            document.getElementById("ovDesc").innerHTML = "Üstteki sorunun <strong>DOĞRU cevabını</strong> taşıyan komik uzay hayvanına tıkla veya dokun! Her hayvanın kendine özel komik sesi ve tepkisi var. Yanlış hedefler kalkanına zarar verir!";
+          }
+        } else {
+          btn.textContent = "☄️ Göktaşları";
+          btn.classList.add("meteor-mode");
+          if (cA) cA.classList.remove("active");
+          if (cM) cM.classList.add("active");
+          if (!running && !finished) {
+            document.getElementById("ovDesc").innerHTML = "Üstteki sorunun <strong>DOĞRU cevabını</strong> taşıyan göktaşına tıkla veya dokunarak plazma lazerini ateşle! Yanlış göktaşları kalkanına zarar verir. Tüm dalgaları temizle!";
+          }
+        }
+        try { localStorage.setItem("jjj_hunter_theme", themeMode); } catch (e) {}
+      }
 
       function showToast(msg, ok) {
         const el = document.getElementById("toast");
@@ -304,7 +528,7 @@
 
         const opts = w.options || [];
         const cols = opts.length;
-        const margin = Math.min(72, W * 0.11);
+        const margin = Math.min(72, W * 0.12);
         const span = Math.max(120, W - margin * 2);
         const palette = [
           { fill: "#1e3a8a", rim: "#38bdf8", glow: "rgba(56,189,248,0.45)" },
@@ -313,9 +537,12 @@
           { fill: "#7c2d12", rim: "#fb923c", glow: "rgba(251,146,60,0.45)" }
         ];
 
+        // Pick distinct shuffled animals for each option in this wave
+        const shuffledAnimals = ANIMAL_TYPES.slice().sort(() => Math.random() - 0.5);
+
         meteors = opts.map((label, i) => {
           const cx = cols === 1 ? W / 2 : margin + (span * i) / (cols - 1);
-          const rad = Math.max(36, Math.min(48, W / (cols * 3.1)));
+          const rad = Math.max(34, Math.min(46, W / (cols * 3.1)));
           const pts = [];
           for (let k = 0; k < 10; k++) {
             const ang = (k / 10) * Math.PI * 2;
@@ -326,11 +553,13 @@
             idx: i,
             label: String(label),
             correct: i === Number(w.answerIndex || 0),
+            animal: shuffledAnimals[i % shuffledAnimals.length],
+            phase: Math.random() * Math.PI * 2,
             x: cx,
-            y: -rad - 20 - (i % 2) * 34,
+            y: -rad - 24 - (i % 2) * 38,
             r: rad,
-            vy: 0.42 + waveIdx * 0.06,
-            vx: (Math.random() - 0.5) * 0.16,
+            vy: 0.40 + waveIdx * 0.055,
+            vx: (Math.random() - 0.5) * 0.18,
             rot: Math.random() * Math.PI * 2,
             vrot: (Math.random() - 0.5) * 0.015,
             pal: palette[i % palette.length],
@@ -340,14 +569,21 @@
         });
       }
 
-      function explode(x, y, color, count) {
+      function explode(x, y, color, count, shape) {
         rings.push({ x, y, r: 10, maxR: 85, color, life: 1 });
         for (let i = 0; i < count; i++) {
           const ang = Math.random() * Math.PI * 2;
-          const spd = 1.5 + Math.random() * 5.5;
+          const spd = 1.6 + Math.random() * 5.2;
           particles.push({
-            x, y, vx: Math.cos(ang) * spd, vy: Math.sin(ang) * spd,
-            r: 2 + Math.random() * 4, color, life: 1
+            x, y,
+            vx: Math.cos(ang) * spd,
+            vy: Math.sin(ang) * spd - (shape === "feather" ? 1.2 : 0),
+            r: shape === "feather" ? (5 + Math.random() * 5) : (2.5 + Math.random() * 4),
+            rot: Math.random() * Math.PI * 2,
+            vrot: (Math.random() - 0.5) * 0.25,
+            shape: shape || "dot",
+            color,
+            life: 1
           });
         }
       }
@@ -359,39 +595,52 @@
         playSfx("laser");
         lasers.push({ x1: sx, y1: sy, x2: tx, y2: ty, life: 1 });
 
-        // Check meteor hit (generous hitbox)
+        // Generous hitbox covering both character body & answer pill
         let hit = null;
+        const pad = W < 520 ? 26 : 18;
         for (const m of meteors) {
           if (!m.alive) continue;
-          const d = Math.hypot(tx - m.x, ty - m.y);
-          if (d <= m.r + (W < 520 ? 24 : 16)) { hit = m; break; }
+          const dBody = Math.hypot(tx - m.x, ty - m.y);
+          const dPill = themeMode === "animals" ? Math.hypot(tx - m.x, ty - (m.y + m.r + 12)) : 9999;
+          if (dBody <= m.r + pad || dPill <= m.r * 0.9 + pad) { hit = m; break; }
         }
         if (!hit) return;
 
         hit.alive = false;
+        if (themeMode === "animals" && hit.animal) {
+          playAnimalSfx(hit.animal.id);
+        }
+
         if (hit.correct) {
           combo++;
           const pts = 100 + combo * 25;
           score += pts;
           playSfx("hit");
-          explode(hit.x, hit.y, "#34d399", 30);
-          floatTexts.push({ x: hit.x, y: hit.y, text: `+${pts}`, color: "#6ee7b7", life: 1 });
-          const explain = (waves[waveIdx] && waves[waveIdx].explain) || "Doğru hedef imha edildi!";
+          if (themeMode === "animals" && hit.animal) {
+            explode(hit.x, hit.y, hit.animal.pColor, 26, hit.animal.pShape);
+            explode(hit.x, hit.y, "#34d399", 14, "star");
+            floatTexts.push({ x: hit.x, y: hit.y - 14, text: `${hit.animal.cry} +${pts}`, color: "#fde047", life: 1.1 });
+          } else {
+            explode(hit.x, hit.y, "#34d399", 30, "dot");
+            floatTexts.push({ x: hit.x, y: hit.y, text: `+${pts}`, color: "#6ee7b7", life: 1 });
+          }
+          const explain = (waves[waveIdx] && waves[waveIdx].explain) || "Doğru hedef yakalandı!";
           showToast(`✅ Harika! ${explain}`, true);
-          meteors.forEach(m => { if (m.alive) { explode(m.x, m.y, "#64748b", 8); m.alive = false; } });
+          meteors.forEach(m => { if (m.alive) { explode(m.x, m.y, "#64748b", 8, "dot"); m.alive = false; } });
           waveIdx++;
           try { window.parent.postMessage({ type: "JJJ_MISSION_STEP", done: waveIdx, total: waves.length }, "*"); } catch (e) {}
           updateHud();
-          setTimeout(() => { if (running) spawnWave(); }, 850);
+          setTimeout(() => { if (running) spawnWave(); }, 900);
         } else {
           combo = 0;
           mistakes++;
           hearts = Math.max(0, hearts - 1);
           shake = 12;
           playSfx("wrong");
-          explode(hit.x, hit.y, "#f87171", 20);
-          floatTexts.push({ x: hit.x, y: hit.y, text: "−1 ❤️", color: "#fca5a5", life: 1 });
-          showToast("❌ Yanlış göktaşı! Doğru cevabı taşıyan göktaşını hedefle.", false);
+          explode(hit.x, hit.y, "#f87171", 20, themeMode === "animals" ? hit.animal.pShape : "dot");
+          const cry = (themeMode === "animals" && hit.animal) ? `${hit.animal.cry} −1 ❤️` : "−1 ❤️";
+          floatTexts.push({ x: hit.x, y: hit.y, text: cry, color: "#fca5a5", life: 1 });
+          showToast(themeMode === "animals" ? "❌ Yanlış hayvan! Doğru cevabı taşıyan hayvanı yakala." : "❌ Yanlış göktaşı! Doğru cevabı taşıyan göktaşını hedefle.", false);
           updateHud();
           if (hearts <= 0) {
             endGame(false);
@@ -430,7 +679,366 @@
         spawnWave();
       }
 
+      // Draw hilarious animated cartoon space animals at (0,0) with scale r
+      function drawSpaceAnimal(m) {
+        const r = m.r * 0.88;
+        const t = frameTick * 0.12 + m.phase;
+        const flap = Math.sin(t * 2.2) * 0.45;
+        const wobble = Math.sin(t) * 0.09;
+        const eyeShift = Math.sin(t * 0.9) * (r * 0.06);
+        const kind = m.animal ? m.animal.id : "chicken";
+
+        ctx.save();
+        ctx.translate(m.x, m.y);
+        ctx.rotate(wobble);
+
+        // Soft glowing space-helmet aura
+        ctx.beginPath();
+        ctx.arc(0, 0, r * 1.08, 0, Math.PI * 2);
+        ctx.fillStyle = "rgba(186, 230, 253, 0.13)";
+        ctx.fill();
+        ctx.strokeStyle = m.pal.rim;
+        ctx.lineWidth = 2.2;
+        ctx.stroke();
+
+        if (kind === "chicken") {
+          // Dangling orange feet
+          ctx.strokeStyle = "#f97316";
+          ctx.lineWidth = 3;
+          ctx.beginPath();
+          ctx.moveTo(-r * 0.25, r * 0.72); ctx.lineTo(-r * 0.25, r * 0.96);
+          ctx.moveTo(r * 0.25, r * 0.72);  ctx.lineTo(r * 0.25, r * 0.96);
+          ctx.stroke();
+
+          // Flapping wings
+          [-1, 1].forEach(dir => {
+            ctx.save();
+            ctx.translate(dir * r * 0.72, r * 0.05);
+            ctx.rotate(dir * (0.25 + flap));
+            ctx.fillStyle = "#fef3c7";
+            ctx.strokeStyle = "#d97706";
+            ctx.lineWidth = 2;
+            ctx.beginPath();
+            ctx.ellipse(dir * r * 0.22, 0, r * 0.34, r * 0.18, 0, 0, Math.PI * 2);
+            ctx.fill(); ctx.stroke();
+            ctx.restore();
+          });
+
+          // Red comb on top
+          ctx.fillStyle = "#ef4444";
+          [-0.22, 0, 0.22].forEach((ox, idx) => {
+            ctx.beginPath();
+            ctx.arc(ox * r, -r * (idx === 1 ? 0.88 : 0.78), r * 0.18, 0, Math.PI * 2);
+            ctx.fill();
+          });
+
+          // Plump white-cream body
+          ctx.fillStyle = "#fffbeb";
+          ctx.strokeStyle = "#f59e0b";
+          ctx.lineWidth = 2.2;
+          ctx.beginPath();
+          ctx.ellipse(0, r * 0.05, r * 0.76, r * 0.72, 0, 0, Math.PI * 2);
+          ctx.fill(); ctx.stroke();
+
+          // Googly eyes
+          [-0.26, 0.26].forEach(ox => {
+            ctx.fillStyle = "#ffffff";
+            ctx.strokeStyle = "#1e293b";
+            ctx.lineWidth = 1.8;
+            ctx.beginPath();
+            ctx.arc(ox * r, -r * 0.16, r * 0.21, 0, Math.PI * 2);
+            ctx.fill(); ctx.stroke();
+            ctx.fillStyle = "#0f172a";
+            ctx.beginPath();
+            ctx.arc(ox * r + eyeShift, -r * 0.16, r * 0.09, 0, Math.PI * 2);
+            ctx.fill();
+          });
+
+          // Beak + red wattle
+          ctx.fillStyle = "#dc2626";
+          ctx.beginPath();
+          ctx.ellipse(0, r * 0.28, r * 0.12, r * 0.16, 0, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.fillStyle = "#f97316";
+          ctx.beginPath();
+          ctx.moveTo(-r * 0.18, r * 0.04);
+          ctx.lineTo(r * 0.18, r * 0.04);
+          ctx.lineTo(0, r * 0.26);
+          ctx.closePath();
+          ctx.fill();
+        } else if (kind === "cat") {
+          // Wagging tail
+          ctx.strokeStyle = "#fb923c";
+          ctx.lineWidth = 5;
+          ctx.lineCap = "round";
+          ctx.beginPath();
+          ctx.moveTo(r * 0.55, r * 0.4);
+          ctx.quadraticCurveTo(r * 1.05, r * (0.1 + flap * 0.5), r * 0.92, -r * 0.25);
+          ctx.stroke();
+
+          // Pointy ears
+          [-1, 1].forEach(dir => {
+            ctx.fillStyle = "#fb923c";
+            ctx.strokeStyle = "#c2410c";
+            ctx.lineWidth = 2;
+            ctx.beginPath();
+            ctx.moveTo(dir * r * 0.18, -r * 0.55);
+            ctx.lineTo(dir * r * 0.68, -r * 0.95);
+            ctx.lineTo(dir * r * 0.72, -r * 0.25);
+            ctx.closePath();
+            ctx.fill(); ctx.stroke();
+            ctx.fillStyle = "#fda4af";
+            ctx.beginPath();
+            ctx.moveTo(dir * r * 0.30, -r * 0.52);
+            ctx.lineTo(dir * r * 0.58, -r * 0.78);
+            ctx.lineTo(dir * r * 0.60, -r * 0.36);
+            ctx.closePath();
+            ctx.fill();
+          });
+
+          // Round cat head
+          ctx.fillStyle = "#fdba74";
+          ctx.strokeStyle = "#ea580c";
+          ctx.lineWidth = 2.2;
+          ctx.beginPath();
+          ctx.ellipse(0, r * 0.05, r * 0.78, r * 0.68, 0, 0, Math.PI * 2);
+          ctx.fill(); ctx.stroke();
+
+          // Forehead stripes
+          ctx.strokeStyle = "#c2410c";
+          ctx.lineWidth = 2.5;
+          [-0.14, 0, 0.14].forEach(ox => {
+            ctx.beginPath();
+            ctx.moveTo(ox * r, -r * 0.56);
+            ctx.lineTo(ox * r, -r * 0.36);
+            ctx.stroke();
+          });
+
+          // Big bright eyes
+          [-0.28, 0.28].forEach(ox => {
+            ctx.fillStyle = "#ffffff";
+            ctx.beginPath();
+            ctx.arc(ox * r, -r * 0.06, r * 0.20, 0, Math.PI * 2);
+            ctx.fill();
+            ctx.fillStyle = "#0f172a";
+            ctx.beginPath();
+            ctx.arc(ox * r + eyeShift, -r * 0.06, r * 0.11, 0, Math.PI * 2);
+            ctx.fill();
+            ctx.fillStyle = "#ffffff";
+            ctx.beginPath();
+            ctx.arc(ox * r + eyeShift - 2, -r * 0.11, r * 0.04, 0, Math.PI * 2);
+            ctx.fill();
+          });
+
+          // Pink nose + ":3" mouth + whiskers
+          ctx.fillStyle = "#f43f5e";
+          ctx.beginPath();
+          ctx.moveTo(-r * 0.1, r * 0.14);
+          ctx.lineTo(r * 0.1, r * 0.14);
+          ctx.lineTo(0, r * 0.24);
+          ctx.closePath();
+          ctx.fill();
+          ctx.strokeStyle = "#7c2d12";
+          ctx.lineWidth = 1.8;
+          ctx.beginPath();
+          ctx.arc(-r * 0.1, r * 0.28, r * 0.1, 0, Math.PI);
+          ctx.arc(r * 0.1, r * 0.28, r * 0.1, 0, Math.PI);
+          ctx.stroke();
+          [-1, 1].forEach(dir => {
+            ctx.beginPath();
+            ctx.moveTo(dir * r * 0.42, r * 0.12); ctx.lineTo(dir * r * 0.88, r * 0.05);
+            ctx.moveTo(dir * r * 0.42, r * 0.24); ctx.lineTo(dir * r * 0.88, r * 0.28);
+            ctx.stroke();
+          });
+        } else if (kind === "duck") {
+          // Flapping yellow wings
+          [-1, 1].forEach(dir => {
+            ctx.save();
+            ctx.translate(dir * r * 0.72, r * 0.08);
+            ctx.rotate(dir * (0.2 + flap));
+            ctx.fillStyle = "#facc15";
+            ctx.strokeStyle = "#ca8a04";
+            ctx.lineWidth = 2;
+            ctx.beginPath();
+            ctx.ellipse(dir * r * 0.2, 0, r * 0.30, r * 0.17, 0, 0, Math.PI * 2);
+            ctx.fill(); ctx.stroke();
+            ctx.restore();
+          });
+
+          // Plump yellow body
+          ctx.fillStyle = "#fde047";
+          ctx.strokeStyle = "#ca8a04";
+          ctx.lineWidth = 2.2;
+          ctx.beginPath();
+          ctx.arc(0, r * 0.05, r * 0.74, 0, Math.PI * 2);
+          ctx.fill(); ctx.stroke();
+
+          // Cute feather tuft
+          ctx.strokeStyle = "#eab308";
+          ctx.lineWidth = 3.5;
+          ctx.beginPath();
+          ctx.moveTo(0, -r * 0.68); ctx.quadraticCurveTo(-r * 0.18, -r * 0.95, -r * 0.04, -r * 0.92);
+          ctx.moveTo(0, -r * 0.68); ctx.quadraticCurveTo(r * 0.22, -r * 0.96, r * 0.14, -r * 0.84);
+          ctx.stroke();
+
+          // Eyes
+          [-0.26, 0.26].forEach(ox => {
+            ctx.fillStyle = "#ffffff";
+            ctx.beginPath();
+            ctx.arc(ox * r, -r * 0.16, r * 0.18, 0, Math.PI * 2);
+            ctx.fill();
+            ctx.fillStyle = "#0f172a";
+            ctx.beginPath();
+            ctx.arc(ox * r + eyeShift, -r * 0.16, r * 0.09, 0, Math.PI * 2);
+            ctx.fill();
+          });
+
+          // Wide funny orange duck bill
+          ctx.fillStyle = "#f97316";
+          ctx.strokeStyle = "#c2410c";
+          ctx.lineWidth = 1.8;
+          ctx.beginPath();
+          ctx.ellipse(0, r * 0.18, r * 0.38, r * 0.20, 0, 0, Math.PI * 2);
+          ctx.fill(); ctx.stroke();
+        } else if (kind === "frog") {
+          // Green chubby body
+          ctx.fillStyle = "#4ade80";
+          ctx.strokeStyle = "#15803d";
+          ctx.lineWidth = 2.2;
+          ctx.beginPath();
+          ctx.ellipse(0, r * 0.15, r * 0.80, r * 0.62, 0, 0, Math.PI * 2);
+          ctx.fill(); ctx.stroke();
+
+          // Big popping eyes on top
+          [-0.36, 0.36].forEach(ox => {
+            ctx.fillStyle = "#4ade80";
+            ctx.strokeStyle = "#15803d";
+            ctx.lineWidth = 2;
+            ctx.beginPath();
+            ctx.arc(ox * r, -r * 0.44, r * 0.28, 0, Math.PI * 2);
+            ctx.fill(); ctx.stroke();
+            ctx.fillStyle = "#ffffff";
+            ctx.beginPath();
+            ctx.arc(ox * r, -r * 0.44, r * 0.20, 0, Math.PI * 2);
+            ctx.fill();
+            ctx.fillStyle = "#0f172a";
+            ctx.beginPath();
+            ctx.arc(ox * r + eyeShift, -r * 0.44, r * 0.10, 0, Math.PI * 2);
+            ctx.fill();
+          });
+
+          // Rosy cheeks + silly wide grin + tongue
+          ctx.fillStyle = "rgba(244, 114, 182, 0.55)";
+          ctx.beginPath(); ctx.arc(-r * 0.46, r * 0.14, r * 0.14, 0, Math.PI * 2); ctx.fill();
+          ctx.beginPath(); ctx.arc(r * 0.46, r * 0.14, r * 0.14, 0, Math.PI * 2); ctx.fill();
+
+          ctx.strokeStyle = "#14532d";
+          ctx.lineWidth = 2.4;
+          ctx.beginPath();
+          ctx.arc(0, r * 0.08, r * 0.36, 0.15 * Math.PI, 0.85 * Math.PI);
+          ctx.stroke();
+
+          // Little pink tongue
+          ctx.fillStyle = "#f43f5e";
+          ctx.beginPath();
+          ctx.ellipse(r * 0.12, r * 0.46, r * 0.10, r * 0.14, 0.2, 0, Math.PI * 2);
+          ctx.fill();
+        } else if (kind === "cow") {
+          // Horns + floppy ears
+          [-1, 1].forEach(dir => {
+            ctx.fillStyle = "#fde68a";
+            ctx.beginPath();
+            ctx.ellipse(dir * r * 0.34, -r * 0.72, r * 0.11, r * 0.22, dir * 0.4, 0, Math.PI * 2);
+            ctx.fill();
+            ctx.fillStyle = "#f8fafc";
+            ctx.strokeStyle = "#475569";
+            ctx.lineWidth = 1.8;
+            ctx.beginPath();
+            ctx.ellipse(dir * r * 0.76, -r * 0.36, r * 0.24, r * 0.13, dir * -0.35, 0, Math.PI * 2);
+            ctx.fill(); ctx.stroke();
+          });
+
+          // White head + dark cow spots
+          ctx.fillStyle = "#ffffff";
+          ctx.strokeStyle = "#475569";
+          ctx.lineWidth = 2.2;
+          ctx.beginPath();
+          ctx.ellipse(0, r * 0.02, r * 0.74, r * 0.68, 0, 0, Math.PI * 2);
+          ctx.fill(); ctx.stroke();
+
+          ctx.fillStyle = "#1e293b";
+          ctx.beginPath(); ctx.ellipse(-r * 0.36, -r * 0.32, r * 0.22, r * 0.18, -0.4, 0, Math.PI * 2); ctx.fill();
+          ctx.beginPath(); ctx.ellipse(r * 0.42, -r * 0.14, r * 0.16, r * 0.20, 0.3, 0, Math.PI * 2); ctx.fill();
+
+          // Eyes
+          [-0.25, 0.25].forEach(ox => {
+            ctx.fillStyle = "#0f172a";
+            ctx.beginPath();
+            ctx.arc(ox * r + eyeShift, -r * 0.18, r * 0.10, 0, Math.PI * 2);
+            ctx.fill();
+          });
+
+          // Big pink snout
+          ctx.fillStyle = "#fbcfe8";
+          ctx.strokeStyle = "#ec4899";
+          ctx.lineWidth = 2;
+          ctx.beginPath();
+          ctx.ellipse(0, r * 0.30, r * 0.56, r * 0.32, 0, 0, Math.PI * 2);
+          ctx.fill(); ctx.stroke();
+          ctx.fillStyle = "#be185d";
+          ctx.beginPath(); ctx.arc(-r * 0.20, r * 0.28, r * 0.07, 0, Math.PI * 2); ctx.fill();
+          ctx.beginPath(); ctx.arc(r * 0.20, r * 0.28, r * 0.07, 0, Math.PI * 2); ctx.fill();
+        } else {
+          // Penguin
+          [-1, 1].forEach(dir => {
+            ctx.save();
+            ctx.translate(dir * r * 0.70, r * 0.08);
+            ctx.rotate(dir * (0.25 + flap));
+            ctx.fillStyle = "#1e293b";
+            ctx.beginPath();
+            ctx.ellipse(dir * r * 0.18, 0, r * 0.28, r * 0.15, 0, 0, Math.PI * 2);
+            ctx.fill();
+            ctx.restore();
+          });
+          ctx.fillStyle = "#0f172a";
+          ctx.strokeStyle = "#38bdf8";
+          ctx.lineWidth = 2;
+          ctx.beginPath();
+          ctx.ellipse(0, r * 0.04, r * 0.72, r * 0.76, 0, 0, Math.PI * 2);
+          ctx.fill(); ctx.stroke();
+
+          ctx.fillStyle = "#ffffff";
+          ctx.beginPath();
+          ctx.ellipse(0, r * 0.18, r * 0.52, r * 0.54, 0, 0, Math.PI * 2);
+          ctx.fill();
+
+          [-0.24, 0.24].forEach(ox => {
+            ctx.fillStyle = "#ffffff";
+            ctx.beginPath(); ctx.arc(ox * r, -r * 0.22, r * 0.17, 0, Math.PI * 2); ctx.fill();
+            ctx.fillStyle = "#0f172a";
+            ctx.beginPath(); ctx.arc(ox * r + eyeShift, -r * 0.22, r * 0.09, 0, Math.PI * 2); ctx.fill();
+          });
+          ctx.fillStyle = "#f97316";
+          ctx.beginPath();
+          ctx.moveTo(-r * 0.16, -r * 0.02);
+          ctx.lineTo(r * 0.16, -r * 0.02);
+          ctx.lineTo(0, r * 0.20);
+          ctx.closePath();
+          ctx.fill();
+        }
+
+        // Shiny space helmet highlight arc
+        ctx.strokeStyle = "rgba(255, 255, 255, 0.45)";
+        ctx.lineWidth = 2.5;
+        ctx.beginPath();
+        ctx.arc(0, 0, r * 0.94, Math.PI * 1.15, Math.PI * 1.48);
+        ctx.stroke();
+
+        ctx.restore();
+      }
+
       function draw() {
+        frameTick++;
         ctx.save();
         if (shake > 0.2) {
           ctx.translate((Math.random() - 0.5) * shake, (Math.random() - 0.5) * shake);
@@ -463,65 +1071,86 @@
         ctx.stroke();
         if (shieldFlash > 0) shieldFlash *= 0.9;
 
-        // Meteors update + draw
+        // Targets update + draw
         let missedCorrect = false;
         for (const m of meteors) {
           if (!m.alive) continue;
           if (running) {
             m.y += m.vy;
             m.x += m.vx;
-            if (m.x < m.r + 10 || m.x > W - m.r - 10) m.vx *= -1;
+            if (m.x < m.r + 12 || m.x > W - m.r - 12) m.vx *= -1;
             m.rot += m.vrot;
-            if (m.y > H - 56) {
+            if (m.y > H - 62) {
               m.alive = false;
               if (m.correct) missedCorrect = true;
             }
           }
-          // Fiery trail
-          const tr = ctx.createLinearGradient(m.x, m.y - m.r * 2.1, m.x, m.y);
-          tr.addColorStop(0, "rgba(251, 146, 60, 0)");
-          tr.addColorStop(1, m.pal.glow);
-          ctx.fillStyle = tr;
-          ctx.beginPath();
-          ctx.moveTo(m.x - m.r * 0.65, m.y);
-          ctx.lineTo(m.x, m.y - m.r * 2.1);
-          ctx.lineTo(m.x + m.r * 0.65, m.y);
-          ctx.closePath();
-          ctx.fill();
 
-          // Textured rock polygon
-          ctx.save();
-          ctx.translate(m.x, m.y);
-          ctx.rotate(m.rot);
-          ctx.beginPath();
-          m.pts.forEach((pt, idx) => {
-            const px = Math.cos(pt.a) * pt.r, py = Math.sin(pt.a) * pt.r;
-            if (idx === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py);
-          });
-          ctx.closePath();
-          ctx.fillStyle = m.pal.fill;
-          ctx.fill();
-          ctx.lineWidth = 2.6;
-          ctx.strokeStyle = m.pal.rim;
-          ctx.stroke();
-          ctx.restore();
+          if (themeMode === "animals") {
+            drawSpaceAnimal(m);
 
-          // Crisp answer badge inside meteor (upright & easy to read)
-          ctx.fillStyle = "rgba(15, 23, 42, 0.88)";
-          ctx.beginPath();
-          const bw = Math.max(m.r * 1.65, ctx.measureText(m.label).width + 20);
-          const bh = 28;
-          ctx.roundRect(m.x - bw / 2, m.y - bh / 2, bw, bh, 9);
-          ctx.fill();
-          ctx.strokeStyle = m.pal.rim;
-          ctx.lineWidth = 1.4;
-          ctx.stroke();
+            // Crisp answer badge cleanly below the funny animal
+            ctx.font = "800 13.5px 'Segoe UI', system-ui, sans-serif";
+            const bw = Math.max(m.r * 1.75, ctx.measureText(m.label).width + 22);
+            const bh = 27;
+            const py = m.y + m.r + 10;
+            ctx.fillStyle = "rgba(15, 23, 42, 0.93)";
+            ctx.beginPath();
+            ctx.roundRect(m.x - bw / 2, py - bh / 2, bw, bh, 10);
+            ctx.fill();
+            ctx.strokeStyle = m.pal.rim;
+            ctx.lineWidth = 1.8;
+            ctx.stroke();
 
-          ctx.fillStyle = "#ffffff";
-          ctx.font = "800 13.5px 'Segoe UI', system-ui, sans-serif";
-          ctx.textAlign = "center";
-          ctx.textBaseline = "middle";
-          ctx.fillText(m.label, m.x, m.y + 0.5);
+            ctx.fillStyle = "#ffffff";
+            ctx.textAlign = "center";
+            ctx.textBaseline = "middle";
+            ctx.fillText(m.label, m.x, py + 0.5);
+          } else {
+            // Classic Meteor Mode
+            const tr = ctx.createLinearGradient(m.x, m.y - m.r * 2.1, m.x, m.y);
+            tr.addColorStop(0, "rgba(251, 146, 60, 0)");
+            tr.addColorStop(1, m.pal.glow);
+            ctx.fillStyle = tr;
+            ctx.beginPath();
+            ctx.moveTo(m.x - m.r * 0.65, m.y);
+            ctx.lineTo(m.x, m.y - m.r * 2.1);
+            ctx.lineTo(m.x + m.r * 0.65, m.y);
+            ctx.closePath();
+            ctx.fill();
+
+            ctx.save();
+            ctx.translate(m.x, m.y);
+            ctx.rotate(m.rot);
+            ctx.beginPath();
+            m.pts.forEach((pt, idx) => {
+              const px = Math.cos(pt.a) * pt.r, py = Math.sin(pt.a) * pt.r;
+              if (idx === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py);
+            });
+            ctx.closePath();
+            ctx.fillStyle = m.pal.fill;
+            ctx.fill();
+            ctx.lineWidth = 2.6;
+            ctx.strokeStyle = m.pal.rim;
+            ctx.stroke();
+            ctx.restore();
+
+            ctx.font = "800 13.5px 'Segoe UI', system-ui, sans-serif";
+            const bw = Math.max(m.r * 1.65, ctx.measureText(m.label).width + 20);
+            const bh = 28;
+            ctx.fillStyle = "rgba(15, 23, 42, 0.88)";
+            ctx.beginPath();
+            ctx.roundRect(m.x - bw / 2, m.y - bh / 2, bw, bh, 9);
+            ctx.fill();
+            ctx.strokeStyle = m.pal.rim;
+            ctx.lineWidth = 1.4;
+            ctx.stroke();
+
+            ctx.fillStyle = "#ffffff";
+            ctx.textAlign = "center";
+            ctx.textBaseline = "middle";
+            ctx.fillText(m.label, m.x, m.y + 0.5);
+          }
         }
 
         if (missedCorrect && running) {
@@ -531,7 +1160,7 @@
           shieldFlash = 0.8;
           shake = 10;
           playSfx("wrong");
-          showToast("🛡️ Doğru göktaşı kalkana çarptı! Dalga yeniden geliyor...", false);
+          showToast(themeMode === "animals" ? "🛡️ Doğru hayvan kaçtı! Dalga yeniden geliyor..." : "🛡️ Doğru göktaşı kalkana çarptı! Dalga yeniden geliyor...", false);
           updateHud();
           if (hearts <= 0) endGame(false);
           else spawnWave();
@@ -540,7 +1169,7 @@
         // Lasers
         lasers = lasers.filter(l => l.life > 0.05);
         for (const l of lasers) {
-          ctx.strokeStyle = `rgba(56, 189, 248, ${l.life})`;
+          ctx.strokeStyle = themeMode === "animals" ? `rgba(244, 114, 182, ${l.life})` : `rgba(56, 189, 248, ${l.life})`;
           ctx.lineWidth = 5 * l.life;
           ctx.beginPath();
           ctx.moveTo(l.x1, l.y1);
@@ -566,23 +1195,46 @@
           ctx.globalAlpha = 1;
         }
 
-        // Particles
+        // Particles (feathers, bubbles, stars, dots)
         particles = particles.filter(p => p.life > 0.03);
         for (const p of particles) {
-          p.x += p.vx; p.y += p.vy; p.life -= 0.03;
+          p.x += p.vx;
+          p.y += p.vy;
+          if (p.shape === "feather") {
+            p.vy += 0.06;
+            p.vx *= 0.97;
+            p.rot += p.vrot;
+          }
+          p.life -= 0.025;
           ctx.globalAlpha = p.life;
           ctx.fillStyle = p.color;
-          ctx.beginPath();
-          ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-          ctx.fill();
+          if (p.shape === "feather") {
+            ctx.save();
+            ctx.translate(p.x, p.y);
+            ctx.rotate(p.rot);
+            ctx.beginPath();
+            ctx.ellipse(0, 0, p.r * 1.4, p.r * 0.45, 0, 0, Math.PI * 2);
+            ctx.fill();
+            ctx.restore();
+          } else if (p.shape === "bubble") {
+            ctx.strokeStyle = p.color;
+            ctx.lineWidth = 1.6;
+            ctx.beginPath();
+            ctx.arc(p.x, p.y, p.r * 1.2, 0, Math.PI * 2);
+            ctx.stroke();
+          } else {
+            ctx.beginPath();
+            ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+            ctx.fill();
+          }
         }
         ctx.globalAlpha = 1;
 
-        // Floating score texts
+        // Floating score / animal cry texts
         floatTexts = floatTexts.filter(f => f.life > 0.04);
         for (const f of floatTexts) {
-          f.y -= 1.2; f.life -= 0.025;
-          ctx.globalAlpha = f.life;
+          f.y -= 1.25; f.life -= 0.022;
+          ctx.globalAlpha = Math.min(1, f.life);
           ctx.fillStyle = f.color;
           ctx.font = "900 18px 'Segoe UI', system-ui, sans-serif";
           ctx.textAlign = "center";
@@ -595,16 +1247,16 @@
         ctx.save();
         ctx.translate(tx, ty);
         ctx.rotate(turretAngle + Math.PI / 2);
-        ctx.fillStyle = "#38bdf8";
+        ctx.fillStyle = themeMode === "animals" ? "#f472b6" : "#38bdf8";
         ctx.fillRect(-5, -26, 10, 24);
-        ctx.fillStyle = "#e0f2fe";
+        ctx.fillStyle = "#fdf2f8";
         ctx.fillRect(-2, -28, 4, 14);
         ctx.restore();
         ctx.beginPath();
         ctx.arc(tx, ty, 18, Math.PI, 0);
         ctx.fillStyle = "#1e3a8a";
         ctx.fill();
-        ctx.strokeStyle = "#60a5fa";
+        ctx.strokeStyle = themeMode === "animals" ? "#f472b6" : "#60a5fa";
         ctx.lineWidth = 2.5;
         ctx.stroke();
 
@@ -626,6 +1278,21 @@
         muted = !muted;
         document.getElementById("btnMute").textContent = muted ? "🔇" : "🔊";
       };
+      document.getElementById("btnTheme").onclick = () => {
+        themeMode = themeMode === "animals" ? "meteors" : "animals";
+        syncThemeUi();
+        if (themeMode === "animals") playAnimalSfx("chicken");
+      };
+      document.getElementById("chipAnimals").onclick = () => {
+        themeMode = "animals";
+        syncThemeUi();
+        playAnimalSfx("chicken");
+      };
+      document.getElementById("chipMeteors").onclick = () => {
+        themeMode = "meteors";
+        syncThemeUi();
+        playSfx("laser");
+      };
 
       const params = new URLSearchParams(window.location.search);
       const dataUrl = params.get("data");
@@ -634,8 +1301,9 @@
         waves = cfg.waves || cfg.gates || [
           { prompt: "2³ + 5⁰ işleminin sonucu kaçtır?", options: ["8", "9", "7", "13"], answerIndex: 1, explain: "8 + 1 = 9." }
         ];
-        document.getElementById("gTitle").textContent = cfg.title || "☄️ Göktaşı Avcısı";
-        document.getElementById("ovTitle").textContent = cfg.title || "☄️ Göktaşı Avcısı";
+        document.getElementById("gTitle").textContent = cfg.title || "🐔 Uzay Hayvanları Avı";
+        document.getElementById("ovTitle").textContent = cfg.title || "🐔 Uzay Hayvanları Avı";
+        syncThemeUi();
         updateHud();
       }
       if (dataUrl) {
