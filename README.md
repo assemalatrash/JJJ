@@ -1,13 +1,22 @@
-# JJJ Interactive Platform — v5.7.0 Senaryo PRO (Grade 9 & Grade 10 Combined)
+# JJJ Interactive Platform — v6.0 Clean Architecture (Grades 5–12 Ready)
 
-Unified package containing:
-- **Grade 9 (6 units):** `G9-MAT-U1`, `G9-FIZ-U2A`–`U2E` (unchanged, full v5.5.2 visual coverage & games).
-- **Grade 10 Physics Unit 2: Enerji (4 sub-units):** `G10-FIZ-U2A`–`U2D`, aligned to official outcome codes (`FİZ.10.2.1`–`FİZ.10.2.5`) with **+4 worked Senaryo LESSON slides** and **+4 Senaryo PRACTICE slides** (56/56 = 100% visual coverage).
-- **NEW Interactive Senaryo Written Exam Mode (`site/senaryo.html` + `site/js/senaryo-engine.js`):**
-  - `site/data/G10-FIZ-U2-SENARYO-1.json`: **6 illustrated real-life scenarios**, **16 chained sub-parts**, **6 bespoke SVGs**, **0% MCQ**, exact **100-point `PUANLAMA TABLOSU`**.
-  - **Automatic grading across all 4 interactive types:** `numeric` (tolerance + unit), `tableFill` (cell-by-cell partial credit), `graphPlot` (touch/click SVG coordinate plotter with live area shading), and `keywordReasoning` (quick chips + auto concept-group rubric giving `TAM / KISMİ / SIFIR PUAN`).
+Complete clean-slate rebuild of the JJJ Platform featuring:
+1. **All Old G9/G10 Content Removed:** Clean foundation ready for Grades 5–12 under the **3-Source Gate** (Official Outcomes + Textbook + Official Senaryo Exam).
+2. **3 Brand-New Master Prompts (`prompts/`):**
+   - `Prompt-1-Hazirlik-ve-Ders-LESSON.txt`
+   - `Prompt-2-Alistirma-ve-Senaryo-Hazirlik-PRACTICE.txt`
+   - `Prompt-3-Senaryo-Yazili-100Puan-EXAM.txt`
+3. **100% Auto-Graded Senaryo Written Exam Engine (`site/senaryo.html` + `site/js/senaryo-engine.js`):**
+   - 2-column split layout (Problem + SVG Left, Interactive Solution Right), 0% MCQ, exact 100-point live `PUANLAMA TABLOSU`.
+   - 6 fully auto-graded interactive components: `stepProof3` (3-line proof with drag/tap tiles, `±` sign, unit), `tableReverse`, `stepGraph` (step-function + linear touch SVG plotter), `dataPredict`, `sentenceProof` (tile-based reasoning), and `symbolCompare`.
+4. **Browser-Verified Labs:**
+   - Custom native HTML5/SVG lab (`site/labs/work-power-lab.html`) with 3 live auto-verified missions.
+   - External labs (PhET Energy Forms & Changes TR, PhET Energy Skate Park Basics TR, Desmos Scientific TR) with interactive Mission Checkpoints rendered by `engine-core.js`.
+5. **First Clean Subject Built from Scratch — Grade 10 Physics Unit 2 (`Enerji`):**
+   - 4 sub-units (`G10-FIZ-U2A`–`U2D`) with LESSON, PRACTICE, 8 zero-spoiler games, and **4 Unit-Level 100-Point Senaryo Exams**.
+   - **Home Page Dedicated «Ortak Yazılı Simülasyonları» Section:** `G10-FIZ-D1Y2-SENARYO.json` (7 questions, 14 parts, exact 100 pts modeled on `1. Dönem 2. Yazılı`).
 
 ## Backend Status
-- **`backend/Code.gs`:** **Unchanged since v5.0.** `senaryo-engine.js` posts `submitQuiz` directly to the existing `API_URL` (score/100 + per-part JSON summary). No Apps Script re-deploy is required.
+- **`backend/Code.gs`:** **Unchanged since v5.0.** Compatible with `submitQuiz` from `senaryo-engine.js` (no Apps Script re-deploy required).
 
 © 2026 Assem Alatrassh. Tüm hakları saklıdır.

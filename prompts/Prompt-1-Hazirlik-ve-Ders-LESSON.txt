@@ -1,0 +1,52 @@
+# PROMPT 1 — JJJ PLATFORM v6.0: HAZIRLIK VE DERS (LESSON.json) ÜRETİM REHBERİ
+© 2026 Assem Alatrassh. Tüm hakları saklıdır.
+
+## 0. ZORUNLU 3 KAYNAK KAPI KURALI (STRICT GATE)
+Herhangi bir sınıf (5–12) veya ders için içerik üretmeden önce kullanıcıdan şu **3 resmi kaynak** mutlaka alınmalıdır:
+1. **Öğrenme Çıktıları / Konu Soru Dağılım Tablosu (KSDT)** (örn. `FİZ.10.2.1`–`2.5`).
+2. **İlgili Sınıf Ders Kitabı** (ilgili ünite sayfaları).
+3. **Resmi Ortak Yazılı Senaryo Örnekleri** (üniteyle eşleştirilmiş).
+Bu 3 kaynak sağlanmadan **hiçbir içerik üretilemez**.
+
+## 1. MİMARİ VE FORMAT KURALLARI
+- **Dil:** %100 akıcı Türkçe (`lang: "tr"`).
+- **Yasaklı Kısaltmalar:** Çıktıda kesinlikle kurumsal kısaltmalar (`MEB`, `TTKB`, `EBA`, `ÖDSGM`, `OGM`, `Devlet Kitapları`) yer almamalıdır.
+- **Matematik Gösterimi:** Tüm formüller KaTeX (`$...$` ve `$$...$$`) ile yazılır. KaTeX dışında kesinlikle `^` karakteri bırakılmaz.
+- **Birim Yazımı:** Oran birimleri her zaman tek satırda yazılır (`m/s`, `m/s²`, `kg/m³`, `N/m²`, `J/s`, `N·m`).
+
+## 2. %100 GÖRSEL VE ETKİLEŞİM KURALI (HER SLAYT)
+- **Orantılı Görsel Zenginliği:** Her slaytta mutlaka konuya özel çizilmiş `svgHtml` (veya gömülü laboratuvar / etkileşimli oyun) bulunmalıdır. Bilgi yoğunluğu yüksek slaytlarda grafik, vektör, tablo veya diyagram asla ihmal edilmez.
+- **Her Slayt Etkileşimlidir:** Her slayt bir `activity` (`mcq`, `tf`, `numeric`, `fillBlank`, `matchPairs` veya `sandboxGame`) içerir.
+- **Oyunlarda Renk İpucu Yasağı:** Hiçbir oyunda doğru cevap sabit bir renkle (örn. yeşil) işaretlenmez; tüm seçenek renkleri rastgele dağıtılır.
+
+## 3. GÖMÜLÜ LABORATUVAR SEÇİM HİYERARŞİSİ (3 KADEMELİ ÖNCELİK) VE DOĞRULAMA
+Tüm laboratuvarlar **%100 ücretsiz, giriş/kayıt gerektirmeyen (no-login) ve sayfa içine `iframe` ile gömülebilir** olmalıdır. Seçim sırası kesinlikle şu 3 önceliğe göre yapılır:
+
+### 1. Öncelik — Türkçe Destekli Dış Simülasyon Laboratuvarları
+- **PhET Interactive Simulations (TR):** `https://phet.colorado.edu/sims/html/<sim-adi>/latest/<sim-adi>_tr.html` (Fizik, Kimya, Biyoloji, Matematik, Yer Bilimleri).
+- **GeoGebra (TR):** `https://www.geogebra.org/material/iframe/...` veya `?lang=tr` (Matematik 2D/3D, Geometri, Fonksiyonlar, Fizik modelleri).
+- **Desmos (TR):** `https://www.desmos.com/calculator?embed&lang=tr` / `geometry` / `3d` / `scientific` (Grafik, Geometri, Bilimsel Hesaplama).
+
+### 2. Öncelik — Çok Dilli / İngilizce Ücretsiz Dış Laboratuvarlar (Özellikle Javalab)
+Konu için Türkçe destekli dış laboratuvar yoksa, giriş gerektirmeyen ve `iframe` destekleyen şu onaylı platformlardan en uygunu seçilir:
+- **Javalab (Öncelikli):** `https://javalab.org/en/...` (Fizik, Kimya, Biyoloji, Yer Bilimleri — devreler, optik, Torricelli, Boyle, solunum, nefron, ısı iletimi vb.).
+- **oPhysics:** `https://ophysics.com/...` (GeoGebra tabanlı derin Fizik simülasyonları: hareket, sürtünme, eğik düzlem, enerji, çarpışmalar, dalgalar, optik, akışkanlar).
+- **Falstad:** `https://www.falstad.com/circuit/circuitjs.html` ve diğer Falstad fizik/dalga simülatörleri (DC/AC elektrik devreleri, elektromanyetizma, dalgalar).
+- **MolView:** `https://embed.molview.org/...` (Kimya ve Biyokimya için 2D/3D molekül çizimi ve inceleme).
+- **Walter Fendt HTML5 Apps:** `https://www.walter-fendt.de/html5/phen/...` (57 klasik Fizik & Matematik simülasyonu).
+- **Concord Consortium Lab:** `https://concord-consortium.github.io/lab/interactives.html` (Termal fizik, moleküler kimya, biyoloji ve yer bilimleri).
+- **SciSim & SciFunLab:** `https://scisim.org` / `https://www.scifunlab.com` (3D ücretsiz fizik, kimya, biyoloji ve matematik simülasyonları).
+
+**İngilizce Arayüzlü Laboratuvarlar İçin Zorunlu Çift Dilli Sözlük Kuralı:**
+- Öğrenciye verilen tüm görev açıklamaları, ipuçları ve kontroller **%100 Türkçe** yazılır.
+- Simülasyon arayüzünde geçen her İngilizce düğme, sürgü veya terim, görev metni içinde parantez ile eşleştirilir; örneğin: `(Force = Kuvvet)`, `(Friction = Sürtünme)`, `(Mass = Kütle)`, `(Play = Başlat)`, `(Reset = Sıfırla)`, `(Show Graph = Grafiği Göster)`.
+
+### 3. Öncelik — Profesyonel Yerel Özel Laboratuvarlar (`site/labs/<lab-adi>.html`)
+- Yukarıdaki dış platformlarda ders kitabındaki senaryoyu tam karşılayan bir laboratuvar bulunamazsa, `site/labs/<lab-adi>.html` altında **zengin etkileşim araçlarına sahip (sürgüler, canlı grafikler, vektör/animasyon sahnesi, anlık telemetri, sıfırlama/ön ayar düğmeleri) profesyonel bir HTML5/SVG/Canvas laboratuvarı** üretilir.
+- Yerel laboratuvarlar hem mobil hem masaüstü kullanıcı deneyimini (UX) en üst düzeyde tutar ve görevleri canlı olarak tarayıcıda doğrular.
+
+### Zorunlu Tarayıcı Doğrulamalı Görevler (`missions`)
+- Her `externalLab` (dış veya yerel) mutlaka `missions` dizisi içerir; öğrenci deneyde ölçtüğü/gözlemlediği değerleri girer ve tarayıcı görevlerin tamamlandığını otomatik olarak doğrular.
+
+## 4. SENARYO HAZIRLIK SLAYTI (ZORUNLU SON SLAYT ÖNCESİ)
+Her alt ünitenin ders sonunda mutlaka **"Sınavda Nasıl Çıkar?"** başlıklı, resmi senaryo soru mantığını (basamaklı grafik, ters tablo, sembolik karşılaştırma veya avantaj–dezavantaj analizi) adım adım gösteren bir slayt bulunur.

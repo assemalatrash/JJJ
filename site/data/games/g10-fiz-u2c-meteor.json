@@ -4,48 +4,48 @@
   "title": "🐔 Mekanik Enerji Avcısı",
   "waves": [
     {
-      "prompt": "Hız 2 katına çıkarılırsa kinetik enerji kaç katına çıkar?",
+      "prompt": "Hız 2 katına çıkarsa kinetik enerji kaç katına çıkar?",
       "options": [
         "2 kat",
-        "3 kat",
         "4 kat",
+        "6 kat",
         "8 kat"
       ],
-      "answerIndex": 2,
-      "explain": "Eₖ = ½·m·v² olduğu için hız 2 katına çıkınca Eₖ = 2² = 4 katına çıkar."
+      "answerIndex": 1,
+      "explain": "Eₖ = ½mv² olduğundan 2² = 4 katına çıkar."
     },
     {
-      "prompt": "2 kg kütleli cisim 5 m yükseklikteyse Eₚ kaç J'dur? (g = 10 m/s²)",
+      "prompt": "4m kütleli S (h, v) ile m kütleli T (4h, 2v) için E_S ve E_T nasıldır?",
       "options": [
-        "10 J",
-        "50 J",
-        "100 J",
-        "200 J"
+        "E_S > E_T",
+        "E_S < E_T",
+        "E_S = E_T",
+        "Sıfırdır"
       ],
       "answerIndex": 2,
-      "explain": "Eₚ = m·g·h = 2 × 10 × 5 = 100 J."
+      "explain": "İkisi de 4mgh + 2mv² değerine sahiptir: E_S = E_T."
     },
     {
-      "prompt": "Sürtünmesiz ortamda mekanik enerji için ne doğrudur?",
+      "prompt": "E_S = E_T iken yere çarpan 4m ve m kütleli cisimlerin v_T / v_S oranı kaçtır?",
       "options": [
-        "Sürekli artar",
-        "Sürekli azalır",
-        "Sabit kalır",
-        "Sıfır olur"
-      ],
-      "answerIndex": 2,
-      "explain": "Sürtünme yoksa Eₘ = Eₖ + Eₚ toplamı değişmez, sabit kalır."
-    },
-    {
-      "prompt": "Denge konumundaki yüksüz bir yayın esneklik potansiyel enerjisi nedir?",
-      "options": [
-        "Maksimum",
-        "Sıfır",
-        "Negatif",
-        "Sabit 10 J"
+        "1",
+        "2",
+        "4",
+        "½"
       ],
       "answerIndex": 1,
-      "explain": "Denge konumunda sıkışma veya uzama olmadığı için E_esnek = 0'dır."
+      "explain": "½·4m·v_S² = ½·m·v_T² → v_T = 2v_S."
+    },
+    {
+      "prompt": "Sürtünmeli rampada 100 J Eₚ ile inen top alta 70 J ile gelirse ısıya kaç J gider?",
+      "options": [
+        "20 J",
+        "30 J",
+        "70 J",
+        "170 J"
+      ],
+      "answerIndex": 1,
+      "explain": "100 − 70 = 30 J ısıya dönüşür."
     }
   ]
 }

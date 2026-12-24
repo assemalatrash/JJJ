@@ -34,7 +34,7 @@
           <p style="margin:0 0 16px;">Okul müfredatına %100 uyumlu 3 aşamalı etkileşimli macera: <strong>1. Hazırlık ve Ders</strong>, <strong>2. Alıştırmalar ve Etkinlikler</strong> ve <strong>3. Değerlendirme Sınavı</strong>. Avatarını seç, puan ve altın topla, sertifikanı kazan!</p>
           <div class="hero-actions-grid" style="display:flex;gap:10px;flex-wrap:wrap;">
             <a class="btn btn-success" href="challenge.html">⚔️ Meydan Okuma Arenası</a>
-            <a class="btn btn-warning" href="senaryo.html?id=G10-FIZ-U2-SENARYO-1" style="background:#f59e0b;color:#0f172a;font-weight:800;">📝 Senaryo Yazılı (100 Puan)</a>
+            <a class="btn btn-warning" href="senaryo.html?id=G10-FIZ-D1Y2-SENARYO" style="background:#f59e0b;color:#0f172a;font-weight:800;">📝 Senaryo Yazılı (100 Puan)</a>
             <a class="btn btn-purple" href="honor-board.html">🏆 Onur Panosu</a>
             <button class="btn btn-accent" id="btnOpenShop">🛍️ Ödül Mağazası</button>
             <a class="btn btn-outline" href="parent-portal.html" style="background:rgba(255,255,255,0.14);color:#fff;border-color:rgba(255,255,255,0.35);">👨‍👩‍👧 Veli Takip Portalı</a>
@@ -43,6 +43,18 @@
         <div id="heroAvatarPreview" class="hero-avatar-box"></div>
       </div>
     </section>
+
+    <section class="card" id="ortakYaziliSection" style="border:2px solid #f59e0b;background:linear-gradient(180deg,#fffbeb,#ffffff);margin-bottom:18px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;">
+        <div>
+          <span class="tag" style="background:#fef3c7;color:#92400e;font-weight:800;">📝 ORTAK YAZILI SİMÜLASYONLARI (1. DÖNEM 1./2. YAZILI)</span>
+          <h2 style="margin:6px 0 4px;font-size:1.22rem;color:#0f172a;">10. Sınıf Fizik — 1. Dönem 2. Ortak Yazılı (100 Puan)</h2>
+          <p style="margin:0;color:#475569;font-size:.92rem;">Birden fazla üniteyi birleştiren resmi senaryo sınavı: 7 soru, 14 bölüm, %0 çoktan seçmeli, 6 otomatik puanlanan etkileşimli bileşen.</p>
+        </div>
+        <a class="btn btn-primary" href="senaryo.html?id=G10-FIZ-D1Y2-SENARYO" style="background:linear-gradient(135deg,#d97706,#b45309);border:none;font-weight:800;white-space:nowrap;">🚀 Ortak Yazılıyı Başlat</a>
+      </div>
+    </section>
+
 
     <!-- Personal Bento Progress, Daily Goal & Quick Resume Strip -->
     <div class="dashboard-bento" id="dashboardBentoMount"></div>
@@ -422,19 +434,11 @@
                       <a class="btn-challenge-mini" href="${AssemEngine.getQuickChallengeUrl(u.unitKey, "PRACTICE")}">⚔️ Bu Bölümü Arkadaşla Yarış (+25% 🪙)</a>
                     </div>
                     <div class="stage-card-wrap">
-                      ${u.unitKey.startsWith("G10-FIZ-U2") ? `
-                      <a class="btn btn-purple" href="senaryo.html?id=G10-FIZ-U2-SENARYO-1" style="flex-direction:column;align-items:flex-start;gap:2px;padding:11px 13px;background:linear-gradient(135deg,#d97706,#b45309);border-color:#f59e0b;">
+                      <a class="btn btn-purple" href="senaryo.html?id=${encodeURIComponent(u.unitKey + "-SENARYO")}" style="flex-direction:column;align-items:flex-start;gap:2px;padding:11px 13px;background:linear-gradient(135deg,#d97706,#b45309);border-color:#f59e0b;">
                         <span>3. Senaryo Yazılı (100 Puan)</span>
-                        <small style="opacity:0.95;font-weight:600;">Açık Uçlu • Grafik • Tablo</small>
+                        <small style="opacity:0.95;font-weight:600;">%0 MCQ • Otomatik Kısmi Puan</small>
                       </a>
-                      <a class="btn-challenge-mini" href="quiz.html?unit=${encodeURIComponent(u.unitKey)}">⚡ Hızlı Çoktan Seçmeli Test</a>
-                      ` : `
-                      <a class="btn btn-purple" href="quiz.html?unit=${encodeURIComponent(u.unitKey)}" style="flex-direction:column;align-items:flex-start;gap:2px;padding:11px 13px;">
-                        <span>3. Değerlendirme Sınavı</span>
-                        <small style="opacity:0.92;font-weight:600;">${fmtStat(prog.QUIZ, true)}</small>
-                      </a>
-                      <a class="btn-challenge-mini" href="${AssemEngine.getQuickChallengeUrl(u.unitKey, "QUIZ")}">⚔️ Bu Bölümü Arkadaşla Yarış (+25% 🪙)</a>
-                      `}
+                      <a class="btn-challenge-mini" href="${AssemEngine.getQuickChallengeUrl(u.unitKey, "PRACTICE")}">⚔️ Pratik Arenasında Yarış (+25% 🪙)</a>
                     </div>
                   </div>
                 </div>

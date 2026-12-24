@@ -1,0 +1,888 @@
+{
+  "meta": {
+    "unitKey": "G10-FIZ-D1Y2-SENARYO",
+    "grade": "10",
+    "subjectId": "FIZ",
+    "subjectName": "Fizik",
+    "lang": "tr",
+    "title": "10. Sınıf Fizik — 1. Dönem 2. Ortak Yazılı Simülasyonu (100 Puan)",
+    "subtitle": "Resmi senaryo birebir simülasyonu • 7 soru, 14 bölüm • %0 Çoktan Seçmeli • %100 Otomatik Puanlama",
+    "totalPoints": 100,
+    "version": "6.0.0"
+  },
+  "questions": [
+    {
+      "number": 1,
+      "outcomeCode": "FİZ.10.1.1",
+      "skill": "FBAB10 • Tümevarımsal Akıl Yürütme",
+      "points": 14,
+      "title": "600 m Tünelde Zıt Yönlü K ve L Araçları",
+      "storyHtml": "Uzunluğu <strong>600 m</strong> olan yatay tünele K (batıdan doğuya, 30 s'de) ve L (doğudan batıya, 60 s'de) sabit hızlarla aynı anda giriyor. Batı girişi $x = 0$, doğu yönü (+) seçiliyor.",
+      "svgHtml": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"14\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/>\n  <text x=\"300\" y=\"24\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"800\" font-size=\"13.5\">600 m Tünel — Zıt Yönlü Sabit Hızlı K ve L Araçları</text>\n  <rect x=\"65\" y=\"56\" width=\"470\" height=\"66\" rx=\"10\" fill=\"#e2e8f0\" stroke=\"#64748b\" stroke-width=\"2.5\"/>\n  <line x1=\"65\" y1=\"89\" x2=\"535\" y2=\"89\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-dasharray=\"10 8\"/>\n  <!-- Car K -->\n  <rect x=\"78\" y=\"62\" width=\"44\" height=\"22\" rx=\"6\" fill=\"#2563eb\"/><text x=\"100\" y=\"77\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"800\" font-size=\"11\">K</text>\n  <line x1=\"126\" y1=\"73\" x2=\"178\" y2=\"73\" stroke=\"#2563eb\" stroke-width=\"4\"/><polygon points=\"178,67 190,73 178,79\" fill=\"#2563eb\"/>\n  <text x=\"160\" y=\"50\" text-anchor=\"middle\" fill=\"#1d4ed8\" font-weight=\"800\" font-size=\"11.5\">Batı (x=0) → Doğu (+), 30 s</text>\n  <!-- Car L -->\n  <rect x=\"478\" y=\"95\" width=\"44\" height=\"22\" rx=\"6\" fill=\"#dc2626\"/><text x=\"500\" y=\"110\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"800\" font-size=\"11\">L</text>\n  <line x1=\"474\" y1=\"106\" x2=\"422\" y2=\"106\" stroke=\"#dc2626\" stroke-width=\"4\"/><polygon points=\"422,100 410,106 422,112\" fill=\"#dc2626\"/>\n  <text x=\"445\" y=\"142\" text-anchor=\"middle\" fill=\"#b91c1c\" font-weight=\"800\" font-size=\"11.5\">← Doğu (x=600 m), 60 s</text>\n  <text x=\"300\" y=\"166\" text-anchor=\"middle\" fill=\"#334155\" font-weight=\"700\" font-size=\"11.5\">L = 600 m • Doğu yönü (+) • Batı girişi O (x = 0)</text>\n</svg>",
+      "parts": [
+        {
+          "id": "d1q1p1",
+          "label": "1.1",
+          "type": "tableReverse",
+          "points": 8,
+          "prompt": "K ve L araçlarının sabit hızlarını ve ilk 20 saniyedeki yer değiştirme ile alınan yol değerlerini tabloya yazınız.",
+          "headers": [
+            "Araç",
+            "Sabit Hız (m/s)",
+            "İlk 20 s Yer Değiştirme (m)",
+            "İlk 20 s Alınan Yol (m)"
+          ],
+          "rows": [
+            [
+              "K (Doğu +)",
+              "{{vk}}",
+              "{{dxk}}",
+              "{{sk}}"
+            ],
+            [
+              "L (Batı −)",
+              "{{vl}}",
+              "{{dxl}}",
+              "{{sl}}"
+            ]
+          ],
+          "cells": [
+            {
+              "key": "vk",
+              "inputType": "number",
+              "answer": 20,
+              "tolerance": 0.2
+            },
+            {
+              "key": "dxk",
+              "inputType": "number",
+              "answer": 400,
+              "tolerance": 1
+            },
+            {
+              "key": "sk",
+              "inputType": "number",
+              "answer": 400,
+              "tolerance": 1
+            },
+            {
+              "key": "vl",
+              "inputType": "number",
+              "answer": -10,
+              "tolerance": 0.2
+            },
+            {
+              "key": "dxl",
+              "inputType": "number",
+              "answer": -200,
+              "tolerance": 1
+            },
+            {
+              "key": "sl",
+              "inputType": "number",
+              "answer": 200,
+              "tolerance": 1
+            }
+          ],
+          "modelAnswer": "K: +20 m/s, +400 m, 400 m • L: −10 m/s, −200 m, 200 m.",
+          "rubric": {
+            "full": "6 hücrenin tamamı doğruysa 8 puan.",
+            "partial": "Doğru hücre oranında kısmi puan.",
+            "zero": "Boş veya yanlış 0 puan."
+          }
+        },
+        {
+          "id": "d1q1p2",
+          "label": "1.2",
+          "type": "stepProof3",
+          "points": 6,
+          "prompt": "Araçların kaç saniye sonra aynı konumda bulunacaklarını 3 satırda çözünüz.",
+          "line1Points": 2,
+          "line2Points": 2,
+          "formulaTemplate": "t = {{d}} / ( {{v1}} + {{v2}} )",
+          "formulaTiles": [
+            "L",
+            "v_K",
+            "v_L",
+            "m",
+            "g"
+          ],
+          "formulaSlots": [
+            {
+              "key": "d",
+              "answer": "L"
+            },
+            {
+              "key": "v1",
+              "answer": "v_K"
+            },
+            {
+              "key": "v2",
+              "answer": "v_L"
+            }
+          ],
+          "subTemplate": "t = {{s1}} / ( {{s2}} + {{s3}} )",
+          "subBoxes": [
+            {
+              "key": "s1",
+              "answer": 600
+            },
+            {
+              "key": "s2",
+              "answer": 20
+            },
+            {
+              "key": "s3",
+              "answer": 10
+            }
+          ],
+          "finalPrefix": "t =",
+          "allowSign": false,
+          "finalAnswer": 20,
+          "tolerance": 0.2,
+          "units": [
+            "s",
+            "m",
+            "m/s"
+          ],
+          "unitAnswer": "s",
+          "modelAnswer": "20t = 600 − 10t → 30t = 600 → t = 20 s (Batı girişinden 400 m uzaklıkta).",
+          "rubric": {
+            "full": "Formül + yerine koyma + 20 s = 6 puan.",
+            "partial": "Her doğru satır 2 puan.",
+            "zero": "Yanlış veya boş 0 puan."
+          }
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "outcomeCode": "FİZ.10.2.1",
+      "skill": "FBAB10 • Tümevarımsal Akıl Yürütme",
+      "points": 16,
+      "title": "Bebek Arabası ve Basamaklı F–x Grafiği",
+      "storyHtml": "Bir anne bebek arabasını +x yönünde önce <strong>20 N</strong> ile <strong>15 m</strong>, sonra aynı yönde <strong>10 N</strong> ile <strong>20 m</strong>, son olarak yavaşlatmak için zıt yönde <strong>10 N</strong> ile <strong>10 m</strong> hareket ettirir.",
+      "svgHtml": "<svg viewBox=\"0 0 600 185\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"185\" rx=\"14\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/>\n  <text x=\"300\" y=\"24\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"800\" font-size=\"13.5\">Bebek Arabası — 3 Aşamalı Kuvvet Uygulaması (0–45 m)</text>\n  <line x1=\"40\" y1=\"126\" x2=\"560\" y2=\"126\" stroke=\"#64748b\" stroke-width=\"3.5\"/>\n  <rect x=\"55\" y=\"126\" width=\"160\" height=\"10\" fill=\"#2563eb\"/>\n  <rect x=\"215\" y=\"126\" width=\"215\" height=\"10\" fill=\"#16a34a\"/>\n  <rect x=\"430\" y=\"126\" width=\"110\" height=\"10\" fill=\"#ef4444\"/>\n  <g font-weight=\"800\" font-size=\"11.5\" text-anchor=\"middle\">\n    <text x=\"135\" y=\"62\" fill=\"#1d4ed8\">1. Aşama: +20 N</text><text x=\"135\" y=\"80\" fill=\"#334155\">15 m (Aynı yön →)</text>\n    <text x=\"322\" y=\"62\" fill=\"#15803d\">2. Aşama: +10 N</text><text x=\"322\" y=\"80\" fill=\"#334155\">20 m (Aynı yön →)</text>\n    <text x=\"485\" y=\"62\" fill=\"#b91c1c\">3. Aşama: −10 N</text><text x=\"485\" y=\"80\" fill=\"#334155\">10 m (← Zıt yön)</text>\n    <text x=\"55\" y=\"156\" fill=\"#475569\">0 m</text><text x=\"215\" y=\"156\" fill=\"#475569\">15 m</text><text x=\"430\" y=\"156\" fill=\"#475569\">35 m</text><text x=\"540\" y=\"156\" fill=\"#475569\">45 m</text>\n  </g>\n  <text x=\"300\" y=\"174\" text-anchor=\"middle\" fill=\"#475569\" font-size=\"11\" font-weight=\"700\">Hareket yönü daima +x yönündedir.</text>\n</svg>",
+      "parts": [
+        {
+          "id": "d1q2p1",
+          "label": "2.1",
+          "type": "tableReverse",
+          "points": 9,
+          "prompt": "Her aşama için kuvvet–hareket yönü ilişkisini, kuvvet büyüklüğünü ve yer değiştirmeyi doldurunuz.",
+          "headers": [
+            "Aşama",
+            "Yön İlişkisi",
+            "Kuvvet (N)",
+            "Yer Değiştirme (m)"
+          ],
+          "rows": [
+            [
+              "1. Aşama",
+              "{{y1}}",
+              "{{f1}}",
+              "{{x1}}"
+            ],
+            [
+              "2. Aşama",
+              "{{y2}}",
+              "{{f2}}",
+              "{{x2}}"
+            ],
+            [
+              "3. Aşama",
+              "{{y3}}",
+              "{{f3}}",
+              "{{x3}}"
+            ]
+          ],
+          "cells": [
+            {
+              "key": "y1",
+              "inputType": "select",
+              "options": [
+                "aynı",
+                "zıt"
+              ],
+              "answer": "aynı"
+            },
+            {
+              "key": "f1",
+              "inputType": "number",
+              "answer": 20
+            },
+            {
+              "key": "x1",
+              "inputType": "number",
+              "answer": 15
+            },
+            {
+              "key": "y2",
+              "inputType": "select",
+              "options": [
+                "aynı",
+                "zıt"
+              ],
+              "answer": "aynı"
+            },
+            {
+              "key": "f2",
+              "inputType": "number",
+              "answer": 10
+            },
+            {
+              "key": "x2",
+              "inputType": "number",
+              "answer": 20
+            },
+            {
+              "key": "y3",
+              "inputType": "select",
+              "options": [
+                "aynı",
+                "zıt"
+              ],
+              "answer": "zıt"
+            },
+            {
+              "key": "f3",
+              "inputType": "number",
+              "answer": 10
+            },
+            {
+              "key": "x3",
+              "inputType": "number",
+              "answer": 10
+            }
+          ],
+          "modelAnswer": "(aynı, 20, 15) • (aynı, 10, 20) • (zıt, 10, 10).",
+          "rubric": {
+            "full": "9 hücre = 9 puan.",
+            "partial": "Her doğru hücre 1 puan.",
+            "zero": "Boş/yanlış 0 puan."
+          }
+        },
+        {
+          "id": "d1q2p2",
+          "label": "2.2",
+          "type": "stepGraph",
+          "points": 7,
+          "prompt": "3 aralığın içine dokunarak basamaklı F–x grafiğini oluşturunuz (0–15 m, 15–35 m, 35–45 m).",
+          "graph": {
+            "mode": "step",
+            "xMin": 0,
+            "xMax": 45,
+            "xStep": 5,
+            "yMin": -10,
+            "yMax": 20,
+            "yStep": 10,
+            "snapY": 5,
+            "xLabel": "x (m)",
+            "yLabel": "F (N)"
+          },
+          "targetSteps": [
+            {
+              "x1": 0,
+              "x2": 15,
+              "y": 20
+            },
+            {
+              "x1": 15,
+              "x2": 35,
+              "y": 10
+            },
+            {
+              "x1": 35,
+              "x2": 45,
+              "y": -10
+            }
+          ],
+          "tolY": 1.5,
+          "modelAnswer": "W₁ = +300 J, W₂ = +200 J, W₃ = −100 J → Toplam W = +400 J.",
+          "rubric": {
+            "full": "3 basamak doğru çizildiğinde 7 puan.",
+            "partial": "Doğru basamak oranında kısmi puan.",
+            "zero": "Boş/yanlış 0 puan."
+          }
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "outcomeCode": "FİZ.10.2.2",
+      "skill": "KB2.10 • Çıkarım Yapma",
+      "points": 12,
+      "title": "Süpermarket Çalışanları: Sevgi ve Cem",
+      "storyHtml": "10 saniyelik kamera kaydında Sevgi (7 × 5 kg şeker, 1 m rafa) ve Cem (6 × 4 kg un, 1,5 m rafa) paketleri sabit hızla yerleştiriyor. ($g = 10\\text{ m/s}^2$)",
+      "svgHtml": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"14\" fill=\"#eff6ff\" stroke=\"#93c5fd\"/>\n  <text x=\"300\" y=\"24\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-weight=\"800\" font-size=\"13.5\">Süpermarket Raf Düzenleme — 10 s Kamera Kaydı (g = 10 m/s²)</text>\n  <rect x=\"35\" y=\"42\" width=\"250\" height=\"114\" rx=\"12\" fill=\"#fff\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n  <text x=\"160\" y=\"66\" text-anchor=\"middle\" fill=\"#1d4ed8\" font-weight=\"800\" font-size=\"14\">👩 Sevgi (Toz Şeker)</text>\n  <text x=\"160\" y=\"92\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"700\" font-size=\"12.5\">Paket: 5 kg • Adet: 7</text>\n  <text x=\"160\" y=\"114\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"700\" font-size=\"12.5\">Yükselme: h = 1 m</text>\n  <text x=\"160\" y=\"138\" text-anchor=\"middle\" fill=\"#0369a1\" font-weight=\"800\" font-size=\"12\">Süre: t = 10 s</text>\n  <rect x=\"315\" y=\"42\" width=\"250\" height=\"114\" rx=\"12\" fill=\"#fff\" stroke=\"#16a34a\" stroke-width=\"2\"/>\n  <text x=\"440\" y=\"66\" text-anchor=\"middle\" fill=\"#15803d\" font-weight=\"800\" font-size=\"14\">👨 Cem (Un)</text>\n  <text x=\"440\" y=\"92\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"700\" font-size=\"12.5\">Paket: 4 kg • Adet: 6</text>\n  <text x=\"440\" y=\"114\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"700\" font-size=\"12.5\">Yükselme: h = 1,5 m</text>\n  <text x=\"440\" y=\"138\" text-anchor=\"middle\" fill=\"#15803d\" font-weight=\"800\" font-size=\"12\">Süre: t = 10 s</text>\n</svg>",
+      "parts": [
+        {
+          "id": "d1q3p1",
+          "label": "3.1",
+          "type": "tableReverse",
+          "points": 6,
+          "prompt": "Sevgi ve Cem'in yer çekimine karşı yaptıkları toplam işleri (J) hesaplayıp yazınız.",
+          "headers": [
+            "Personel",
+            "Toplam İş W (J)"
+          ],
+          "rows": [
+            [
+              "Sevgi",
+              "{{ws}}"
+            ],
+            [
+              "Cem",
+              "{{wc}}"
+            ]
+          ],
+          "cells": [
+            {
+              "key": "ws",
+              "inputType": "number",
+              "answer": 350
+            },
+            {
+              "key": "wc",
+              "inputType": "number",
+              "answer": 360
+            }
+          ],
+          "modelAnswer": "Sevgi: 7×5×10×1 = 350 J • Cem: 6×4×10×1,5 = 360 J.",
+          "rubric": {
+            "full": "İkisi doğru = 6 puan.",
+            "partial": "Her biri 3 puan.",
+            "zero": "Yanlış/boş 0 puan."
+          }
+        },
+        {
+          "id": "d1q3p2",
+          "label": "3.2",
+          "type": "stepProof3",
+          "points": 6,
+          "prompt": "Cem'in 10 s boyunca harcadığı gücü 3 satırda hesaplayınız.",
+          "line1Points": 2,
+          "line2Points": 2,
+          "formulaTemplate": "P = {{a}} / {{b}}",
+          "formulaTiles": [
+            "W",
+            "t",
+            "m",
+            "v",
+            "h"
+          ],
+          "formulaSlots": [
+            {
+              "key": "a",
+              "answer": "W"
+            },
+            {
+              "key": "b",
+              "answer": "t"
+            }
+          ],
+          "subTemplate": "P = {{s1}} / {{s2}}",
+          "subBoxes": [
+            {
+              "key": "s1",
+              "answer": 360
+            },
+            {
+              "key": "s2",
+              "answer": 10
+            }
+          ],
+          "finalPrefix": "P_Cem =",
+          "allowSign": false,
+          "finalAnswer": 36,
+          "tolerance": 0.2,
+          "units": [
+            "W",
+            "J",
+            "N",
+            "s"
+          ],
+          "unitAnswer": "W",
+          "modelAnswer": "P_Sevgi = 350/10 = 35 W • P_Cem = 360/10 = 36 W.",
+          "rubric": {
+            "full": "3 satır doğru = 6 puan.",
+            "partial": "Her doğru satır 2 puan.",
+            "zero": "Yanlış/boş 0 puan."
+          }
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "outcomeCode": "FİZ.10.2.2",
+      "skill": "KB2.10 • Çıkarım Yapma",
+      "points": 14,
+      "title": "Elektrikli Forklift: Ters Tablo ve İndirme İşareti",
+      "storyHtml": "Depodaki forklift paletleri sabit hızla kaldırmakta (Tablo 1) ve ardından K işlemindeki paleti <strong>2 m sabit hızla aşağı indirmektedir</strong> (Tablo 2).",
+      "svgHtml": "<svg viewBox=\"0 0 600 185\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"185\" rx=\"14\" fill=\"#fefce8\" stroke=\"#fde047\"/>\n  <text x=\"300\" y=\"24\" text-anchor=\"middle\" fill=\"#713f12\" font-weight=\"800\" font-size=\"13.5\">Elektrikli Forklift — Kaldırma ve Sabit Hızla İndirme (2 m)</text>\n  <rect x=\"90\" y=\"54\" width=\"100\" height=\"44\" rx=\"8\" fill=\"#d97706\" stroke=\"#78350f\" stroke-width=\"2\"/>\n  <text x=\"140\" y=\"81\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"800\" font-size=\"12\">Palet (1000 N)</text>\n  <line x1=\"140\" y1=\"52\" x2=\"140\" y2=\"30\" stroke=\"#16a34a\" stroke-width=\"4\"/><polygon points=\"134,34 140,24 146,34\" fill=\"#16a34a\"/>\n  <text x=\"235\" y=\"45\" fill=\"#15803d\" font-weight=\"800\" font-size=\"11.5\">F_forklift (Yukarı)</text>\n  <line x1=\"140\" y1=\"100\" x2=\"140\" y2=\"128\" stroke=\"#dc2626\" stroke-width=\"4\"/><polygon points=\"134,124 140,134 146,124\" fill=\"#dc2626\"/>\n  <text x=\"235\" y=\"122\" fill=\"#b91c1c\" font-weight=\"800\" font-size=\"11.5\">G (Yer çekimi: Aşağı)</text>\n  <line x1=\"415\" y1=\"54\" x2=\"415\" y2=\"140\" stroke=\"#0284c7\" stroke-width=\"4\" stroke-dasharray=\"6 4\"/><polygon points=\"408,136 415,148 422,136\" fill=\"#0284c7\"/>\n  <text x=\"495\" y=\"96\" text-anchor=\"middle\" fill=\"#0369a1\" font-weight=\"800\" font-size=\"12\">2 m AŞAĞI</text>\n  <text x=\"495\" y=\"114\" text-anchor=\"middle\" fill=\"#475569\" font-weight=\"700\" font-size=\"11\">Sabit hızla indirme</text>\n  <text x=\"300\" y=\"170\" text-anchor=\"middle\" fill=\"#713f12\" font-weight=\"700\" font-size=\"11.5\">Dikkat: Hareket yönü AŞAĞI iken kuvvetin yönü işin işaretini (+ / −) belirler!</text>\n</svg>",
+      "parts": [
+        {
+          "id": "d1q4p1",
+          "label": "4.1",
+          "type": "tableReverse",
+          "points": 10,
+          "prompt": "Tablo 1'deki 5 eksik değeri hesaplayarak doldurunuz.",
+          "headers": [
+            "İşlem",
+            "F (N)",
+            "h (m)",
+            "t (s)",
+            "İş W (J)",
+            "Güç P (W)"
+          ],
+          "rows": [
+            [
+              "K",
+              "1000",
+              "2",
+              "10",
+              "2000",
+              "200"
+            ],
+            [
+              "L",
+              "1000",
+              "2",
+              "5",
+              "{{wl}}",
+              "400"
+            ],
+            [
+              "M",
+              "1000",
+              "4",
+              "10",
+              "4000",
+              "{{pm}}"
+            ],
+            [
+              "N",
+              "2000",
+              "2",
+              "{{tn}}",
+              "4000",
+              "400"
+            ],
+            [
+              "P",
+              "1500",
+              "3",
+              "5",
+              "{{wp}}",
+              "{{pp}}"
+            ]
+          ],
+          "cells": [
+            {
+              "key": "wl",
+              "inputType": "number",
+              "answer": 2000
+            },
+            {
+              "key": "pm",
+              "inputType": "number",
+              "answer": 400
+            },
+            {
+              "key": "tn",
+              "inputType": "number",
+              "answer": 10
+            },
+            {
+              "key": "wp",
+              "inputType": "number",
+              "answer": 4500
+            },
+            {
+              "key": "pp",
+              "inputType": "number",
+              "answer": 900
+            }
+          ],
+          "modelAnswer": "L: 2000 J • M: 400 W • N: 10 s • P: 4500 J ve 900 W.",
+          "rubric": {
+            "full": "5 boşluk = 10 puan.",
+            "partial": "Her doğru boşluk 2 puan.",
+            "zero": "Boş/yanlış 0 puan."
+          }
+        },
+        {
+          "id": "d1q4p2",
+          "label": "4.2",
+          "type": "tableReverse",
+          "points": 4,
+          "prompt": "K paleti 2 m aşağı indirilirken kuvvetlerin yönlerini ve işaretli iş değerlerini yazınız.",
+          "headers": [
+            "Kuvvet",
+            "Yön",
+            "Yapılan İş (J)"
+          ],
+          "rows": [
+            [
+              "Forkliftin kuvveti",
+              "{{fy}}",
+              "{{fw}}"
+            ],
+            [
+              "Yer çekimi kuvveti",
+              "{{gy}}",
+              "{{gw}}"
+            ]
+          ],
+          "cells": [
+            {
+              "key": "fy",
+              "inputType": "select",
+              "options": [
+                "Yukarı",
+                "Aşağı"
+              ],
+              "answer": "Yukarı"
+            },
+            {
+              "key": "fw",
+              "inputType": "number",
+              "answer": -2000
+            },
+            {
+              "key": "gy",
+              "inputType": "select",
+              "options": [
+                "Yukarı",
+                "Aşağı"
+              ],
+              "answer": "Aşağı"
+            },
+            {
+              "key": "gw",
+              "inputType": "number",
+              "answer": 2000
+            }
+          ],
+          "modelAnswer": "Forklift: Yukarı, −2000 J • Yer çekimi: Aşağı, +2000 J.",
+          "rubric": {
+            "full": "4 hücre = 4 puan.",
+            "partial": "Her doğru hücre 1 puan.",
+            "zero": "Boş/yanlış 0 puan."
+          }
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "outcomeCode": "FİZ.10.2.3",
+      "skill": "KB2.7 • Karşılaştırma",
+      "points": 18,
+      "title": "HES, Şarj İstasyonu ve Elektrikli Araç Dönüşümleri",
+      "storyHtml": "Hidroelektrik santralindeki türbin mili jeneratörü döndürür, elektrik bataryada depolanır ve hareket eden aracın motorundan hafif bir uğultu duyulur.",
+      "svgHtml": "<svg viewBox=\"0 0 600 175\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"175\" rx=\"14\" fill=\"#f5f3ff\" stroke=\"#c4b5fd\"/>\n  <text x=\"300\" y=\"24\" text-anchor=\"middle\" fill=\"#5b21b6\" font-weight=\"800\" font-size=\"13.5\">HES Jeneratörü → Elektrikli Araç Bataryası → Motor Uğultusu</text>\n  <g transform=\"translate(30,48)\" font-weight=\"800\" font-size=\"12\" text-anchor=\"middle\">\n    <rect x=\"0\" y=\"0\" width=\"155\" height=\"82\" rx=\"12\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n    <text x=\"77\" y=\"28\" fill=\"#1e3a8a\">1 • Jeneratör</text><text x=\"77\" y=\"52\" fill=\"#334155\" font-size=\"11\">Dönen türbin mili</text><text x=\"77\" y=\"68\" fill=\"#1d4ed8\" font-size=\"11\">hatta enerji verir</text>\n    <text x=\"176\" y=\"46\" font-size=\"20\" fill=\"#6d28d9\">→</text>\n    <rect x=\"195\" y=\"0\" width=\"155\" height=\"82\" rx=\"12\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"2\"/>\n    <text x=\"272\" y=\"28\" fill=\"#14532d\">2 • Batarya</text><text x=\"272\" y=\"52\" fill=\"#334155\" font-size=\"11\">Şarj istasyonundan</text><text x=\"272\" y=\"68\" fill=\"#15803d\" font-size=\"11\">enerji depolar</text>\n    <text x=\"371\" y=\"46\" font-size=\"20\" fill=\"#6d28d9\">→</text>\n    <rect x=\"390\" y=\"0\" width=\"150\" height=\"82\" rx=\"12\" fill=\"#fce7f3\" stroke=\"#db2777\" stroke-width=\"2\"/>\n    <text x=\"465\" y=\"28\" fill=\"#9d174d\">3 • Motor</text><text x=\"465\" y=\"52\" fill=\"#334155\" font-size=\"11\">Titreşen parçalar</text><text x=\"465\" y=\"68\" fill=\"#be123c\" font-size=\"11\">uğultu çıkarır</text>\n  </g>\n  <text x=\"300\" y=\"156\" text-anchor=\"middle\" fill=\"#475569\" font-weight=\"700\" font-size=\"11.5\">Her aşamada başlangıç ve dönüşüm sonucu enerji biçimini belirle!</text>\n</svg>",
+      "parts": [
+        {
+          "id": "d1q5p1",
+          "label": "5.1",
+          "type": "tableReverse",
+          "points": 12,
+          "prompt": "3 olay için başlangıçtaki ve dönüşüm sonucu ortaya çıkan enerji biçimlerini seçiniz.",
+          "headers": [
+            "Olay",
+            "Başlangıç Enerjisi",
+            "Ortaya Çıkan Enerji"
+          ],
+          "rows": [
+            [
+              "1. Dönen türbin + jeneratör",
+              "{{b1}}",
+              "{{s1}}"
+            ],
+            [
+              "2. Araç bataryasının şarjı",
+              "{{b2}}",
+              "{{s2}}"
+            ],
+            [
+              "3. Titreşen motor uğultusu",
+              "{{b3}}",
+              "{{s3}}"
+            ]
+          ],
+          "cells": [
+            {
+              "key": "b1",
+              "inputType": "select",
+              "options": [
+                "Mekanik",
+                "Elektrik",
+                "Kimyasal",
+                "Ses"
+              ],
+              "answer": "Mekanik"
+            },
+            {
+              "key": "s1",
+              "inputType": "select",
+              "options": [
+                "Mekanik",
+                "Elektrik",
+                "Kimyasal",
+                "Ses"
+              ],
+              "answer": "Elektrik"
+            },
+            {
+              "key": "b2",
+              "inputType": "select",
+              "options": [
+                "Mekanik",
+                "Elektrik",
+                "Kimyasal",
+                "Ses"
+              ],
+              "answer": "Elektrik"
+            },
+            {
+              "key": "s2",
+              "inputType": "select",
+              "options": [
+                "Mekanik",
+                "Elektrik",
+                "Kimyasal",
+                "Ses"
+              ],
+              "answer": "Kimyasal"
+            },
+            {
+              "key": "b3",
+              "inputType": "select",
+              "options": [
+                "Mekanik",
+                "Elektrik",
+                "Kimyasal",
+                "Ses"
+              ],
+              "answer": "Mekanik"
+            },
+            {
+              "key": "s3",
+              "inputType": "select",
+              "options": [
+                "Mekanik",
+                "Elektrik",
+                "Kimyasal",
+                "Ses"
+              ],
+              "answer": "Ses"
+            }
+          ],
+          "modelAnswer": "1: Mekanik→Elektrik • 2: Elektrik→Kimyasal • 3: Mekanik→Ses.",
+          "rubric": {
+            "full": "6 hücre = 12 puan.",
+            "partial": "Her doğru hücre 2 puan.",
+            "zero": "Boş/yanlış 0 puan."
+          }
+        },
+        {
+          "id": "d1q5p2",
+          "label": "5.2",
+          "type": "sentenceProof",
+          "points": 6,
+          "prompt": "1 ve 2 numaralı olaylardaki ortak enerji biçimini ve günlük hayattan iki dönüşüm örneğini karolarla tamamlayınız.",
+          "templateHtml": "1 ve 2 numaralı olaylarda ortak olan enerji biçimi {{c1}} enerjisidir. Günlük hayatta bu enerji lambada {{c2}} enerjisine, ütüde ise {{c3}} enerjisine dönüşür.",
+          "tiles": [
+            "Elektrik",
+            "Işık",
+            "Isı",
+            "Nükleer",
+            "Ses"
+          ],
+          "slots": [
+            {
+              "key": "c1",
+              "answer": "Elektrik"
+            },
+            {
+              "key": "c2",
+              "answer": "Işık"
+            },
+            {
+              "key": "c3",
+              "answer": "Isı"
+            }
+          ],
+          "modelAnswer": "Ortak enerji: Elektrik. Örnekler: Lamba (Işık), Ütü (Isı).",
+          "rubric": {
+            "full": "3 boşluk doğru = 6 puan.",
+            "partial": "Her doğru boşluk 2 puan.",
+            "zero": "Boş/yanlış 0 puan."
+          }
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "outcomeCode": "FİZ.10.2.4",
+      "skill": "KB2.4 • Çözümleme",
+      "points": 14,
+      "title": "4 Katlı Bina: Sembolik Mekanik Enerji ve Hız Oranı",
+      "storyHtml": "Sürtünmesiz ortamda 1. kattan ($h$) $4m$ kütleli S cismi $v$ hızıyla, 4. kattan ($4h$) $m$ kütleli T cismi $2v$ hızıyla düşey aşağı atılıyor.",
+      "svgHtml": "<svg viewBox=\"0 0 600 220\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"220\" rx=\"14\" fill=\"#ecfdf5\" stroke=\"#6ee7b7\"/>\n  <text x=\"300\" y=\"22\" text-anchor=\"middle\" fill=\"#065f46\" font-weight=\"800\" font-size=\"13.5\">4 Katlı Bina — Sürtünmesiz Ortamda S (4m, v) ve T (m, 2v)</text>\n  <!-- Building -->\n  <rect x=\"215\" y=\"40\" width=\"170\" height=\"152\" fill=\"#cbd5e1\" stroke=\"#334155\" stroke-width=\"2.5\"/>\n  <line x1=\"215\" y1=\"78\" x2=\"385\" y2=\"78\" stroke=\"#64748b\" stroke-width=\"2\"/>\n  <line x1=\"215\" y1=\"116\" x2=\"385\" y2=\"116\" stroke=\"#64748b\" stroke-width=\"2\"/>\n  <line x1=\"215\" y1=\"154\" x2=\"385\" y2=\"154\" stroke=\"#64748b\" stroke-width=\"2\"/>\n  <line x1=\"60\" y1=\"192\" x2=\"540\" y2=\"192\" stroke=\"#15803d\" stroke-width=\"4\"/>\n  <text x=\"510\" y=\"186\" fill=\"#14532d\" font-weight=\"800\" font-size=\"11.5\">yer (h = 0)</text>\n  <!-- Ball S at 1st floor (h) -->\n  <circle cx=\"170\" cy=\"154\" r=\"14\" fill=\"#ef4444\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"170\" y=\"158\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"800\" font-size=\"11\">S</text>\n  <line x1=\"170\" y1=\"169\" x2=\"170\" y2=\"188\" stroke=\"#dc2626\" stroke-width=\"3\"/>\n  <text x=\"108\" y=\"150\" text-anchor=\"middle\" fill=\"#991b1b\" font-weight=\"800\" font-size=\"12\">Kütle: 4m</text>\n  <text x=\"108\" y=\"168\" text-anchor=\"middle\" fill=\"#991b1b\" font-weight=\"800\" font-size=\"12\">Hız: v • 1h</text>\n  <!-- Ball T at 4th floor (4h) -->\n  <circle cx=\"430\" cy=\"40\" r=\"12\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"430\" y=\"44\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"800\" font-size=\"11\">T</text>\n  <line x1=\"430\" y1=\"53\" x2=\"430\" y2=\"82\" stroke=\"#2563eb\" stroke-width=\"3\"/>\n  <text x=\"498\" y=\"46\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-weight=\"800\" font-size=\"12\">Kütle: m</text>\n  <text x=\"498\" y=\"64\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-weight=\"800\" font-size=\"12\">Hız: 2v • 4h</text>\n  <!-- Height markers -->\n  <text x=\"300\" y=\"64\" text-anchor=\"middle\" fill=\"#334155\" font-weight=\"700\" font-size=\"11\">4. Kat (4h)</text>\n  <text x=\"300\" y=\"178\" text-anchor=\"middle\" fill=\"#334155\" font-weight=\"700\" font-size=\"11\">1. Kat (h)</text>\n</svg>",
+      "parts": [
+        {
+          "id": "d1q6p1",
+          "label": "6.1",
+          "type": "symbolCompare",
+          "points": 7,
+          "prompt": "S ve T cisimlerinin mekanik enerji ifadelerini karolarla tamamlayıp yere çarpma anındaki mekanik enerjilerini karşılaştırınız.",
+          "templateHtml": "E_S = {{p1}}·g·h + ½·4m·v² &nbsp; | &nbsp; E_T = m·g·{{p2}} + ½·m·{{p3}}",
+          "tiles": [
+            "4m",
+            "4h",
+            "4v²",
+            "2m",
+            "2h",
+            "v²"
+          ],
+          "slots": [
+            {
+              "key": "p1",
+              "answer": "4m"
+            },
+            {
+              "key": "p2",
+              "answer": "4h"
+            },
+            {
+              "key": "p3",
+              "answer": "4v²"
+            }
+          ],
+          "relationPrefix": "Yere çarpma anında E_S",
+          "relationOptions": [
+            "=",
+            ">",
+            "<"
+          ],
+          "relationAnswer": "=",
+          "modelAnswer": "E_S = 4mgh + 2mv², E_T = 4mgh + 2mv² → E_S = E_T.",
+          "rubric": {
+            "full": "3 sembol + ilişki (=) = 7 puan.",
+            "partial": "Doğru adım oranında kısmi puan.",
+            "zero": "Boş/yanlış 0 puan."
+          }
+        },
+        {
+          "id": "d1q6p2",
+          "label": "6.2",
+          "type": "dataPredict",
+          "points": 7,
+          "prompt": "Yere çarpma anında kinetik enerjileri eşit ($\\frac{1}{2}\\cdot 4m \\cdot v_S^2 = \\frac{1}{2}\\cdot m \\cdot v_T^2$) olduğuna göre $v_T / v_S$ oranını bulunuz.",
+          "prefix": "v_T / v_S =",
+          "allowSign": false,
+          "answer": 2,
+          "tolerance": 0.05,
+          "modelAnswer": "4·v_S² = v_T² → v_T = 2·v_S → oran = 2.",
+          "rubric": {
+            "full": "Oran = 2 için 7 puan.",
+            "partial": "—",
+            "zero": "Yanlış/boş 0 puan."
+          }
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "outcomeCode": "FİZ.10.2.5",
+      "skill": "KB2.7 • Karşılaştırma",
+      "points": 12,
+      "title": "Belediye Enerji Projesi: Sürdürülebilirlik vs. Maliyet",
+      "storyHtml": "Şehir belediyesi, tablodaki 4 kaynak (<strong>Güneş, Kömür, Rüzgâr, Doğal gaz</strong>) arasından iki farklı stratejiye göre seçim yapacaktır.",
+      "svgHtml": "<svg viewBox=\"0 0 600 175\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"175\" rx=\"14\" fill=\"#f0fdf4\" stroke=\"#86efac\"/>\n  <text x=\"300\" y=\"24\" text-anchor=\"middle\" fill=\"#14532d\" font-weight=\"800\" font-size=\"13.5\">Belediye Enerji Komisyonu — 4 Aday Enerji Kaynağı</text>\n  <g transform=\"translate(26,44)\" font-weight=\"800\" font-size=\"13\" text-anchor=\"middle\">\n    <rect x=\"0\" y=\"0\" width=\"126\" height=\"84\" rx=\"12\" fill=\"#fef9c3\" stroke=\"#ca8a04\" stroke-width=\"2\"/><text x=\"63\" y=\"34\" font-size=\"24\">☀️</text><text x=\"63\" y=\"64\" fill=\"#713f12\">Güneş</text>\n    <rect x=\"140\" y=\"0\" width=\"126\" height=\"84\" rx=\"12\" fill=\"#e2e8f0\" stroke=\"#475569\" stroke-width=\"2\"/><text x=\"203\" y=\"34\" font-size=\"24\">🪨</text><text x=\"203\" y=\"64\" fill=\"#1e293b\">Kömür</text>\n    <rect x=\"280\" y=\"0\" width=\"126\" height=\"84\" rx=\"12\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"2\"/><text x=\"343\" y=\"34\" font-size=\"24\">🌬️</text><text x=\"343\" y=\"64\" fill=\"#075985\">Rüzgâr</text>\n    <rect x=\"420\" y=\"0\" width=\"126\" height=\"84\" rx=\"12\" fill=\"#ffedd5\" stroke=\"#ea580c\" stroke-width=\"2\"/><text x=\"483\" y=\"34\" font-size=\"24\">🔥</text><text x=\"483\" y=\"64\" fill=\"#9a3412\">Doğal Gaz</text>\n  </g>\n  <text x=\"300\" y=\"156\" text-anchor=\"middle\" fill=\"#166534\" font-weight=\"700\" font-size=\"11.5\">Uzun vadeli sürdürülebilirlik vs. kısa vadeli düşük maliyet &amp; yüksek verim</text>\n</svg>",
+      "parts": [
+        {
+          "id": "d1q7p1",
+          "label": "7.1",
+          "type": "sentenceProof",
+          "points": 6,
+          "prompt": "Çevreye en az zarar veren sürdürülebilir kaynakları ve her birinin birer dezavantajını karolarla tamamlayınız.",
+          "templateHtml": "Belediye {{r1}} (dezavantajı: {{d1}}) ve {{r2}} (dezavantajı: {{d2}}) kaynaklarını seçmelidir.",
+          "tiles": [
+            "Güneş",
+            "Rüzgâr",
+            "Kömür",
+            "Hava şartlarına bağlıdır",
+            "Gürültü ve geniş alan",
+            "Bol rezervlidir"
+          ],
+          "slots": [
+            {
+              "key": "r1",
+              "answer": "Güneş"
+            },
+            {
+              "key": "d1",
+              "answer": "Hava şartlarına bağlıdır"
+            },
+            {
+              "key": "r2",
+              "answer": "Rüzgâr"
+            },
+            {
+              "key": "d2",
+              "answer": "Gürültü ve geniş alan"
+            }
+          ],
+          "modelAnswer": "Güneş (hava şartlarına bağlılık / ilk maliyet) ve Rüzgâr (geniş alan / gürültü).",
+          "rubric": {
+            "full": "4 karo doğru = 6 puan.",
+            "partial": "Her doğru karo 1,5 puan.",
+            "zero": "Boş/yanlış 0 puan."
+          }
+        },
+        {
+          "id": "d1q7p2",
+          "label": "7.2",
+          "type": "sentenceProof",
+          "points": 6,
+          "prompt": "Kısa vadede maliyeti düşük ve birim verimi yüksek kaynakları ile birer avantajını karolarla tamamlayınız.",
+          "templateHtml": "Kısa vadede {{f1}} (avantajı: {{a1}}) ve {{f2}} (avantajı: {{a2}}) tercih edilir.",
+          "tiles": [
+            "Doğal gaz",
+            "Kömür",
+            "Güneş",
+            "Fosillerde en düşük CO₂",
+            "Bol rezerv ve düşük maliyet",
+            "Gürültü kirliliği"
+          ],
+          "slots": [
+            {
+              "key": "f1",
+              "answer": "Doğal gaz"
+            },
+            {
+              "key": "a1",
+              "answer": "Fosillerde en düşük CO₂"
+            },
+            {
+              "key": "f2",
+              "answer": "Kömür"
+            },
+            {
+              "key": "a2",
+              "answer": "Bol rezerv ve düşük maliyet"
+            }
+          ],
+          "modelAnswer": "Doğal gaz (fosillerde en düşük karbon salımı) ve Kömür (düşük maliyet, bol rezerv).",
+          "rubric": {
+            "full": "4 karo doğru = 6 puan.",
+            "partial": "Her doğru karo 1,5 puan.",
+            "zero": "Boş/yanlış 0 puan."
+          }
+        }
+      ]
+    }
+  ]
+}

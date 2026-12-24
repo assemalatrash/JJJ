@@ -10,115 +10,78 @@
     "unitTitle": "2.3 Mekanik Enerji",
     "outcomeCode": "FİZ.10.2.4",
     "theme": "Enerji",
-    "version": "5.7.0"
+    "version": "6.0.0"
   },
   "slides": [
     {
-      "id": "F10-2C-L01",
-      "badge": "Potansiyel",
-      "title": "Mekanik Enerji ve Yer Çekimi Potansiyel Enerjisi",
-      "curiosityHook": "3. kattaki bir saksı, zemine göre büyük potansiyel enerjiye sahiptir; peki 3. kattaki balkondan bakarsan enerjisi kaç olur?",
-      "bodyHtml": "<p><strong>Mekanik enerji</strong>, kinetik ve potansiyel enerjilerin toplamıdır: $E_M = E_K + E_P$. Yer çekimi potansiyel enerjisi $E_P = m \\cdot g \\cdot h$ bağıntısıyla bulunur ve <strong>seçilen referans noktasına</strong> bağlıdır: üstte pozitif ($+$), referansta sıfır ($0$), altta negatiftir ($-$).</p>",
-      "svgHtml": "<svg viewBox=\"0 0 640 220\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"640\" height=\"220\" rx=\"16\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/>\n  <text x=\"320\" y=\"28\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"800\" font-size=\"15\">Referans Noktasına Göre Yer Çekimi Potansiyel Enerjisi (Eₚ = m·g·h)</text>\n  <line x1=\"60\" y1=\"120\" x2=\"580\" y2=\"120\" stroke=\"#0ea5e9\" stroke-width=\"3\" stroke-dasharray=\"8 5\"/>\n  <text x=\"530\" y=\"112\" fill=\"#0369a1\" font-weight=\"800\" font-size=\"12\">Referans (h = 0)</text>\n  <!-- Above -->\n  <circle cx=\"150\" cy=\"65\" r=\"20\" fill=\"#16a34a\"/><text x=\"150\" y=\"70\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"800\" font-size=\"12\">m</text>\n  <line x1=\"150\" y1=\"85\" x2=\"150\" y2=\"120\" stroke=\"#16a34a\" stroke-width=\"2.5\"/>\n  <text x=\"150\" y=\"148\" text-anchor=\"middle\" fill=\"#15803d\" font-weight=\"800\" font-size=\"13\">Eₚ &gt; 0 (Üstte)</text>\n  <!-- On reference -->\n  <circle cx=\"320\" cy=\"120\" r=\"20\" fill=\"#0ea5e9\"/><text x=\"320\" y=\"125\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"800\" font-size=\"12\">m</text>\n  <text x=\"320\" y=\"158\" text-anchor=\"middle\" fill=\"#0369a1\" font-weight=\"800\" font-size=\"13\">Eₚ = 0 (Düzeyde)</text>\n  <!-- Below -->\n  <circle cx=\"480\" cy=\"175\" r=\"20\" fill=\"#ef4444\"/><text x=\"480\" y=\"180\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"800\" font-size=\"12\">m</text>\n  <line x1=\"480\" y1=\"120\" x2=\"480\" y2=\"155\" stroke=\"#ef4444\" stroke-width=\"2.5\"/>\n  <text x=\"480\" y=\"206\" text-anchor=\"middle\" fill=\"#b91c1c\" font-weight=\"800\" font-size=\"13\">Eₚ &lt; 0 (Altta)</text>\n</svg>",
+      "id": "V6-2C-L01",
+      "badge": "Sembolik Analiz",
+      "title": "4 Katlı Bina: Sembolik Mekanik Enerji Korunumu",
+      "curiosityHook": "1. kattan atılan 4m kütleli top mu, yoksa 4. kattan 2v hızla atılan m kütleli top mu yere daha büyük hızla çarpar?",
+      "bodyHtml": "<p>Mekanik enerji $E_M = E_K + E_P = \\dfrac{1}{2}mv^2 + mgh$. Sürtünmesiz ortamda korunur! Görseldeki S ve T cisimleri için: $E_S = 4mgh + \\dfrac{1}{2}(4m)v^2 = 4mgh + 2mv^2$ ve $E_T = mg(4h) + \\dfrac{1}{2}m(2v)^2 = 4mgh + 2mv^2$. Yani <strong>$E_S = E_T$</strong>! Yere çarparken $\\dfrac{1}{2}(4m)v_S^2 = \\dfrac{1}{2}mv_T^2 \\Rightarrow v_T = 2v_S$.</p>",
+      "svgHtml": "<svg viewBox=\"0 0 600 220\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"220\" rx=\"14\" fill=\"#ecfdf5\" stroke=\"#6ee7b7\"/>\n  <text x=\"300\" y=\"22\" text-anchor=\"middle\" fill=\"#065f46\" font-weight=\"800\" font-size=\"13.5\">4 Katlı Bina — Sürtünmesiz Ortamda S (4m, v) ve T (m, 2v)</text>\n  <!-- Building -->\n  <rect x=\"215\" y=\"40\" width=\"170\" height=\"152\" fill=\"#cbd5e1\" stroke=\"#334155\" stroke-width=\"2.5\"/>\n  <line x1=\"215\" y1=\"78\" x2=\"385\" y2=\"78\" stroke=\"#64748b\" stroke-width=\"2\"/>\n  <line x1=\"215\" y1=\"116\" x2=\"385\" y2=\"116\" stroke=\"#64748b\" stroke-width=\"2\"/>\n  <line x1=\"215\" y1=\"154\" x2=\"385\" y2=\"154\" stroke=\"#64748b\" stroke-width=\"2\"/>\n  <line x1=\"60\" y1=\"192\" x2=\"540\" y2=\"192\" stroke=\"#15803d\" stroke-width=\"4\"/>\n  <text x=\"510\" y=\"186\" fill=\"#14532d\" font-weight=\"800\" font-size=\"11.5\">yer (h = 0)</text>\n  <!-- Ball S at 1st floor (h) -->\n  <circle cx=\"170\" cy=\"154\" r=\"14\" fill=\"#ef4444\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"170\" y=\"158\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"800\" font-size=\"11\">S</text>\n  <line x1=\"170\" y1=\"169\" x2=\"170\" y2=\"188\" stroke=\"#dc2626\" stroke-width=\"3\"/>\n  <text x=\"108\" y=\"150\" text-anchor=\"middle\" fill=\"#991b1b\" font-weight=\"800\" font-size=\"12\">Kütle: 4m</text>\n  <text x=\"108\" y=\"168\" text-anchor=\"middle\" fill=\"#991b1b\" font-weight=\"800\" font-size=\"12\">Hız: v • 1h</text>\n  <!-- Ball T at 4th floor (4h) -->\n  <circle cx=\"430\" cy=\"40\" r=\"12\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"430\" y=\"44\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"800\" font-size=\"11\">T</text>\n  <line x1=\"430\" y1=\"53\" x2=\"430\" y2=\"82\" stroke=\"#2563eb\" stroke-width=\"3\"/>\n  <text x=\"498\" y=\"46\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-weight=\"800\" font-size=\"12\">Kütle: m</text>\n  <text x=\"498\" y=\"64\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-weight=\"800\" font-size=\"12\">Hız: 2v • 4h</text>\n  <!-- Height markers -->\n  <text x=\"300\" y=\"64\" text-anchor=\"middle\" fill=\"#334155\" font-weight=\"700\" font-size=\"11\">4. Kat (4h)</text>\n  <text x=\"300\" y=\"178\" text-anchor=\"middle\" fill=\"#334155\" font-weight=\"700\" font-size=\"11\">1. Kat (h)</text>\n</svg>",
       "activity": {
         "type": "numeric",
-        "prompt": "3 kg kütleli bir cisim referans düzeyinin 4 m yukarısındadır ($g = 10\\text{ m/s}^2$). Potansiyel enerjisi kaç J'dur?",
-        "answer": 120,
+        "prompt": "Sürtünmesiz ortamda $E_S = E_T$ olduğuna göre T cisminin yere çarpma hızının S'ye oranı ($v_T / v_S$) kaçtır?",
+        "answer": 2,
         "tolerance": 0.1,
-        "explanation": "Eₚ = m·g·h = 3 × 10 × 4 = 120 J."
+        "explanation": "4·v_S² = v_T² → v_T / v_S = 2."
       }
     },
     {
-      "id": "F10-2C-L02",
-      "badge": "Nitel",
-      "title": "Esneklik Potansiyel Enerjisi (Yaylar)",
-      "curiosityHook": "Trambolinde zıplamak, oku germek ve otomobil süspansiyonlarının darbe emmesi aynı fiziksel ilkeye dayanır!",
-      "bodyHtml": "<p>Esnek bir cisim (yay, lastik, yaylı ok) <strong>denge konumundan</strong> sıkıştırıldığında veya uzatıldığında içinde <strong>esneklik potansiyel enerjisi</strong> depolanır. Geri çağırıcı kuvvet her zaman <strong>denge konumuna doğru</strong> etki eder. Yay ne kadar sertse (yay sabiti $k$ büyükse) ve deformasyon fazlaysa depolanan enerji de o kadar büyüktür.</p>",
-      "svgHtml": "<svg viewBox=\"0 0 640 220\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"640\" height=\"220\" rx=\"16\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/>\n  <text x=\"320\" y=\"28\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"800\" font-size=\"15\">Esneklik Potansiyel Enerjisi (Yay — Nitel Gösterim)</text>\n  <line x1=\"290\" y1=\"45\" x2=\"290\" y2=\"195\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-dasharray=\"5 5\"/>\n  <text x=\"290\" y=\"210\" text-anchor=\"middle\" fill=\"#475569\" font-size=\"11\" font-weight=\"700\">Denge Konumu (x = 0)</text>\n  <!-- Compressed -->\n  <rect x=\"70\" y=\"55\" width=\"14\" height=\"36\" fill=\"#334155\"/>\n  <path d=\"M84 73 L100 60 L114 86 L128 60 L142 86 L156 60 L170 73\" fill=\"none\" stroke=\"#ef4444\" stroke-width=\"3.5\"/>\n  <rect x=\"170\" y=\"57\" width=\"32\" height=\"32\" rx=\"6\" fill=\"#ef4444\"/>\n  <text x=\"350\" y=\"78\" fill=\"#991b1b\" font-weight=\"800\" font-size=\"13\">Sıkıştırılmış: E_esnek &gt; 0 (itme yönü →)</text>\n  <!-- Equilibrium -->\n  <rect x=\"70\" y=\"106\" width=\"14\" height=\"36\" fill=\"#334155\"/>\n  <path d=\"M84 124 L110 112 L136 136 L162 112 L188 136 L214 112 L240 136 L264 124\" fill=\"none\" stroke=\"#0ea5e9\" stroke-width=\"3.5\"/>\n  <rect x=\"264\" y=\"108\" width=\"32\" height=\"32\" rx=\"6\" fill=\"#0ea5e9\"/>\n  <text x=\"350\" y=\"129\" fill=\"#0369a1\" font-weight=\"800\" font-size=\"13\">Denge: E_esnek = 0</text>\n  <!-- Stretched -->\n  <rect x=\"70\" y=\"157\" width=\"14\" height=\"36\" fill=\"#334155\"/>\n  <path d=\"M84 175 L120 165 L156 185 L192 165 L228 185 L264 165 L300 185 L336 175\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"3.5\"/>\n  <rect x=\"336\" y=\"159\" width=\"32\" height=\"32\" rx=\"6\" fill=\"#16a34a\"/>\n  <text x=\"382\" y=\"180\" fill=\"#15803d\" font-weight=\"800\" font-size=\"13\">Uzamış: E_esnek &gt; 0 (← çekme yönü)</text>\n</svg>",
+      "id": "V6-2C-L02",
+      "badge": "PhET Laboratuvarı",
+      "title": "PhET: Enerji Kaykay Parkı (Doğrulamalı)",
+      "curiosityHook": "Sürtünmeyi sıfırda tutup çubuk grafiği aç; sonra sürtünmeyi artırıp termal (ısı) enerjisinin doğuşunu izle!",
+      "bodyHtml": "<p>Simülasyonda <strong>Çubuk Grafik</strong> kutusunu aç, kaykaycıyı rampadan bırak ve aşağıdaki 2 görevi tarayıcıda doğrula.</p>",
+      "externalLab": {
+        "provider": "PhET Colorado (Türkçe)",
+        "title": "Enerji Kaykay Parkı: Temeller",
+        "url": "https://phet.colorado.edu/sims/html/energy-skate-park-basics/latest/energy-skate-park-basics_tr.html",
+        "height": 460,
+        "missions": [
+          {
+            "type": "select",
+            "prompt": "Sürtünmesiz rampada kaykaycı en alt noktadan geçerken hangi enerji maksimumdur?",
+            "options": [
+              "Kinetik Enerji",
+              "Potansiyel Enerji",
+              "Isı Enerjisi",
+              "Hiçbiri"
+            ],
+            "answer": "Kinetik Enerji"
+          },
+          {
+            "type": "select",
+            "prompt": "Sürtünme sekmesinde sürtünmeyi artırdığında mekanik enerji hangi enerjiye dönüşür?",
+            "options": [
+              "Termal (Isı) Enerji",
+              "Nükleer Enerji",
+              "Işık Enerjisi",
+              "Kimyasal Enerji"
+            ],
+            "answer": "Termal (Isı) Enerji"
+          }
+        ]
+      },
       "activity": {
-        "type": "mcq",
-        "prompt": "Sıkıştırılmış bir yayın denge konumuna göre geri çağırıcı kuvvetinin yönü nereye doğrudur?",
-        "options": [
-          "Her zaman denge konumuna doğru",
-          "Her zaman yer çekimine dik",
-          "Her zaman sıkıştırma yönünde",
-          "Sıfırdır"
-        ],
-        "answerIndex": 0,
-        "explanation": "Geri çağırıcı kuvvet, yayı daima eski denge konumuna döndürmeye çalışır."
+        "type": "tf",
+        "prompt": "Sürtünmeli ortamda mekanik enerji azalırken toplam enerji korunmaya devam eder.",
+        "answer": true,
+        "explanation": "Doğru! Kaybolan mekanik enerji ısıya dönüşür, toplam enerji sabittir."
       }
     },
     {
-      "id": "F10-2C-L03",
-      "badge": "Kinetik",
-      "title": "Kinetik Enerji ve Hızın Karesi Kuralı",
-      "curiosityHook": "Şehir içinde hızını 50 km/h'den 100 km/h'ye çıkarırsan fren enerjin 2 kat değil, tam 4 KAT artar!",
-      "bodyHtml": "<p>Hareketli bir cismin sahip olduğu enerjiye <strong>kinetik enerji</strong> denir: $E_K = \\dfrac{1}{2} \\cdot m \\cdot v^2$. <strong>İş–Kinetik Enerji Teoremi</strong>'ne göre net iş, kinetik enerji değişimine eşittir: $W_{\\text{net}} = \\Delta E_K = \\dfrac{1}{2}mv_{\\text{son}}^2 - \\dfrac{1}{2}mv_{\\text{ilk}}^2$.</p>",
-      "svgHtml": "<svg viewBox=\"0 0 640 210\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"640\" height=\"210\" rx=\"16\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/>\n  <text x=\"320\" y=\"28\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"800\" font-size=\"15\">Hız 2 Katına Çıkarsa Kinetik Enerji 4 Katına Çıkar! (Eₖ = ½·m·v²)</text>\n  <g transform=\"translate(80,56)\" font-family=\"system-ui,sans-serif\" font-weight=\"800\">\n    <text x=\"0\" y=\"24\" fill=\"#0f172a\" font-size=\"13\">v = 10 m/s</text>\n    <rect x=\"120\" y=\"6\" width=\"80\" height=\"26\" rx=\"6\" fill=\"#38bdf8\"/>\n    <text x=\"214\" y=\"24\" fill=\"#0369a1\" font-size=\"13\">1 E (50 J)</text>\n    <text x=\"0\" y=\"66\" fill=\"#0f172a\" font-size=\"13\">v = 20 m/s (2v)</text>\n    <rect x=\"120\" y=\"48\" width=\"320\" height=\"26\" rx=\"6\" fill=\"#f59e0b\"/>\n    <text x=\"452\" y=\"66\" fill=\"#92400e\" font-size=\"13\">4 E (200 J)</text>\n    <text x=\"0\" y=\"108\" fill=\"#0f172a\" font-size=\"13\">v = 30 m/s (3v)</text>\n    <rect x=\"120\" y=\"90\" width=\"400\" height=\"26\" rx=\"6\" fill=\"#ef4444\"/>\n    <text x=\"466\" y=\"108\" fill=\"#fff\" font-size=\"12\">9 E (450 J)</text>\n  </g>\n  <text x=\"320\" y=\"194\" text-anchor=\"middle\" fill=\"#334155\" font-weight=\"700\" font-size=\"12\">Kütle m = 1 kg için hesaplanmıştır • Kinetik enerji hızın KARESİ ile orantılıdır</text>\n</svg>",
-      "activity": {
-        "type": "numeric",
-        "prompt": "2 kg kütleli bir cisim 6 m/s hızla hareket etmektedir. Kinetik enerjisi kaç J'dur?",
-        "answer": 36,
-        "tolerance": 0.1,
-        "explanation": "Eₖ = ½ × 2 × 6² = 1 × 36 = 36 J."
-      }
-    },
-    {
-      "id": "F10-2C-L04",
-      "badge": "Korunum",
-      "title": "Sürtünmesiz Ortamda Mekanik Enerjinin Korunumu",
-      "curiosityHook": "Sürtünmesiz bir su kaydırağında yukarıdaki potansiyel enerjin aşağı inerken hız olarak geri döner; toplam tek 1 Joule bile değişmez!",
-      "bodyHtml": "<p>Sürtünmenin ihmal edildiği ortamlarda mekanik enerji <strong>sabit kalır</strong> ($E_M = E_K + E_P = \\text{sabit}$). Salıncak, Newton beşiği ve sürtünmesiz rampalarda $E_P$ azaldıkça aynı miktarda $E_K$ artar.</p>",
-      "svgHtml": "<svg viewBox=\"0 0 640 220\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"640\" height=\"220\" rx=\"16\" fill=\"#ecfdf5\" stroke=\"#6ee7b7\"/>\n  <text x=\"320\" y=\"28\" text-anchor=\"middle\" fill=\"#065f46\" font-weight=\"800\" font-size=\"15\">Sürtünmesiz Ortam: Mekanik Enerji Korunur (Eₘ = Eₖ + Eₚ = 100 J)</text>\n  <g font-family=\"system-ui,sans-serif\" text-anchor=\"middle\" font-weight=\"800\" font-size=\"12\">\n    <!-- Top -->\n    <text x=\"120\" y=\"58\" fill=\"#0f172a\">En Üst (h_max, v=0)</text>\n    <rect x=\"75\" y=\"70\" width=\"40\" height=\"100\" rx=\"6\" fill=\"#facc15\"/><text x=\"95\" y=\"124\" fill=\"#713f12\">Eₚ</text>\n    <rect x=\"125\" y=\"168\" width=\"40\" height=\"2\" rx=\"1\" fill=\"#38bdf8\"/><text x=\"145\" y=\"160\" fill=\"#0369a1\">0</text>\n    <text x=\"120\" y=\"192\" fill=\"#065f46\">100 J = 100 + 0</text>\n    <!-- Middle -->\n    <text x=\"320\" y=\"58\" fill=\"#0f172a\">Orta Yükseklik (h/2)</text>\n    <rect x=\"275\" y=\"120\" width=\"40\" height=\"50\" rx=\"6\" fill=\"#facc15\"/><text x=\"295\" y=\"150\" fill=\"#713f12\">50</text>\n    <rect x=\"325\" y=\"120\" width=\"40\" height=\"50\" rx=\"6\" fill=\"#38bdf8\"/><text x=\"345\" y=\"150\" fill=\"#0c4a6e\">50</text>\n    <text x=\"320\" y=\"192\" fill=\"#065f46\">100 J = 50 + 50</text>\n    <!-- Bottom -->\n    <text x=\"520\" y=\"58\" fill=\"#0f172a\">En Alt (h=0, v_max)</text>\n    <rect x=\"475\" y=\"168\" width=\"40\" height=\"2\" rx=\"1\" fill=\"#facc15\"/><text x=\"495\" y=\"160\" fill=\"#713f12\">0</text>\n    <rect x=\"525\" y=\"70\" width=\"40\" height=\"100\" rx=\"6\" fill=\"#38bdf8\"/><text x=\"545\" y=\"124\" fill=\"#0c4a6e\">Eₖ</text>\n    <text x=\"520\" y=\"192\" fill=\"#065f46\">100 J = 0 + 100</text>\n  </g>\n</svg>",
-      "activity": {
-        "type": "numeric",
-        "prompt": "Sürtünmesiz rampada tepeden serbest bırakılan cismin $E_P$'si 150 J'dur. Yarı yükseklikte kinetik enerjisi ($E_K$) kaç J olur?",
-        "answer": 75,
-        "tolerance": 0.1,
-        "explanation": "Yarı yükseklikte Eₚ = 75 J kaldığına göre Eₖ = 150 − 75 = 75 J olur."
-      }
-    },
-    {
-      "id": "F10-2C-L05",
-      "badge": "Sürtünme",
-      "title": "Sürtünmeli Ortam ve Isı Kaybı",
-      "curiosityHook": "Gerçek hayatta ellerini birbirine sürttüğünde neden ısınır? Çünkü mekanik enerjinin bir kısmı sürtünmeyle ısıya dönüşür!",
-      "bodyHtml": "<p>Sürtünmeli ortamlarda başlangıçtaki mekanik enerji, son kinetik enerji ile sürtünmeye harcanan işin ($W_s = F_s \\cdot \\Delta x$) toplamına eşittir: $E_P = E_K + W_s$.</p>",
-      "svgHtml": "<svg viewBox=\"0 0 640 210\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"640\" height=\"210\" rx=\"16\" fill=\"#fff7ed\" stroke=\"#fdba74\"/>\n  <text x=\"320\" y=\"28\" text-anchor=\"middle\" fill=\"#9a3412\" font-weight=\"800\" font-size=\"15\">Sürtünmeli Ortam: Eₚ = Eₖ + Wₛ (Sürtünmeye Giden Isı)</text>\n  <polygon points=\"80,55 80,165 480,165\" fill=\"#fed7aa\" stroke=\"#ea580c\" stroke-width=\"2.5\"/>\n  <circle cx=\"96\" cy=\"52\" r=\"14\" fill=\"#2563eb\"/>\n  <text x=\"165\" y=\"54\" fill=\"#1e3a8a\" font-weight=\"800\" font-size=\"13\">Başlangıç: Eₚ = 100 J</text>\n  <text x=\"275\" y=\"138\" fill=\"#9a3412\" font-weight=\"800\" font-size=\"12\">Wₛ = Fₛ · Δx = 25 J (Isıya dönüştü)</text>\n  <text x=\"492\" y=\"156\" fill=\"#065f46\" font-weight=\"800\" font-size=\"13\">Alt nokta: Eₖ = 75 J</text>\n  <text x=\"320\" y=\"194\" text-anchor=\"middle\" fill=\"#7c2d12\" font-weight=\"700\" font-size=\"12\">Toplam enerji HER ZAMAN korunur; yalnızca mekanik enerji ısıya kaybolur.</text>\n</svg>",
-      "activity": {
-        "type": "numeric",
-        "prompt": "100 J potansiyel enerjiyle serbest bırakılan cisim rampanın altına 72 J kinetik enerjiyle ulaşıyor. Sürtünmeye kaç J enerji gitmiştir?",
-        "answer": 28,
-        "tolerance": 0.1,
-        "explanation": "Wₛ = Eₚ − Eₖ = 100 − 72 = 28 J."
-      }
-    },
-    {
-      "id": "F10-2C-L06",
+      "id": "V6-2C-L03",
       "badge": "Oyun",
       "title": "Mekanik Enerji Avcısı",
-      "curiosityHook": "Kinetik, potansiyel ve korunum sorularını uzay hayvanlarıyla veya göktaşlarıyla yakala!",
-      "bodyHtml": "<p>4 dalgada tüm soruları doğru vurarak mekanik enerji ustası ol.</p>",
+      "curiosityHook": "Sembolik hız oranları ve korunum sorularını uzay hayvanlarıyla yakala!",
+      "bodyHtml": "<p>4 dalgada tüm soruları doğru vur ve alıştırmalara geç.</p>",
       "activity": {
         "type": "sandboxGame",
         "title": "🐔 Mekanik Enerji Avcısı",
-        "subtitle": "Doğru cevabı taşıyan hedefi lazerle vur!",
+        "subtitle": "Doğru cevabı taşıyan hedefi vur!",
         "src": "games/meteor-hunter.html?data=../data/games/g10-fiz-u2c-meteor.json"
-      }
-    },
-    {
-      "id": "F10-2C-L07",
-      "badge": "Senaryo İpucu",
-      "title": "Sınavda Nasıl Çıkar? (Sürtünmeli Rampada Korunum)",
-      "curiosityHook": "Önce sürtünmesiz tablo doldur, sonra sürtünme kaybını bul ve 'toplam enerji korunur' çıkarımını yaz!",
-      "bodyHtml": "<p><strong>Tipik 20 Puanlık Soru:</strong> A'da $E_P = 100\\text{ J}$ olan cisim C'ye $70\\text{ J}$ ile gelirse $W_s = 30\\text{ J}$ ısıya gider. <em>Mekanik enerji azalır ama toplam enerji yok olmaz, ısıya dönüşür.</em></p>",
-      "svgHtml": "<svg viewBox=\"0 0 640 220\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"640\" height=\"220\" rx=\"14\" fill=\"#ecfdf5\" stroke=\"#6ee7b7\"/>\n  <text x=\"320\" y=\"26\" text-anchor=\"middle\" fill=\"#065f46\" font-weight=\"800\" font-size=\"14\">Su Kaydırağı — 2 kg Topun Hareketi (g = 10 m/s²)</text>\n  <path d=\"M90 66 Q 210 68, 290 128 T 520 176 L580 176\" fill=\"none\" stroke=\"#0284c7\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n  <line x1=\"60\" y1=\"176\" x2=\"590\" y2=\"176\" stroke=\"#475569\" stroke-width=\"3\"/>\n  <!-- Point A -->\n  <circle cx=\"96\" cy=\"58\" r=\"14\" fill=\"#ef4444\" stroke=\"#fff\" stroke-width=\"2\"/>\n  <text x=\"96\" y=\"63\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"800\" font-size=\"12\">A</text>\n  <text x=\"155\" y=\"54\" fill=\"#991b1b\" font-weight=\"800\" font-size=\"12\">h_A = 5 m, v = 0</text>\n  <!-- Point B -->\n  <circle cx=\"290\" cy=\"120\" r=\"14\" fill=\"#f59e0b\" stroke=\"#fff\" stroke-width=\"2\"/>\n  <text x=\"290\" y=\"125\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"800\" font-size=\"12\">B</text>\n  <text x=\"355\" y=\"114\" fill=\"#92400e\" font-weight=\"800\" font-size=\"12\">h_B = 2,5 m</text>\n  <!-- Point C -->\n  <circle cx=\"520\" cy=\"168\" r=\"14\" fill=\"#16a34a\" stroke=\"#fff\" stroke-width=\"2\"/>\n  <text x=\"520\" y=\"173\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"800\" font-size=\"12\">C</text>\n  <text x=\"520\" y=\"200\" text-anchor=\"middle\" fill=\"#14532d\" font-weight=\"800\" font-size=\"12\">h_C = 0 m (referans)</text>\n  <text x=\"150\" y=\"202\" text-anchor=\"middle\" fill=\"#065f46\" font-weight=\"700\" font-size=\"12\">5.1 Sürtünmesiz  •  5.2 Sürtünmeli (C'de Eₖ = 70 J)</text>\n</svg>",
-      "activity": {
-        "type": "numeric",
-        "prompt": "120 J potansiyel enerjiyle bırakılan cisim alta 85 J kinetik enerjiyle ulaşıyorsa ısıya giden enerji kaç J'dur?",
-        "answer": 35,
-        "tolerance": 0.5,
-        "explanation": "Wₛ = 120 − 85 = 35 J."
       }
     }
   ]

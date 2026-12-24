@@ -4,48 +4,48 @@
   "title": "🐔 Enerji Biçimleri Avcısı",
   "waves": [
     {
-      "prompt": "Pilde ve besinlerde depolanan enerji biçimi hangisidir?",
+      "prompt": "Şarj edilen elektrikli araç bataryasında hangi enerji depolanır?",
       "options": [
         "Kimyasal",
-        "Nükleer",
         "Ses",
+        "Nükleer",
         "Işık"
       ],
       "answerIndex": 0,
-      "explain": "Pil ve besinlerde molekül bağları arasında kimyasal enerji depolanır."
+      "explain": "Bataryalarda elektrik enerjisi kimyasal enerji olarak depolanır."
     },
     {
-      "prompt": "Aşağıdakilerden hangisi BOŞLUKTA (uzayda) yayılamaz?",
+      "prompt": "Boşlukta (uzayda) yayılamayan enerji taşıyıcısı hangisidir?",
       "options": [
         "Işık",
-        "Radyo dalgası",
+        "Radyo",
         "Ses",
-        "X-ışını"
+        "Foton"
       ],
       "answerIndex": 2,
-      "explain": "Ses mekanik bir dalgadır; yayılmak için katı, sıvı veya gaz ortam gerektirir."
+      "explain": "Ses mekanik dalgadır, maddesel ortam gerektirir."
     },
     {
-      "prompt": "Mutlak sıfır sıcaklığı Kelvin ölçeğinde kaç K'dir?",
+      "prompt": "Görünür ışık tayfı yaklaşık hangi aralıktadır?",
       "options": [
-        "273 K",
-        "−273 K",
-        "0 K",
-        "100 K"
-      ],
-      "answerIndex": 2,
-      "explain": "Mutlak sıfır 0 K = −273,15 °C değeridir."
-    },
-    {
-      "prompt": "Görünür ışık tayfı yaklaşık hangi dalga boyu aralığındadır?",
-      "options": [
-        "10–100 nm",
+        "10–50 nm",
         "380–700 nm",
-        "1000–2000 nm",
-        "1–10 mm"
+        "900–1500 nm",
+        "1–5 m"
       ],
       "answerIndex": 1,
-      "explain": "İnsan gözü yaklaşık 380 nm (mor) ile 700 nm (kırmızı) arasını görür."
+      "explain": "380 nm (mor) – 700 nm (kırmızı)."
+    },
+    {
+      "prompt": "Mutlak sıfır kaç Celsius derecedir?",
+      "options": [
+        "0 °C",
+        "−100 °C",
+        "−273,15 °C",
+        "273 °C"
+      ],
+      "answerIndex": 2,
+      "explain": "0 K = −273,15 °C."
     }
   ]
 }

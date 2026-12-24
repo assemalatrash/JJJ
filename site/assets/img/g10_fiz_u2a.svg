@@ -1,27 +1,15 @@
 <svg viewBox="0 0 640 360" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="bgA" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0f172a"/><stop offset="100%" stop-color="#1d4ed8"/>
-    </linearGradient>
-    <linearGradient id="arA" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#22d3ee"/>
-    </linearGradient>
-  </defs>
-  <rect width="640" height="360" fill="url(#bgA)"/>
-  <circle cx="530" cy="80" r="90" fill="#38bdf8" opacity="0.12"/>
-  <circle cx="110" cy="290" r="110" fill="#facc15" opacity="0.10"/>
-  <line x1="60" y1="255" x2="580" y2="255" stroke="#94a3b8" stroke-width="4" stroke-linecap="round"/>
-  <rect x="130" y="165" width="110" height="90" rx="14" fill="#f59e0b" stroke="#fef3c7" stroke-width="3"/>
-  <text x="185" y="218" text-anchor="middle" fill="#0f172a" font-family="system-ui,sans-serif" font-weight="800" font-size="24">m</text>
-  <line x1="250" y1="210" x2="415" y2="210" stroke="url(#arA)" stroke-width="10" stroke-linecap="round"/>
-  <polygon points="415,192 455,210 415,228" fill="#22d3ee"/>
-  <text x="340" y="182" text-anchor="middle" fill="#e0f2fe" font-family="system-ui,sans-serif" font-weight="800" font-size="26">F → W = F·Δx</text>
-  <g transform="translate(465,120)">
-    <rect x="0" y="0" width="115" height="58" rx="12" fill="#0ea5e9" fill-opacity="0.25" stroke="#7dd3fc" stroke-width="2"/>
-    <text x="57" y="26" text-anchor="middle" fill="#bae6fd" font-family="system-ui,sans-serif" font-weight="700" font-size="14">GÜÇ</text>
-    <text x="57" y="48" text-anchor="middle" fill="#ffffff" font-family="system-ui,sans-serif" font-weight="800" font-size="18">P = W / t</text>
-  </g>
-  <text x="48" y="64" fill="#bae6fd" font-family="system-ui,sans-serif" font-weight="700" font-size="18">10. SINIF FİZİK • 2. ÜNİTE: ENERJİ</text>
-  <text x="48" y="106" fill="#ffffff" font-family="system-ui,sans-serif" font-weight="900" font-size="36">2.1 İş, Enerji ve Güç</text>
-  <text x="48" y="305" fill="#cbd5e1" font-family="system-ui,sans-serif" font-weight="600" font-size="17">F–x Grafiği • Watt • kWh Faturası • İş–Enerji Teoremi</text>
+  <defs><linearGradient id="gA" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0f172a"/><stop offset="100%" stop-color="#1d4ed8"/></linearGradient></defs>
+  <rect width="640" height="360" fill="url(#gA)"/>
+  <line x1="60" y1="252" x2="580" y2="252" stroke="#94a3b8" stroke-width="4"/>
+  <rect x="130" y="168" width="104" height="84" rx="14" fill="#f59e0b" stroke="#fef3c7" stroke-width="3"/>
+  <text x="182" y="218" text-anchor="middle" fill="#0f172a" font-family="system-ui,sans-serif" font-weight="900" font-size="24">m</text>
+  <line x1="242" y1="210" x2="405" y2="210" stroke="#38bdf8" stroke-width="10" stroke-linecap="round"/><polygon points="405,192 444,210 405,228" fill="#38bdf8"/>
+  <text x="335" y="182" text-anchor="middle" fill="#e0f2fe" font-family="system-ui,sans-serif" font-weight="800" font-size="24">W = F · Δx</text>
+  <rect x="466" y="122" width="122" height="58" rx="12" fill="#0ea5e9" fill-opacity="0.28" stroke="#7dd3fc" stroke-width="2"/>
+  <text x="527" y="147" text-anchor="middle" fill="#bae6fd" font-family="system-ui,sans-serif" font-weight="700" font-size="13">GÜÇ</text>
+  <text x="527" y="169" text-anchor="middle" fill="#fff" font-family="system-ui,sans-serif" font-weight="800" font-size="18">P = W / t</text>
+  <text x="48" y="64" fill="#bae6fd" font-family="system-ui,sans-serif" font-weight="700" font-size="17">10. SINIF FİZİK • FİZ.10.2.1 &amp; FİZ.10.2.2</text>
+  <text x="48" y="106" fill="#fff" font-family="system-ui,sans-serif" font-weight="900" font-size="34">2.1 İş, Enerji ve Güç</text>
+  <text x="48" y="308" fill="#cbd5e1" font-family="system-ui,sans-serif" font-weight="600" font-size="16">Basamaklı F–x Grafiği • Ters Tablo • Özel Laboratuvar</text>
 </svg>

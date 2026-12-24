@@ -5,23 +5,23 @@
   "slots": [
     {
       "id": "ek",
-      "label": "Hareket kaynaklı enerji",
-      "answer": "Eₖ = ½·m·v²"
+      "label": "Kinetik Enerji",
+      "answer": "½·m·v²"
     },
     {
       "id": "ep",
-      "label": "Yükseklik kaynaklı enerji",
-      "answer": "Eₚ = m·g·h"
+      "label": "Yer Çekimi Potansiyeli",
+      "answer": "m·g·h"
     },
     {
       "id": "em",
-      "label": "Toplam mekanik enerji",
-      "answer": "Eₘ = Eₖ + Eₚ"
+      "label": "Mekanik Enerji",
+      "answer": "Eₖ + Eₚ"
     },
     {
       "id": "ws",
-      "label": "Sürtünme ısı kaybı",
-      "answer": "Wₛ = Fₛ · Δx"
+      "label": "Sürtünme Isı Kaybı",
+      "answer": "Eₚ − Eₖ"
     }
   ]
 }

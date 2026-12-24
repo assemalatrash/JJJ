@@ -1,31 +1,12 @@
 <svg viewBox="0 0 640 360" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="bgD" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#14532d"/><stop offset="100%" stop-color="#0f766e"/>
-    </linearGradient>
-  </defs>
-  <rect width="640" height="360" fill="url(#bgD)"/>
-  <circle cx="520" cy="95" r="46" fill="#fde047" opacity="0.9"/>
-  <g transform="translate(425,145)">
-    <line x1="0" y1="140" x2="0" y2="45" stroke="#f8fafc" stroke-width="6" stroke-linecap="round"/>
-    <circle cx="0" cy="45" r="7" fill="#f8fafc"/>
-    <line x1="0" y1="45" x2="0" y2="2" stroke="#e2e8f0" stroke-width="5" stroke-linecap="round"/>
-    <line x1="0" y1="45" x2="-34" y2="70" stroke="#e2e8f0" stroke-width="5" stroke-linecap="round"/>
-    <line x1="0" y1="45" x2="34" y2="70" stroke="#e2e8f0" stroke-width="5" stroke-linecap="round"/>
+  <defs><linearGradient id="gD" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#14532d"/><stop offset="100%" stop-color="#0f766e"/></linearGradient></defs>
+  <rect width="640" height="360" fill="url(#gD)"/>
+  <g transform="translate(48,175)" font-family="system-ui,sans-serif" font-weight="800" font-size="14">
+    <rect y="0" width="110" height="26" rx="6" fill="#16a34a"/><text x="55" y="18" text-anchor="middle" fill="#fff">A • En Verimli</text>
+    <rect y="34" width="165" height="26" rx="6" fill="#eab308"/><text x="82" y="52" text-anchor="middle" fill="#0f172a">D • Orta</text>
+    <rect y="68" width="230" height="26" rx="6" fill="#ef4444"/><text x="115" y="86" text-anchor="middle" fill="#fff">G • Düşük Verim</text>
   </g>
-  <g transform="translate(495,215)">
-    <rect x="0" y="18" width="95" height="44" rx="4" fill="#1d4ed8" stroke="#93c5fd" stroke-width="2"/>
-    <line x1="32" y1="18" x2="32" y2="62" stroke="#93c5fd" stroke-width="1.5"/>
-    <line x1="64" y1="18" x2="64" y2="62" stroke="#93c5fd" stroke-width="1.5"/>
-    <line x1="0" y1="40" x2="95" y2="40" stroke="#93c5fd" stroke-width="1.5"/>
-  </g>
-  <g transform="translate(48,185)" font-family="system-ui,sans-serif" font-weight="800" font-size="14">
-    <rect x="0" y="0" width="90" height="24" rx="6" fill="#16a34a"/><text x="45" y="17" text-anchor="middle" fill="#fff">A • Verimli</text>
-    <rect x="0" y="30" width="130" height="24" rx="6" fill="#84cc16"/><text x="65" y="47" text-anchor="middle" fill="#0f172a">B • İyi</text>
-    <rect x="0" y="60" width="170" height="24" rx="6" fill="#eab308"/><text x="85" y="77" text-anchor="middle" fill="#0f172a">D • Orta</text>
-    <rect x="0" y="90" width="215" height="24" rx="6" fill="#ef4444"/><text x="107" y="107" text-anchor="middle" fill="#fff">G • Düşük Verim</text>
-  </g>
-  <text x="48" y="64" fill="#bbf7d0" font-family="system-ui,sans-serif" font-weight="700" font-size="18">10. SINIF FİZİK • 2. ÜNİTE: ENERJİ</text>
-  <text x="48" y="106" fill="#ffffff" font-family="system-ui,sans-serif" font-weight="900" font-size="36">2.4 Enerji Kaynakları</text>
-  <text x="48" y="142" fill="#d1fae5" font-family="system-ui,sans-serif" font-weight="600" font-size="16">Yenilenebilir • Fosil • Nükleer • Türkiye 2023</text>
+  <text x="48" y="64" fill="#bbf7d0" font-family="system-ui,sans-serif" font-weight="700" font-size="17">10. SINIF FİZİK • FİZ.10.2.5</text>
+  <text x="48" y="106" fill="#fff" font-family="system-ui,sans-serif" font-weight="900" font-size="34">2.4 Enerji Kaynakları</text>
+  <text x="48" y="310" fill="#d1fae5" font-family="system-ui,sans-serif" font-weight="600" font-size="16">Türkiye 2023 • Avantaj &amp; Dezavantaj Analizi • LED</text>
 </svg>

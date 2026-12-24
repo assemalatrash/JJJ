@@ -1,147 +1,7 @@
 {
-  "schemaVersion": "5.7.0",
+  "schemaVersion": "6.0.0",
   "platform": "JJJ",
   "units": [
-    {
-      "unitKey": "G9-MAT-U1",
-      "grade": "9",
-      "subjectId": "MAT",
-      "subjectName": "Matematik",
-      "title": "1.1 Gerçek Sayıların Üslü ve Köklü Gösterimleri",
-      "unitTitle": "1.1 Gerçek Sayıların Üslü ve Köklü Gösterimleri",
-      "description": "14 kapsamlı ders slaytı, 12 alıştırma, 15 sınav sorusu • Çizilmiş karmaşık kökler (SVG), gömülü Desmos laboratuvarı ve 4 oyun.",
-      "theme": "Sayılar",
-      "outcomeCode": "MAT.9.1.1",
-      "weeks": [
-        1,
-        3
-      ],
-      "coverImage": "assets/img/g9_mat_u1_l01_scale.webp",
-      "games": [
-        "Göktaşı Avcısı",
-        "Kaçış Odası",
-        "3D Hafıza Kartları",
-        "Phaser Köklü Koşucu"
-      ],
-      "labs": [
-        "Desmos Bilimsel & Grafik (Gömülü)"
-      ]
-    },
-    {
-      "unitKey": "G9-FIZ-U2A",
-      "grade": "9",
-      "subjectId": "FIZ",
-      "subjectName": "Fizik",
-      "title": "2.1 Temel ve Türetilmiş Nicelikler",
-      "unitTitle": "2.1 Temel ve Türetilmiş Nicelikler",
-      "description": "7 ders slaytı, 6 alıştırma, 12 sınav sorusu • KISAMUZ tablosu, oran birimleri (m/s, kg/m³), SI piramidi ve 2 oyun.",
-      "theme": "Kuvvet ve Hareket",
-      "outcomeCode": "FİZ.9.2.1",
-      "weeks": [
-        5,
-        6
-      ],
-      "coverImage": "assets/img/g9_fiz_u2a.webp",
-      "games": [
-        "SI 3D Hafıza Kartları",
-        "Laboratuvar Kaçış Odası"
-      ],
-      "labs": [
-        "SI Birim Sentezleyici + Etiketli Şema"
-      ]
-    },
-    {
-      "unitKey": "G9-FIZ-U2B",
-      "grade": "9",
-      "subjectId": "FIZ",
-      "subjectName": "Fizik",
-      "title": "2.2 Skaler ve Vektörel Nicelikler",
-      "unitTitle": "2.2 Skaler ve Vektörel Nicelikler",
-      "description": "6 ders slaytı, 6 alıştırma, 12 sınav sorusu • 2×2 çapraz analiz, gömülü PhET halat çekme laboratuvarı ve 2 oyun.",
-      "theme": "Kuvvet ve Hareket",
-      "outcomeCode": "FİZ.9.2.2",
-      "weeks": [
-        6,
-        7
-      ],
-      "coverImage": "assets/img/g9_fiz_u2b.webp",
-      "games": [
-        "Vektör Yapbozu",
-        "Göktaşı Avcısı"
-      ],
-      "labs": [
-        "PhET Kuvvetler & Hareket (Gömülü)"
-      ]
-    },
-    {
-      "unitKey": "G9-FIZ-U2C",
-      "grade": "9",
-      "subjectId": "FIZ",
-      "subjectName": "Fizik",
-      "title": "2.3 Vektörler: Özellikler ve 2B Toplama",
-      "unitTitle": "2.3 Vektörler: Özellikler ve 2B Toplama",
-      "description": "7 ders slaytı, 7 alıştırma, 12 sınav sorusu • Trigonometrisiz 2B Kartezyen bileşenler, gömülü PhET Vektör Toplama ve 2 oyun.",
-      "theme": "Kuvvet ve Hareket",
-      "outcomeCode": "FİZ.9.2.3 • FİZ.9.2.4",
-      "weeks": [
-        7,
-        8
-      ],
-      "coverImage": "assets/img/g9_fiz_u2c.webp",
-      "games": [
-        "2B Göktaşı Avcısı",
-        "Phaser Vektör Pilotu"
-      ],
-      "labs": [
-        "PhET Vektör Toplama (Gömülü)"
-      ]
-    },
-    {
-      "unitKey": "G9-FIZ-U2D",
-      "grade": "9",
-      "subjectId": "FIZ",
-      "subjectName": "Fizik",
-      "title": "2.4 Doğadaki Temel Kuvvetler",
-      "unitTitle": "2.4 Doğadaki Temel Kuvvetler",
-      "description": "6 ders slaytı, 6 alıştırma, 12 sınav sorusu • Formülsüz nitel karşılaştırma, 4 temel kuvvet ölçeği ve 2 oyun.",
-      "theme": "Kuvvet ve Hareket",
-      "outcomeCode": "FİZ.9.2.5",
-      "weeks": [
-        9,
-        9
-      ],
-      "coverImage": "assets/img/g9_fiz_u2d.webp",
-      "games": [
-        "Temel Kuvvetler Kaçış Odası",
-        "3D Kuvvetler Hafızası"
-      ],
-      "labs": [
-        "4 Temel Kuvvet Ölçeği + Etiketli Şema"
-      ]
-    },
-    {
-      "unitKey": "G9-FIZ-U2E",
-      "grade": "9",
-      "subjectId": "FIZ",
-      "subjectName": "Fizik",
-      "title": "2.5 Hareket ve Hareket Türleri",
-      "unitTitle": "2.5 Hareket ve Hareket Türleri",
-      "description": "7 ders slaytı, 6 alıştırma, 12 sınav sorusu • Referans noktası, sürat–hız (m/s), öteleme–dönme–titreşim, gömülü PhET ve 2 oyun.",
-      "theme": "Kuvvet ve Hareket",
-      "outcomeCode": "FİZ.9.2.6 • FİZ.9.2.7",
-      "weeks": [
-        10,
-        11
-      ],
-      "coverImage": "assets/img/g9_fiz_u2e.webp",
-      "games": [
-        "Hareket Şema Yapbozu",
-        "Hareket Göktaşı Avcısı"
-      ],
-      "labs": [
-        "PhET Hareket Laboratuvarı (Gömülü)"
-      ]
-    },
     {
       "unitKey": "G10-FIZ-U2A",
       "grade": "10",
@@ -149,7 +9,7 @@
       "subjectName": "Fizik",
       "title": "2.1 İş, Enerji ve Güç",
       "unitTitle": "2.1 İş, Enerji ve Güç",
-      "description": "7 ders slaytı, 7 alıştırma, 12 sınav sorusu • F–x grafiği, Watt/kWh faturası, gömülü Desmos laboratuvarı ve 2 oyun.",
+      "description": "5 etkileşimli ders, 4 senaryo pratiği, 100 puanlık Senaryo Yazılısı • Özel F–x/Güç Laboratuvarı, Desmos ve 2 oyun.",
       "theme": "Enerji",
       "outcomeCode": "FİZ.10.2.1 • FİZ.10.2.2",
       "weeks": [
@@ -158,11 +18,12 @@
       ],
       "coverImage": "assets/img/g10_fiz_u2a.svg",
       "games": [
-        "3D İş–Güç Hafıza Kartları",
+        "3D İş–Güç Hafızası",
         "İş–Güç Kaçış Odası"
       ],
       "labs": [
-        "Desmos Bilimsel (Gömülü)"
+        "JJJ F–x/Güç Laboratuvarı",
+        "Desmos Bilimsel"
       ]
     },
     {
@@ -172,7 +33,7 @@
       "subjectName": "Fizik",
       "title": "2.2 Enerji Biçimleri",
       "unitTitle": "2.2 Enerji Biçimleri",
-      "description": "7 ders slaytı, 7 alıştırma, 12 sınav sorusu • 7 enerji biçimi, 380–700 nm görünür tayf, mutlak sıfır ve 2 oyun.",
+      "description": "4 etkileşimli ders, 3 senaryo pratiği, 100 puanlık Senaryo Yazılısı • Gömülü PhET Enerji Dönüşümleri (doğrulamalı) ve 2 oyun.",
       "theme": "Enerji",
       "outcomeCode": "FİZ.10.2.3",
       "weeks": [
@@ -185,7 +46,7 @@
         "Enerji Dönüşümü Labirenti"
       ],
       "labs": [
-        "Görünür Tayf & Sıcaklık Şemaları"
+        "PhET Enerji Dönüşümleri (Doğrulamalı)"
       ]
     },
     {
@@ -195,7 +56,7 @@
       "subjectName": "Fizik",
       "title": "2.3 Mekanik Enerji",
       "unitTitle": "2.3 Mekanik Enerji",
-      "description": "7 ders slaytı, 7 alıştırma, 12 sınav sorusu • Eₚ=mgh, yay esnekliği (nitel), Eₖ=½mv², korunum ve 2 oyun.",
+      "description": "3 etkileşimli ders, 3 senaryo pratiği, 100 puanlık Senaryo Yazılısı • Gömülü PhET Kaykay Parkı (doğrulamalı), sembolik oran ve 2 oyun.",
       "theme": "Enerji",
       "outcomeCode": "FİZ.10.2.4",
       "weeks": [
@@ -205,10 +66,10 @@
       "coverImage": "assets/img/g10_fiz_u2c.svg",
       "games": [
         "Mekanik Enerji Avcısı",
-        "Mekanik Enerji Şema Yapbozu"
+        "Mekanik Enerji Yapbozu"
       ],
       "labs": [
-        "Korunum & Sürtünme Diyagramları"
+        "PhET Kaykay Parkı (Doğrulamalı)"
       ]
     },
     {
@@ -218,7 +79,7 @@
       "subjectName": "Fizik",
       "title": "2.4 Enerji Kaynakları",
       "unitTitle": "2.4 Enerji Kaynakları",
-      "description": "7 ders slaytı, 7 alıştırma, 12 sınav sorusu • Türkiye 2023 payları, A–G etiketleri, LED tasarrufu ve 2 oyun.",
+      "description": "3 etkileşimli ders, 3 senaryo pratiği, 100 puanlık Senaryo Yazılısı • Belediye karar analizi, Türkiye 2023 verileri ve 2 oyun.",
       "theme": "Enerji",
       "outcomeCode": "FİZ.10.2.5",
       "weeks": [
@@ -231,8 +92,18 @@
         "Yeşil Enerji Kaçış Odası"
       ],
       "labs": [
-        "Türkiye 2023 Grafiği & A–G Etiketi"
+        "Türkiye 2023 & Verimlilik Analizi"
       ]
+    }
+  ],
+  "fullTermExams": [
+    {
+      "id": "G10-FIZ-D1Y2-SENARYO",
+      "grade": "10",
+      "subjectName": "Fizik",
+      "term": "1. Dönem 2. Ortak Yazılı",
+      "title": "10. Sınıf Fizik — 1. Dönem 2. Ortak Yazılı Simülasyonu (100 Puan)",
+      "description": "7 soru, 14 bölüm (1. Ünite Tünel + 2. Ünite Enerji tam kapsama) • %0 MCQ • 6 otomatik puanlanan etkileşimli bileşen."
     }
   ]
 }

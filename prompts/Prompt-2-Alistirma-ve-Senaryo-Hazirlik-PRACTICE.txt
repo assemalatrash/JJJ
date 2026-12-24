@@ -1,0 +1,24 @@
+# PROMPT 2 — JJJ PLATFORM v6.0: ALIŞTIRMALAR VE SENARYO HAZIRLIK (PRACTICE.json)
+© 2026 Assem Alatrassh. Tüm hakları saklıdır.
+
+## 0. ZORUNLU 3 KAYNAK KAPI KURALI
+Ders kitabı etkinlikleri + resmi öğrenme çıktıları + resmi senaryo örnekleri sağlanmadan üretim yapılmaz.
+
+## 1. HEDEF VE TASARIM İLKESİ
+Bölüm 2 (`PRACTICE.json`), ders kitabındaki alıştırma ve problemleri **doğrudan Bölüm 3'teki (Senaryo Yazılı) soru türlerine hazırlayacak** biçimde yeniden kurgular:
+- **Adım adım düşünme:** Tek adımlı ezber sorular yerine; tablo tamamlama, işaret belirleme (`+`/`−`), grafik alanı okuma, ters hesaplama (süre/kuvvet bulma), sembolik oranlama ve gerekçelendirme antrenmanları.
+- **%100 Görsel Kapsama:** Her alıştırma slaytı, soruyu doğrudan açıklayan özgün bir `svgHtml`, gömülü laboratuvar (`externalLab` + `missions`) veya etkileşimli oyun (`sandboxGame`) içerir.
+- **Oyun ve Çeşitlilik:** Her alt ünite pratiği en az 1 etkileşimli oyun (`meteor-hunter` Hayvan/Göktaşı modu, `memory-match`, `escape-lock`, `knowledge-maze` veya `diagram-puzzle`) ile taçlandırılır. Hiçbir oyunda renk ipucu (spoiler) bulunmaz.
+
+## 2. GÖMÜLÜ LABORATUVAR ÖNCELİK KURALI (PROMPT 1 İLE ORTAK)
+Pratik slaytlarında deney veya ölçüm gerektiğinde tüm laboratuvarlar **ücretsiz, girişsiz (no-login) ve `iframe` gömülebilir** olmalı ve şu 3 öncelik sırasına göre seçilmelidir:
+1. **1. Öncelik (Türkçe Dış Laboratuvarlar):** PhET TR (`_tr.html`), GeoGebra TR (`?lang=tr`), Desmos TR (`?embed&lang=tr`).
+2. **2. Öncelik (İngilizce/Çok Dilli Dış Laboratuvarlar — Özellikle Javalab):** Javalab (`javalab.org`), oPhysics (`ophysics.com`), Falstad (`falstad.com`), MolView (`molview.org`), Walter Fendt (`walter-fendt.de`), Concord Consortium Lab (`concord-consortium.github.io/lab`), SciSim (`scisim.org`), SciFunLab (`scifunlab.com`).
+   - **Zorunlu Çift Dilli Terim Kuralı:** Görev metni tamamen Türkçe yazılır ve İngilizce arayüz düğme/terimleri parantez içinde açıklanır; örn. `(Force = Kuvvet)`, `(Velocity = Hız)`, `(Start = Başlat)`.
+3. **3. Öncelik (Profesyonel Yerel Özel Laboratuvarlar):** Dış laboratuvar konuyu tam karşılamıyorsa `site/labs/<lab-adi>.html` altında zengin etkileşimli, canlı grafikli, yüksek kullanıcı deneyimli yerel laboratuvar üretilir.
+- Her laboratuvar altında tarayıcı tarafından otomatik doğrulanan `missions` görevleri bulunması zorunludur.
+
+## 3. ÇIKTI ŞEMASI
+- `meta`: `unitKey`, `grade`, `subjectId`, `subject`, `subjectName`, `lang: "tr"`, `title`, `unitTitle`, `outcomeCode`, `theme`, `version: "6.0.0"`.
+- `slides`: En az 6–7 etkileşimli slayt (`id`, `badge`, `title`, `funIntro`, `svgHtml` / `externalLab`, `activity`).
+- Sıfır yasaklı kısaltma, KaTeX dışında sıfır `^`, tek satır ölçüm birimleri (`m/s`, `m/s²`, `J/s`).

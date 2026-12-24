@@ -1,31 +1,31 @@
 {
   "gameType": "memory_match",
   "unitKey": "G10-FIZ-U2D",
-  "title": "🃏 Enerji Kaynakları 3D Hafıza Kartları",
+  "title": "🃏 Enerji Kaynakları 3D Hafızası",
   "pairs": [
     {
-      "a": "HES (Yusufeli Barajı)",
-      "b": "Hidrolik Enerji"
+      "a": "Güneş Dezavantajı",
+      "b": "Hava şartlarına bağlılık"
     },
     {
-      "a": "RES (Aliağa)",
-      "b": "Rüzgâr Enerjisi"
+      "a": "Rüzgâr Dezavantajı",
+      "b": "Gürültü ve geniş alan"
     },
     {
-      "a": "GES (Güneş Paneli)",
-      "b": "Güneş Enerjisi"
+      "a": "Doğal Gaz Avantajı",
+      "b": "Fosillerde en düşük CO₂"
     },
     {
-      "a": "Uranyum-235 (~50.000 kWh)",
-      "b": "Nükleer Enerji"
+      "a": "Kömür Avantajı",
+      "b": "Bol rezerv ve düşük maliyet"
     },
     {
       "a": "A Sınıfı Etiket",
-      "b": "En Yüksek Verim"
+      "b": "En Yüksek Verimlilik"
     },
     {
-      "a": "Vampir Cihazlar",
-      "b": "Bekleme Modu Tüketimi"
+      "a": "LED (6 W)",
+      "b": "Akkordan ~8 kat tasarruflu"
     }
   ]
 }

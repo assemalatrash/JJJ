@@ -6,125 +6,64 @@
     "subject": "Fizik",
     "subjectName": "Fizik",
     "lang": "tr",
-    "title": "2.1 Alıştırmalar ve Kaçış Odası",
+    "title": "2.1 Alıştırmalar ve Senaryo Hazırlık",
     "unitTitle": "2.1 İş, Enerji ve Güç",
-    "version": "5.7.0",
-    "outcomeCode": "FİZ.10.2.1 • FİZ.10.2.2"
+    "outcomeCode": "FİZ.10.2.1 • FİZ.10.2.2",
+    "version": "6.0.0"
   },
   "slides": [
     {
-      "id": "F10-2A-P01",
-      "badge": "Alıştırma 1",
-      "title": "İş Hesabı",
-      "funIntro": "Kuvvet ve yer değiştirme aynı yönde olduğunda işin büyüklüğünü bulalım.",
-      "svgHtml": "<svg viewBox=\"0 0 600 140\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"140\" rx=\"14\" fill=\"#eff6ff\" stroke=\"#93c5fd\"/>\n  <line x1=\"60\" y1=\"95\" x2=\"540\" y2=\"95\" stroke=\"#64748b\" stroke-width=\"3\"/>\n  <rect x=\"130\" y=\"50\" width=\"66\" height=\"45\" rx=\"8\" fill=\"#2563eb\"/>\n  <text x=\"163\" y=\"78\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"800\" font-size=\"15\">Kutu</text>\n  <line x1=\"202\" y1=\"72\" x2=\"310\" y2=\"72\" stroke=\"#16a34a\" stroke-width=\"6\"/><polygon points=\"310,63 328,72 310,81\" fill=\"#16a34a\"/>\n  <text x=\"264\" y=\"58\" text-anchor=\"middle\" fill=\"#15803d\" font-weight=\"800\" font-size=\"14\">F_net →</text>\n  <line x1=\"163\" y1=\"112\" x2=\"430\" y2=\"112\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-dasharray=\"4 4\"/>\n  <text x=\"296\" y=\"128\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"700\" font-size=\"12\">Δx • W = F_net · Δx</text>\n</svg>",
+      "id": "V6-2A-P01",
+      "badge": "Senaryo Pratik 1",
+      "title": "Basamaklı F–x Toplam İş",
+      "funIntro": "Bebek arabasının 3 aşamasında yapılan net işi bul!",
+      "svgHtml": "<svg viewBox=\"0 0 600 185\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"185\" rx=\"14\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/>\n  <text x=\"300\" y=\"24\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"800\" font-size=\"13.5\">Bebek Arabası — 3 Aşamalı Kuvvet Uygulaması (0–45 m)</text>\n  <line x1=\"40\" y1=\"126\" x2=\"560\" y2=\"126\" stroke=\"#64748b\" stroke-width=\"3.5\"/>\n  <rect x=\"55\" y=\"126\" width=\"160\" height=\"10\" fill=\"#2563eb\"/>\n  <rect x=\"215\" y=\"126\" width=\"215\" height=\"10\" fill=\"#16a34a\"/>\n  <rect x=\"430\" y=\"126\" width=\"110\" height=\"10\" fill=\"#ef4444\"/>\n  <g font-weight=\"800\" font-size=\"11.5\" text-anchor=\"middle\">\n    <text x=\"135\" y=\"62\" fill=\"#1d4ed8\">1. Aşama: +20 N</text><text x=\"135\" y=\"80\" fill=\"#334155\">15 m (Aynı yön →)</text>\n    <text x=\"322\" y=\"62\" fill=\"#15803d\">2. Aşama: +10 N</text><text x=\"322\" y=\"80\" fill=\"#334155\">20 m (Aynı yön →)</text>\n    <text x=\"485\" y=\"62\" fill=\"#b91c1c\">3. Aşama: −10 N</text><text x=\"485\" y=\"80\" fill=\"#334155\">10 m (← Zıt yön)</text>\n    <text x=\"55\" y=\"156\" fill=\"#475569\">0 m</text><text x=\"215\" y=\"156\" fill=\"#475569\">15 m</text><text x=\"430\" y=\"156\" fill=\"#475569\">35 m</text><text x=\"540\" y=\"156\" fill=\"#475569\">45 m</text>\n  </g>\n  <text x=\"300\" y=\"174\" text-anchor=\"middle\" fill=\"#475569\" font-size=\"11\" font-weight=\"700\">Hareket yönü daima +x yönündedir.</text>\n</svg>",
       "activity": {
         "type": "numeric",
-        "prompt": "Yatay düzlemde bir kutuya hareket yönünde 40 N net kuvvet 5 m boyunca uygulanıyor. Yapılan net iş kaç J'dur?",
-        "answer": 200,
-        "tolerance": 0.1,
-        "explanation": "W = F_net · Δx = 40 × 5 = 200 J."
-      }
-    },
-    {
-      "id": "F10-2A-P02",
-      "badge": "Alıştırma 2",
-      "title": "Kavram–Birim Eşleştirme",
-      "funIntro": "Her niceliği doğru SI birimiyle eşleştir!",
-      "svgHtml": "<svg viewBox=\"0 0 640 230\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Fiziksel iş koşulları\">\n  <rect width=\"640\" height=\"230\" rx=\"16\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/>\n  <text x=\"320\" y=\"28\" text-anchor=\"middle\" fill=\"#0f172a\" font-family=\"system-ui,sans-serif\" font-weight=\"800\" font-size=\"15\">Fiziksel İş Ne Zaman Yapılır?</text>\n  <!-- Case 1: Positive Work -->\n  <g transform=\"translate(20,46)\">\n    <rect width=\"188\" height=\"162\" rx=\"12\" fill=\"#ecfdf5\" stroke=\"#10b981\" stroke-width=\"2\"/>\n    <text x=\"94\" y=\"22\" text-anchor=\"middle\" fill=\"#065f46\" font-weight=\"800\" font-size=\"13\">✅ İŞ YAPILIR (W &gt; 0)</text>\n    <line x1=\"20\" y1=\"115\" x2=\"168\" y2=\"115\" stroke=\"#64748b\" stroke-width=\"3\"/>\n    <rect x=\"40\" y=\"75\" width=\"44\" height=\"40\" rx=\"6\" fill=\"#10b981\"/>\n    <line x1=\"88\" y1=\"95\" x2=\"132\" y2=\"95\" stroke=\"#059669\" stroke-width=\"5\"/><polygon points=\"132,87 148,95 132,103\" fill=\"#059669\"/>\n    <text x=\"116\" y=\"84\" text-anchor=\"middle\" fill=\"#065f46\" font-weight=\"800\" font-size=\"12\">F</text>\n    <text x=\"94\" y=\"136\" text-anchor=\"middle\" fill=\"#334155\" font-weight=\"700\" font-size=\"12\">→ Δx (Aynı yön)</text>\n    <text x=\"94\" y=\"152\" text-anchor=\"middle\" fill=\"#065f46\" font-size=\"11\">W = F · Δx</text>\n  </g>\n  <!-- Case 2: Zero Work (perpendicular) -->\n  <g transform=\"translate(226,46)\">\n    <rect width=\"188\" height=\"162\" rx=\"12\" fill=\"#fef3c7\" stroke=\"#f59e0b\" stroke-width=\"2\"/>\n    <text x=\"94\" y=\"22\" text-anchor=\"middle\" fill=\"#92400e\" font-weight=\"800\" font-size=\"13\">⚠️ İŞ = 0 (F ⊥ Δx)</text>\n    <line x1=\"20\" y1=\"115\" x2=\"168\" y2=\"115\" stroke=\"#64748b\" stroke-width=\"3\"/>\n    <rect x=\"68\" y=\"78\" width=\"44\" height=\"36\" rx=\"6\" fill=\"#f59e0b\"/>\n    <line x1=\"90\" y1=\"76\" x2=\"90\" y2=\"44\" stroke=\"#d97706\" stroke-width=\"5\"/><polygon points=\"82,46 90,32 98,46\" fill=\"#d97706\"/>\n    <text x=\"108\" y=\"54\" fill=\"#92400e\" font-weight=\"800\" font-size=\"12\">F (yukarı)</text>\n    <text x=\"94\" y=\"136\" text-anchor=\"middle\" fill=\"#334155\" font-weight=\"700\" font-size=\"12\">→ Δx (yatay taşıma)</text>\n    <text x=\"94\" y=\"152\" text-anchor=\"middle\" fill=\"#92400e\" font-size=\"11\">Kuvvet yola dik</text>\n  </g>\n  <!-- Case 3: Zero Work (wall) -->\n  <g transform=\"translate(432,46)\">\n    <rect width=\"188\" height=\"162\" rx=\"12\" fill=\"#fef2f2\" stroke=\"#ef4444\" stroke-width=\"2\"/>\n    <text x=\"94\" y=\"22\" text-anchor=\"middle\" fill=\"#991b1b\" font-weight=\"800\" font-size=\"13\">❌ İŞ = 0 (Δx = 0)</text>\n    <rect x=\"115\" y=\"45\" width=\"38\" height=\"75\" fill=\"#94a3b8\" stroke=\"#475569\" stroke-width=\"2\"/>\n    <line x1=\"50\" y1=\"84\" x2=\"102\" y2=\"84\" stroke=\"#dc2626\" stroke-width=\"5\"/><polygon points=\"100,76 114,84 100,92\" fill=\"#dc2626\"/>\n    <text x=\"76\" y=\"74\" text-anchor=\"middle\" fill=\"#991b1b\" font-weight=\"800\" font-size=\"12\">F</text>\n    <text x=\"94\" y=\"136\" text-anchor=\"middle\" fill=\"#334155\" font-weight=\"700\" font-size=\"12\">Sabit Duvar (Δx = 0)</text>\n    <text x=\"94\" y=\"152\" text-anchor=\"middle\" fill=\"#991b1b\" font-size=\"11\">Yer değiştirme yok</text>\n  </g>\n</svg>",
-      "activity": {
-        "type": "matchPairs",
-        "prompt": "İş ve güç kavramlarını doğru karşıtlarıyla eşleştiriniz:",
-        "pairs": [
-          {
-            "left": "İş (W)",
-            "right": "Joule (J)"
-          },
-          {
-            "left": "Güç (P)",
-            "right": "Watt (W)"
-          },
-          {
-            "left": "1 kW",
-            "right": "1000 W"
-          },
-          {
-            "left": "Elektrik faturası birimi",
-            "right": "kWh"
-          }
-        ]
-      }
-    },
-    {
-      "id": "F10-2A-P03",
-      "badge": "Alıştırma 3",
-      "title": "F–x Grafiği Alanı",
-      "funIntro": "Dikdörtgen + üçgen alanını toplayarak toplam işi bul!",
-      "svgHtml": "<svg viewBox=\"0 0 600 155\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"155\" rx=\"14\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/>\n  <line x1=\"90\" y1=\"120\" x2=\"520\" y2=\"120\" stroke=\"#1e293b\" stroke-width=\"2.5\"/>\n  <line x1=\"90\" y1=\"25\" x2=\"90\" y2=\"132\" stroke=\"#1e293b\" stroke-width=\"2.5\"/>\n  <rect x=\"90\" y=\"45\" width=\"180\" height=\"75\" fill=\"#38bdf8\" fill-opacity=\"0.4\" stroke=\"#0284c7\" stroke-width=\"2\"/>\n  <polygon points=\"270,45 430,120 270,120\" fill=\"#4ade80\" fill-opacity=\"0.4\" stroke=\"#16a34a\" stroke-width=\"2\"/>\n  <text x=\"180\" y=\"88\" text-anchor=\"middle\" fill=\"#0c4a6e\" font-weight=\"800\" font-size=\"13\">F = 20 N • Δx = 6 m</text>\n  <text x=\"325\" y=\"106\" text-anchor=\"middle\" fill=\"#14532d\" font-weight=\"800\" font-size=\"12\">Üçgen</text>\n  <text x=\"64\" y=\"49\" text-anchor=\"middle\" fill=\"#334155\" font-weight=\"700\" font-size=\"12\">20 N</text>\n  <text x=\"270\" y=\"138\" text-anchor=\"middle\" fill=\"#334155\" font-weight=\"700\" font-size=\"12\">6 m</text>\n  <text x=\"430\" y=\"138\" text-anchor=\"middle\" fill=\"#334155\" font-weight=\"700\" font-size=\"12\">12 m</text>\n</svg>",
-      "activity": {
-        "type": "numeric",
-        "prompt": "Yukarıdaki F–x grafiğinde 0–12 m aralığında yapılan toplam iş kaç J'dur?",
-        "answer": 180,
+        "prompt": "20 N (15 m), 10 N (20 m) ve zıt yönde 10 N (10 m) uygulandığında toplam iş kaç J'dur?",
+        "answer": 400,
         "tolerance": 0.5,
-        "explanation": "Dikdörtgen (20 × 6 = 120 J) + üçgen (½ × 20 × 6 = 60 J) = 180 J."
+        "explanation": "300 + 200 − 100 = 400 J."
       }
     },
     {
-      "id": "F10-2A-P04",
-      "badge": "Alıştırma 4",
-      "title": "Boşluk Doldurma",
-      "funIntro": "Doğru fiziksel terimi seçerek cümleyi tamamla.",
-      "svgHtml": "<svg viewBox=\"0 0 640 220\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"640\" height=\"220\" rx=\"16\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/>\n  <text x=\"165\" y=\"28\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"800\" font-size=\"14\">Pozitif ve Negatif İş</text>\n  <line x1=\"30\" y1=\"120\" x2=\"300\" y2=\"120\" stroke=\"#64748b\" stroke-width=\"4\"/>\n  <rect x=\"130\" y=\"74\" width=\"60\" height=\"46\" rx=\"8\" fill=\"#3b82f6\"/>\n  <line x1=\"192\" y1=\"97\" x2=\"255\" y2=\"97\" stroke=\"#10b981\" stroke-width=\"5\"/><polygon points=\"255,89 272,97 255,105\" fill=\"#10b981\"/>\n  <text x=\"234\" y=\"84\" text-anchor=\"middle\" fill=\"#047857\" font-weight=\"800\" font-size=\"12\">F (+W)</text>\n  <line x1=\"128\" y1=\"108\" x2=\"72\" y2=\"108\" stroke=\"#ef4444\" stroke-width=\"5\"/><polygon points=\"72,100 55,108 72,116\" fill=\"#ef4444\"/>\n  <text x=\"90\" y=\"96\" text-anchor=\"middle\" fill=\"#b91c1c\" font-weight=\"800\" font-size=\"12\">fₛ (−W)</text>\n  <text x=\"165\" y=\"150\" text-anchor=\"middle\" fill=\"#334155\" font-weight=\"700\" font-size=\"12\">Hareket yönü: SAĞA →</text>\n  <text x=\"165\" y=\"176\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"700\" font-size=\"12\">W_net = (F − fₛ) · Δx</text>\n  <!-- Divider -->\n  <line x1=\"325\" y1=\"22\" x2=\"325\" y2=\"198\" stroke=\"#cbd5e1\" stroke-width=\"2\" stroke-dasharray=\"5 5\"/>\n  <!-- Path Independence -->\n  <text x=\"480\" y=\"28\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"800\" font-size=\"14\">Yoldan Bağımsızlık (Aynı Δh)</text>\n  <line x1=\"360\" y1=\"168\" x2=\"600\" y2=\"168\" stroke=\"#64748b\" stroke-width=\"3\"/>\n  <line x1=\"360\" y1=\"70\" x2=\"600\" y2=\"70\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/>\n  <text x=\"580\" y=\"64\" fill=\"#475569\" font-size=\"11\" font-weight=\"700\">h</text>\n  <path d=\"M390 168 L390 70\" stroke=\"#2563eb\" stroke-width=\"4\" fill=\"none\"/>\n  <path d=\"M410 168 L510 70\" stroke=\"#10b981\" stroke-width=\"4\" fill=\"none\"/>\n  <path d=\"M440 168 Q 520 150, 560 70\" stroke=\"#f59e0b\" stroke-width=\"4\" fill=\"none\"/>\n  <text x=\"480\" y=\"196\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"800\" font-size=\"13\">Yer çekimine karşı: W₁ = W₂ = W₃</text>\n</svg>",
+      "id": "V6-2A-P02",
+      "badge": "Senaryo Pratik 2",
+      "title": "Süpermarket Güç Karşılaştırması",
+      "funIntro": "Cem'in 10 s'de harcadığı gücü hesapla!",
+      "svgHtml": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"14\" fill=\"#eff6ff\" stroke=\"#93c5fd\"/>\n  <text x=\"300\" y=\"24\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-weight=\"800\" font-size=\"13.5\">Süpermarket Raf Düzenleme — 10 s Kamera Kaydı (g = 10 m/s²)</text>\n  <rect x=\"35\" y=\"42\" width=\"250\" height=\"114\" rx=\"12\" fill=\"#fff\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n  <text x=\"160\" y=\"66\" text-anchor=\"middle\" fill=\"#1d4ed8\" font-weight=\"800\" font-size=\"14\">👩 Sevgi (Toz Şeker)</text>\n  <text x=\"160\" y=\"92\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"700\" font-size=\"12.5\">Paket: 5 kg • Adet: 7</text>\n  <text x=\"160\" y=\"114\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"700\" font-size=\"12.5\">Yükselme: h = 1 m</text>\n  <text x=\"160\" y=\"138\" text-anchor=\"middle\" fill=\"#0369a1\" font-weight=\"800\" font-size=\"12\">Süre: t = 10 s</text>\n  <rect x=\"315\" y=\"42\" width=\"250\" height=\"114\" rx=\"12\" fill=\"#fff\" stroke=\"#16a34a\" stroke-width=\"2\"/>\n  <text x=\"440\" y=\"66\" text-anchor=\"middle\" fill=\"#15803d\" font-weight=\"800\" font-size=\"14\">👨 Cem (Un)</text>\n  <text x=\"440\" y=\"92\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"700\" font-size=\"12.5\">Paket: 4 kg • Adet: 6</text>\n  <text x=\"440\" y=\"114\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"700\" font-size=\"12.5\">Yükselme: h = 1,5 m</text>\n  <text x=\"440\" y=\"138\" text-anchor=\"middle\" fill=\"#15803d\" font-weight=\"800\" font-size=\"12\">Süre: t = 10 s</text>\n</svg>",
       "activity": {
-        "type": "fillBlank",
-        "prompt": "Birim zamanda yapılan işe ___ denir ve SI birimi watt'tır.",
-        "wordBank": [
-          "güç",
-          "ivme",
-          "kütle",
-          "sürat"
-        ],
-        "answer": "güç",
-        "explanation": "Güç P = W/t olarak tanımlanır ve SI birimi watt (W = J/s)'tır."
+        "type": "numeric",
+        "prompt": "Cem 4 kg'lık 6 paket unu 1,5 m rafa 10 s'de koyarsa gücü kaç W olur? ($g = 10\\text{ m/s}^2$)",
+        "answer": 36,
+        "tolerance": 0.5,
+        "explanation": "W = 6 × 4 × 10 × 1,5 = 360 J → P = 360 / 10 = 36 W."
       }
     },
     {
-      "id": "F10-2A-P05",
-      "badge": "Alıştırma 5",
-      "title": "Doğru mu Yanlış mı?",
-      "funIntro": "Fatura bilginle yüzleşmeye hazır mısın?",
-      "svgHtml": "<svg viewBox=\"0 0 640 210\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"640\" height=\"210\" rx=\"16\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/>\n  <text x=\"320\" y=\"28\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"800\" font-size=\"15\">Aylık Elektrik Faturası Karşılaştırması (Örnek: 1,5 TL / kWh)</text>\n  <g transform=\"translate(55,52)\" font-family=\"system-ui,sans-serif\">\n    <text x=\"0\" y=\"22\" fill=\"#0f172a\" font-weight=\"700\" font-size=\"13\">A Sınıfı Buzdolabı (30 kWh/ay)</text>\n    <rect x=\"260\" y=\"6\" width=\"110\" height=\"24\" rx=\"6\" fill=\"#16a34a\"/>\n    <text x=\"380\" y=\"23\" fill=\"#14532d\" font-weight=\"800\" font-size=\"13\">45 TL</text>\n    <text x=\"0\" y=\"66\" fill=\"#0f172a\" font-weight=\"700\" font-size=\"13\">D Sınıfı Buzdolabı (60 kWh/ay)</text>\n    <rect x=\"260\" y=\"50\" width=\"220\" height=\"24\" rx=\"6\" fill=\"#f59e0b\"/>\n    <text x=\"490\" y=\"67\" fill=\"#92400e\" font-weight=\"800\" font-size=\"13\">90 TL</text>\n    <text x=\"0\" y=\"110\" fill=\"#0f172a\" font-weight=\"700\" font-size=\"13\">Klima (2000 W × 2 saat/gün × 30 gün)</text>\n    <rect x=\"260\" y=\"94\" width=\"250\" height=\"24\" rx=\"6\" fill=\"#ef4444\"/>\n    <text x=\"518\" y=\"111\" fill=\"#991b1b\" font-weight=\"800\" font-size=\"13\">180 TL</text>\n  </g>\n  <text x=\"320\" y=\"192\" text-anchor=\"middle\" fill=\"#334155\" font-weight=\"700\" font-size=\"12\">Tüketilen Enerji: W = P (kW) × t (saat) = kWh</text>\n</svg>",
+      "id": "V6-2A-P03",
+      "badge": "Senaryo Pratik 3",
+      "title": "Forklift Ters Mühendislik",
+      "funIntro": "Tablodaki eksik süreyi (t) bul!",
+      "svgHtml": "<svg viewBox=\"0 0 600 185\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"185\" rx=\"14\" fill=\"#fefce8\" stroke=\"#fde047\"/>\n  <text x=\"300\" y=\"24\" text-anchor=\"middle\" fill=\"#713f12\" font-weight=\"800\" font-size=\"13.5\">Elektrikli Forklift — Kaldırma ve Sabit Hızla İndirme (2 m)</text>\n  <rect x=\"90\" y=\"54\" width=\"100\" height=\"44\" rx=\"8\" fill=\"#d97706\" stroke=\"#78350f\" stroke-width=\"2\"/>\n  <text x=\"140\" y=\"81\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"800\" font-size=\"12\">Palet (1000 N)</text>\n  <line x1=\"140\" y1=\"52\" x2=\"140\" y2=\"30\" stroke=\"#16a34a\" stroke-width=\"4\"/><polygon points=\"134,34 140,24 146,34\" fill=\"#16a34a\"/>\n  <text x=\"235\" y=\"45\" fill=\"#15803d\" font-weight=\"800\" font-size=\"11.5\">F_forklift (Yukarı)</text>\n  <line x1=\"140\" y1=\"100\" x2=\"140\" y2=\"128\" stroke=\"#dc2626\" stroke-width=\"4\"/><polygon points=\"134,124 140,134 146,124\" fill=\"#dc2626\"/>\n  <text x=\"235\" y=\"122\" fill=\"#b91c1c\" font-weight=\"800\" font-size=\"11.5\">G (Yer çekimi: Aşağı)</text>\n  <line x1=\"415\" y1=\"54\" x2=\"415\" y2=\"140\" stroke=\"#0284c7\" stroke-width=\"4\" stroke-dasharray=\"6 4\"/><polygon points=\"408,136 415,148 422,136\" fill=\"#0284c7\"/>\n  <text x=\"495\" y=\"96\" text-anchor=\"middle\" fill=\"#0369a1\" font-weight=\"800\" font-size=\"12\">2 m AŞAĞI</text>\n  <text x=\"495\" y=\"114\" text-anchor=\"middle\" fill=\"#475569\" font-weight=\"700\" font-size=\"11\">Sabit hızla indirme</text>\n  <text x=\"300\" y=\"170\" text-anchor=\"middle\" fill=\"#713f12\" font-weight=\"700\" font-size=\"11.5\">Dikkat: Hareket yönü AŞAĞI iken kuvvetin yönü işin işaretini (+ / −) belirler!</text>\n</svg>",
       "activity": {
-        "type": "tf",
-        "prompt": "Kilowattsaat (kWh) birimi bir güç birimidir.",
-        "answer": false,
-        "explanation": "Yanlış! kWh = kW × saat olduğundan bir ENERJİ birimidir."
+        "type": "numeric",
+        "prompt": "4000 J işi 400 W ortalama güçle yapan forkliftin kaldırma süresi kaç saniyedir?",
+        "answer": 10,
+        "tolerance": 0.1,
+        "explanation": "t = W / P = 4000 / 400 = 10 s."
       }
     },
     {
-      "id": "F10-2A-P06",
+      "id": "V6-2A-P04",
       "badge": "Oyun",
       "title": "İş–Güç Kaçış Odası",
-      "funIntro": "3 kilidi çöz ve laboratuvardan çıkış şifresini yakala!",
+      "funIntro": "3 kilidi çöz ve Bölüm 3 Senaryo Yazılısına hazır ol!",
       "activity": {
         "type": "sandboxGame",
-        "title": "🔐 İş–Güç Laboratuvar Kaçış Odası",
-        "subtitle": "Fiziksel iş, güç ve kWh kilitlerini kır!",
+        "title": "🔐 İş–Güç Kaçış Odası",
+        "subtitle": "Basamaklı F–x, ters güç ve indirme işareti kilitlerini kır!",
         "src": "games/escape-lock.html?data=../data/games/g10-fiz-u2a-escape.json"
-      }
-    },
-    {
-      "id": "F10-2A-P07",
-      "badge": "Senaryo Antrenmanı",
-      "title": "Hızlı Senaryo Kontrolü: Vinç Gücü",
-      "funIntro": "Yazılı öncesi son prova: Aynı işi daha kısa sürede yapan vincin gücünü bul!",
-      "svgHtml": "<svg viewBox=\"0 0 640 215\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"640\" height=\"215\" rx=\"14\" fill=\"#eff6ff\" stroke=\"#93c5fd\"/>\n  <text x=\"320\" y=\"26\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-weight=\"800\" font-size=\"14\">K ve L Vinçleri — Aynı Yük, Aynı Yükseklik (g = 10 m/s²)</text>\n  <!-- Ground & top dashed -->\n  <line x1=\"40\" y1=\"180\" x2=\"600\" y2=\"180\" stroke=\"#475569\" stroke-width=\"4\"/>\n  <line x1=\"40\" y1=\"68\" x2=\"600\" y2=\"68\" stroke=\"#0284c7\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/>\n  <text x=\"320\" y=\"60\" text-anchor=\"middle\" fill=\"#0369a1\" font-weight=\"800\" font-size=\"12\">Hedef yükseklik: h = 10 m</text>\n  <!-- Crane K -->\n  <rect x=\"130\" y=\"68\" width=\"66\" height=\"44\" rx=\"8\" fill=\"#16a34a\"/>\n  <text x=\"163\" y=\"95\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"800\" font-size=\"13\">200 kg</text>\n  <line x1=\"163\" y1=\"178\" x2=\"163\" y2=\"116\" stroke=\"#15803d\" stroke-width=\"4\"/><polygon points=\"155,120 163,108 171,120\" fill=\"#15803d\"/>\n  <text x=\"163\" y=\"198\" text-anchor=\"middle\" fill=\"#14532d\" font-weight=\"800\" font-size=\"13\">K Vinci • t = 20 s</text>\n  <!-- Crane L -->\n  <rect x=\"444\" y=\"68\" width=\"66\" height=\"44\" rx=\"8\" fill=\"#f59e0b\"/>\n  <text x=\"477\" y=\"95\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"800\" font-size=\"13\">200 kg</text>\n  <line x1=\"477\" y1=\"178\" x2=\"477\" y2=\"116\" stroke=\"#d97706\" stroke-width=\"4\"/><polygon points=\"469,120 477,108 485,120\" fill=\"#d97706\"/>\n  <text x=\"477\" y=\"198\" text-anchor=\"middle\" fill=\"#92400e\" font-weight=\"800\" font-size=\"13\">L Vinci • t = 50 s</text>\n</svg>",
-      "activity": {
-        "type": "numeric",
-        "prompt": "200 kg yükü 10 m yükseğe 25 s'de çıkaran vincin gücü kaç W'tır? ($g = 10\\text{ m/s}^2$)",
-        "answer": 800,
-        "tolerance": 1,
-        "explanation": "W = 200 × 10 × 10 = 20.000 J → P = 20.000 / 25 = 800 W."
       }
     }
   ]

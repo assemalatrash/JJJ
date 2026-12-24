@@ -1,0 +1,433 @@
+{
+  "meta": {
+    "unitKey": "G10-FIZ-U2A-SENARYO",
+    "grade": "10",
+    "subjectId": "FIZ",
+    "subjectName": "Fizik",
+    "lang": "tr",
+    "title": "2.1 İş, Enerji ve Güç — Senaryo Sınavı (100 Puan)",
+    "subtitle": "Yalnızca 2.1 (FİZ.10.2.1 & FİZ.10.2.2) senaryo soruları • 100 puana normalize edilmiştir",
+    "totalPoints": 100,
+    "version": "6.0.0"
+  },
+  "questions": [
+    {
+      "number": 1,
+      "outcomeCode": "FİZ.10.2.1",
+      "skill": "FBAB10 • Tümevarımsal Akıl Yürütme",
+      "points": 35,
+      "title": "Bebek Arabası ve Basamaklı F–x Grafiği",
+      "storyHtml": "Bir anne bebek arabasını +x yönünde önce <strong>20 N</strong> ile <strong>15 m</strong>, sonra aynı yönde <strong>10 N</strong> ile <strong>20 m</strong>, son olarak yavaşlatmak için zıt yönde <strong>10 N</strong> ile <strong>10 m</strong> hareket ettirir.",
+      "svgHtml": "<svg viewBox=\"0 0 600 185\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"185\" rx=\"14\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/>\n  <text x=\"300\" y=\"24\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"800\" font-size=\"13.5\">Bebek Arabası — 3 Aşamalı Kuvvet Uygulaması (0–45 m)</text>\n  <line x1=\"40\" y1=\"126\" x2=\"560\" y2=\"126\" stroke=\"#64748b\" stroke-width=\"3.5\"/>\n  <rect x=\"55\" y=\"126\" width=\"160\" height=\"10\" fill=\"#2563eb\"/>\n  <rect x=\"215\" y=\"126\" width=\"215\" height=\"10\" fill=\"#16a34a\"/>\n  <rect x=\"430\" y=\"126\" width=\"110\" height=\"10\" fill=\"#ef4444\"/>\n  <g font-weight=\"800\" font-size=\"11.5\" text-anchor=\"middle\">\n    <text x=\"135\" y=\"62\" fill=\"#1d4ed8\">1. Aşama: +20 N</text><text x=\"135\" y=\"80\" fill=\"#334155\">15 m (Aynı yön →)</text>\n    <text x=\"322\" y=\"62\" fill=\"#15803d\">2. Aşama: +10 N</text><text x=\"322\" y=\"80\" fill=\"#334155\">20 m (Aynı yön →)</text>\n    <text x=\"485\" y=\"62\" fill=\"#b91c1c\">3. Aşama: −10 N</text><text x=\"485\" y=\"80\" fill=\"#334155\">10 m (← Zıt yön)</text>\n    <text x=\"55\" y=\"156\" fill=\"#475569\">0 m</text><text x=\"215\" y=\"156\" fill=\"#475569\">15 m</text><text x=\"430\" y=\"156\" fill=\"#475569\">35 m</text><text x=\"540\" y=\"156\" fill=\"#475569\">45 m</text>\n  </g>\n  <text x=\"300\" y=\"174\" text-anchor=\"middle\" fill=\"#475569\" font-size=\"11\" font-weight=\"700\">Hareket yönü daima +x yönündedir.</text>\n</svg>",
+      "parts": [
+        {
+          "id": "d1q2p1",
+          "label": "2.1",
+          "type": "tableReverse",
+          "points": 18,
+          "prompt": "Her aşama için kuvvet–hareket yönü ilişkisini, kuvvet büyüklüğünü ve yer değiştirmeyi doldurunuz.",
+          "headers": [
+            "Aşama",
+            "Yön İlişkisi",
+            "Kuvvet (N)",
+            "Yer Değiştirme (m)"
+          ],
+          "rows": [
+            [
+              "1. Aşama",
+              "{{y1}}",
+              "{{f1}}",
+              "{{x1}}"
+            ],
+            [
+              "2. Aşama",
+              "{{y2}}",
+              "{{f2}}",
+              "{{x2}}"
+            ],
+            [
+              "3. Aşama",
+              "{{y3}}",
+              "{{f3}}",
+              "{{x3}}"
+            ]
+          ],
+          "cells": [
+            {
+              "key": "y1",
+              "inputType": "select",
+              "options": [
+                "aynı",
+                "zıt"
+              ],
+              "answer": "aynı"
+            },
+            {
+              "key": "f1",
+              "inputType": "number",
+              "answer": 20
+            },
+            {
+              "key": "x1",
+              "inputType": "number",
+              "answer": 15
+            },
+            {
+              "key": "y2",
+              "inputType": "select",
+              "options": [
+                "aynı",
+                "zıt"
+              ],
+              "answer": "aynı"
+            },
+            {
+              "key": "f2",
+              "inputType": "number",
+              "answer": 10
+            },
+            {
+              "key": "x2",
+              "inputType": "number",
+              "answer": 20
+            },
+            {
+              "key": "y3",
+              "inputType": "select",
+              "options": [
+                "aynı",
+                "zıt"
+              ],
+              "answer": "zıt"
+            },
+            {
+              "key": "f3",
+              "inputType": "number",
+              "answer": 10
+            },
+            {
+              "key": "x3",
+              "inputType": "number",
+              "answer": 10
+            }
+          ],
+          "modelAnswer": "(aynı, 20, 15) • (aynı, 10, 20) • (zıt, 10, 10).",
+          "rubric": {
+            "full": "9 hücre = 9 puan.",
+            "partial": "Her doğru hücre 1 puan.",
+            "zero": "Boş/yanlış 0 puan."
+          }
+        },
+        {
+          "id": "d1q2p2",
+          "label": "2.2",
+          "type": "stepGraph",
+          "points": 17,
+          "prompt": "3 aralığın içine dokunarak basamaklı F–x grafiğini oluşturunuz (0–15 m, 15–35 m, 35–45 m).",
+          "graph": {
+            "mode": "step",
+            "xMin": 0,
+            "xMax": 45,
+            "xStep": 5,
+            "yMin": -10,
+            "yMax": 20,
+            "yStep": 10,
+            "snapY": 5,
+            "xLabel": "x (m)",
+            "yLabel": "F (N)"
+          },
+          "targetSteps": [
+            {
+              "x1": 0,
+              "x2": 15,
+              "y": 20
+            },
+            {
+              "x1": 15,
+              "x2": 35,
+              "y": 10
+            },
+            {
+              "x1": 35,
+              "x2": 45,
+              "y": -10
+            }
+          ],
+          "tolY": 1.5,
+          "modelAnswer": "W₁ = +300 J, W₂ = +200 J, W₃ = −100 J → Toplam W = +400 J.",
+          "rubric": {
+            "full": "3 basamak doğru çizildiğinde 7 puan.",
+            "partial": "Doğru basamak oranında kısmi puan.",
+            "zero": "Boş/yanlış 0 puan."
+          }
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "outcomeCode": "FİZ.10.2.2",
+      "skill": "KB2.10 • Çıkarım Yapma",
+      "points": 30,
+      "title": "Süpermarket Çalışanları: Sevgi ve Cem",
+      "storyHtml": "10 saniyelik kamera kaydında Sevgi (7 × 5 kg şeker, 1 m rafa) ve Cem (6 × 4 kg un, 1,5 m rafa) paketleri sabit hızla yerleştiriyor. ($g = 10\\text{ m/s}^2$)",
+      "svgHtml": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"14\" fill=\"#eff6ff\" stroke=\"#93c5fd\"/>\n  <text x=\"300\" y=\"24\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-weight=\"800\" font-size=\"13.5\">Süpermarket Raf Düzenleme — 10 s Kamera Kaydı (g = 10 m/s²)</text>\n  <rect x=\"35\" y=\"42\" width=\"250\" height=\"114\" rx=\"12\" fill=\"#fff\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n  <text x=\"160\" y=\"66\" text-anchor=\"middle\" fill=\"#1d4ed8\" font-weight=\"800\" font-size=\"14\">👩 Sevgi (Toz Şeker)</text>\n  <text x=\"160\" y=\"92\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"700\" font-size=\"12.5\">Paket: 5 kg • Adet: 7</text>\n  <text x=\"160\" y=\"114\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"700\" font-size=\"12.5\">Yükselme: h = 1 m</text>\n  <text x=\"160\" y=\"138\" text-anchor=\"middle\" fill=\"#0369a1\" font-weight=\"800\" font-size=\"12\">Süre: t = 10 s</text>\n  <rect x=\"315\" y=\"42\" width=\"250\" height=\"114\" rx=\"12\" fill=\"#fff\" stroke=\"#16a34a\" stroke-width=\"2\"/>\n  <text x=\"440\" y=\"66\" text-anchor=\"middle\" fill=\"#15803d\" font-weight=\"800\" font-size=\"14\">👨 Cem (Un)</text>\n  <text x=\"440\" y=\"92\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"700\" font-size=\"12.5\">Paket: 4 kg • Adet: 6</text>\n  <text x=\"440\" y=\"114\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"700\" font-size=\"12.5\">Yükselme: h = 1,5 m</text>\n  <text x=\"440\" y=\"138\" text-anchor=\"middle\" fill=\"#15803d\" font-weight=\"800\" font-size=\"12\">Süre: t = 10 s</text>\n</svg>",
+      "parts": [
+        {
+          "id": "d1q3p1",
+          "label": "3.1",
+          "type": "tableReverse",
+          "points": 14,
+          "prompt": "Sevgi ve Cem'in yer çekimine karşı yaptıkları toplam işleri (J) hesaplayıp yazınız.",
+          "headers": [
+            "Personel",
+            "Toplam İş W (J)"
+          ],
+          "rows": [
+            [
+              "Sevgi",
+              "{{ws}}"
+            ],
+            [
+              "Cem",
+              "{{wc}}"
+            ]
+          ],
+          "cells": [
+            {
+              "key": "ws",
+              "inputType": "number",
+              "answer": 350
+            },
+            {
+              "key": "wc",
+              "inputType": "number",
+              "answer": 360
+            }
+          ],
+          "modelAnswer": "Sevgi: 7×5×10×1 = 350 J • Cem: 6×4×10×1,5 = 360 J.",
+          "rubric": {
+            "full": "İkisi doğru = 6 puan.",
+            "partial": "Her biri 3 puan.",
+            "zero": "Yanlış/boş 0 puan."
+          }
+        },
+        {
+          "id": "d1q3p2",
+          "label": "3.2",
+          "type": "stepProof3",
+          "points": 16,
+          "prompt": "Cem'in 10 s boyunca harcadığı gücü 3 satırda hesaplayınız.",
+          "line1Points": 2,
+          "line2Points": 2,
+          "formulaTemplate": "P = {{a}} / {{b}}",
+          "formulaTiles": [
+            "W",
+            "t",
+            "m",
+            "v",
+            "h"
+          ],
+          "formulaSlots": [
+            {
+              "key": "a",
+              "answer": "W"
+            },
+            {
+              "key": "b",
+              "answer": "t"
+            }
+          ],
+          "subTemplate": "P = {{s1}} / {{s2}}",
+          "subBoxes": [
+            {
+              "key": "s1",
+              "answer": 360
+            },
+            {
+              "key": "s2",
+              "answer": 10
+            }
+          ],
+          "finalPrefix": "P_Cem =",
+          "allowSign": false,
+          "finalAnswer": 36,
+          "tolerance": 0.2,
+          "units": [
+            "W",
+            "J",
+            "N",
+            "s"
+          ],
+          "unitAnswer": "W",
+          "modelAnswer": "P_Sevgi = 350/10 = 35 W • P_Cem = 360/10 = 36 W.",
+          "rubric": {
+            "full": "3 satır doğru = 6 puan.",
+            "partial": "Her doğru satır 2 puan.",
+            "zero": "Yanlış/boş 0 puan."
+          }
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "outcomeCode": "FİZ.10.2.2",
+      "skill": "KB2.10 • Çıkarım Yapma",
+      "points": 35,
+      "title": "Elektrikli Forklift: Ters Tablo ve İndirme İşareti",
+      "storyHtml": "Depodaki forklift paletleri sabit hızla kaldırmakta (Tablo 1) ve ardından K işlemindeki paleti <strong>2 m sabit hızla aşağı indirmektedir</strong> (Tablo 2).",
+      "svgHtml": "<svg viewBox=\"0 0 600 185\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"185\" rx=\"14\" fill=\"#fefce8\" stroke=\"#fde047\"/>\n  <text x=\"300\" y=\"24\" text-anchor=\"middle\" fill=\"#713f12\" font-weight=\"800\" font-size=\"13.5\">Elektrikli Forklift — Kaldırma ve Sabit Hızla İndirme (2 m)</text>\n  <rect x=\"90\" y=\"54\" width=\"100\" height=\"44\" rx=\"8\" fill=\"#d97706\" stroke=\"#78350f\" stroke-width=\"2\"/>\n  <text x=\"140\" y=\"81\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"800\" font-size=\"12\">Palet (1000 N)</text>\n  <line x1=\"140\" y1=\"52\" x2=\"140\" y2=\"30\" stroke=\"#16a34a\" stroke-width=\"4\"/><polygon points=\"134,34 140,24 146,34\" fill=\"#16a34a\"/>\n  <text x=\"235\" y=\"45\" fill=\"#15803d\" font-weight=\"800\" font-size=\"11.5\">F_forklift (Yukarı)</text>\n  <line x1=\"140\" y1=\"100\" x2=\"140\" y2=\"128\" stroke=\"#dc2626\" stroke-width=\"4\"/><polygon points=\"134,124 140,134 146,124\" fill=\"#dc2626\"/>\n  <text x=\"235\" y=\"122\" fill=\"#b91c1c\" font-weight=\"800\" font-size=\"11.5\">G (Yer çekimi: Aşağı)</text>\n  <line x1=\"415\" y1=\"54\" x2=\"415\" y2=\"140\" stroke=\"#0284c7\" stroke-width=\"4\" stroke-dasharray=\"6 4\"/><polygon points=\"408,136 415,148 422,136\" fill=\"#0284c7\"/>\n  <text x=\"495\" y=\"96\" text-anchor=\"middle\" fill=\"#0369a1\" font-weight=\"800\" font-size=\"12\">2 m AŞAĞI</text>\n  <text x=\"495\" y=\"114\" text-anchor=\"middle\" fill=\"#475569\" font-weight=\"700\" font-size=\"11\">Sabit hızla indirme</text>\n  <text x=\"300\" y=\"170\" text-anchor=\"middle\" fill=\"#713f12\" font-weight=\"700\" font-size=\"11.5\">Dikkat: Hareket yönü AŞAĞI iken kuvvetin yönü işin işaretini (+ / −) belirler!</text>\n</svg>",
+      "parts": [
+        {
+          "id": "d1q4p1",
+          "label": "4.1",
+          "type": "tableReverse",
+          "points": 25,
+          "prompt": "Tablo 1'deki 5 eksik değeri hesaplayarak doldurunuz.",
+          "headers": [
+            "İşlem",
+            "F (N)",
+            "h (m)",
+            "t (s)",
+            "İş W (J)",
+            "Güç P (W)"
+          ],
+          "rows": [
+            [
+              "K",
+              "1000",
+              "2",
+              "10",
+              "2000",
+              "200"
+            ],
+            [
+              "L",
+              "1000",
+              "2",
+              "5",
+              "{{wl}}",
+              "400"
+            ],
+            [
+              "M",
+              "1000",
+              "4",
+              "10",
+              "4000",
+              "{{pm}}"
+            ],
+            [
+              "N",
+              "2000",
+              "2",
+              "{{tn}}",
+              "4000",
+              "400"
+            ],
+            [
+              "P",
+              "1500",
+              "3",
+              "5",
+              "{{wp}}",
+              "{{pp}}"
+            ]
+          ],
+          "cells": [
+            {
+              "key": "wl",
+              "inputType": "number",
+              "answer": 2000
+            },
+            {
+              "key": "pm",
+              "inputType": "number",
+              "answer": 400
+            },
+            {
+              "key": "tn",
+              "inputType": "number",
+              "answer": 10
+            },
+            {
+              "key": "wp",
+              "inputType": "number",
+              "answer": 4500
+            },
+            {
+              "key": "pp",
+              "inputType": "number",
+              "answer": 900
+            }
+          ],
+          "modelAnswer": "L: 2000 J • M: 400 W • N: 10 s • P: 4500 J ve 900 W.",
+          "rubric": {
+            "full": "5 boşluk = 10 puan.",
+            "partial": "Her doğru boşluk 2 puan.",
+            "zero": "Boş/yanlış 0 puan."
+          }
+        },
+        {
+          "id": "d1q4p2",
+          "label": "4.2",
+          "type": "tableReverse",
+          "points": 10,
+          "prompt": "K paleti 2 m aşağı indirilirken kuvvetlerin yönlerini ve işaretli iş değerlerini yazınız.",
+          "headers": [
+            "Kuvvet",
+            "Yön",
+            "Yapılan İş (J)"
+          ],
+          "rows": [
+            [
+              "Forkliftin kuvveti",
+              "{{fy}}",
+              "{{fw}}"
+            ],
+            [
+              "Yer çekimi kuvveti",
+              "{{gy}}",
+              "{{gw}}"
+            ]
+          ],
+          "cells": [
+            {
+              "key": "fy",
+              "inputType": "select",
+              "options": [
+                "Yukarı",
+                "Aşağı"
+              ],
+              "answer": "Yukarı"
+            },
+            {
+              "key": "fw",
+              "inputType": "number",
+              "answer": -2000
+            },
+            {
+              "key": "gy",
+              "inputType": "select",
+              "options": [
+                "Yukarı",
+                "Aşağı"
+              ],
+              "answer": "Aşağı"
+            },
+            {
+              "key": "gw",
+              "inputType": "number",
+              "answer": 2000
+            }
+          ],
+          "modelAnswer": "Forklift: Yukarı, −2000 J • Yer çekimi: Aşağı, +2000 J.",
+          "rubric": {
+            "full": "4 hücre = 4 puan.",
+            "partial": "Her doğru hücre 1 puan.",
+            "zero": "Boş/yanlış 0 puan."
+          }
+        }
+      ]
+    }
+  ]
+}

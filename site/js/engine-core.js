@@ -462,6 +462,74 @@ window.AssemEngine = (function () {
   }
 
   // Helper to render External Interactive Lab(s) (PhET, JavaLab, Mathigon, oPhysics, GeoGebra)
+  
+  // v6.0 Browser-Verified Lab Mission Checkpoints (for external & custom labs)
+  function renderLabMissionsHtml(lab, labFsId) {
+    if (!lab || !Array.isArray(lab.missions) || !lab.missions.length) return "";
+    const rows = lab.missions.map((m, idx) => {
+      const mid = `${labFsId}_m_${idx}`;
+      if (m.type === "select") {
+        const opts = (m.options || []).map((o) => `<option value="${escapeHtml(o)}">${escapeHtml(o)}</option>`).join("");
+        return `
+          <div class="jjj-lab-mission-row" data-mid="${mid}" data-ans="${escapeHtml(m.answer)}" data-mtype="select">
+            <div class="jjj-lm-q"><strong>Görev ${idx + 1}:</strong> ${escapeHtml(m.prompt)}</div>
+            <div class="jjj-lm-ctrl">
+              <select class="jjj-lm-inp"><option value="">Seçiniz…</option>${opts}</select>
+              <button type="button" class="btn btn-sm btn-primary jjj-lm-check">Doğrula</button>
+              <span class="jjj-lm-status">⬜ Bekliyor</span>
+            </div>
+          </div>`;
+      }
+      return `
+        <div class="jjj-lab-mission-row" data-mid="${mid}" data-ans="${escapeHtml(String(m.answer))}" data-tol="${escapeHtml(String(m.tolerance ?? 0.5))}" data-mtype="number">
+          <div class="jjj-lm-q"><strong>Görev ${idx + 1}:</strong> ${escapeHtml(m.prompt)}</div>
+          <div class="jjj-lm-ctrl">
+            <input type="text" inputmode="decimal" class="jjj-lm-inp" placeholder="${escapeHtml(m.placeholder || "Ölçülen değer…")}" />
+            <button type="button" class="btn btn-sm btn-primary jjj-lm-check">Doğrula</button>
+            <span class="jjj-lm-status">⬜ Bekliyor</span>
+          </div>
+        </div>`;
+    }).join("");
+    return `
+      <div class="jjj-lab-missions" style="margin-top:10px;background:#f8fafc;border:1.5px solid #cbd5e1;border-radius:12px;padding:12px;">
+        <div style="font-weight:800;color:#0f172a;margin-bottom:8px;">🎯 Tarayıcı Doğrulamalı Laboratuvar Görevleri (Deneyi yapıp sonucu doğrula)</div>
+        ${rows}
+      </div>`;
+  }
+
+  document.addEventListener("click", function (ev) {
+    const btn = ev.target && ev.target.closest ? ev.target.closest(".jjj-lm-check") : null;
+    if (!btn) return;
+    const row = btn.closest(".jjj-lab-mission-row");
+    if (!row) return;
+    const inp = row.querySelector(".jjj-lm-inp");
+    const st = row.querySelector(".jjj-lm-status");
+    const mtype = row.getAttribute("data-mtype");
+    const ans = row.getAttribute("data-ans") || "";
+    const val = (inp ? inp.value : "").trim();
+    let ok = false;
+    if (mtype === "select") {
+      ok = val.toLocaleLowerCase("tr-TR") === ans.toLocaleLowerCase("tr-TR");
+    } else {
+      const n = Number(val.replace(",", "."));
+      const a = Number(ans.replace(",", "."));
+      const tol = Number(row.getAttribute("data-tol") || "0.5");
+      ok = !Number.isNaN(n) && Math.abs(n - a) <= tol;
+    }
+    if (ok) {
+      st.textContent = "✅ Doğrulandı!";
+      st.style.color = "#15803d";
+      st.style.fontWeight = "800";
+      row.style.background = "#dcfce7";
+      row.style.borderRadius = "8px";
+      row.style.padding = "6px 8px";
+    } else {
+      st.textContent = "❌ Tekrar ölçüp dene";
+      st.style.color = "#b91c1c";
+      st.style.fontWeight = "800";
+    }
+  });
+
   function renderExternalLabHtml(labOrList) {
     if (!labOrList) return "";
     const list = Array.isArray(labOrList) ? labOrList : [labOrList];
@@ -510,6 +578,7 @@ window.AssemEngine = (function () {
           </div>
           ${lab.prompt ? `<p style="margin:8px 0 4px;font-size:0.93rem;color:var(--text-muted);">${formatMathHtml(lab.prompt)}</p>` : ""}
           ${iframeHtml}
+          ${renderLabMissionsHtml(lab, labFsId)}
           ${missionsHtml}
         </div>
       `;

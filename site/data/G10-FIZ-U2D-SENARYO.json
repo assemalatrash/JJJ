@@ -1,0 +1,213 @@
+{
+  "meta": {
+    "unitKey": "G10-FIZ-U2D-SENARYO",
+    "grade": "10",
+    "subjectId": "FIZ",
+    "subjectName": "Fizik",
+    "lang": "tr",
+    "title": "2.4 Enerji Kaynakları — Senaryo Sınavı (100 Puan)",
+    "subtitle": "Yalnızca 2.4 (FİZ.10.2.5) senaryo soruları • 100 puana normalize edilmiştir",
+    "totalPoints": 100,
+    "version": "6.0.0"
+  },
+  "questions": [
+    {
+      "number": 1,
+      "outcomeCode": "FİZ.10.2.5",
+      "skill": "KB2.7 • Karşılaştırma",
+      "points": 60,
+      "title": "Belediye Enerji Projesi: Sürdürülebilirlik vs. Maliyet",
+      "storyHtml": "Şehir belediyesi, tablodaki 4 kaynak (<strong>Güneş, Kömür, Rüzgâr, Doğal gaz</strong>) arasından iki farklı stratejiye göre seçim yapacaktır.",
+      "svgHtml": "<svg viewBox=\"0 0 600 175\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"175\" rx=\"14\" fill=\"#f0fdf4\" stroke=\"#86efac\"/>\n  <text x=\"300\" y=\"24\" text-anchor=\"middle\" fill=\"#14532d\" font-weight=\"800\" font-size=\"13.5\">Belediye Enerji Komisyonu — 4 Aday Enerji Kaynağı</text>\n  <g transform=\"translate(26,44)\" font-weight=\"800\" font-size=\"13\" text-anchor=\"middle\">\n    <rect x=\"0\" y=\"0\" width=\"126\" height=\"84\" rx=\"12\" fill=\"#fef9c3\" stroke=\"#ca8a04\" stroke-width=\"2\"/><text x=\"63\" y=\"34\" font-size=\"24\">☀️</text><text x=\"63\" y=\"64\" fill=\"#713f12\">Güneş</text>\n    <rect x=\"140\" y=\"0\" width=\"126\" height=\"84\" rx=\"12\" fill=\"#e2e8f0\" stroke=\"#475569\" stroke-width=\"2\"/><text x=\"203\" y=\"34\" font-size=\"24\">🪨</text><text x=\"203\" y=\"64\" fill=\"#1e293b\">Kömür</text>\n    <rect x=\"280\" y=\"0\" width=\"126\" height=\"84\" rx=\"12\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"2\"/><text x=\"343\" y=\"34\" font-size=\"24\">🌬️</text><text x=\"343\" y=\"64\" fill=\"#075985\">Rüzgâr</text>\n    <rect x=\"420\" y=\"0\" width=\"126\" height=\"84\" rx=\"12\" fill=\"#ffedd5\" stroke=\"#ea580c\" stroke-width=\"2\"/><text x=\"483\" y=\"34\" font-size=\"24\">🔥</text><text x=\"483\" y=\"64\" fill=\"#9a3412\">Doğal Gaz</text>\n  </g>\n  <text x=\"300\" y=\"156\" text-anchor=\"middle\" fill=\"#166534\" font-weight=\"700\" font-size=\"11.5\">Uzun vadeli sürdürülebilirlik vs. kısa vadeli düşük maliyet &amp; yüksek verim</text>\n</svg>",
+      "parts": [
+        {
+          "id": "d1q7p1",
+          "label": "7.1",
+          "type": "sentenceProof",
+          "points": 30,
+          "prompt": "Çevreye en az zarar veren sürdürülebilir kaynakları ve her birinin birer dezavantajını karolarla tamamlayınız.",
+          "templateHtml": "Belediye {{r1}} (dezavantajı: {{d1}}) ve {{r2}} (dezavantajı: {{d2}}) kaynaklarını seçmelidir.",
+          "tiles": [
+            "Güneş",
+            "Rüzgâr",
+            "Kömür",
+            "Hava şartlarına bağlıdır",
+            "Gürültü ve geniş alan",
+            "Bol rezervlidir"
+          ],
+          "slots": [
+            {
+              "key": "r1",
+              "answer": "Güneş"
+            },
+            {
+              "key": "d1",
+              "answer": "Hava şartlarına bağlıdır"
+            },
+            {
+              "key": "r2",
+              "answer": "Rüzgâr"
+            },
+            {
+              "key": "d2",
+              "answer": "Gürültü ve geniş alan"
+            }
+          ],
+          "modelAnswer": "Güneş (hava şartlarına bağlılık / ilk maliyet) ve Rüzgâr (geniş alan / gürültü).",
+          "rubric": {
+            "full": "4 karo doğru = 6 puan.",
+            "partial": "Her doğru karo 1,5 puan.",
+            "zero": "Boş/yanlış 0 puan."
+          }
+        },
+        {
+          "id": "d1q7p2",
+          "label": "7.2",
+          "type": "sentenceProof",
+          "points": 30,
+          "prompt": "Kısa vadede maliyeti düşük ve birim verimi yüksek kaynakları ile birer avantajını karolarla tamamlayınız.",
+          "templateHtml": "Kısa vadede {{f1}} (avantajı: {{a1}}) ve {{f2}} (avantajı: {{a2}}) tercih edilir.",
+          "tiles": [
+            "Doğal gaz",
+            "Kömür",
+            "Güneş",
+            "Fosillerde en düşük CO₂",
+            "Bol rezerv ve düşük maliyet",
+            "Gürültü kirliliği"
+          ],
+          "slots": [
+            {
+              "key": "f1",
+              "answer": "Doğal gaz"
+            },
+            {
+              "key": "a1",
+              "answer": "Fosillerde en düşük CO₂"
+            },
+            {
+              "key": "f2",
+              "answer": "Kömür"
+            },
+            {
+              "key": "a2",
+              "answer": "Bol rezerv ve düşük maliyet"
+            }
+          ],
+          "modelAnswer": "Doğal gaz (fosillerde en düşük karbon salımı) ve Kömür (düşük maliyet, bol rezerv).",
+          "rubric": {
+            "full": "4 karo doğru = 6 puan.",
+            "partial": "Her doğru karo 1,5 puan.",
+            "zero": "Boş/yanlış 0 puan."
+          }
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "outcomeCode": "FİZ.10.2.5",
+      "skill": "KB2.7 • Karşılaştırma",
+      "points": 40,
+      "title": "Türkiye 2023 Elektrik Üretimi ve Verimlilik",
+      "storyHtml": "Türkiye 2023 elektrik üretim grafiğine göre yenilenebilir kaynakların paylarını analiz ediniz.",
+      "svgHtml": "<svg viewBox=\"0 0 600 190\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"190\" rx=\"14\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/>\n  <text x=\"300\" y=\"24\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"800\" font-size=\"13.5\">Türkiye 2023 Elektrik Üretim Payları ve 1 kg Yakıt Enerjisi</text>\n  <g transform=\"translate(30,40)\" font-weight=\"700\" font-size=\"11.5\">\n    <text y=\"14\" fill=\"#0f172a\">Fosil Yakıt</text><rect x=\"102\" y=\"2\" width=\"290\" height=\"15\" rx=\"4\" fill=\"#64748b\"/><text x=\"400\" y=\"14\">%57,7</text>\n    <text y=\"38\" fill=\"#0f172a\">Hidrolik</text><rect x=\"102\" y=\"26\" width=\"100\" height=\"15\" rx=\"4\" fill=\"#2563eb\"/><text x=\"210\" y=\"38\">%19,6 (Yusufeli)</text>\n    <text y=\"62\" fill=\"#0f172a\">Rüzgâr</text><rect x=\"102\" y=\"50\" width=\"54\" height=\"15\" rx=\"4\" fill=\"#06b6d4\"/><text x=\"164\" y=\"62\">%10,4 (Aliağa)</text>\n    <text y=\"86\" fill=\"#0f172a\">Güneş</text><rect x=\"102\" y=\"74\" width=\"30\" height=\"15\" rx=\"4\" fill=\"#eab308\"/><text x=\"140\" y=\"86\">%5,7</text>\n    <text y=\"110\" fill=\"#0f172a\">Jeotermal</text><rect x=\"102\" y=\"98\" width=\"18\" height=\"15\" rx=\"4\" fill=\"#dc2626\"/><text x=\"128\" y=\"110\">%3,4</text>\n    <text y=\"134\" fill=\"#0f172a\">Biyokütle</text><rect x=\"102\" y=\"122\" width=\"12\" height=\"15\" rx=\"4\" fill=\"#16a34a\"/><text x=\"122\" y=\"134\">%2,14</text>\n  </g>\n</svg>",
+      "parts": [
+        {
+          "id": "u2dq2p1",
+          "label": "2.1",
+          "type": "dataPredict",
+          "points": 20,
+          "prompt": "Grafiğe göre Rüzgâr (%10,4) + Güneş (%5,7) toplam payı yüzde kaçtır?",
+          "prefix": "Toplam =",
+          "allowSign": false,
+          "answer": 16.1,
+          "tolerance": 0.2,
+          "units": [
+            "%",
+            "kWh",
+            "W"
+          ],
+          "unitAnswer": "%",
+          "modelAnswer": "10,4 + 5,7 = %16,1.",
+          "rubric": {
+            "full": "16,1 % = 20 puan.",
+            "partial": "Sayı doğru birim hatalıysa 15 puan.",
+            "zero": "Yanlış 0 puan."
+          }
+        },
+        {
+          "id": "u2dq2p2",
+          "label": "2.2",
+          "type": "tableReverse",
+          "points": 20,
+          "prompt": "Verilen kaynakları yenilenebilir / yenilenemeyen olarak sınıflandırınız.",
+          "headers": [
+            "Kaynak",
+            "Sınıfı"
+          ],
+          "rows": [
+            [
+              "Hidrolik (HES)",
+              "{{c1}}"
+            ],
+            [
+              "Kömür",
+              "{{c2}}"
+            ],
+            [
+              "Uranyum-235",
+              "{{c3}}"
+            ],
+            [
+              "Jeotermal",
+              "{{c4}}"
+            ]
+          ],
+          "cells": [
+            {
+              "key": "c1",
+              "inputType": "select",
+              "options": [
+                "Yenilenebilir",
+                "Yenilenemeyen"
+              ],
+              "answer": "Yenilenebilir"
+            },
+            {
+              "key": "c2",
+              "inputType": "select",
+              "options": [
+                "Yenilenebilir",
+                "Yenilenemeyen"
+              ],
+              "answer": "Yenilenemeyen"
+            },
+            {
+              "key": "c3",
+              "inputType": "select",
+              "options": [
+                "Yenilenebilir",
+                "Yenilenemeyen"
+              ],
+              "answer": "Yenilenemeyen"
+            },
+            {
+              "key": "c4",
+              "inputType": "select",
+              "options": [
+                "Yenilenebilir",
+                "Yenilenemeyen"
+              ],
+              "answer": "Yenilenebilir"
+            }
+          ],
+          "modelAnswer": "Hidrolik & Jeotermal: Yenilenebilir • Kömür & U-235: Yenilenemeyen.",
+          "rubric": {
+            "full": "4 hücre = 20 puan.",
+            "partial": "Her doğru hücre 5 puan.",
+            "zero": "Boş/yanlış 0 puan."
+          }
+        }
+      ]
+    }
+  ]
+}

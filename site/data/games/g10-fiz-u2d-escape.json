@@ -4,43 +4,43 @@
   "title": "🔐 Yeşil Enerji Kaçış Odası",
   "locks": [
     {
-      "label": "Kilit 1 • Yenilenebilir Kaynak",
-      "prompt": "Aşağıdakilerden hangisi YENİLENEMEYEN bir enerji kaynağıdır?",
-      "hint": "Tükenebilen fosil veya çekirdek kaynağını seç.",
+      "label": "Kilit 1 • Belediye Seçimi",
+      "prompt": "Uzun vadede çevreye en az zarar veren sürdürülebilir kaynak çifti hangisidir?",
+      "hint": "Yenilenebilir olanları seç.",
       "options": [
-        "Rüzgâr",
-        "Doğal gaz",
-        "Jeotermal",
-        "Dalga"
+        "Kömür ve Doğal gaz",
+        "Güneş ve Rüzgâr",
+        "Petrol ve Kömür",
+        "Yalnızca Kömür"
       ],
       "answerIndex": 1,
-      "explain": "Doğal gaz bir fosil yakıttır ve yenilenemeyen enerji kaynağıdır."
+      "explain": "Güneş ve rüzgâr sürdürülebilir temiz kaynaklardır."
     },
     {
-      "label": "Kilit 2 • Aydınlatma Verimi",
-      "prompt": "Aynı ışık miktarını en AZ elektrik gücüyle veren ampul hangisidir?",
-      "hint": "6 W harcayan modern teknoloji!",
+      "label": "Kilit 2 • Türkiye 2023",
+      "prompt": "2023'te Türkiye'de rüzgâr (%10,4) + güneş (%5,7) toplam payı kaçtır?",
+      "hint": "İkisini topla.",
       "options": [
-        "Akkor flamanlı (50 W)",
-        "Halojen (40 W)",
-        "CFL tasarruflu (11 W)",
-        "LED (6 W)"
+        "%12,1",
+        "%16,1",
+        "%20,4",
+        "%30,0"
       ],
-      "answerIndex": 3,
-      "explain": "LED ampuller en az enerjiyle en yüksek ışık verimini sağlar."
+      "answerIndex": 1,
+      "explain": "10,4 + 5,7 = %16,1."
     },
     {
-      "label": "Kilit 3 • Türkiye 2023 Payı",
-      "prompt": "2023 yılında Türkiye'de elektrik üretiminde EN BÜYÜK yenilenebilir pay hangi kaynağa aitti?",
-      "hint": "Barajlar (%19,6).",
+      "label": "Kilit 3 • Tasarruf",
+      "prompt": "50 W akkor yerine 6 W LED takıldığında güç tüketimi kaç W azalır?",
+      "hint": "50 − 6.",
       "options": [
-        "Güneş (%5,7)",
-        "Jeotermal (%3,4)",
-        "Hidrolik (%19,6)",
-        "Biyokütle (%2,14)"
+        "36 W",
+        "44 W",
+        "46 W",
+        "56 W"
       ],
-      "answerIndex": 2,
-      "explain": "2023 verilerine göre en yüksek yenilenebilir pay %19,6 ile hidrolik (HES) enerjisidir."
+      "answerIndex": 1,
+      "explain": "50 − 6 = 44 W tasarruf edilir."
     }
   ]
 }

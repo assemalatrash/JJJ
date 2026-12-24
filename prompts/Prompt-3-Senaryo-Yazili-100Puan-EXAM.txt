@@ -1,0 +1,31 @@
+# PROMPT 3 — JJJ PLATFORM v6.0: SENARYO YAZILI SİMÜLASYONU (100 PUAN • %0 MCQ • %100 OTOMATİK PUANLAMA)
+© 2026 Assem Alatrassh. Tüm hakları saklıdır.
+
+## 0. TEMEL İLKE
+Bölüm 3, resmi ortak yazılı senaryolarını birebir simüle eden **%0 çoktan seçmeli (MCQ yok)** ve **%100 otomatik kısmi puanlamalı** (TAM / KISMİ / SIFIR PUAN) 100 puanlık sınavdır.
+- **Ünite Bazlı Sınav (`G{sinif}-{ders}-U{unite}-SENARYO.json`):** Yalnızca o alt üniteye ait senaryo sorularını içerir ve toplamı tam **100 puan** olacak şekilde normalize edilir.
+- **Ortak Yazılı Sınavı (`G{sinif}-{ders}-D{donem}Y{yazili}-SENARYO.json`):** Ana sayfadaki "Ortak Yazılı Simülasyonları" bölümünde yer alır ve birden fazla üniteyi resmi senaryo dağılımıyla tam **100 puan** olarak birleştirir.
+
+## 1. ZORUNLU 6 OTOMATİK PUANLANAN ETKİLEŞİMLİ BİLEŞEN
+Her soru mutlaka **özgün bir açıklayıcı SVG çizimi (`svgHtml`)** taşır ve şu 6 bileşenden uygun olanları kullanır:
+1. **`stepProof3` (3 Satırlı Çözüm — Sol: Problem+SVG, Sağ: 3 Satır):**
+   - `LINE 1 (FORMÜL / YASA)`: Sürükle-bırak / dokun-yerleştir sembol karoları (en az 2 boşluk, tahmin ipucu yok).
+   - `LINE 2 (YERİNE KOYMA)`: Sayısal yerine koyma kutuları.
+   - `LINE 3 (SONUÇ + İŞARET + BİRİM)`: `±` işaret anahtarı + sayısal kutu + birim açılır listesi.
+   - Her satır bağımsız kısmi puan verir.
+2. **`tableReverse` (Ters Mühendislik ve İşaret Tablosu):**
+   - Sayısal ve açılır liste hücreleri; her doğru hücre bağımsız kısmi puan verir.
+3. **`stepGraph` (Dokunmatik SVG Grafik Çizici — Basamaklı ve Doğrusal):**
+   - `mode: "step"` (basamaklı $F–x$ dikdörtgenleri) veya `mode: "linear"` ($x–t$, $v–t$, eğimli $F–x$).
+   - Alan otomatik taranır; kritik nokta/aralık eşleşmesi ile otomatik puanlanır.
+4. **`dataPredict` (Veri Tablosundan Tahmin — FBAB10):**
+   - Verilen deney tablosu + SVG üzerinden hedef değeri `±`, sayı ve birimle tahmin etme.
+5. **`sentenceProof` (Karolarla Bilimsel Gerekçelendirme / Avantaj–Dezavantaj):**
+   - Serbest metin tahmini yerine yapılandırılmış cümle boşluklarına kavram karoları yerleştirme (%100 adil otomatik puanlama).
+6. **`symbolCompare` (Sembolik Enerji/Hız Karşılaştırması):**
+   - Sembol karolarıyla ifade kurma (`4m`, `2v`, `4h`), ilişki seçimi (`=`, `>`, `<`) ve oran hesabı.
+
+## 2. DOĞRULAMA KRİTERLERİ
+- Tüm soruların toplam puanı = **100** (ve tüm alt parçaların toplamı = **100**).
+- Her soruda `outcomeCode`, `skill`, `svgHtml`, `modelAnswer` ve `rubric` (`full`, `partial`, `zero`) zorunludur.
+- Sıfır MCQ, sıfır yasaklı kısaltma, sıfır `^` kaçağı.

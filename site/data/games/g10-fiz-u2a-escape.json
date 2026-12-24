@@ -1,46 +1,46 @@
 {
   "gameType": "escape_lock",
   "unitKey": "G10-FIZ-U2A",
-  "title": "🔐 İş–Güç Laboratuvar Kaçış Odası",
+  "title": "🔐 İş–Güç Kaçış Odası",
   "locks": [
     {
-      "label": "Kilit 1 • Fiziksel İş",
-      "prompt": "Aşağıdaki durumlardan hangisinde fiziksel anlamda İŞ yapılır?",
-      "hint": "Kuvvet ile yer değiştirme paralel olmalı!",
+      "label": "Kilit 1 • Basamaklı F–x",
+      "prompt": "20 N kuvvet 15 m, 10 N kuvvet 20 m ve −10 N kuvvet 10 m etki ederse net iş kaç J'dur?",
+      "hint": "300 + 200 − 100",
       "options": [
-        "Sırt çantasını düz yolda taşımak",
-        "Sabit duvarı tüm güçle itmek",
-        "Kutuyu yatayda iterek kaydırmak",
-        "Kitabı masanın üzerinde sabit tutmak"
+        "200 J",
+        "400 J",
+        "500 J",
+        "600 J"
+      ],
+      "answerIndex": 1,
+      "explain": "300 + 200 − 100 = 400 J."
+    },
+    {
+      "label": "Kilit 2 • Ters Güç",
+      "prompt": "4000 J işi 400 W güçle yapan forklift bu işlemi kaç saniyede tamamlar?",
+      "hint": "t = W / P",
+      "options": [
+        "4 s",
+        "8 s",
+        "10 s",
+        "20 s"
       ],
       "answerIndex": 2,
-      "explain": "Yatayda itilen kutu kuvvet yönünde yer değiştirdiği için fiziksel iş yapılır."
+      "explain": "t = 4000 / 400 = 10 s."
     },
     {
-      "label": "Kilit 2 • Güç Hesabı",
-      "prompt": "600 J işi 12 saniyede yapan bir motorun gücü kaç W'tır?",
-      "hint": "P = W / t formülünü kullan.",
+      "label": "Kilit 3 • İndirme İşareti",
+      "prompt": "Sabit hızla aşağı indirilen palete yer çekiminin yaptığı işin işareti nedir?",
+      "hint": "Kuvvet ve hareket aynı yönlü!",
       "options": [
-        "25 W",
-        "50 W",
-        "72 W",
-        "100 W"
+        "Pozitif (+)",
+        "Negatif (−)",
+        "Sıfır",
+        "Tanımsız"
       ],
-      "answerIndex": 1,
-      "explain": "P = 600 J / 12 s = 50 W."
-    },
-    {
-      "label": "Kilit 3 • Elektrik Tüketimi",
-      "prompt": "2 kW gücündeki bir ısıtıcı 3 saat çalıştırılırsa kaç kWh enerji tüketir?",
-      "hint": "W = P × t.",
-      "options": [
-        "5 kWh",
-        "6 kWh",
-        "1,5 kWh",
-        "9 kWh"
-      ],
-      "answerIndex": 1,
-      "explain": "W = 2 kW × 3 saat = 6 kWh."
+      "answerIndex": 0,
+      "explain": "Yer çekimi ve hareket aşağı yönlü olduğundan +W yapar."
     }
   ]
 }

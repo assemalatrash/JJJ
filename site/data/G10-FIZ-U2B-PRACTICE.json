@@ -6,124 +6,47 @@
     "subject": "Fizik",
     "subjectName": "Fizik",
     "lang": "tr",
-    "title": "2.2 Alıştırmalar ve Bilgi Labirenti",
+    "title": "2.2 Alıştırmalar ve Senaryo Hazırlık",
     "unitTitle": "2.2 Enerji Biçimleri",
-    "version": "5.7.0",
-    "outcomeCode": "FİZ.10.2.3"
+    "outcomeCode": "FİZ.10.2.3",
+    "version": "6.0.0"
   },
   "slides": [
     {
-      "id": "F10-2B-P01",
-      "badge": "Alıştırma 1",
-      "title": "Dönüşüm Zinciri",
-      "funIntro": "Bir el fenerinin çalışmasındaki enerji zincirini takip et!",
-      "svgHtml": "<svg viewBox=\"0 0 600 120\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"120\" rx=\"14\" fill=\"#f5f3ff\" stroke=\"#c4b5fd\"/>\n  <g transform=\"translate(36,40)\" font-family=\"system-ui,sans-serif\" font-weight=\"800\" font-size=\"13\" text-anchor=\"middle\">\n    <rect x=\"0\" y=\"0\" width=\"135\" height=\"44\" rx=\"10\" fill=\"#dcfce7\" stroke=\"#16a34a\"/><text x=\"67\" y=\"27\" fill=\"#14532d\">🔋 Kimyasal</text>\n    <text x=\"162\" y=\"27\" fill=\"#6d28d9\" font-size=\"20\">→</text>\n    <rect x=\"190\" y=\"0\" width=\"135\" height=\"44\" rx=\"10\" fill=\"#ccfbf1\" stroke=\"#0d9488\"/><text x=\"257\" y=\"27\" fill=\"#134e4a\">⚡ Elektrik</text>\n    <text x=\"352\" y=\"27\" fill=\"#6d28d9\" font-size=\"20\">→</text>\n    <rect x=\"380\" y=\"0\" width=\"145\" height=\"44\" rx=\"10\" fill=\"#fef08a\" stroke=\"#ca8a04\"/><text x=\"452\" y=\"27\" fill=\"#713f12\">💡 Işık + Isı</text>\n  </g>\n</svg>",
-      "activity": {
-        "type": "mcq",
-        "prompt": "Pilli bir el feneri açıldığında gerçekleşen temel enerji dönüşümü hangisidir?",
-        "options": [
-          "Kimyasal → Elektrik → Işık ve Isı",
-          "Nükleer → Ses → Işık",
-          "Işık → Kimyasal → Elektrik",
-          "Isı → Mekanik → Ses"
-        ],
-        "answerIndex": 0,
-        "explanation": "Pildeki kimyasal enerji elektrik enerjisine, ampulde ise ışık ve ısıya dönüşür."
-      }
-    },
-    {
-      "id": "F10-2B-P02",
-      "badge": "Alıştırma 2",
-      "title": "Kaynak–Enerji Eşleştirme",
-      "funIntro": "Her örneği doğru enerji biçimiyle eşleştir!",
-      "svgHtml": "<svg viewBox=\"0 0 640 230\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"640\" height=\"230\" rx=\"16\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/>\n  <text x=\"320\" y=\"28\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"800\" font-size=\"15\">7 Temel Enerji Biçimi</text>\n  <g font-family=\"system-ui,sans-serif\" text-anchor=\"middle\">\n    <rect x=\"20\" y=\"48\" width=\"142\" height=\"72\" rx=\"10\" fill=\"#dbeafe\" stroke=\"#2563eb\"/><text x=\"91\" y=\"76\" font-size=\"22\">⚙️</text><text x=\"91\" y=\"102\" font-weight=\"800\" fill=\"#1e3a8a\" font-size=\"13\">Mekanik</text>\n    <rect x=\"174\" y=\"48\" width=\"142\" height=\"72\" rx=\"10\" fill=\"#dcfce7\" stroke=\"#16a34a\"/><text x=\"245\" y=\"76\" font-size=\"22\">🔋</text><text x=\"245\" y=\"102\" font-weight=\"800\" fill=\"#14532d\" font-size=\"13\">Kimyasal</text>\n    <rect x=\"328\" y=\"48\" width=\"142\" height=\"72\" rx=\"10\" fill=\"#f3e8ff\" stroke=\"#9333ea\"/><text x=\"399\" y=\"76\" font-size=\"22\">⚛️</text><text x=\"399\" y=\"102\" font-weight=\"800\" fill=\"#581c87\" font-size=\"13\">Nükleer</text>\n    <rect x=\"482\" y=\"48\" width=\"138\" height=\"72\" rx=\"10\" fill=\"#fee2e2\" stroke=\"#dc2626\"/><text x=\"551\" y=\"76\" font-size=\"22\">🔥</text><text x=\"551\" y=\"102\" font-weight=\"800\" fill=\"#7f1d1d\" font-size=\"13\">Isı</text>\n    <rect x=\"96\" y=\"136\" width=\"142\" height=\"72\" rx=\"10\" fill=\"#fef9c3\" stroke=\"#ca8a04\"/><text x=\"167\" y=\"164\" font-size=\"22\">💡</text><text x=\"167\" y=\"190\" font-weight=\"800\" fill=\"#713f12\" font-size=\"13\">Işık</text>\n    <rect x=\"250\" y=\"136\" width=\"142\" height=\"72\" rx=\"10\" fill=\"#fce7f3\" stroke=\"#db2777\"/><text x=\"321\" y=\"164\" font-size=\"22\">🔊</text><text x=\"321\" y=\"190\" font-weight=\"800\" fill=\"#831843\" font-size=\"13\">Ses</text>\n    <rect x=\"404\" y=\"136\" width=\"142\" height=\"72\" rx=\"10\" fill=\"#ccfbf1\" stroke=\"#0d9488\"/><text x=\"475\" y=\"164\" font-size=\"22\">⚡</text><text x=\"475\" y=\"190\" font-weight=\"800\" fill=\"#134e4a\" font-size=\"13\">Elektrik</text>\n  </g>\n</svg>",
+      "id": "V6-2B-P01",
+      "badge": "Senaryo Pratik 1",
+      "title": "Dönüşüm Eşleştirme",
+      "funIntro": "Yazılıdaki 3 aşamalı dönüşüm tablosuna hazırlan!",
+      "svgHtml": "<svg viewBox=\"0 0 600 175\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"175\" rx=\"14\" fill=\"#f5f3ff\" stroke=\"#c4b5fd\"/>\n  <text x=\"300\" y=\"24\" text-anchor=\"middle\" fill=\"#5b21b6\" font-weight=\"800\" font-size=\"13.5\">HES Jeneratörü → Elektrikli Araç Bataryası → Motor Uğultusu</text>\n  <g transform=\"translate(30,48)\" font-weight=\"800\" font-size=\"12\" text-anchor=\"middle\">\n    <rect x=\"0\" y=\"0\" width=\"155\" height=\"82\" rx=\"12\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n    <text x=\"77\" y=\"28\" fill=\"#1e3a8a\">1 • Jeneratör</text><text x=\"77\" y=\"52\" fill=\"#334155\" font-size=\"11\">Dönen türbin mili</text><text x=\"77\" y=\"68\" fill=\"#1d4ed8\" font-size=\"11\">hatta enerji verir</text>\n    <text x=\"176\" y=\"46\" font-size=\"20\" fill=\"#6d28d9\">→</text>\n    <rect x=\"195\" y=\"0\" width=\"155\" height=\"82\" rx=\"12\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"2\"/>\n    <text x=\"272\" y=\"28\" fill=\"#14532d\">2 • Batarya</text><text x=\"272\" y=\"52\" fill=\"#334155\" font-size=\"11\">Şarj istasyonundan</text><text x=\"272\" y=\"68\" fill=\"#15803d\" font-size=\"11\">enerji depolar</text>\n    <text x=\"371\" y=\"46\" font-size=\"20\" fill=\"#6d28d9\">→</text>\n    <rect x=\"390\" y=\"0\" width=\"150\" height=\"82\" rx=\"12\" fill=\"#fce7f3\" stroke=\"#db2777\" stroke-width=\"2\"/>\n    <text x=\"465\" y=\"28\" fill=\"#9d174d\">3 • Motor</text><text x=\"465\" y=\"52\" fill=\"#334155\" font-size=\"11\">Titreşen parçalar</text><text x=\"465\" y=\"68\" fill=\"#be123c\" font-size=\"11\">uğultu çıkarır</text>\n  </g>\n  <text x=\"300\" y=\"156\" text-anchor=\"middle\" fill=\"#475569\" font-weight=\"700\" font-size=\"11.5\">Her aşamada başlangıç ve dönüşüm sonucu enerji biçimini belirle!</text>\n</svg>",
       "activity": {
         "type": "matchPairs",
-        "prompt": "Günlük örnekleri ilgili enerji biçimleriyle eşleştiriniz:",
+        "prompt": "Olayları ortaya çıkan enerji biçimiyle eşleştiriniz:",
         "pairs": [
           {
-            "left": "Güneş ışını (foton)",
-            "right": "Işık Enerjisi"
+            "left": "Dönen türbin + jeneratör",
+            "right": "Elektrik enerjisi"
           },
           {
-            "left": "Besinler ve piller",
-            "right": "Kimyasal Enerji"
+            "left": "Şarj olan batarya",
+            "right": "Kimyasal enerji"
           },
           {
-            "left": "Ultrason cihazı",
-            "right": "Ses Enerjisi"
+            "left": "Titreşen motor parçaları",
+            "right": "Ses enerjisi"
           },
           {
-            "left": "Atom çekirdeği",
-            "right": "Nükleer Enerji"
+            "left": "Ütü rezistansı",
+            "right": "Isı enerjisi"
           }
         ]
       }
     },
     {
-      "id": "F10-2B-P03",
-      "badge": "Alıştırma 3",
-      "title": "Kelvin Dönüşümü",
-      "funIntro": "27 °C oda sıcaklığını Kelvin'e çevirelim!",
-      "svgHtml": "<svg viewBox=\"0 0 640 200\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"640\" height=\"200\" rx=\"16\" fill=\"#fff7ed\" stroke=\"#fdba74\"/>\n  <text x=\"320\" y=\"28\" text-anchor=\"middle\" fill=\"#9a3412\" font-weight=\"800\" font-size=\"15\">Sıcaklık Ölçekleri ve Mutlak Sıfır</text>\n  <line x1=\"90\" y1=\"90\" x2=\"550\" y2=\"90\" stroke=\"#ea580c\" stroke-width=\"10\" stroke-linecap=\"round\"/>\n  <circle cx=\"90\" cy=\"90\" r=\"10\" fill=\"#1d4ed8\"/><circle cx=\"360\" cy=\"90\" r=\"10\" fill=\"#0ea5e9\"/><circle cx=\"520\" cy=\"90\" r=\"10\" fill=\"#dc2626\"/>\n  <g font-family=\"system-ui,sans-serif\" text-anchor=\"middle\" font-weight=\"800\">\n    <text x=\"90\" y=\"68\" fill=\"#1e3a8a\" font-size=\"13\">0 K</text><text x=\"90\" y=\"122\" fill=\"#1e3a8a\" font-size=\"12\">−273,15 °C</text><text x=\"90\" y=\"140\" fill=\"#475569\" font-size=\"11\">Mutlak Sıfır</text>\n    <text x=\"360\" y=\"68\" fill=\"#0369a1\" font-size=\"13\">273,15 K</text><text x=\"360\" y=\"122\" fill=\"#0369a1\" font-size=\"12\">0 °C</text><text x=\"360\" y=\"140\" fill=\"#475569\" font-size=\"11\">Suyun Donması</text>\n    <text x=\"520\" y=\"68\" fill=\"#991b1b\" font-size=\"13\">373,15 K</text><text x=\"520\" y=\"122\" fill=\"#991b1b\" font-size=\"12\">100 °C</text><text x=\"520\" y=\"140\" fill=\"#475569\" font-size=\"11\">Suyun Kaynaması</text>\n  </g>\n  <text x=\"320\" y=\"178\" text-anchor=\"middle\" fill=\"#7c2d12\" font-weight=\"700\" font-size=\"12\">Isı = Sıcaklık farkından dolayı aktarılan enerji (SI birimi: Joule, J)</text>\n</svg>",
-      "activity": {
-        "type": "numeric",
-        "prompt": "27 °C sıcaklık yaklaşık kaç Kelvin (K)'dir?",
-        "answer": 300,
-        "tolerance": 0.5,
-        "explanation": "27 + 273 = 300 K."
-      }
-    },
-    {
-      "id": "F10-2B-P04",
-      "badge": "Alıştırma 4",
-      "title": "Boşluk Doldurma",
-      "funIntro": "Doğru kavramı seçerek cümleyi tamamla.",
-      "svgHtml": "<svg viewBox=\"0 0 640 200\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs>\n    <linearGradient id=\"visSpec\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\">\n      <stop offset=\"0%\" stop-color=\"#6d28d9\"/><stop offset=\"18%\" stop-color=\"#2563eb\"/>\n      <stop offset=\"38%\" stop-color=\"#06b6d4\"/><stop offset=\"56%\" stop-color=\"#22c55e\"/>\n      <stop offset=\"76%\" stop-color=\"#eab308\"/><stop offset=\"100%\" stop-color=\"#dc2626\"/>\n    </linearGradient>\n  </defs>\n  <rect width=\"640\" height=\"200\" rx=\"16\" fill=\"#0f172a\"/>\n  <text x=\"320\" y=\"34\" text-anchor=\"middle\" fill=\"#f8fafc\" font-weight=\"800\" font-size=\"16\">Görünür Işık Tayfı (380 nm – 700 nm)</text>\n  <rect x=\"60\" y=\"70\" width=\"520\" height=\"46\" rx=\"12\" fill=\"url(#visSpec)\" stroke=\"#e2e8f0\" stroke-width=\"2\"/>\n  <g font-family=\"system-ui,sans-serif\" fill=\"#e2e8f0\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\">\n    <text x=\"80\" y=\"140\">380 nm</text><text x=\"80\" y=\"158\" fill=\"#c4b5fd\">Mor (Yüksek E)</text>\n    <text x=\"230\" y=\"140\">490 nm</text><text x=\"230\" y=\"158\" fill=\"#67e8f9\">Mavi/Camgöbeği</text>\n    <text x=\"355\" y=\"140\">550 nm</text><text x=\"355\" y=\"158\" fill=\"#86efac\">Yeşil</text>\n    <text x=\"455\" y=\"140\">590 nm</text><text x=\"455\" y=\"158\" fill=\"#fde047\">Sarı</text>\n    <text x=\"560\" y=\"140\">700 nm</text><text x=\"560\" y=\"158\" fill=\"#fca5a5\">Kırmızı (Düşük E)</text>\n  </g>\n  <text x=\"320\" y=\"185\" text-anchor=\"middle\" fill=\"#94a3b8\" font-size=\"12\" font-weight=\"600\">Işık elektromanyetik dalgadır • Boşlukta yayılır • Enerjisi foton paketleriyle taşınır</text>\n</svg>",
-      "activity": {
-        "type": "fillBlank",
-        "prompt": "Işığın enerjisini taşıyan temel enerji paketçiklerine ___ denir.",
-        "wordBank": [
-          "foton",
-          "proton",
-          "nötron",
-          "gram"
-        ],
-        "answer": "foton",
-        "explanation": "Işık enerjisi foton adı verilen kuantalar halinde taşınır."
-      }
-    },
-    {
-      "id": "F10-2B-P05",
-      "badge": "Alıştırma 5",
-      "title": "Doğru mu Yanlış mı?",
-      "funIntro": "Mekanik dalga kuralını hatırla!",
-      "svgHtml": "<svg viewBox=\"0 0 640 200\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"640\" height=\"200\" rx=\"16\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/>\n  <text x=\"320\" y=\"28\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"800\" font-size=\"15\">Ses Dalgası vs Boşluk • Enerji Dönüşüm Zinciri</text>\n  <rect x=\"28\" y=\"48\" width=\"270\" height=\"72\" rx=\"12\" fill=\"#fce7f3\" stroke=\"#db2777\"/>\n  <text x=\"163\" y=\"72\" text-anchor=\"middle\" fill=\"#9d174d\" font-weight=\"800\" font-size=\"13\">Ses (Mekanik Dalga)</text>\n  <text x=\"163\" y=\"94\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"12\">Katı • Sıvı • Gazda yayılır</text>\n  <text x=\"163\" y=\"110\" text-anchor=\"middle\" fill=\"#be123c\" font-weight=\"800\" font-size=\"11\">Boşlukta (Uzayda) YAYILMAZ!</text>\n  <rect x=\"342\" y=\"48\" width=\"270\" height=\"72\" rx=\"12\" fill=\"#e0f2fe\" stroke=\"#0284c7\"/>\n  <text x=\"477\" y=\"72\" text-anchor=\"middle\" fill=\"#075985\" font-weight=\"800\" font-size=\"13\">Işık (EM Dalga)</text>\n  <text x=\"477\" y=\"94\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"12\">Maddesel ortam gerekmez</text>\n  <text x=\"477\" y=\"110\" text-anchor=\"middle\" fill=\"#0369a1\" font-weight=\"800\" font-size=\"11\">Boşlukta 300.000 km/s hızla yayılır</text>\n  <!-- Conversion chain -->\n  <g transform=\"translate(55,140)\" font-family=\"system-ui,sans-serif\" font-weight=\"800\" font-size=\"12\" text-anchor=\"middle\">\n    <rect x=\"0\" y=\"0\" width=\"115\" height=\"36\" rx=\"8\" fill=\"#fef08a\" stroke=\"#ca8a04\"/><text x=\"57\" y=\"23\" fill=\"#713f12\">Güneş (Işık)</text>\n    <text x=\"132\" y=\"23\" fill=\"#0f172a\" font-size=\"16\">→</text>\n    <rect x=\"148\" y=\"0\" width=\"115\" height=\"36\" rx=\"8\" fill=\"#bbf7d0\" stroke=\"#16a34a\"/><text x=\"205\" y=\"23\" fill=\"#14532d\">Panel (Elektrik)</text>\n    <text x=\"280\" y=\"23\" fill=\"#0f172a\" font-size=\"16\">→</text>\n    <rect x=\"296\" y=\"0\" width=\"115\" height=\"36\" rx=\"8\" fill=\"#bfdbfe\" stroke=\"#2563eb\"/><text x=\"353\" y=\"23\" fill=\"#1e3a8a\">Ampul (Işık)</text>\n    <text x=\"428\" y=\"23\" fill=\"#0f172a\" font-size=\"16\">+</text>\n    <rect x=\"444\" y=\"0\" width=\"90\" height=\"36\" rx=\"8\" fill=\"#fecaca\" stroke=\"#dc2626\"/><text x=\"489\" y=\"23\" fill=\"#7f1d1d\">Isı Kaybı</text>\n  </g>\n</svg>",
-      "activity": {
-        "type": "tf",
-        "prompt": "Ses enerjisi maddesel ortam olmadan boşlukta ışık hızıyla yayılabilir.",
-        "answer": false,
-        "explanation": "Yanlış! Ses boşlukta yayılamaz; yalnızca katı, sıvı ve gazda yayılır."
-      }
-    },
-    {
-      "id": "F10-2B-P06",
-      "badge": "Oyun",
-      "title": "Enerji Dönüşümü Bilgi Labirenti",
-      "funIntro": "Doğru kapıları seçerek labirentten çık!",
-      "activity": {
-        "type": "sandboxGame",
-        "title": "🧭 Enerji Dönüşümü Bilgi Labirenti",
-        "subtitle": "3 enerji dönüşüm kapısını geç!",
-        "src": "games/knowledge-maze.html?data=../data/games/g10-fiz-u2b-maze.json"
-      }
-    },
-    {
-      "id": "F10-2B-P07",
-      "badge": "Senaryo Antrenmanı",
-      "title": "Hızlı Senaryo Kontrolü: Dalga Ortamı",
-      "funIntro": "Işık ve ses arasındaki temel farkı pekiştir!",
-      "svgHtml": "<svg viewBox=\"0 0 640 190\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"640\" height=\"190\" rx=\"14\" fill=\"#f5f3ff\" stroke=\"#c4b5fd\"/>\n  <text x=\"320\" y=\"26\" text-anchor=\"middle\" fill=\"#5b21b6\" font-weight=\"800\" font-size=\"14\">Enerji Dönüşüm İstasyonu ve Uzayda Dalga Testi</text>\n  <g transform=\"translate(35,44)\" font-weight=\"800\" font-size=\"12\" text-anchor=\"middle\">\n    <rect x=\"0\" y=\"0\" width=\"120\" height=\"62\" rx=\"10\" fill=\"#fef08a\" stroke=\"#ca8a04\"/><text x=\"60\" y=\"26\" fill=\"#713f12\">☀️ Güneş Paneli</text><text x=\"60\" y=\"46\" fill=\"#334155\" font-size=\"11\">Işık → Elektrik</text>\n    <text x=\"137\" y=\"36\" font-size=\"18\" fill=\"#5b21b6\">→</text>\n    <rect x=\"154\" y=\"0\" width=\"115\" height=\"62\" rx=\"10\" fill=\"#dcfce7\" stroke=\"#16a34a\"/><text x=\"211\" y=\"26\" fill=\"#14532d\">🔋 Pil</text><text x=\"211\" y=\"46\" fill=\"#334155\" font-size=\"11\">Kimyasal depo</text>\n    <text x=\"286\" y=\"36\" font-size=\"18\" fill=\"#5b21b6\">→</text>\n    <rect x=\"303\" y=\"0\" width=\"120\" height=\"62\" rx=\"10\" fill=\"#dbeafe\" stroke=\"#2563eb\"/><text x=\"363\" y=\"26\" fill=\"#1e3a8a\">💡 LED Lamba</text><text x=\"363\" y=\"46\" fill=\"#334155\" font-size=\"11\">Işık (+ az ısı)</text>\n    <rect x=\"442\" y=\"0\" width=\"128\" height=\"62\" rx=\"10\" fill=\"#fce7f3\" stroke=\"#db2777\"/><text x=\"506\" y=\"26\" fill=\"#9d174d\">🔊 Uzayda Ses?</text><text x=\"506\" y=\"46\" fill=\"#be123c\" font-size=\"11\">Boşluk ortamı</text>\n  </g>\n  <rect x=\"90\" y=\"128\" width=\"460\" height=\"40\" rx=\"10\" fill=\"#0f172a\"/>\n  <text x=\"320\" y=\"153\" text-anchor=\"middle\" fill=\"#e2e8f0\" font-weight=\"800\" font-size=\"12\">Görünür Işık: 380–700 nm  •  Mutlak Sıfır: 0 K = −273,15 °C</text>\n</svg>",
+      "id": "V6-2B-P02",
+      "badge": "Senaryo Pratik 2",
+      "title": "Işık ve Ses Farkı",
+      "funIntro": "Boşlukta yayılma kuralını hatırla!",
+      "svgHtml": "<svg viewBox=\"0 0 600 170\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs><linearGradient id=\"sp6\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0%\" stop-color=\"#6d28d9\"/><stop offset=\"20%\" stop-color=\"#2563eb\"/><stop offset=\"45%\" stop-color=\"#22c55e\"/><stop offset=\"75%\" stop-color=\"#eab308\"/><stop offset=\"100%\" stop-color=\"#dc2626\"/></linearGradient></defs>\n  <rect width=\"600\" height=\"170\" rx=\"14\" fill=\"#0f172a\"/>\n  <text x=\"300\" y=\"28\" text-anchor=\"middle\" fill=\"#f8fafc\" font-weight=\"800\" font-size=\"14\">Görünür Işık Tayfı (380–700 nm) ve Mutlak Sıfır (0 K)</text>\n  <rect x=\"46\" y=\"54\" width=\"508\" height=\"38\" rx=\"10\" fill=\"url(#sp6)\" stroke=\"#e2e8f0\" stroke-width=\"2\"/>\n  <text x=\"62\" y=\"114\" fill=\"#c4b5fd\" font-weight=\"800\" font-size=\"11.5\">380 nm Mor (Yüksek E)</text>\n  <text x=\"538\" y=\"114\" text-anchor=\"end\" fill=\"#fca5a5\" font-weight=\"800\" font-size=\"11.5\">700 nm Kırmızı (Düşük E)</text>\n  <text x=\"300\" y=\"148\" text-anchor=\"middle\" fill=\"#94a3b8\" font-weight=\"700\" font-size=\"11.5\">Işık boşlukta yayılır (EM dalga) • Ses boşlukta yayılmaz (mekanik dalga) • 0 K = −273,15 °C</text>\n</svg>",
       "activity": {
         "type": "fillBlank",
         "prompt": "Ses dalgaları yayılmak için mutlaka ___ ortama ihtiyaç duyar.",
@@ -134,7 +57,19 @@
           "karanlık"
         ],
         "answer": "maddesel",
-        "explanation": "Ses mekanik dalga olduğundan katı, sıvı veya gaz gibi maddesel ortam gerektirir."
+        "explanation": "Ses mekanik dalga olduğu için katı, sıvı veya gaz ortam gerektirir."
+      }
+    },
+    {
+      "id": "V6-2B-P03",
+      "badge": "Oyun",
+      "title": "Enerji Dönüşümü Bilgi Labirenti",
+      "funIntro": "3 enerji kapısını geç ve Senaryo sınavına hazırlan!",
+      "activity": {
+        "type": "sandboxGame",
+        "title": "🧭 Enerji Dönüşümü Labirenti",
+        "subtitle": "Doğru dönüşüm kapılarını seç!",
+        "src": "games/knowledge-maze.html?data=../data/games/g10-fiz-u2b-maze.json"
       }
     }
   ]
