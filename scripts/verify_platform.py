@@ -156,6 +156,12 @@ if missing_vis:
     fail(f"Slides missing visuals: {', '.join(missing_vis)}")
 print(f"[CHECK 10] 100% Visual Coverage ({visual_slides}/{visual_slides} slides) verified.")
 
+
+# CHECK 11: Every stepProof3 activity has a matching handler in engine-core.js
+if 'act.type === "stepProof3"' not in eng_txt:
+    fail("engine-core.js is missing the stepProof3 handler inside mountExtraActivity!")
+print("[CHECK 11] stepProof3 interactive handler verified in engine-core.js.")
+
 print(f"\nSUMMARY: {len(errors)} error(s), {len(warnings)} warning(s)")
 for w in warnings: print("  WARN:", w)
 for e in errors: print("  ERROR:", e)

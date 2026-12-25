@@ -1126,6 +1126,189 @@ window.AssemEngine = (function () {
     const okPrefix = opts.okPrefix || "✅ Harika!";
     const afterRender = opts.afterRender || null;
 
+    // v6.1/v6.4 3-Line Interactive Split-Layout Applied Problem (Problem+SVG Left | 3 Interactive Lines Right)
+    if (act.type === "stepProof3") {
+      const tiles = Array.isArray(act.tiles) ? act.tiles.slice() : [];
+      for (let i = tiles.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [tiles[i], tiles[j]] = [tiles[j], tiles[i]];
+      }
+      const formulaParts = Array.isArray(act.formulaParts) ? act.formulaParts : [];
+      const subParts = Array.isArray(act.subParts) ? act.subParts : [];
+      const unitOpts = buildShuffledUnitOptions(act.finalUnit || "", act.unitOptions || []);
+      const showSign = act.allowSign !== false;
+
+      let slotIdx = 0;
+      const line1Html = formulaParts.map(p => {
+        if (typeof p === "string") return `<span>${formatMathHtml(p)}</span>`;
+        const idx = slotIdx++;
+        return `<button type="button" class="sp3-slot" data-slot="${idx}" data-expected="${escapeHtml(p.ans || "")}">?</button>`;
+      }).join("");
+
+      let subIdx = 0;
+      const line2Html = subParts.map(p => {
+        if (typeof p === "string") return `<span>${formatMathHtml(p)}</span>`;
+        const idx = subIdx++;
+        return `<input type="number" step="any" inputmode="decimal" class="sp3-sub-inp" data-sub="${idx}" data-expected="${escapeHtml(String(p.ans ?? ""))}" placeholder="?" />`;
+      }).join("");
+
+      el.innerHTML = `
+        <div class="activity-box sp3-card">
+          <div class="activity-header">
+            <div class="activity-title">🧮 ${escapeHtml(act.title || "3 Adımlı Uygulama Problemi")}</div>
+            <span class="tag green">${escapeHtml(rewardLabel)}</span>
+          </div>
+          <div class="sp3-grid">
+            <div class="sp3-left">
+              ${act.story ? `<div style="font-size:0.96rem;line-height:1.55;">${formatMathHtml(act.story)}</div>` : ""}
+              <div class="sp3-goal">${formatMathHtml(act.prompt || "")}</div>
+              ${act.svgHtml ? `<div class="sp3-svg-box">${act.svgHtml}</div>` : ""}
+            </div>
+            <div class="sp3-right">
+              <div class="sp3-line">
+                <div class="sp3-line-tag">SATIR 1 (FORMÜL / YASA)</div>
+                <div class="sp3-eq-row">${line1Html}</div>
+                <div style="font-size:0.78rem;color:var(--text-muted);margin-top:8px;">Sembol kartını sürükle veya karta dokunup kutuyu seç (dolu kutuya dokunursan temizlenir):</div>
+                <div class="sp3-tile-pool">
+                  ${tiles.map(t => `<button type="button" class="sp3-tile" draggable="true" data-tile="${escapeHtml(t)}">${escapeHtml(t)}</button>`).join("")}
+                </div>
+              </div>
+              <div class="sp3-line">
+                <div class="sp3-line-tag">SATIR 2 (YERİNE KOYMA)</div>
+                <div class="sp3-eq-row">${line2Html}</div>
+              </div>
+              <div class="sp3-line">
+                <div class="sp3-line-tag">SATIR 3 (SONUÇ + BİRİM)</div>
+                <div class="sp3-eq-row">
+                  <span>${formatMathHtml(act.finalPrefix || "Sonuç =")}</span>
+                  ${showSign ? `<button type="button" class="sign-toggle-btn" id="sp3Sign" data-sign="±" title="İşaret seç (+ / −)">±</button>` : ""}
+                  <input type="number" step="any" inputmode="decimal" class="num-only-inp" id="sp3FinalNum" placeholder="?" style="width:110px;" />
+                  <select class="unit-select" id="sp3FinalUnit">
+                    <option value="">-- Birim --</option>
+                    ${unitOpts.map(u => `<option value="${escapeHtml(u)}">${escapeHtml(u)}</option>`).join("")}
+                  </select>
+                </div>
+              </div>
+              <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;">
+                <button type="button" class="btn btn-primary" id="sp3CheckBtn">✅ Kontrol Et</button>
+              </div>
+              <div class="feedback-banner" id="sp3Fb"></div>
+            </div>
+          </div>
+        </div>
+      `;
+
+      const box = el.querySelector(".activity-box");
+      let activeTileVal = null;
+      const tileBtns = Array.from(el.querySelectorAll(".sp3-tile"));
+      const slots = Array.from(el.querySelectorAll(".sp3-slot"));
+
+      function placeIntoSlot(slot, val) {
+        slot.textContent = val;
+        slot.dataset.val = val;
+        slot.classList.add("filled");
+        slot.classList.remove("ok", "err");
+        sfx.flip();
+      }
+
+      tileBtns.forEach(tb => {
+        tb.onclick = () => {
+          tileBtns.forEach(x => x.classList.remove("selected"));
+          activeTileVal = tb.dataset.tile;
+          tb.classList.add("selected");
+          const empties = slots.filter(s => !s.dataset.val);
+          if (empties.length >= 1) {
+            placeIntoSlot(empties[0], activeTileVal);
+            tb.classList.remove("selected");
+            activeTileVal = null;
+          }
+        };
+        tb.addEventListener("dragstart", ev => {
+          ev.dataTransfer.setData("text/plain", tb.dataset.tile);
+          activeTileVal = tb.dataset.tile;
+        });
+      });
+
+      slots.forEach(slot => {
+        slot.onclick = () => {
+          if (activeTileVal) {
+            placeIntoSlot(slot, activeTileVal);
+            tileBtns.forEach(x => x.classList.remove("selected"));
+            activeTileVal = null;
+          } else if (slot.dataset.val) {
+            slot.textContent = "?";
+            delete slot.dataset.val;
+            slot.classList.remove("filled", "ok", "err");
+          }
+        };
+        slot.addEventListener("dragover", ev => ev.preventDefault());
+        slot.addEventListener("drop", ev => {
+          ev.preventDefault();
+          const val = ev.dataTransfer.getData("text/plain") || activeTileVal;
+          if (val) placeIntoSlot(slot, val);
+          activeTileVal = null;
+        });
+      });
+
+      const signBtn = el.querySelector("#sp3Sign");
+      if (signBtn) {
+        signBtn.onclick = () => {
+          const cur = signBtn.dataset.sign;
+          const next = cur === "±" ? "+" : (cur === "+" ? "-" : "+");
+          signBtn.dataset.sign = next;
+          signBtn.textContent = next === "-" ? "−" : "+";
+          sfx.flip();
+        };
+      }
+
+      el.querySelector("#sp3CheckBtn").onclick = () => {
+        const fb = el.querySelector("#sp3Fb");
+        let line1Ok = true;
+        slots.forEach(s => {
+          const ok = (s.dataset.val || "").trim() === (s.dataset.expected || "").trim();
+          s.classList.toggle("ok", ok);
+          s.classList.toggle("err", !ok);
+          if (!ok) line1Ok = false;
+        });
+        let line2Ok = true;
+        el.querySelectorAll(".sp3-sub-inp").forEach(inp => {
+          const ok = isNumericMatch(inp.value, Number(inp.dataset.expected), 0.05);
+          inp.classList.toggle("ok", ok);
+          inp.classList.toggle("err", !ok);
+          if (!ok) line2Ok = false;
+        });
+        const numInp = el.querySelector("#sp3FinalNum");
+        const unitSel = el.querySelector("#sp3FinalUnit");
+        const rawNum = String(numInp.value || "").trim();
+        let enteredNum = Number(rawNum.replace(",", "."));
+        if (signBtn && signBtn.dataset.sign === "-" && enteredNum > 0) enteredNum = -enteredNum;
+        if (signBtn && signBtn.dataset.sign === "+" && enteredNum < 0) enteredNum = Math.abs(enteredNum);
+        const expectedFinal = Number(act.finalAnswer);
+        const signExpected = expectedFinal < 0 ? "-" : "+";
+        const signOk = !signBtn || signBtn.dataset.sign === "±"
+          ? isNumericMatch(String(enteredNum), expectedFinal, act.tolerance || 0.05)
+          : (signBtn.dataset.sign === signExpected && isNumericMatch(String(Math.abs(enteredNum)), Math.abs(expectedFinal), act.tolerance || 0.05));
+        const unitOk = !act.finalUnit || unitSel.value === String(act.finalUnit).trim();
+        const line3Ok = rawNum !== "" && !Number.isNaN(enteredNum) && signOk && unitOk;
+
+        if (line1Ok && line2Ok && line3Ok) {
+          fb.className = "feedback-banner show ok";
+          fb.innerHTML = `${okPrefix} ${formatMathHtml(act.explanation || "")}`;
+          onCorrect();
+        } else {
+          const errs = [];
+          if (!line1Ok) errs.push("Satır 1 (Formül)");
+          if (!line2Ok) errs.push("Satır 2 (Yerine Koyma)");
+          if (!line3Ok) errs.push(!unitOk ? "Satır 3 (Ölçü Birimi)" : "Satır 3 (Sonuç / İşaret)");
+          fb.className = "feedback-banner show err";
+          fb.innerHTML = `💡 Şu adımları tekrar kontrol et: <strong>${errs.join(", ")}</strong>.`;
+          onWrong();
+        }
+      };
+      if (afterRender) afterRender(box, act);
+      return true;
+    }
+
     if (act.type === "listeningMcq") {
       const ttsCfg = tts.normalizeCfg(act.tts);
       el.innerHTML = `
