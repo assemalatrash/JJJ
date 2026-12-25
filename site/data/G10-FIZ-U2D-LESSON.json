@@ -116,6 +116,31 @@
         "subtitle": "Kredi topla, kalkan al ve istasyonu kurtar!",
         "src": "games/micro-economy-rescue.html?data=../data/games/g10-fiz-u2-rescue.json"
       }
+    },
+    {
+      "id": "V6-2D-L07",
+      "badge": "Buz Kırıcı • 3D İzometrik",
+      "title": "3D Vinç Kulesi (Güç ve Verim Limiti)",
+      "curiosityHook": "İzometrik 3D vinç motorunu aşırı yüklemeden her kat için doğru kasayı seç ve kuleyi dik!",
+      "bodyHtml": "",
+      "ideaCards": [
+        {
+          "icon": "🏗️",
+          "title": "Oyun Hedefi",
+          "text": "$P = \\frac{mgh}{t}$ formülüyle motorun Watt limitini aşmayan en uygun yükü belirle."
+        },
+        {
+          "icon": "⚡",
+          "title": "Güvenlik Sınırı",
+          "text": "Limiti aşan kasalar motoru yakar; sınır içindeki en verimli kasayı seç."
+        }
+      ],
+      "activity": {
+        "type": "sandboxGame",
+        "title": "🏗️ 3D Vinç Kulesi (Isometric 3D)",
+        "subtitle": "Güç limitini aşmadan 4 katlı 3D kuleyi tamamla!",
+        "src": "games/crane-stacker-3d.html?data=../data/games/g10-fiz-u2-crane3d.json"
+      }
     }
   ]
 }

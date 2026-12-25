@@ -1,0 +1,112 @@
+{
+  "id": "g10-fiz-u2-graphjigsaw",
+  "unitKey": "G10-FIZ-U2A",
+  "title": "🧩 Kırık Grafik Yapbozu (Broken Graph Jigsaw)",
+  "subtitle": "F–x grafiğindeki eksik bölgeyi doğru geometrik parçayla tamamla ve hedef net işi yakala!",
+  "rounds": [
+    {
+      "id": 1,
+      "knownArea": 30,
+      "knownDesc": "1. Bölge (0–3 m): $+10\\text{ N}$ sabit kuvvet $\\Rightarrow W_1 = +30\\text{ J}$",
+      "targetNet": 50,
+      "prompt": "Toplam net işin **$W_{\\text{net}} = +50\\text{ J}$** olması için 2. bölgedeki (3–5 m, $\\Delta x = 2\\text{ m}$) eksik parça hangisi olmalı?",
+      "pieces": [
+        {
+          "label": "Dikdörtgen (+10 N, +20 J)",
+          "area": 20,
+          "shape": "rect_pos"
+        },
+        {
+          "label": "Dikdörtgen (−10 N, −20 J)",
+          "area": -20,
+          "shape": "rect_neg"
+        },
+        {
+          "label": "Üçgen (+10 N tepe, +10 J)",
+          "area": 10,
+          "shape": "tri_pos"
+        }
+      ],
+      "answer": 0,
+      "explain": "$W_{\\text{net}} = W_1 + W_2 = 30 + 20 = +50\\text{ J}$. Dikdörtgen alanı $10 \\cdot 2 = +20\\text{ J}$ verir."
+    },
+    {
+      "id": 2,
+      "knownArea": 40,
+      "knownDesc": "1. Bölge (0–4 m): $+10\\text{ N}$ sabit kuvvet $\\Rightarrow W_1 = +40\\text{ J}$",
+      "targetNet": 25,
+      "prompt": "Toplam net işin **$W_{\\text{net}} = +25\\text{ J}$** kalması için 2. bölgedeki eksik fren parçası hangisi olmalı?",
+      "pieces": [
+        {
+          "label": "Dikdörtgen (+15 J)",
+          "area": 15,
+          "shape": "rect_pos"
+        },
+        {
+          "label": "Dikdörtgen (−15 J)",
+          "area": -15,
+          "shape": "rect_neg"
+        },
+        {
+          "label": "Üçgen (−30 J)",
+          "area": -30,
+          "shape": "tri_neg"
+        }
+      ],
+      "answer": 1,
+      "explain": "$40 + (-15) = +25\\text{ J}$. Eksenin altındaki alan negatif iş ($-15\\text{ J}$) olarak çıkarılır."
+    },
+    {
+      "id": 3,
+      "knownArea": 20,
+      "knownDesc": "1. Bölge (0–4 m): Üçgen alan $\\Rightarrow W_1 = +20\\text{ J}$",
+      "targetNet": 0,
+      "prompt": "Cismin tekrar durması için net iş **$W_{\\text{net}} = 0\\text{ J}$** olmalıdır. Eksik parça hangisi?",
+      "pieces": [
+        {
+          "label": "Üçgen (+20 J)",
+          "area": 20,
+          "shape": "tri_pos"
+        },
+        {
+          "label": "Dikdörtgen (−10 J)",
+          "area": -10,
+          "shape": "rect_neg"
+        },
+        {
+          "label": "Dikdörtgen (−20 J)",
+          "area": -20,
+          "shape": "rect_neg"
+        }
+      ],
+      "answer": 2,
+      "explain": "$+20\\text{ J}$ pozitif işi sıfırlamak için eksen altında $-20\\text{ J}$ negatif alan gerekir."
+    },
+    {
+      "id": 4,
+      "knownArea": 60,
+      "knownDesc": "1. Bölge (0–6 m): $+10\\text{ N}$ sabit kuvvet $\\Rightarrow W_1 = +60\\text{ J}$",
+      "targetNet": 75,
+      "prompt": "Net iş **$W_{\\text{net}} = +75\\text{ J}$**! Eksik üçgen/dikdörtgen parçasını seç:",
+      "pieces": [
+        {
+          "label": "Üçgen (+15 J)",
+          "area": 15,
+          "shape": "tri_pos"
+        },
+        {
+          "label": "Dikdörtgen (+30 J)",
+          "area": 30,
+          "shape": "rect_pos"
+        },
+        {
+          "label": "Üçgen (−15 J)",
+          "area": -15,
+          "shape": "tri_neg"
+        }
+      ],
+      "answer": 0,
+      "explain": "$60 + 15 = +75\\text{ J}$. Eksik parça $+15\\text{ J}$ alanlı üçgendir."
+    }
+  ]
+}

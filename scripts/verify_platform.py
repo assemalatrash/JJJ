@@ -162,6 +162,25 @@ if 'act.type === "stepProof3"' not in eng_txt:
     fail("engine-core.js is missing the stepProof3 handler inside mountExtraActivity!")
 print("[CHECK 11] stepProof3 interactive handler verified in engine-core.js.")
 
+
+# CHECK 12: v6.6 Ice-Breaker Games Expansion (10 Action 2D / Iso-3D / Puzzle / Warm-Up games)
+required_v66 = [
+    SITE / "games/vector-shield.html", DATA / "games/g10-fiz-u2-vshield.json",
+    SITE / "games/slingshot-strike.html", DATA / "games/g10-fiz-u2-slingshot.json",
+    SITE / "games/efficiency-rush.html", DATA / "games/g10-fiz-u2-effrush.json",
+    SITE / "games/crane-stacker-3d.html", DATA / "games/g10-fiz-u2-crane3d.json",
+    SITE / "games/iso-energy-maze.html", DATA / "games/g10-fiz-u2-isomaze.json",
+    SITE / "games/energy-pipe-puzzle.html", DATA / "games/g10-fiz-u2-pipes.json",
+    SITE / "games/broken-graph-jigsaw.html", DATA / "games/g10-fiz-u2-graphjigsaw.json",
+    SITE / "games/mystery-balance.html", DATA / "games/g10-fiz-u2-balance.json",
+    SITE / "games/hot-cold-gauge.html", DATA / "games/g10-fiz-u2-hotcold.json",
+    SITE / "games/unit-domino.html", DATA / "games/g10-fiz-u2-domino.json",
+]
+for rf in required_v66:
+    if not rf.exists():
+        fail(f"Missing required v6.6 ice-breaker file: {rf.relative_to(ROOT)}")
+print("[CHECK 12] v6.6 10 Ice-Breaker Games (Action 2D, Iso-3D, Puzzles & Warm-Ups) verified.")
+
 print(f"\nSUMMARY: {len(errors)} error(s), {len(warnings)} warning(s)")
 for w in warnings: print("  WARN:", w)
 for e in errors: print("  ERROR:", e)

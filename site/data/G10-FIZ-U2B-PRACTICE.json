@@ -95,6 +95,30 @@
         "subtitle": "İpuçlarını eşleştir ve 3'lü BİNGO yap!",
         "src": "games/concept-bingo.html?data=../data/games/g10-fiz-u2-bingo.json"
       }
+    },
+    {
+      "id": "V6-2B-P06",
+      "badge": "Buz Kırıcı • Action 2D",
+      "title": "Enerji Sapanı (Slingshot Physics Strike)",
+      "funIntro": "Sapanı fırlatmadan önce kinetik ($E_k$) veya potansiyel ($E_p$) enerjiyi doğru tahmin et ve hedefi vur!",
+      "ideaCards": [
+        {
+          "icon": "🎯",
+          "title": "Oyun Hedefi",
+          "text": "$E_k = \\frac{1}{2}mv^2$ ve $E_p = mgh$ hesaplarını parabolik sapan atışlarıyla test et."
+        },
+        {
+          "icon": "⌨️",
+          "title": "Kontroller",
+          "text": "Seçeneklere dokun veya <strong>1–4</strong> tuşlarıyla atışı ateşle."
+        }
+      ],
+      "activity": {
+        "type": "sandboxGame",
+        "title": "🎯 Enerji Sapanı (Action 2D)",
+        "subtitle": "Enerjiyi doğru hesapla, sapanla hedefi tam isabet vur!",
+        "src": "games/slingshot-strike.html?data=../data/games/g10-fiz-u2-slingshot.json"
+      }
     }
   ]
 }

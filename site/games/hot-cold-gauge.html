@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sıcak–Soğuk Tahmin Ölçeri — JJJ Platform</title>
+  <link rel="stylesheet" href="../vendor/katex/katex.min.css" />
+  <style>
+    :root { --bg:#071022; --panel:#101c36; --border:#253a63; --text:#f8fafc; --muted:#94a3b8; }
+    * { box-sizing:border-box; }
+    body { margin:0; padding:12px; font-family:'Segoe UI',system-ui,sans-serif; background:radial-gradient(circle at top,#1c2a52,var(--bg) 70%); color:var(--text); }
+    [data-datasaver="1"] body { background:var(--bg); }
+    .wrap { max-width:820px; margin:0 auto; display:grid; gap:10px; }
+    .top { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; background:var(--panel); border:1.5px solid var(--border); border-radius:14px; padding:10px 14px; }
+    .prompt { background:#132344; border:1.5px solid #f97316; border-radius:14px; padding:12px 14px; font-size:.98rem; font-weight:700; line-height:1.5; text-align:center; }
+    .gauge-box { background:#091326; border:1.5px solid var(--border); border-radius:16px; padding:16px; text-align:center; display:grid; gap:12px; }
+    .therm { height:22px; border-radius:999px; background:linear-gradient(90deg,#3b82f6 0%,#06b6d4 30%,#facc15 65%,#f97316 85%,#ef4444 100%); position:relative; }
+    .needle { width:16px; height:32px; background:#fff; border:3px solid #0f172a; border-radius:6px; position:absolute; top:-5px; left:10%; transform:translateX(-50%); transition:left .25s; }
+    .slider-row { display:flex; align-items:center; justify-content:center; gap:14px; flex-wrap:wrap; }
+    input[type="range"] { width:min(420px,100%); accent-color:#f97316; height:10px; }
+    .val-badge { font-size:1.5rem; font-weight:900; color:#fde047; min-width:110px; }
+    .temp-lbl { font-size:1.1rem; font-weight:900; min-height:28px; }
+    .fb { padding:10px 14px; border-radius:12px; font-size:.92rem; display:none; }
+    .fb.show { display:block; }
+    .fb.ok { background:rgba(16,185,129,.18); border:1.5px solid #10b981; color:#d1fae5; }
+    .fb.warn { background:rgba(245,158,11,.18); border:1.5px solid #f59e0b; color:#fef3c7; }
+    .btn { padding:11px 20px; border-radius:12px; border:1px solid #f97316; background:#ea580c; color:#fff; font-weight:900; font-size:1rem; cursor:pointer; }
+    .btn-ghost { background:#1e293b; border-color:#475569; padding:8px 14px; font-size:.88rem; }
+    .end-box { display:none; text-align:center; background:var(--panel); border:2px solid #10b981; border-radius:16px; padding:18px; }
+    .end-box.show { display:block; }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div><strong id="gTitle">🌡️ Sıcak–Soğuk Tahmin Ölçeri</strong><div style="font-size:.8rem;color:#94a3b8" id="gSub"></div></div>
+    <button class="btn btn-ghost" data-jjj-datasaver-btn>⚡ Veri Tasarrufu</button>
+  </div>
+  <div class="prompt" id="promptBox">Yükleniyor...</div>
+  <div class="gauge-box" id="gaugeBox">
+    <div class="therm"><div class="needle" id="needle"></div></div>
+    <div class="temp-lbl" id="tempLbl">🎯 Tahminini kaydır ve kilitle!</div>
+    <div class="slider-row">
+      <input type="range" id="rng" min="0" max="200" step="5" value="50" />
+      <div class="val-badge" id="valBadge">50 J</div>
+    </div>
+    <div><button class="btn" id="guessBtn">🔒 Tahmini Kilitle</button></div>
+  </div>
+  <div class="fb" id="fbBox"></div>
+  <div class="end-box" id="endBox">
+    <h2 style="margin:0 0 6px">🌡️ Tahmin Turu Tamamlandı!</h2>
+    <p id="endTxt" style="margin:6px 0 12px;color:#cbd5e1"></p>
+    <div id="giftBox" style="margin-bottom:12px"></div>
+    <button class="btn" id="replayBtn">🔄 Tekrar Oyna</button>
+  </div>
+</div>
+<script src="../vendor/katex/katex.min.js"></script>
+<script src="../js/jjj-game-hub.js"></script>
+<script>
+(async function(){
+  const qs = new URLSearchParams(location.search);
+  const cfg = await JJJGameHub.loadGameConfig(qs.get("data") || "../data/games/g10-fiz-u2-hotcold.json");
+  document.getElementById("gTitle").textContent = cfg.title;
+  document.getElementById("gSub").textContent = cfg.subtitle;
+
+  const rng = document.getElementById("rng"), valBadge = document.getElementById("valBadge");
+  const needle = document.getElementById("needle"), tempLbl = document.getElementById("tempLbl");
+  let idx=0, score=0, tries=0, mistakes=0;
+  const tStart = Date.now();
+
+  function renderRound(){
+    if(idx>=cfg.rounds.length){ finish(); return; }
+    tries=0;
+    const r = cfg.rounds[idx];
+    rng.min=r.min; rng.max=r.max; rng.step=r.step; rng.value=Math.round((r.min+r.max)/2/r.step)*r.step;
+    valBadge.textContent = rng.value + " " + r.unit;
+    needle.style.left = "8%";
+    tempLbl.textContent = `Tur ${idx+1}/${cfg.rounds.length} — Tahminini ayarla (en fazla 3 deneme)`;
+    document.getElementById("promptBox").innerHTML = JJJGameHub.renderMath(r.prompt);
+    document.getElementById("fbBox").className="fb";
+    JJJGameHub.autoResize();
+  }
+
+  rng.oninput = ()=>{ const r=cfg.rounds[idx]; valBadge.textContent = rng.value + " " + r.unit; };
+
+  document.getElementById("guessBtn").onclick = ()=>{
+    const r = cfg.rounds[idx];
+    const g = Number(rng.value), ans = Number(r.answer);
+    const diffRatio = Math.abs(g - ans) / Math.max(1, r.max - r.min);
+    const warmth = Math.max(5, Math.min(98, Math.round((1 - diffRatio*1.8)*100)));
+    needle.style.left = warmth + "%";
+    tries++;
+    const fb = document.getElementById("fbBox");
+    if(g === ans){
+      const pts = Math.max(15, 28 - tries*3);
+      score += pts; JJJGameHub.MicroSFX.ok();
+      tempLbl.textContent = "🔥 TAM İSABET! (100°C)";
+      fb.className="fb show ok"; fb.innerHTML="✅ Harika tahmin! " + JJJGameHub.renderMath(r.explain);
+      JJJGameHub.reportStep(idx+1, cfg.rounds.length);
+      setTimeout(()=>{ idx++; renderRound(); }, 1900);
+    } else if(tries >= 3){
+      mistakes++; JJJGameHub.MicroSFX.err();
+      tempLbl.textContent = `Doğru cevap: ${ans} ${r.unit}`;
+      fb.className="fb show warn"; fb.innerHTML="💡 Süre/deneme doldu. " + JJJGameHub.renderMath(r.explain);
+      JJJGameHub.reportStep(idx+1, cfg.rounds.length);
+      setTimeout(()=>{ idx++; renderRound(); }, 2100);
+    } else {
+      JJJGameHub.MicroSFX.tap();
+      const hintDir = g < ans ? "⬆️ Biraz YUKARI çık!" : "⬇️ Biraz AŞAĞI in!";
+      const heatTxt = warmth > 80 ? "🔥 ÇOK SICAK!" : warmth > 55 ? "🌡️ ILIK" : "❄️ SOĞUK";
+      tempLbl.textContent = `${heatTxt} — ${hintDir} (Deneme ${tries}/3)`;
+    }
+  };
+
+  function finish(){
+    document.getElementById("gaugeBox").style.display="none";
+    document.getElementById("promptBox").style.display="none";
+    document.getElementById("fbBox").className="fb";
+    const pct = Math.min(100, score);
+    const res = JJJGameHub.reportGameComplete({
+      gameType:"hot_cold_gauge", unitKey:cfg.unitKey, score:pct,
+      correct:cfg.rounds.length-mistakes, total:cfg.rounds.length, mistakes,
+      durationSec:(Date.now()-tStart)/1000,
+      missionsDone:cfg.rounds.length, totalMissions:cfg.rounds.length,
+      roomCode:qs.get("room")||"", nickname:qs.get("nick")||""
+    });
+    JJJGameHub.MicroSFX.win();
+    document.getElementById("endTxt").textContent=`Puan: ${pct}/100 • +${res.xp} XP`;
+    if(res.gift) document.getElementById("giftBox").innerHTML=`<img src="../${res.gift.img}" style="width:64px;height:64px;border-radius:12px"><div style="color:#fde68a;font-weight:800">🎁 ${res.gift.name}</div>`;
+    document.getElementById("endBox").classList.add("show");
+    JJJGameHub.autoResize();
+  }
+
+  document.getElementById("replayBtn").onclick=()=>{
+    idx=0; score=0; mistakes=0;
+    document.getElementById("gaugeBox").style.display="";
+    document.getElementById("promptBox").style.display="";
+    document.getElementById("endBox").classList.remove("show");
+    renderRound();
+  };
+  renderRound();
+})();
+</script>
+</body>
+</html>

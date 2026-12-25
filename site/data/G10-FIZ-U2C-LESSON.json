@@ -144,6 +144,56 @@
         "subtitle": "Değişkeni ayarla, tahmin et ve simülasyonu başlat!",
         "src": "games/parameter-slider.html?data=../data/games/g10-fiz-u2-whatif.json"
       }
+    },
+    {
+      "id": "V6-2C-L07",
+      "badge": "Buz Kırıcı • 3D İzometrik",
+      "title": "İzometrik Enerji Labirenti 3D",
+      "curiosityHook": "3D rampa pistinde çelik kürenin hedef tepeye ulaşması için doğru başlangıç yüksekliğini seç!",
+      "bodyHtml": "",
+      "ideaCards": [
+        {
+          "icon": "🧊",
+          "title": "Oyun Hedefi",
+          "text": "Sürtünmesiz ve sürtünmeli 3D pistlerde mekanik enerjinin korunumu ile ısı kaybını görsel olarak keşfet."
+        },
+        {
+          "icon": "⚡",
+          "title": "Hafif 3D Motor",
+          "text": "Veri tasarrufu uyumlu hafif HTML5 Canvas izometrik çizimle mobilde anında açılır."
+        }
+      ],
+      "activity": {
+        "type": "sandboxGame",
+        "title": "🧊 İzometrik Enerji Labirenti 3D",
+        "subtitle": "Doğru yüksekliği seç, küre hedef kapıya ulaşsın!",
+        "src": "games/iso-energy-maze.html?data=../data/games/g10-fiz-u2-isomaze.json"
+      }
+    },
+    {
+      "id": "V6-2C-L08",
+      "badge": "Buz Kırıcı • Canlı Tahmin",
+      "title": "Sıcak–Soğuk Tahmin Ölçeri (Hot-Cold Gauge)",
+      "curiosityHook": "Önce sezgini test et, termometre ibresi seni adım adım tam isabete yönlendirsin!",
+      "bodyHtml": "",
+      "ideaCards": [
+        {
+          "icon": "🌡️",
+          "title": "Oyun Hedefi",
+          "text": "Serbest düşme ve sürtünmeli kaydırak senaryolarında enerji ve hız değerlerini termometre geri bildirimiyle bul."
+        },
+        {
+          "icon": "🎯",
+          "title": "3 Deneme Hakkı",
+          "text": "Her tahminde Soğuk / Ilık / Çok Sıcak ipucuyla doğru sonuca yaklaş."
+        }
+      ],
+      "activity": {
+        "type": "sandboxGame",
+        "title": "🌡️ Sıcak–Soğuk Tahmin Ölçeri",
+        "subtitle": "Kaydırıcıyla tahminini kilitle ve termometreyi takip et!",
+        "src": "games/hot-cold-gauge.html?data=../data/games/g10-fiz-u2-hotcold.json"
+      }
     }
   ]
 }

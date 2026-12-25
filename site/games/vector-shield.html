@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vektör Kalkanı — JJJ Platform</title>
+  <link rel="stylesheet" href="../vendor/katex/katex.min.css" />
+  <style>
+    :root { --bg:#071022; --panel:#0f1b33; --border:#253a63; --text:#f8fafc; --muted:#94a3b8; }
+    * { box-sizing:border-box; }
+    body { margin:0; padding:12px; font-family:'Segoe UI',system-ui,sans-serif; background:radial-gradient(circle at top,#162a52,var(--bg) 70%); color:var(--text); }
+    [data-datasaver="1"] body { background:var(--bg); }
+    [data-datasaver="1"] * { animation:none !important; transition:none !important; }
+    .wrap { max-width:820px; margin:0 auto; display:grid; gap:10px; }
+    .top { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; background:var(--panel); border:1.5px solid var(--border); border-radius:14px; padding:10px 14px; }
+    .hud { display:grid; grid-template-columns:repeat(4,1fr); gap:8px; }
+    .stat { background:var(--panel); border:1.5px solid var(--border); border-radius:12px; padding:7px; text-align:center; }
+    .stat small { display:block; color:var(--muted); font-size:.72rem; font-weight:700; }
+    .stat strong { font-size:1.1rem; color:#38bdf8; }
+    .prompt { background:#132344; border:1.5px solid #38bdf8; border-radius:14px; padding:12px 14px; font-size:1rem; font-weight:700; line-height:1.5; text-align:center; }
+    canvas { width:100%; height:240px; display:block; background:#091326; border:1.5px solid var(--border); border-radius:16px; }
+    .controls { display:grid; grid-template-columns:repeat(4,1fr); gap:8px; }
+    @media (max-width:560px) { .controls { grid-template-columns:repeat(2,1fr); } .hud { grid-template-columns:repeat(2,1fr); } }
+    .dir-btn { min-height:60px; border-radius:14px; border:2px solid #475569; background:#162544; color:#f8fafc; font-weight:800; font-size:.95rem; cursor:pointer; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:2px; }
+    .dir-btn:hover { border-color:#38bdf8; background:#1e3561; }
+    .dir-btn small { color:#94a3b8; font-size:.72rem; }
+    .fb { padding:10px 14px; border-radius:12px; font-size:.92rem; line-height:1.45; display:none; }
+    .fb.show { display:block; }
+    .fb.ok { background:rgba(16,185,129,.18); border:1.5px solid #10b981; color:#d1fae5; }
+    .fb.err { background:rgba(244,63,94,.18); border:1.5px solid #f43f5e; color:#ffe4e6; }
+    .btn { padding:8px 14px; border-radius:10px; border:1px solid #38bdf8; background:#0284c7; color:#fff; font-weight:800; cursor:pointer; }
+    .btn-ghost { background:#1e293b; border-color:#475569; }
+    .end-box { display:none; text-align:center; background:var(--panel); border:2px solid #10b981; border-radius:16px; padding:18px; }
+    .end-box.show { display:block; }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div><strong id="gTitle">🛡️ Vektör Kalkanı</strong><div style="font-size:.8rem;color:#94a3b8" id="gSub"></div></div>
+    <button class="btn btn-ghost" data-jjj-datasaver-btn>⚡ Veri Tasarrufu</button>
+  </div>
+  <div class="hud">
+    <div class="stat"><small>Tur</small><strong id="hRound">1/6</strong></div>
+    <div class="stat"><small>Puan</small><strong id="hScore">0</strong></div>
+    <div class="stat"><small>Seri</small><strong id="hStreak">0🔥</strong></div>
+    <div class="stat"><small>Hedef İş</small><strong id="hTarget">+W</strong></div>
+  </div>
+  <div class="prompt" id="promptBox">Yükleniyor...</div>
+  <canvas id="cv" width="780" height="240"></canvas>
+  <div class="controls" id="ctrlBox">
+    <button class="dir-btn" data-dir="right">➡️ SAĞA (+x)<small>Ok Tuşu →</small></button>
+    <button class="dir-btn" data-dir="left">⬅️ SOLA (−x)<small>Ok Tuşu ←</small></button>
+    <button class="dir-btn" data-dir="up">⬆️ YUKARI (90°)<small>Ok Tuşu ↑</small></button>
+    <button class="dir-btn" data-dir="down">⬇️ AŞAĞI (90°)<small>Ok Tuşu ↓</small></button>
+  </div>
+  <div class="fb" id="fbBox"></div>
+  <div class="end-box" id="endBox">
+    <h2 style="margin:0 0 6px">🏆 Vektör Kalkanı Tamamlandı!</h2>
+    <p id="endTxt" style="margin:6px 0 12px;color:#cbd5e1"></p>
+    <div id="giftBox" style="margin-bottom:12px"></div>
+    <button class="btn" id="replayBtn">🔄 Tekrar Oyna</button>
+  </div>
+</div>
+<script src="../vendor/katex/katex.min.js"></script>
+<script src="../js/jjj-game-hub.js"></script>
+<script>
+(async function(){
+  const qs = new URLSearchParams(location.search);
+  const dataUrl = qs.get("data") || "../data/games/g10-fiz-u2-vshield.json";
+  const cfg = await JJJGameHub.loadGameConfig(dataUrl);
+  document.getElementById("gTitle").textContent = cfg.title;
+  document.getElementById("gSub").textContent = cfg.subtitle;
+
+  const cv = document.getElementById("cv"), ctx = cv.getContext("2d");
+  let idx = 0, score = 0, streak = 0, mistakes = 0, locked = false;
+  let chosenDir = null, flashColor = null, cartX = 390, animT = 0;
+  const tStart = Date.now();
+
+  function targetLabel(t){ return t==="pos"?"+W (Pozitif)":t==="neg"?"−W (Negatif)":"0 (Sıfır İş)"; }
+  function evalWork(motion, fDir){
+    if(fDir==="up" || fDir==="down") return "zero";
+    return fDir === motion ? "pos" : "neg";
+  }
+
+  function drawArrow(x1,y1,x2,y2,color,label){
+    ctx.save(); ctx.strokeStyle=color; ctx.fillStyle=color; ctx.lineWidth=4;
+    ctx.beginPath(); ctx.moveTo(x1,y1); ctx.lineTo(x2,y2); ctx.stroke();
+    const ang = Math.atan2(y2-y1,x2-x1);
+    ctx.beginPath();
+    ctx.moveTo(x2,y2);
+    ctx.lineTo(x2-12*Math.cos(ang-0.45), y2-12*Math.sin(ang-0.45));
+    ctx.lineTo(x2-12*Math.cos(ang+0.45), y2-12*Math.sin(ang+0.45));
+    ctx.closePath(); ctx.fill();
+    if(label){ ctx.font="bold 14px Segoe UI"; ctx.textAlign="center"; ctx.fillText(label,(x1+x2)/2, Math.min(y1,y2)-10); }
+    ctx.restore();
+  }
+
+  function drawScene(){
+    const r = cfg.rounds[Math.min(idx, cfg.rounds.length-1)];
+    ctx.clearRect(0,0,cv.width,cv.height);
+    // Road
+    ctx.fillStyle="#1e293b"; ctx.fillRect(0,175,cv.width,65);
+    ctx.strokeStyle="#38bdf8"; ctx.lineWidth=2; ctx.setLineDash([14,12]);
+    ctx.beginPath(); ctx.moveTo(0,192); ctx.lineTo(cv.width,192); ctx.stroke(); ctx.setLineDash([]);
+
+    const ds = JJJGameHub.DataSaver.isEnabled();
+    if(!ds && !locked) animT += 0.04;
+    const bob = ds ? 0 : Math.sin(animT)*2;
+
+    // Cart
+    const cx = cartX, cy = 148 + bob;
+    ctx.fillStyle = flashColor || "#0284c7";
+    ctx.beginPath(); ctx.roundRect(cx-46, cy-24, 92, 42, 10); ctx.fill();
+    ctx.strokeStyle="#e0f2fe"; ctx.lineWidth=2; ctx.stroke();
+    ctx.fillStyle="#fff"; ctx.font="bold 15px Segoe UI"; ctx.textAlign="center"; ctx.fillText("ARABA", cx, cy+2);
+    // Wheels
+    [cx-26, cx+26].forEach(wx => {
+      ctx.beginPath(); ctx.arc(wx, cy+22, 11, 0, Math.PI*2); ctx.fillStyle="#0f172a"; ctx.fill();
+      ctx.strokeStyle="#94a3b8"; ctx.lineWidth=3; ctx.stroke();
+    });
+
+    // Motion vector (Δx)
+    const mDx = r.motionDir==="right" ? 115 : -115;
+    drawArrow(cx, cy-46, cx+mDx, cy-46, "#10b981", "Hareket (Δx)");
+
+    // Chosen force vector
+    if(chosenDir){
+      const map = {right:[95,0], left:[-95,0], up:[0,-82], down:[0,76]};
+      const [fx,fy] = map[chosenDir];
+      drawArrow(cx, cy, cx+fx, cy+fy, "#f59e0b", "F = "+r.forceN+" N");
+    } else {
+      // Incoming pulse ring
+      ctx.strokeStyle="rgba(245,158,11,0.55)"; ctx.lineWidth=2.5;
+      ctx.beginPath(); ctx.arc(cx, cy, 58 + (ds?0:Math.sin(animT*2)*6), 0, Math.PI*2); ctx.stroke();
+    }
+    if(!ds) requestAnimationFrame(drawScene);
+  }
+
+  function renderRound(){
+    if(idx >= cfg.rounds.length){ finish(); return; }
+    locked = false; chosenDir = null; flashColor = null; cartX = 390;
+    const r = cfg.rounds[idx];
+    document.getElementById("hRound").textContent = (idx+1)+"/"+cfg.rounds.length;
+    document.getElementById("hScore").textContent = score;
+    document.getElementById("hStreak").textContent = streak+"🔥";
+    document.getElementById("hTarget").textContent = targetLabel(r.targetWork);
+    document.getElementById("promptBox").innerHTML = JJJGameHub.renderMath(r.prompt);
+    const fb = document.getElementById("fbBox"); fb.className="fb"; fb.innerHTML="";
+    if(JJJGameHub.DataSaver.isEnabled()) drawScene();
+    JJJGameHub.autoResize();
+  }
+
+  function handlePick(dir){
+    if(locked || idx >= cfg.rounds.length) return;
+    locked = true; chosenDir = dir;
+    const r = cfg.rounds[idx];
+    const got = evalWork(r.motionDir, dir);
+    const ok = got === r.targetWork;
+    const fb = document.getElementById("fbBox");
+    if(ok){
+      streak++; score += 15 + streak*3; flashColor="#10b981";
+      JJJGameHub.MicroSFX.ok();
+      fb.className="fb show ok";
+      fb.innerHTML = "✅ Harika! " + JJJGameHub.renderMath(r.explain);
+    } else {
+      streak=0; mistakes++; flashColor="#f43f5e";
+      JJJGameHub.MicroSFX.err();
+      fb.className="fb show err";
+      fb.innerHTML = "❌ Bu yön <strong>"+targetLabel(got)+"</strong> oluşturdu. " + JJJGameHub.renderMath(r.explain);
+    }
+    document.getElementById("hScore").textContent = score;
+    document.getElementById("hStreak").textContent = streak+"🔥";
+    JJJGameHub.reportStep(idx+1, cfg.rounds.length);
+    if(JJJGameHub.DataSaver.isEnabled()) drawScene();
+    setTimeout(()=>{ idx++; renderRound(); }, 1800);
+  }
+
+  function finish(){
+    document.getElementById("ctrlBox").style.display="none";
+    document.getElementById("promptBox").style.display="none";
+    document.getElementById("fbBox").className="fb";
+    const pct = Math.min(100, Math.round((score / (cfg.rounds.length*20))*100));
+    const res = JJJGameHub.reportGameComplete({
+      gameType:"vector_shield", unitKey:cfg.unitKey, score:pct,
+      correct:cfg.rounds.length-mistakes, total:cfg.rounds.length,
+      mistakes, durationSec:(Date.now()-tStart)/1000,
+      missionsDone:cfg.rounds.length, totalMissions:cfg.rounds.length,
+      roomCode:qs.get("room")||"", nickname:qs.get("nick")||""
+    });
+    JJJGameHub.MicroSFX.win();
+    document.getElementById("endTxt").textContent = `Toplam Puan: ${score} • Başarı: %${pct} • +${res.xp} XP`;
+    if(res.gift){
+      document.getElementById("giftBox").innerHTML = `<img src="../${res.gift.img}" alt="${res.gift.name}" style="width:64px;height:64px;border-radius:12px"><div style="font-size:.85rem;color:#fde68a;font-weight:800">🎁 ${res.gift.name}</div>`;
+    }
+    document.getElementById("endBox").classList.add("show");
+    JJJGameHub.autoResize();
+  }
+
+  document.querySelectorAll(".dir-btn").forEach(b=>b.addEventListener("click",()=>handlePick(b.dataset.dir)));
+  window.addEventListener("keydown",e=>{
+    const m={ArrowRight:"right",ArrowLeft:"left",ArrowUp:"up",ArrowDown:"down"};
+    if(m[e.key]){ e.preventDefault(); handlePick(m[e.key]); }
+  });
+  document.getElementById("replayBtn").addEventListener("click",()=>{
+    idx=0; score=0; streak=0; mistakes=0;
+    document.getElementById("ctrlBox").style.display="";
+    document.getElementById("promptBox").style.display="";
+    document.getElementById("endBox").classList.remove("show");
+    renderRound();
+  });
+
+  renderRound();
+  drawScene();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kırık Grafik Yapbozu — JJJ Platform</title>
+  <link rel="stylesheet" href="../vendor/katex/katex.min.css" />
+  <style>
+    :root { --bg:#071022; --panel:#101c36; --border:#253a63; --text:#f8fafc; --muted:#94a3b8; }
+    * { box-sizing:border-box; }
+    body { margin:0; padding:12px; font-family:'Segoe UI',system-ui,sans-serif; background:radial-gradient(circle at top,#1c2a52,var(--bg) 70%); color:var(--text); }
+    [data-datasaver="1"] body { background:var(--bg); }
+    .wrap { max-width:820px; margin:0 auto; display:grid; gap:10px; }
+    .top { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; background:var(--panel); border:1.5px solid var(--border); border-radius:14px; padding:10px 14px; }
+    canvas { width:100%; height:220px; display:block; background:#091326; border:1.5px solid var(--border); border-radius:16px; }
+    .prompt { background:#132344; border:1.5px solid #a78bfa; border-radius:14px; padding:11px 14px; font-size:.96rem; font-weight:700; line-height:1.5; }
+    .pieces { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; }
+    @media (max-width:560px) { .pieces { grid-template-columns:1fr; } }
+    .p-btn { min-height:60px; padding:10px; border-radius:14px; border:2px solid #475569; background:#162544; color:#fff; font-weight:800; font-size:.92rem; cursor:pointer; }
+    .p-btn:hover { border-color:#a78bfa; background:#233158; }
+    .fb { padding:10px 14px; border-radius:12px; font-size:.92rem; display:none; }
+    .fb.show { display:block; }
+    .fb.ok { background:rgba(16,185,129,.18); border:1.5px solid #10b981; color:#d1fae5; }
+    .fb.err { background:rgba(244,63,94,.18); border:1.5px solid #f43f5e; color:#ffe4e6; }
+    .btn { padding:8px 14px; border-radius:10px; border:1px solid #a78bfa; background:#7c3aed; color:#fff; font-weight:800; cursor:pointer; }
+    .btn-ghost { background:#1e293b; border-color:#475569; }
+    .end-box { display:none; text-align:center; background:var(--panel); border:2px solid #10b981; border-radius:16px; padding:18px; }
+    .end-box.show { display:block; }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div><strong id="gTitle">🧩 Kırık Grafik Yapbozu</strong><div style="font-size:.8rem;color:#94a3b8" id="gSub"></div></div>
+    <button class="btn btn-ghost" data-jjj-datasaver-btn>⚡ Veri Tasarrufu</button>
+  </div>
+  <canvas id="cv" width="780" height="220"></canvas>
+  <div class="prompt" id="promptBox">Yükleniyor...</div>
+  <div class="pieces" id="piecesBox"></div>
+  <div class="fb" id="fbBox"></div>
+  <div class="end-box" id="endBox">
+    <h2 style="margin:0 0 6px">🧩 Tüm Grafikler Onarıldı!</h2>
+    <p id="endTxt" style="margin:6px 0 12px;color:#cbd5e1"></p>
+    <div id="giftBox" style="margin-bottom:12px"></div>
+    <button class="btn" id="replayBtn">🔄 Tekrar Oyna</button>
+  </div>
+</div>
+<script src="../vendor/katex/katex.min.js"></script>
+<script src="../js/jjj-game-hub.js"></script>
+<script>
+(async function(){
+  const qs = new URLSearchParams(location.search);
+  const cfg = await JJJGameHub.loadGameConfig(qs.get("data") || "../data/games/g10-fiz-u2-graphjigsaw.json");
+  document.getElementById("gTitle").textContent = cfg.title;
+  document.getElementById("gSub").textContent = cfg.subtitle;
+
+  const cv = document.getElementById("cv"), ctx = cv.getContext("2d");
+  let idx=0, score=0, mistakes=0, locked=false, placedShape=null;
+  const tStart = Date.now();
+
+  function drawGraph(){
+    const r = cfg.rounds[Math.min(idx, cfg.rounds.length-1)];
+    ctx.clearRect(0,0,cv.width,cv.height);
+    const ox=80, oy=115;
+    // Axes
+    ctx.strokeStyle="#94a3b8"; ctx.lineWidth=2;
+    ctx.beginPath(); ctx.moveTo(ox,20); ctx.lineTo(ox,200); ctx.moveTo(ox,oy); ctx.lineTo(730,oy); ctx.stroke();
+    ctx.fillStyle="#cbd5e1"; ctx.font="bold 13px Segoe UI";
+    ctx.fillText("F (N)", ox-42, 32); ctx.fillText("x (m)", 700, oy-8);
+
+    // Region 1 (Known)
+    ctx.fillStyle="rgba(56,189,248,0.32)"; ctx.strokeStyle="#38bdf8"; ctx.lineWidth=2.5;
+    ctx.fillRect(ox, oy-65, 250, 65); ctx.strokeRect(ox, oy-65, 250, 65);
+    ctx.fillStyle="#e0f2fe"; ctx.font="bold 16px Segoe UI"; ctx.textAlign="center";
+    ctx.fillText(`W₁ = +${r.knownArea} J`, ox+125, oy-26);
+
+    // Region 2 (Missing Jigsaw Slot)
+    const sx = ox+250;
+    if(!placedShape){
+      ctx.strokeStyle="#a78bfa"; ctx.setLineDash([8,6]); ctx.lineWidth=2.5;
+      ctx.strokeRect(sx+4, oy-65, 220, 130); ctx.setLineDash([]);
+      ctx.fillStyle="#c4b5fd"; ctx.font="bold 15px Segoe UI";
+      ctx.fillText("❓ EKSİK PARÇA", sx+114, oy-8);
+      ctx.fillStyle="#fde047"; ctx.fillText(`Hedef W_net = ${r.targetNet >= 0 ? "+" : ""}${r.targetNet} J`, sx+114, oy+22);
+    } else {
+      const pos = placedShape.area >= 0;
+      ctx.fillStyle = pos ? "rgba(16,185,129,0.35)" : "rgba(244,63,94,0.35)";
+      ctx.strokeStyle = pos ? "#10b981" : "#f43f5e"; ctx.lineWidth=2.5;
+      ctx.beginPath();
+      if(placedShape.shape.startsWith("tri")){
+        ctx.moveTo(sx, oy);
+        ctx.lineTo(sx+220, oy);
+        ctx.lineTo(sx+110, pos ? oy-65 : oy+65);
+        ctx.closePath();
+      } else {
+        ctx.rect(sx, pos ? oy-65 : oy, 220, 65);
+      }
+      ctx.fill(); ctx.stroke();
+      ctx.fillStyle="#fff"; ctx.font="bold 15px Segoe UI";
+      ctx.fillText(`W₂ = ${placedShape.area>=0?"+":""}${placedShape.area} J`, sx+110, pos ? oy-24 : oy+38);
+    }
+  }
+
+  function renderRound(){
+    if(idx>=cfg.rounds.length){ finish(); return; }
+    locked=false; placedShape=null;
+    const r = cfg.rounds[idx];
+    document.getElementById("promptBox").innerHTML = `<div style="font-size:.84rem;color:#93c5fd;margin-bottom:4px">${JJJGameHub.renderMath(r.knownDesc)}</div>` + JJJGameHub.renderMath(r.prompt);
+    const box = document.getElementById("piecesBox"); box.innerHTML="";
+    r.pieces.forEach((p,i)=>{
+      const b=document.createElement("button"); b.className="p-btn";
+      b.textContent = "🧩 " + p.label;
+      b.onclick=()=>pick(i);
+      box.appendChild(b);
+    });
+    const fb=document.getElementById("fbBox"); fb.className="fb"; fb.innerHTML="";
+    drawGraph(); JJJGameHub.autoResize();
+  }
+
+  function pick(i){
+    if(locked) return;
+    locked=true;
+    const r = cfg.rounds[idx];
+    placedShape = r.pieces[i];
+    drawGraph();
+    const ok = i===r.answer;
+    const fb = document.getElementById("fbBox");
+    if(ok){
+      score+=25; JJJGameHub.MicroSFX.ok();
+      fb.className="fb show ok"; fb.innerHTML="✅ Grafik onarıldı! " + JJJGameHub.renderMath(r.explain);
+    } else {
+      mistakes++; JJJGameHub.MicroSFX.err();
+      fb.className="fb show err"; fb.innerHTML="❌ Alan tutmadı! " + JJJGameHub.renderMath(r.explain);
+    }
+    JJJGameHub.reportStep(idx+1, cfg.rounds.length);
+    setTimeout(()=>{ idx++; renderRound(); }, 2000);
+  }
+
+  function finish(){
+    document.getElementById("piecesBox").style.display="none";
+    document.getElementById("promptBox").style.display="none";
+    document.getElementById("fbBox").className="fb";
+    const res = JJJGameHub.reportGameComplete({
+      gameType:"broken_graph_jigsaw", unitKey:cfg.unitKey, score,
+      correct:cfg.rounds.length-mistakes, total:cfg.rounds.length, mistakes,
+      durationSec:(Date.now()-tStart)/1000,
+      missionsDone:cfg.rounds.length, totalMissions:cfg.rounds.length,
+      roomCode:qs.get("room")||"", nickname:qs.get("nick")||""
+    });
+    JJJGameHub.MicroSFX.win();
+    document.getElementById("endTxt").textContent=`Puan: ${score}/100 • +${res.xp} XP`;
+    if(res.gift) document.getElementById("giftBox").innerHTML=`<img src="../${res.gift.img}" style="width:64px;height:64px;border-radius:12px"><div style="color:#fde68a;font-weight:800">🎁 ${res.gift.name}</div>`;
+    document.getElementById("endBox").classList.add("show");
+    JJJGameHub.autoResize();
+  }
+
+  document.getElementById("replayBtn").onclick=()=>{
+    idx=0; score=0; mistakes=0;
+    document.getElementById("piecesBox").style.display="";
+    document.getElementById("promptBox").style.display="";
+    document.getElementById("endBox").classList.remove("show");
+    renderRound();
+  };
+  renderRound();
+})();
+</script>
+</body>
+</html>

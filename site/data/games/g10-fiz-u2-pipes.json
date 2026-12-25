@@ -1,0 +1,48 @@
+{
+  "id": "g10-fiz-u2-pipes",
+  "unitKey": "G10-FIZ-U2B",
+  "title": "🔧 Enerji Akış Boruları (Pipe Puzzle)",
+  "subtitle": "Enerji dönüşüm zincirini doğru sıraya dizerek reaktör boru hattını tamamla!",
+  "levels": [
+    {
+      "id": 1,
+      "scenario": "⚡ Hidroelektrik Santral (Baraj → Türbin → Jeneratör)",
+      "correctOrder": [
+        "Potansiyel (Su)",
+        "Kinetik (Türbin)",
+        "Elektrik Enerjisi"
+      ],
+      "explain": "Barajda biriken suyun yer çekimi potansiyel enerjisi önce hareket (kinetik) enerjisine, ardından elektrik enerjisine dönüşür."
+    },
+    {
+      "id": 2,
+      "scenario": "🚗 Benzinli Otomobilin Hızlanması",
+      "correctOrder": [
+        "Kimyasal (Yakıt)",
+        "Isı Enerjisi",
+        "Kinetik (Hareket)"
+      ],
+      "explain": "Yakıttaki kimyasal enerji yanma ile ısıya, pistonlar aracılığıyla kinetik (hareket) enerjisine dönüşür."
+    },
+    {
+      "id": 3,
+      "scenario": "☀️ Güneş Paneli ile LED Lamba Yakılması",
+      "correctOrder": [
+        "Işık (Güneş)",
+        "Elektrik Enerjisi",
+        "Işık + Isı (LED)"
+      ],
+      "explain": "Fotovoltaik paneller güneş ışığını doğrudan elektriğe, LED lamba ise elektriği ışığa (ve az miktarda ısıya) dönüştürür."
+    },
+    {
+      "id": 4,
+      "scenario": "🏹 Gerilmiş Yaydan Okun Fırlaması ve Yükselmesi",
+      "correctOrder": [
+        "Esneklik Potansiyel",
+        "Kinetik Enerji",
+        "Çekim Potansiyel"
+      ],
+      "explain": "Yaydaki esneklik potansiyel enerjisi oka kinetik enerji kazandırır; ok yükseldikçe çekim potansiyel enerjisine dönüşür."
+    }
+  ]
+}

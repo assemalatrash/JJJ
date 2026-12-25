@@ -130,6 +130,30 @@
         "subtitle": "9 enerji bölgesini çözerek takımına kazandır!",
         "src": "games/team-territory.html?data=../data/games/g10-fiz-u2-territory.json"
       }
+    },
+    {
+      "id": "V6-2D-P06",
+      "badge": "Buz Kırıcı • Action 2D",
+      "title": "Verim Turbo Yarışı (Efficiency Rush)",
+      "funIntro": "Isı kaybını azalt, verim sorularını doğru çöz ve turbo aleviyle rakip aracı geride bırak!",
+      "ideaCards": [
+        {
+          "icon": "🏎️",
+          "title": "Oyun Hedefi",
+          "text": "$\\eta = \\frac{E_{\\text{yararlı}}}{E_{\\text{harcanan}}}$ hesaplarıyla motorun ısınmasını düşür ve yarışı kazan."
+        },
+        {
+          "icon": "⌨️",
+          "title": "Kontroller",
+          "text": "Seçeneklere dokun veya <strong>1–4</strong> tuşlarıyla turbo takviyesi al."
+        }
+      ],
+      "activity": {
+        "type": "sandboxGame",
+        "title": "🏎️ Verim Turbo Yarışı (Action 2D)",
+        "subtitle": "Doğru verim hesaplarıyla turboyu aç ve bitiş çizgisini ilk geç!",
+        "src": "games/efficiency-rush.html?data=../data/games/g10-fiz-u2-effrush.json"
+      }
     }
   ]
 }

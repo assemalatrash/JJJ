@@ -230,6 +230,30 @@
         "subtitle": "Sembol ve birim kartlarıyla 6 enerji kapısını aç!",
         "src": "games/equation-builder.html?data=../data/games/g10-fiz-u2-eqbuilder.json"
       }
+    },
+    {
+      "id": "V6-2A-P06",
+      "badge": "Buz Kırıcı • Yapboz",
+      "title": "Kırık Grafik Yapbozu (F–x Alan Tamamlama)",
+      "funIntro": "Eksik kalan F–x grafik bölgesini doğru geometrik parçayla tamamla ve hedef net işi yakala!",
+      "ideaCards": [
+        {
+          "icon": "🧩",
+          "title": "Oyun Hedefi",
+          "text": "Dikdörtgen ve üçgen alanlarını (eksen üstü $+W$, eksen altı $-W$) birleştirerek hedef $W_{\\text{net}}$ değerine ulaş."
+        },
+        {
+          "icon": "📐",
+          "title": "Strateji",
+          "text": "Önce 1. bölgedeki bilinen işi oku, sonra hedefe ulaşmak için gereken işareti ve alanı seç."
+        }
+      ],
+      "activity": {
+        "type": "sandboxGame",
+        "title": "🧩 Kırık Grafik Yapbozu",
+        "subtitle": "Eksik F–x grafik parçasını yerleştir ve net işi tamamla!",
+        "src": "games/broken-graph-jigsaw.html?data=../data/games/g10-fiz-u2-graphjigsaw.json"
+      }
     }
   ]
 }

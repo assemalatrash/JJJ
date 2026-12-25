@@ -1,0 +1,56 @@
+{
+  "id": "g10-fiz-u2-vshield",
+  "unitKey": "G10-FIZ-U2A",
+  "title": "🛡️ Vektör Kalkanı (Vector Shield)",
+  "subtitle": "Gelen kuvvet vektörlerini doğru yöne çevirerek istenen işi (+W, −W veya 0) oluştur!",
+  "rounds": [
+    {
+      "id": 1,
+      "motionDir": "right",
+      "targetWork": "pos",
+      "prompt": "Araba SAĞA ($+x$) hareket ediyor. Kalkanı öyle ayarla ki kuvvet **POZİTİF İŞ ($+W$)** yapsın!",
+      "forceN": 20,
+      "explain": "Kuvvet ile yer değiştirme aynı yönde ($\\theta = 0^\\circ$) olduğunda $W = +F \\cdot \\Delta x > 0$ olur."
+    },
+    {
+      "id": 2,
+      "motionDir": "right",
+      "targetWork": "zero",
+      "prompt": "Araba SAĞA ($+x$) giderken kuvvetin **SIFIR İŞ ($W = 0$)** yapması için yönü seç!",
+      "forceN": 15,
+      "explain": "Hareket doğrultusuna dik ($90^\\circ$) uygulanan kuvvet (normal kuvvet veya dik taşıma) fiziksel iş yapmaz ($W = 0$)."
+    },
+    {
+      "id": 3,
+      "motionDir": "right",
+      "targetWork": "neg",
+      "prompt": "Araba SAĞA ($+x$) ilerliyor. Fren etkisiyle **NEGATİF İŞ ($-W$)** oluştur!",
+      "forceN": 25,
+      "explain": "Kuvvet harekete zıt yönde ($180^\\circ$) uygulandığında arabadan enerji çeker ve negatif iş ($-W$) yapar."
+    },
+    {
+      "id": 4,
+      "motionDir": "left",
+      "targetWork": "pos",
+      "prompt": "Dikkat! Araba bu kez SOLA ($-x$) gidiyor. **POZİTİF İŞ ($+W$)** için kuvvet hangi yönde olmalı?",
+      "forceN": 30,
+      "explain": "Hareket sola ise pozitif iş için kuvvet de SOLA (hareketle aynı yönde) olmalıdır!"
+    },
+    {
+      "id": 5,
+      "motionDir": "left",
+      "targetWork": "neg",
+      "prompt": "Araba SOLA ($-x$) kayıyor. Sürtünme gibi **NEGATİF İŞ ($-W$)** yapan yönü kilitle!",
+      "forceN": 18,
+      "explain": "Sola giden cisme SAĞA doğru uygulanan kuvvet hareketi yavaşlatır ve negatif iş ($-W$) yapar."
+    },
+    {
+      "id": 6,
+      "motionDir": "left",
+      "targetWork": "zero",
+      "prompt": "Araba SOLA ($-x$) giderken ağırlık kuvveti gibi **SIFIR İŞ ($W = 0$)** yapan yönü seç!",
+      "forceN": 40,
+      "explain": "Yatay harekette düşey (yukarı veya aşağı) kuvvet yer değiştirmeye dik olduğundan iş yapmaz ($W = 0$)."
+    }
+  ]
+}

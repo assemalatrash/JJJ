@@ -1,0 +1,116 @@
+{
+  "id": "g10-fiz-u2-crane3d",
+  "unitKey": "G10-FIZ-U2D",
+  "title": "🏗️ 3D Vinç Kulesi (3D Crane Stacker)",
+  "subtitle": "İzometrik 3D vinç motorunu yakmadan her kat için güç limitine uygun kasayı seç ve istifle!",
+  "rounds": [
+    {
+      "id": 1,
+      "floor": 1,
+      "heightM": 4,
+      "timeS": 2,
+      "limitW": 450,
+      "prompt": "1. Kat ($h = 4\\text{ m}$, $t = 2\\text{ s}$, $g = 10\\text{ m/s}^2$). Vinç motoru en fazla **$450\\text{ W}$** kaldırabilir. Hangi kasayı güvenle kaldırabilirsin?",
+      "crates": [
+        {
+          "label": "20 kg Kasa",
+          "mass": 20,
+          "power": 400
+        },
+        {
+          "label": "30 kg Kasa",
+          "mass": 30,
+          "power": 600
+        },
+        {
+          "label": "40 kg Kasa",
+          "mass": 40,
+          "power": 800
+        }
+      ],
+      "answer": 0,
+      "explain": "$P = \\frac{mgh}{t} = \\frac{20 \\cdot 10 \\cdot 4}{2} = 400\\text{ W} \\le 450\\text{ W}$. Diğerleri motoru aşırı yükler!"
+    },
+    {
+      "id": 2,
+      "floor": 2,
+      "heightM": 6,
+      "timeS": 3,
+      "limitW": 550,
+      "prompt": "2. Kat ($h = 6\\text{ m}$, $t = 3\\text{ s}$). Güç limiti **$550\\text{ W}$**. Motoru yakmadan kaldırabileceğin en ağır kasa hangisi?",
+      "crates": [
+        {
+          "label": "25 kg Kasa",
+          "mass": 25,
+          "power": 500
+        },
+        {
+          "label": "30 kg Kasa",
+          "mass": 30,
+          "power": 600
+        },
+        {
+          "label": "35 kg Kasa",
+          "mass": 35,
+          "power": 700
+        }
+      ],
+      "answer": 0,
+      "explain": "$P = \\frac{25 \\cdot 10 \\cdot 6}{3} = 500\\text{ W} \\le 550\\text{ W}$."
+    },
+    {
+      "id": 3,
+      "floor": 3,
+      "heightM": 5,
+      "timeS": 2,
+      "limitW": 800,
+      "prompt": "3. Kat ($h = 5\\text{ m}$, $t = 2\\text{ s}$). Verimi $\\%80$ olan motorun yararlı güç limiti **$800\\text{ W}$**. Hangi kasa tam sınıra en yakın güvenli seçimdir?",
+      "crates": [
+        {
+          "label": "10 kg Kasa",
+          "mass": 10,
+          "power": 250
+        },
+        {
+          "label": "30 kg Kasa",
+          "mass": 30,
+          "power": 750
+        },
+        {
+          "label": "40 kg Kasa",
+          "mass": 40,
+          "power": 1000
+        }
+      ],
+      "answer": 1,
+      "explain": "$30\\text{ kg}$ için $P = \\frac{30 \\cdot 10 \\cdot 5}{2} = 750\\text{ W}$ — hem güvenli hem maksimum taşıma!"
+    },
+    {
+      "id": 4,
+      "floor": 4,
+      "heightM": 8,
+      "timeS": 4,
+      "limitW": 620,
+      "prompt": "4. Kat ($h = 8\\text{ m}$, $t = 4\\text{ s}$). Güç limiti **$620\\text{ W}$**. Kuleyi tamamlamak için doğru kasayı seç!",
+      "crates": [
+        {
+          "label": "30 kg Kasa",
+          "mass": 30,
+          "power": 600
+        },
+        {
+          "label": "35 kg Kasa",
+          "mass": 35,
+          "power": 700
+        },
+        {
+          "label": "45 kg Kasa",
+          "mass": 45,
+          "power": 900
+        }
+      ],
+      "answer": 0,
+      "explain": "$P = \\frac{30 \\cdot 10 \\cdot 8}{4} = 600\\text{ W} \\le 620\\text{ W}$. Kule güvenle tamamlandı!"
+    }
+  ]
+}

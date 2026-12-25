@@ -1,0 +1,48 @@
+{
+  "id": "g10-fiz-u2-hotcold",
+  "unitKey": "G10-FIZ-U2C",
+  "title": "🌡️ Sıcak–Soğuk Tahmin Ölçeri (Hot-Cold Gauge)",
+  "subtitle": "Süre bitmeden tahminini kilitle! İbre sana Soğuk / Ilık / Sıcak diyerek doğru cevaba rehberlik eder.",
+  "rounds": [
+    {
+      "id": 1,
+      "min": 0,
+      "max": 200,
+      "step": 5,
+      "unit": "J",
+      "answer": 100,
+      "prompt": "$m = 2\\text{ kg}$ cisim $h = 5\\text{ m}$ yükseklikten serbest bırakılıyor ($g = 10\\text{ m/s}^2$, sürtünmesiz). Yere çarpma anındaki **Kinetik Enerjisi** kaç J olur?",
+      "explain": "Enerji korunumu gereği $E_k = E_p = mgh = 2 \\cdot 10 \\cdot 5 = 100\\text{ J}$."
+    },
+    {
+      "id": 2,
+      "min": 0,
+      "max": 300,
+      "step": 10,
+      "unit": "J",
+      "answer": 180,
+      "prompt": "$h = 10\\text{ m}$ tepeden bırakılan $2\\text{ kg}$ kaykaycı inişte sürtünmeye $20\\text{ J}$ ısı kaybediyor. Tabandaki **Kinetik Enerjisi** kaç J kalır?",
+      "explain": "Başlangıç $E_p = 200\\text{ J}$. Isı kaybı çıkarılınca $E_k = 200 - 20 = 180\\text{ J}$."
+    },
+    {
+      "id": 3,
+      "min": 0,
+      "max": 20,
+      "step": 1,
+      "unit": "m/s",
+      "answer": 10,
+      "prompt": "$h = 5\\text{ m}$ yükseklikten sürtünmesiz kaydıraktan bırakılan çocuğun tabandaki **hızı ($v$)** kaç m/s olur? ($g = 10\\text{ m/s}^2$)",
+      "explain": "$mgh = \\frac{1}{2}mv^2 \\Rightarrow v = \\sqrt{2gh} = \\sqrt{2 \\cdot 10 \\cdot 5} = 10\\text{ m/s}$."
+    },
+    {
+      "id": 4,
+      "min": 0,
+      "max": 500,
+      "step": 10,
+      "unit": "J",
+      "answer": 250,
+      "prompt": "Başlangıç mekanik enerjisi $250\\text{ J}$ olan sürtünmesiz sarkaç en alt noktadan geçerken **toplam mekanik enerjisi** kaç J olur?",
+      "explain": "Sürtünmesiz sistemde mekanik enerji daima sabit kalır: $250\\text{ J}$."
+    }
+  ]
+}

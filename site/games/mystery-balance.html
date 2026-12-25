@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gizemli Kütle Terazisi — JJJ Platform</title>
+  <link rel="stylesheet" href="../vendor/katex/katex.min.css" />
+  <style>
+    :root { --bg:#071022; --panel:#101c36; --border:#253a63; --text:#f8fafc; --muted:#94a3b8; }
+    * { box-sizing:border-box; }
+    body { margin:0; padding:12px; font-family:'Segoe UI',system-ui,sans-serif; background:radial-gradient(circle at top,#1c2a52,var(--bg) 70%); color:var(--text); }
+    [data-datasaver="1"] body { background:var(--bg); }
+    .wrap { max-width:820px; margin:0 auto; display:grid; gap:10px; }
+    .top { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; background:var(--panel); border:1.5px solid var(--border); border-radius:14px; padding:10px 14px; }
+    canvas { width:100%; height:215px; display:block; background:#091326; border:1.5px solid var(--border); border-radius:16px; }
+    .prompt { background:#132344; border:1.5px solid #38bdf8; border-radius:14px; padding:11px 14px; font-size:.96rem; font-weight:700; line-height:1.5; }
+    .opts { display:grid; grid-template-columns:repeat(4,1fr); gap:8px; }
+    @media (max-width:560px) { .opts { grid-template-columns:repeat(2,1fr); } }
+    .o-btn { min-height:56px; border-radius:14px; border:2px solid #475569; background:#162544; color:#fff; font-weight:900; font-size:1.05rem; cursor:pointer; }
+    .o-btn:hover { border-color:#38bdf8; background:#1e3561; }
+    .fb { padding:10px 14px; border-radius:12px; font-size:.92rem; display:none; }
+    .fb.show { display:block; }
+    .fb.ok { background:rgba(16,185,129,.18); border:1.5px solid #10b981; color:#d1fae5; }
+    .fb.err { background:rgba(244,63,94,.18); border:1.5px solid #f43f5e; color:#ffe4e6; }
+    .btn { padding:8px 14px; border-radius:10px; border:1px solid #38bdf8; background:#0284c7; color:#fff; font-weight:800; cursor:pointer; }
+    .btn-ghost { background:#1e293b; border-color:#475569; }
+    .end-box { display:none; text-align:center; background:var(--panel); border:2px solid #10b981; border-radius:16px; padding:18px; }
+    .end-box.show { display:block; }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div><strong id="gTitle">⚖️ Gizemli Kütle Terazisi</strong><div style="font-size:.8rem;color:#94a3b8" id="gSub"></div></div>
+    <button class="btn btn-ghost" data-jjj-datasaver-btn>⚡ Veri Tasarrufu</button>
+  </div>
+  <canvas id="cv" width="780" height="215"></canvas>
+  <div class="prompt" id="promptBox">Yükleniyor...</div>
+  <div class="opts" id="optsBox"></div>
+  <div class="fb" id="fbBox"></div>
+  <div class="end-box" id="endBox">
+    <h2 style="margin:0 0 6px">⚖️ Denge Ustası!</h2>
+    <p id="endTxt" style="margin:6px 0 12px;color:#cbd5e1"></p>
+    <div id="giftBox" style="margin-bottom:12px"></div>
+    <button class="btn" id="replayBtn">🔄 Tekrar Oyna</button>
+  </div>
+</div>
+<script src="../vendor/katex/katex.min.js"></script>
+<script src="../js/jjj-game-hub.js"></script>
+<script>
+(async function(){
+  const qs = new URLSearchParams(location.search);
+  const cfg = await JJJGameHub.loadGameConfig(qs.get("data") || "../data/games/g10-fiz-u2-balance.json");
+  document.getElementById("gTitle").textContent = cfg.title;
+  document.getElementById("gSub").textContent = cfg.subtitle;
+
+  const cv = document.getElementById("cv"), ctx = cv.getContext("2d");
+  let idx=0, score=0, mistakes=0, locked=false, tilt=-0.16;
+  const tStart = Date.now();
+
+  function drawScale(){
+    const r = cfg.rounds[Math.min(idx, cfg.rounds.length-1)];
+    ctx.clearRect(0,0,cv.width,cv.height);
+    // Fulcrum triangle
+    ctx.fillStyle="#475569";
+    ctx.beginPath(); ctx.moveTo(390,122); ctx.lineTo(356,195); ctx.lineTo(424,195); ctx.closePath(); ctx.fill();
+    // Beam rotated by tilt
+    ctx.save(); ctx.translate(390, 122); ctx.rotate(tilt);
+    ctx.fillStyle = Math.abs(tilt)<0.01 ? "#10b981" : "#f59e0b";
+    ctx.fillRect(-240, -6, 480, 12);
+    // Left pan
+    ctx.fillStyle="#1e3a5f"; ctx.strokeStyle="#38bdf8"; ctx.lineWidth=2;
+    ctx.beginPath(); ctx.roundRect(-240, -64, 150, 54, 10); ctx.fill(); ctx.stroke();
+    ctx.fillStyle="#e0f2fe"; ctx.font="bold 12px Segoe UI"; ctx.textAlign="center";
+    ctx.fillText(r.leftLabel, -165, -40);
+    ctx.fillStyle="#38bdf8"; ctx.fillText(`E = ${r.leftEnergy} J`, -165, -20);
+    // Right pan
+    ctx.fillStyle="#2e1d47"; ctx.strokeStyle="#a78bfa";
+    ctx.beginPath(); ctx.roundRect(90, -64, 150, 54, 10); ctx.fill(); ctx.stroke();
+    ctx.fillStyle="#ede9fe";
+    ctx.fillText(r.rightTemplate, 165, -40);
+    ctx.fillStyle="#fde047"; ctx.fillText(Math.abs(tilt)<0.01 ? `E = ${r.leftEnergy} J ✓` : "E = ? J", 165, -20);
+    ctx.restore();
+  }
+
+  function renderRound(){
+    if(idx>=cfg.rounds.length){ finish(); return; }
+    locked=false; tilt=-0.16;
+    const r = cfg.rounds[idx];
+    document.getElementById("promptBox").innerHTML = `<strong>Soru ${idx+1}/${cfg.rounds.length}:</strong> ` + JJJGameHub.renderMath(r.prompt);
+    const box = document.getElementById("optsBox"); box.innerHTML="";
+    r.choices.forEach(c=>{
+      const b=document.createElement("button"); b.className="o-btn";
+      b.textContent = `${c} ${r.unit}`;
+      b.onclick=()=>pick(c);
+      box.appendChild(b);
+    });
+    const fb=document.getElementById("fbBox"); fb.className="fb"; fb.innerHTML="";
+    drawScale(); JJJGameHub.autoResize();
+  }
+
+  function pick(val){
+    if(locked) return;
+    locked=true;
+    const r = cfg.rounds[idx];
+    const ok = Number(val) === Number(r.answer);
+    tilt = ok ? 0 : (val > r.answer ? 0.18 : -0.18);
+    drawScale();
+    const fb = document.getElementById("fbBox");
+    if(ok){
+      score+=25; JJJGameHub.MicroSFX.ok();
+      fb.className="fb show ok"; fb.innerHTML="⚖️ TAM DENGE! " + JJJGameHub.renderMath(r.explain);
+    } else {
+      mistakes++; JJJGameHub.MicroSFX.err();
+      fb.className="fb show err"; fb.innerHTML=`❌ Terazi dengelenmedi! Doğru değer: <strong>${r.answer} ${r.unit}</strong>. ` + JJJGameHub.renderMath(r.explain);
+    }
+    JJJGameHub.reportStep(idx+1, cfg.rounds.length);
+    setTimeout(()=>{ idx++; renderRound(); }, 2000);
+  }
+
+  function finish(){
+    document.getElementById("optsBox").style.display="none";
+    document.getElementById("promptBox").style.display="none";
+    document.getElementById("fbBox").className="fb";
+    const res = JJJGameHub.reportGameComplete({
+      gameType:"mystery_balance", unitKey:cfg.unitKey, score,
+      correct:cfg.rounds.length-mistakes, total:cfg.rounds.length, mistakes,
+      durationSec:(Date.now()-tStart)/1000,
+      missionsDone:cfg.rounds.length, totalMissions:cfg.rounds.length,
+      roomCode:qs.get("room")||"", nickname:qs.get("nick")||""
+    });
+    JJJGameHub.MicroSFX.win();
+    document.getElementById("endTxt").textContent=`Puan: ${score}/100 • +${res.xp} XP`;
+    if(res.gift) document.getElementById("giftBox").innerHTML=`<img src="../${res.gift.img}" style="width:64px;height:64px;border-radius:12px"><div style="color:#fde68a;font-weight:800">🎁 ${res.gift.name}</div>`;
+    document.getElementById("endBox").classList.add("show");
+    JJJGameHub.autoResize();
+  }
+
+  document.getElementById("replayBtn").onclick=()=>{
+    idx=0; score=0; mistakes=0;
+    document.getElementById("optsBox").style.display="";
+    document.getElementById("promptBox").style.display="";
+    document.getElementById("endBox").classList.remove("show");
+    renderRound();
+  };
+  renderRound();
+})();
+</script>
+</body>
+</html>

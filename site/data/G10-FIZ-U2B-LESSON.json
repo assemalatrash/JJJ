@@ -171,6 +171,31 @@
         "subtitle": "Sınıfça oylayın ve canlı kelime bulutu oluşturun!",
         "src": "games/live-poll-cloud.html?data=../data/games/g10-fiz-u2-pollcloud.json"
       }
+    },
+    {
+      "id": "V6-2B-L07",
+      "badge": "Buz Kırıcı • Yapboz",
+      "title": "Enerji Akış Boruları (Dönüşüm Zinciri)",
+      "curiosityHook": "Barajdan otomobile, güneş panelinden yaya kadar enerji dönüşüm borularını doğru sıraya bağla!",
+      "bodyHtml": "",
+      "ideaCards": [
+        {
+          "icon": "🔧",
+          "title": "Oyun Hedefi",
+          "text": "Günlük yaşam sistemlerindeki enerji dönüşüm sırasını boru hattı mantığıyla doğru kur."
+        },
+        {
+          "icon": "👆",
+          "title": "Kontroller",
+          "text": "Kartlara dokunup boru yuvalarına yerleştir; düzeltmek için yuvaya tekrar dokun."
+        }
+      ],
+      "activity": {
+        "type": "sandboxGame",
+        "title": "🔧 Enerji Akış Boruları",
+        "subtitle": "Enerji dönüşüm aşamalarını doğru sıraya bağla!",
+        "src": "games/energy-pipe-puzzle.html?data=../data/games/g10-fiz-u2-pipes.json"
+      }
     }
   ]
 }

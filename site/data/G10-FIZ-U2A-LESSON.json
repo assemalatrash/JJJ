@@ -260,6 +260,56 @@
         "subtitle": "Süre dolmadan +W, −W ve 0 durumlarını doğru kutuya yerleştir!",
         "src": "games/rapid-sort.html?data=../data/games/g10-fiz-u2-rapidsort.json"
       }
+    },
+    {
+      "id": "V6-2A-L07",
+      "badge": "Buz Kırıcı • Action 2D",
+      "title": "Vektör Kalkanı: +W, −W ve 0 İş Yönleri",
+      "curiosityHook": "Gelen kuvvet vektörünü doğru yöne çevirerek istenen iş işaretini anında yakala!",
+      "bodyHtml": "",
+      "ideaCards": [
+        {
+          "icon": "🛡️",
+          "title": "Oyun Hedefi",
+          "text": "Hareket yönü ($\\Delta x$) ile kuvvet ($F$) arasındaki açıya göre pozitif, negatif ve sıfır işi canlı animasyonla refleks haline getir."
+        },
+        {
+          "icon": "🎮",
+          "title": "Kontroller",
+          "text": "Büyük yön butonlarına dokun veya klavyedeki <strong>ok tuşlarını</strong> (→ ← ↑ ↓) kullan."
+        }
+      ],
+      "activity": {
+        "type": "sandboxGame",
+        "title": "🛡️ Vektör Kalkanı (Action 2D)",
+        "subtitle": "Kuvvet yönünü doğru ayarla, istenen iş işaretini oluştur!",
+        "src": "games/vector-shield.html?data=../data/games/g10-fiz-u2-vshield.json"
+      }
+    },
+    {
+      "id": "V6-2A-L08",
+      "badge": "Buz Kırıcı • Hızlı Isınma",
+      "title": "Hızlı Birim Dominosu (45 Saniye Zinciri)",
+      "curiosityHook": "Joule, Watt ve Newton arasındaki eşdeğerleri 45 saniyede ardı ardına bağla!",
+      "bodyHtml": "",
+      "ideaCards": [
+        {
+          "icon": "⚡",
+          "title": "Oyun Hedefi",
+          "text": "SI birim eşdeğerlerini ($\\text{J} = \\text{N}\\cdot\\text{m}$, $\\text{W} = \\text{J/s}$) hızlı domino zinciriyle pekiştir."
+        },
+        {
+          "icon": "⌨️",
+          "title": "Kısayol",
+          "text": "Ekrana dokun veya klavyede <strong>1–4</strong> tuşlarıyla hız kazan."
+        }
+      ],
+      "activity": {
+        "type": "sandboxGame",
+        "title": "⚡ Hızlı Birim Dominosu",
+        "subtitle": "45 saniyede 8 birim dominosunu hatasız eşleştir!",
+        "src": "games/unit-domino.html?data=../data/games/g10-fiz-u2-domino.json"
+      }
     }
   ]
 }

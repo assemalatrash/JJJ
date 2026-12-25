@@ -1,0 +1,76 @@
+{
+  "id": "g10-fiz-u2-balance",
+  "unitKey": "G10-FIZ-U2C",
+  "title": "⚖️ Gizemli Kütle Terazisi (Mystery Balance)",
+  "subtitle": "Sağ ve sol kefedeki mekanik enerjileri eşitlemek için gizemli kütleyi veya yüksekliği bul!",
+  "rounds": [
+    {
+      "id": 1,
+      "leftLabel": "Sol: m = 4 kg, h = 3 m",
+      "leftEnergy": 120,
+      "rightTemplate": "Sağ: m = ? kg, h = 6 m",
+      "rightH": 6,
+      "prompt": "İki kuledeki çekim potansiyel enerjilerini eşitle ($g = 10\\text{ m/s}^2$). Sağdaki **gizemli kütle ($m$)** kaç kg olmalı?",
+      "choices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "unit": "kg",
+      "answer": 2,
+      "explain": "Sol: $4 \\cdot 10 \\cdot 3 = 120\\text{ J}$. Sağ: $m \\cdot 10 \\cdot 6 = 120 \\Rightarrow m = 2\\text{ kg}$."
+    },
+    {
+      "id": 2,
+      "leftLabel": "Sol: m = 2 kg, v = 6 m/s",
+      "leftEnergy": 36,
+      "rightTemplate": "Sağ: m = 8 kg, v = ? m/s",
+      "rightH": 3,
+      "prompt": "İki aracın **kinetik enerjileri eşit**! Solda $E_k = 36\\text{ J}$. Sağdaki $8\\text{ kg}$ aracın hızı kaç m/s olmalı?",
+      "choices": [
+        2,
+        3,
+        4,
+        6
+      ],
+      "unit": "m/s",
+      "answer": 3,
+      "explain": "$\\frac{1}{2} \\cdot 8 \\cdot v^2 = 36 \\Rightarrow 4v^2 = 36 \\Rightarrow v = 3\\text{ m/s}$."
+    },
+    {
+      "id": 3,
+      "leftLabel": "Sol: m = 5 kg, h = 4 m",
+      "leftEnergy": 200,
+      "rightTemplate": "Sağ: m = 2 kg, h = ? m",
+      "rightH": 10,
+      "prompt": "Potansiyel enerjileri dengele ($E_p = 200\\text{ J}$). Sağdaki $2\\text{ kg}$ kütlenin yüksekliği kaç m olmalı?",
+      "choices": [
+        5,
+        8,
+        10,
+        12
+      ],
+      "unit": "m",
+      "answer": 10,
+      "explain": "$2 \\cdot 10 \\cdot h = 200 \\Rightarrow h = 10\\text{ m}$."
+    },
+    {
+      "id": 4,
+      "leftLabel": "Sol: F = 15 N, Δx = 4 m",
+      "leftEnergy": 60,
+      "rightTemplate": "Sağ: F = ? N, Δx = 6 m",
+      "rightH": 6,
+      "prompt": "İki yolda yapılan **işleri ($W$) eşitle**! Solda $W = 60\\text{ J}$. Sağda $\\Delta x = 6\\text{ m}$ için kuvvet kaç N olmalı?",
+      "choices": [
+        8,
+        10,
+        12,
+        15
+      ],
+      "unit": "N",
+      "answer": 10,
+      "explain": "$F \\cdot 6 = 60 \\Rightarrow F = 10\\text{ N}$."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "g10-fiz-u2-isomaze",
+  "unitKey": "G10-FIZ-U2C",
+  "title": "🧊 İzometrik Enerji Labirenti 3D",
+  "subtitle": "Sürtünmesiz ve sürtünmeli 3D rampalarda başlangıç yüksekliğini doğru ayarla, çelik küre hedefe ulaşsın!",
+  "rounds": [
+    {
+      "id": 1,
+      "friction": 0,
+      "targetH": 5,
+      "startOpts": [
+        3,
+        5,
+        2
+      ],
+      "prompt": "Sürtünmesiz 3D pist! Kürenin $h_{\\text{hedef}} = 5\\text{ m}$ yüksekliğindeki tepeye tam ulaşabilmesi için en az kaç metreden bırakılmalıdır?",
+      "answer": 5,
+      "explain": "Sürtünmesiz ortamda mekanik enerji korunur ($E_{p1} = E_{p2}$), bu yüzden $h_{\\text{başlangıç}} \\ge 5\\text{ m}$ olmalıdır."
+    },
+    {
+      "id": 2,
+      "friction": 20,
+      "targetH": 4,
+      "startOpts": [
+        4,
+        6,
+        3
+      ],
+      "prompt": "Dikkat! Pistin tabanında **sürtünme bölgesi** $20\\text{ J}$ ısı kaybı yaratıyor ($m=1\\text{ kg}, g=10\\text{ m/s}^2$). $4\\text{ m}$ tepeye ulaşmak için başlangıç yüksekliği kaç m olmalı?",
+      "answer": 6,
+      "explain": "Gerekli başlangıç enerjisi $= mgh_{\\text{hedef}} + E_{\\text{ısı}} = 40 + 20 = 60\\text{ J} \\Rightarrow h = 6\\text{ m}$."
+    },
+    {
+      "id": 3,
+      "friction": 0,
+      "targetH": 8,
+      "startOpts": [
+        6,
+        7,
+        8
+      ],
+      "prompt": "İki tepeli sürtünmesiz 3D rampa! İlk tepe $6\\text{ m}$, ikinci hedef tepe $8\\text{ m}$. Küreyi serbest bırakacağın en düşük güvenli yükseklik hangisi?",
+      "answer": 8,
+      "explain": "Kürenin ikinci tepeyi aşması için başlangıç yüksekliği en yüksek tepeye ($8\\text{ m}$) eşit veya büyük olmalıdır."
+    },
+    {
+      "id": 4,
+      "friction": 30,
+      "targetH": 5,
+      "startOpts": [
+        5,
+        7,
+        8
+      ],
+      "prompt": "Sürtünmeli 3D köprü ($m=1\\text{ kg}, g=10\\text{ m/s}^2$) $30\\text{ J}$ ısı kaybı oluşturuyor. $5\\text{ m}$ çıkış kapısına varmak için $h$ kaç m olmalı?",
+      "answer": 8,
+      "explain": "$E_{\\text{başlangıç}} = 50\\text{ J} + 30\\text{ J} = 80\\text{ J} \\Rightarrow h = 8\\text{ m}$."
+    }
+  ]
+}

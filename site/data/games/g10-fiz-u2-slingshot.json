@@ -1,0 +1,96 @@
+{
+  "id": "g10-fiz-u2-slingshot",
+  "unitKey": "G10-FIZ-U2B",
+  "title": "🎯 Enerji Sapanı (Slingshot Strike)",
+  "subtitle": "Sapanı çek, açıyı ayarla ve fırlatmadan önce enerjiyi tahmin edip hedefi vur!",
+  "g": 10,
+  "rounds": [
+    {
+      "id": 1,
+      "mode": "Ek",
+      "mass": 2,
+      "speed": 6,
+      "angle": 45,
+      "prompt": "Kütle $m = 2\\text{ kg}$, fırlatma hızı $v = 6\\text{ m/s}$. Sapanı ger ve atış anındaki **Kinetik Enerjiyi ($E_k$)** tahmin et!",
+      "answer": 36,
+      "unit": "J",
+      "options": [
+        12,
+        24,
+        36,
+        72
+      ],
+      "explain": "$E_k = \\frac{1}{2} m v^2 = \\frac{1}{2} \\cdot 2 \\cdot 6^2 = 36\\text{ J}$."
+    },
+    {
+      "id": 2,
+      "mode": "Ep",
+      "mass": 3,
+      "height": 4,
+      "speed": 9,
+      "angle": 55,
+      "prompt": "Kütle $m = 3\\text{ kg}$ hedef platformun yüksekliği $h = 4\\text{ m}$ ($g = 10\\text{ m/s}^2$). Hedefteki **Potansiyel Enerji ($E_p$)** kaç J?",
+      "answer": 120,
+      "unit": "J",
+      "options": [
+        60,
+        120,
+        150,
+        240
+      ],
+      "explain": "$E_p = m g h = 3 \\cdot 10 \\cdot 4 = 120\\text{ J}$."
+    },
+    {
+      "id": 3,
+      "mode": "Ek",
+      "mass": 4,
+      "speed": 5,
+      "angle": 40,
+      "prompt": "Kütle $m = 4\\text{ kg}$, hız $v = 5\\text{ m/s}$. Hızın karesine dikkat! **Kinetik Enerji ($E_k$)** kaç J?",
+      "answer": 50,
+      "unit": "J",
+      "options": [
+        20,
+        25,
+        50,
+        100
+      ],
+      "explain": "$E_k = \\frac{1}{2} \\cdot 4 \\cdot 5^2 = 2 \\cdot 25 = 50\\text{ J}$."
+    },
+    {
+      "id": 4,
+      "mode": "Ep",
+      "mass": 5,
+      "height": 6,
+      "speed": 11,
+      "angle": 60,
+      "prompt": "Kütle $m = 5\\text{ kg}$, hedef kule $h = 6\\text{ m}$ ($g = 10\\text{ m/s}^2$). Tepe noktadaki $E_p$ kaç J?",
+      "answer": 300,
+      "unit": "J",
+      "options": [
+        150,
+        250,
+        300,
+        600
+      ],
+      "explain": "$E_p = m g h = 5 \\cdot 10 \\cdot 6 = 300\\text{ J}$."
+    },
+    {
+      "id": 5,
+      "mode": "Ek",
+      "mass": 1,
+      "speed": 10,
+      "angle": 48,
+      "prompt": "Hafif küre $m = 1\\text{ kg}$, yüksek hız $v = 10\\text{ m/s}$. Fırlatma anındaki $E_k$ kaç J?",
+      "answer": 50,
+      "unit": "J",
+      "options": [
+        10,
+        25,
+        50,
+        100
+      ],
+      "explain": "$E_k = \\frac{1}{2} \\cdot 1 \\cdot 10^2 = 50\\text{ J}$."
+    }
+  ]
+}

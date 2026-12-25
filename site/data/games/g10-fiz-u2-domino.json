@@ -1,0 +1,81 @@
+{
+  "id": "g10-fiz-u2-domino",
+  "unitKey": "G10-FIZ-U2A",
+  "title": "⚡ Hızlı Birim Dominosu (Speed Unit Domino)",
+  "subtitle": "45 saniyede fiziksel büyüklük ve SI birim eşdeğerlerini ardı ardına eşleştir, zinciri büyüt!",
+  "timeLimitSec": 45,
+  "pairs": [
+    {
+      "left": "Joule (J)",
+      "right": "N·m",
+      "distractors": [
+        "N/m",
+        "J/s",
+        "kg·m"
+      ]
+    },
+    {
+      "left": "Watt (W)",
+      "right": "J/s",
+      "distractors": [
+        "J·s",
+        "N·m",
+        "N/s"
+      ]
+    },
+    {
+      "left": "İş (W)",
+      "right": "F · Δx",
+      "distractors": [
+        "F / Δx",
+        "m · v",
+        "W / t"
+      ]
+    },
+    {
+      "left": "Güç (P)",
+      "right": "W / t",
+      "distractors": [
+        "W · t",
+        "F · t",
+        "m · g"
+      ]
+    },
+    {
+      "left": "1 kW",
+      "right": "1000 W",
+      "distractors": [
+        "100 W",
+        "10 W",
+        "3600 W"
+      ]
+    },
+    {
+      "left": "N·m/s",
+      "right": "Watt (W)",
+      "distractors": [
+        "Joule (J)",
+        "Newton (N)",
+        "m/s²"
+      ]
+    },
+    {
+      "left": "Kinetik Enerji",
+      "right": "½ m·v²",
+      "distractors": [
+        "m·g·h",
+        "F·Δx",
+        "m·v"
+      ]
+    },
+    {
+      "left": "Verim (η)",
+      "right": "Birimisiz (%)",
+      "distractors": [
+        "Watt (W)",
+        "Joule (J)",
+        "Newton (N)"
+      ]
+    }
+  ]
+}

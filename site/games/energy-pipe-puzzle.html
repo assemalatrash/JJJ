@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Enerji Akış Boruları — JJJ Platform</title>
+  <link rel="stylesheet" href="../vendor/katex/katex.min.css" />
+  <style>
+    :root { --bg:#071022; --panel:#101c36; --border:#253a63; --text:#f8fafc; --muted:#94a3b8; }
+    * { box-sizing:border-box; }
+    body { margin:0; padding:12px; font-family:'Segoe UI',system-ui,sans-serif; background:radial-gradient(circle at top,#1a2f52,var(--bg) 70%); color:var(--text); }
+    [data-datasaver="1"] body { background:var(--bg); }
+    .wrap { max-width:820px; margin:0 auto; display:grid; gap:12px; }
+    .top { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; background:var(--panel); border:1.5px solid var(--border); border-radius:14px; padding:10px 14px; }
+    .scenario { background:#132344; border:1.5px solid #38bdf8; border-radius:14px; padding:12px 14px; font-size:1.05rem; font-weight:800; text-align:center; }
+    .pipeline { display:flex; align-items:center; justify-content:center; gap:8px; flex-wrap:wrap; background:#091326; border:1.5px solid var(--border); border-radius:16px; padding:18px 12px; }
+    .slot { min-width:170px; min-height:66px; border-radius:14px; border:2px dashed #475569; background:#111f3d; display:flex; align-items:center; justify-content:center; padding:8px 12px; font-weight:800; cursor:pointer; text-align:center; }
+    .slot.filled { border-style:solid; border-color:#38bdf8; background:#17325c; color:#e0f2fe; }
+    .arrow { font-size:1.4rem; color:#38bdf8; font-weight:900; }
+    .pool { display:flex; justify-content:center; flex-wrap:wrap; gap:10px; }
+    .tile { min-height:54px; padding:10px 16px; border-radius:14px; border:2px solid #f59e0b; background:#1e293b; color:#fef3c7; font-weight:800; font-size:.96rem; cursor:pointer; }
+    .tile:disabled { opacity:.35; cursor:default; }
+    .actions { display:flex; justify-content:center; gap:10px; }
+    .fb { padding:10px 14px; border-radius:12px; font-size:.92rem; display:none; }
+    .fb.show { display:block; }
+    .fb.ok { background:rgba(16,185,129,.18); border:1.5px solid #10b981; color:#d1fae5; }
+    .fb.err { background:rgba(244,63,94,.18); border:1.5px solid #f43f5e; color:#ffe4e6; }
+    .btn { padding:10px 18px; border-radius:12px; border:1px solid #10b981; background:#059669; color:#fff; font-weight:800; cursor:pointer; }
+    .btn-ghost { background:#1e293b; border-color:#475569; }
+    .end-box { display:none; text-align:center; background:var(--panel); border:2px solid #10b981; border-radius:16px; padding:18px; }
+    .end-box.show { display:block; }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div><strong id="gTitle">🔧 Enerji Akış Boruları</strong><div style="font-size:.8rem;color:#94a3b8" id="gSub"></div></div>
+    <button class="btn btn-ghost" data-jjj-datasaver-btn>⚡ Veri Tasarrufu</button>
+  </div>
+  <div class="scenario" id="scenBox">Yükleniyor...</div>
+  <div class="pipeline" id="pipeBox"></div>
+  <div class="pool" id="poolBox"></div>
+  <div class="actions" id="actBox">
+    <button class="btn btn-ghost" id="clearBtn">🧹 Temizle</button>
+    <button class="btn" id="checkBtn">⚡ Akışı Başlat</button>
+  </div>
+  <div class="fb" id="fbBox"></div>
+  <div class="end-box" id="endBox">
+    <h2 style="margin:0 0 6px">🔧 Tüm Boru Hatları Bağlandı!</h2>
+    <p id="endTxt" style="margin:6px 0 12px;color:#cbd5e1"></p>
+    <div id="giftBox" style="margin-bottom:12px"></div>
+    <button class="btn" id="replayBtn">🔄 Tekrar Oyna</button>
+  </div>
+</div>
+<script src="../vendor/katex/katex.min.js"></script>
+<script src="../js/jjj-game-hub.js"></script>
+<script>
+(async function(){
+  const qs = new URLSearchParams(location.search);
+  const cfg = await JJJGameHub.loadGameConfig(qs.get("data") || "../data/games/g10-fiz-u2-pipes.json");
+  document.getElementById("gTitle").textContent = cfg.title;
+  document.getElementById("gSub").textContent = cfg.subtitle;
+
+  let idx=0, score=0, mistakes=0, slots=[], shuffled=[];
+  const tStart = Date.now();
+
+  function renderLevel(){
+    if(idx>=cfg.levels.length){ finish(); return; }
+    const lv = cfg.levels[idx];
+    slots = lv.correctOrder.map(()=>null);
+    shuffled = [...lv.correctOrder].sort(()=>Math.random()-0.5);
+    if(shuffled.every((v,i)=>v===lv.correctOrder[i])) shuffled.reverse();
+    document.getElementById("scenBox").textContent = `Seviye ${idx+1}/${cfg.levels.length} — ${lv.scenario}`;
+    document.getElementById("fbBox").className="fb";
+    drawBoard(); JJJGameHub.autoResize();
+  }
+
+  function drawBoard(){
+    const pipe = document.getElementById("pipeBox"); pipe.innerHTML="";
+    slots.forEach((val,i)=>{
+      const s = document.createElement("div");
+      s.className = "slot" + (val ? " filled" : "");
+      s.textContent = val || `${i+1}. Aşama (Dokun)`;
+      s.onclick = () => { if(slots[i]){ slots[i]=null; JJJGameHub.MicroSFX.tap(); drawBoard(); } };
+      pipe.appendChild(s);
+      if(i < slots.length-1){ const a=document.createElement("span"); a.className="arrow"; a.textContent="➜"; pipe.appendChild(a); }
+    });
+    const pool = document.getElementById("poolBox"); pool.innerHTML="";
+    shuffled.forEach(item=>{
+      const b = document.createElement("button"); b.className="tile";
+      b.textContent = item;
+      b.disabled = slots.includes(item);
+      b.onclick = () => {
+        const empty = slots.indexOf(null);
+        if(empty !== -1){ slots[empty]=item; JJJGameHub.MicroSFX.tap(); drawBoard(); }
+      };
+      pool.appendChild(b);
+    });
+  }
+
+  document.getElementById("clearBtn").onclick = ()=>{ slots=slots.map(()=>null); drawBoard(); };
+  document.getElementById("checkBtn").onclick = ()=>{
+    if(slots.includes(null)) return;
+    const lv = cfg.levels[idx];
+    const ok = slots.every((v,i)=>v===lv.correctOrder[i]);
+    const fb = document.getElementById("fbBox");
+    if(ok){
+      score+=25; JJJGameHub.MicroSFX.ok();
+      fb.className="fb show ok"; fb.innerHTML="✅ Enerji akışı sağlandı! " + lv.explain;
+      JJJGameHub.reportStep(idx+1, cfg.levels.length);
+      setTimeout(()=>{ idx++; renderLevel(); }, 1800);
+    } else {
+      mistakes++; JJJGameHub.MicroSFX.err();
+      fb.className="fb show err"; fb.innerHTML="❌ Akış tıkandı! Sıralamayı kontrol edip tekrar dene.";
+    }
+  };
+
+  function finish(){
+    ["scenBox","pipeBox","poolBox","actBox"].forEach(id=>document.getElementById(id).style.display="none");
+    document.getElementById("fbBox").className="fb";
+    const pct = Math.max(40, score - mistakes*5);
+    const res = JJJGameHub.reportGameComplete({
+      gameType:"energy_pipe_puzzle", unitKey:cfg.unitKey, score:pct,
+      correct:cfg.levels.length, total:cfg.levels.length, mistakes,
+      durationSec:(Date.now()-tStart)/1000,
+      missionsDone:cfg.levels.length, totalMissions:cfg.levels.length,
+      roomCode:qs.get("room")||"", nickname:qs.get("nick")||""
+    });
+    JJJGameHub.MicroSFX.win();
+    document.getElementById("endTxt").textContent=`Puan: ${pct}/100 • +${res.xp} XP`;
+    if(res.gift) document.getElementById("giftBox").innerHTML=`<img src="../${res.gift.img}" style="width:64px;height:64px;border-radius:12px"><div style="color:#fde68a;font-weight:800">🎁 ${res.gift.name}</div>`;
+    document.getElementById("endBox").classList.add("show");
+    JJJGameHub.autoResize();
+  }
+
+  document.getElementById("replayBtn").onclick=()=>{
+    idx=0; score=0; mistakes=0;
+    ["scenBox","pipeBox","poolBox","actBox"].forEach(id=>document.getElementById(id).style.display="");
+    document.getElementById("endBox").classList.remove("show");
+    renderLevel();
+  };
+  renderLevel();
+})();
+</script>
+</body>
+</html>

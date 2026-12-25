@@ -120,6 +120,30 @@
         "subtitle": "Telafi Kasasındaki soruları 2 kat puanla kurtar!",
         "src": "games/redemption-duel.html?data=../data/games/g10-fiz-u2-redemption.json"
       }
+    },
+    {
+      "id": "V6-2C-P06",
+      "badge": "Buz Kırıcı • Yapboz",
+      "title": "Gizemli Kütle Terazisi (Enerji Dengeleme)",
+      "funIntro": "Sağ ve sol kefedeki enerjileri eşitlemek için gizemli kütleyi, hızı veya yüksekliği bul!",
+      "ideaCards": [
+        {
+          "icon": "⚖️",
+          "title": "Oyun Hedefi",
+          "text": "$E_p = mgh$, $E_k = \\frac{1}{2}mv^2$ ve $W = F\\cdot\\Delta x$ eşitliklerini terazi dengesiyle çöz."
+        },
+        {
+          "icon": "💡",
+          "title": "İpucu",
+          "text": "Önce sol kefedeki toplam enerjiyi (J) belirle, sonra sağ kefeyi eşitleyen değeri seç."
+        }
+      ],
+      "activity": {
+        "type": "sandboxGame",
+        "title": "⚖️ Gizemli Kütle Terazisi",
+        "subtitle": "Bilinmeyen değeri bul ve enerji terazisini dengele!",
+        "src": "games/mystery-balance.html?data=../data/games/g10-fiz-u2-balance.json"
+      }
     }
   ]
 }

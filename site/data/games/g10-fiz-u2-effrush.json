@@ -1,0 +1,73 @@
+{
+  "id": "g10-fiz-u2-effrush",
+  "unitKey": "G10-FIZ-U2D",
+  "title": "🏎️ Verim Turbo Yarışı (Efficiency Rush)",
+  "subtitle": "Isı kaybını azalt, verimi doğru hesapla ve turbo takviyesiyle rakip aracı geç!",
+  "rounds": [
+    {
+      "id": 1,
+      "prompt": "Motor $200\\text{ J}$ yakıt enerjisi harcayıp $160\\text{ J}$ hareket enerjisi üretiyor. **Verim ($\\eta$)** yüzde kaçtır?",
+      "choices": [
+        "%40",
+        "%60",
+        "%80",
+        "%90"
+      ],
+      "answer": 2,
+      "wastePct": 20,
+      "explain": "$\\eta = \\frac{E_{\\text{yararlı}}}{E_{\\text{harcanan}}} = \\frac{160}{200} = 0{,}80 = \\%80$. Kalan $\\%20$ ısıya dönüşür."
+    },
+    {
+      "id": 2,
+      "prompt": "Bir elektrikli araç motoru $500\\text{ J}$ enerjinin $50\\text{ J}$ kadarını ısıya kaybediyor. **Verimi** kaçtır?",
+      "choices": [
+        "%10",
+        "%75",
+        "%85",
+        "%90"
+      ],
+      "answer": 3,
+      "wastePct": 10,
+      "explain": "Yararlı enerji $= 500 - 50 = 450\\text{ J}$. $\\eta = 450 / 500 = \\%90$."
+    },
+    {
+      "id": 3,
+      "prompt": "Gücü $P = 400\\text{ W}$ olan vinç, $5\\text{ s}$ içinde $1200\\text{ J}$ yararlı iş yapıyor. **Verimi** kaçtır?",
+      "choices": [
+        "%50",
+        "%60",
+        "%75",
+        "%80"
+      ],
+      "answer": 1,
+      "wastePct": 40,
+      "explain": "Harcanan enerji $= P \\cdot t = 400 \\cdot 5 = 2000\\text{ J}$. $\\eta = 1200 / 2000 = \\%60$."
+    },
+    {
+      "id": 4,
+      "prompt": "Hangi iyileştirme bir aracın **enerji verimini doğrudan artırır**?",
+      "choices": [
+        "Lastik sürtünmesini artırmak",
+        "Rulmanları yağlayıp aerodinamik tasarımı iyileştirmek",
+        "Araca daha fazla gereksiz yük eklemek",
+        "Motorun aşırı ısınmasına izin vermek"
+      ],
+      "answer": 1,
+      "wastePct": 15,
+      "explain": "Sürtünme ve hava direnci azaldıkça ısıya giden enerji kaybı düşer, verim artar."
+    },
+    {
+      "id": 5,
+      "prompt": "Gerçek bir makinenin verimi sürtünmeler nedeniyle **her zaman** nasıl olmalıdır?",
+      "choices": [
+        "%100'den büyük",
+        "Tam %100",
+        "%100'den küçük",
+        "%0'a eşit"
+      ],
+      "answer": 2,
+      "wastePct": 18,
+      "explain": "Sürtünme ve ısı kayıpları tamamen sıfırlanamayacağı için gerçek makinelerde $\\eta < \\%100$ olur."
+    }
+  ]
+}

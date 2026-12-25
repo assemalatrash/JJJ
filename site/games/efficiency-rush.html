@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Verim Turbo Yarışı — JJJ Platform</title>
+  <link rel="stylesheet" href="../vendor/katex/katex.min.css" />
+  <style>
+    :root { --bg:#071022; --panel:#101c36; --border:#253a63; --text:#f8fafc; --muted:#94a3b8; }
+    * { box-sizing:border-box; }
+    body { margin:0; padding:12px; font-family:'Segoe UI',system-ui,sans-serif; background:radial-gradient(circle at top,#1c2a52,var(--bg) 70%); color:var(--text); }
+    [data-datasaver="1"] body { background:var(--bg); }
+    [data-datasaver="1"] * { animation:none !important; transition:none !important; }
+    .wrap { max-width:820px; margin:0 auto; display:grid; gap:10px; }
+    .top { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; background:var(--panel); border:1.5px solid var(--border); border-radius:14px; padding:10px 14px; }
+    .hud { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; }
+    .stat { background:var(--panel); border:1.5px solid var(--border); border-radius:12px; padding:7px; text-align:center; }
+    .stat small { display:block; color:var(--muted); font-size:.72rem; font-weight:700; }
+    .stat strong { font-size:1.1rem; color:#34d399; }
+    canvas { width:100%; height:190px; display:block; background:#091326; border:1.5px solid var(--border); border-radius:16px; }
+    .prompt { background:#132344; border:1.5px solid #34d399; border-radius:14px; padding:12px 14px; font-size:.98rem; font-weight:700; line-height:1.5; }
+    .choices { display:grid; grid-template-columns:repeat(2,1fr); gap:8px; }
+    @media (max-width:560px) { .choices { grid-template-columns:1fr; } }
+    .ch-btn { min-height:54px; padding:10px 12px; border-radius:12px; border:2px solid #475569; background:#162544; color:#fff; font-weight:800; font-size:.94rem; cursor:pointer; text-align:left; }
+    .ch-btn:hover { border-color:#34d399; background:#1c3557; }
+    .fb { padding:10px 14px; border-radius:12px; font-size:.92rem; display:none; }
+    .fb.show { display:block; }
+    .fb.ok { background:rgba(16,185,129,.18); border:1.5px solid #10b981; color:#d1fae5; }
+    .fb.err { background:rgba(244,63,94,.18); border:1.5px solid #f43f5e; color:#ffe4e6; }
+    .btn { padding:8px 14px; border-radius:10px; border:1px solid #10b981; background:#059669; color:#fff; font-weight:800; cursor:pointer; }
+    .btn-ghost { background:#1e293b; border-color:#475569; }
+    .end-box { display:none; text-align:center; background:var(--panel); border:2px solid #10b981; border-radius:16px; padding:18px; }
+    .end-box.show { display:block; }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div><strong id="gTitle">🏎️ Verim Turbo Yarışı</strong><div style="font-size:.8rem;color:#94a3b8" id="gSub"></div></div>
+    <button class="btn btn-ghost" data-jjj-datasaver-btn>⚡ Veri Tasarrufu</button>
+  </div>
+  <div class="hud">
+    <div class="stat"><small>Etap</small><strong id="hRound">1/5</strong></div>
+    <div class="stat"><small>Puan</small><strong id="hScore">0</strong></div>
+    <div class="stat"><small>Isı Kaybı</small><strong id="hHeat">20%</strong></div>
+  </div>
+  <canvas id="cv" width="780" height="190"></canvas>
+  <div class="prompt" id="promptBox">Yükleniyor...</div>
+  <div class="choices" id="choicesBox"></div>
+  <div class="fb" id="fbBox"></div>
+  <div class="end-box" id="endBox">
+    <h2 style="margin:0 0 6px" id="endHead">🏁 Yarış Tamamlandı!</h2>
+    <p id="endTxt" style="margin:6px 0 12px;color:#cbd5e1"></p>
+    <div id="giftBox" style="margin-bottom:12px"></div>
+    <button class="btn" id="replayBtn">🔄 Tekrar Yarış</button>
+  </div>
+</div>
+<script src="../vendor/katex/katex.min.js"></script>
+<script src="../js/jjj-game-hub.js"></script>
+<script>
+(async function(){
+  const qs = new URLSearchParams(location.search);
+  const cfg = await JJJGameHub.loadGameConfig(qs.get("data") || "../data/games/g10-fiz-u2-effrush.json");
+  document.getElementById("gTitle").textContent = cfg.title;
+  document.getElementById("gSub").textContent = cfg.subtitle;
+
+  const cv = document.getElementById("cv"), ctx = cv.getContext("2d");
+  let idx=0, score=0, mistakes=0, locked=false, playerP=0.06, rivalP=0.06, heat=25, turboFrames=0;
+  const tStart = Date.now();
+
+  function drawCar(x,y,color,lbl,flame){
+    ctx.save();
+    if(flame && !JJJGameHub.DataSaver.isEnabled()){
+      ctx.fillStyle="#f97316";
+      ctx.beginPath(); ctx.moveTo(x-38,y+4); ctx.lineTo(x-64,y+12); ctx.lineTo(x-38,y+20); ctx.fill();
+    }
+    ctx.fillStyle=color;
+    ctx.beginPath(); ctx.roundRect(x-38,y,76,26,8); ctx.fill();
+    ctx.fillStyle="#e2e8f0"; ctx.fillRect(x-12,y-10,32,12);
+    ctx.fillStyle="#0f172a";
+    ctx.beginPath(); ctx.arc(x-20,y+26,7,0,Math.PI*2); ctx.arc(x+20,y+26,7,0,Math.PI*2); ctx.fill();
+    ctx.fillStyle="#fff"; ctx.font="bold 11px Segoe UI"; ctx.textAlign="center"; ctx.fillText(lbl,x,y+17);
+    ctx.restore();
+  }
+
+  function drawTrack(){
+    ctx.clearRect(0,0,cv.width,cv.height);
+    // Lanes
+    ctx.fillStyle="#1e293b"; ctx.fillRect(20,25,740,140);
+    ctx.strokeStyle="#475569"; ctx.setLineDash([16,12]); ctx.lineWidth=2;
+    ctx.beginPath(); ctx.moveTo(20,95); ctx.lineTo(760,95); ctx.stroke(); ctx.setLineDash([]);
+    // Finish line
+    for(let y=25;y<165;y+=14){
+      ctx.fillStyle=(y/14)%2===0?"#f8fafc":"#0f172a"; ctx.fillRect(732,y,10,14);
+    }
+    drawCar(60 + playerP*640, 48, "#10b981", "SEN", turboFrames>0);
+    drawCar(60 + rivalP*640, 118, "#f43f5e", "RAKİP", false);
+    if(turboFrames>0) turboFrames--;
+    // Heat bar
+    ctx.fillStyle="#0f172a"; ctx.fillRect(24,6,180,12);
+    ctx.fillStyle=heat>50?"#ef4444":"#f59e0b"; ctx.fillRect(24,6,Math.min(180,heat*1.8),12);
+    ctx.fillStyle="#cbd5e1"; ctx.font="bold 11px Segoe UI"; ctx.fillText("Isı Kaybı: %"+heat, 214, 16);
+  }
+
+  function renderRound(){
+    if(idx>=cfg.rounds.length){ finish(); return; }
+    locked=false;
+    const r = cfg.rounds[idx];
+    document.getElementById("hRound").textContent=(idx+1)+"/"+cfg.rounds.length;
+    document.getElementById("hScore").textContent=score;
+    document.getElementById("hHeat").textContent=heat+"%";
+    document.getElementById("promptBox").innerHTML=JJJGameHub.renderMath(r.prompt);
+    const box=document.getElementById("choicesBox"); box.innerHTML="";
+    r.choices.forEach((c,i)=>{
+      const b=document.createElement("button"); b.className="ch-btn";
+      b.innerHTML=`<span style="color:#94a3b8;margin-right:6px">[${i+1}]</span>` + JJJGameHub.renderMath(c);
+      b.onclick=()=>pick(i);
+      box.appendChild(b);
+    });
+    const fb=document.getElementById("fbBox"); fb.className="fb"; fb.innerHTML="";
+    drawTrack();
+    JJJGameHub.autoResize();
+  }
+
+  function pick(i){
+    if(locked) return;
+    locked=true;
+    const r = cfg.rounds[idx];
+    const ok = i===r.answer;
+    const fb = document.getElementById("fbBox");
+    if(ok){
+      score+=20; playerP=Math.min(0.96, playerP+0.19); rivalP=Math.min(0.90, rivalP+0.13);
+      heat=Math.max(8, r.wastePct||15); turboFrames=25;
+      JJJGameHub.MicroSFX.ok();
+      fb.className="fb show ok"; fb.innerHTML="⚡ TURBO! " + JJJGameHub.renderMath(r.explain);
+    } else {
+      mistakes++; playerP=Math.min(0.90, playerP+0.09); rivalP=Math.min(0.96, rivalP+0.19);
+      heat=Math.min(90, heat+20);
+      JJJGameHub.MicroSFX.err();
+      fb.className="fb show err"; fb.innerHTML="🔥 Isı kaybı arttı! " + JJJGameHub.renderMath(r.explain);
+    }
+    document.getElementById("hScore").textContent=score;
+    document.getElementById("hHeat").textContent=heat+"%";
+    drawTrack();
+    JJJGameHub.reportStep(idx+1, cfg.rounds.length);
+    setTimeout(()=>{ idx++; renderRound(); }, 1900);
+  }
+
+  function finish(){
+    document.getElementById("choicesBox").style.display="none";
+    document.getElementById("promptBox").style.display="none";
+    document.getElementById("fbBox").className="fb";
+    const won = playerP >= rivalP;
+    document.getElementById("endHead").textContent = won ? "🏆 Şampiyon! Turbo Verimle Kazandın!" : "🏁 Yarış Bitti — Tekrar Dene!";
+    const res = JJJGameHub.reportGameComplete({
+      gameType:"efficiency_rush", unitKey:cfg.unitKey, score,
+      correct:cfg.rounds.length-mistakes, total:cfg.rounds.length, mistakes,
+      durationSec:(Date.now()-tStart)/1000,
+      missionsDone:cfg.rounds.length, totalMissions:cfg.rounds.length,
+      roomCode:qs.get("room")||"", nickname:qs.get("nick")||""
+    });
+    JJJGameHub.MicroSFX.win();
+    document.getElementById("endTxt").textContent=`Puan: ${score}/100 • +${res.xp} XP`;
+    if(res.gift) document.getElementById("giftBox").innerHTML=`<img src="../${res.gift.img}" style="width:64px;height:64px;border-radius:12px"><div style="color:#fde68a;font-weight:800">🎁 ${res.gift.name}</div>`;
+    document.getElementById("endBox").classList.add("show");
+    JJJGameHub.autoResize();
+  }
+
+  window.addEventListener("keydown",e=>{
+    const n=parseInt(e.key,10);
+    if(n>=1 && n<=4 && !locked && idx<cfg.rounds.length) pick(n-1);
+  });
+  document.getElementById("replayBtn").onclick=()=>{
+    idx=0; score=0; mistakes=0; playerP=0.06; rivalP=0.06; heat=25;
+    document.getElementById("choicesBox").style.display="";
+    document.getElementById("promptBox").style.display="";
+    document.getElementById("endBox").classList.remove("show");
+    renderRound();
+  };
+  renderRound();
+})();
+</script>
+</body>
+</html>
