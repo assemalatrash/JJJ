@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hızlı Sınıflandırma — JJJ Platform</title>
+  <link rel="stylesheet" href="../vendor/katex/katex.min.css" />
+  <style>
+    :root {
+      --bg: #071022; --panel: #0f1b33; --border: #253a63; --text: #f8fafc; --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; padding: 12px; font-family: 'Segoe UI', system-ui, sans-serif;
+      background: radial-gradient(circle at top right, #1b284f 0%, var(--bg) 65%);
+      color: var(--text); min-height: 100vh;
+    }
+    [data-datasaver="1"] body { background: var(--bg); }
+    [data-datasaver="1"] * { animation: none !important; transition: none !important; }
+    .wrap { max-width: 820px; margin: 0 auto; display: grid; gap: 12px; }
+    .topbar {
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;
+      background: var(--panel); border: 1.5px solid var(--border); border-radius: 14px; padding: 10px 14px;
+    }
+    .hud { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+    @media (max-width: 560px) { .hud { grid-template-columns: repeat(2, 1fr); } }
+    .stat {
+      background: var(--panel); border: 1.5px solid var(--border); border-radius: 12px;
+      padding: 8px 10px; text-align: center;
+    }
+    .stat small { display: block; font-size: 0.72rem; color: var(--muted); font-weight: 700; }
+    .stat strong { font-size: 1.15rem; font-weight: 900; color: #7dd3fc; }
+    .timer-track { height: 10px; background: #1e293b; border-radius: 999px; overflow: hidden; }
+    .timer-fill { height: 100%; width: 100%; background: linear-gradient(90deg, #10b981, #f59e0b, #f43f5e); transition: width .25s linear; }
+
+    .card-stage {
+      background: linear-gradient(145deg, #172544 0%, #0f1b33 100%);
+      border: 2px solid #38bdf8; border-radius: 18px; padding: 22px 18px;
+      text-align: center; min-height: 132px; display: flex; flex-direction: column;
+      align-items: center; justify-content: center; cursor: grab;
+      box-shadow: 0 10px 28px rgba(0,0,0,0.3);
+    }
+    .card-stage:active { cursor: grabbing; }
+    .card-text { font-size: 1.12rem; font-weight: 800; line-height: 1.55; max-width: 660px; }
+
+    .buckets { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+    @media (max-width: 640px) { .buckets { grid-template-columns: 1fr; } }
+    .bucket-btn {
+      min-height: 82px; padding: 14px 12px; border-radius: 16px;
+      background: #16233d; border: 2.5px solid #475569; color: var(--text);
+      cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px;
+      transition: transform .12s, border-color .15s, background .15s;
+    }
+    .bucket-btn:hover, .bucket-btn.drag-over { border-color: #38bdf8; background: #1e335a; transform: translateY(-2px); }
+    .bucket-btn .b-lbl { font-size: 1rem; font-weight: 900; }
+    .bucket-btn .b-sub { font-size: 0.78rem; color: var(--muted); }
+    .bucket-btn .b-key {
+      font-size: 0.7rem; font-weight: 900; background: #0f172a; border: 1px solid #475569;
+      padding: 2px 7px; border-radius: 6px; margin-top: 3px; color: #cbd5e1;
+    }
+
+    .fb { padding: 11px 14px; border-radius: 12px; font-size: 0.92rem; line-height: 1.5; display: none; }
+    .fb.show { display: block; }
+    .fb.ok { background: rgba(16,185,129,0.16); border: 1.5px solid #10b981; color: #d1fae5; }
+    .fb.err { background: rgba(244,63,94,0.16); border: 1.5px solid #f43f5e; color: #ffe4e6; }
+    .pill {
+      background: #1e293b; border: 1.5px solid #334155; color: #e2e8f0;
+      padding: 6px 11px; border-radius: 999px; font-size: 0.8rem; font-weight: 800; cursor: pointer;
+    }
+    .pill.active { border-color: #10b981; color: #a7f3d0; background: rgba(16,185,129,0.16); }
+    .done-box {
+      text-align: center; padding: 20px; border-radius: 16px;
+      background: rgba(16,185,129,0.14); border: 2px solid #10b981; display: none;
+    }
+    .done-box.show { display: block; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div>
+        <strong id="gTitle" style="font-size:1.05rem;color:#7dd3fc;">⚡ Hızlı Sınıflandırma</strong>
+        <div id="gSub" style="font-size:0.78rem;color:var(--muted);">Kartı sürükle, dokun veya 1–2–3 tuşlarına bas!</div>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <button type="button" class="pill" data-jjj-datasaver-btn="1">⚡ Veri Tasarrufu</button>
+        <button type="button" class="pill" id="btnReset">↺ Yeniden</button>
+      </div>
+    </div>
+
+    <div class="hud">
+      <div class="stat"><small>KART</small><strong id="stIdx">1 / 9</strong></div>
+      <div class="stat"><small>PUAN</small><strong id="stScore">0</strong></div>
+      <div class="stat"><small>SERİ (COMBO)</small><strong id="stStreak">0 🔥</strong></div>
+      <div class="stat"><small>KALAN SÜRE</small><strong id="stTime">75 s</strong></div>
+    </div>
+    <div class="timer-track"><div class="timer-fill" id="timerFill"></div></div>
+
+    <div class="card-stage" id="cardStage" draggable="true">
+      <div style="font-size:0.76rem;color:#7dd3fc;font-weight:800;margin-bottom:6px;">SINIFLANDIRILACAK DURUM</div>
+      <div class="card-text" id="cardText">Yükleniyor…</div>
+    </div>
+
+    <div class="buckets" id="bucketsWrap"></div>
+    <div class="fb" id="fbBox"></div>
+    <div class="done-box" id="doneBox"></div>
+  </div>
+
+  <script src="../vendor/katex/katex.min.js"></script>
+  <script src="../js/config.js"></script>
+  <script src="../js/jjj-game-hub.js"></script>
+  <script>
+    (async function () {
+      const qs = new URLSearchParams(location.search);
+      const dataUrl = qs.get("data") || "../data/games/g10-fiz-u2-rapidsort.json";
+      const roomCode = (qs.get("room") || "").trim().toUpperCase();
+      const playerNick = qs.get("nick") || "Kâşif";
+      const lockedTeam = qs.get("team") || "rapid_sort";
+
+      const cfg = await JJJGameHub.loadGameConfig(dataUrl);
+      document.getElementById("gTitle").textContent = "⚡ " + cfg.title;
+      document.getElementById("gSub").textContent = cfg.subtitle || "";
+
+      const cards = (cfg.cards || []).slice();
+      for (let i = cards.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [cards[i], cards[j]] = [cards[j], cards[i]];
+      }
+      const buckets = cfg.buckets || [];
+      const totalTime = Number(cfg.timeLimitSec || 75);
+      let timeLeft = totalTime;
+      let idx = 0, score = 0, streak = 0, correct = 0, mistakes = 0, finished = false;
+      const startTime = Date.now();
+
+      const bWrap = document.getElementById("bucketsWrap");
+      buckets.forEach((b, bi) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "bucket-btn";
+        btn.dataset.bid = b.id;
+        btn.dataset.key = b.key || String(bi + 1);
+        btn.innerHTML = `
+          <span style="font-size:1.45rem;">${b.icon || "📦"}</span>
+          <span class="b-lbl">${b.label}</span>
+          <span class="b-sub">${b.sub || ""}</span>
+          <span class="b-key">Tuş: ${b.key || (bi + 1)}</span>
+        `;
+        btn.onclick = () => pick(b.id);
+        btn.addEventListener("dragover", ev => { ev.preventDefault(); btn.classList.add("drag-over"); });
+        btn.addEventListener("dragleave", () => btn.classList.remove("drag-over"));
+        btn.addEventListener("drop", ev => { ev.preventDefault(); btn.classList.remove("drag-over"); pick(b.id); });
+        bWrap.appendChild(btn);
+      });
+
+      function showCard() {
+        if (idx >= cards.length) { finish(); return; }
+        document.getElementById("stIdx").textContent = `${idx + 1} / ${cards.length}`;
+        document.getElementById("stScore").textContent = score;
+        document.getElementById("stStreak").textContent = streak + " 🔥";
+        document.getElementById("cardText").innerHTML = JJJGameHub.renderMath(cards[idx].text);
+        JJJGameHub.autoResize();
+      }
+
+      function pick(bid) {
+        if (finished || idx >= cards.length) return;
+        const c = cards[idx];
+        const fb = document.getElementById("fbBox");
+        if (bid === c.bucket) {
+          streak++;
+          correct++;
+          score += 10 + Math.min(20, streak * 3);
+          JJJGameHub.MicroSFX.ok();
+          fb.className = "fb show ok";
+          fb.innerHTML = `✅ <strong>Harika! (+${10 + Math.min(20, streak * 3)} puan)</strong> ${JJJGameHub.renderMath(c.explanation || "")}`;
+          JJJGameHub.reportStep(idx + 1, cards.length);
+        } else {
+          streak = 0;
+          mistakes++;
+          JJJGameHub.MicroSFX.err();
+          const rightB = buckets.find(x => x.id === c.bucket);
+          fb.className = "fb show err";
+          fb.innerHTML = `❌ <strong>Doğrusu: ${rightB ? rightB.label : c.bucket}.</strong> ${JJJGameHub.renderMath(c.explanation || "")}`;
+        }
+        idx++;
+        showCard();
+      }
+
+      const timer = setInterval(() => {
+        if (finished) return;
+        timeLeft--;
+        document.getElementById("stTime").textContent = Math.max(0, timeLeft) + " s";
+        document.getElementById("timerFill").style.width = `${Math.max(0, (timeLeft / totalTime) * 100)}%`;
+        if (timeLeft <= 0) finish();
+      }, 1000);
+
+      function finish() {
+        if (finished) return;
+        finished = true;
+        clearInterval(timer);
+        const pct = Math.round((correct / (cards.length || 1)) * 100);
+        const dur = Math.round((Date.now() - startTime) / 1000);
+        JJJGameHub.MicroSFX.win();
+
+        const rew = JJJGameHub.reportGameComplete({
+          gameType: "rapid_sort",
+          unitKey: cfg.unitKey,
+          score: pct,
+          correct,
+          total: cards.length,
+          mistakes,
+          missionsDone: correct,
+          totalMissions: cards.length,
+          durationSec: dur,
+          roomCode,
+          nickname: playerNick,
+          team: lockedTeam,
+          summary: `${correct}/${cards.length} doğru sınıflandırma!`
+        });
+
+        document.getElementById("cardStage").style.display = "none";
+        bWrap.style.display = "none";
+        const db = document.getElementById("doneBox");
+        db.className = "done-box show";
+        db.innerHTML = `
+          <h2 style="margin:0 0 6px;color:#34d399;">🎉 Tur Tamamlandı!</h2>
+          <div style="font-weight:800;margin-bottom:8px;">Doğru: ${correct}/${cards.length} (%${pct}) • Toplam Puan: ${score} • +${rew.xp} XP • +${rew.coins} 🪙</div>
+          ${rew.gift ? `<img src="../${rew.gift.img}" alt="${rew.gift.name}" style="width:68px;height:68px;object-fit:contain;margin:6px auto;display:block;" /><div style="font-size:0.85rem;color:#fde68a;">🎁 Hediye Rozet: <strong>${rew.gift.name}</strong></div>` : ""}
+          ${cfg.simLink ? `<div style="margin-top:10px;"><a href="${cfg.simLink}" target="_blank" style="color:#7dd3fc;font-weight:800;">${cfg.simLabel || "🔬 Laboratuvarda Pekiştir"} ↗</a></div>` : ""}
+        `;
+        JJJGameHub.autoResize();
+      }
+
+      window.addEventListener("keydown", ev => {
+        if (finished) return;
+        const map = { "1": 0, "2": 1, "3": 2, "ArrowLeft": 0, "ArrowDown": 1, "ArrowRight": 2 };
+        if (map[ev.key] !== undefined && buckets[map[ev.key]]) {
+          pick(buckets[map[ev.key]].id);
+        }
+      });
+
+      document.getElementById("btnReset").onclick = () => location.reload();
+      showCard();
+    })();
+  </script>
+</body>
+</html>

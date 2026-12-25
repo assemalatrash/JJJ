@@ -1,0 +1,49 @@
+{
+  "schemaVersion": "6.2",
+  "gameType": "live_poll_cloud",
+  "unitKey": "G10-FIZ-U2",
+  "title": "Canlı Sınıf Oylaması & Kelime Bulutu",
+  "subtitle": "Sınıfça anlık oylama yapın veya enerji kavramlarından canlı kelime bulutu oluşturun!",
+  "polls": [
+    {
+      "id": "P1",
+      "question": "Sürtünmesiz bir dünyada yaşasaydık günlük hayatta seni en çok şaşırtacak olay hangisi olurdu?",
+      "options": [
+        "Yürürken adım atamamak",
+        "Kaykayın sonsuza kadar durmaması",
+        "Fren yapan arabaların yavaşlamaması",
+        "Kalemi elimizde tutamamak"
+      ]
+    },
+    {
+      "id": "P2",
+      "question": "Okulumuzda en hızlı ve etkili enerji tasarrufu sence hangisiyle sağlanır?",
+      "options": [
+        "Tüm sınıflarda LED ampule geçmek",
+        "Çatıya güneş panelleri kurmak",
+        "Hareket sensörlü aydınlatma kullanmak",
+        "Bina ısı yalıtımını güçlendirmek"
+      ]
+    },
+    {
+      "id": "P3",
+      "question": "Bu ünitede ($W = F \\cdot \\Delta x$, $P = W/t$, $E_k$, $E_p$) en çok hangi konuda pratik yapmak istersin?",
+      "options": [
+        "Kuvvet–Yer Değiştirme (F–x) grafikleri",
+        "Pozitif / Negatif iş işaretleri",
+        "Mekanik enerjinin korunumu",
+        "Güç ve ters hesaplama tabloları"
+      ]
+    }
+  ],
+  "cloudPrompt": "«Enerji» veya «İş–Güç» denince aklına gelen ilk 1–2 fizik kavramını yaz:",
+  "seedWords": [
+    { "word": "Joule", "count": 4 },
+    { "word": "Kinetik", "count": 5 },
+    { "word": "Güneş", "count": 4 },
+    { "word": "Güç (Watt)", "count": 3 },
+    { "word": "Potansiyel", "count": 3 },
+    { "word": "Rüzgâr", "count": 2 },
+    { "word": "Sürtünme", "count": 2 }
+  ]
+}

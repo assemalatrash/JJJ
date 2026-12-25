@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Telafi Düellosu (×2) — JJJ Platform</title>
+  <link rel="stylesheet" href="../vendor/katex/katex.min.css" />
+  <style>
+    :root { --bg:#071022; --panel:#0f1b33; --border:#253a63; --text:#f8fafc; --muted:#94a3b8; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; padding: 12px; font-family: 'Segoe UI', system-ui, sans-serif;
+      background: radial-gradient(circle at top right, #2e1065 0%, var(--bg) 65%);
+      color: var(--text); min-height: 100vh;
+    }
+    [data-datasaver="1"] body { background: var(--bg); }
+    [data-datasaver="1"] * { animation: none !important; transition: none !important; }
+    .wrap { max-width: 820px; margin: 0 auto; display: grid; gap: 12px; }
+    .topbar {
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;
+      background: var(--panel); border: 1.5px solid var(--border); border-radius: 14px; padding: 10px 14px;
+    }
+    .pill {
+      background: #1e293b; border: 1.5px solid #334155; color: #e2e8f0;
+      padding: 6px 11px; border-radius: 999px; font-size: 0.8rem; font-weight: 800; cursor: pointer;
+    }
+    .pill.active { border-color: #10b981; color: #a7f3d0; background: rgba(16,185,129,0.16); }
+    .hud { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    .stat {
+      background: var(--panel); border: 1.5px solid var(--border); border-radius: 12px;
+      padding: 8px 10px; text-align: center;
+    }
+    .stat small { display: block; font-size: 0.72rem; color: var(--muted); font-weight: 700; }
+    .stat strong { font-size: 1.15rem; font-weight: 900; color: #c4b5fd; }
+
+    .q-card {
+      background: linear-gradient(180deg, #172342 0%, #0f1b33 100%);
+      border: 2px solid #8b5cf6; border-radius: 18px; padding: 18px;
+    }
+    .q-card.redemption { border-color: #f59e0b; box-shadow: 0 0 24px rgba(245,158,11,0.2); }
+    .phase-tag {
+      display: inline-block; padding: 4px 12px; border-radius: 999px;
+      font-size: 0.78rem; font-weight: 900; margin-bottom: 10px;
+      background: rgba(139,92,246,0.22); color: #ddd6fe; border: 1px solid #8b5cf6;
+    }
+    .phase-tag.x2 { background: rgba(245,158,11,0.22); color: #fde68a; border-color: #f59e0b; }
+    .hint-box {
+      background: rgba(245,158,11,0.12); border-left: 4px solid #f59e0b;
+      padding: 9px 12px; border-radius: 0 10px 10px 0; font-size: 0.88rem; margin-bottom: 12px; display: none;
+    }
+    .opts { display: grid; gap: 9px; margin-top: 12px; }
+    .opt-btn {
+      width: 100%; min-height: 54px; padding: 11px 14px; text-align: left;
+      background: #16233d; border: 2px solid #334155; border-radius: 13px;
+      color: var(--text); font-size: 0.98rem; font-weight: 700; cursor: pointer;
+      display: flex; align-items: center; gap: 10px;
+    }
+    .opt-btn:hover:not(:disabled) { border-color: #a78bfa; }
+    .opt-btn.ok { border-color: #10b981; background: rgba(16,185,129,0.2); }
+    .opt-btn.err { border-color: #f43f5e; background: rgba(244,63,94,0.2); }
+    .k-badge {
+      width: 28px; height: 28px; border-radius: 8px; background: #0f172a; border: 1px solid #475569;
+      display: inline-flex; align-items: center; justify-content: center; font-weight: 900; font-size: 0.82rem; flex-shrink: 0;
+    }
+    .fb { margin-top: 12px; padding: 11px 13px; border-radius: 12px; font-size: 0.9rem; line-height: 1.5; display: none; }
+    .fb.show { display: block; }
+    .fb.ok { background: rgba(16,185,129,0.16); border: 1.5px solid #10b981; color: #d1fae5; }
+    .fb.err { background: rgba(244,63,94,0.16); border: 1.5px solid #f43f5e; color: #ffe4e6; }
+    .done-box {
+      text-align: center; padding: 20px; border-radius: 16px;
+      background: rgba(16,185,129,0.14); border: 2px solid #10b981; display: none;
+    }
+    .done-box.show { display: block; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div>
+        <strong id="gTitle" style="font-size:1.06rem;color:#c4b5fd;">⚔️ Telafi Düellosu (×2)</strong>
+        <div id="gSub" style="font-size:0.78rem;color:var(--muted);">Hatalı sorular Telafi Kasasında birikir ve ×2 puanla geri döner! (Klavye: 1–4)</div>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <button type="button" class="pill" data-jjj-datasaver-btn="1">⚡ Veri Tasarrufu</button>
+        <button type="button" class="pill" id="btnReset">↺ Yeniden</button>
+      </div>
+    </div>
+
+    <div class="hud">
+      <div class="stat"><small>AŞAMA</small><strong id="stPhase">Ana Tur</strong></div>
+      <div class="stat"><small>PUAN</small><strong id="stScore">0</strong></div>
+      <div class="stat"><small>TELAFİ KASASI</small><strong id="stVault">0 Soru</strong></div>
+    </div>
+
+    <div class="q-card" id="qCard">
+      <div class="phase-tag" id="phaseTag">AŞAMA 1 — ANA TUR (+10 PUAN)</div>
+      <div class="hint-box" id="hintBox"></div>
+      <div id="qText" style="font-size:1.06rem;font-weight:800;line-height:1.55;">Yükleniyor…</div>
+      <div class="opts" id="optsWrap"></div>
+      <div class="fb" id="fbBox"></div>
+    </div>
+
+    <div class="done-box" id="doneBox"></div>
+  </div>
+
+  <script src="../vendor/katex/katex.min.js"></script>
+  <script src="../js/config.js"></script>
+  <script src="../js/jjj-game-hub.js"></script>
+  <script>
+    (async function () {
+      const qs = new URLSearchParams(location.search);
+      const dataUrl = qs.get("data") || "../data/games/g10-fiz-u2-redemption.json";
+      const roomCode = (qs.get("room") || "").trim().toUpperCase();
+      const playerNick = qs.get("nick") || "Kâşif";
+      const lockedTeam = qs.get("team") || "redemption_duel";
+
+      const cfg = await JJJGameHub.loadGameConfig(dataUrl);
+      document.getElementById("gTitle").textContent = "⚔️ " + cfg.title;
+      document.getElementById("gSub").textContent = cfg.subtitle || "";
+
+      let queue = (cfg.questions || []).slice();
+      let vault = [];
+      let phase = 1; // 1 = Main, 2 = Redemption x2 or Bonus Master
+      let idx = 0, score = 0, correct = 0, mistakes = 0, totalAnswered = 0;
+      const startTime = Date.now();
+
+      function renderQ() {
+        document.getElementById("stScore").textContent = score;
+        document.getElementById("stVault").textContent = vault.length + " Soru";
+        if (idx >= queue.length) {
+          if (phase === 1) {
+            phase = 2;
+            idx = 0;
+            if (vault.length > 0) {
+              queue = vault.slice();
+              vault = [];
+              document.getElementById("stPhase").textContent = "Telafi ×2 🔥";
+            } else if (cfg.masterBonus) {
+              queue = [cfg.masterBonus];
+              document.getElementById("stPhase").textContent = "Ustalık ×2 🏆";
+            } else {
+              finish(); return;
+            }
+          } else {
+            finish(); return;
+          }
+        }
+        const q = queue[idx];
+        const card = document.getElementById("qCard");
+        const tag = document.getElementById("phaseTag");
+        const hb = document.getElementById("hintBox");
+        if (phase === 2) {
+          card.classList.add("redemption");
+          tag.className = "phase-tag x2";
+          tag.textContent = `⚡ AŞAMA 2 — TELAFİ / BONUS TURU (×2 PUAN!) • ${idx + 1}/${queue.length}`;
+          hb.style.display = "block";
+          hb.innerHTML = `💡 <strong>Kurtarma İpucu:</strong> ${JJJGameHub.renderMath(q.hint || "")}`;
+        } else {
+          card.classList.remove("redemption");
+          tag.className = "phase-tag";
+          tag.textContent = `AŞAMA 1 — ANA TUR (+15 PUAN) • ${idx + 1}/${queue.length}`;
+          hb.style.display = "none";
+        }
+        document.getElementById("qText").innerHTML = JJJGameHub.renderMath(q.prompt);
+        document.getElementById("fbBox").className = "fb";
+        const wrap = document.getElementById("optsWrap");
+        wrap.innerHTML = "";
+        q.options.forEach((opt, i) => {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "opt-btn";
+          btn.dataset.idx = i;
+          btn.innerHTML = `<span class="k-badge">${i + 1}</span><span>${JJJGameHub.renderMath(opt)}</span>`;
+          btn.onclick = () => pick(q, i, btn);
+          wrap.appendChild(btn);
+        });
+        JJJGameHub.autoResize();
+      }
+
+      function pick(q, i, btn) {
+        document.querySelectorAll(".opt-btn").forEach(b => b.disabled = true);
+        totalAnswered++;
+        const fb = document.getElementById("fbBox");
+        const pts = phase === 2 ? 30 : 15;
+        if (i === q.answerIndex) {
+          btn.classList.add("ok");
+          score += pts;
+          correct++;
+          JJJGameHub.MicroSFX.ok();
+          fb.className = "fb show ok";
+          fb.innerHTML = `✅ <strong>Doğru! (+${pts} Puan${phase === 2 ? " — ×2 Telafi!" : ""})</strong> ${JJJGameHub.renderMath(q.explanation || "")}`;
+          JJJGameHub.reportStep(correct, (cfg.questions || []).length);
+        } else {
+          btn.classList.add("err");
+          mistakes++;
+          if (phase === 1) vault.push(q);
+          JJJGameHub.MicroSFX.err();
+          fb.className = "fb show err";
+          fb.innerHTML = `❌ <strong>${phase === 1 ? "Telafi Kasasına eklendi (×2 puanla geri dönecek)!" : "Açıklamayı incele:"}</strong> ${JJJGameHub.renderMath(q.explanation || "")}`;
+        }
+        idx++;
+        setTimeout(renderQ, 1450);
+      }
+
+      function finish() {
+        document.getElementById("qCard").style.display = "none";
+        const pct = Math.min(100, Math.round((correct / (totalAnswered || 1)) * 100));
+        const dur = Math.round((Date.now() - startTime) / 1000);
+        JJJGameHub.MicroSFX.win();
+        const rew = JJJGameHub.reportGameComplete({
+          gameType: "redemption_duel",
+          unitKey: cfg.unitKey,
+          score: pct,
+          correct,
+          total: totalAnswered,
+          mistakes,
+          missionsDone: correct,
+          totalMissions: totalAnswered,
+          durationSec: dur,
+          roomCode,
+          nickname: playerNick,
+          team: lockedTeam,
+          summary: `Telafi Düellosu tamamlandı: ${score} Puan!`
+        });
+        const db = document.getElementById("doneBox");
+        db.className = "done-box show";
+        db.innerHTML = `
+          <h2 style="margin:0 0 6px;color:#34d399;">🏆 Telafi Düellosu Tamamlandı!</h2>
+          <div style="font-weight:800;margin-bottom:8px;">Toplam Puan: ${score} • Başarı: %${pct} • +${rew.xp} XP • +${rew.coins} 🪙</div>
+          ${rew.gift ? `<img src="../${rew.gift.img}" alt="${rew.gift.name}" style="width:68px;height:68px;object-fit:contain;margin:6px auto;display:block;" /><div style="font-size:0.85rem;color:#fde68a;">🎁 Hediye Rozet: <strong>${rew.gift.name}</strong></div>` : ""}
+          ${cfg.simLink ? `<div style="margin-top:10px;"><a href="${cfg.simLink}" target="_blank" style="color:#7dd3fc;font-weight:800;">${cfg.simLabel || "🔬 Laboratuvarda İncele"} ↗</a></div>` : ""}
+        `;
+        JJJGameHub.autoResize();
+      }
+
+      window.addEventListener("keydown", ev => {
+        if (["1", "2", "3", "4"].includes(ev.key)) {
+          const b = document.querySelector(`.opt-btn[data-idx="${Number(ev.key) - 1}"]`);
+          if (b && !b.disabled) b.click();
+        }
+      });
+
+      document.getElementById("btnReset").onclick = () => location.reload();
+      renderQ();
+    })();
+  </script>
+</body>
+</html>

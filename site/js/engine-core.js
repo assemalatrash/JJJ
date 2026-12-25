@@ -530,6 +530,31 @@ window.AssemEngine = (function () {
     }
   });
 
+
+  // v6.1 Shared Randomized Unit Pool Helper (Numbers-only box + Shuffled Unit Dropdown)
+  const PHYSICS_UNIT_POOL = ["J", "W", "N", "m", "s", "m/s", "m/s²", "kg", "N·m", "kW", "kJ"];
+  function buildShuffledUnitOptions(correctUnit, customOptions) {
+    const corr = String(correctUnit || "").trim();
+    const pool = Array.isArray(customOptions) && customOptions.length
+      ? customOptions.map(u => String(u).trim()).filter(Boolean)
+      : [];
+    const set = new Set(pool);
+    if (corr) set.add(corr);
+    const extras = PHYSICS_UNIT_POOL.filter(u => !set.has(u));
+    // Deterministic-free Fisher-Yates shuffle for extras
+    for (let i = extras.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [extras[i], extras[j]] = [extras[j], extras[i]];
+    }
+    while (set.size < 6 && extras.length) set.add(extras.shift());
+    const arr = Array.from(set);
+    for (let i = arr.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [arr[i], arr[j]] = [arr[j], arr[i]];
+    }
+    return arr;
+  }
+
   function renderExternalLabHtml(labOrList) {
     if (!labOrList) return "";
     const list = Array.isArray(labOrList) ? labOrList : [labOrList];
@@ -578,8 +603,7 @@ window.AssemEngine = (function () {
           </div>
           ${lab.prompt ? `<p style="margin:8px 0 4px;font-size:0.93rem;color:var(--text-muted);">${formatMathHtml(lab.prompt)}</p>` : ""}
           ${iframeHtml}
-          ${renderLabMissionsHtml(lab, labFsId)}
-          ${missionsHtml}
+                    ${missionsHtml}
         </div>
       `;
     }).join("");
@@ -618,10 +642,28 @@ window.AssemEngine = (function () {
       missions.forEach((m, mi) => {
         const item = document.createElement("div");
         item.className = "lab-mission-item";
-        const rawType = m.type || (Array.isArray(m.options) ? "mcq" : (m.answer !== undefined ? "numeric" : "confirm"));
+        const rawType = m.type === "select" ? "select" : (m.type || (Array.isArray(m.options) ? "mcq" : (m.answer !== undefined ? "numeric" : "confirm")));
         const mType = rawType === "check" ? "confirm" : rawType;
 
-        if (mType === "mcq" && Array.isArray(m.options)) {
+        if (mType === "select" && Array.isArray(m.options)) {
+          item.innerHTML = `
+            <div style="font-weight:800;margin-bottom:6px;">Görev ${mi + 1}: ${formatMathHtml(m.prompt || m.task || "")}</div>
+            <div class="num-unit-row">
+              <select class="unit-select" style="padding:7px 10px;min-width:200px;"><option value="">Seçiniz...</option>${m.options.map(o => `<option value="${escapeHtml(o)}">${escapeHtml(o)}</option>`).join("")}</select>
+              <button type="button" class="btn btn-primary btn-sm">Doğrula</button>
+            </div>
+          `;
+          const sel = item.querySelector("select");
+          const btn = item.querySelector("button");
+          btn.onclick = () => {
+            if (sel.value.toLocaleLowerCase("tr-TR") === String(m.answer || "").toLocaleLowerCase("tr-TR")) {
+              item.classList.add("done");
+              btn.className = "btn btn-success btn-sm";
+              btn.textContent = "✅ Doğrulandı";
+              doneSet.add(mi); sfx.correct(); updateProg();
+            } else { pulseEl(sel, "anim-shake"); sfx.wrong(); }
+          };
+        } else if (mType === "mcq" && Array.isArray(m.options)) {
           item.innerHTML = `
             <div style="font-weight:800;margin-bottom:6px;">Görev ${mi + 1}: ${formatMathHtml(m.prompt || m.task || "")}</div>
             <div style="display:flex;gap:8px;flex-wrap:wrap;" data-mopts="1"></div>
@@ -646,29 +688,42 @@ window.AssemEngine = (function () {
             };
             optWrap.appendChild(b);
           });
-        } else if (mType === "numeric" && m.answer !== undefined) {
+        } else if ((mType === "numeric" || mType === "number") && m.answer !== undefined) {
+          const hasUnit = Boolean(m.unit);
+          const unitOpts = hasUnit ? buildShuffledUnitOptions(m.unit, m.unitOptions) : [];
+          const unitSelHtml = hasUnit
+            ? `<select class="unit-select" style="padding:7px 10px;min-width:110px;" data-munit="1"><option value="">-- Birim --</option>${unitOpts.map(u => `<option value="${escapeHtml(u)}">${escapeHtml(u)}</option>`).join("")}</select>`
+            : "";
           item.innerHTML = `
             <div style="font-weight:800;margin-bottom:6px;">Görev ${mi + 1}: ${formatMathHtml(m.prompt || m.task || "")}</div>
-            <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
-              <input type="text" class="text-input" style="max-width:170px;" placeholder="Gözlemlediğin değer..." />
+            <div class="num-unit-row">
+              <input type="number" step="any" inputmode="decimal" class="num-only-inp" style="padding:7px 10px;width:115px;" placeholder="Sayı..." />
+              ${unitSelHtml}
               <button type="button" class="btn btn-primary btn-sm">Doğrula</button>
+              <span data-mfb="1" style="font-size:0.82rem;font-weight:700;"></span>
             </div>
           `;
           const inp = item.querySelector("input");
+          const sel = item.querySelector("select[data-munit]");
           const btn = item.querySelector("button");
+          const mfb = item.querySelector("[data-mfb]");
           btn.onclick = () => {
-            const ok = typeof isNumericMatch === "function"
+            const numOk = typeof isNumericMatch === "function"
               ? isNumericMatch(inp.value, m.answer, m.tolerance || 0.05)
-              : (String(inp.value).trim() === String(m.answer).trim());
-            if (ok) {
+              : (Number(String(inp.value).replace(",", ".")) === Number(m.answer));
+            const unitOk = !hasUnit || (sel && sel.value === String(m.unit).trim());
+            if (numOk && unitOk) {
               item.classList.add("done");
               btn.className = "btn btn-success btn-sm";
               btn.textContent = "✅ Doğrulandı";
+              if (mfb) { mfb.textContent = ""; }
               doneSet.add(mi);
               sfx.correct();
               updateProg();
             } else {
-              pulseEl(inp, "anim-shake");
+              if (numOk && !unitOk && mfb) { mfb.style.color = "#d97706"; mfb.textContent = "Sayı doğru, birimi kontrol et!"; }
+              else if (!numOk && mfb) { mfb.style.color = "#dc2626"; mfb.textContent = "Değeri tekrar ölçüp dene."; }
+              pulseEl(numOk && sel ? sel : inp, "anim-shake");
               sfx.wrong();
             }
           };
@@ -5074,6 +5129,7 @@ window.AssemEngine = (function () {
     celebrateStep,
     celebrateStage,
     renderExternalLabHtml,
+    buildShuffledUnitOptions,
     bindExternalLabMissions,
     renderKatexSafe,
     tts,

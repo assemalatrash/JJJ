@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "6.2",
+  "gameType": "parameter_slider",
+  "unitKey": "G10-FIZ-U2",
+  "title": "Ne Olur? Parametre Tahmin Laboratuvarı",
+  "subtitle": "Önce sürgüyü ayarla ve sonucun nasıl değişeceğini tahmin et, sonra simülasyonu çalıştır!",
+  "simLink": "../labs/work-power-lab.html",
+  "simLabel": "🔬 İş & Güç Laboratuvarı",
+  "challenges": [
+    {
+      "id": "W1",
+      "formulaLabel": "W = F · Δx",
+      "baseLabel": "Başlangıç: F = 10 N, Δx = 5 m → W₀ = 50 J",
+      "prompt": "Yer değiştirme ($\\Delta x = 5\\text{ m}$) sabit kalırken kuvveti **2 katına ($20\\text{ N}$)** çıkarırsak yapılan iş ($W$) nasıl değişir?",
+      "sliderLabel": "Kuvvet Çarpanı (F / F₀)",
+      "min": 1, "max": 3, "step": 1, "targetVal": 2, "unit": "× F₀",
+      "baseOutput": 50, "newOutput": 100, "outUnit": "J",
+      "options": ["Değişmez (50 J)", "2 katına çıkar (100 J)", "4 katına çıkar (200 J)", "Yarıya iner (25 J)"],
+      "answerIndex": 1,
+      "explanation": "$W = F \\cdot \\Delta x$ olduğundan iş kuvvetle doğru orantılıdır: $F$ 2 katına çıkınca $W = 20 \\cdot 5 = 100\\text{ J}$ (2 kat) olur."
+    },
+    {
+      "id": "W2",
+      "formulaLabel": "P = W / t",
+      "baseLabel": "Başlangıç: W = 600 J, t = 10 s → P₀ = 60 W",
+      "prompt": "Aynı işi ($W = 600\\text{ J}$) **yarı sürede ($t = 5\\text{ s}$)** tamamlarsak ortalama güç ($P$) nasıl değişir?",
+      "sliderLabel": "Süre (t)",
+      "min": 5, "max": 20, "step": 5, "targetVal": 5, "unit": "s",
+      "baseOutput": 60, "newOutput": 120, "outUnit": "W",
+      "options": ["Yarıya iner (30 W)", "Değişmez (60 W)", "2 katına çıkar (120 W)", "4 katına çıkar (240 W)"],
+      "answerIndex": 2,
+      "explanation": "$P = W / t$ bağıntısında güç süreyle ters orantılıdır: süre yarıya inince güç 2 katına ($120\\text{ W}$) çıkar."
+    },
+    {
+      "id": "W3",
+      "formulaLabel": "E_k = ½ · m · v²",
+      "baseLabel": "Başlangıç: m = 2 kg, v = 3 m/s → E_k0 = 9 J",
+      "prompt": "Kütle ($m = 2\\text{ kg}$) sabit kalırken cismin süratini **2 katına ($v = 6\\text{ m/s}$)** çıkarırsak kinetik enerji ($E_k$) kaç katına çıkar?",
+      "sliderLabel": "Sürat (v)",
+      "min": 3, "max": 9, "step": 3, "targetVal": 6, "unit": "m/s",
+      "baseOutput": 9, "newOutput": 36, "outUnit": "J",
+      "options": ["2 katına çıkar (18 J)", "3 katına çıkar (27 J)", "4 katına çıkar (36 J)", "Değişmez (9 J)"],
+      "answerIndex": 2,
+      "explanation": "$E_k = \\frac{1}{2}mv^2$ formülünde süratin karesi ($v^2$) alınır; sürat 2 katına çıkınca $E_k$ $2^2 = 4$ katına ($36\\text{ J}$) çıkar!"
+    },
+    {
+      "id": "W4",
+      "formulaLabel": "E_p = m · g · h",
+      "baseLabel": "Başlangıç: m = 4 kg, g = 10 m/s², h = 2 m → E_p0 = 80 J",
+      "prompt": "Cismin yüksekliğini **3 katına ($h = 6\\text{ m}$)** çıkarırsak yer çekimi potansiyel enerjisi ($E_p$) ne olur?",
+      "sliderLabel": "Yükseklik (h)",
+      "min": 2, "max": 8, "step": 2, "targetVal": 6, "unit": "m",
+      "baseOutput": 80, "newOutput": 240, "outUnit": "J",
+      "options": ["160 J (2 kat)", "240 J (3 kat)", "720 J (9 kat)", "80 J (Sabit)"],
+      "answerIndex": 1,
+      "explanation": "$E_p = m \\cdot g \\cdot h$ yükseklikle doğru orantılıdır: $h$ 3 katına çıkınca $E_p = 4 \\cdot 10 \\cdot 6 = 240\\text{ J}$ olur."
+    }
+  ]
+}

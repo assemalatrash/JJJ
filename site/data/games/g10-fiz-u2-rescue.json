@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "6.2",
+  "gameType": "micro_economy_rescue",
+  "unitKey": "G10-FIZ-U2",
+  "title": "Enerji İstasyonu Kurtarma (Mikro-Ekonomi)",
+  "subtitle": "Doğru cevaplarla Enerji Kredisi (⚡) kazan, Kalkan 🛡️ veya İpucu 💡 satın alarak istasyonu kurtar!",
+  "startCredits": 25,
+  "simLink": "../labs/work-power-lab.html",
+  "simLabel": "🔬 İş & Güç Laboratuvarı",
+  "missions": [
+    {
+      "id": "M1",
+      "sector": "1. Sektör — Ana Jeneratör",
+      "prompt": "Bir motor $15\\text{ s}$ boyunca $4500\\text{ J}$ iş yaparsa gücü ($P$) kaç W olur?",
+      "options": ["300 W", "450 W", "30 W", "6750 W"],
+      "answerIndex": 0,
+      "hint": "Güç formülü: $P = W / t = 4500 / 15$.",
+      "explanation": "$P = 4500 / 15 = 300\\text{ W}$ gücüyle ana jeneratör devreye girdi!"
+    },
+    {
+      "id": "M2",
+      "sector": "2. Sektör — Yük Asansörü",
+      "prompt": "Sabit hızla yukarı kaldırılan $50\\text{ kg}$'lık yük $4\\text{ m}$ yükseldiğinde yer çekimine karşı yapılan iş kaç J'dür? ($g = 10\\text{ m/s}^2$)",
+      "options": ["200 J", "2000 J", "500 J", "125 J"],
+      "answerIndex": 1,
+      "hint": "Ağırlık $G = m \\cdot g = 500\\text{ N}$, iş $W = G \\cdot h$.",
+      "explanation": "$W = m \\cdot g \\cdot h = 50 \\cdot 10 \\cdot 4 = 2000\\text{ J}$."
+    },
+    {
+      "id": "M3",
+      "sector": "3. Sektör — Frenleme Hattı",
+      "prompt": "Sağa doğru giden bir araca sola doğru $-15\\text{ N}$ net kuvvet $12\\text{ m}$ boyunca uygulanırsa yapılan iş nedir?",
+      "options": ["+180 J", "−180 J", "0 J", "−27 J"],
+      "answerIndex": 1,
+      "hint": "Kuvvet harekete zıt yönde olduğu için iş negatiftir: $W = (-15) \\cdot 12$.",
+      "explanation": "Zıt yönlü kuvvet negatif iş yapar: $W = -180\\text{ J}$."
+    },
+    {
+      "id": "M4",
+      "sector": "4. Sektör — Batarya Deposu",
+      "prompt": "Elektrikli aracın bataryası şarj edilirken gerçekleşen temel enerji dönüşümü hangisidir?",
+      "options": ["Kimyasal → Elektrik", "Elektrik → Kimyasal", "Mekanik → Ses", "Isı → Işık"],
+      "answerIndex": 1,
+      "hint": "Şarj sırasında elektrik enerjisi pilin içinde kimyasal bağlarda depolanır.",
+      "explanation": "Batarya şarjında Elektrik → Kimyasal dönüşümü gerçekleşir."
+    },
+    {
+      "id": "M5",
+      "sector": "5. Sektör — Sürtünme Kalkanı",
+      "prompt": "Başlangıç mekanik enerjisi $260\\text{ J}$ olan kapsül sürtünmeli pist sonunda $195\\text{ J}$ mekanik enerjiye sahip. Isıya dönüşen enerji kaç J'dür?",
+      "options": ["65 J", "75 J", "455 J", "55 J"],
+      "answerIndex": 0,
+      "hint": "Sürtünmeyle ısıya dönüşen enerji $E_{\\text{ısı}} = E_{\\text{ilk}} - E_{\\text{son}}$.",
+      "explanation": "$E_{\\text{ısı}} = 260 - 195 = 65\\text{ J}$."
+    },
+    {
+      "id": "M6",
+      "sector": "6. Sektör — Temiz Enerji Şebekesi",
+      "prompt": "Sürdürülebilir ve doğada kendini sürekli yenileyen enerji kaynağı ikilisi hangisidir?",
+      "options": ["Kömür ve Petrol", "Doğal gaz ve Kömür", "Güneş ve Rüzgâr", "Petrol ve Rüzgâr"],
+      "answerIndex": 2,
+      "hint": "Fosil yakıt olmayan yenilenebilir kaynakları seç.",
+      "explanation": "Güneş ve rüzgâr temiz ve yenilenebilir enerji kaynaklarıdır."
+    }
+  ]
+}

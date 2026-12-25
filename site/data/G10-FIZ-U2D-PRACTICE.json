@@ -48,11 +48,51 @@
       "funIntro": "5 ampulde kazanılan gücü hesapla!",
       "svgHtml": "<svg viewBox=\"0 0 600 190\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"190\" rx=\"14\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/>\n  <text x=\"300\" y=\"24\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"800\" font-size=\"13.5\">Türkiye 2023 Elektrik Üretim Payları ve 1 kg Yakıt Enerjisi</text>\n  <g transform=\"translate(30,40)\" font-weight=\"700\" font-size=\"11.5\">\n    <text y=\"14\" fill=\"#0f172a\">Fosil Yakıt</text><rect x=\"102\" y=\"2\" width=\"290\" height=\"15\" rx=\"4\" fill=\"#64748b\"/><text x=\"400\" y=\"14\">%57,7</text>\n    <text y=\"38\" fill=\"#0f172a\">Hidrolik</text><rect x=\"102\" y=\"26\" width=\"100\" height=\"15\" rx=\"4\" fill=\"#2563eb\"/><text x=\"210\" y=\"38\">%19,6 (Yusufeli)</text>\n    <text y=\"62\" fill=\"#0f172a\">Rüzgâr</text><rect x=\"102\" y=\"50\" width=\"54\" height=\"15\" rx=\"4\" fill=\"#06b6d4\"/><text x=\"164\" y=\"62\">%10,4 (Aliağa)</text>\n    <text y=\"86\" fill=\"#0f172a\">Güneş</text><rect x=\"102\" y=\"74\" width=\"30\" height=\"15\" rx=\"4\" fill=\"#eab308\"/><text x=\"140\" y=\"86\">%5,7</text>\n    <text y=\"110\" fill=\"#0f172a\">Jeotermal</text><rect x=\"102\" y=\"98\" width=\"18\" height=\"15\" rx=\"4\" fill=\"#dc2626\"/><text x=\"128\" y=\"110\">%3,4</text>\n    <text y=\"134\" fill=\"#0f172a\">Biyokütle</text><rect x=\"102\" y=\"122\" width=\"12\" height=\"15\" rx=\"4\" fill=\"#16a34a\"/><text x=\"122\" y=\"134\">%2,14</text>\n  </g>\n</svg>",
       "activity": {
-        "type": "numeric",
-        "prompt": "5 adet 50 W akkor yerine 5 adet 6 W LED kullanılırsa toplam güç kaç W azalır?",
-        "answer": 220,
-        "tolerance": 0.5,
-        "explanation": "5 × (50 − 6) = 220 W."
+        "type": "stepProof3",
+        "title": "Senaryo Alıştırması — LED Ampul Güç Tasarrufu",
+        "story": "Bir sınıfta 60 W'lık 5 adet eski ampul, 10 W'lık 5 adet LED ampul ile değiştiriliyor (ampul başına tasarruf 50 W).",
+        "prompt": "5 ampulde elde edilen toplam güç tasarrufunu (ΔP) 3 adımda hesaplayınız.",
+        "svgHtml": "<svg viewBox=\"0 0 380 205\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;display:block;font-family:system-ui,sans-serif;\">\n  <rect width=\"380\" height=\"205\" rx=\"12\" fill=\"#f8fafc\"/>\n  <rect x=\"26\" y=\"34\" width=\"142\" height=\"118\" rx=\"12\" fill=\"#fff1f2\" stroke=\"#f43f5e\" stroke-width=\"1.5\"/>\n  <text x=\"97\" y=\"58\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#be123c\">Eski Ampul</text>\n  <text x=\"97\" y=\"95\" text-anchor=\"middle\" font-size=\"24\" font-weight=\"900\" fill=\"#e11d48\">60 W</text>\n  <text x=\"97\" y=\"126\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#881337\">Adet: 5 ampul</text>\n  <rect x=\"212\" y=\"34\" width=\"142\" height=\"118\" rx=\"12\" fill=\"#ecfdf5\" stroke=\"#10b981\" stroke-width=\"1.5\"/>\n  <text x=\"283\" y=\"58\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#047857\">LED Ampul</text>\n  <text x=\"283\" y=\"95\" text-anchor=\"middle\" font-size=\"24\" font-weight=\"900\" fill=\"#059669\">10 W</text>\n  <text x=\"283\" y=\"126\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#065f46\">Adet: 5 ampul</text>\n  <text x=\"190\" y=\"98\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"900\" fill=\"#0f172a\">→</text>\n  <text x=\"190\" y=\"182\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#334155\">5 Ampulde Toplam Güç Tasarrufu (ΔP = ?)</text>\n</svg>",
+        "formulaParts": [
+          "ΔP = ",
+          {
+            "ans": "n"
+          },
+          " · ",
+          {
+            "ans": "P_fark"
+          }
+        ],
+        "tiles": [
+          "n",
+          "P_fark",
+          "t",
+          "m",
+          "h"
+        ],
+        "subParts": [
+          "ΔP = ",
+          {
+            "ans": 5
+          },
+          " · ",
+          {
+            "ans": 50
+          }
+        ],
+        "finalPrefix": "ΔP =",
+        "allowSign": false,
+        "finalAnswer": 250,
+        "finalUnit": "W",
+        "unitOptions": [
+          "W",
+          "J",
+          "kW",
+          "N",
+          "s",
+          "m"
+        ],
+        "explanation": "ΔP = 5 · (60 − 10) = 5 · 50 = 250 W güç tasarrufu sağlanır."
       }
     },
     {

@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Canlı Oylama & Kelime Bulutu — JJJ Platform</title>
+  <link rel="stylesheet" href="../vendor/katex/katex.min.css" />
+  <style>
+    :root { --bg:#071022; --panel:#0f1b33; --border:#253a63; --text:#f8fafc; --muted:#94a3b8; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; padding: 12px; font-family: 'Segoe UI', system-ui, sans-serif;
+      background: radial-gradient(circle at top, #13284f 0%, var(--bg) 65%);
+      color: var(--text); min-height: 100vh;
+    }
+    [data-datasaver="1"] body { background: var(--bg); }
+    [data-datasaver="1"] * { animation: none !important; transition: none !important; }
+    .wrap { max-width: 900px; margin: 0 auto; display: grid; gap: 12px; }
+    .topbar {
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;
+      background: var(--panel); border: 1.5px solid var(--border); border-radius: 14px; padding: 10px 14px;
+    }
+    .pill {
+      background: #1e293b; border: 1.5px solid #334155; color: #e2e8f0;
+      padding: 6px 12px; border-radius: 999px; font-size: 0.82rem; font-weight: 800; cursor: pointer;
+    }
+    .pill.active { border-color: #38bdf8; color: #bae6fd; background: rgba(56,189,248,0.2); }
+    .tabs { display: flex; gap: 8px; flex-wrap: wrap; }
+    .card {
+      background: linear-gradient(180deg, #132240 0%, #0f1b33 100%);
+      border: 1.5px solid var(--border); border-radius: 16px; padding: 18px;
+    }
+    .poll-opt {
+      width: 100%; padding: 12px 14px; margin-bottom: 10px; border-radius: 13px;
+      background: #16233d; border: 2px solid #334155; color: var(--text);
+      font-size: 0.98rem; font-weight: 800; cursor: pointer; text-align: left;
+      position: relative; overflow: hidden;
+    }
+    .poll-opt:hover { border-color: #38bdf8; }
+    .poll-fill {
+      position: absolute; top: 0; left: 0; bottom: 0; width: 0%;
+      background: linear-gradient(90deg, rgba(37,99,235,0.38), rgba(14,165,233,0.28));
+      transition: width .35s ease; pointer-events: none;
+    }
+    .poll-row { position: relative; z-index: 1; display: flex; justify-content: space-between; gap: 10px; }
+    .cloud-stage {
+      min-height: 220px; background: #070e1d; border: 1.5px solid #1e3257; border-radius: 14px;
+      padding: 18px; display: flex; flex-wrap: wrap; gap: 10px 14px;
+      align-items: center; justify-content: center; margin-top: 12px;
+    }
+    .cloud-word {
+      display: inline-flex; align-items: center; gap: 4px; padding: 5px 12px;
+      border-radius: 999px; font-weight: 900; border: 1.5px solid rgba(255,255,255,0.14);
+      cursor: pointer; transition: transform .15s;
+    }
+    .cloud-word:hover { transform: scale(1.07); }
+    .inp-row { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
+    .txt-inp {
+      flex: 1; min-width: 180px; padding: 11px 13px; border-radius: 12px;
+      border: 1.5px solid #334155; background: #071022; color: #f8fafc; font-size: 1rem; font-weight: 700;
+    }
+    .btn-go {
+      padding: 11px 18px; border-radius: 12px; border: none; font-weight: 900;
+      background: linear-gradient(135deg, #2563eb, #0ea5e9); color: #fff; cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div>
+        <strong id="gTitle" style="font-size:1.06rem;color:#7dd3fc;">☁️ Canlı Sınıf Oylaması & Kelime Bulutu</strong>
+        <div id="gSub" style="font-size:0.78rem;color:var(--muted);">Sınıfça anında oylayın veya kavram bulutunu büyütün!</div>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <button type="button" class="pill" data-jjj-datasaver-btn="1">⚡ Veri Tasarrufu</button>
+      </div>
+    </div>
+
+    <div class="tabs">
+      <button type="button" class="pill active" id="tabPoll">📊 Canlı Oylama (Anket)</button>
+      <button type="button" class="pill" id="tabCloud">☁️ Canlı Kelime Bulutu</button>
+    </div>
+
+    <!-- POLL PANEL -->
+    <div class="card" id="pollPanel">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+        <span id="pollBadge" style="color:#fbbf24;font-weight:900;font-size:0.85rem;">Soru 1 / 3</span>
+        <div style="display:flex;gap:6px;">
+          <button type="button" class="pill" id="btnPrevPoll">← Önceki</button>
+          <button type="button" class="pill" id="btnNextPoll">Sonraki →</button>
+        </div>
+      </div>
+      <div id="pollQ" style="font-size:1.08rem;font-weight:800;line-height:1.5;margin-bottom:14px;"></div>
+      <div id="pollOpts"></div>
+      <div id="pollMeta" style="font-size:0.82rem;color:var(--muted);margin-top:6px;"></div>
+    </div>
+
+    <!-- WORD CLOUD PANEL -->
+    <div class="card" id="cloudPanel" style="display:none;">
+      <div id="cloudPrompt" style="font-size:1.04rem;font-weight:800;line-height:1.5;"></div>
+      <div class="inp-row">
+        <input type="text" class="txt-inp" id="wordInp" maxlength="24" placeholder="1–2 kelime yaz (örn. Kinetik, Güneş)…" />
+        <button type="button" class="btn-go" id="btnAddWord">➕ Buluta Ekle</button>
+        <button type="button" class="pill" id="btnClearCloud">🗑️ Sıfırla</button>
+      </div>
+      <div class="cloud-stage" id="cloudStage"></div>
+      <div style="font-size:0.78rem;color:var(--muted);margin-top:8px;text-align:center;">
+        💡 Bir kelimeye tekrar dokunarak veya yeniden yazarak sınıf oylarını artırabilirsin!
+      </div>
+    </div>
+  </div>
+
+  <script src="../vendor/katex/katex.min.js"></script>
+  <script src="../js/config.js"></script>
+  <script src="../js/jjj-game-hub.js"></script>
+  <script>
+    (async function () {
+      const qs = new URLSearchParams(location.search);
+      const dataUrl = qs.get("data") || "../data/games/g10-fiz-u2-pollcloud.json";
+      const cfg = await JJJGameHub.loadGameConfig(dataUrl);
+      document.getElementById("gTitle").textContent = "☁️ " + cfg.title;
+      document.getElementById("gSub").textContent = cfg.subtitle || "";
+      document.getElementById("cloudPrompt").innerHTML = JJJGameHub.renderMath(cfg.cloudPrompt || "");
+
+      const polls = cfg.polls || [];
+      let pIdx = 0;
+      const votes = polls.map(p => (p.options || []).map(() => 0));
+
+      const COLORS = ["#38bdf8", "#34d399", "#fbbf24", "#f472b6", "#a78bfa", "#fb7185", "#2dd4bf"];
+      const wordMap = {};
+      (cfg.seedWords || []).forEach(it => { wordMap[it.word] = Number(it.count || 1); });
+
+      function renderPoll() {
+        const p = polls[pIdx];
+        if (!p) return;
+        document.getElementById("pollBadge").textContent = `Oylama ${pIdx + 1} / ${polls.length}`;
+        document.getElementById("pollQ").innerHTML = JJJGameHub.renderMath(p.question);
+        const vArr = votes[pIdx];
+        const total = vArr.reduce((a, b) => a + b, 0);
+        const wrap = document.getElementById("pollOpts");
+        wrap.innerHTML = "";
+        p.options.forEach((opt, i) => {
+          const pct = total ? Math.round((vArr[i] / total) * 100) : 0;
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "poll-opt";
+          btn.innerHTML = `
+            <div class="poll-fill" style="width:${pct}%;"></div>
+            <div class="poll-row">
+              <span>${i + 1}) ${JJJGameHub.renderMath(opt)}</span>
+              <span style="color:#7dd3fc;">${vArr[i]} oy (%${pct})</span>
+            </div>
+          `;
+          btn.onclick = () => {
+            vArr[i]++;
+            JJJGameHub.MicroSFX.tap();
+            renderPoll();
+            JJJGameHub.LiveSync.post("logGameEvent", { gameType: "live_poll", unitKey: cfg.unitKey, score: 100 });
+          };
+          wrap.appendChild(btn);
+        });
+        document.getElementById("pollMeta").textContent = `Toplam oy: ${total} — Seçeneklere dokunarak canlı oylamaya katılın.`;
+        JJJGameHub.autoResize();
+      }
+
+      function renderCloud() {
+        const stage = document.getElementById("cloudStage");
+        const entries = Object.entries(wordMap).sort((a, b) => b[1] - a[1]);
+        const maxC = entries.length ? entries[0][1] : 1;
+        stage.innerHTML = entries.map(([w, c], idx) => {
+          const size = (0.92 + (c / maxC) * 1.15).toFixed(2);
+          const col = COLORS[idx % COLORS.length];
+          return `<button type="button" class="cloud-word" data-w="${w.replace(/"/g, "&quot;")}" style="font-size:${size}rem;color:${col};background:rgba(15,27,51,0.85);">${w} <small style="font-size:0.72rem;opacity:0.75;">×${c}</small></button>`;
+        }).join("");
+        stage.querySelectorAll(".cloud-word").forEach(b => {
+          b.onclick = () => {
+            const w = b.dataset.w;
+            wordMap[w] = (wordMap[w] || 0) + 1;
+            JJJGameHub.MicroSFX.tap();
+            renderCloud();
+          };
+        });
+        JJJGameHub.autoResize();
+      }
+
+      function addWord() {
+        const inp = document.getElementById("wordInp");
+        const val = inp.value.trim();
+        if (!val) return;
+        const clean = val.slice(0, 24);
+        wordMap[clean] = (wordMap[clean] || 0) + 1;
+        inp.value = "";
+        JJJGameHub.MicroSFX.ok();
+        renderCloud();
+      }
+
+      document.getElementById("btnAddWord").onclick = addWord;
+      document.getElementById("wordInp").addEventListener("keydown", ev => { if (ev.key === "Enter") addWord(); });
+      document.getElementById("btnClearCloud").onclick = () => {
+        Object.keys(wordMap).forEach(k => delete wordMap[k]);
+        renderCloud();
+      };
+      document.getElementById("btnPrevPoll").onclick = () => { pIdx = (pIdx - 1 + polls.length) % polls.length; renderPoll(); };
+      document.getElementById("btnNextPoll").onclick = () => { pIdx = (pIdx + 1) % polls.length; renderPoll(); };
+
+      document.getElementById("tabPoll").onclick = function () {
+        this.classList.add("active"); document.getElementById("tabCloud").classList.remove("active");
+        document.getElementById("pollPanel").style.display = "block";
+        document.getElementById("cloudPanel").style.display = "none";
+      };
+      document.getElementById("tabCloud").onclick = function () {
+        this.classList.add("active"); document.getElementById("tabPoll").classList.remove("active");
+        document.getElementById("pollPanel").style.display = "none";
+        document.getElementById("cloudPanel").style.display = "block";
+        renderCloud();
+      };
+
+      renderPoll();
+      renderCloud();
+    })();
+  </script>
+</body>
+</html>

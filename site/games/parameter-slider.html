@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ne Olur? Parametre Tahmin Laboratuvarı — JJJ Platform</title>
+  <link rel="stylesheet" href="../vendor/katex/katex.min.css" />
+  <style>
+    :root { --bg:#071022; --panel:#0f1b33; --border:#253a63; --text:#f8fafc; --muted:#94a3b8; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; padding: 12px; font-family: 'Segoe UI', system-ui, sans-serif;
+      background: radial-gradient(circle at top, #102a43 0%, var(--bg) 65%);
+      color: var(--text); min-height: 100vh;
+    }
+    [data-datasaver="1"] body { background: var(--bg); }
+    [data-datasaver="1"] * { animation: none !important; transition: none !important; }
+    .wrap { max-width: 900px; margin: 0 auto; display: grid; gap: 12px; }
+    .topbar {
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;
+      background: var(--panel); border: 1.5px solid var(--border); border-radius: 14px; padding: 10px 14px;
+    }
+    .pill {
+      background: #1e293b; border: 1.5px solid #334155; color: #e2e8f0;
+      padding: 6px 11px; border-radius: 999px; font-size: 0.8rem; font-weight: 800; cursor: pointer;
+    }
+    .pill.active { border-color: #10b981; color: #a7f3d0; background: rgba(16,185,129,0.16); }
+    .grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: 12px; align-items: start; }
+    @media (max-width: 780px) { .grid { grid-template-columns: 1fr; } }
+    .card {
+      background: linear-gradient(180deg, #132240 0%, #0f1b33 100%);
+      border: 1.5px solid var(--border); border-radius: 16px; padding: 16px;
+    }
+    .slider-box {
+      background: rgba(7,16,34,0.7); border: 1.5px solid #24385f; border-radius: 12px; padding: 12px; margin: 10px 0;
+    }
+    input[type="range"] { width: 100%; accent-color: #38bdf8; cursor: pointer; }
+    .opts { display: grid; gap: 8px; margin-top: 10px; }
+    .opt-btn {
+      width: 100%; min-height: 50px; padding: 10px 13px; text-align: left;
+      background: #16233d; border: 2px solid #334155; border-radius: 12px;
+      color: var(--text); font-size: 0.94rem; font-weight: 700; cursor: pointer;
+    }
+    .opt-btn.selected { border-color: #fbbf24; background: rgba(245,158,11,0.18); }
+    .opt-btn.ok { border-color: #10b981; background: rgba(16,185,129,0.22); }
+    .opt-btn.err { border-color: #f43f5e; background: rgba(244,63,94,0.22); }
+    .run-btn {
+      width: 100%; padding: 12px; border-radius: 12px; border: none; margin-top: 12px;
+      background: linear-gradient(135deg, #10b981, #0ea5e9); color: #fff;
+      font-weight: 900; font-size: 1rem; cursor: pointer;
+    }
+    .run-btn:disabled { opacity: 0.45; cursor: not-allowed; }
+    .fb { margin-top: 10px; padding: 11px 13px; border-radius: 12px; font-size: 0.9rem; line-height: 1.5; display: none; }
+    .fb.show { display: block; }
+    .fb.ok { background: rgba(16,185,129,0.16); border: 1.5px solid #10b981; color: #d1fae5; }
+    .fb.err { background: rgba(244,63,94,0.16); border: 1.5px solid #f43f5e; color: #ffe4e6; }
+    .win-box {
+      text-align: center; padding: 20px; border-radius: 16px;
+      background: rgba(16,185,129,0.14); border: 2px solid #10b981; display: none;
+    }
+    .win-box.show { display: block; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div>
+        <strong id="gTitle" style="font-size:1.06rem;color:#7dd3fc;">🎛️ Ne Olur? Parametre Tahmin Labı</strong>
+        <div id="gSub" style="font-size:0.78rem;color:var(--muted);">1) Sürgüyü hedefe ayarla → 2) Tahminini seç → 3) Simülasyonu çalıştır!</div>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <span class="pill" id="progPill">1 / 4</span>
+        <button type="button" class="pill" data-jjj-datasaver-btn="1">⚡ Veri Tasarrufu</button>
+        <button type="button" class="pill" id="btnReset">↺ Sıfırla</button>
+      </div>
+    </div>
+
+    <div class="grid" id="playGrid">
+      <!-- LEFT: Live Visual Comparison Gauge -->
+      <div class="card">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+          <span id="formTag" style="background:rgba(56,189,248,0.18);color:#7dd3fc;padding:4px 10px;border-radius:999px;font-weight:900;font-size:0.82rem;">W = F · Δx</span>
+          <span id="baseLbl" style="font-size:0.78rem;color:var(--muted);font-weight:700;"></span>
+        </div>
+        <svg id="vizSvg" viewBox="0 0 420 225" style="width:100%;height:auto;display:block;background:#070e1d;border-radius:12px;border:1px solid #1e3257;">
+          <text x="110" y="28" text-anchor="middle" fill="#94a3b8" font-size="12" font-weight="800">Başlangıç Durumu</text>
+          <text x="310" y="28" text-anchor="middle" fill="#7dd3fc" font-size="12" font-weight="800">Yeni Durum (Simülasyon)</text>
+          <line x1="30" y1="190" x2="390" y2="190" stroke="#334155" stroke-width="2"/>
+          <rect id="barBase" x="72" y="130" width="76" height="60" rx="8" fill="#475569"/>
+          <text id="txtBase" x="110" y="120" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="900">50 J</text>
+          <rect id="barNew" x="272" y="185" width="76" height="5" rx="8" fill="#10b981" style="transition:all .45s ease;"/>
+          <text id="txtNew" x="310" y="175" text-anchor="middle" fill="#fbbf24" font-size="13" font-weight="900">? (Tahmin Et)</text>
+        </svg>
+
+        <div class="slider-box">
+          <div style="display:flex;justify-content:space-between;font-size:0.88rem;font-weight:800;margin-bottom:6px;">
+            <span id="slLabel">Parametre</span>
+            <span id="slVal" style="color:#38bdf8;"></span>
+          </div>
+          <input type="range" id="paramSlider" />
+          <div id="slHint" style="font-size:0.78rem;color:#fde68a;margin-top:4px;"></div>
+        </div>
+      </div>
+
+      <!-- RIGHT: Prediction + Run Simulation -->
+      <div class="card">
+        <div id="qText" style="font-size:1.02rem;font-weight:800;line-height:1.55;">Yükleniyor…</div>
+        <div style="font-size:0.8rem;color:#94a3b8;margin-top:8px;font-weight:700;">ADIM 2 — Simülasyon başlamadan önce tahminini seç:</div>
+        <div class="opts" id="optsWrap"></div>
+        <button type="button" class="run-btn" id="btnRun" disabled>▶️ Simülasyonu Çalıştır ve Doğrula</button>
+        <div class="fb" id="fbBox"></div>
+      </div>
+    </div>
+
+    <div class="win-box" id="winBox"></div>
+  </div>
+
+  <script src="../vendor/katex/katex.min.js"></script>
+  <script src="../js/config.js"></script>
+  <script src="../js/jjj-game-hub.js"></script>
+  <script>
+    (async function () {
+      const qs = new URLSearchParams(location.search);
+      const dataUrl = qs.get("data") || "../data/games/g10-fiz-u2-whatif.json";
+      const roomCode = (qs.get("room") || "").trim().toUpperCase();
+      const playerNick = qs.get("nick") || "Kâşif";
+      const lockedTeam = qs.get("team") || "parameter_slider";
+
+      const cfg = await JJJGameHub.loadGameConfig(dataUrl);
+      document.getElementById("gTitle").textContent = "🎛️ " + cfg.title;
+      document.getElementById("gSub").textContent = cfg.subtitle || "";
+
+      const list = cfg.challenges || [];
+      let idx = 0, selectedOpt = null, correct = 0, mistakes = 0, ran = false;
+      const startTime = Date.now();
+      const sl = document.getElementById("paramSlider");
+
+      function updateRunState() {
+        const c = list[idx];
+        if (!c || ran) return;
+        const slOk = Number(sl.value) === Number(c.targetVal);
+        document.getElementById("slVal").textContent = `${sl.value} ${c.unit || ""}`;
+        document.getElementById("slHint").textContent = slOk
+          ? "✅ Sürgü hedef değere ayarlandı! Şimdi tahminini seçip simülasyonu çalıştır."
+          : `🎯 Önce sürgüyü hedef değere (${c.targetVal} ${c.unit || ""}) getir.`;
+        document.getElementById("btnRun").disabled = !(slOk && selectedOpt !== null);
+      }
+
+      function renderChallenge() {
+        if (idx >= list.length) { finish(); return; }
+        ran = false; selectedOpt = null;
+        const c = list[idx];
+        document.getElementById("progPill").textContent = `${idx + 1} / ${list.length}`;
+        document.getElementById("formTag").textContent = c.formulaLabel;
+        document.getElementById("baseLbl").textContent = c.baseLabel;
+        document.getElementById("qText").innerHTML = JJJGameHub.renderMath(c.prompt);
+        document.getElementById("slLabel").textContent = c.sliderLabel;
+        sl.min = c.min; sl.max = c.max; sl.step = c.step; sl.value = c.min;
+
+        // Reset bars
+        document.getElementById("barBase").setAttribute("y", "130");
+        document.getElementById("barBase").setAttribute("height", "60");
+        document.getElementById("txtBase").textContent = `${c.baseOutput} ${c.outUnit}`;
+        document.getElementById("barNew").setAttribute("y", "185");
+        document.getElementById("barNew").setAttribute("height", "5");
+        document.getElementById("txtNew").setAttribute("y", "175");
+        document.getElementById("txtNew").textContent = "? (Tahmin Et)";
+        document.getElementById("fbBox").className = "fb";
+
+        const wrap = document.getElementById("optsWrap");
+        wrap.innerHTML = "";
+        c.options.forEach((opt, i) => {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "opt-btn";
+          btn.innerHTML = `${i + 1}) ${JJJGameHub.renderMath(opt)}`;
+          btn.onclick = () => {
+            if (ran) return;
+            selectedOpt = i;
+            wrap.querySelectorAll(".opt-btn").forEach(b => b.classList.remove("selected"));
+            btn.classList.add("selected");
+            JJJGameHub.MicroSFX.tap();
+            updateRunState();
+          };
+          wrap.appendChild(btn);
+        });
+        updateRunState();
+        JJJGameHub.autoResize();
+      }
+
+      sl.addEventListener("input", () => { JJJGameHub.MicroSFX.tap(); updateRunState(); });
+
+      document.getElementById("btnRun").onclick = () => {
+        const c = list[idx];
+        if (!c || ran) return;
+        ran = true;
+        document.getElementById("btnRun").disabled = true;
+
+        // Animate new bar proportionally to ratio (capped cleanly inside SVG)
+        const ratio = Math.min(2.4, Math.max(0.4, c.newOutput / (c.baseOutput || 1)));
+        const h = Math.round(60 * ratio);
+        document.getElementById("barNew").setAttribute("y", String(190 - h));
+        document.getElementById("barNew").setAttribute("height", String(h));
+        document.getElementById("txtNew").setAttribute("y", String(180 - h));
+        document.getElementById("txtNew").textContent = `${c.newOutput} ${c.outUnit}`;
+
+        const btns = document.querySelectorAll(".opt-btn");
+        const fb = document.getElementById("fbBox");
+        if (selectedOpt === c.answerIndex) {
+          btns[selectedOpt].classList.add("ok");
+          correct++;
+          JJJGameHub.MicroSFX.ok();
+          fb.className = "fb show ok";
+          fb.innerHTML = `✅ <strong>Tahminin tam isabet!</strong> ${JJJGameHub.renderMath(c.explanation || "")}`;
+          JJJGameHub.reportStep(idx + 1, list.length);
+        } else {
+          btns[selectedOpt].classList.add("err");
+          btns[c.answerIndex].classList.add("ok");
+          mistakes++;
+          JJJGameHub.MicroSFX.err();
+          fb.className = "fb show err";
+          fb.innerHTML = `💡 <strong>Simülasyon sonucu ${c.newOutput} ${c.outUnit} gösterdi:</strong> ${JJJGameHub.renderMath(c.explanation || "")}`;
+        }
+        idx++;
+        setTimeout(renderChallenge, 2100);
+      };
+
+      function finish() {
+        document.getElementById("playGrid").style.display = "none";
+        const score = Math.round((correct / (list.length || 1)) * 100);
+        const dur = Math.round((Date.now() - startTime) / 1000);
+        JJJGameHub.MicroSFX.win();
+        const rew = JJJGameHub.reportGameComplete({
+          gameType: "parameter_slider",
+          unitKey: cfg.unitKey,
+          score,
+          correct,
+          total: list.length,
+          mistakes,
+          missionsDone: correct,
+          totalMissions: list.length,
+          durationSec: dur,
+          roomCode,
+          nickname: playerNick,
+          team: lockedTeam,
+          summary: `${correct}/${list.length} doğru bilimsel tahmin!`
+        });
+        const wb = document.getElementById("winBox");
+        wb.className = "win-box show";
+        wb.innerHTML = `
+          <h2 style="margin:0 0 6px;color:#34d399;">🔬 Parametre Tahmin Labı Tamamlandı!</h2>
+          <div style="font-weight:800;margin-bottom:8px;">İsabet: ${correct}/${list.length} (%${score}) • +${rew.xp} XP • +${rew.coins} 🪙</div>
+          ${rew.gift ? `<img src="../${rew.gift.img}" alt="${rew.gift.name}" style="width:68px;height:68px;object-fit:contain;margin:6px auto;display:block;" /><div style="font-size:0.85rem;color:#fde68a;">🎁 Hediye Rozet: <strong>${rew.gift.name}</strong></div>` : ""}
+        `;
+        JJJGameHub.autoResize();
+      }
+
+      document.getElementById("btnReset").onclick = () => location.reload();
+      renderChallenge();
+    })();
+  </script>
+</body>
+</html>

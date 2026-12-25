@@ -1,0 +1,67 @@
+{
+  "schemaVersion": "6.2",
+  "gameType": "redemption_duel",
+  "unitKey": "G10-FIZ-U2",
+  "title": "Telafi Düellosu (×2 Puan Kurtarma)",
+  "subtitle": "Hata yaptığın sorular Telafi Kasasına gider ve 2 kat puanla geri döner!",
+  "simLink": "../labs/work-power-lab.html",
+  "simLabel": "🔬 İş & Güç Laboratuvarı",
+  "questions": [
+    {
+      "id": "R1",
+      "prompt": "Bir kutuya hareket yönünde $+25\\text{ N}$ kuvvet $8\\text{ m}$ boyunca uygulanırsa yapılan iş kaç J olur?",
+      "options": ["+200 J", "+33 J", "−200 J", "+100 J"],
+      "answerIndex": 0,
+      "hint": "Kuvvet hareketle aynı yönde olduğundan $W = F \\cdot \\Delta x$ pozitif çıkar.",
+      "explanation": "$W = (+25\\text{ N}) \\cdot (8\\text{ m}) = +200\\text{ J}$."
+    },
+    {
+      "id": "R2",
+      "prompt": "Forklift bir paleti sabit hızla aşağı indirirken yer çekimi kuvveti nasıl iş yapar?",
+      "options": ["Pozitif (+W)", "Negatif (−W)", "Sıfır (0)", "Belirlenemez"],
+      "answerIndex": 0,
+      "hint": "Yer çekimi aşağı yönlüdür ve paletin hareket yönü de aşağı doğrudur.",
+      "explanation": "Yer çekimi ile hareket aynı yönde (aşağı) olduğundan yer çekimi pozitif ($+W$) iş yapar."
+    },
+    {
+      "id": "R3",
+      "prompt": "Bir makine $4500\\text{ J}$ işi $5\\text{ s}$ içinde yapıyorsa ortalama gücü kaç W'tır?",
+      "options": ["90 W", "450 W", "900 W", "22500 W"],
+      "answerIndex": 2,
+      "hint": "Güç formülü $P = W / t$ bağıntısını kullan.",
+      "explanation": "$P = 4500 / 5 = 900\\text{ W}$."
+    },
+    {
+      "id": "R4",
+      "prompt": "Sürtünmesiz ortamda $4m$ kütleli S ($v$, $h$) ve $m$ kütleli T ($2v$, $4h$) cisimlerinin mekanik enerjileri için hangisi doğrudur?",
+      "options": ["$E_S > E_T$", "$E_T > E_S$", "$E_S = E_T$", "$E_S = 2E_T$"],
+      "answerIndex": 2,
+      "hint": "Her ikisi için $E_p + E_k$ toplamını ayrı ayrı yaz: $E_S = 4mgh + \\frac{1}{2}(4m)v^2$.",
+      "explanation": "$E_S = 4mgh + 2mv^2$ ve $E_T = m g (4h) + \\frac{1}{2}m(2v)^2 = 4mgh + 2mv^2$; yani $E_S = E_T$."
+    },
+    {
+      "id": "R5",
+      "prompt": "Başlangıç mekanik enerjisi $180\\text{ J}$ olan cisim sürtünmeli yolda $125\\text{ J}$ enerjiyle kalırsa ısıya dönüşen enerji kaç J olur?",
+      "options": ["55 J", "65 J", "305 J", "45 J"],
+      "answerIndex": 0,
+      "hint": "Enerji korunumuna göre $E_{\\text{ısı}} = E_{\\text{ilk}} - E_{\\text{son}}$.",
+      "explanation": "$E_{\\text{ısı}} = 180 - 125 = 55\\text{ J}$."
+    },
+    {
+      "id": "R6",
+      "prompt": "Kısa vadede kurulum maliyeti görece düşük olup fosil yakıt grubuna giren kaynak ikilisi hangisidir?",
+      "options": ["Güneş ve Rüzgâr", "Kömür ve Doğal gaz", "Jeotermal ve Rüzgâr", "Biyokütle ve Güneş"],
+      "answerIndex": 1,
+      "hint": "Yenilenemeyen (fosil) kaynakları seç.",
+      "explanation": "Kömür ve doğal gaz yenilenemeyen fosil kaynaklardır."
+    }
+  ],
+  "masterBonus": {
+    "id": "BONUS",
+    "prompt": "⚡ USTALIK BONUSU (×2): Sürtünmesiz ortamda $h$ yüksekliğinden $v$ hızıyla geçen S ile $4h$ yüksekliğinden $2v$ hızıyla geçen T cisimlerinin yere çarpma hızları oranı $v_T / v_S$ kaçtır?",
+    "options": ["1", "2", "4", "$\\sqrt{2}$"],
+    "answerIndex": 1,
+    "hint": "T'nin hem yüksekliği 4 kat hem başlangıç hızının karesi 4 kat büyüktür → $v_{\\text{son}}^2$ 4 kat artar!",
+    "explanation": "$v_T^2 = (2v)^2 + 2g(4h) = 4(v^2 + 2gh) = 4 v_S^2 \\Rightarrow v_T / v_S = 2$."
+  }
+}

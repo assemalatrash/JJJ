@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "6.2",
+  "gameType": "equation_builder",
+  "unitKey": "G10-FIZ-U2",
+  "title": "Formül ve Birim Kapısı (Equation Builder)",
+  "subtitle": "Sembol ve birim kartlarını doğru yuvalara yerleştirerek 6 enerji kapısını aç!",
+  "simLink": "../labs/work-power-lab.html",
+  "simLabel": "🔬 İş & Güç Laboratuvarında Test Et",
+  "gates": [
+    {
+      "id": "G1",
+      "name": "Kapı 1 — Fiziksel İş Yasası",
+      "prompt": "Sabit net kuvvetin yatay yolda yaptığı işi ($W$) veren bağıntıyı kur:",
+      "parts": ["W =", { "ans": "F_net" }, "·", { "ans": "Δx" }],
+      "tiles": ["F_net", "Δx", "t", "m", "v"],
+      "explanation": "Fizikte yapılan iş, net kuvvet ile yer değiştirmenin çarpımına eşittir: $W = F_{\\text{net}} \\cdot \\Delta x$."
+    },
+    {
+      "id": "G2",
+      "name": "Kapı 2 — İşin SI Birim Eşdeğeri",
+      "prompt": "1 Joule (J) enerji biriminin temel kuvvet ve uzunluk birimleri cinsinden eşitini kur:",
+      "parts": ["1 J =", { "ans": "1 N" }, "·", { "ans": "1 m" }],
+      "tiles": ["1 N", "1 m", "1 s", "1 kg", "1 W"],
+      "explanation": "$W = F \\cdot \\Delta x$ bağıntısından $1\\text{ J} = 1\\text{ N}\\cdot\\text{m}$ elde edilir."
+    },
+    {
+      "id": "G3",
+      "name": "Kapı 3 — Ortalama Güç Formülü",
+      "prompt": "Birim zamanda yapılan işi (Güç, $P$) veren formülü kur:",
+      "parts": ["P =", { "ans": "W" }, "/", { "ans": "t" }],
+      "tiles": ["W", "t", "F", "h", "g"],
+      "explanation": "Güç, yapılan işin geçen süreye bölünmesiyle bulunur: $P = W / t$."
+    },
+    {
+      "id": "G4",
+      "name": "Kapı 4 — Gücün SI Birim Eşdeğeri",
+      "prompt": "1 Watt (W) güç biriminin joule ve saniye cinsinden eşitini kur:",
+      "parts": ["1 W =", { "ans": "1 J" }, "/", { "ans": "1 s" }],
+      "tiles": ["1 J", "1 s", "1 N", "1 m", "1 kg"],
+      "explanation": "Saniyede 1 joule iş yapıldığında harcanan güç $1\\text{ W} = 1\\text{ J/s}$ olur."
+    },
+    {
+      "id": "G5",
+      "name": "Kapı 5 — Yer Çekimi Potansiyel Enerjisi",
+      "prompt": "Yerden $h$ yüksekliğindeki $m$ kütleli cismin potansiyel enerjisini ($E_p$) kur:",
+      "parts": ["E_p =", { "ans": "m" }, "·", { "ans": "g" }, "·", { "ans": "h" }],
+      "tiles": ["m", "g", "h", "v²", "t"],
+      "explanation": "Yer çekimi potansiyel enerjisi $E_p = m \\cdot g \\cdot h$ bağıntısıyla hesaplanır."
+    },
+    {
+      "id": "G6",
+      "name": "Kapı 6 — Öteleme Kinetik Enerjisi",
+      "prompt": "$v$ süratiyle hareket eden $m$ kütleli cismin kinetik enerjisini ($E_k$) kur:",
+      "parts": ["E_k = ½ ·", { "ans": "m" }, "·", { "ans": "v²" }],
+      "tiles": ["m", "v²", "h", "g", "F"],
+      "explanation": "Öteleme kinetik enerjisi kütle ve süratin karesiyle doğru orantılıdır: $E_k = \\frac{1}{2}mv^2$."
+    }
+  ]
+}

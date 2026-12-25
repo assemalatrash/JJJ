@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Enerji Kurtarma Ekonomisi — JJJ Platform</title>
+  <link rel="stylesheet" href="../vendor/katex/katex.min.css" />
+  <style>
+    :root { --bg:#071022; --panel:#0f1b33; --border:#253a63; --text:#f8fafc; --muted:#94a3b8; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; padding: 12px; font-family: 'Segoe UI', system-ui, sans-serif;
+      background: radial-gradient(circle at top left, #0c2e4a 0%, var(--bg) 65%);
+      color: var(--text); min-height: 100vh;
+    }
+    [data-datasaver="1"] body { background: var(--bg); }
+    [data-datasaver="1"] * { animation: none !important; transition: none !important; }
+    .wrap { max-width: 920px; margin: 0 auto; display: grid; gap: 12px; }
+    .topbar {
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;
+      background: var(--panel); border: 1.5px solid var(--border); border-radius: 14px; padding: 10px 14px;
+    }
+    .pill {
+      background: #1e293b; border: 1.5px solid #334155; color: #e2e8f0;
+      padding: 6px 11px; border-radius: 999px; font-size: 0.8rem; font-weight: 800; cursor: pointer;
+    }
+    .pill.active { border-color: #10b981; color: #a7f3d0; background: rgba(16,185,129,0.16); }
+    .hud { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+    @media (max-width: 600px) { .hud { grid-template-columns: repeat(2, 1fr); } }
+    .stat {
+      background: var(--panel); border: 1.5px solid var(--border); border-radius: 12px;
+      padding: 8px 10px; text-align: center;
+    }
+    .stat small { display: block; font-size: 0.7rem; color: var(--muted); font-weight: 800; }
+    .stat strong { font-size: 1.15rem; font-weight: 900; color: #fbbf24; }
+
+    .grid { display: grid; grid-template-columns: 1.45fr 0.9fr; gap: 12px; align-items: start; }
+    @media (max-width: 780px) { .grid { grid-template-columns: 1fr; } }
+    .card {
+      background: linear-gradient(180deg, #132240 0%, #0f1b33 100%);
+      border: 1.5px solid var(--border); border-radius: 16px; padding: 16px;
+    }
+    .shop-btn {
+      width: 100%; padding: 11px 12px; margin-bottom: 9px; border-radius: 12px;
+      background: #16233d; border: 1.5px solid #38bdf8; color: var(--text);
+      font-weight: 800; font-size: 0.88rem; cursor: pointer; text-align: left;
+      display: flex; justify-content: space-between; align-items: center;
+    }
+    .shop-btn:disabled { opacity: 0.45; cursor: not-allowed; }
+    .opts { display: grid; gap: 9px; margin-top: 12px; }
+    .opt-btn {
+      width: 100%; min-height: 54px; padding: 11px 14px; text-align: left;
+      background: #16233d; border: 2px solid #334155; border-radius: 13px;
+      color: var(--text); font-size: 0.98rem; font-weight: 700; cursor: pointer;
+      display: flex; align-items: center; gap: 10px;
+    }
+    .opt-btn:hover:not(:disabled) { border-color: #38bdf8; }
+    .opt-btn.ok { border-color: #10b981; background: rgba(16,185,129,0.2); }
+    .opt-btn.err { border-color: #f43f5e; background: rgba(244,63,94,0.2); }
+    .opt-btn.elim { opacity: 0.25; text-decoration: line-through; pointer-events: none; }
+    .k-badge {
+      width: 28px; height: 28px; border-radius: 8px; background: #0f172a; border: 1px solid #475569;
+      display: inline-flex; align-items: center; justify-content: center; font-weight: 900; font-size: 0.82rem; flex-shrink: 0;
+    }
+    .hint-box {
+      background: rgba(245,158,11,0.14); border-left: 4px solid #f59e0b;
+      padding: 9px 12px; border-radius: 0 10px 10px 0; font-size: 0.88rem; margin-top: 10px; display: none;
+    }
+    .fb { margin-top: 12px; padding: 11px 13px; border-radius: 12px; font-size: 0.9rem; line-height: 1.5; display: none; }
+    .fb.show { display: block; }
+    .fb.ok { background: rgba(16,185,129,0.16); border: 1.5px solid #10b981; color: #d1fae5; }
+    .fb.err { background: rgba(244,63,94,0.16); border: 1.5px solid #f43f5e; color: #ffe4e6; }
+    .win-box {
+      text-align: center; padding: 20px; border-radius: 16px;
+      background: rgba(16,185,129,0.14); border: 2px solid #10b981; display: none;
+    }
+    .win-box.show { display: block; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div>
+        <strong id="gTitle" style="font-size:1.06rem;color:#7dd3fc;">🛡️ Enerji İstasyonu Kurtarma</strong>
+        <div id="gSub" style="font-size:0.78rem;color:var(--muted);">Enerji kredisi kazan, Kalkan & İpucu satın al ve istasyonu %100'e çıkar!</div>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <button type="button" class="pill" data-jjj-datasaver-btn="1">⚡ Veri Tasarrufu</button>
+        <button type="button" class="pill" id="btnReset">↺ Yeniden</button>
+      </div>
+    </div>
+
+    <div class="hud">
+      <div class="stat"><small>İSTASYON GÜCÜ</small><strong id="stPower" style="color:#34d399;">%0</strong></div>
+      <div class="stat"><small>ENERJİ KREDİSİ</small><strong id="stCred">25 ⚡</strong></div>
+      <div class="stat"><small>TAKIM KALKANI</small><strong id="stShield" style="color:#60a5fa;">0 🛡️</strong></div>
+      <div class="stat"><small>SEKTÖR</small><strong id="stSec" style="color:#e2e8f0;">1 / 6</strong></div>
+    </div>
+
+    <div class="grid" id="playGrid">
+      <div class="card">
+        <div id="secName" style="font-size:0.82rem;font-weight:900;color:#fbbf24;margin-bottom:6px;"></div>
+        <div id="qText" style="font-size:1.05rem;font-weight:800;line-height:1.55;">Yükleniyor…</div>
+        <div class="hint-box" id="hintBox"></div>
+        <div class="opts" id="optsWrap"></div>
+        <div class="fb" id="fbBox"></div>
+      </div>
+
+      <div class="card">
+        <div style="font-weight:900;color:#7dd3fc;margin-bottom:8px;">🏪 Takım Destek Marketi</div>
+        <div style="font-size:0.8rem;color:var(--muted);margin-bottom:10px;">Kazandığın Enerji Kredileriyle (⚡) stratejik araçlar satın al:</div>
+        <button type="button" class="shop-btn" id="buyShield">
+          <span>🛡️ Takım Kalkanı<br><small style="color:#94a3b8;font-weight:600;">Sonraki hata cezasını engeller</small></span>
+          <span style="color:#fbbf24;">25 ⚡</span>
+        </button>
+        <button type="button" class="shop-btn" id="buyHint">
+          <span>💡 Bilim İpucu Aç<br><small style="color:#94a3b8;font-weight:600;">Bu sorunun formülünü gösterir</small></span>
+          <span style="color:#fbbf24;">20 ⚡</span>
+        </button>
+        <button type="button" class="shop-btn" id="buy5050">
+          <span>✂️ %50 Şık Eleme<br><small style="color:#94a3b8;font-weight:600;">2 yanlış seçeneği eler</small></span>
+          <span style="color:#fbbf24;">30 ⚡</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="win-box" id="winBox"></div>
+  </div>
+
+  <script src="../vendor/katex/katex.min.js"></script>
+  <script src="../js/config.js"></script>
+  <script src="../js/jjj-game-hub.js"></script>
+  <script>
+    (async function () {
+      const qs = new URLSearchParams(location.search);
+      const dataUrl = qs.get("data") || "../data/games/g10-fiz-u2-rescue.json";
+      const roomCode = (qs.get("room") || "").trim().toUpperCase();
+      const playerNick = qs.get("nick") || "Kâşif";
+      const lockedTeam = qs.get("team") || "micro_economy_rescue";
+
+      const cfg = await JJJGameHub.loadGameConfig(dataUrl);
+      document.getElementById("gTitle").textContent = "🛡️ " + cfg.title;
+      document.getElementById("gSub").textContent = cfg.subtitle || "";
+
+      const missions = cfg.missions || [];
+      let idx = 0, credits = Number(cfg.startCredits ?? 25), shields = 0, power = 0, correct = 0, mistakes = 0;
+      let hintUsedThisQ = false, elimUsedThisQ = false;
+      const startTime = Date.now();
+
+      function updateHud() {
+        document.getElementById("stPower").textContent = `%${Math.min(100, Math.round(power))}`;
+        document.getElementById("stCred").textContent = `${credits} ⚡`;
+        document.getElementById("stShield").textContent = `${shields} 🛡️`;
+        document.getElementById("stSec").textContent = `${Math.min(idx + 1, missions.length)} / ${missions.length}`;
+        document.getElementById("buyShield").disabled = credits < 25;
+        document.getElementById("buyHint").disabled = credits < 20 || hintUsedThisQ;
+        document.getElementById("buy5050").disabled = credits < 30 || elimUsedThisQ;
+      }
+
+      function renderMission() {
+        if (idx >= missions.length) { finish(); return; }
+        hintUsedThisQ = false; elimUsedThisQ = false;
+        const m = missions[idx];
+        document.getElementById("secName").textContent = m.sector || `Sektör ${idx + 1}`;
+        document.getElementById("qText").innerHTML = JJJGameHub.renderMath(m.prompt);
+        document.getElementById("hintBox").style.display = "none";
+        document.getElementById("fbBox").className = "fb";
+        const wrap = document.getElementById("optsWrap");
+        wrap.innerHTML = "";
+        m.options.forEach((opt, i) => {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "opt-btn";
+          btn.dataset.idx = i;
+          btn.innerHTML = `<span class="k-badge">${i + 1}</span><span>${JJJGameHub.renderMath(opt)}</span>`;
+          btn.onclick = () => pick(m, i, btn);
+          wrap.appendChild(btn);
+        });
+        updateHud();
+        JJJGameHub.autoResize();
+      }
+
+      function pick(m, i, btn) {
+        document.querySelectorAll(".opt-btn").forEach(b => b.disabled = true);
+        const fb = document.getElementById("fbBox");
+        if (i === m.answerIndex) {
+          btn.classList.add("ok");
+          correct++;
+          credits += 25;
+          power += 100 / (missions.length || 1);
+          JJJGameHub.MicroSFX.ok();
+          fb.className = "fb show ok";
+          fb.innerHTML = `✅ <strong>Sektör kurtarıldı! (+25 ⚡)</strong> ${JJJGameHub.renderMath(m.explanation || "")}`;
+          JJJGameHub.reportStep(idx + 1, missions.length);
+        } else {
+          btn.classList.add("err");
+          mistakes++;
+          JJJGameHub.MicroSFX.err();
+          if (shields > 0) {
+            shields--;
+            fb.className = "fb show err";
+            fb.innerHTML = `🛡️ <strong>Takım Kalkanı hasarı engelledi!</strong> ${JJJGameHub.renderMath(m.explanation || "")}`;
+          } else {
+            credits = Math.max(0, credits - 10);
+            fb.className = "fb show err";
+            fb.innerHTML = `❌ <strong>Enerji kaybı (−10 ⚡)!</strong> ${JJJGameHub.renderMath(m.explanation || "")}`;
+          }
+        }
+        updateHud();
+        idx++;
+        setTimeout(renderMission, 1450);
+      }
+
+      document.getElementById("buyShield").onclick = () => {
+        if (credits < 25) return;
+        credits -= 25; shields++;
+        JJJGameHub.MicroSFX.tap(); updateHud();
+      };
+      document.getElementById("buyHint").onclick = () => {
+        if (credits < 20 || hintUsedThisQ || !missions[idx]) return;
+        credits -= 20; hintUsedThisQ = true;
+        const hb = document.getElementById("hintBox");
+        hb.innerHTML = `💡 <strong>Bilim İpucu:</strong> ${JJJGameHub.renderMath(missions[idx].hint || "")}`;
+        hb.style.display = "block";
+        JJJGameHub.MicroSFX.tap(); updateHud();
+      };
+      document.getElementById("buy5050").onclick = () => {
+        if (credits < 30 || elimUsedThisQ || !missions[idx]) return;
+        credits -= 30; elimUsedThisQ = true;
+        const ans = missions[idx].answerIndex;
+        const wrongBtns = Array.from(document.querySelectorAll(".opt-btn")).filter(b => Number(b.dataset.idx) !== ans);
+        wrongBtns.slice(0, 2).forEach(b => b.classList.add("elim"));
+        JJJGameHub.MicroSFX.tap(); updateHud();
+      };
+
+      function finish() {
+        document.getElementById("playGrid").style.display = "none";
+        const score = Math.round((correct / (missions.length || 1)) * 100);
+        const dur = Math.round((Date.now() - startTime) / 1000);
+        JJJGameHub.MicroSFX.win();
+        const rew = JJJGameHub.reportGameComplete({
+          gameType: "micro_economy_rescue",
+          unitKey: cfg.unitKey,
+          score,
+          correct,
+          total: missions.length,
+          mistakes,
+          missionsDone: correct,
+          totalMissions: missions.length,
+          durationSec: dur,
+          roomCode,
+          nickname: playerNick,
+          team: lockedTeam,
+          summary: `İstasyon %${Math.round(power)} güçle kurtarıldı!`
+        });
+        const wb = document.getElementById("winBox");
+        wb.className = "win-box show";
+        wb.innerHTML = `
+          <h2 style="margin:0 0 6px;color:#34d399;">🚀 Kurtarma Görevi Tamamlandı!</h2>
+          <div style="font-weight:800;margin-bottom:8px;">İstasyon Gücü: %${Math.round(power)} • Kalan Kredi: ${credits} ⚡ • +${rew.xp} XP • +${rew.coins} 🪙</div>
+          ${rew.gift ? `<img src="../${rew.gift.img}" alt="${rew.gift.name}" style="width:68px;height:68px;object-fit:contain;margin:6px auto;display:block;" /><div style="font-size:0.85rem;color:#fde68a;">🎁 Hediye Rozet: <strong>${rew.gift.name}</strong></div>` : ""}
+        `;
+        JJJGameHub.autoResize();
+      }
+
+      window.addEventListener("keydown", ev => {
+        if (["1", "2", "3", "4"].includes(ev.key)) {
+          const b = document.querySelector(`.opt-btn[data-idx="${Number(ev.key) - 1}"]`);
+          if (b && !b.disabled && !b.classList.contains("elim")) b.click();
+        }
+      });
+
+      document.getElementById("btnReset").onclick = () => location.reload();
+      renderMission();
+    })();
+  </script>
+</body>
+</html>

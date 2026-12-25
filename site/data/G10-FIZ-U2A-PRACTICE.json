@@ -17,14 +17,75 @@
       "badge": "Senaryo Pratik 1",
       "title": "Basamaklı F–x Toplam İş",
       "funIntro": "Bebek arabasının 3 aşamasında yapılan net işi bul!",
-      "svgHtml": "<svg viewBox=\"0 0 600 185\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"185\" rx=\"14\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/>\n  <text x=\"300\" y=\"24\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"800\" font-size=\"13.5\">Bebek Arabası — 3 Aşamalı Kuvvet Uygulaması (0–45 m)</text>\n  <line x1=\"40\" y1=\"126\" x2=\"560\" y2=\"126\" stroke=\"#64748b\" stroke-width=\"3.5\"/>\n  <rect x=\"55\" y=\"126\" width=\"160\" height=\"10\" fill=\"#2563eb\"/>\n  <rect x=\"215\" y=\"126\" width=\"215\" height=\"10\" fill=\"#16a34a\"/>\n  <rect x=\"430\" y=\"126\" width=\"110\" height=\"10\" fill=\"#ef4444\"/>\n  <g font-weight=\"800\" font-size=\"11.5\" text-anchor=\"middle\">\n    <text x=\"135\" y=\"62\" fill=\"#1d4ed8\">1. Aşama: +20 N</text><text x=\"135\" y=\"80\" fill=\"#334155\">15 m (Aynı yön →)</text>\n    <text x=\"322\" y=\"62\" fill=\"#15803d\">2. Aşama: +10 N</text><text x=\"322\" y=\"80\" fill=\"#334155\">20 m (Aynı yön →)</text>\n    <text x=\"485\" y=\"62\" fill=\"#b91c1c\">3. Aşama: −10 N</text><text x=\"485\" y=\"80\" fill=\"#334155\">10 m (← Zıt yön)</text>\n    <text x=\"55\" y=\"156\" fill=\"#475569\">0 m</text><text x=\"215\" y=\"156\" fill=\"#475569\">15 m</text><text x=\"430\" y=\"156\" fill=\"#475569\">35 m</text><text x=\"540\" y=\"156\" fill=\"#475569\">45 m</text>\n  </g>\n  <text x=\"300\" y=\"174\" text-anchor=\"middle\" fill=\"#475569\" font-size=\"11\" font-weight=\"700\">Hareket yönü daima +x yönündedir.</text>\n</svg>",
+      "svgHtml": "<svg viewBox=\"0 0 700 265\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:700px;display:block;margin:auto;font-family:system-ui,sans-serif;\">\n  <defs>\n    <marker id=\"arB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L9 5L0 9z\" fill=\"#2563eb\"/></marker>\n    <marker id=\"arG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L9 5L0 9z\" fill=\"#059669\"/></marker>\n    <marker id=\"arR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L9 5L0 9z\" fill=\"#dc2626\"/></marker>\n    <marker id=\"arK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L9 5L0 9z\" fill=\"#334155\"/></marker>\n    <linearGradient id=\"bgS\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#f8fafc\"/><stop offset=\"100%\" stop-color=\"#eff6ff\"/></linearGradient>\n  </defs>\n  <rect width=\"700\" height=\"265\" rx=\"16\" fill=\"url(#bgS)\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <text x=\"350\" y=\"26\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"800\" fill=\"#0f172a\">Bebek Arabası — 3 Aşamalı Kuvvet ve Yer Değiştirme (0–45 m)</text>\n\n  <!-- Stage Cards -->\n  <rect x=\"34\" y=\"42\" width=\"186\" height=\"58\" rx=\"10\" fill=\"#dbeafe\" stroke=\"#3b82f6\" stroke-width=\"1.5\"/>\n  <text x=\"127\" y=\"61\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#1d4ed8\">1. Aşama: F₁ = +20 N</text>\n  <text x=\"127\" y=\"79\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e3a8a\">Δx₁ = 15 m (Aynı yön →)</text>\n  <text x=\"127\" y=\"94\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#2563eb\">W₁ = +300 J</text>\n\n  <rect x=\"234\" y=\"42\" width=\"224\" height=\"58\" rx=\"10\" fill=\"#d1fae5\" stroke=\"#10b981\" stroke-width=\"1.5\"/>\n  <text x=\"346\" y=\"61\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#047857\">2. Aşama: F₂ = +10 N</text>\n  <text x=\"346\" y=\"79\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#065f46\">Δx₂ = 20 m (Aynı yön →)</text>\n  <text x=\"346\" y=\"94\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#059669\">W₂ = +200 J</text>\n\n  <rect x=\"472\" y=\"42\" width=\"194\" height=\"58\" rx=\"10\" fill=\"#ffe4e6\" stroke=\"#f43f5e\" stroke-width=\"1.5\"/>\n  <text x=\"569\" y=\"61\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#be123c\">3. Aşama: F₃ = −10 N</text>\n  <text x=\"569\" y=\"79\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#881337\">Δx₃ = 10 m (← Zıt yön)</text>\n  <text x=\"569\" y=\"94\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\">W₃ = −100 J</text>\n\n  <!-- Stroller 1 (push right +20N) -->\n  <g transform=\"translate(88, 128)\">\n    <path d=\"M8,28 L42,28 L48,10 L18,10 Z\" fill=\"#3b82f6\" stroke=\"#1e40af\" stroke-width=\"1.8\"/>\n    <path d=\"M18,10 Q28,-4 44,10\" fill=\"#93c5fd\" stroke=\"#1e40af\" stroke-width=\"1.5\"/>\n    <line x1=\"8\" y1=\"28\" x2=\"-4\" y2=\"8\" stroke=\"#1e293b\" stroke-width=\"2.5\"/>\n    <circle cx=\"14\" cy=\"34\" r=\"6\" fill=\"#334155\" stroke=\"#cbd5e1\" stroke-width=\"2\"/>\n    <circle cx=\"38\" cy=\"34\" r=\"6\" fill=\"#334155\" stroke=\"#cbd5e1\" stroke-width=\"2\"/>\n    <line x1=\"52\" y1=\"20\" x2=\"106\" y2=\"20\" stroke=\"#2563eb\" stroke-width=\"3.5\" marker-end=\"url(#arB)\"/>\n    <text x=\"78\" y=\"13\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#1d4ed8\">+20 N</text>\n  </g>\n\n  <!-- Stroller 2 (push right +10N) -->\n  <g transform=\"translate(310, 128)\">\n    <path d=\"M8,28 L42,28 L48,10 L18,10 Z\" fill=\"#10b981\" stroke=\"#065f46\" stroke-width=\"1.8\"/>\n    <path d=\"M18,10 Q28,-4 44,10\" fill=\"#6ee7b7\" stroke=\"#065f46\" stroke-width=\"1.5\"/>\n    <line x1=\"8\" y1=\"28\" x2=\"-4\" y2=\"8\" stroke=\"#1e293b\" stroke-width=\"2.5\"/>\n    <circle cx=\"14\" cy=\"34\" r=\"6\" fill=\"#334155\" stroke=\"#cbd5e1\" stroke-width=\"2\"/>\n    <circle cx=\"38\" cy=\"34\" r=\"6\" fill=\"#334155\" stroke=\"#cbd5e1\" stroke-width=\"2\"/>\n    <line x1=\"52\" y1=\"20\" x2=\"90\" y2=\"20\" stroke=\"#059669\" stroke-width=\"3.2\" marker-end=\"url(#arG)\"/>\n    <text x=\"72\" y=\"13\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#047857\">+10 N</text>\n  </g>\n\n  <!-- Stroller 3 (braking left -10N while moving right) -->\n  <g transform=\"translate(550, 128)\">\n    <path d=\"M8,28 L42,28 L48,10 L18,10 Z\" fill=\"#f43f5e\" stroke=\"#9f1239\" stroke-width=\"1.8\"/>\n    <path d=\"M18,10 Q28,-4 44,10\" fill=\"#fda4af\" stroke=\"#9f1239\" stroke-width=\"1.5\"/>\n    <line x1=\"8\" y1=\"28\" x2=\"-4\" y2=\"8\" stroke=\"#1e293b\" stroke-width=\"2.5\"/>\n    <circle cx=\"14\" cy=\"34\" r=\"6\" fill=\"#334155\" stroke=\"#cbd5e1\" stroke-width=\"2\"/>\n    <circle cx=\"38\" cy=\"34\" r=\"6\" fill=\"#334155\" stroke=\"#cbd5e1\" stroke-width=\"2\"/>\n    <line x1=\"-2\" y1=\"20\" x2=\"-42\" y2=\"20\" stroke=\"#dc2626\" stroke-width=\"3.2\" marker-end=\"url(#arR)\"/>\n    <text x=\"-22\" y=\"13\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#be123c\">−10 N</text>\n  </g>\n\n  <!-- Ground track with graduated segments -->\n  <line x1=\"40\" y1=\"176\" x2=\"660\" y2=\"176\" stroke=\"#334155\" stroke-width=\"3\"/>\n  <rect x=\"50\" y=\"177\" width=\"180\" height=\"10\" rx=\"3\" fill=\"#3b82f6\"/>\n  <rect x=\"230\" y=\"177\" width=\"240\" height=\"10\" rx=\"3\" fill=\"#10b981\"/>\n  <rect x=\"470\" y=\"177\" width=\"160\" height=\"10\" rx=\"3\" fill=\"#f43f5e\"/>\n\n  <!-- Distance ticks -->\n  <g font-size=\"12\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"middle\">\n    <line x1=\"50\" y1=\"170\" x2=\"50\" y2=\"195\" stroke=\"#334155\" stroke-width=\"2\"/>\n    <text x=\"50\" y=\"212\">0 m</text>\n    <line x1=\"230\" y1=\"170\" x2=\"230\" y2=\"195\" stroke=\"#334155\" stroke-width=\"2\"/>\n    <text x=\"230\" y=\"212\">15 m</text>\n    <line x1=\"470\" y1=\"170\" x2=\"470\" y2=\"195\" stroke=\"#334155\" stroke-width=\"2\"/>\n    <text x=\"470\" y=\"212\">35 m</text>\n    <line x1=\"630\" y1=\"170\" x2=\"630\" y2=\"195\" stroke=\"#334155\" stroke-width=\"2\"/>\n    <text x=\"630\" y=\"212\">45 m</text>\n  </g>\n\n  <!-- Motion Direction Arrow -->\n  <line x1=\"230\" y1=\"240\" x2=\"470\" y2=\"240\" stroke=\"#334155\" stroke-width=\"2.5\" stroke-dasharray=\"6,4\" marker-end=\"url(#arK)\"/>\n  <text x=\"350\" y=\"234\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#334155\">Hareket Yönü (+x)</text>\n</svg>",
       "activity": {
-        "type": "numeric",
-        "prompt": "20 N (15 m), 10 N (20 m) ve zıt yönde 10 N (10 m) uygulandığında toplam iş kaç J'dur?",
-        "answer": 400,
-        "tolerance": 0.5,
-        "explanation": "300 + 200 − 100 = 400 J."
-      }
+        "type": "stepProof3",
+        "title": "Senaryo Alıştırması — Bebek Arabası Net İş",
+        "story": "Anne bebek arabasını 1. aşamada +300 J, 2. aşamada +200 J, 3. aşamada ise zıt kuvvetle −100 J iş yaparak itiyor.",
+        "prompt": "0–45 m aralığında yapılan toplam net işi (W_net) 3 adımda hesaplayınız.",
+        "svgHtml": "<svg viewBox=\"0 0 700 265\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:700px;display:block;margin:auto;font-family:system-ui,sans-serif;\">\n  <defs>\n    <marker id=\"arB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L9 5L0 9z\" fill=\"#2563eb\"/></marker>\n    <marker id=\"arG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L9 5L0 9z\" fill=\"#059669\"/></marker>\n    <marker id=\"arR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L9 5L0 9z\" fill=\"#dc2626\"/></marker>\n    <marker id=\"arK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L9 5L0 9z\" fill=\"#334155\"/></marker>\n    <linearGradient id=\"bgS\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#f8fafc\"/><stop offset=\"100%\" stop-color=\"#eff6ff\"/></linearGradient>\n  </defs>\n  <rect width=\"700\" height=\"265\" rx=\"16\" fill=\"url(#bgS)\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <text x=\"350\" y=\"26\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"800\" fill=\"#0f172a\">Bebek Arabası — 3 Aşamalı Kuvvet ve Yer Değiştirme (0–45 m)</text>\n\n  <!-- Stage Cards -->\n  <rect x=\"34\" y=\"42\" width=\"186\" height=\"58\" rx=\"10\" fill=\"#dbeafe\" stroke=\"#3b82f6\" stroke-width=\"1.5\"/>\n  <text x=\"127\" y=\"61\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#1d4ed8\">1. Aşama: F₁ = +20 N</text>\n  <text x=\"127\" y=\"79\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e3a8a\">Δx₁ = 15 m (Aynı yön →)</text>\n  <text x=\"127\" y=\"94\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#2563eb\">W₁ = +300 J</text>\n\n  <rect x=\"234\" y=\"42\" width=\"224\" height=\"58\" rx=\"10\" fill=\"#d1fae5\" stroke=\"#10b981\" stroke-width=\"1.5\"/>\n  <text x=\"346\" y=\"61\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#047857\">2. Aşama: F₂ = +10 N</text>\n  <text x=\"346\" y=\"79\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#065f46\">Δx₂ = 20 m (Aynı yön →)</text>\n  <text x=\"346\" y=\"94\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#059669\">W₂ = +200 J</text>\n\n  <rect x=\"472\" y=\"42\" width=\"194\" height=\"58\" rx=\"10\" fill=\"#ffe4e6\" stroke=\"#f43f5e\" stroke-width=\"1.5\"/>\n  <text x=\"569\" y=\"61\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#be123c\">3. Aşama: F₃ = −10 N</text>\n  <text x=\"569\" y=\"79\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#881337\">Δx₃ = 10 m (← Zıt yön)</text>\n  <text x=\"569\" y=\"94\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\">W₃ = −100 J</text>\n\n  <!-- Stroller 1 (push right +20N) -->\n  <g transform=\"translate(88, 128)\">\n    <path d=\"M8,28 L42,28 L48,10 L18,10 Z\" fill=\"#3b82f6\" stroke=\"#1e40af\" stroke-width=\"1.8\"/>\n    <path d=\"M18,10 Q28,-4 44,10\" fill=\"#93c5fd\" stroke=\"#1e40af\" stroke-width=\"1.5\"/>\n    <line x1=\"8\" y1=\"28\" x2=\"-4\" y2=\"8\" stroke=\"#1e293b\" stroke-width=\"2.5\"/>\n    <circle cx=\"14\" cy=\"34\" r=\"6\" fill=\"#334155\" stroke=\"#cbd5e1\" stroke-width=\"2\"/>\n    <circle cx=\"38\" cy=\"34\" r=\"6\" fill=\"#334155\" stroke=\"#cbd5e1\" stroke-width=\"2\"/>\n    <line x1=\"52\" y1=\"20\" x2=\"106\" y2=\"20\" stroke=\"#2563eb\" stroke-width=\"3.5\" marker-end=\"url(#arB)\"/>\n    <text x=\"78\" y=\"13\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#1d4ed8\">+20 N</text>\n  </g>\n\n  <!-- Stroller 2 (push right +10N) -->\n  <g transform=\"translate(310, 128)\">\n    <path d=\"M8,28 L42,28 L48,10 L18,10 Z\" fill=\"#10b981\" stroke=\"#065f46\" stroke-width=\"1.8\"/>\n    <path d=\"M18,10 Q28,-4 44,10\" fill=\"#6ee7b7\" stroke=\"#065f46\" stroke-width=\"1.5\"/>\n    <line x1=\"8\" y1=\"28\" x2=\"-4\" y2=\"8\" stroke=\"#1e293b\" stroke-width=\"2.5\"/>\n    <circle cx=\"14\" cy=\"34\" r=\"6\" fill=\"#334155\" stroke=\"#cbd5e1\" stroke-width=\"2\"/>\n    <circle cx=\"38\" cy=\"34\" r=\"6\" fill=\"#334155\" stroke=\"#cbd5e1\" stroke-width=\"2\"/>\n    <line x1=\"52\" y1=\"20\" x2=\"90\" y2=\"20\" stroke=\"#059669\" stroke-width=\"3.2\" marker-end=\"url(#arG)\"/>\n    <text x=\"72\" y=\"13\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#047857\">+10 N</text>\n  </g>\n\n  <!-- Stroller 3 (braking left -10N while moving right) -->\n  <g transform=\"translate(550, 128)\">\n    <path d=\"M8,28 L42,28 L48,10 L18,10 Z\" fill=\"#f43f5e\" stroke=\"#9f1239\" stroke-width=\"1.8\"/>\n    <path d=\"M18,10 Q28,-4 44,10\" fill=\"#fda4af\" stroke=\"#9f1239\" stroke-width=\"1.5\"/>\n    <line x1=\"8\" y1=\"28\" x2=\"-4\" y2=\"8\" stroke=\"#1e293b\" stroke-width=\"2.5\"/>\n    <circle cx=\"14\" cy=\"34\" r=\"6\" fill=\"#334155\" stroke=\"#cbd5e1\" stroke-width=\"2\"/>\n    <circle cx=\"38\" cy=\"34\" r=\"6\" fill=\"#334155\" stroke=\"#cbd5e1\" stroke-width=\"2\"/>\n    <line x1=\"-2\" y1=\"20\" x2=\"-42\" y2=\"20\" stroke=\"#dc2626\" stroke-width=\"3.2\" marker-end=\"url(#arR)\"/>\n    <text x=\"-22\" y=\"13\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#be123c\">−10 N</text>\n  </g>\n\n  <!-- Ground track with graduated segments -->\n  <line x1=\"40\" y1=\"176\" x2=\"660\" y2=\"176\" stroke=\"#334155\" stroke-width=\"3\"/>\n  <rect x=\"50\" y=\"177\" width=\"180\" height=\"10\" rx=\"3\" fill=\"#3b82f6\"/>\n  <rect x=\"230\" y=\"177\" width=\"240\" height=\"10\" rx=\"3\" fill=\"#10b981\"/>\n  <rect x=\"470\" y=\"177\" width=\"160\" height=\"10\" rx=\"3\" fill=\"#f43f5e\"/>\n\n  <!-- Distance ticks -->\n  <g font-size=\"12\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"middle\">\n    <line x1=\"50\" y1=\"170\" x2=\"50\" y2=\"195\" stroke=\"#334155\" stroke-width=\"2\"/>\n    <text x=\"50\" y=\"212\">0 m</text>\n    <line x1=\"230\" y1=\"170\" x2=\"230\" y2=\"195\" stroke=\"#334155\" stroke-width=\"2\"/>\n    <text x=\"230\" y=\"212\">15 m</text>\n    <line x1=\"470\" y1=\"170\" x2=\"470\" y2=\"195\" stroke=\"#334155\" stroke-width=\"2\"/>\n    <text x=\"470\" y=\"212\">35 m</text>\n    <line x1=\"630\" y1=\"170\" x2=\"630\" y2=\"195\" stroke=\"#334155\" stroke-width=\"2\"/>\n    <text x=\"630\" y=\"212\">45 m</text>\n  </g>\n\n  <!-- Motion Direction Arrow -->\n  <line x1=\"230\" y1=\"240\" x2=\"470\" y2=\"240\" stroke=\"#334155\" stroke-width=\"2.5\" stroke-dasharray=\"6,4\" marker-end=\"url(#arK)\"/>\n  <text x=\"350\" y=\"234\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#334155\">Hareket Yönü (+x)</text>\n</svg>",
+        "formulaParts": [
+          "W_net = ",
+          {
+            "ans": "W₁"
+          },
+          " + ",
+          {
+            "ans": "W₂"
+          },
+          " + ",
+          {
+            "ans": "W₃"
+          }
+        ],
+        "tiles": [
+          "W₁",
+          "W₂",
+          "W₃",
+          "F",
+          "t"
+        ],
+        "subParts": [
+          "W_net = ",
+          {
+            "ans": 300
+          },
+          " + ",
+          {
+            "ans": 200
+          },
+          " + (",
+          {
+            "ans": -100
+          },
+          ")"
+        ],
+        "finalPrefix": "W_net =",
+        "allowSign": true,
+        "finalAnswer": 400,
+        "finalUnit": "J",
+        "unitOptions": [
+          "J",
+          "W",
+          "N",
+          "m",
+          "s",
+          "kg"
+        ],
+        "explanation": "W_net = 300 + 200 − 100 = +400 J bulunur."
+      },
+      "ideaCards": [
+        {
+          "icon": "🧭",
+          "title": "İşaret Kontrolü",
+          "text": "1. ve 2. aşamada kuvvet hareketle aynı yönde ($+W$), 3. aşamada zıt yöndedir ($-W$)."
+        },
+        {
+          "icon": "➕",
+          "title": "Net İş",
+          "text": "Tüm aşamaların cebirsel toplamı alınır: $W_{\\text{net}} = W_1 + W_2 + W_3$."
+        }
+      ]
     },
     {
       "id": "V6-2A-P02",
@@ -33,11 +94,51 @@
       "funIntro": "Cem'in 10 s'de harcadığı gücü hesapla!",
       "svgHtml": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"14\" fill=\"#eff6ff\" stroke=\"#93c5fd\"/>\n  <text x=\"300\" y=\"24\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-weight=\"800\" font-size=\"13.5\">Süpermarket Raf Düzenleme — 10 s Kamera Kaydı (g = 10 m/s²)</text>\n  <rect x=\"35\" y=\"42\" width=\"250\" height=\"114\" rx=\"12\" fill=\"#fff\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n  <text x=\"160\" y=\"66\" text-anchor=\"middle\" fill=\"#1d4ed8\" font-weight=\"800\" font-size=\"14\">👩 Sevgi (Toz Şeker)</text>\n  <text x=\"160\" y=\"92\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"700\" font-size=\"12.5\">Paket: 5 kg • Adet: 7</text>\n  <text x=\"160\" y=\"114\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"700\" font-size=\"12.5\">Yükselme: h = 1 m</text>\n  <text x=\"160\" y=\"138\" text-anchor=\"middle\" fill=\"#0369a1\" font-weight=\"800\" font-size=\"12\">Süre: t = 10 s</text>\n  <rect x=\"315\" y=\"42\" width=\"250\" height=\"114\" rx=\"12\" fill=\"#fff\" stroke=\"#16a34a\" stroke-width=\"2\"/>\n  <text x=\"440\" y=\"66\" text-anchor=\"middle\" fill=\"#15803d\" font-weight=\"800\" font-size=\"14\">👨 Cem (Un)</text>\n  <text x=\"440\" y=\"92\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"700\" font-size=\"12.5\">Paket: 4 kg • Adet: 6</text>\n  <text x=\"440\" y=\"114\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"700\" font-size=\"12.5\">Yükselme: h = 1,5 m</text>\n  <text x=\"440\" y=\"138\" text-anchor=\"middle\" fill=\"#15803d\" font-weight=\"800\" font-size=\"12\">Süre: t = 10 s</text>\n</svg>",
       "activity": {
-        "type": "numeric",
-        "prompt": "Cem 4 kg'lık 6 paket unu 1,5 m rafa 10 s'de koyarsa gücü kaç W olur? ($g = 10\\text{ m/s}^2$)",
-        "answer": 36,
-        "tolerance": 0.5,
-        "explanation": "W = 6 × 4 × 10 × 1,5 = 360 J → P = 360 / 10 = 36 W."
+        "type": "stepProof3",
+        "title": "Senaryo Alıştırması — Market Rafı Güç Hesabı",
+        "story": "Cem 10 saniyede toplam 360 J iş yaparak 6 un paketini rafa yerleştiriyor.",
+        "prompt": "Cem'in bu işlem sırasındaki ortalama gücünü (P) 3 adımda hesaplayınız.",
+        "svgHtml": "<svg viewBox=\"0 0 380 205\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;display:block;font-family:system-ui,sans-serif;\">\n  <defs>\n    <marker id=\"pArr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L9 5L0 9z\" fill=\"#2563eb\"/></marker>\n    <marker id=\"pUp\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L9 5L0 9z\" fill=\"#10b981\"/></marker>\n  </defs>\n  <rect width=\"380\" height=\"205\" rx=\"12\" fill=\"#f8fafc\"/>\n  <rect x=\"24\" y=\"156\" width=\"332\" height=\"8\" rx=\"4\" fill=\"#cbd5e1\"/>\n  <!-- Shelf -->\n  <rect x=\"220\" y=\"72\" width=\"120\" height=\"10\" rx=\"4\" fill=\"#64748b\"/>\n  <rect x=\"245\" y=\"34\" width=\"70\" height=\"38\" rx=\"7\" fill=\"#fbbf24\" stroke=\"#b45309\" stroke-width=\"2\"/>\n  <text x=\"280\" y=\"57\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\">6 × 4 kg</text>\n  <!-- Lifting Arrow -->\n  <line x1=\"185\" y1=\"152\" x2=\"185\" y2=\"76\" stroke=\"#10b981\" stroke-width=\"3\" stroke-dasharray=\"5,4\" marker-end=\"url(#pUp)\"/>\n  <text x=\"148\" y=\"118\" font-size=\"11.5\" font-weight=\"800\" fill=\"#047857\">h = 1,5 m</text>\n  <!-- Data Pills -->\n  <rect x=\"22\" y=\"24\" width=\"126\" height=\"62\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#3b82f6\" stroke-width=\"1.5\"/>\n  <text x=\"85\" y=\"44\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#1d4ed8\">m_top = 24 kg</text>\n  <text x=\"85\" y=\"61\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#1d4ed8\">W = 360 J</text>\n  <text x=\"85\" y=\"78\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#1e3a8a\">t = 10 s</text>\n  <text x=\"190\" y=\"190\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#334155\">Cem — Market Rafına Un Paketleri (g = 10 m/s²)</text>\n</svg>",
+        "formulaParts": [
+          "P = ",
+          {
+            "ans": "W"
+          },
+          " / ",
+          {
+            "ans": "t"
+          }
+        ],
+        "tiles": [
+          "W",
+          "t",
+          "m",
+          "h",
+          "g"
+        ],
+        "subParts": [
+          "P = ",
+          {
+            "ans": 360
+          },
+          " / ",
+          {
+            "ans": 10
+          }
+        ],
+        "finalPrefix": "P =",
+        "allowSign": false,
+        "finalAnswer": 36,
+        "finalUnit": "W",
+        "unitOptions": [
+          "W",
+          "J",
+          "N",
+          "m",
+          "s",
+          "m/s"
+        ],
+        "explanation": "P = W / t = 360 / 10 = 36 W bulunur."
       }
     },
     {
@@ -47,11 +148,51 @@
       "funIntro": "Tablodaki eksik süreyi (t) bul!",
       "svgHtml": "<svg viewBox=\"0 0 600 185\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"185\" rx=\"14\" fill=\"#fefce8\" stroke=\"#fde047\"/>\n  <text x=\"300\" y=\"24\" text-anchor=\"middle\" fill=\"#713f12\" font-weight=\"800\" font-size=\"13.5\">Elektrikli Forklift — Kaldırma ve Sabit Hızla İndirme (2 m)</text>\n  <rect x=\"90\" y=\"54\" width=\"100\" height=\"44\" rx=\"8\" fill=\"#d97706\" stroke=\"#78350f\" stroke-width=\"2\"/>\n  <text x=\"140\" y=\"81\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"800\" font-size=\"12\">Palet (1000 N)</text>\n  <line x1=\"140\" y1=\"52\" x2=\"140\" y2=\"30\" stroke=\"#16a34a\" stroke-width=\"4\"/><polygon points=\"134,34 140,24 146,34\" fill=\"#16a34a\"/>\n  <text x=\"235\" y=\"45\" fill=\"#15803d\" font-weight=\"800\" font-size=\"11.5\">F_forklift (Yukarı)</text>\n  <line x1=\"140\" y1=\"100\" x2=\"140\" y2=\"128\" stroke=\"#dc2626\" stroke-width=\"4\"/><polygon points=\"134,124 140,134 146,124\" fill=\"#dc2626\"/>\n  <text x=\"235\" y=\"122\" fill=\"#b91c1c\" font-weight=\"800\" font-size=\"11.5\">G (Yer çekimi: Aşağı)</text>\n  <line x1=\"415\" y1=\"54\" x2=\"415\" y2=\"140\" stroke=\"#0284c7\" stroke-width=\"4\" stroke-dasharray=\"6 4\"/><polygon points=\"408,136 415,148 422,136\" fill=\"#0284c7\"/>\n  <text x=\"495\" y=\"96\" text-anchor=\"middle\" fill=\"#0369a1\" font-weight=\"800\" font-size=\"12\">2 m AŞAĞI</text>\n  <text x=\"495\" y=\"114\" text-anchor=\"middle\" fill=\"#475569\" font-weight=\"700\" font-size=\"11\">Sabit hızla indirme</text>\n  <text x=\"300\" y=\"170\" text-anchor=\"middle\" fill=\"#713f12\" font-weight=\"700\" font-size=\"11.5\">Dikkat: Hareket yönü AŞAĞI iken kuvvetin yönü işin işaretini (+ / −) belirler!</text>\n</svg>",
       "activity": {
-        "type": "numeric",
-        "prompt": "4000 J işi 400 W ortalama güçle yapan forkliftin kaldırma süresi kaç saniyedir?",
-        "answer": 10,
-        "tolerance": 0.1,
-        "explanation": "t = W / P = 4000 / 400 = 10 s."
+        "type": "stepProof3",
+        "title": "Senaryo Alıştırması — Ters Hesaplama (Süre t)",
+        "story": "Bir forklift N yükünü kaldırırken 3000 J iş yapıyor ve ortalama 300 W güç harcıyor.",
+        "prompt": "Kaldırma işleminin kaç saniye sürdüğünü (t) 3 adımda hesaplayınız.",
+        "svgHtml": "<svg viewBox=\"0 0 380 200\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;display:block;font-family:system-ui,sans-serif;\">\n  <defs>\n    <marker id=\"tUp\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L9 5L0 9z\" fill=\"#059669\"/></marker>\n  </defs>\n  <rect width=\"380\" height=\"200\" rx=\"12\" fill=\"#f8fafc\"/>\n  <rect x=\"30\" y=\"155\" width=\"320\" height=\"8\" rx=\"4\" fill=\"#cbd5e1\"/>\n  <rect x=\"195\" y=\"68\" width=\"90\" height=\"54\" rx=\"10\" fill=\"#38bdf8\" stroke=\"#0284c7\" stroke-width=\"2\"/>\n  <text x=\"240\" y=\"99\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"900\" fill=\"#0f172a\">N Yükü</text>\n  <line x1=\"240\" y1=\"66\" x2=\"240\" y2=\"26\" stroke=\"#059669\" stroke-width=\"3.2\" marker-end=\"url(#tUp)\"/>\n  <text x=\"295\" y=\"45\" font-size=\"11.5\" font-weight=\"800\" fill=\"#047857\">F_net</text>\n  <rect x=\"24\" y=\"28\" width=\"138\" height=\"80\" rx=\"10\" fill=\"#fef3c7\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/>\n  <text x=\"93\" y=\"50\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#92400e\">W = 3000 J</text>\n  <text x=\"93\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#92400e\">P = 300 W</text>\n  <text x=\"93\" y=\"92\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"900\" fill=\"#b45309\">t = ?</text>\n  <text x=\"190\" y=\"186\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#334155\">Forklift Ters Hesaplama — Süre (t) Bulma</text>\n</svg>",
+        "formulaParts": [
+          "t = ",
+          {
+            "ans": "W"
+          },
+          " / ",
+          {
+            "ans": "P"
+          }
+        ],
+        "tiles": [
+          "W",
+          "P",
+          "F",
+          "m",
+          "Δx"
+        ],
+        "subParts": [
+          "t = ",
+          {
+            "ans": 3000
+          },
+          " / ",
+          {
+            "ans": 300
+          }
+        ],
+        "finalPrefix": "t =",
+        "allowSign": false,
+        "finalAnswer": 10,
+        "finalUnit": "s",
+        "unitOptions": [
+          "s",
+          "W",
+          "J",
+          "N",
+          "m",
+          "m/s"
+        ],
+        "explanation": "t = W / P = 3000 / 300 = 10 s bulunur."
       }
     },
     {

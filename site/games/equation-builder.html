@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Formül ve Birim Kapısı — JJJ Platform</title>
+  <link rel="stylesheet" href="../vendor/katex/katex.min.css" />
+  <style>
+    :root { --bg:#071022; --panel:#0f1b33; --border:#253a63; --text:#f8fafc; --muted:#94a3b8; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; padding: 12px; font-family: 'Segoe UI', system-ui, sans-serif;
+      background: radial-gradient(circle at top, #17284f 0%, var(--bg) 65%);
+      color: var(--text); min-height: 100vh;
+    }
+    [data-datasaver="1"] body { background: var(--bg); }
+    [data-datasaver="1"] * { animation: none !important; transition: none !important; }
+    .wrap { max-width: 860px; margin: 0 auto; display: grid; gap: 12px; }
+    .topbar {
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;
+      background: var(--panel); border: 1.5px solid var(--border); border-radius: 14px; padding: 10px 14px;
+    }
+    .pill {
+      background: #1e293b; border: 1.5px solid #334155; color: #e2e8f0;
+      padding: 6px 11px; border-radius: 999px; font-size: 0.8rem; font-weight: 800; cursor: pointer;
+    }
+    .pill.active { border-color: #10b981; color: #a7f3d0; background: rgba(16,185,129,0.16); }
+    .reactor-card {
+      background: var(--panel); border: 1.5px solid var(--border); border-radius: 16px; padding: 12px 14px;
+    }
+    .gate-dots { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin-top: 8px; }
+    .g-dot {
+      width: 38px; height: 38px; border-radius: 10px; border: 2px solid #334155; background: #071022;
+      display: flex; align-items: center; justify-content: center; font-weight: 900; font-size: 0.9rem;
+    }
+    .g-dot.cur { border-color: #fbbf24; color: #fde68a; }
+    .g-dot.open { border-color: #10b981; background: rgba(16,185,129,0.22); color: #a7f3d0; }
+
+    .stage-card {
+      background: linear-gradient(180deg, #132240 0%, #0f1b33 100%);
+      border: 2px solid #38bdf8; border-radius: 18px; padding: 18px;
+    }
+    .eq-row {
+      display: flex; align-items: center; justify-content: center; gap: 10px; flex-wrap: wrap;
+      font-size: 1.35rem; font-weight: 900; margin: 16px 0; padding: 16px;
+      background: rgba(7,16,34,0.75); border: 1.5px solid #24385f; border-radius: 14px;
+    }
+    .slot {
+      min-width: 78px; height: 50px; padding: 0 12px;
+      border: 2.5px dashed #a78bfa; border-radius: 12px;
+      background: #0b152b; color: #c4b5fd; font-size: 1.15rem; font-weight: 900; cursor: pointer;
+    }
+    .slot.filled { border-style: solid; border-color: #38bdf8; background: #0c4a6e; color: #e0f2fe; }
+    .slot.ok { border-color: #10b981; background: rgba(16,185,129,0.25); color: #a7f3d0; }
+    .slot.err { border-color: #f43f5e; background: rgba(244,63,94,0.25); color: #ffe4e6; }
+
+    .pool {
+      display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;
+      padding: 12px; border: 1.5px dashed #334155; border-radius: 14px; background: rgba(7,16,34,0.5);
+    }
+    .tile {
+      min-width: 64px; height: 48px; padding: 0 14px; border-radius: 12px;
+      background: #1e293b; border: 2px solid #64748b; border-bottom-width: 4px;
+      color: #f8fafc; font-size: 1.05rem; font-weight: 900; cursor: pointer;
+      transition: transform .1s, border-color .15s;
+    }
+    .tile:hover { border-color: #38bdf8; transform: translateY(-2px); }
+    .tile.selected { border-color: #a78bfa; background: #312e81; }
+    .act-btn {
+      padding: 12px 22px; border-radius: 12px; border: none; font-weight: 900; font-size: 1rem;
+      cursor: pointer; background: linear-gradient(135deg, #2563eb, #0ea5e9); color: #fff;
+    }
+    .fb { margin-top: 12px; padding: 12px 14px; border-radius: 12px; font-size: 0.92rem; line-height: 1.5; display: none; }
+    .fb.show { display: block; }
+    .fb.ok { background: rgba(16,185,129,0.16); border: 1.5px solid #10b981; color: #d1fae5; }
+    .fb.err { background: rgba(244,63,94,0.16); border: 1.5px solid #f43f5e; color: #ffe4e6; }
+    .win-box {
+      text-align: center; padding: 20px; border-radius: 16px;
+      background: rgba(16,185,129,0.14); border: 2px solid #10b981; display: none;
+    }
+    .win-box.show { display: block; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div>
+        <strong id="gTitle" style="font-size:1.08rem;color:#7dd3fc;">🧪 Formül ve Birim Kapısı</strong>
+        <div id="gSub" style="font-size:0.78rem;color:var(--muted);">Sembol kartına dokun veya sürükle → Enerji kapısını aç! (Enter: Kontrol)</div>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <button type="button" class="pill" data-jjj-datasaver-btn="1">⚡ Veri Tasarrufu</button>
+        <button type="button" class="pill" id="btnReset">↺ Sıfırla</button>
+      </div>
+    </div>
+
+    <div class="reactor-card">
+      <svg viewBox="0 0 600 44" style="width:100%;height:auto;display:block;">
+        <rect x="10" y="14" width="580" height="16" rx="8" fill="#1e293b" stroke="#334155"/>
+        <rect id="powerBar" x="10" y="14" width="0" height="16" rx="8" fill="#10b981"/>
+        <text id="powerTxt" x="300" y="26" text-anchor="middle" fill="#fff" font-size="11" font-weight="900">Enerji Reaktörü: %0</text>
+      </svg>
+      <div class="gate-dots" id="gateDots"></div>
+    </div>
+
+    <div class="stage-card" id="stageCard">
+      <div id="gateName" style="font-size:0.82rem;font-weight:900;color:#fbbf24;margin-bottom:6px;"></div>
+      <div id="gatePrompt" style="font-size:1.05rem;font-weight:800;line-height:1.5;"></div>
+      <div class="eq-row" id="eqRow"></div>
+      <div class="pool" id="tilePool"></div>
+      <div style="text-align:center;margin-top:14px;">
+        <button type="button" class="act-btn" id="btnCheck">🔓 Kapıyı Aç (Kontrol Et)</button>
+      </div>
+      <div class="fb" id="fbBox"></div>
+    </div>
+
+    <div class="win-box" id="winBox"></div>
+  </div>
+
+  <script src="../vendor/katex/katex.min.js"></script>
+  <script src="../js/config.js"></script>
+  <script src="../js/jjj-game-hub.js"></script>
+  <script>
+    (async function () {
+      const qs = new URLSearchParams(location.search);
+      const dataUrl = qs.get("data") || "../data/games/g10-fiz-u2-eqbuilder.json";
+      const roomCode = (qs.get("room") || "").trim().toUpperCase();
+      const playerNick = qs.get("nick") || "Kâşif";
+      const lockedTeam = qs.get("team") || "equation_builder";
+
+      const cfg = await JJJGameHub.loadGameConfig(dataUrl);
+      document.getElementById("gTitle").textContent = "🧪 " + cfg.title;
+      document.getElementById("gSub").textContent = cfg.subtitle || "";
+
+      const gates = cfg.gates || [];
+      let curIdx = 0, mistakes = 0, activeTile = null;
+      const startTime = Date.now();
+
+      function renderProgress() {
+        const pct = Math.round((curIdx / (gates.length || 1)) * 100);
+        document.getElementById("powerBar").setAttribute("width", String(Math.round(5.8 * pct)));
+        document.getElementById("powerTxt").textContent = `Enerji Reaktörü: %${pct} (${curIdx}/${gates.length} Kapı)`;
+        document.getElementById("gateDots").innerHTML = gates.map((g, i) => {
+          const cls = i < curIdx ? "g-dot open" : (i === curIdx ? "g-dot cur" : "g-dot");
+          return `<div class="${cls}">${i < curIdx ? "🔓" : (i + 1)}</div>`;
+        }).join("");
+      }
+
+      function renderGate() {
+        renderProgress();
+        if (curIdx >= gates.length) { finish(); return; }
+        const g = gates[curIdx];
+        activeTile = null;
+        document.getElementById("gateName").textContent = g.name;
+        document.getElementById("gatePrompt").innerHTML = JJJGameHub.renderMath(g.prompt);
+        document.getElementById("fbBox").className = "fb";
+
+        const eqRow = document.getElementById("eqRow");
+        eqRow.innerHTML = "";
+        g.parts.forEach(p => {
+          if (typeof p === "string") {
+            const sp = document.createElement("span");
+            sp.textContent = p;
+            eqRow.appendChild(sp);
+          } else {
+            const sl = document.createElement("button");
+            sl.type = "button";
+            sl.className = "slot";
+            sl.dataset.ans = p.ans;
+            sl.textContent = "?";
+            sl.onclick = () => {
+              if (activeTile) {
+                place(sl, activeTile);
+                activeTile = null;
+                document.querySelectorAll(".tile").forEach(t => t.classList.remove("selected"));
+              } else if (sl.dataset.val) {
+                sl.textContent = "?"; delete sl.dataset.val;
+                sl.classList.remove("filled", "ok", "err");
+              }
+            };
+            sl.addEventListener("dragover", ev => ev.preventDefault());
+            sl.addEventListener("drop", ev => {
+              ev.preventDefault();
+              const v = ev.dataTransfer.getData("text/plain") || activeTile;
+              if (v) place(sl, v);
+              activeTile = null;
+            });
+            eqRow.appendChild(sl);
+          }
+        });
+
+        const tiles = (g.tiles || []).slice();
+        for (let i = tiles.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [tiles[i], tiles[j]] = [tiles[j], tiles[i]];
+        }
+        const pool = document.getElementById("tilePool");
+        pool.innerHTML = "";
+        tiles.forEach(t => {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "tile";
+          btn.draggable = true;
+          btn.textContent = t;
+          btn.onclick = () => {
+            JJJGameHub.MicroSFX.tap();
+            const empties = Array.from(document.querySelectorAll(".slot")).filter(s => !s.dataset.val);
+            if (empties.length >= 1) {
+              place(empties[0], t);
+            } else {
+              activeTile = t;
+              document.querySelectorAll(".tile").forEach(x => x.classList.remove("selected"));
+              btn.classList.add("selected");
+            }
+          };
+          btn.addEventListener("dragstart", ev => {
+            ev.dataTransfer.setData("text/plain", t);
+            activeTile = t;
+          });
+          pool.appendChild(btn);
+        });
+        JJJGameHub.autoResize();
+      }
+
+      function place(slot, val) {
+        slot.textContent = val;
+        slot.dataset.val = val;
+        slot.classList.add("filled");
+        slot.classList.remove("ok", "err");
+      }
+
+      function checkGate() {
+        const g = gates[curIdx];
+        if (!g) return;
+        const slots = Array.from(document.querySelectorAll(".slot"));
+        let allOk = true;
+        slots.forEach(s => {
+          const ok = (s.dataset.val || "") === s.dataset.ans;
+          s.classList.toggle("ok", ok);
+          s.classList.toggle("err", !ok);
+          if (!ok) allOk = false;
+        });
+        const fb = document.getElementById("fbBox");
+        if (allOk) {
+          JJJGameHub.MicroSFX.ok();
+          fb.className = "fb show ok";
+          fb.innerHTML = `✅ <strong>Kapı açıldı!</strong> ${JJJGameHub.renderMath(g.explanation || "")}`;
+          curIdx++;
+          JJJGameHub.reportStep(curIdx, gates.length);
+          setTimeout(renderGate, 1200);
+        } else {
+          mistakes++;
+          JJJGameHub.MicroSFX.err();
+          fb.className = "fb show err";
+          fb.textContent = "💡 Kırmızı kutuya dokunup temizle, sonra doğru sembol kartını yerleştir!";
+        }
+      }
+
+      function finish() {
+        document.getElementById("stageCard").style.display = "none";
+        const score = Math.max(50, Math.round(100 - mistakes * 8));
+        const dur = Math.round((Date.now() - startTime) / 1000);
+        JJJGameHub.MicroSFX.win();
+        const rew = JJJGameHub.reportGameComplete({
+          gameType: "equation_builder",
+          unitKey: cfg.unitKey,
+          score,
+          correct: gates.length,
+          total: gates.length,
+          mistakes,
+          missionsDone: gates.length,
+          totalMissions: gates.length,
+          durationSec: dur,
+          roomCode,
+          nickname: playerNick,
+          team: lockedTeam,
+          summary: `${gates.length} formül kapısı açıldı!`
+        });
+        const wb = document.getElementById("winBox");
+        wb.className = "win-box show";
+        wb.innerHTML = `
+          <h2 style="margin:0 0 6px;color:#34d399;">⚡ Tüm Enerji Kapıları Açıldı!</h2>
+          <div style="font-weight:800;margin-bottom:8px;">Skor: ${score} Puan • +${rew.xp} XP • +${rew.coins} 🪙</div>
+          ${rew.gift ? `<img src="../${rew.gift.img}" alt="${rew.gift.name}" style="width:68px;height:68px;object-fit:contain;margin:6px auto;display:block;" /><div style="font-size:0.85rem;color:#fde68a;">🎁 Hediye Rozet: <strong>${rew.gift.name}</strong></div>` : ""}
+          ${cfg.simLink ? `<div style="margin-top:10px;"><a href="${cfg.simLink}" target="_blank" style="color:#7dd3fc;font-weight:800;">${cfg.simLabel || "🔬 Laboratuvarda Test Et"} ↗</a></div>` : ""}
+        `;
+        JJJGameHub.autoResize();
+      }
+
+      document.getElementById("btnCheck").onclick = checkGate;
+      document.getElementById("btnReset").onclick = () => location.reload();
+      window.addEventListener("keydown", ev => {
+        if (ev.key === "Enter") checkGate();
+        if (ev.key === "Backspace") {
+          const filled = Array.from(document.querySelectorAll(".slot")).filter(s => s.dataset.val);
+          if (filled.length) {
+            const last = filled[filled.length - 1];
+            last.textContent = "?"; delete last.dataset.val; last.classList.remove("filled", "ok", "err");
+          }
+        }
+      });
+
+      renderGate();
+    })();
+  </script>
+</body>
+</html>

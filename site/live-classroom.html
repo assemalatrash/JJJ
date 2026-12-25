@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Canlı Sınıf Arenası — Öğretmen & Öğrenci | JJJ Platform</title>
+  <link rel="stylesheet" href="css/theme.css" />
+  <style>
+    body { background: #071022; color: #f8fafc; font-family: 'Segoe UI', system-ui, sans-serif; margin: 0; padding: 16px; }
+    .lc-wrap { max-width: 1080px; margin: 0 auto; display: grid; gap: 14px; }
+    .lc-nav {
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;
+      background: #0f1b33; border: 1.5px solid #253a63; border-radius: 16px; padding: 12px 16px;
+    }
+    .role-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    @media (max-width: 780px) { .role-grid { grid-template-columns: 1fr; } }
+    .lc-card {
+      background: linear-gradient(180deg, #132240 0%, #0f1b33 100%);
+      border: 1.5px solid #253a63; border-radius: 18px; padding: 18px;
+    }
+    .pin-hero {
+      font-size: 2.6rem; font-weight: 900; letter-spacing: 6px; color: #fbbf24;
+      text-align: center; background: #071022; border: 2px dashed #38bdf8;
+      border-radius: 14px; padding: 12px; margin: 10px 0;
+    }
+    .lc-inp, .lc-sel {
+      width: 100%; padding: 11px 13px; border-radius: 12px; border: 1.5px solid #334155;
+      background: #071022; color: #f8fafc; font-size: 1rem; font-weight: 700; margin-bottom: 10px;
+    }
+    .lc-btn {
+      padding: 11px 16px; border-radius: 12px; border: none; font-weight: 800; font-size: 0.96rem;
+      cursor: pointer; background: linear-gradient(135deg, #2563eb, #0ea5e9); color: #fff;
+    }
+    .lc-btn.sec { background: #1e293b; border: 1.5px solid #475569; }
+    .lc-btn.red { background: linear-gradient(135deg, #e11d48, #f43f5e); }
+    .board-row {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 9px 12px; border-radius: 10px; background: rgba(7,16,34,0.75);
+      border: 1px solid #24385f; margin-bottom: 7px; font-weight: 700;
+    }
+    .tug-bar { height: 22px; background: #1e293b; border-radius: 999px; overflow: hidden; display: flex; margin: 10px 0; }
+    .tug-b { background: linear-gradient(90deg, #2563eb, #38bdf8); transition: width .3s; }
+    .tug-r { background: linear-gradient(90deg, #fb7185, #e11d48); transition: width .3s; margin-left: auto; }
+    iframe#studentFrame { width: 100%; min-height: 620px; border: 2px solid #253a63; border-radius: 16px; background: #071022; }
+    .status-pill {
+      padding: 5px 11px; border-radius: 999px; font-size: 0.78rem; font-weight: 800;
+      background: rgba(16,185,129,0.18); color: #a7f3d0; border: 1px solid #10b981;
+    }
+  </style>
+</head>
+<body>
+  <div class="lc-wrap">
+    <div class="lc-nav">
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+        <a href="index.html" class="lc-btn sec" style="text-decoration:none;">← Ana Sayfa</a>
+        <strong style="font-size:1.15rem;color:#7dd3fc;">📡 Canlı Sınıf Arenası (Düşük İnternet Dostu)</strong>
+      </div>
+      <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+        <span class="status-pill" id="netStatus">🟢 Çevrimiçi</span>
+        <button type="button" class="lc-btn sec" data-jjj-datasaver-btn="1">⚡ Veri Tasarrufu</button>
+      </div>
+    </div>
+
+    <!-- Role Selector -->
+    <div class="role-grid" id="roleChooser">
+      <div class="lc-card">
+        <h2 style="margin:0 0 8px;color:#fbbf24;">👨‍🏫 Öğretmen Ekranı (Akıllı Tahta / Sunum)</h2>
+        <p style="color:#94a3b8;font-size:0.9rem;line-height:1.5;">
+          5 haneli sınıf PIN kodu oluştur, oyunu seç ve tüm sınıfın canlı takım skorunu / liderlik tablosunu minimum veri tüketimiyle (sadece küçük JSON senkronizasyonu) ekrana yansıt.
+        </p>
+        <label style="font-size:0.82rem;font-weight:800;color:#cbd5e1;">Canlı Oyun Seçimi:</label>
+        <select class="lc-sel" id="hostGameSel">
+          <option value="games/team-territory.html?data=../data/games/g10-fiz-u2-territory.json">🗺️ Takım Bölge Kapmaca (10. Sınıf Enerji)</option>
+          <option value="games/rapid-sort.html?data=../data/games/g10-fiz-u2-rapidsort.json">⚡ Hızlı Sınıflandırma (İş İşaretleri)</option>
+          <option value="games/equation-builder.html?data=../data/games/g10-fiz-u2-eqbuilder.json">🧪 Formül ve Birim Kapısı (Equation Builder)</option>
+          <option value="games/redemption-duel.html?data=../data/games/g10-fiz-u2-redemption.json">⚔️ Telafi Düellosu (×2 Kurtarma)</option>
+          <option value="games/micro-economy-rescue.html?data=../data/games/g10-fiz-u2-rescue.json">🛡️ Enerji Kurtarma (Mikro-Ekonomi)</option>
+          <option value="games/parameter-slider.html?data=../data/games/g10-fiz-u2-whatif.json">🎛️ Ne Olur? (Parametre Tahmin Labı)</option>
+          <option value="games/live-poll-cloud.html?data=../data/games/g10-fiz-u2-pollcloud.json">☁️ Canlı Oylama & Kelime Bulutu</option>
+          <option value="games/concept-bingo.html?data=../data/games/g10-fiz-u2-bingo.json">🎯 Kavram Bingosu (3×3)</option>
+        </select>
+        <button type="button" class="lc-btn" id="btnCreateRoom" style="width:100%;">🚀 Canlı Sınıf Odası Oluştur</button>
+      </div>
+
+      <div class="lc-card">
+        <h2 style="margin:0 0 8px;color:#38bdf8;">📱 Öğrenci Cihazı (Mobil / Bilgisayar)</h2>
+        <p style="color:#94a3b8;font-size:0.9rem;line-height:1.5;">
+          Öğretmeninin paylaştığı 5 haneli PIN koduyla katıl. Oyun tarayıcında <strong>yerel olarak</strong> çalışır; internet kesilse bile devam eder ve bağlantı gelince skorunu otomatik senkronize eder.
+        </p>
+        <input type="text" class="lc-inp" id="stuPin" maxlength="6" placeholder="5 haneli Oda PIN (örn. 48219)" />
+        <input type="text" class="lc-inp" id="stuNick" maxlength="24" placeholder="Adın veya Takma Adın" />
+        <select class="lc-sel" id="stuTeam">
+          <option value="team_blue">⚡ Mavi Takım</option>
+          <option value="team_red">🔥 Kırmızı Takım</option>
+        </select>
+        <button type="button" class="lc-btn" id="btnJoinRoom" style="width:100%;">🎮 Odaya Katıl ve Başla</button>
+      </div>
+    </div>
+
+    <!-- TEACHER LIVE PROJECTOR VIEW -->
+    <div class="lc-card" id="teacherPanel" style="display:none;">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+        <h2 style="margin:0;color:#fbbf24;">👨‍🏫 Canlı Öğretmen Ekranı</h2>
+        <div style="display:flex;gap:8px;">
+          <button type="button" class="lc-btn sec" id="btnRefreshBoard">🔄 Şimdi Yenile</button>
+          <button type="button" class="lc-btn red" id="btnExitHost">✕ Odayı Kapat</button>
+        </div>
+      </div>
+      <div class="pin-hero" id="hostPinDisplay">-----</div>
+      <div style="text-align:center;color:#94a3b8;font-size:0.86rem;margin-bottom:12px;">
+        Öğrenciler <strong>Canlı Sınıf → Öğrenci Cihazı</strong> ekranından bu PIN ile katılabilir.
+      </div>
+
+      <div style="display:flex;justify-content:space-between;font-weight:900;font-size:1.05rem;">
+        <span style="color:#60a5fa;">⚡ Mavi Takım: <span id="tBluePts">0</span> Puan</span>
+        <span style="color:#fb7185;">🔥 Kırmızı Takım: <span id="tRedPts">0</span> Puan</span>
+      </div>
+      <div class="tug-bar">
+        <div class="tug-b" id="tBlueBar" style="width:50%;"></div>
+        <div class="tug-r" id="tRedBar" style="width:50%;"></div>
+      </div>
+
+      <h3 style="margin:14px 0 8px;color:#7dd3fc;">🏆 Canlı Liderlik Tablosu</h3>
+      <div id="liveBoardList"><div style="color:#94a3b8;">Öğrencilerin skor göndermesi bekleniyor…</div></div>
+    </div>
+
+    <!-- STUDENT LOCAL GAME VIEW -->
+    <div class="lc-card" id="studentPanel" style="display:none;">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+        <strong id="stuHeader" style="color:#7dd3fc;">📱 Öğrenci Modu</strong>
+        <button type="button" class="lc-btn sec" id="btnExitStudent">← Odadan Çık</button>
+      </div>
+      <iframe id="studentFrame" title="Canlı Sınıf Oyunu"></iframe>
+    </div>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/jjj-game-hub.js"></script>
+  <script>
+    (function () {
+      let activePin = "";
+      let pollTimer = null;
+
+      function updateNetBadge() {
+        const el = document.getElementById("netStatus");
+        const q = JJJGameHub.LiveSync.pendingCount();
+        if (!navigator.onLine) {
+          el.textContent = `🟠 Çevrimdışı (Bekleyen: ${q})`;
+          el.style.borderColor = "#f59e0b"; el.style.color = "#fde68a";
+        } else {
+          el.textContent = q ? `🟡 Senkronize Ediliyor (${q})` : "🟢 Çevrimiçi (Hazır)";
+          el.style.borderColor = "#10b981"; el.style.color = "#a7f3d0";
+        }
+      }
+      window.addEventListener("online", () => { JJJGameHub.LiveSync.flushQueue().then(updateNetBadge); });
+      window.addEventListener("offline", updateNetBadge);
+      setInterval(updateNetBadge, 4000);
+      updateNetBadge();
+
+      async function refreshBoard() {
+        if (!activePin) return;
+        const res = await JJJGameHub.LiveSync.get("getChallengeBoard", { roomCode: activePin });
+        const scores = (res && res.ok && Array.isArray(res.scores)) ? res.scores : [];
+        let bPts = 0, rPts = 0;
+        scores.forEach(s => {
+          if (s.mode === "team_blue") bPts += Number(s.score || 0);
+          else if (s.mode === "team_red") rPts += Number(s.score || 0);
+        });
+        const tot = (bPts + rPts) || 1;
+        document.getElementById("tBluePts").textContent = bPts;
+        document.getElementById("tRedPts").textContent = rPts;
+        document.getElementById("tBlueBar").style.width = `${Math.round((bPts / tot) * 100)}%`;
+        document.getElementById("tRedBar").style.width = `${Math.round((rPts / tot) * 100)}%`;
+
+        const list = document.getElementById("liveBoardList");
+        if (!scores.length) {
+          list.innerHTML = `<div style="color:#94a3b8;">Henüz skor gelmedi. Öğrenciler oyunu bitirdikçe anında burada görünecek.</div>`;
+        } else {
+          list.innerHTML = scores.slice(0, 15).map((s, i) => `
+            <div class="board-row">
+              <span>#${i + 1} ${s.mode === "team_blue" ? "⚡" : (s.mode === "team_red" ? "🔥" : "🚀")} ${s.nickname}</span>
+              <span style="color:#34d399;">${s.score} Puan (${s.correct}/${s.total})</span>
+            </div>
+          `).join("");
+        }
+      }
+
+      document.getElementById("btnCreateRoom").onclick = async () => {
+        const gameSrc = document.getElementById("hostGameSel").value;
+        const localPin = String(Math.floor(10000 + Math.random() * 90000));
+        const res = await JJJGameHub.LiveSync.post("saveRoomConfig", {
+          roomCode: localPin,
+          config: { gameSrc, createdAt: Date.now(), mode: "live_classroom" }
+        });
+        activePin = (res && res.ok && res.roomCode) ? String(res.roomCode) : localPin;
+        localStorage.setItem("jjj_local_room_" + activePin, JSON.stringify({ gameSrc }));
+        document.getElementById("hostPinDisplay").textContent = activePin;
+        document.getElementById("roleChooser").style.display = "none";
+        document.getElementById("teacherPanel").style.display = "block";
+        refreshBoard();
+        pollTimer = setInterval(refreshBoard, 5000);
+      };
+
+      document.getElementById("btnRefreshBoard").onclick = refreshBoard;
+      document.getElementById("btnExitHost").onclick = () => {
+        clearInterval(pollTimer); activePin = "";
+        document.getElementById("teacherPanel").style.display = "none";
+        document.getElementById("roleChooser").style.display = "grid";
+      };
+
+      document.getElementById("btnJoinRoom").onclick = async () => {
+        const pin = document.getElementById("stuPin").value.trim().toUpperCase();
+        const nick = document.getElementById("stuNick").value.trim() || "Kâşif";
+        const team = document.getElementById("stuTeam").value;
+        if (!/^[A-Z0-9]{4,10}$/.test(pin)) { alert("Lütfen geçerli 5 haneli oda PIN kodunu girin."); return; }
+
+        let gameSrc = "games/team-territory.html?data=../data/games/g10-fiz-u2-territory.json";
+        const res = await JJJGameHub.LiveSync.get("getRoomConfig", { roomCode: pin });
+        if (res && res.ok && res.config && res.config.gameSrc) {
+          gameSrc = res.config.gameSrc;
+        } else {
+          const local = localStorage.getItem("jjj_local_room_" + pin);
+          if (local) { try { gameSrc = JSON.parse(local).gameSrc || gameSrc; } catch (_) {} }
+        }
+        const sep = gameSrc.includes("?") ? "&" : "?";
+        const url = `${gameSrc}${sep}room=${encodeURIComponent(pin)}&nick=${encodeURIComponent(nick)}&team=${encodeURIComponent(team)}`;
+        document.getElementById("stuHeader").textContent = `📱 Oda: ${pin} • ${nick} (${team === "team_blue" ? "⚡ Mavi Takım" : "🔥 Kırmızı Takım"})`;
+        document.getElementById("studentFrame").src = url;
+        document.getElementById("roleChooser").style.display = "none";
+        document.getElementById("studentPanel").style.display = "block";
+      };
+
+      document.getElementById("btnExitStudent").onclick = () => {
+        document.getElementById("studentFrame").src = "about:blank";
+        document.getElementById("studentPanel").style.display = "none";
+        document.getElementById("roleChooser").style.display = "grid";
+      };
+    })();
+  </script>
+</body>
+</html>

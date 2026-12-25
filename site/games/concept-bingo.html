@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kavram Bingosu (3×3) — JJJ Platform</title>
+  <link rel="stylesheet" href="../vendor/katex/katex.min.css" />
+  <style>
+    :root { --bg:#071022; --panel:#0f1b33; --border:#253a63; --text:#f8fafc; --muted:#94a3b8; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; padding: 12px; font-family: 'Segoe UI', system-ui, sans-serif;
+      background: radial-gradient(circle at top right, #1e1b4b 0%, var(--bg) 65%);
+      color: var(--text); min-height: 100vh;
+    }
+    [data-datasaver="1"] body { background: var(--bg); }
+    [data-datasaver="1"] * { animation: none !important; transition: none !important; }
+    .wrap { max-width: 780px; margin: 0 auto; display: grid; gap: 12px; }
+    .topbar {
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;
+      background: var(--panel); border: 1.5px solid var(--border); border-radius: 14px; padding: 10px 14px;
+    }
+    .pill {
+      background: #1e293b; border: 1.5px solid #334155; color: #e2e8f0;
+      padding: 6px 11px; border-radius: 999px; font-size: 0.8rem; font-weight: 800; cursor: pointer;
+    }
+    .pill.active { border-color: #10b981; color: #a7f3d0; background: rgba(16,185,129,0.16); }
+    .clue-card {
+      background: linear-gradient(135deg, #172554 0%, #0f1b33 100%);
+      border: 2px solid #fbbf24; border-radius: 16px; padding: 16px; text-align: center;
+    }
+    .board {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px;
+    }
+    .cell {
+      min-height: 86px; padding: 12px 10px; border-radius: 14px;
+      background: #16233d; border: 2px solid #334155; color: var(--text);
+      font-size: 0.96rem; font-weight: 900; cursor: pointer;
+      display: flex; align-items: center; justify-content: center; text-align: center;
+      transition: transform .12s, border-color .15s, background .15s;
+    }
+    .cell:hover:not(:disabled) { border-color: #38bdf8; transform: translateY(-2px); }
+    .cell.marked {
+      border-color: #10b981; background: rgba(16,185,129,0.24); color: #a7f3d0;
+      box-shadow: 0 0 16px rgba(16,185,129,0.25);
+    }
+    .cell.bingo-line { border-color: #fbbf24; background: rgba(245,158,11,0.3); color: #fef3c7; }
+    .cell.wrong-flash { border-color: #f43f5e; background: rgba(244,63,94,0.25); }
+    .win-box {
+      text-align: center; padding: 20px; border-radius: 16px;
+      background: rgba(16,185,129,0.14); border: 2px solid #10b981; display: none;
+    }
+    .win-box.show { display: block; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div>
+        <strong id="gTitle" style="font-size:1.06rem;color:#7dd3fc;">🎯 Kavram Bingosu (3×3)</strong>
+        <div id="gSub" style="font-size:0.78rem;color:var(--muted);">İpucuna uyan kavrama dokun — 3'lü sıra yaparak BİNGO yap!</div>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <span class="pill" id="stMarked">0 / 9</span>
+        <button type="button" class="pill" data-jjj-datasaver-btn="1">⚡ Veri Tasarrufu</button>
+        <button type="button" class="pill" id="btnReset">↺ Yeni Kart</button>
+      </div>
+    </div>
+
+    <div class="clue-card" id="clueCard">
+      <div style="font-size:0.76rem;font-weight:900;color:#fbbf24;margin-bottom:6px;">📢 SIRADAKİ İPUCU</div>
+      <div id="clueText" style="font-size:1.08rem;font-weight:800;line-height:1.5;">Yükleniyor…</div>
+    </div>
+
+    <div class="board" id="board"></div>
+    <div class="win-box" id="winBox"></div>
+  </div>
+
+  <script src="../vendor/katex/katex.min.js"></script>
+  <script src="../js/config.js"></script>
+  <script src="../js/jjj-game-hub.js"></script>
+  <script>
+    (async function () {
+      const qs = new URLSearchParams(location.search);
+      const dataUrl = qs.get("data") || "../data/games/g10-fiz-u2-bingo.json";
+      const roomCode = (qs.get("room") || "").trim().toUpperCase();
+      const playerNick = qs.get("nick") || "Kâşif";
+      const lockedTeam = qs.get("team") || "concept_bingo";
+
+      const cfg = await JJJGameHub.loadGameConfig(dataUrl);
+      document.getElementById("gTitle").textContent = "🎯 " + cfg.title;
+      document.getElementById("gSub").textContent = cfg.subtitle || "";
+
+      function shuffle(arr) {
+        const a = arr.slice();
+        for (let i = a.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [a[i], a[j]] = [a[j], a[i]];
+        }
+        return a;
+      }
+
+      const boardItems = shuffle(cfg.items || []).slice(0, 9);
+      const callOrder = shuffle(boardItems);
+      const marked = new Array(9).fill(false);
+      let callIdx = 0, mistakes = 0, won = false;
+      const startTime = Date.now();
+
+      const LINES = [
+        [0,1,2],[3,4,5],[6,7,8],
+        [0,3,6],[1,4,7],[2,5,8],
+        [0,4,8],[2,4,6]
+      ];
+
+      function renderBoard() {
+        const el = document.getElementById("board");
+        el.innerHTML = "";
+        boardItems.forEach((it, idx) => {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "cell" + (marked[idx] ? " marked" : "");
+          btn.disabled = marked[idx] || won;
+          btn.dataset.idx = idx;
+          btn.innerHTML = marked[idx] ? `✅ ${it.label}` : it.label;
+          btn.onclick = () => tapCell(idx, btn);
+          el.appendChild(btn);
+        });
+        document.getElementById("stMarked").textContent = `${marked.filter(Boolean).length} / 9`;
+      }
+
+      function showClue() {
+        if (won || callIdx >= callOrder.length) return;
+        document.getElementById("clueText").innerHTML = JJJGameHub.renderMath(callOrder[callIdx].clue);
+        JJJGameHub.autoResize();
+      }
+
+      function checkBingo() {
+        for (const line of LINES) {
+          if (line.every(i => marked[i])) return line;
+        }
+        return null;
+      }
+
+      function tapCell(idx, btn) {
+        if (won || callIdx >= callOrder.length) return;
+        const target = callOrder[callIdx];
+        if (boardItems[idx].id === target.id) {
+          marked[idx] = true;
+          JJJGameHub.MicroSFX.ok();
+          callIdx++;
+          JJJGameHub.reportStep(marked.filter(Boolean).length, 3);
+          renderBoard();
+          const line = checkBingo();
+          if (line) {
+            won = true;
+            line.forEach(i => {
+              const c = document.querySelector(`.cell[data-idx="${i}"]`);
+              if (c) c.classList.add("bingo-line");
+            });
+            finish();
+          } else {
+            showClue();
+          }
+        } else {
+          mistakes++;
+          JJJGameHub.MicroSFX.err();
+          btn.classList.add("wrong-flash");
+          setTimeout(() => btn.classList.remove("wrong-flash"), 450);
+        }
+      }
+
+      function finish() {
+        document.getElementById("clueCard").style.display = "none";
+        const score = Math.max(60, 100 - mistakes * 10);
+        const dur = Math.round((Date.now() - startTime) / 1000);
+        JJJGameHub.MicroSFX.win();
+        const rew = JJJGameHub.reportGameComplete({
+          gameType: "concept_bingo",
+          unitKey: cfg.unitKey,
+          score,
+          correct: marked.filter(Boolean).length,
+          total: marked.filter(Boolean).length + mistakes,
+          mistakes,
+          missionsDone: 3,
+          totalMissions: 3,
+          durationSec: dur,
+          roomCode,
+          nickname: playerNick,
+          team: lockedTeam,
+          summary: "🎉 BİNGO! 3'lü kavram sırası tamamlandı!"
+        });
+        const wb = document.getElementById("winBox");
+        wb.className = "win-box show";
+        wb.innerHTML = `
+          <h2 style="margin:0 0 6px;color:#fbbf24;">🎉 BİNGO! Harika Gidiyorsun!</h2>
+          <div style="font-weight:800;margin-bottom:8px;">Skor: ${score} Puan • Süre: ${dur} s • +${rew.xp} XP • +${rew.coins} 🪙</div>
+          ${rew.gift ? `<img src="../${rew.gift.img}" alt="${rew.gift.name}" style="width:68px;height:68px;object-fit:contain;margin:6px auto;display:block;" /><div style="font-size:0.85rem;color:#fde68a;">🎁 Hediye Rozet: <strong>${rew.gift.name}</strong></div>` : ""}
+        `;
+        JJJGameHub.autoResize();
+      }
+
+      document.getElementById("btnReset").onclick = () => location.reload();
+      renderBoard();
+      showClue();
+    })();
+  </script>
+</body>
+</html>

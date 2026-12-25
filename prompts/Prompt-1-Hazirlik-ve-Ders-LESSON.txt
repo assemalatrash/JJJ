@@ -50,3 +50,11 @@ Konu için Türkçe destekli dış laboratuvar yoksa, giriş gerektirmeyen ve `i
 
 ## 4. SENARYO HAZIRLIK SLAYTI (ZORUNLU SON SLAYT ÖNCESİ)
 Her alt ünitenin ders sonunda mutlaka **"Sınavda Nasıl Çıkar?"** başlıklı, resmi senaryo soru mantığını (basamaklı grafik, ters tablo, sembolik karşılaştırma veya avantaj–dezavantaj analizi) adım adım gösteren bir slayt bulunur.
+
+## 5. GÖRSEL KART, PROFESYONEL ÇİZİM VE 3 SATIRLI UYGULAMA KURALLARI (v6.1 ZORUNLU)
+- **Tek Paragraf Yasağı (`ideaCards`):** Ders anlatımı asla uzun tek bir paragraf halinde yazılmaz. Tüm kavramlar kısa, taranabilir cümlelerle renkli **görsel bilgi kartlarına (`ideaCards`)** bölünür.
+- **Ders Kitabı Kalitesinde Profesyonel SVG:** Basit renkli çubuklar yerine; gerçek fiziksel nesneler (tekerlekli araba, yük, forklift, rampa), gerçek **ok başlı kuvvet ve hareket vektörleri (`<marker>`)**, zemin çizgisi ve düzenli etiket kutuları çizilir.
+- **Oyun Kalitesinde Yerel Laboratuvar (`site/labs/*.html`):** Yerel laboratuvarlarda kütleye bağlı **gerçek yönlü kuvvet oku** (`+F →`, `−F ←`), canlı grafik, akıcı animasyon ve **Web Audio API ses efektleri** (sessize alma düğmesiyle birlikte) bulunur.
+- **Laboratuvar Görevleri vs. Uygulama Problemleri Ayrımı:**
+  - **Laboratuvar Görevi (`Lab Mission`):** Yalnızca **sayısal değer kutusu** + yanında doğru birim ve 4–5 rastgele çeldirici birim içeren **açılır birim listesi (`-- Birim --`)** kullanılır. Soru metninde birim ipucu verilmez.
+  - **Uygulama Problemi (`stepProof3`):** İki sütunlu bölünmüş düzen kullanılır: Sol sütunda problem + SVG çizim, sağ sütunda **3 etkileşimli satır** (`SATIR 1: Formül/Yasa sembol kartları`, `SATIR 2: Yerine koyma`, `SATIR 3: ± İşaret + Sayı kutusu + Rastgele açılır birim listesi`).

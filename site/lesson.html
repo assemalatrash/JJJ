@@ -159,7 +159,7 @@
         if (s.tableHtml) {
           html += `<div style="overflow-x:auto;margin:10px 0;">${AssemEngine.formatMathHtml(s.tableHtml)}</div>`;
         }
-        if (s.svgHtml) {
+        if (s.svgHtml && !(s.activity && s.activity.type === "stepProof3" && s.activity.svgHtml)) {
           html += `<div class="svg-scene-wrap">${s.svgHtml}</div>`;
         }
         if (s.liveSim) {
@@ -270,9 +270,9 @@
               </div>
               <p style="margin:0 0 10px;font-weight:700;">${AssemEngine.formatMathHtml(act.prompt)}</p>
               <div id="vmathMount"></div>
-              <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
-                <input type="text" class="num-input" id="numAns" placeholder="Cevabını yaz..." />
-                ${act.unit ? `<span class="tag">${act.unit}</span>` : ""}
+              <div class="num-unit-row">
+                <input type="number" step="any" inputmode="decimal" class="num-only-inp" id="numAns" placeholder="Sayı..." />
+                ${act.unit ? `<select class="unit-select" id="numUnitSel"><option value="">-- Birim --</option>${AssemEngine.buildShuffledUnitOptions(act.unit, act.unitOptions).map(u => `<option value="${AssemEngine.escapeHtml(u)}">${AssemEngine.escapeHtml(u)}</option>`).join("")}</select>` : ""}
                 <button class="btn btn-primary" id="btnCheckNum">Kontrol Et</button>
               </div>
               <div class="feedback-banner" id="fbBox"></div>
@@ -284,11 +284,18 @@
           const fb = el.querySelector("#fbBox");
           el.querySelector("#btnCheckNum").onclick = () => {
             const rawVal = el.querySelector("#numAns").value;
-            if (AssemEngine.isNumericMatch(rawVal, act.answer, act.tolerance || 0.01)) {
+            const unitSel = el.querySelector("#numUnitSel");
+            const numOk = AssemEngine.isNumericMatch(rawVal, act.answer, act.tolerance || 0.01);
+            const unitOk = !act.unit || (unitSel && unitSel.value === String(act.unit).trim());
+            if (numOk && unitOk) {
               fb.className = "feedback-banner show ok";
               fb.innerHTML = `✅ Harika hesaplama! ${AssemEngine.formatMathHtml(act.explanation || "")}`;
               AssemEngine.celebrateStep();
               markDone(slideIdx);
+            } else if (numOk && !unitOk) {
+              fb.className = "feedback-banner show err";
+              fb.innerHTML = `💡 Sayısal değer doğru, ancak <strong>ölçü birimini</strong> listeden doğru seçmelisin!`;
+              AssemEngine.sfx.wrong();
             } else {
               fb.className = "feedback-banner show err";
               fb.innerHTML = `💡 Tekrar kontrol et! ${AssemEngine.formatMathHtml(act.hint || "")}`;

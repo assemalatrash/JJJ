@@ -4004,3 +4004,143 @@ body.jjj-fs-open {
     min-height: 44px;
   }
 }
+
+
+/* ===== JJJ v6.1 UX UPGRADE: Visual Info Cards, Numeric+Unit Dropdown, Split 3-Line Problems ===== */
+.idea-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+  margin: 12px 0 16px;
+}
+.idea-card {
+  background: linear-gradient(145deg, #ffffff 0%, #f8fafc 100%);
+  border: 1.5px solid #cbd5e1;
+  border-top: 4px solid #3b82f6;
+  border-radius: 14px;
+  padding: 13px 15px;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+.idea-card:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(15, 23, 42, 0.1); }
+.idea-card:nth-child(2n) { border-top-color: #10b981; }
+.idea-card:nth-child(3n) { border-top-color: #f43f5e; }
+.idea-card:nth-child(4n) { border-top-color: #f59e0b; }
+.idea-card h4 {
+  font-size: 0.98rem; font-weight: 800; color: #0f172a; margin: 0 0 6px;
+}
+.idea-card > div:last-child {
+  font-size: 0.93rem; line-height: 1.5; color: #334155;
+}
+[data-theme="dark"] .idea-card {
+  background: linear-gradient(145deg, #1e293b 0%, #0f172a 100%);
+  border-color: #334155;
+}
+[data-theme="dark"] .idea-card h4 { color: #f8fafc; }
+[data-theme="dark"] .idea-card > div:last-child { color: #cbd5e1; }
+
+/* Numbers-only Input + Randomized Unit Dropdown */
+.num-unit-row {
+  display: flex; gap: 10px; flex-wrap: wrap; align-items: center;
+}
+.num-only-inp {
+  width: 130px; max-width: 150px; padding: 10px 12px;
+  border: 2px solid #cbd5e1; border-radius: 12px;
+  font-size: 1.05rem; font-weight: 800; text-align: center;
+  background: var(--card, #fff); color: var(--text, #0f172a);
+}
+.num-only-inp:focus { outline: none; border-color: #3b82f6; box-shadow: 0 0 0 3px rgba(59,130,246,0.18); }
+.unit-select {
+  min-width: 126px; padding: 10px 12px;
+  border: 2px solid #cbd5e1; border-radius: 12px;
+  font-size: 0.96rem; font-weight: 700; cursor: pointer;
+  background: var(--card, #fff); color: var(--text, #0f172a);
+}
+.unit-select:focus { outline: none; border-color: #3b82f6; }
+.sign-toggle-btn {
+  width: 44px; height: 44px; border-radius: 12px;
+  border: 2px solid #94a3b8; background: #f1f5f9; color: #0f172a;
+  font-size: 1.15rem; font-weight: 900; cursor: pointer;
+  display: inline-flex; align-items: center; justify-content: center;
+}
+.sign-toggle-btn[data-sign="+"] { border-color: #10b981; background: #dcfce7; color: #065f46; }
+.sign-toggle-btn[data-sign="-"] { border-color: #f43f5e; background: #ffe4e6; color: #9f1239; }
+
+/* 3-Line Split-Layout Applied Problem (stepProof3 inside LESSON & PRACTICE) */
+.sp3-card {
+  background: var(--card, #ffffff);
+  border: 2px solid #cbd5e1; border-radius: 18px; padding: 18px;
+  margin-top: 14px; box-shadow: 0 6px 22px rgba(15, 23, 42, 0.06);
+}
+.sp3-grid {
+  display: grid; grid-template-columns: 1fr 1.15fr; gap: 18px; align-items: start;
+}
+@media (max-width: 860px) { .sp3-grid { grid-template-columns: 1fr; } }
+.sp3-left { display: grid; gap: 12px; }
+.sp3-goal {
+  border-left: 4px solid #2563eb; background: rgba(37,99,235,0.07);
+  padding: 10px 14px; border-radius: 0 10px 10px 0;
+  font-weight: 800; font-size: 0.98rem; color: var(--text, #0f172a);
+}
+.sp3-svg-box {
+  background: #f8fafc; border: 1.5px solid #e2e8f0; border-radius: 14px; padding: 10px;
+}
+.sp3-right { display: grid; gap: 12px; }
+.sp3-line {
+  background: #f8fafc; border: 1.5px solid #e2e8f0; border-radius: 14px; padding: 13px 15px;
+}
+[data-theme="dark"] .sp3-line, [data-theme="dark"] .sp3-svg-box {
+  background: #0f172a; border-color: #334155;
+}
+.sp3-line-tag {
+  display: inline-block; font-size: 0.72rem; font-weight: 900; letter-spacing: .5px;
+  text-transform: uppercase; padding: 3px 10px; border-radius: 999px;
+  background: #ede9fe; color: #6d28d9; margin-bottom: 10px;
+}
+.sp3-eq-row {
+  display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+  font-size: 1.12rem; font-weight: 800;
+}
+.sp3-slot {
+  min-width: 64px; height: 44px; padding: 0 10px;
+  border: 2.5px dashed #8b5cf6; border-radius: 12px;
+  background: #ffffff; color: #6d28d9;
+  font-size: 1.05rem; font-weight: 900; cursor: pointer;
+  display: inline-flex; align-items: center; justify-content: center;
+  transition: all .15s;
+}
+.sp3-slot.filled { border-style: solid; border-color: #2563eb; background: #eff6ff; color: #1e3a8a; }
+.sp3-slot.ok { border-color: #10b981; background: #dcfce7; color: #065f46; }
+.sp3-slot.err { border-color: #f43f5e; background: #ffe4e6; color: #9f1239; }
+.sp3-tile-pool {
+  display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px;
+  padding: 10px; border: 1.5px dashed #cbd5e1; border-radius: 12px; background: rgba(255,255,255,0.65);
+}
+.sp3-tile {
+  min-width: 48px; height: 40px; padding: 0 12px;
+  border: 2px solid #94a3b8; border-bottom-width: 4px; border-radius: 10px;
+  background: #ffffff; color: #0f172a; font-size: 0.98rem; font-weight: 800;
+  cursor: pointer; transition: transform .1s, border-color .15s;
+}
+.sp3-tile:hover { border-color: #6d28d9; transform: translateY(-2px); }
+.sp3-tile.selected { border-color: #7c3aed; background: #f3e8ff; box-shadow: 0 0 0 3px rgba(124,58,237,0.22); }
+.sp3-sub-inp {
+  width: 82px; height: 42px; text-align: center;
+  border: 2px solid #94a3b8; border-radius: 11px;
+  font-size: 1.02rem; font-weight: 800; background: #fff; color: #0f172a;
+}
+.sp3-sub-inp.ok { border-color: #10b981; background: #dcfce7; }
+.sp3-sub-inp.err { border-color: #f43f5e; background: #ffe4e6; }
+
+/* ===== JJJ v6.2 DATA-SAVER MODE (Low-Bandwidth & Weak Internet Protection) ===== */
+[data-datasaver="1"] *, [data-datasaver="1"] *::before, [data-datasaver="1"] *::after {
+  animation-duration: 0.001ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.001ms !important;
+}
+[data-datasaver="1"] lottie-player,
+[data-datasaver="1"] .lottie-box,
+[data-datasaver="1"] .particles-layer,
+[data-datasaver="1"] .hero-bg-anim {
+  display: none !important;
+}

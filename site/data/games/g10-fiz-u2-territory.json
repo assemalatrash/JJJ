@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "6.2",
+  "gameType": "team_territory",
+  "unitKey": "G10-FIZ-U2",
+  "title": "Enerji Haritası: Takım Bölge Kapmaca",
+  "subtitle": "10. Sınıf Fizik — İş, Güç, Enerji Dönüşümleri ve Kaynaklar",
+  "simLink": "../labs/work-power-lab.html",
+  "simLabel": "🔬 İş & Güç Laboratuvarında İncele",
+  "teams": [
+    { "id": "team_blue", "name": "Mavi Takım", "color": "#2563eb", "icon": "⚡" },
+    { "id": "team_red", "name": "Kırmızı Takım", "color": "#e11d48", "icon": "🔥" }
+  ],
+  "nodes": [
+    {
+      "id": "N1", "name": "Bebek Arabası Parkuru", "x": 110, "y": 80,
+      "prompt": "Anne bebek arabasını $+20\\text{ N}$ kuvvetle $15\\text{ m}$ ittiğinde yapılan iş kaç J olur?",
+      "options": ["+300 J", "+200 J", "−300 J", "+35 J"],
+      "answerIndex": 0,
+      "explanation": "Kuvvet hareketle aynı yönde olduğundan $W = F \\cdot \\Delta x = (+20) \\cdot 15 = +300\\text{ J}$."
+    },
+    {
+      "id": "N2", "name": "Fren Bölgesi", "x": 300, "y": 65,
+      "prompt": "Hareketle zıt yönde $-10\\text{ N}$ kuvvet $10\\text{ m}$ boyunca uygulanırsa yapılan iş nedir?",
+      "options": ["+100 J", "−100 J", "0 J", "−20 J"],
+      "answerIndex": 1,
+      "explanation": "Zıt yönlü kuvvet negatif iş yapar: $W = (-10) \\cdot 10 = -100\\text{ J}$."
+    },
+    {
+      "id": "N3", "name": "Market Güç Merkezi", "x": 490, "y": 80,
+      "prompt": "Cem $10\\text{ s}$'de $360\\text{ J}$ iş yaparsa ortalama gücü ($P$) ne olur?",
+      "options": ["3600 W", "36 W", "3,6 W", "370 W"],
+      "answerIndex": 1,
+      "explanation": "Güç $P = W / t = 360 / 10 = 36\\text{ W}$ olarak bulunur."
+    },
+    {
+      "id": "N4", "name": "Forklift Deposu", "x": 110, "y": 180,
+      "prompt": "Bir forklift $3000\\text{ J}$ işi $300\\text{ W}$ güçle kaç saniyede tamamlar?",
+      "options": ["10 s", "100 s", "0,1 s", "30 s"],
+      "answerIndex": 0,
+      "explanation": "$t = W / P = 3000 / 300 = 10\\text{ s}$ sürer."
+    },
+    {
+      "id": "N5", "name": "Merkez Enerji Çekirdeği", "x": 300, "y": 175,
+      "prompt": "Hidroelektrik santral jeneratöründe gerçekleşen temel enerji dönüşümü hangisidir?",
+      "options": ["Kimyasal → Işık", "Mekanik → Elektrik", "Ses → Nükleer", "Isı → Kimyasal"],
+      "answerIndex": 1,
+      "explanation": "Türbini döndüren suyun mekanik enerjisi jeneratörde elektrik enerjisine dönüşür."
+    },
+    {
+      "id": "N6", "name": "Elektrikli Araç İstasyonu", "x": 490, "y": 180,
+      "prompt": "Elektrikli bir aracın bataryası şarj olurken elektrik enerjisi hangi enerjiye dönüşür?",
+      "options": ["Kimyasal enerji", "Ses enerjisi", "Nükleer enerji", "Esneklik potansiyel"],
+      "answerIndex": 0,
+      "explanation": "Şarj sırasında elektrik enerjisi batarya hücrelerinde kimyasal enerji olarak depolanır."
+    },
+    {
+      "id": "N7", "name": "Sürtünmesiz Kaykay Rampası", "x": 110, "y": 275,
+      "prompt": "Sürtünmesiz ortamda yüksekten bırakılan cismin toplam mekanik enerjisi nasıl değişir?",
+      "options": ["Sürekli artar", "Sürekli azalır", "Sabit kalır (korunur)", "Önce sıfırlanır"],
+      "answerIndex": 2,
+      "explanation": "Sürtünme yoksa $E_{\\text{mek}} = E_k + E_p$ toplamı daima sabit kalır."
+    },
+    {
+      "id": "N8", "name": "4 Katlı Kule", "x": 300, "y": 285,
+      "prompt": "Aynı yükseklikten serbest bırakılan $4m$ ve $m$ kütleli cisimler sürtünmesiz ortamda yere hangi hız oranıyla çarpar?",
+      "options": ["$v_1 / v_2 = 4$", "$v_1 / v_2 = 2$", "$v_1 / v_2 = 1$ (Eşit)", "$v_1 / v_2 = 1/2$"],
+      "answerIndex": 2,
+      "explanation": "$mgh = \\frac{1}{2}mv^2$ eşitliğinde kütle ($m$) sadeleşir; yere çarpma hızı kütleden bağımsızdır."
+    },
+    {
+      "id": "N9", "name": "Yeşil Enerji Vadisi", "x": 490, "y": 275,
+      "prompt": "Aşağıdaki ikililerden hangisi tamamen yenilenebilir enerji kaynaklarından oluşur?",
+      "options": ["Kömür ve Doğal gaz", "Güneş ve Rüzgâr", "Petrol ve Rüzgâr", "Kömür ve Güneş"],
+      "answerIndex": 1,
+      "explanation": "Güneş ve rüzgâr doğada sürekli yenilenen temiz enerji kaynaklarıdır."
+    }
+  ]
+}

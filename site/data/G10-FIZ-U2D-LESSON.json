@@ -18,7 +18,7 @@
       "badge": "Karar Analizi",
       "title": "Belediye Projesi: Avantaj ve Dezavantaj Karşılaştırması",
       "curiosityHook": "Bir belediye başkanı olsaydın: Uzun vadede temiz Güneş/Rüzgâr mı, yoksa kısa vadede düşük maliyetli Doğal Gaz/Kömür mü seçerdin?",
-      "bodyHtml": "<p><strong>Sürdürülebilir (Yenilenebilir):</strong> <em>Güneş</em> (dezavantaj: ilk kurulum maliyeti, hava şartlarına bağlılık) ve <em>Rüzgâr</em> (dezavantaj: geniş alan, gürültü, EM dalga etkisi). <strong>Kısa Vadeli / Yüksek Verimli (Yenilenemeyen):</strong> <em>Doğal gaz</em> (avantaj: fosillerde en düşük karbon salımı, kolay taşıma) ve <em>Kömür</em> (avantaj: düşük maliyet, bol rezerv).</p>",
+      "bodyHtml": "",
       "svgHtml": "<svg viewBox=\"0 0 600 175\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"175\" rx=\"14\" fill=\"#f0fdf4\" stroke=\"#86efac\"/>\n  <text x=\"300\" y=\"24\" text-anchor=\"middle\" fill=\"#14532d\" font-weight=\"800\" font-size=\"13.5\">Belediye Enerji Komisyonu — 4 Aday Enerji Kaynağı</text>\n  <g transform=\"translate(26,44)\" font-weight=\"800\" font-size=\"13\" text-anchor=\"middle\">\n    <rect x=\"0\" y=\"0\" width=\"126\" height=\"84\" rx=\"12\" fill=\"#fef9c3\" stroke=\"#ca8a04\" stroke-width=\"2\"/><text x=\"63\" y=\"34\" font-size=\"24\">☀️</text><text x=\"63\" y=\"64\" fill=\"#713f12\">Güneş</text>\n    <rect x=\"140\" y=\"0\" width=\"126\" height=\"84\" rx=\"12\" fill=\"#e2e8f0\" stroke=\"#475569\" stroke-width=\"2\"/><text x=\"203\" y=\"34\" font-size=\"24\">🪨</text><text x=\"203\" y=\"64\" fill=\"#1e293b\">Kömür</text>\n    <rect x=\"280\" y=\"0\" width=\"126\" height=\"84\" rx=\"12\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"2\"/><text x=\"343\" y=\"34\" font-size=\"24\">🌬️</text><text x=\"343\" y=\"64\" fill=\"#075985\">Rüzgâr</text>\n    <rect x=\"420\" y=\"0\" width=\"126\" height=\"84\" rx=\"12\" fill=\"#ffedd5\" stroke=\"#ea580c\" stroke-width=\"2\"/><text x=\"483\" y=\"34\" font-size=\"24\">🔥</text><text x=\"483\" y=\"64\" fill=\"#9a3412\">Doğal Gaz</text>\n  </g>\n  <text x=\"300\" y=\"156\" text-anchor=\"middle\" fill=\"#166534\" font-weight=\"700\" font-size=\"11.5\">Uzun vadeli sürdürülebilirlik vs. kısa vadeli düşük maliyet &amp; yüksek verim</text>\n</svg>",
       "activity": {
         "type": "mcq",
@@ -31,14 +31,26 @@
         ],
         "answerIndex": 1,
         "explanation": "Doğal gaz fosil yakıtlar arasında en düşük karbon salımına sahiptir."
-      }
+      },
+      "ideaCards": [
+        {
+          "icon": "💡",
+          "title": "Temel Kavram",
+          "text": "<strong>Sürdürülebilir (Yenilenebilir):</strong> <em>Güneş</em> (dezavantaj: ilk kurulum maliyeti, hava şartlarına bağlılık) ve <em>Rüzgâr</em> (dezavantaj: geniş alan, gürültü, EM dalga etkisi)."
+        },
+        {
+          "icon": "⚡",
+          "title": "Fiziksel İlke",
+          "text": "<strong>Kısa Vadeli / Yüksek Verimli (Yenilenemeyen):</strong> <em>Doğal gaz</em> (avantaj: fosillerde en düşük karbon salımı, kolay taşıma) ve <em>Kömür</em> (avantaj: düşük maliyet, bol rezerv)."
+        }
+      ]
     },
     {
       "id": "V6-2D-L02",
       "badge": "Veri",
       "title": "Türkiye 2023 Elektrik Payları ve Tasarruf",
       "curiosityHook": "1 kg Uranyum-235 (~50.000 kWh), 1 kg kömürün (~3 kWh) tam 15.000 katından fazla elektrik üretir!",
-      "bodyHtml": "<p>Türkiye 2023 elektrik payları: Fosil <strong>%57,7</strong>, Hidrolik <strong>%19,6</strong>, Rüzgâr <strong>%10,4</strong>, Güneş <strong>%5,7</strong>, Jeotermal <strong>%3,4</strong>, Biyokütle <strong>%2,14</strong>. Evde <strong>A sınıfı</strong> cihazlar ve <strong>LED (6 W)</strong> ampuller karbon ayak izini küçültür.</p>",
+      "bodyHtml": "",
       "svgHtml": "<svg viewBox=\"0 0 600 190\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"190\" rx=\"14\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/>\n  <text x=\"300\" y=\"24\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"800\" font-size=\"13.5\">Türkiye 2023 Elektrik Üretim Payları ve 1 kg Yakıt Enerjisi</text>\n  <g transform=\"translate(30,40)\" font-weight=\"700\" font-size=\"11.5\">\n    <text y=\"14\" fill=\"#0f172a\">Fosil Yakıt</text><rect x=\"102\" y=\"2\" width=\"290\" height=\"15\" rx=\"4\" fill=\"#64748b\"/><text x=\"400\" y=\"14\">%57,7</text>\n    <text y=\"38\" fill=\"#0f172a\">Hidrolik</text><rect x=\"102\" y=\"26\" width=\"100\" height=\"15\" rx=\"4\" fill=\"#2563eb\"/><text x=\"210\" y=\"38\">%19,6 (Yusufeli)</text>\n    <text y=\"62\" fill=\"#0f172a\">Rüzgâr</text><rect x=\"102\" y=\"50\" width=\"54\" height=\"15\" rx=\"4\" fill=\"#06b6d4\"/><text x=\"164\" y=\"62\">%10,4 (Aliağa)</text>\n    <text y=\"86\" fill=\"#0f172a\">Güneş</text><rect x=\"102\" y=\"74\" width=\"30\" height=\"15\" rx=\"4\" fill=\"#eab308\"/><text x=\"140\" y=\"86\">%5,7</text>\n    <text y=\"110\" fill=\"#0f172a\">Jeotermal</text><rect x=\"102\" y=\"98\" width=\"18\" height=\"15\" rx=\"4\" fill=\"#dc2626\"/><text x=\"128\" y=\"110\">%3,4</text>\n    <text y=\"134\" fill=\"#0f172a\">Biyokütle</text><rect x=\"102\" y=\"122\" width=\"12\" height=\"15\" rx=\"4\" fill=\"#16a34a\"/><text x=\"122\" y=\"134\">%2,14</text>\n  </g>\n</svg>",
       "activity": {
         "type": "numeric",
@@ -46,20 +58,39 @@
         "answer": 30,
         "tolerance": 0.2,
         "explanation": "19,6 + 10,4 = %30,0."
-      }
+      },
+      "ideaCards": [
+        {
+          "icon": "💡",
+          "title": "Temel Kavram",
+          "text": "Türkiye 2023 elektrik payları: Fosil <strong>%57,7</strong>, Hidrolik <strong>%19,6</strong>, Rüzgâr <strong>%10,4</strong>, Güneş <strong>%5,7</strong>, Jeotermal <strong>%3,4</strong>, Biyokütle <strong>%2,14</strong>."
+        },
+        {
+          "icon": "⚡",
+          "title": "Fiziksel İlke",
+          "text": "Evde <strong>A sınıfı</strong> cihazlar ve <strong>LED (6 W)</strong> ampuller karbon ayak izini küçültür."
+        }
+      ]
     },
     {
       "id": "V6-2D-L03",
       "badge": "Oyun",
       "title": "Enerji Kaynakları 3D Hafızası",
       "curiosityHook": "Her kaynağın avantaj ve dezavantajını 3D hafıza kartlarında eşleştir!",
-      "bodyHtml": "<p>6 çifti eşleştir ve alıştırmalara geç.</p>",
+      "bodyHtml": "",
       "activity": {
         "type": "sandboxGame",
         "title": "🃏 Enerji Kaynakları 3D Hafızası",
         "subtitle": "Avantaj, dezavantaj ve tasarruf kartlarını eşleştir!",
         "src": "games/memory-match.html?data=../data/games/g10-fiz-u2d-memory.json"
-      }
+      },
+      "ideaCards": [
+        {
+          "icon": "💡",
+          "title": "Enerji Kaynakları 3D Hafızası",
+          "text": "6 çifti eşleştir ve alıştırmalara geç."
+        }
+      ]
     }
   ]
 }

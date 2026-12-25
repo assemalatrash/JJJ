@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "6.2",
+  "gameType": "rapid_sort",
+  "unitKey": "G10-FIZ-U2",
+  "title": "Hızlı Sınıflandırma: İş İşaretleri ve Enerji",
+  "subtitle": "Süre dolmadan her durumu doğru kategoriye yerleştir! (Klavye: 1, 2, 3)",
+  "timeLimitSec": 75,
+  "simLink": "../labs/work-power-lab.html",
+  "simLabel": "🔬 İş & Güç Laboratuvarı",
+  "buckets": [
+    { "id": "pos", "label": "Pozitif İş (+W)", "sub": "Kuvvet hareketle aynı yönde", "key": "1", "icon": "➕" },
+    { "id": "neg", "label": "Negatif İş (−W)", "sub": "Kuvvet hareketle zıt yönde", "key": "2", "icon": "➖" },
+    { "id": "zero", "label": "Sıfır İş (0)", "sub": "Dik kuvvet veya Δx = 0", "key": "3", "icon": "⭕" }
+  ],
+  "cards": [
+    {
+      "text": "Anne, bebek arabasını hareket yönünde $+20\\text{ N}$ ile $15\\text{ m}$ itiyor.",
+      "bucket": "pos",
+      "explanation": "Kuvvet ve yer değiştirme aynı yönde olduğu için pozitif iş ($+300\\text{ J}$) yapılır."
+    },
+    {
+      "text": "Kaygan yolda ilerleyen kızağa etki eden sürtünme kuvveti.",
+      "bucket": "neg",
+      "explanation": "Sürtünme kuvveti harekete daima zıt yönlüdür, bu yüzden negatif iş ($-W$) yapar."
+    },
+    {
+      "text": "Öğrenci sırt çantasını yatay yolda sabit yükseklikte taşıyor (Yer çekiminin yaptığı iş).",
+      "bucket": "zero",
+      "explanation": "Yer çekimi aşağı, hareket yatay (birbirine dik) olduğundan yer çekiminin işi sıfırdır."
+    },
+    {
+      "text": "Forklift bir paleti sabit hızla yukarı kaldırırken forkliftin uyguladığı kuvvet.",
+      "bucket": "pos",
+      "explanation": "Forklift kuvveti yukarı, hareket de yukarı yönlüdür → Pozitif iş ($+W$)."
+    },
+    {
+      "text": "Forklift bir yükü sabit hızla aşağı indirirken yükü tutan yukarı yönlü forklift kuvveti.",
+      "bucket": "neg",
+      "explanation": "Yük aşağı inerken forklift kuvveti yukarı doğru (zıt yönlü) olduğundan negatif iş ($-W$) yapar."
+    },
+    {
+      "text": "Ağır bir duvarı $500\\text{ N}$ kuvvetle itip hiç hareket ettirememek ($\\Delta x = 0$).",
+      "bucket": "zero",
+      "explanation": "Yer değiştirme sıfır ($\\Delta x = 0$) olduğunda fiziksel anlamda iş yapılmaz ($W = 0$)."
+    },
+    {
+      "text": "Aşağı doğru serbest düşen bir topa yer çekimi kuvvetinin yaptığı iş.",
+      "bucket": "pos",
+      "explanation": "Yer çekimi ve hareket aynı yönde (aşağı) olduğu için pozitif iş yapılır."
+    },
+    {
+      "text": "Hızla giden bebek arabasını yavaşlatmak için geriye doğru $-10\\text{ N}$ çekmek.",
+      "bucket": "neg",
+      "explanation": "Frenleme kuvveti harekete zıt olduğundan sistemden enerji alır ($-W$)."
+    },
+    {
+      "text": "Yatay masada kayan kutuya masanın uyguladığı dik tepki kuvvetinin ($N$) yaptığı iş.",
+      "bucket": "zero",
+      "explanation": "Normal kuvvet ($N$) hareket doğrultusuna $90^\\circ$ diktir; yapılan iş $0$'dır."
+    }
+  ]
+}

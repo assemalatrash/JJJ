@@ -18,8 +18,8 @@
       "badge": "Temel",
       "title": "Fiziksel İş ve İşaret Kuralı (+W / −W)",
       "curiosityHook": "Bir bebek arabasını ileri iterken pozitif iş yaparsın; peki karşıdan karşıya geçerken yavaşlatmak için geri çektiğinde işin işareti ne olur?",
-      "bodyHtml": "<p>Fizikte <strong>iş</strong> ($W = F_{\\text{net}} \\cdot \\Delta x$) skaler bir niceliktir ve SI birimi <strong>joule (J)</strong>'dur ($1\\text{ J} = 1\\text{ N}\\cdot\\text{m}$). Kuvvet hareketle <strong>aynı yönde</strong> ise pozitif ($+W$), <strong>zıt yönde</strong> ise negatif ($-W$), harekete <strong>dik</strong> ise sıfır ($0$) iş yapılır.</p>",
-      "svgHtml": "<svg viewBox=\"0 0 600 185\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"185\" rx=\"14\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/>\n  <text x=\"300\" y=\"24\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"800\" font-size=\"13.5\">Bebek Arabası — 3 Aşamalı Kuvvet Uygulaması (0–45 m)</text>\n  <line x1=\"40\" y1=\"126\" x2=\"560\" y2=\"126\" stroke=\"#64748b\" stroke-width=\"3.5\"/>\n  <rect x=\"55\" y=\"126\" width=\"160\" height=\"10\" fill=\"#2563eb\"/>\n  <rect x=\"215\" y=\"126\" width=\"215\" height=\"10\" fill=\"#16a34a\"/>\n  <rect x=\"430\" y=\"126\" width=\"110\" height=\"10\" fill=\"#ef4444\"/>\n  <g font-weight=\"800\" font-size=\"11.5\" text-anchor=\"middle\">\n    <text x=\"135\" y=\"62\" fill=\"#1d4ed8\">1. Aşama: +20 N</text><text x=\"135\" y=\"80\" fill=\"#334155\">15 m (Aynı yön →)</text>\n    <text x=\"322\" y=\"62\" fill=\"#15803d\">2. Aşama: +10 N</text><text x=\"322\" y=\"80\" fill=\"#334155\">20 m (Aynı yön →)</text>\n    <text x=\"485\" y=\"62\" fill=\"#b91c1c\">3. Aşama: −10 N</text><text x=\"485\" y=\"80\" fill=\"#334155\">10 m (← Zıt yön)</text>\n    <text x=\"55\" y=\"156\" fill=\"#475569\">0 m</text><text x=\"215\" y=\"156\" fill=\"#475569\">15 m</text><text x=\"430\" y=\"156\" fill=\"#475569\">35 m</text><text x=\"540\" y=\"156\" fill=\"#475569\">45 m</text>\n  </g>\n  <text x=\"300\" y=\"174\" text-anchor=\"middle\" fill=\"#475569\" font-size=\"11\" font-weight=\"700\">Hareket yönü daima +x yönündedir.</text>\n</svg>",
+      "bodyHtml": "",
+      "svgHtml": "<svg viewBox=\"0 0 700 265\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:700px;display:block;margin:auto;font-family:system-ui,sans-serif;\">\n  <defs>\n    <marker id=\"arB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L9 5L0 9z\" fill=\"#2563eb\"/></marker>\n    <marker id=\"arG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L9 5L0 9z\" fill=\"#059669\"/></marker>\n    <marker id=\"arR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L9 5L0 9z\" fill=\"#dc2626\"/></marker>\n    <marker id=\"arK\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L9 5L0 9z\" fill=\"#334155\"/></marker>\n    <linearGradient id=\"bgS\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#f8fafc\"/><stop offset=\"100%\" stop-color=\"#eff6ff\"/></linearGradient>\n  </defs>\n  <rect width=\"700\" height=\"265\" rx=\"16\" fill=\"url(#bgS)\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <text x=\"350\" y=\"26\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"800\" fill=\"#0f172a\">Bebek Arabası — 3 Aşamalı Kuvvet ve Yer Değiştirme (0–45 m)</text>\n\n  <!-- Stage Cards -->\n  <rect x=\"34\" y=\"42\" width=\"186\" height=\"58\" rx=\"10\" fill=\"#dbeafe\" stroke=\"#3b82f6\" stroke-width=\"1.5\"/>\n  <text x=\"127\" y=\"61\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#1d4ed8\">1. Aşama: F₁ = +20 N</text>\n  <text x=\"127\" y=\"79\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e3a8a\">Δx₁ = 15 m (Aynı yön →)</text>\n  <text x=\"127\" y=\"94\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#2563eb\">W₁ = +300 J</text>\n\n  <rect x=\"234\" y=\"42\" width=\"224\" height=\"58\" rx=\"10\" fill=\"#d1fae5\" stroke=\"#10b981\" stroke-width=\"1.5\"/>\n  <text x=\"346\" y=\"61\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#047857\">2. Aşama: F₂ = +10 N</text>\n  <text x=\"346\" y=\"79\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#065f46\">Δx₂ = 20 m (Aynı yön →)</text>\n  <text x=\"346\" y=\"94\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#059669\">W₂ = +200 J</text>\n\n  <rect x=\"472\" y=\"42\" width=\"194\" height=\"58\" rx=\"10\" fill=\"#ffe4e6\" stroke=\"#f43f5e\" stroke-width=\"1.5\"/>\n  <text x=\"569\" y=\"61\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#be123c\">3. Aşama: F₃ = −10 N</text>\n  <text x=\"569\" y=\"79\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#881337\">Δx₃ = 10 m (← Zıt yön)</text>\n  <text x=\"569\" y=\"94\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#dc2626\">W₃ = −100 J</text>\n\n  <!-- Stroller 1 (push right +20N) -->\n  <g transform=\"translate(88, 128)\">\n    <path d=\"M8,28 L42,28 L48,10 L18,10 Z\" fill=\"#3b82f6\" stroke=\"#1e40af\" stroke-width=\"1.8\"/>\n    <path d=\"M18,10 Q28,-4 44,10\" fill=\"#93c5fd\" stroke=\"#1e40af\" stroke-width=\"1.5\"/>\n    <line x1=\"8\" y1=\"28\" x2=\"-4\" y2=\"8\" stroke=\"#1e293b\" stroke-width=\"2.5\"/>\n    <circle cx=\"14\" cy=\"34\" r=\"6\" fill=\"#334155\" stroke=\"#cbd5e1\" stroke-width=\"2\"/>\n    <circle cx=\"38\" cy=\"34\" r=\"6\" fill=\"#334155\" stroke=\"#cbd5e1\" stroke-width=\"2\"/>\n    <line x1=\"52\" y1=\"20\" x2=\"106\" y2=\"20\" stroke=\"#2563eb\" stroke-width=\"3.5\" marker-end=\"url(#arB)\"/>\n    <text x=\"78\" y=\"13\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#1d4ed8\">+20 N</text>\n  </g>\n\n  <!-- Stroller 2 (push right +10N) -->\n  <g transform=\"translate(310, 128)\">\n    <path d=\"M8,28 L42,28 L48,10 L18,10 Z\" fill=\"#10b981\" stroke=\"#065f46\" stroke-width=\"1.8\"/>\n    <path d=\"M18,10 Q28,-4 44,10\" fill=\"#6ee7b7\" stroke=\"#065f46\" stroke-width=\"1.5\"/>\n    <line x1=\"8\" y1=\"28\" x2=\"-4\" y2=\"8\" stroke=\"#1e293b\" stroke-width=\"2.5\"/>\n    <circle cx=\"14\" cy=\"34\" r=\"6\" fill=\"#334155\" stroke=\"#cbd5e1\" stroke-width=\"2\"/>\n    <circle cx=\"38\" cy=\"34\" r=\"6\" fill=\"#334155\" stroke=\"#cbd5e1\" stroke-width=\"2\"/>\n    <line x1=\"52\" y1=\"20\" x2=\"90\" y2=\"20\" stroke=\"#059669\" stroke-width=\"3.2\" marker-end=\"url(#arG)\"/>\n    <text x=\"72\" y=\"13\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#047857\">+10 N</text>\n  </g>\n\n  <!-- Stroller 3 (braking left -10N while moving right) -->\n  <g transform=\"translate(550, 128)\">\n    <path d=\"M8,28 L42,28 L48,10 L18,10 Z\" fill=\"#f43f5e\" stroke=\"#9f1239\" stroke-width=\"1.8\"/>\n    <path d=\"M18,10 Q28,-4 44,10\" fill=\"#fda4af\" stroke=\"#9f1239\" stroke-width=\"1.5\"/>\n    <line x1=\"8\" y1=\"28\" x2=\"-4\" y2=\"8\" stroke=\"#1e293b\" stroke-width=\"2.5\"/>\n    <circle cx=\"14\" cy=\"34\" r=\"6\" fill=\"#334155\" stroke=\"#cbd5e1\" stroke-width=\"2\"/>\n    <circle cx=\"38\" cy=\"34\" r=\"6\" fill=\"#334155\" stroke=\"#cbd5e1\" stroke-width=\"2\"/>\n    <line x1=\"-2\" y1=\"20\" x2=\"-42\" y2=\"20\" stroke=\"#dc2626\" stroke-width=\"3.2\" marker-end=\"url(#arR)\"/>\n    <text x=\"-22\" y=\"13\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"800\" fill=\"#be123c\">−10 N</text>\n  </g>\n\n  <!-- Ground track with graduated segments -->\n  <line x1=\"40\" y1=\"176\" x2=\"660\" y2=\"176\" stroke=\"#334155\" stroke-width=\"3\"/>\n  <rect x=\"50\" y=\"177\" width=\"180\" height=\"10\" rx=\"3\" fill=\"#3b82f6\"/>\n  <rect x=\"230\" y=\"177\" width=\"240\" height=\"10\" rx=\"3\" fill=\"#10b981\"/>\n  <rect x=\"470\" y=\"177\" width=\"160\" height=\"10\" rx=\"3\" fill=\"#f43f5e\"/>\n\n  <!-- Distance ticks -->\n  <g font-size=\"12\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"middle\">\n    <line x1=\"50\" y1=\"170\" x2=\"50\" y2=\"195\" stroke=\"#334155\" stroke-width=\"2\"/>\n    <text x=\"50\" y=\"212\">0 m</text>\n    <line x1=\"230\" y1=\"170\" x2=\"230\" y2=\"195\" stroke=\"#334155\" stroke-width=\"2\"/>\n    <text x=\"230\" y=\"212\">15 m</text>\n    <line x1=\"470\" y1=\"170\" x2=\"470\" y2=\"195\" stroke=\"#334155\" stroke-width=\"2\"/>\n    <text x=\"470\" y=\"212\">35 m</text>\n    <line x1=\"630\" y1=\"170\" x2=\"630\" y2=\"195\" stroke=\"#334155\" stroke-width=\"2\"/>\n    <text x=\"630\" y=\"212\">45 m</text>\n  </g>\n\n  <!-- Motion Direction Arrow -->\n  <line x1=\"230\" y1=\"240\" x2=\"470\" y2=\"240\" stroke=\"#334155\" stroke-width=\"2.5\" stroke-dasharray=\"6,4\" marker-end=\"url(#arK)\"/>\n  <text x=\"350\" y=\"234\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#334155\">Hareket Yönü (+x)</text>\n</svg>",
       "activity": {
         "type": "mcq",
         "prompt": "Bebek arabası +x yönünde giderken anne yavaşlatmak için −x yönünde 10 N kuvvet uygularsa yaptığı işin işareti nedir?",
@@ -31,14 +31,36 @@
         ],
         "answerIndex": 1,
         "explanation": "Kuvvet hareket yönüne zıt olduğundan negatif (−W) iş yapılır."
-      }
+      },
+      "ideaCards": [
+        {
+          "icon": "📐",
+          "title": "İşin Formülü ve Birimi",
+          "text": "İş ($W = F_{\\text{net}} \\cdot \\Delta x$) <strong>skaler</strong> bir niceliktir. SI birimi <strong>joule (J)</strong>'dur: $1\\text{ J} = 1\\text{ N}\\cdot\\text{m}$."
+        },
+        {
+          "icon": "➕",
+          "title": "Pozitif İş (+W)",
+          "text": "Kuvvet hareketle <strong>aynı yönde</strong> ise sisteme enerji aktarılır ($+W$)."
+        },
+        {
+          "icon": "➖",
+          "title": "Negatif İş (−W)",
+          "text": "Kuvvet hareketle <strong>zıt yönde</strong> ise sistemden enerji alınır ($-W$)."
+        },
+        {
+          "icon": "⭕",
+          "title": "Sıfır İş (0)",
+          "text": "Kuvvet harekete <strong>dik</strong> ise veya yer değiştirme yoksa iş yapılmaz ($W = 0$)."
+        }
+      ]
     },
     {
       "id": "V6-2A-L02",
       "badge": "Özel Laboratuvar",
       "title": "Canlı F–x ve Güç Laboratuvarı (Doğrulamalı)",
       "curiosityHook": "Kuvveti, yer değiştirmeyi ve süreyi kaydırarak F–x grafiğinin alanının işe nasıl dönüştüğünü canlı izle!",
-      "bodyHtml": "<p>Aşağıdaki özel laboratuvarda sürgüleri hareket ettirerek 3 görevi tamamla; tarayıcı her görevi anında doğrulayacaktır.</p>",
+      "bodyHtml": "",
       "externalLab": {
         "provider": "JJJ Özel Laboratuvar",
         "title": "İş, Güç ve F–x Simülasyonu",
@@ -51,29 +73,68 @@
         "answer": 30,
         "tolerance": 0.5,
         "explanation": "W = 20 × 15 = 300 J → P = 300 / 10 = 30 W."
-      }
+      },
+      "ideaCards": [
+        {
+          "icon": "📊",
+          "title": "Grafiğin Altındaki Alan",
+          "text": "Kuvvet–yer değiştirme ($F$–$x$) grafiğinde eksenle grafik arasında kalan alan doğrudan <strong>yapılan işi ($W$)</strong> verir."
+        },
+        {
+          "icon": "⬆️",
+          "title": "Eksen Üstü ve Altı",
+          "text": "Konum ekseninin üstündeki alan <strong>pozitif ($+W$)</strong>, altındaki alan <strong>negatif ($-W$)</strong> iştir."
+        },
+        {
+          "icon": "🏗️",
+          "title": "Sabit Hızla İndirme",
+          "text": "Yük aşağı inerken yer çekimi <strong>$+W$</strong>, yukarı doğru tutan forklift kuvveti ise <strong>$-W$</strong> iş yapar."
+        }
+      ],
+      "svgHtml": "<svg viewBox=\"0 0 640 245\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:640px;display:block;margin:auto;font-family:system-ui,sans-serif;\">\n  <defs>\n    <marker id=\"upG\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 1L9 5L0 9z\" fill=\"#059669\"/></marker>\n    <marker id=\"dnR\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 1L9 5L0 9z\" fill=\"#dc2626\"/></marker>\n    <marker id=\"upB\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 1L9 5L0 9z\" fill=\"#2563eb\"/></marker>\n  </defs>\n  <rect width=\"640\" height=\"245\" rx=\"16\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <text x=\"320\" y=\"25\" text-anchor=\"middle\" font-size=\"14.5\" font-weight=\"800\" fill=\"#0f172a\">Sabit Hızla Yük Kaldırma ve İndirme — Kuvvet Vektörleri</text>\n\n  <!-- Left panel: Lifting (+W) -->\n  <rect x=\"20\" y=\"38\" width=\"290\" height=\"190\" rx=\"12\" fill=\"#ecfdf5\" stroke=\"#10b981\" stroke-width=\"1.5\"/>\n  <text x=\"165\" y=\"58\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#047857\">YUKARI KALDIRMA (Hareket ↑)</text>\n  <rect x=\"132\" y=\"120\" width=\"66\" height=\"46\" rx=\"8\" fill=\"#f59e0b\" stroke=\"#b45309\" stroke-width=\"2\"/>\n  <text x=\"165\" y=\"148\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"900\" fill=\"#fff\">Yük (m)</text>\n  <line x1=\"165\" y1=\"118\" x2=\"165\" y2=\"74\" stroke=\"#059669\" stroke-width=\"3.5\" marker-end=\"url(#upG)\"/>\n  <text x=\"230\" y=\"92\" font-size=\"11\" font-weight=\"800\" fill=\"#047857\">F_forklift ↑ (+W)</text>\n  <line x1=\"165\" y1=\"168\" x2=\"165\" y2=\"210\" stroke=\"#dc2626\" stroke-width=\"3.5\" marker-end=\"url(#dnR)\"/>\n  <text x=\"230\" y=\"198\" font-size=\"11\" font-weight=\"800\" fill=\"#be123c\">G = mg ↓ (−W)</text>\n  <line x1=\"72\" y1=\"190\" x2=\"72\" y2=\"95\" stroke=\"#2563eb\" stroke-width=\"2.5\" stroke-dasharray=\"5,4\" marker-end=\"url(#upB)\"/>\n  <text x=\"54\" y=\"145\" font-size=\"11\" font-weight=\"800\" fill=\"#1d4ed8\">h ↑</text>\n\n  <!-- Right panel: Lowering -->\n  <rect x=\"330\" y=\"38\" width=\"290\" height=\"190\" rx=\"12\" fill=\"#fff1f2\" stroke=\"#f43f5e\" stroke-width=\"1.5\"/>\n  <text x=\"475\" y=\"58\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"#be123c\">AŞAĞI İNDİRME (Hareket ↓)</text>\n  <rect x=\"442\" y=\"120\" width=\"66\" height=\"46\" rx=\"8\" fill=\"#f59e0b\" stroke=\"#b45309\" stroke-width=\"2\"/>\n  <text x=\"475\" y=\"148\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"900\" fill=\"#fff\">Yük (m)</text>\n  <line x1=\"475\" y1=\"118\" x2=\"475\" y2=\"74\" stroke=\"#dc2626\" stroke-width=\"3.5\" marker-end=\"url(#dnR)\"/>\n  <text x=\"538\" y=\"92\" font-size=\"11\" font-weight=\"800\" fill=\"#be123c\">F_forklift ↑ (−W)</text>\n  <line x1=\"475\" y1=\"168\" x2=\"475\" y2=\"210\" stroke=\"#059669\" stroke-width=\"3.5\" marker-end=\"url(#upG)\"/>\n  <text x=\"538\" y=\"198\" font-size=\"11\" font-weight=\"800\" fill=\"#047857\">G = mg ↓ (+W)</text>\n  <line x1=\"382\" y1=\"95\" x2=\"382\" y2=\"190\" stroke=\"#2563eb\" stroke-width=\"2.5\" stroke-dasharray=\"5,4\" marker-end=\"url(#upB)\"/>\n  <text x=\"364\" y=\"145\" font-size=\"11\" font-weight=\"800\" fill=\"#1d4ed8\">h ↓</text>\n</svg>"
     },
     {
       "id": "V6-2A-L03",
       "badge": "Güç",
       "title": "Çoklu Yük Kaldırma ve Güç Hesabı",
       "curiosityHook": "Süpermarkette 10 saniyede 7 paket şeker kaldıran Sevgi mi, yoksa 6 paket unu daha yüksek rafa koyan Cem mi daha güçlüdür?",
-      "bodyHtml": "<p>Yer çekimine karşı yapılan iş $W = n \\cdot m \\cdot g \\cdot h$ ile bulunur (burada $n$ paket sayısıdır). <strong>Güç</strong> ise birim zamanda yapılan iştir: $P = \\dfrac{W}{t}$ (SI birimi <strong>watt, W = J/s</strong>).</p>",
+      "bodyHtml": "",
       "svgHtml": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"14\" fill=\"#eff6ff\" stroke=\"#93c5fd\"/>\n  <text x=\"300\" y=\"24\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-weight=\"800\" font-size=\"13.5\">Süpermarket Raf Düzenleme — 10 s Kamera Kaydı (g = 10 m/s²)</text>\n  <rect x=\"35\" y=\"42\" width=\"250\" height=\"114\" rx=\"12\" fill=\"#fff\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n  <text x=\"160\" y=\"66\" text-anchor=\"middle\" fill=\"#1d4ed8\" font-weight=\"800\" font-size=\"14\">👩 Sevgi (Toz Şeker)</text>\n  <text x=\"160\" y=\"92\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"700\" font-size=\"12.5\">Paket: 5 kg • Adet: 7</text>\n  <text x=\"160\" y=\"114\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"700\" font-size=\"12.5\">Yükselme: h = 1 m</text>\n  <text x=\"160\" y=\"138\" text-anchor=\"middle\" fill=\"#0369a1\" font-weight=\"800\" font-size=\"12\">Süre: t = 10 s</text>\n  <rect x=\"315\" y=\"42\" width=\"250\" height=\"114\" rx=\"12\" fill=\"#fff\" stroke=\"#16a34a\" stroke-width=\"2\"/>\n  <text x=\"440\" y=\"66\" text-anchor=\"middle\" fill=\"#15803d\" font-weight=\"800\" font-size=\"14\">👨 Cem (Un)</text>\n  <text x=\"440\" y=\"92\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"700\" font-size=\"12.5\">Paket: 4 kg • Adet: 6</text>\n  <text x=\"440\" y=\"114\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"700\" font-size=\"12.5\">Yükselme: h = 1,5 m</text>\n  <text x=\"440\" y=\"138\" text-anchor=\"middle\" fill=\"#15803d\" font-weight=\"800\" font-size=\"12\">Süre: t = 10 s</text>\n</svg>",
       "activity": {
         "type": "numeric",
-        "prompt": "Yukarıdaki görsele göre Sevgi'nin 10 s'de harcadığı güç kaç W'tır? ($g = 10\\text{ m/s}^2$)",
+        "prompt": "Laboratuvarda F = +20 N, Δx = 15 m ve t = 10 s seçildiğinde güç (P) kaç olur?",
         "answer": 35,
         "tolerance": 0.5,
-        "explanation": "W = 7 × 5 × 10 × 1 = 350 J → P = 350 / 10 = 35 W."
-      }
+        "explanation": "W = 7 × 5 × 10 × 1 = 350 J → P = 350 / 10 = 35 W.",
+        "unit": "W",
+        "unitOptions": [
+          "W",
+          "J",
+          "N",
+          "m",
+          "s",
+          "m/s"
+        ]
+      },
+      "ideaCards": [
+        {
+          "icon": "🎛️",
+          "title": "Sürgüleri Dene",
+          "text": "Kuvvet ($F$), yer değiştirme ($\\Delta x$) ve süre ($t$) değerlerini değiştirerek kutunun hareketini izle."
+        },
+        {
+          "icon": "➡️",
+          "title": "Kuvvet Okunu Gözlemle",
+          "text": "Pozitif kuvvette ok sağa ($\\rightarrow$), negatif kuvvette sola ($\\leftarrow$) döner; $F$–$x$ alanı anında güncellenir."
+        }
+      ]
     },
     {
       "id": "V6-2A-L04",
       "badge": "Dış Laboratuvar",
       "title": "Desmos ile Ters Mühendislik ve İndirme İşareti",
       "curiosityHook": "Bir forklift 1000 N'luk paleti sabit hızla 2 m AŞAĞI indirirken yukarı doğru tutma kuvveti uygular — yani forklift NEGATİF iş yapar!",
-      "bodyHtml": "<p>Aşağı indirme hareketinde yer değiştirme <strong>aşağı</strong> yönlüdür. Forklift kuvveti <strong>yukarı</strong> (zıt → $-2000\\text{ J}$), yer çekimi <strong>aşağı</strong> (aynı → $+2000\\text{ J}$) iş yapar.</p>",
+      "bodyHtml": "",
       "svgHtml": "<svg viewBox=\"0 0 600 185\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"185\" rx=\"14\" fill=\"#fefce8\" stroke=\"#fde047\"/>\n  <text x=\"300\" y=\"24\" text-anchor=\"middle\" fill=\"#713f12\" font-weight=\"800\" font-size=\"13.5\">Elektrikli Forklift — Kaldırma ve Sabit Hızla İndirme (2 m)</text>\n  <rect x=\"90\" y=\"54\" width=\"100\" height=\"44\" rx=\"8\" fill=\"#d97706\" stroke=\"#78350f\" stroke-width=\"2\"/>\n  <text x=\"140\" y=\"81\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"800\" font-size=\"12\">Palet (1000 N)</text>\n  <line x1=\"140\" y1=\"52\" x2=\"140\" y2=\"30\" stroke=\"#16a34a\" stroke-width=\"4\"/><polygon points=\"134,34 140,24 146,34\" fill=\"#16a34a\"/>\n  <text x=\"235\" y=\"45\" fill=\"#15803d\" font-weight=\"800\" font-size=\"11.5\">F_forklift (Yukarı)</text>\n  <line x1=\"140\" y1=\"100\" x2=\"140\" y2=\"128\" stroke=\"#dc2626\" stroke-width=\"4\"/><polygon points=\"134,124 140,134 146,124\" fill=\"#dc2626\"/>\n  <text x=\"235\" y=\"122\" fill=\"#b91c1c\" font-weight=\"800\" font-size=\"11.5\">G (Yer çekimi: Aşağı)</text>\n  <line x1=\"415\" y1=\"54\" x2=\"415\" y2=\"140\" stroke=\"#0284c7\" stroke-width=\"4\" stroke-dasharray=\"6 4\"/><polygon points=\"408,136 415,148 422,136\" fill=\"#0284c7\"/>\n  <text x=\"495\" y=\"96\" text-anchor=\"middle\" fill=\"#0369a1\" font-weight=\"800\" font-size=\"12\">2 m AŞAĞI</text>\n  <text x=\"495\" y=\"114\" text-anchor=\"middle\" fill=\"#475569\" font-weight=\"700\" font-size=\"11\">Sabit hızla indirme</text>\n  <text x=\"300\" y=\"170\" text-anchor=\"middle\" fill=\"#713f12\" font-weight=\"700\" font-size=\"11.5\">Dikkat: Hareket yönü AŞAĞI iken kuvvetin yönü işin işaretini (+ / −) belirler!</text>\n</svg>",
       "externalLab": {
         "provider": "Desmos",
@@ -96,24 +157,84 @@
         ]
       },
       "activity": {
-        "type": "tf",
-        "prompt": "Sabit hızla aşağı indirilen palet üzerinde forkliftin uyguladığı kuvvet pozitif iş yapar.",
-        "answer": false,
-        "explanation": "Yanlış! Forklift yukarı tutarken palet aşağı indiği için negatif (−2000 J) iş yapar."
-      }
+        "type": "stepProof3",
+        "title": "Uygulama Problemi — 3 Adımda Güç Hesabı",
+        "story": "Bir forklift 200 N'luk sabit kuvvetle bir yükü 15 m yukarı 10 saniyede kaldırıyor.",
+        "prompt": "Forkliftin yaptığı iş W = 3000 J olduğuna göre harcadığı gücü (P) 3 adımda hesaplayınız.",
+        "svgHtml": "<svg viewBox=\"0 0 380 200\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;display:block;font-family:system-ui,sans-serif;\">\n  <defs>\n    <marker id=\"tUp\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L9 5L0 9z\" fill=\"#059669\"/></marker>\n  </defs>\n  <rect width=\"380\" height=\"200\" rx=\"12\" fill=\"#f8fafc\"/>\n  <rect x=\"30\" y=\"155\" width=\"320\" height=\"8\" rx=\"4\" fill=\"#cbd5e1\"/>\n  <rect x=\"195\" y=\"68\" width=\"90\" height=\"54\" rx=\"10\" fill=\"#38bdf8\" stroke=\"#0284c7\" stroke-width=\"2\"/>\n  <text x=\"240\" y=\"99\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"900\" fill=\"#0f172a\">N Yükü</text>\n  <line x1=\"240\" y1=\"66\" x2=\"240\" y2=\"26\" stroke=\"#059669\" stroke-width=\"3.2\" marker-end=\"url(#tUp)\"/>\n  <text x=\"295\" y=\"45\" font-size=\"11.5\" font-weight=\"800\" fill=\"#047857\">F_net</text>\n  <rect x=\"24\" y=\"28\" width=\"138\" height=\"80\" rx=\"10\" fill=\"#fef3c7\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/>\n  <text x=\"93\" y=\"50\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#92400e\">W = 3000 J</text>\n  <text x=\"93\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#92400e\">t = 10 s</text>\n  <text x=\"93\" y=\"92\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"900\" fill=\"#b45309\">P = ?</text>\n  <text x=\"190\" y=\"186\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#334155\">Forklift Ters Hesaplama — Süre (t) Bulma</text>\n</svg>",
+        "formulaParts": [
+          "P = ",
+          {
+            "ans": "W"
+          },
+          " / ",
+          {
+            "ans": "t"
+          }
+        ],
+        "tiles": [
+          "W",
+          "t",
+          "F",
+          "Δx",
+          "m"
+        ],
+        "subParts": [
+          "P = ",
+          {
+            "ans": 3000
+          },
+          " / ",
+          {
+            "ans": 10
+          }
+        ],
+        "finalPrefix": "P =",
+        "allowSign": false,
+        "finalAnswer": 300,
+        "finalUnit": "W",
+        "unitOptions": [
+          "W",
+          "J",
+          "N",
+          "m",
+          "s",
+          "m/s"
+        ],
+        "explanation": "Güç P = W / t = 3000 / 10 = 300 W bulunur."
+      },
+      "ideaCards": [
+        {
+          "icon": "⚡",
+          "title": "Güç (P) Nedir?",
+          "text": "Birim zamanda yapılan iştir: $P = \\dfrac{W}{t}$. SI birimi <strong>watt (W)</strong>'tır ($1\\text{ W} = 1\\text{ J/s}$)."
+        },
+        {
+          "icon": "🎯",
+          "title": "Sınavda Nasıl Çıkar?",
+          "text": "Önce toplam işi ($W = F \\cdot \\Delta x$) bul, ardından süreye ($t$) bölerek gücü hesapla."
+        }
+      ]
     },
     {
       "id": "V6-2A-L05",
       "badge": "Oyun",
       "title": "3D İş–Güç Hafıza Kartları",
       "curiosityHook": "Senaryo yazılısına geçmeden önce tüm formül ve işaret çiftlerini 3D kartlarda eşleştir!",
-      "bodyHtml": "<p>6 çifti eşleştir ve alıştırmalara geç.</p>",
+      "bodyHtml": "",
       "activity": {
         "type": "sandboxGame",
         "title": "🃏 İş, Enerji ve Güç 3D Hafızası",
         "subtitle": "Formül ve kavram çiftlerini eşleştir!",
         "src": "games/memory-match.html?data=../data/games/g10-fiz-u2a-memory.json"
-      }
+      },
+      "ideaCards": [
+        {
+          "icon": "💡",
+          "title": "Temel Kavram",
+          "text": "6 çifti eşleştir ve alıştırmalara geç."
+        }
+      ]
     }
   ]
 }

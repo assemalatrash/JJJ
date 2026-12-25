@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "6.2",
+  "gameType": "concept_bingo",
+  "unitKey": "G10-FIZ-U2",
+  "title": "Kavram Bingosu (3×3 Enerji Arenası)",
+  "subtitle": "İpucunu oku, kartındaki doğru fizik kavramına dokun — yatay, dikey veya çapraz 3'lü yaparak BİNGO kazan!",
+  "simLink": "../labs/work-power-lab.html",
+  "simLabel": "🔬 İş & Güç Laboratuvarı",
+  "items": [
+    { "id": "B1", "label": "Joule (J)", "clue": "SI sisteminde iş ve enerjinin temel birimidir ($1\\text{ N}\\cdot\\text{m}$)." },
+    { "id": "B2", "label": "Watt (W)", "clue": "Birim zamanda yapılan işin (gücün) SI birimidir ($1\\text{ J/s}$)." },
+    { "id": "B3", "label": "Pozitif İş (+W)", "clue": "Kuvvet cismin hareketiyle aynı yönde uygulandığında yapılan iştir." },
+    { "id": "B4", "label": "Negatif İş (−W)", "clue": "Sürtünme veya frenleme gibi harekete zıt yönlü kuvvetin yaptığı iştir." },
+    { "id": "B5", "label": "Sıfır İş (0)", "clue": "Kuvvet harekete dik olduğunda veya $\\Delta x = 0$ iken yapılan iştir." },
+    { "id": "B6", "label": "Kinetik Enerji", "clue": "Hareket eden cisimlerin süratinden dolayı sahip olduğu enerjidir ($\\frac{1}{2}mv^2$)." },
+    { "id": "B7", "label": "Potansiyel Enerji", "clue": "Cismin yerden yüksekliğine bağlı depo enerjisidir ($m \\cdot g \\cdot h$)." },
+    { "id": "B8", "label": "Mekanik Enerji", "clue": "Sürtünmesiz sistemde sabit kalan $E_k + E_p$ toplam enerjisidir." },
+    { "id": "B9", "label": "Yenilenebilir", "clue": "Güneş ve rüzgâr gibi doğada sürekli kendini yenileyen enerji grubudur." }
+  ]
+}

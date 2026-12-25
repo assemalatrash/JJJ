@@ -38,11 +38,51 @@
       "funIntro": "Başlangıç ve son enerji farkından ısıyı bul!",
       "svgHtml": "<svg viewBox=\"0 0 600 220\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"220\" rx=\"14\" fill=\"#ecfdf5\" stroke=\"#6ee7b7\"/>\n  <text x=\"300\" y=\"22\" text-anchor=\"middle\" fill=\"#065f46\" font-weight=\"800\" font-size=\"13.5\">4 Katlı Bina — Sürtünmesiz Ortamda S (4m, v) ve T (m, 2v)</text>\n  <!-- Building -->\n  <rect x=\"215\" y=\"40\" width=\"170\" height=\"152\" fill=\"#cbd5e1\" stroke=\"#334155\" stroke-width=\"2.5\"/>\n  <line x1=\"215\" y1=\"78\" x2=\"385\" y2=\"78\" stroke=\"#64748b\" stroke-width=\"2\"/>\n  <line x1=\"215\" y1=\"116\" x2=\"385\" y2=\"116\" stroke=\"#64748b\" stroke-width=\"2\"/>\n  <line x1=\"215\" y1=\"154\" x2=\"385\" y2=\"154\" stroke=\"#64748b\" stroke-width=\"2\"/>\n  <line x1=\"60\" y1=\"192\" x2=\"540\" y2=\"192\" stroke=\"#15803d\" stroke-width=\"4\"/>\n  <text x=\"510\" y=\"186\" fill=\"#14532d\" font-weight=\"800\" font-size=\"11.5\">yer (h = 0)</text>\n  <!-- Ball S at 1st floor (h) -->\n  <circle cx=\"170\" cy=\"154\" r=\"14\" fill=\"#ef4444\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"170\" y=\"158\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"800\" font-size=\"11\">S</text>\n  <line x1=\"170\" y1=\"169\" x2=\"170\" y2=\"188\" stroke=\"#dc2626\" stroke-width=\"3\"/>\n  <text x=\"108\" y=\"150\" text-anchor=\"middle\" fill=\"#991b1b\" font-weight=\"800\" font-size=\"12\">Kütle: 4m</text>\n  <text x=\"108\" y=\"168\" text-anchor=\"middle\" fill=\"#991b1b\" font-weight=\"800\" font-size=\"12\">Hız: v • 1h</text>\n  <!-- Ball T at 4th floor (4h) -->\n  <circle cx=\"430\" cy=\"40\" r=\"12\" fill=\"#2563eb\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"430\" y=\"44\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"800\" font-size=\"11\">T</text>\n  <line x1=\"430\" y1=\"53\" x2=\"430\" y2=\"82\" stroke=\"#2563eb\" stroke-width=\"3\"/>\n  <text x=\"498\" y=\"46\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-weight=\"800\" font-size=\"12\">Kütle: m</text>\n  <text x=\"498\" y=\"64\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-weight=\"800\" font-size=\"12\">Hız: 2v • 4h</text>\n  <!-- Height markers -->\n  <text x=\"300\" y=\"64\" text-anchor=\"middle\" fill=\"#334155\" font-weight=\"700\" font-size=\"11\">4. Kat (4h)</text>\n  <text x=\"300\" y=\"178\" text-anchor=\"middle\" fill=\"#334155\" font-weight=\"700\" font-size=\"11\">1. Kat (h)</text>\n</svg>",
       "activity": {
-        "type": "numeric",
-        "prompt": "2 kg top 5 m yükseklikten ($g=10\\text{ m/s}^2$) bırakılıp yere 70 J kinetik enerjiyle çarparsa ısıya kaç J gitmiştir?",
-        "answer": 30,
-        "tolerance": 0.5,
-        "explanation": "Eₚ = 2 × 10 × 5 = 100 J → Wₛ = 100 − 70 = 30 J."
+        "type": "stepProof3",
+        "title": "Senaryo Alıştırması — Sürtünmeyle Isıya Dönüşen Enerji",
+        "story": "Başlangıç mekanik enerjisi 200 J olan bir cisim sürtünmeli yolda ilerledikten sonra son mekanik enerjisi 145 J oluyor.",
+        "prompt": "Isıya dönüşen enerjiyi (E_ısı) 3 adımda hesaplayınız.",
+        "svgHtml": "<svg viewBox=\"0 0 380 205\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;display:block;font-family:system-ui,sans-serif;\">\n  <defs>\n    <marker id=\"hAr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 1L9 5L0 9z\" fill=\"#dc2626\"/></marker>\n  </defs>\n  <rect width=\"380\" height=\"205\" rx=\"12\" fill=\"#f8fafc\"/>\n  <line x1=\"30\" y1=\"158\" x2=\"350\" y2=\"158\" stroke=\"#dc2626\" stroke-width=\"4\" stroke-dasharray=\"6,3\"/>\n  <rect x=\"55\" y=\"116\" width=\"54\" height=\"40\" rx=\"8\" fill=\"#3b82f6\" stroke=\"#1d4ed8\" stroke-width=\"2\"/>\n  <text x=\"82\" y=\"140\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"900\" fill=\"#fff\">E_ilk</text>\n  <text x=\"82\" y=\"106\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1d4ed8\">200 J</text>\n  <line x1=\"120\" y1=\"136\" x2=\"245\" y2=\"136\" stroke=\"#dc2626\" stroke-width=\"3\" marker-end=\"url(#hAr)\"/>\n  <text x=\"182\" y=\"126\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"800\" fill=\"#be123c\">Sürtünme (E_ısı = ?)</text>\n  <rect x=\"260\" y=\"116\" width=\"54\" height=\"40\" rx=\"8\" fill=\"#10b981\" stroke=\"#047857\" stroke-width=\"2\"/>\n  <text x=\"287\" y=\"140\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"900\" fill=\"#fff\">E_son</text>\n  <text x=\"287\" y=\"106\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#047857\">145 J</text>\n  <text x=\"190\" y=\"188\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"800\" fill=\"#334155\">Sürtünmeli Yüzeyde Isıya Dönüşen Enerji</text>\n</svg>",
+        "formulaParts": [
+          "E_ısı = ",
+          {
+            "ans": "E_ilk"
+          },
+          " − ",
+          {
+            "ans": "E_son"
+          }
+        ],
+        "tiles": [
+          "E_ilk",
+          "E_son",
+          "m",
+          "v",
+          "t"
+        ],
+        "subParts": [
+          "E_ısı = ",
+          {
+            "ans": 200
+          },
+          " − ",
+          {
+            "ans": 145
+          }
+        ],
+        "finalPrefix": "E_ısı =",
+        "allowSign": false,
+        "finalAnswer": 55,
+        "finalUnit": "J",
+        "unitOptions": [
+          "J",
+          "W",
+          "N",
+          "m",
+          "s",
+          "kg"
+        ],
+        "explanation": "E_ısı = E_ilk − E_son = 200 − 145 = 55 J bulunur."
       }
     },
     {
