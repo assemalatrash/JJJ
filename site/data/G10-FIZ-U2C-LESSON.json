@@ -119,6 +119,31 @@
           "text": "4 dalgada tüm soruları doğru vur ve alıştırmalara geç."
         }
       ]
+    },
+    {
+      "id": "V6-2C-L06",
+      "badge": "Yeni Oyun",
+      "title": "Ne Olur? Parametre Tahmin Laboratuvarı",
+      "curiosityHook": "Önce sürgüyü hedefe ayarla ve sonucun nasıl değişeceğini tahmin et, sonra simülasyonu çalıştır!",
+      "bodyHtml": "",
+      "ideaCards": [
+        {
+          "icon": "🎛️",
+          "title": "Tahmin → Simülasyon",
+          "text": "Sürat 2 katına çıkınca $E_k$ kaç katına çıkar? Önce tahmin et, ardından canlı grafikte doğrula."
+        },
+        {
+          "icon": "📐",
+          "title": "Orantı Becerisi",
+          "text": "Doğru orantı ($W, E_p$), ters orantı ($P$–$t$) ve karesel orantı ($E_k$–$v^2$) ilişkilerini keşfet."
+        }
+      ],
+      "activity": {
+        "type": "sandboxGame",
+        "title": "🎛️ Ne Olur? Parametre Tahmin Labı",
+        "subtitle": "Değişkeni ayarla, tahmin et ve simülasyonu başlat!",
+        "src": "games/parameter-slider.html?data=../data/games/g10-fiz-u2-whatif.json"
+      }
     }
   ]
 }

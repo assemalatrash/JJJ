@@ -71,6 +71,30 @@
         "subtitle": "Doğru dönüşüm kapılarını seç!",
         "src": "games/knowledge-maze.html?data=../data/games/g10-fiz-u2b-maze.json"
       }
+    },
+    {
+      "id": "V6-2B-P05",
+      "badge": "Yeni Oyun",
+      "title": "Kavram Bingosu (3×3 Enerji Arenası)",
+      "funIntro": "İpucunu oku, 3×3 kartındaki doğru fizik kavramına dokun ve ilk BİNGO'yu yakala!",
+      "ideaCards": [
+        {
+          "icon": "🎯",
+          "title": "BİNGO Kuralı",
+          "text": "Yatay, dikey veya çapraz 3 kavramı doğru eşleştirdiğinde anında BİNGO kazanırsın."
+        },
+        {
+          "icon": "🔄",
+          "title": "Her Turda Yeni Kart",
+          "text": "Her öğrenciye benzersiz karıştırılmış bir 3×3 kavram kartı sunulur."
+        }
+      ],
+      "activity": {
+        "type": "sandboxGame",
+        "title": "🎯 Kavram Bingosu (3×3)",
+        "subtitle": "İpuçlarını eşleştir ve 3'lü BİNGO yap!",
+        "src": "games/concept-bingo.html?data=../data/games/g10-fiz-u2-bingo.json"
+      }
     }
   ]
 }

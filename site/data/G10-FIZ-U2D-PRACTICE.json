@@ -106,6 +106,30 @@
         "subtitle": "Belediye seçimi ve tasarruf kilitlerini aç!",
         "src": "games/escape-lock.html?data=../data/games/g10-fiz-u2d-escape.json"
       }
+    },
+    {
+      "id": "V6-2D-P05",
+      "badge": "Yeni Oyun",
+      "title": "Enerji Haritası: Takım Bölge Kapmaca",
+      "funIntro": "Mavi ve Kırmızı Takım karşı karşıya! 9 enerji bölgesini doğru cevaplarla fethet!",
+      "ideaCards": [
+        {
+          "icon": "🗺️",
+          "title": "Bölge Fethet",
+          "text": "Haritadaki boş bölgelere dokun, soruyu çöz ve bölgeyi takımının rengine boya."
+        },
+        {
+          "icon": "📡",
+          "title": "Sınıfça Oynanabilir",
+          "text": "Hem tek başına hem de Canlı Sınıf Arenası üzerinden iki takım halinde oynanabilir."
+        }
+      ],
+      "activity": {
+        "type": "sandboxGame",
+        "title": "🗺️ Takım Bölge Kapmaca",
+        "subtitle": "9 enerji bölgesini çözerek takımına kazandır!",
+        "src": "games/team-territory.html?data=../data/games/g10-fiz-u2-territory.json"
+      }
     }
   ]
 }

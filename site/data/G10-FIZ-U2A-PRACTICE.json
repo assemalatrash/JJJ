@@ -206,6 +206,30 @@
         "subtitle": "Basamaklı F–x, ters güç ve indirme işareti kilitlerini kır!",
         "src": "games/escape-lock.html?data=../data/games/g10-fiz-u2a-escape.json"
       }
+    },
+    {
+      "id": "V6-2A-P05",
+      "badge": "Yeni Oyun",
+      "title": "Formül ve Birim Kapısı (Equation Builder)",
+      "funIntro": "Sembol ve SI birim kartlarını doğru yuvalara yerleştirerek 6 enerji kapısını aç!",
+      "ideaCards": [
+        {
+          "icon": "🧪",
+          "title": "Oyun Hedefi",
+          "text": "$W = F_{\\text{net}} \\cdot \\Delta x$, $P = W/t$ ve SI birim eşdeğerlerini kurarak reaktörü %100 şarj et."
+        },
+        {
+          "icon": "⌨️",
+          "title": "İpucu",
+          "text": "Kartlara dokunup yuvaları doldur; hatalı yuvaya dokunarak anında temizleyebilirsin."
+        }
+      ],
+      "activity": {
+        "type": "sandboxGame",
+        "title": "🧪 Formül ve Birim Kapısı",
+        "subtitle": "Sembol ve birim kartlarıyla 6 enerji kapısını aç!",
+        "src": "games/equation-builder.html?data=../data/games/g10-fiz-u2-eqbuilder.json"
+      }
     }
   ]
 }

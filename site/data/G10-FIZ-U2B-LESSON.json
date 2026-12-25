@@ -146,6 +146,31 @@
           "text": "4 dalgada tüm soruları doğru vur ve pratik bölümüne geç."
         }
       ]
+    },
+    {
+      "id": "V6-2B-L06",
+      "badge": "Yeni Etkinlik",
+      "title": "Canlı Sınıf Oylaması & Enerji Kelime Bulutu",
+      "curiosityHook": "Sınıf arkadaşlarınla anlık oylama yap ve ortak enerji kavram bulutunu büyüt!",
+      "bodyHtml": "",
+      "ideaCards": [
+        {
+          "icon": "📊",
+          "title": "Canlı Oylama",
+          "text": "Enerji dönüşümleri ve günlük yaşam senaryolarında sınıfın ortak eğilimini anlık gör."
+        },
+        {
+          "icon": "☁️",
+          "title": "Kelime Bulutu",
+          "text": "Aklına gelen enerji kavramlarını yaz; en çok tekrarlanan kavramlar bulutta büyür."
+        }
+      ],
+      "activity": {
+        "type": "sandboxGame",
+        "title": "☁️ Canlı Oylama & Kelime Bulutu",
+        "subtitle": "Sınıfça oylayın ve canlı kelime bulutu oluşturun!",
+        "src": "games/live-poll-cloud.html?data=../data/games/g10-fiz-u2-pollcloud.json"
+      }
     }
   ]
 }

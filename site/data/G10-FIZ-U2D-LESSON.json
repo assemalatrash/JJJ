@@ -91,6 +91,31 @@
           "text": "6 çifti eşleştir ve alıştırmalara geç."
         }
       ]
+    },
+    {
+      "id": "V6-2D-L06",
+      "badge": "Yeni Oyun",
+      "title": "Enerji İstasyonu Kurtarma (Mikro-Ekonomi)",
+      "curiosityHook": "Enerji Kredisi (⚡) kazan, Kalkan 🛡️ veya İpucu 💡 satın alarak istasyonu %100 güce çıkar!",
+      "bodyHtml": "",
+      "ideaCards": [
+        {
+          "icon": "🛡️",
+          "title": "Stratejik Market",
+          "text": "Kazandığın kredilerle Takım Kalkanı, Bilim İpucu veya %50 Eleme satın alabilirsin."
+        },
+        {
+          "icon": "🚀",
+          "title": "Kurtarma Görevi",
+          "text": "6 sektörün tamamını doğru çözerek enerji şebekesini yeniden devreye al."
+        }
+      ],
+      "activity": {
+        "type": "sandboxGame",
+        "title": "🛡️ Enerji İstasyonu Kurtarma",
+        "subtitle": "Kredi topla, kalkan al ve istasyonu kurtar!",
+        "src": "games/micro-economy-rescue.html?data=../data/games/g10-fiz-u2-rescue.json"
+      }
     }
   ]
 }

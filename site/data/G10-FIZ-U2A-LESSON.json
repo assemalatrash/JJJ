@@ -235,6 +235,31 @@
           "text": "6 çifti eşleştir ve alıştırmalara geç."
         }
       ]
+    },
+    {
+      "id": "V6-2A-L06",
+      "badge": "Yeni Oyun",
+      "title": "Hızlı Sınıflandırma: İş İşaretleri (+W / −W / 0)",
+      "curiosityHook": "Süre akarken her fiziksel durumu doğru iş işaretine yerleştir — seri (combo) yakala!",
+      "bodyHtml": "",
+      "ideaCards": [
+        {
+          "icon": "⚡",
+          "title": "Oyun Hedefi",
+          "text": "Pozitif iş ($+W$), negatif iş ($-W$) ve sıfır iş ($0$) durumlarını süre dolmadan hatasız ayır."
+        },
+        {
+          "icon": "🎮",
+          "title": "Kontroller",
+          "text": "Kartı sürükleyebilir, büyük kutulara dokunabilir veya klavyede <strong>1, 2, 3</strong> tuşlarını kullanabilirsin."
+        }
+      ],
+      "activity": {
+        "type": "sandboxGame",
+        "title": "⚡ Hızlı Sınıflandırma (Rapid Sort)",
+        "subtitle": "Süre dolmadan +W, −W ve 0 durumlarını doğru kutuya yerleştir!",
+        "src": "games/rapid-sort.html?data=../data/games/g10-fiz-u2-rapidsort.json"
+      }
     }
   ]
 }

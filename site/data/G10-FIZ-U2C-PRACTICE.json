@@ -96,6 +96,30 @@
         "subtitle": "Formülleri şemaya yerleştir!",
         "src": "games/diagram-puzzle.html?data=../data/games/g10-fiz-u2c-puzzle.json"
       }
+    },
+    {
+      "id": "V6-2C-P05",
+      "badge": "Yeni Oyun",
+      "title": "Telafi Düellosu (×2 Puan Kurtarma)",
+      "funIntro": "Hata yaptığın sorular Telafi Kasasında birikir ve ipucu eşliğinde 2 kat puanla geri döner!",
+      "ideaCards": [
+        {
+          "icon": "⚔️",
+          "title": "Hatalardan Öğren",
+          "text": "1. turda kaçırdığın her soru 2. turda rehber ipucuyla ve <strong>×2 puanla</strong> karşına çıkar."
+        },
+        {
+          "icon": "🏆",
+          "title": "Ustalık Bonusu",
+          "text": "İlk turu hatasız bitirirsen özel <strong>×2 Ustalık Bonusu</strong> sorusunu açarsın!"
+        }
+      ],
+      "activity": {
+        "type": "sandboxGame",
+        "title": "⚔️ Telafi Düellosu (×2)",
+        "subtitle": "Telafi Kasasındaki soruları 2 kat puanla kurtar!",
+        "src": "games/redemption-duel.html?data=../data/games/g10-fiz-u2-redemption.json"
+      }
     }
   ]
 }
