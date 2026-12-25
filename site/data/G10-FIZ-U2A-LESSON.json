@@ -217,26 +217,6 @@
       ]
     },
     {
-      "id": "V6-2A-L05",
-      "badge": "Oyun",
-      "title": "3D İş–Güç Hafıza Kartları",
-      "curiosityHook": "Senaryo yazılısına geçmeden önce tüm formül ve işaret çiftlerini 3D kartlarda eşleştir!",
-      "bodyHtml": "",
-      "activity": {
-        "type": "sandboxGame",
-        "title": "🃏 İş, Enerji ve Güç 3D Hafızası",
-        "subtitle": "Formül ve kavram çiftlerini eşleştir!",
-        "src": "games/memory-match.html?data=../data/games/g10-fiz-u2a-memory.json"
-      },
-      "ideaCards": [
-        {
-          "icon": "💡",
-          "title": "Temel Kavram",
-          "text": "6 çifti eşleştir ve alıştırmalara geç."
-        }
-      ]
-    },
-    {
       "id": "V6-2A-L06",
       "badge": "Yeni Oyun",
       "title": "Hızlı Sınıflandırma: İş İşaretleri (+W / −W / 0)",

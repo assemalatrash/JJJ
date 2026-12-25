@@ -27,6 +27,7 @@
     .end-box { display:none; text-align:center; background:var(--panel); border:2px solid #10b981; border-radius:16px; padding:18px; }
     .end-box.show { display:block; }
   </style>
+  <link rel="stylesheet" href="../css/jjj-fx.css" />
 </head>
 <body>
 <div class="wrap">
@@ -81,7 +82,7 @@
       ctx.strokeRect(sx+4, oy-65, 220, 130); ctx.setLineDash([]);
       ctx.fillStyle="#c4b5fd"; ctx.font="bold 15px Segoe UI";
       ctx.fillText("❓ EKSİK PARÇA", sx+114, oy-8);
-      ctx.fillStyle="#fde047"; ctx.fillText(`Hedef W_net = ${r.targetNet >= 0 ? "+" : ""}${r.targetNet} J`, sx+114, oy+22);
+      ctx.fillStyle="#fde047"; ctx.fillText(`Hedef Wₙₑₜ = ${r.targetNet >= 0 ? "+" : ""}${r.targetNet} J`, sx+114, oy+22);
     } else {
       const pos = placedShape.area >= 0;
       ctx.fillStyle = pos ? "rgba(16,185,129,0.35)" : "rgba(244,63,94,0.35)";
@@ -164,5 +165,6 @@
   renderRound();
 })();
 </script>
+  <script src="../js/jjj-fx.js"></script>
 </body>
 </html>

@@ -3,32 +3,38 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Enerji Sapanı — JJJ Platform</title>
+  <title>Enerji Sapanı Pro — JJJ Platform</title>
   <link rel="stylesheet" href="../vendor/katex/katex.min.css" />
+  <link rel="stylesheet" href="../css/jjj-fx.css" />
   <style>
-    :root { --bg:#081226; --panel:#101e3a; --border:#264070; --text:#f8fafc; --muted:#94a3b8; }
+    :root { --bg:#060e20; --panel:#0f1d38; --border:#264275; --text:#f8fafc; --muted:#94a3b8; }
     * { box-sizing:border-box; }
-    body { margin:0; padding:12px; font-family:'Segoe UI',system-ui,sans-serif; background:radial-gradient(circle at top,#1d3461,var(--bg) 70%); color:var(--text); }
+    body { margin:0; padding:12px; font-family:'Segoe UI',system-ui,sans-serif; background:radial-gradient(circle at top,#1c3568,var(--bg) 72%); color:var(--text); }
     [data-datasaver="1"] body { background:var(--bg); }
-    [data-datasaver="1"] * { animation:none !important; transition:none !important; }
-    .wrap { max-width:820px; margin:0 auto; display:grid; gap:10px; }
+    .wrap { max-width:840px; margin:0 auto; display:grid; gap:10px; }
     .top { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; background:var(--panel); border:1.5px solid var(--border); border-radius:14px; padding:10px 14px; }
-    .hud { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; }
+    .hud { display:grid; grid-template-columns:repeat(4,1fr); gap:8px; }
+    @media (max-width:560px) { .hud { grid-template-columns:repeat(2,1fr); } }
     .stat { background:var(--panel); border:1.5px solid var(--border); border-radius:12px; padding:7px; text-align:center; }
     .stat small { display:block; color:var(--muted); font-size:.72rem; font-weight:700; }
-    .stat strong { font-size:1.1rem; color:#fbbf24; }
-    .prompt { background:#132344; border:1.5px solid #fbbf24; border-radius:14px; padding:11px 14px; font-size:.98rem; font-weight:700; line-height:1.5; text-align:center; }
-    canvas { width:100%; height:240px; display:block; background:linear-gradient(180deg,#0c1c3a 0%,#0f2942 78%,#1e3a2f 78%); border:1.5px solid var(--border); border-radius:16px; }
-    .opts { display:grid; grid-template-columns:repeat(4,1fr); gap:8px; }
+    .stat strong { font-size:1.15rem; color:#fbbf24; }
+    .prompt { background:linear-gradient(135deg,#13264a,#0f1d38); border:1.5px solid #fbbf24; border-radius:14px; padding:12px 14px; font-size:clamp(.92rem,1.2vw + .55rem,1.06rem); font-weight:700; line-height:1.55; text-align:center; }
+    .stage-wrap { position:relative; border-radius:18px; overflow:hidden; border:2px solid #38bdf8; box-shadow:0 12px 32px rgba(0,0,0,.45), 0 0 22px rgba(56,189,248,.18); }
+    canvas { width:100%; height:270px; display:block; touch-action:none; cursor:grab; }
+    canvas:active { cursor:grabbing; }
+    .drag-hint { position:absolute; top:10px; left:12px; background:rgba(15,23,42,.82); border:1px solid #38bdf8; color:#e0f2fe; padding:5px 11px; border-radius:999px; font-size:.78rem; font-weight:800; pointer-events:none; }
+    .opts { display:grid; grid-template-columns:repeat(4,1fr); gap:9px; }
     @media (max-width:560px) { .opts { grid-template-columns:repeat(2,1fr); } }
-    .opt-btn { min-height:56px; border-radius:14px; border:2px solid #475569; background:#162544; color:#fff; font-weight:900; font-size:1.05rem; cursor:pointer; }
-    .opt-btn:hover { border-color:#fbbf24; background:#23375e; }
-    .fb { padding:10px 14px; border-radius:12px; font-size:.92rem; display:none; }
+    .opt-btn { min-height:58px; border-radius:14px; border:2px solid #475569; background:linear-gradient(180deg,#1a2d54,#12203d); color:#fff; font-weight:900; font-size:1.05rem; cursor:pointer; }
+    .opt-btn.selected { border-color:#fbbf24; background:linear-gradient(180deg,#b45309,#78350f); box-shadow:0 0 20px rgba(251,191,36,.5); }
+    .launch-bar { display:none; justify-content:center; align-items:center; gap:10px; flex-wrap:wrap; }
+    .launch-bar.show { display:flex; }
+    .fb { padding:11px 14px; border-radius:12px; font-size:.94rem; line-height:1.5; display:none; }
     .fb.show { display:block; }
     .fb.ok { background:rgba(16,185,129,.18); border:1.5px solid #10b981; color:#d1fae5; }
     .fb.err { background:rgba(244,63,94,.18); border:1.5px solid #f43f5e; color:#ffe4e6; }
-    .btn { padding:8px 14px; border-radius:10px; border:1px solid #fbbf24; background:#d97706; color:#fff; font-weight:800; cursor:pointer; }
-    .btn-ghost { background:#1e293b; border-color:#475569; }
+    .btn { padding:10px 18px; border-radius:12px; border:1.5px solid #fbbf24; background:linear-gradient(180deg,#f59e0b,#d97706); color:#fff; font-weight:900; cursor:pointer; }
+    .btn-ghost { background:#1e293b; border-color:#475569; padding:8px 13px; font-size:.85rem; }
     .end-box { display:none; text-align:center; background:var(--panel); border:2px solid #10b981; border-radius:16px; padding:18px; }
     .end-box.show { display:block; }
   </style>
@@ -36,20 +42,28 @@
 <body>
 <div class="wrap">
   <div class="top">
-    <div><strong id="gTitle">🎯 Enerji Sapanı</strong><div style="font-size:.8rem;color:#94a3b8" id="gSub"></div></div>
+    <div><strong id="gTitle">🎯 Enerji Sapanı Pro</strong><div style="font-size:.8rem;color:#94a3b8" id="gSub"></div></div>
     <button class="btn btn-ghost" data-jjj-datasaver-btn>⚡ Veri Tasarrufu</button>
   </div>
   <div class="hud">
     <div class="stat"><small>Atış</small><strong id="hRound">1/5</strong></div>
     <div class="stat"><small>Puan</small><strong id="hScore">0</strong></div>
     <div class="stat"><small>İsabet</small><strong id="hHits">0</strong></div>
+    <div class="stat"><small>Seri (Combo)</small><strong id="hCombo">0🔥</strong></div>
   </div>
   <div class="prompt" id="promptBox">Yükleniyor...</div>
-  <canvas id="cv" width="780" height="240"></canvas>
+  <div class="stage-wrap">
+    <div class="drag-hint" id="dragHint">1️⃣ Önce enerjiyi seç → 2️⃣ Küreyi geri çekip bırak!</div>
+    <canvas id="cv" width="800" height="270"></canvas>
+  </div>
   <div class="opts" id="optsBox"></div>
+  <div class="launch-bar" id="launchBar">
+    <span style="color:#fde68a;font-weight:800;font-size:.9rem">🎯 Küreyi sapanla geri çekip bırak veya hızlı ateşle:</span>
+    <button class="btn" id="quickFireBtn">🚀 Hızlı Fırlat (Boşluk)</button>
+  </div>
   <div class="fb" id="fbBox"></div>
   <div class="end-box" id="endBox">
-    <h2 style="margin:0 0 6px">🎯 Enerji Sapanı Tamamlandı!</h2>
+    <h2 style="margin:0 0 6px">🏆 Enerji Sapanı Tamamlandı!</h2>
     <p id="endTxt" style="margin:6px 0 12px;color:#cbd5e1"></p>
     <div id="giftBox" style="margin-bottom:12px"></div>
     <button class="btn" id="replayBtn">🔄 Tekrar Oyna</button>
@@ -57,6 +71,7 @@
 </div>
 <script src="../vendor/katex/katex.min.js"></script>
 <script src="../js/jjj-game-hub.js"></script>
+<script src="../js/jjj-fx.js"></script>
 <script>
 (async function(){
   const qs = new URLSearchParams(location.search);
@@ -65,131 +80,296 @@
   document.getElementById("gSub").textContent = cfg.subtitle;
 
   const cv = document.getElementById("cv"), ctx = cv.getContext("2d");
-  let idx=0, score=0, hits=0, mistakes=0, locked=false, projT=-1, hitOk=false;
+  const ANCHOR = { x: 145, y: 185 };
+  let idx=0, score=0, hits=0, combo=0, mistakes=0;
+  let selectedVal = null, dragging = false, fired = false, hitOk = false;
+  let pull = { x: ANCHOR.x - 16, y: ANCHOR.y + 8 };
+  let orb = { x: ANCHOR.x, y: ANCHOR.y };
+  let projT = 0, trail = [], ripples = [], sparks = [], shake = 0, pulseT = 0;
   const tStart = Date.now();
 
-  function drawScene(){
-    const r = cfg.rounds[Math.min(idx, cfg.rounds.length-1)];
-    ctx.clearRect(0,0,cv.width,cv.height);
-    // Slingshot fork
-    const sx=120, sy=178;
-    ctx.strokeStyle="#d97706"; ctx.lineWidth=7; ctx.lineCap="round";
-    ctx.beginPath(); ctx.moveTo(sx,192); ctx.lineTo(sx,sy-16); ctx.lineTo(sx-12,sy-36); ctx.moveTo(sx,sy-16); ctx.lineTo(sx+12,sy-36); ctx.stroke();
+  function targetCoords(r){
+    const tx = 665;
+    const ty = r.mode === "Ep" ? Math.max(76, 205 - (r.height||4)*18) : 184;
+    return { tx, ty };
+  }
 
-    // Target platform
-    const tx=640, ty = r.mode==="Ep" ? Math.max(70, 185 - (r.height||4)*16) : 165;
-    ctx.fillStyle="#334155"; ctx.fillRect(tx-42, ty, 84, 190-ty);
-    ctx.fillStyle="#10b981"; ctx.fillRect(tx-42, ty, 84, 8);
-    // Target bullseye
-    ctx.beginPath(); ctx.arc(tx, ty-16, 16, 0, Math.PI*2); ctx.fillStyle="#ef4444"; ctx.fill();
-    ctx.beginPath(); ctx.arc(tx, ty-16, 8, 0, Math.PI*2); ctx.fillStyle="#fff"; ctx.fill();
-    ctx.fillStyle="#cbd5e1"; ctx.font="bold 12px Segoe UI"; ctx.textAlign="center";
-    ctx.fillText(r.mode==="Ep" ? `h = ${r.height} m` : `v = ${r.speed} m/s`, tx, ty+26);
-
-    // Dotted arc preview
-    ctx.strokeStyle="rgba(251,191,36,0.35)"; ctx.lineWidth=2; ctx.setLineDash([6,6]);
-    ctx.beginPath();
-    for(let t=0;t<=1;t+=0.05){
-      const px = sx + (tx-sx)*t;
-      const py = (sy-30)*(1-t) + (ty-16)*t - Math.sin(t*Math.PI)*95;
-      t===0 ? ctx.moveTo(px,py) : ctx.lineTo(px,py);
+  function addRipple(x, y, color){
+    ripples.push({ x, y, r: 8, maxR: 72, alpha: 0.9, color });
+  }
+  function addSparks(x, y, color, count=22){
+    if(JJJGameHub.DataSaver.isEnabled()) return;
+    for(let i=0;i<count;i++){
+      const a = Math.random()*Math.PI*2, s = 2 + Math.random()*5.5;
+      sparks.push({ x, y, vx: Math.cos(a)*s, vy: Math.sin(a)*s - 1.5, life: 1, color });
     }
-    ctx.stroke(); ctx.setLineDash([]);
+  }
 
-    // Projectile
-    let bx = sx-18, by = sy-24;
-    if(projT >= 0){
-      const t = Math.min(1, projT);
-      const endX = hitOk ? tx : tx - 140;
-      const endY = hitOk ? ty-16 : 184;
-      bx = sx + (endX - sx)*t;
-      by = (sy-30)*(1-t) + endY*t - Math.sin(t*Math.PI)*(hitOk ? 95 : 55);
-      if(projT < 1) projT += JJJGameHub.DataSaver.isEnabled() ? 1 : 0.045;
+  function canvasPt(ev){
+    const rect = cv.getBoundingClientRect();
+    return {
+      x: (ev.clientX - rect.left) * (cv.width / rect.width),
+      y: (ev.clientY - rect.top) * (cv.height / rect.height)
+    };
+  }
+
+  cv.addEventListener("pointerdown", e => {
+    if(fired || selectedVal === null) return;
+    const p = canvasPt(e);
+    if(Math.hypot(p.x - pull.x, p.y - pull.y) < 56){
+      dragging = true;
+      cv.setPointerCapture(e.pointerId);
+      addRipple(pull.x, pull.y, "#38bdf8");
+    }
+  });
+  cv.addEventListener("pointermove", e => {
+    if(!dragging) return;
+    const p = canvasPt(e);
+    let dx = p.x - ANCHOR.x, dy = p.y - ANCHOR.y;
+    const dist = Math.hypot(dx, dy);
+    const maxPull = 76;
+    if(dist > maxPull){ dx = dx/dist*maxPull; dy = dy/dist*maxPull; }
+    if(dx > 12) dx = 12;
+    pull.x = ANCHOR.x + dx;
+    pull.y = ANCHOR.y + dy;
+    if(Math.random() < 0.14 && window.JJJFX) JJJFX.playNote(240 + dist*3.2, 0.05, "sine", 0.025, 0);
+  });
+  cv.addEventListener("pointerup", () => {
+    if(!dragging) return;
+    dragging = false;
+    launchOrb();
+  });
+
+  function launchOrb(){
+    if(fired || selectedVal === null) return;
+    fired = true; projT = 0; trail = [];
+    const r = cfg.rounds[idx];
+    hitOk = Number(selectedVal) === Number(r.answer);
+    if(window.JJJFX) JJJFX.playNote(hitOk ? 440 : 310, 0.16, "triangle", 0.06, 0);
+    addRipple(ANCHOR.x, ANCHOR.y, "#fbbf24");
+    document.getElementById("launchBar").classList.remove("show");
+    if(JJJGameHub.DataSaver.isEnabled()){ projT = 1; resolveShot(); }
+  }
+
+  function resolveShot(){
+    const r = cfg.rounds[idx];
+    const { tx, ty } = targetCoords(r);
+    const fb = document.getElementById("fbBox");
+    if(hitOk){
+      hits++; combo++; score += 20 + (combo > 1 ? 5 : 0);
+      shake = 9;
+      addRipple(tx, ty - 18, "#34d399");
+      addSparks(tx, ty - 18, "#fbbf24", 28);
+      JJJGameHub.MicroSFX.ok();
+      fb.className="fb show ok";
+      fb.innerHTML="🎯 TAM İSABET! " + JJJGameHub.renderMath(r.explain);
     } else {
-      // Elastic band
-      ctx.strokeStyle="#fbbf24"; ctx.lineWidth=3;
-      ctx.beginPath(); ctx.moveTo(sx-10,sy-34); ctx.lineTo(bx,by); ctx.lineTo(sx+10,sy-34); ctx.stroke();
+      combo = 0; mistakes++;
+      shake = 6;
+      addRipple(tx - 150, 205, "#f43f5e");
+      addSparks(tx - 150, 205, "#f43f5e", 16);
+      JJJGameHub.MicroSFX.err();
+      fb.className="fb show err";
+      fb.innerHTML=`❌ Hedef ıskalandı! Doğru enerji: <strong>${r.answer} ${r.unit}</strong>. ` + JJJGameHub.renderMath(r.explain);
     }
-    ctx.beginPath(); ctx.arc(bx, by, 13, 0, Math.PI*2); ctx.fillStyle="#38bdf8"; ctx.fill();
-    ctx.fillStyle="#082f49"; ctx.font="bold 11px Segoe UI"; ctx.textAlign="center"; ctx.fillText(r.mass+"kg", bx, by+4);
+    document.getElementById("hScore").textContent = score;
+    document.getElementById("hHits").textContent = hits;
+    document.getElementById("hCombo").textContent = combo + "🔥";
+    JJJGameHub.reportStep(idx + 1, cfg.rounds.length);
+    setTimeout(() => { idx++; renderRound(); }, 2100);
+  }
 
-    if(projT>=0 && projT<1 && !JJJGameHub.DataSaver.isEnabled()) requestAnimationFrame(drawScene);
+  function draw(){
+    const r = cfg.rounds[Math.min(idx, cfg.rounds.length-1)];
+    const ds = JJJGameHub.DataSaver.isEnabled();
+    pulseT += 0.06;
+    ctx.save();
+    if(shake > 0.3 && !ds){
+      ctx.translate((Math.random()-0.5)*shake, (Math.random()-0.5)*shake);
+      shake *= 0.85;
+    }
+
+    // Night sky + subtle stars + glowing hills
+    const sky = ctx.createLinearGradient(0,0,0,220);
+    sky.addColorStop(0,"#07142b"); sky.addColorStop(1,"#102a4c");
+    ctx.fillStyle = sky; ctx.fillRect(0,0,cv.width,220);
+    // Ground
+    const grd = ctx.createLinearGradient(0,212,0,270);
+    grd.addColorStop(0,"#14532d"); grd.addColorStop(1,"#052e16");
+    ctx.fillStyle = grd; ctx.fillRect(0,212,cv.width,58);
+    ctx.fillStyle = "#22c55e"; ctx.fillRect(0,212,cv.width,3);
+
+    // Target tower
+    const { tx, ty } = targetCoords(r);
+    ctx.fillStyle = "#1e293b"; ctx.fillRect(tx-44, ty, 88, 212-ty);
+    ctx.fillStyle = "#10b981"; ctx.fillRect(tx-44, ty, 88, 8);
+    // Glowing target rings
+    const tPulse = ds ? 0 : Math.sin(pulseT*2)*3;
+    ctx.save();
+    ctx.shadowBlur = ds ? 0 : 18; ctx.shadowColor = "#ef4444";
+    ctx.beginPath(); ctx.arc(tx, ty-18, 18 + tPulse*0.4, 0, Math.PI*2); ctx.fillStyle="#ef4444"; ctx.fill();
+    ctx.beginPath(); ctx.arc(tx, ty-18, 10, 0, Math.PI*2); ctx.fillStyle="#fff"; ctx.fill();
+    ctx.beginPath(); ctx.arc(tx, ty-18, 4.5, 0, Math.PI*2); ctx.fillStyle="#ef4444"; ctx.fill();
+    ctx.restore();
+    ctx.fillStyle="#e2e8f0"; ctx.font="bold 13px Segoe UI"; ctx.textAlign="center";
+    ctx.fillText(r.mode==="Ep" ? `h = ${r.height} m` : `v = ${r.speed} m/s`, tx, ty + 28);
+
+    // Slingshot back prong
+    ctx.strokeStyle="#b45309"; ctx.lineWidth=9; ctx.lineCap="round";
+    ctx.beginPath(); ctx.moveTo(ANCHOR.x, 214); ctx.lineTo(ANCHOR.x, ANCHOR.y+8); ctx.lineTo(ANCHOR.x+14, ANCHOR.y-18); ctx.stroke();
+
+    // Update projectile
+    if(fired && projT < 1){
+      projT = Math.min(1, projT + 0.036);
+      const endX = hitOk ? tx : tx - 150;
+      const endY = hitOk ? ty - 18 : 202;
+      orb.x = ANCHOR.x + (endX - ANCHOR.x)*projT;
+      orb.y = ANCHOR.y*(1-projT) + endY*projT - Math.sin(projT*Math.PI)*(hitOk ? 115 : 62);
+      trail.push({ x: orb.x, y: orb.y });
+      if(trail.length > 18) trail.shift();
+      if(projT >= 1) resolveShot();
+    } else if(!fired){
+      orb.x = pull.x; orb.y = pull.y;
+    }
+
+    // Dotted arc preview when energy chosen or dragging
+    if(!fired){
+      ctx.strokeStyle = selectedVal !== null ? "rgba(251,191,36,0.55)" : "rgba(148,163,184,0.28)";
+      ctx.lineWidth = 2.5; ctx.setLineDash([7,7]);
+      ctx.beginPath();
+      for(let t=0;t<=1;t+=0.04){
+        const px = ANCHOR.x + (tx-ANCHOR.x)*t;
+        const py = ANCHOR.y*(1-t) + (ty-18)*t - Math.sin(t*Math.PI)*115;
+        t===0 ? ctx.moveTo(px,py) : ctx.lineTo(px,py);
+      }
+      ctx.stroke(); ctx.setLineDash([]);
+    }
+
+    // Glowing elastic bands
+    if(!fired){
+      const stretch = Math.hypot(pull.x - ANCHOR.x, pull.y - ANCHOR.y);
+      ctx.strokeStyle = stretch > 45 ? "#f97316" : "#fbbf24";
+      ctx.lineWidth = 4.5;
+      ctx.beginPath(); ctx.moveTo(ANCHOR.x+14, ANCHOR.y-18); ctx.lineTo(orb.x, orb.y); ctx.stroke();
+    }
+
+    // Neon orb trail
+    trail.forEach((pt, i) => {
+      const a = (i+1)/trail.length;
+      ctx.beginPath(); ctx.arc(pt.x, pt.y, 4 + a*7, 0, Math.PI*2);
+      ctx.fillStyle = `rgba(56,189,248,${a*0.45})`; ctx.fill();
+    });
+
+    // Energy Orb with glow aura
+    ctx.save();
+    ctx.shadowBlur = ds ? 0 : (selectedVal !== null ? 24 : 10);
+    ctx.shadowColor = selectedVal !== null ? "#fbbf24" : "#38bdf8";
+    const og = ctx.createRadialGradient(orb.x-4, orb.y-4, 2, orb.x, orb.y, 16);
+    og.addColorStop(0, "#ffffff");
+    og.addColorStop(0.4, selectedVal !== null ? "#fde047" : "#38bdf8");
+    og.addColorStop(1, selectedVal !== null ? "#ea580c" : "#0284c7");
+    ctx.beginPath(); ctx.arc(orb.x, orb.y, 15, 0, Math.PI*2); ctx.fillStyle = og; ctx.fill();
+    ctx.restore();
+    ctx.fillStyle="#0f172a"; ctx.font="bold 11px Segoe UI"; ctx.textAlign="center";
+    ctx.fillText(r.mass+"kg", orb.x, orb.y+4);
+
+    // Front prong + front elastic
+    if(!fired){
+      ctx.strokeStyle = "#fbbf24"; ctx.lineWidth = 4.5;
+      ctx.beginPath(); ctx.moveTo(ANCHOR.x-14, ANCHOR.y-18); ctx.lineTo(orb.x, orb.y); ctx.stroke();
+    }
+    ctx.strokeStyle="#d97706"; ctx.lineWidth=9;
+    ctx.beginPath(); ctx.moveTo(ANCHOR.x, ANCHOR.y+8); ctx.lineTo(ANCHOR.x-14, ANCHOR.y-18); ctx.stroke();
+
+    // Shockwave Ripples
+    ripples = ripples.filter(rp => rp.alpha > 0.04);
+    ripples.forEach(rp => {
+      rp.r += 3.2; rp.alpha *= 0.91;
+      ctx.strokeStyle = rp.color; ctx.globalAlpha = rp.alpha; ctx.lineWidth = 3;
+      ctx.beginPath(); ctx.arc(rp.x, rp.y, rp.r, 0, Math.PI*2); ctx.stroke();
+      ctx.globalAlpha = 1;
+    });
+
+    // Sparks
+    sparks = sparks.filter(sp => sp.life > 0.04);
+    sparks.forEach(sp => {
+      sp.x += sp.vx; sp.y += sp.vy; sp.vy += 0.16; sp.life *= 0.92;
+      ctx.fillStyle = sp.color; ctx.globalAlpha = sp.life;
+      ctx.beginPath(); ctx.arc(sp.x, sp.y, 3.2, 0, Math.PI*2); ctx.fill();
+      ctx.globalAlpha = 1;
+    });
+
+    ctx.restore();
+    if(!ds) requestAnimationFrame(draw);
   }
 
   function renderRound(){
     if(idx >= cfg.rounds.length){ finish(); return; }
-    locked=false; projT=-1; hitOk=false;
+    selectedVal = null; fired = false; dragging = false; hitOk = false; trail = [];
+    pull = { x: ANCHOR.x - 16, y: ANCHOR.y + 8 };
     const r = cfg.rounds[idx];
-    document.getElementById("hRound").textContent=(idx+1)+"/"+cfg.rounds.length;
-    document.getElementById("hScore").textContent=score;
-    document.getElementById("hHits").textContent=hits;
-    document.getElementById("promptBox").innerHTML=JJJGameHub.renderMath(r.prompt);
-    const box = document.getElementById("optsBox"); box.innerHTML="";
-    r.options.forEach((v,i)=>{
-      const b=document.createElement("button"); b.className="opt-btn";
-      b.textContent=`${v} ${r.unit}`;
-      b.onclick=()=>pick(v);
+    document.getElementById("hRound").textContent = (idx+1)+"/"+cfg.rounds.length;
+    document.getElementById("hScore").textContent = score;
+    document.getElementById("hHits").textContent = hits;
+    document.getElementById("hCombo").textContent = combo + "🔥";
+    document.getElementById("promptBox").innerHTML = JJJGameHub.renderMath(r.prompt);
+    document.getElementById("dragHint").textContent = "1️⃣ Önce enerjiyi seç → 2️⃣ Küreyi sapanla geri çekip bırak!";
+    document.getElementById("launchBar").classList.remove("show");
+    const box = document.getElementById("optsBox"); box.innerHTML = "";
+    r.options.forEach(v => {
+      const b = document.createElement("button"); b.className = "opt-btn";
+      b.textContent = `${v} ${r.unit}`;
+      b.onclick = () => {
+        if(fired) return;
+        selectedVal = v;
+        box.querySelectorAll(".opt-btn").forEach(x => x.classList.remove("selected"));
+        b.classList.add("selected");
+        document.getElementById("dragHint").textContent = "🔥 Enerji yüklendi! Şimdi küreyi geri çekip bırak (veya Hızlı Fırlat)";
+        document.getElementById("launchBar").classList.add("show");
+        addRipple(pull.x, pull.y, "#fbbf24");
+        if(JJJGameHub.DataSaver.isEnabled()) draw();
+      };
       box.appendChild(b);
     });
-    const fb=document.getElementById("fbBox"); fb.className="fb"; fb.innerHTML="";
-    drawScene();
+    const fb = document.getElementById("fbBox"); fb.className = "fb"; fb.innerHTML = "";
+    if(JJJGameHub.DataSaver.isEnabled()) draw();
     JJJGameHub.autoResize();
-  }
-
-  function pick(val){
-    if(locked) return;
-    locked=true;
-    const r = cfg.rounds[idx];
-    hitOk = Number(val) === Number(r.answer);
-    projT = 0;
-    drawScene();
-    const fb = document.getElementById("fbBox");
-    if(hitOk){
-      hits++; score += 20; JJJGameHub.MicroSFX.ok();
-      fb.className="fb show ok"; fb.innerHTML="🎯 TAM İSABET! " + JJJGameHub.renderMath(r.explain);
-    } else {
-      mistakes++; JJJGameHub.MicroSFX.err();
-      fb.className="fb show err"; fb.innerHTML=`❌ Hedef ıskalandı! Doğru cevap: <strong>${r.answer} ${r.unit}</strong>. ` + JJJGameHub.renderMath(r.explain);
-    }
-    document.getElementById("hScore").textContent=score;
-    document.getElementById("hHits").textContent=hits;
-    JJJGameHub.reportStep(idx+1, cfg.rounds.length);
-    setTimeout(()=>{ idx++; renderRound(); }, 2000);
   }
 
   function finish(){
     document.getElementById("optsBox").style.display="none";
+    document.getElementById("launchBar").classList.remove("show");
     document.getElementById("promptBox").style.display="none";
     document.getElementById("fbBox").className="fb";
+    const pct = Math.min(100, score);
     const res = JJJGameHub.reportGameComplete({
-      gameType:"slingshot_strike", unitKey:cfg.unitKey, score,
+      gameType:"slingshot_strike", unitKey:cfg.unitKey, score:pct,
       correct:hits, total:cfg.rounds.length, mistakes,
       durationSec:(Date.now()-tStart)/1000,
       missionsDone:cfg.rounds.length, totalMissions:cfg.rounds.length,
       roomCode:qs.get("room")||"", nickname:qs.get("nick")||""
     });
     JJJGameHub.MicroSFX.win();
-    document.getElementById("endTxt").textContent=`İsabet: ${hits}/${cfg.rounds.length} • Puan: ${score} • +${res.xp} XP`;
+    document.getElementById("endTxt").textContent=`İsabet: ${hits}/${cfg.rounds.length} • Puan: ${pct} • +${res.xp} XP`;
     if(res.gift) document.getElementById("giftBox").innerHTML=`<img src="../${res.gift.img}" style="width:64px;height:64px;border-radius:12px"><div style="color:#fde68a;font-weight:800">🎁 ${res.gift.name}</div>`;
     document.getElementById("endBox").classList.add("show");
     JJJGameHub.autoResize();
   }
 
-  window.addEventListener("keydown",e=>{
-    const n=parseInt(e.key,10);
-    if(n>=1 && n<=4 && !locked && idx<cfg.rounds.length){
-      const v=cfg.rounds[idx].options[n-1];
-      if(v!==undefined) pick(v);
-    }
+  document.getElementById("quickFireBtn").onclick = () => launchOrb();
+  window.addEventListener("keydown", e => {
+    if(e.code === "Space" && selectedVal !== null && !fired){ e.preventDefault(); launchOrb(); }
   });
-  document.getElementById("replayBtn").onclick=()=>{
-    idx=0; score=0; hits=0; mistakes=0;
+  document.getElementById("replayBtn").onclick = () => {
+    idx=0; score=0; hits=0; combo=0; mistakes=0;
     document.getElementById("optsBox").style.display="";
     document.getElementById("promptBox").style.display="";
     document.getElementById("endBox").classList.remove("show");
     renderRound();
   };
+
   renderRound();
+  draw();
 })();
 </script>
 </body>

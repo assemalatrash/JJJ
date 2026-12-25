@@ -61,18 +61,6 @@
       }
     },
     {
-      "id": "V6-2B-P03",
-      "badge": "Oyun",
-      "title": "Enerji Dönüşümü Bilgi Labirenti",
-      "funIntro": "3 enerji kapısını geç ve Senaryo sınavına hazırlan!",
-      "activity": {
-        "type": "sandboxGame",
-        "title": "🧭 Enerji Dönüşümü Labirenti",
-        "subtitle": "Doğru dönüşüm kapılarını seç!",
-        "src": "games/knowledge-maze.html?data=../data/games/g10-fiz-u2b-maze.json"
-      }
-    },
-    {
       "id": "V6-2B-P05",
       "badge": "Yeni Oyun",
       "title": "Kavram Bingosu (3×3 Enerji Arenası)",

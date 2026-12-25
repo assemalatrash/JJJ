@@ -29,8 +29,8 @@
       const c = navigator.connection || navigator.mozConnection || navigator.webkitConnection;
       if (!c) return false;
       if (c.saveData === true) return true;
-      if (["slow-2g", "2g", "3g"].includes(String(c.effectiveType || "").toLowerCase())) return true;
-      if (typeof c.downlink === "number" && c.downlink > 0 && c.downlink < 1.2) return true;
+      if (["slow-2g", "2g"].includes(String(c.effectiveType || "").toLowerCase())) return true;
+      if (typeof c.downlink === "number" && c.downlink > 0 && c.downlink < 0.4) return true;
     } catch (_) {}
     return false;
   }
@@ -95,9 +95,9 @@
       } catch (_) {}
     }
     return {
-      ok() { tone(523.25, 0.12, "triangle", 0.09, 0); tone(659.25, 0.16, "triangle", 0.09, 0.07); },
+      ok() { tone(523.25, 0.12, "triangle", 0.09, 0); tone(659.25, 0.16, "triangle", 0.09, 0.07); if (window.JJJFX) window.JJJFX.sparkAt(window.innerWidth/2, window.innerHeight*0.42, "#34d399"); },
       err() { tone(220, 0.16, "sawtooth", 0.06, 0); tone(185, 0.18, "sawtooth", 0.05, 0.09); },
-      win() { [523.25, 659.25, 783.99, 1046.5].forEach((f, i) => tone(f, 0.22, "triangle", 0.1, i * 0.08)); },
+      win() { [523.25, 659.25, 783.99, 1046.5].forEach((f, i) => tone(f, 0.22, "triangle", 0.1, i * 0.08)); if (window.JJJFX) window.JJJFX.celebrate(); },
       tap() { tone(440, 0.04, "sine", 0.04, 0); }
     };
   })();
@@ -122,7 +122,8 @@
 
   // ---------------- 4. KATEX + SAFE HTML RENDERING ----------------
   function renderMath(text) {
-    const raw = String(text ?? "");
+    let raw = String(text ?? "");
+    raw = raw.replace(/\*\*([^*]+?)\*\*/g, "<strong>$1</strong>");
     if (window.AssemEngine && typeof window.AssemEngine.formatMathHtml === "function") {
       return window.AssemEngine.formatMathHtml(raw);
     }

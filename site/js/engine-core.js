@@ -1423,8 +1423,8 @@ window.AssemEngine = (function () {
           const h = Math.max(240, Math.min(1200, Number(msg.height) || 540));
           frame.style.height = `${h}px`;
         } else if (msg.type === "JJJ_MISSION_STEP") {
-          const step = Number(msg.stepIndex || 1);
-          const total = Number(msg.totalSteps || 3);
+          const step = Number(msg.done ?? msg.step ?? msg.stepIndex ?? 1);
+          const total = Number(msg.total ?? msg.totalSteps ?? 3);
           if (progPill) progPill.textContent = `🎯 Görev ${step} / ${total}`;
           sfx.correct();
         } else if (msg.type === "JJJ_MISSION_COMPLETE") {
