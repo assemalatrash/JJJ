@@ -75,31 +75,37 @@
 (async function(){
   const qs = new URLSearchParams(location.search);
   const cfg = await JJJGameHub.loadGameConfig(qs.get("data") || "../data/games/g10-fiz-u2-whatif.json");
-  const rounds = cfg.rounds || cfg.scenarios || [
+  const rounds = cfg.challenges || cfg.rounds || cfg.scenarios || [
     { varName:"h", varLabel:"Yükseklik (h)", unit:"m", min:1, max:8, baseVal:2, targetVal:6, baseEnergy:80, targetEnergy:240, formula:"Eₚ = m · g · h", baseText:"Başlangıç: m = 4 kg, g = 10 m/s², h = 2 m → Eₚ₀ = 80 J", prompt:"Cismin yüksekliğini 3 katına (h = 6 m) çıkarırsak yer çekimi potansiyel enerjisi (Eₚ) ne olur?", options:["160 J (2 kat)","240 J (3 kat)","720 J (9 kat)","80 J (Sabit)"], answer:1, explain:"Yükseklik ile potansiyel enerji doğru orantılıdır: 3 kat artarsa enerji de 3 kat (240 J) olur." }
   ];
 
-  // Clean rounds helper so both old and new schemas work seamlessly
+  // Clean rounds helper supporting challenges/rounds schemas & linear/inverse/quadratic physics
   function norm(raw){
-    const baseVal = Number(raw.baseVal ?? raw.startVal ?? 2);
+    const fRaw = String(raw.formulaLabel || raw.formula || "Eₚ = m · g · h");
+    const isInverse = /\//.test(fRaw);
+    const isQuad = /v²|v\^2|E_k/i.test(fRaw);
+    const minV = Number(raw.min ?? 1);
+    const maxV = Number(raw.max ?? 8);
+    const stepV = Number(raw.step ?? 1);
+    const baseVal = Number(raw.baseVal ?? raw.startVal ?? (isInverse ? 10 : minV));
     const targetVal = Number(raw.targetVal ?? raw.newVal ?? baseVal*2);
-    const baseE = Number(raw.baseEnergy ?? raw.e0 ?? 80);
-    const targetE = Number(raw.targetEnergy ?? raw.e1 ?? Math.round(baseE * (targetVal/Math.max(1,baseVal))));
-    const ratio = targetE / Math.max(1, baseE);
-    const cleanFormula = String(raw.formula || "Eₚ = m · g · h").replace(/E_p/g,"Eₚ").replace(/E_k/g,"Eₖ");
-    const cleanBase = String(raw.baseText || raw.setup || `Başlangıç değeri: ${baseVal} → Eₚ₀ = ${baseE} J`).replace(/E_p0/g,"Eₚ₀").replace(/E_k0/g,"Eₖ₀").replace(/E_p/g,"Eₚ").replace(/E_k/g,"Eₖ");
+    const baseE = Number(raw.baseOutput ?? raw.baseEnergy ?? raw.e0 ?? 80);
+    const targetE = Number(raw.newOutput ?? raw.targetEnergy ?? raw.e1 ?? Math.round(baseE * (targetVal/Math.max(1,baseVal))));
+    const outUnit = raw.outUnit || "J";
+    const cleanFormula = fRaw.replace(/E_p/g,"Eₚ").replace(/E_k/g,"Eₖ");
+    const cleanBase = String(raw.baseLabel || raw.baseText || raw.setup || `Başlangıç: ${baseVal} → ${baseE} ${outUnit}`).replace(/E_p0/g,"Eₚ₀").replace(/E_k0/g,"Eₖ₀").replace(/E_p/g,"Eₚ").replace(/E_k/g,"Eₖ");
     return {
-      varName: raw.varName || raw.variable || "h",
-      varLabel: raw.varLabel || raw.sliderLabel || "Yükseklik (h)",
-      unit: raw.unit || raw.sliderUnit || "m",
-      min: Number(raw.min ?? 1),
-      max: Number(raw.max ?? Math.max(8, targetVal + 2)),
-      baseVal, targetVal, baseEnergy: baseE, targetEnergy: targetE, ratio,
+      isInverse, isQuad, outUnit, step: stepV,
+      varName: raw.varName || raw.variable || "x",
+      varLabel: raw.sliderLabel || raw.varLabel || "Parametre",
+      unit: raw.unit || raw.sliderUnit || "",
+      min: minV, max: maxV,
+      baseVal, targetVal, baseEnergy: baseE, targetEnergy: targetE,
       formula: cleanFormula, baseText: cleanBase,
       prompt: raw.prompt || raw.question || "",
       options: raw.options || raw.choices || [],
-      answer: Number(raw.answer ?? raw.correctIndex ?? 0),
-      explain: raw.explain || raw.explanation || ""
+      answer: Number(raw.answerIndex ?? raw.answer ?? raw.correctIndex ?? 0),
+      explain: raw.explanation || raw.explain || ""
     };
   }
 
@@ -109,8 +115,10 @@
   const tStart = Date.now();
 
   function calcEnergyAt(r, val){
-    if(r.varName === "v" || /k/i.test(r.formula)) return Math.round(r.baseEnergy * Math.pow(val / Math.max(0.5, r.baseVal), 2));
-    return Math.round(r.baseEnergy * (val / Math.max(0.5, r.baseVal)));
+    const safeV = Math.max(0.5, val), safeB = Math.max(0.5, r.baseVal);
+    if(r.isInverse) return Math.round(r.baseEnergy * (safeB / safeV));
+    if(r.isQuad) return Math.round(r.baseEnergy * Math.pow(safeV / safeB, 2));
+    return Math.round(r.baseEnergy * (safeV / safeB));
   }
 
   function drawPhysicalScene(r, curVal, showTarget){
@@ -166,7 +174,7 @@
     ctx.fillStyle="#fde047"; ctx.font="bold 15px Segoe UI"; ctx.textAlign="center";
     ctx.fillText(`×${mult}`, gx + gw/2, gy - 12);
     ctx.fillStyle="#e2e8f0"; ctx.font="bold 12px Segoe UI";
-    ctx.fillText(showTarget || mode==="B" ? `${curE} J` : "? J", gx + gw/2, gy + gh + 18);
+    ctx.fillText(showTarget || mode==="B" ? `${curE} ${r.outUnit}` : "? J", gx + gw/2, gy + gh + 18);
 
     // Initial Energy tiny reference bar
     const rx = 398, rfH = Math.min(gh-4, (r.baseEnergy / maxE) * (gh-4));
@@ -174,7 +182,7 @@
     ctx.fillStyle="#94a3b8"; ctx.beginPath(); ctx.roundRect(rx+3, gy+gh-rfH-2, 26, rfH, 6); ctx.fill();
     ctx.fillStyle="#cbd5e1"; ctx.font="bold 11px Segoe UI";
     ctx.fillText("İlk", rx+16, gy-12);
-    ctx.fillText(`${r.baseEnergy}J`, rx+16, gy+gh+18);
+    ctx.fillText(`${r.baseEnergy}${r.outUnit}`, rx+16, gy+gh+18);
   }
 
   function renderRound(){
@@ -187,7 +195,7 @@
     document.getElementById("baseInfo").textContent = r.baseText;
     document.getElementById("sLbl").textContent = r.varLabel;
     const rng = document.getElementById("rng");
-    rng.min = r.min; rng.max = r.max; rng.step = 1; rng.value = r.baseVal;
+    rng.min = r.min; rng.max = r.max; rng.step = r.step; rng.value = r.baseVal;
     document.getElementById("sVal").textContent = `${r.baseVal} ${r.unit}`;
     document.getElementById("fbBox").className = "fb";
     document.getElementById("runBtn").disabled = false;
@@ -214,10 +222,10 @@
       });
     } else {
       document.getElementById("modeBadge").textContent = "🎚️ Mod B: Ters Mühendislik (Sürgü)";
-      document.getElementById("promptBox").innerHTML = `Sürgüyü kendin kaydırarak enerjiyi tam <strong>${r.targetEnergy} J</strong> yap!`;
+      document.getElementById("promptBox").innerHTML = `Sürgüyü kendin kaydırarak enerjiyi tam <strong>${r.targetEnergy} ${r.outUnit}</strong> yap!`;
       document.getElementById("sHint").textContent = "Sürgüyü sağa/sola kaydır, enerji tüpünü canlı takip et.";
       cBox.style.display = "none"; rBox.style.display = "block";
-      rBox.innerHTML = `🎯 Hedef Enerji: <strong style="color:#fde047">${r.targetEnergy} J</strong><br>İpucu: Şu anki enerjiyi sağdaki tüpte görebilirsin.`;
+      rBox.innerHTML = `🎯 Hedef Enerji: <strong style="color:#fde047">${r.targetEnergy} ${r.outUnit}</strong><br>İpucu: Şu anki enerjiyi sağdaki tüpte görebilirsin.`;
       rng.disabled = false;
     }
 
@@ -267,8 +275,8 @@
       revealed = true;
       const ok = curV === r.targetVal || curE === r.targetEnergy;
       drawPhysicalScene(r, curV, true);
-      if(ok){ score += 25; JJJGameHub.MicroSFX.ok(); fb.className="fb show ok"; fb.innerHTML=`✅ HARİKA! ${curV} ${r.unit} ayarlayarak ${r.targetEnergy} J hedefini yakaladın. ` + JJJGameHub.renderMath(r.explain); }
-      else { mistakes++; JJJGameHub.MicroSFX.err(); fb.className="fb show err"; fb.innerHTML=`❌ Şu an ${curE} J oldu. Doğru ayar: <strong>${r.targetVal} ${r.unit}</strong> (${r.targetEnergy} J). ` + JJJGameHub.renderMath(r.explain); }
+      if(ok){ score += 25; JJJGameHub.MicroSFX.ok(); fb.className="fb show ok"; fb.innerHTML=`✅ HARİKA! ${curV} ${r.unit} ayarlayarak ${r.targetEnergy} ${r.outUnit} hedefini yakaladın. ` + JJJGameHub.renderMath(r.explain); }
+      else { mistakes++; JJJGameHub.MicroSFX.err(); fb.className="fb show err"; fb.innerHTML=`❌ Şu an ${curE} ${r.outUnit} oldu. Doğru ayar: <strong>${r.targetVal} ${r.unit}</strong> (${r.targetEnergy} ${r.outUnit}). ` + JJJGameHub.renderMath(r.explain); }
       JJJGameHub.reportStep(idx+1, rounds.length);
       setTimeout(()=>{ idx++; renderRound(); }, 2500);
     }

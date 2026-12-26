@@ -99,6 +99,7 @@
     if (fxCanvas || isDataSaver()) return fxCanvas;
     fxCanvas = document.createElement("canvas");
     fxCanvas.id = "jjjFxCanvas";
+    fxCanvas.style.cssText = "position:fixed;inset:0;width:100vw;height:100vh;background:transparent;border:none;border-radius:0;box-shadow:none;pointer-events:none;z-index:9985;";
     document.body.appendChild(fxCanvas);
     fxCtx = fxCanvas.getContext("2d");
     const resize = () => {
