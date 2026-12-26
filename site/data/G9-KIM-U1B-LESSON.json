@@ -1,0 +1,120 @@
+{
+  "meta": {
+    "unitKey": "G9-KIM-U1B",
+    "grade": "9",
+    "subjectId": "KIM",
+    "subject": "Kimya",
+    "subjectName": "Kimya",
+    "lang": "tr",
+    "title": "1.2 Elektron Dizilimi ve Periyodik Yer",
+    "unitTitle": "1.2 Elektron Dizilimi ve Periyodik Yer",
+    "outcomeCode": "KİM.9.1.5 • KİM.9.1.6",
+    "theme": "Etkileşim",
+    "version": "9.0.0"
+  },
+  "slides": [
+    {
+      "id": "g9kim1b_l1",
+      "badge": "1 / 5 • Orbital Kuralları",
+      "title": "Aufbau, Pauli ve Hund Kuralları",
+      "curiosityHook": "Atomdaki elektronlar neden rastgele dağılmaz? Üç temel kural tüm elementlerin kimliğini belirler!",
+      "bodyHtml": "<p>Elektronların orbitallere yerleşimi <strong>üç temel ilkeye</strong> dayanır:</p><ul><li><strong>Aufbau İlkesi:</strong> Elektronlar önce en düşük enerjili orbitalden başlayarak yerleşir ($1s < 2s < 2p < 3s < 3p < 4s < 3d$).</li><li><strong>Pauli Dışlama İlkesi:</strong> Bir orbitalde en fazla <strong>2 elektron</strong> bulunabilir ve bu elektronların spinleri birbirine <strong>zıt (↑↓)</strong> olmalıdır.</li><li><strong>Hund Kuralı:</strong> Eş enerjili orbitallere (ör. üç adet $2p$ orbitali) elektronlar önce <strong>birer birer ve aynı spinli (↑ ↑ ↑)</strong> yerleşir; dördüncü elektron geldiğinde zıt spinli eşleşme başlar.</li></ul>",
+      "svgHtml": "<svg viewBox=\"0 0 640 220\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0f172a;border-radius:14px;\">\n  <text x=\"320\" y=\"26\" text-anchor=\"middle\" fill=\"#a7f3d0\" font-size=\"14\" font-weight=\"800\" font-family=\"system-ui,sans-serif\">Orbital Enerji Sırası: 1s &lt; 2s &lt; 2p (Aufbau • Pauli • Hund)</text>\n  <g transform=\"translate(30,52)\">\n    <text x=\"0\" y=\"16\" fill=\"#f8fafc\" font-size=\"13\" font-weight=\"800\">₇N (1s² 2s² 2p³)</text>\n    <rect x=\"0\" y=\"28\" width=\"44\" height=\"44\" rx=\"8\" fill=\"#065f46\" stroke=\"#34d399\" stroke-width=\"2\"/>\n    <text x=\"22\" y=\"56\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"19\" font-weight=\"800\">↑↓</text>\n    <text x=\"22\" y=\"88\" text-anchor=\"middle\" fill=\"#6ee7b7\" font-size=\"12\" font-weight=\"700\">1s</text>\n    <rect x=\"64\" y=\"28\" width=\"44\" height=\"44\" rx=\"8\" fill=\"#115e59\" stroke=\"#2dd4bf\" stroke-width=\"2\"/>\n    <text x=\"86\" y=\"56\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"19\" font-weight=\"800\">↑↓</text>\n    <text x=\"86\" y=\"88\" text-anchor=\"middle\" fill=\"#5eead4\" font-size=\"12\" font-weight=\"700\">2s</text>\n    <rect x=\"132\" y=\"28\" width=\"42\" height=\"44\" rx=\"8\" fill=\"#0c4a6e\" stroke=\"#38bdf8\" stroke-width=\"2\"/>\n    <rect x=\"178\" y=\"28\" width=\"42\" height=\"44\" rx=\"8\" fill=\"#0c4a6e\" stroke=\"#38bdf8\" stroke-width=\"2\"/>\n    <rect x=\"224\" y=\"28\" width=\"42\" height=\"44\" rx=\"8\" fill=\"#0c4a6e\" stroke=\"#38bdf8\" stroke-width=\"2\"/>\n    <text x=\"153\" y=\"56\" text-anchor=\"middle\" fill=\"#fde047\" font-size=\"19\" font-weight=\"800\">↑</text>\n    <text x=\"199\" y=\"56\" text-anchor=\"middle\" fill=\"#fde047\" font-size=\"19\" font-weight=\"800\">↑</text>\n    <text x=\"245\" y=\"56\" text-anchor=\"middle\" fill=\"#fde047\" font-size=\"19\" font-weight=\"800\">↑</text>\n    <text x=\"199\" y=\"88\" text-anchor=\"middle\" fill=\"#7dd3fc\" font-size=\"12\" font-weight=\"700\">2p (Hund: önce tek tek, aynı spin)</text>\n  </g>\n  <g transform=\"translate(340,52)\">\n    <text x=\"0\" y=\"16\" fill=\"#f8fafc\" font-size=\"13\" font-weight=\"800\">₈O (1s² 2s² 2p⁴)</text>\n    <rect x=\"0\" y=\"28\" width=\"44\" height=\"44\" rx=\"8\" fill=\"#065f46\" stroke=\"#34d399\" stroke-width=\"2\"/>\n    <text x=\"22\" y=\"56\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"19\" font-weight=\"800\">↑↓</text>\n    <text x=\"22\" y=\"88\" text-anchor=\"middle\" fill=\"#6ee7b7\" font-size=\"12\" font-weight=\"700\">1s</text>\n    <rect x=\"64\" y=\"28\" width=\"44\" height=\"44\" rx=\"8\" fill=\"#115e59\" stroke=\"#2dd4bf\" stroke-width=\"2\"/>\n    <text x=\"86\" y=\"56\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"19\" font-weight=\"800\">↑↓</text>\n    <text x=\"86\" y=\"88\" text-anchor=\"middle\" fill=\"#5eead4\" font-size=\"12\" font-weight=\"700\">2s</text>\n    <rect x=\"132\" y=\"28\" width=\"42\" height=\"44\" rx=\"8\" fill=\"#0c4a6e\" stroke=\"#f472b6\" stroke-width=\"2\"/>\n    <rect x=\"178\" y=\"28\" width=\"42\" height=\"44\" rx=\"8\" fill=\"#0c4a6e\" stroke=\"#38bdf8\" stroke-width=\"2\"/>\n    <rect x=\"224\" y=\"28\" width=\"42\" height=\"44\" rx=\"8\" fill=\"#0c4a6e\" stroke=\"#38bdf8\" stroke-width=\"2\"/>\n    <text x=\"153\" y=\"56\" text-anchor=\"middle\" fill=\"#f9a8d4\" font-size=\"19\" font-weight=\"800\">↑↓</text>\n    <text x=\"199\" y=\"56\" text-anchor=\"middle\" fill=\"#fde047\" font-size=\"19\" font-weight=\"800\">↑</text>\n    <text x=\"245\" y=\"56\" text-anchor=\"middle\" fill=\"#fde047\" font-size=\"19\" font-weight=\"800\">↑</text>\n    <text x=\"199\" y=\"88\" text-anchor=\"middle\" fill=\"#fbcfe8\" font-size=\"12\" font-weight=\"700\">2p (4. e⁻ zıt spinle eşleşir)</text>\n  </g>\n  <rect x=\"30\" y=\"162\" width=\"580\" height=\"42\" rx=\"10\" fill=\"#1e293b\" stroke=\"#334155\"/>\n  <text x=\"320\" y=\"188\" text-anchor=\"middle\" fill=\"#e2e8f0\" font-size=\"12.5\" font-weight=\"700\">Aufbau: En düşük enerji önce • Pauli: Orbitalde max 2 zıt spinli e⁻ • Hund: Eş enerjiliye önce 1'er aynı spin</text>\n</svg>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "₇N (1s² 2s² 2p³) atomunda 2p orbitallerindeki 3 elektronun (↑ ↑ ↑) şeklinde üç ayrı kutuya yerleşmesini açıklayan kural hangisidir?",
+        "options": [
+          "Hund Kuralı",
+          "Pauli Dışlama İlkesi",
+          "Aufbau İlkesi",
+          "Avogadro Yasası"
+        ],
+        "answer": 0,
+        "explanation": "Eş enerjili 2p orbitallerine elektronların önce birer birer ve aynı spinli yerleşmesi Hund Kuralıdır."
+      }
+    },
+    {
+      "id": "g9kim1b_l2",
+      "badge": "2 / 5 • Periyodik Tabloda Yer Bulma",
+      "title": "Periyot, A/B Grubu ve Blok (s, p, d) Belirleme",
+      "curiosityHook": "Sadece elektron dizilimine bakarak bir elementin periyodik tablodaki tam adresini saniyeler içinde bulabilirsin!",
+      "bodyHtml": "<p>Bir elementin temel hâl elektron diziliminden <strong>3 bilgi</strong> doğrudan okunur:</p><ul><li><strong>Periyot Numarası:</strong> Dizilimdeki <strong>en büyük baş kuantum sayısı ($n$)</strong> periyot numarasını verir.</li><li><strong>A Grubu (s veya p ile biten):</strong> En yüksek enerji düzeyindeki $s$ ve $p$ elektronları toplamı A grubunu verir (IUPAC: $p$ blokunda $+10$ eklenir; ör. 4A = 14. grup).</li><li><strong>B Grubu (d ile biten):</strong> $ns$ ve $(n-1)d$ elektronları toplamı B grubunu verir (ör. $_{25}\\text{Mn}: [Ar]\\,4s^2\\,3d^5 \\rightarrow 2+5 = 7\\text{B}$ / 7. grup).</li><li><strong>Blok:</strong> Dizilimin bittiği son orbital türü ($s, p, d$) elementin blokunu belirler.</li></ul>",
+      "svgHtml": "<svg viewBox=\"0 0 640 220\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0f172a;border-radius:14px;\">\n  <text x=\"320\" y=\"26\" text-anchor=\"middle\" fill=\"#bae6fd\" font-size=\"14\" font-weight=\"800\" font-family=\"system-ui,sans-serif\">Elektron Diziliminden Periyot, Grup (A / B) ve Blok (s / p / d) Belirleme</text>\n  <rect x=\"34\" y=\"48\" width=\"110\" height=\"118\" rx=\"10\" fill=\"#065f46\" stroke=\"#34d399\" stroke-width=\"2\"/>\n  <text x=\"89\" y=\"72\" text-anchor=\"middle\" fill=\"#a7f3d0\" font-size=\"14\" font-weight=\"800\">s-Bloku</text>\n  <text x=\"89\" y=\"94\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"12\">1A – 2A Grupları</text>\n  <text x=\"89\" y=\"116\" text-anchor=\"middle\" fill=\"#fde68a\" font-size=\"11.5\">₃Li: 2.P, 1A (s)</text>\n  <text x=\"89\" y=\"136\" text-anchor=\"middle\" fill=\"#fde68a\" font-size=\"11.5\">₁₂Mg: 3.P, 2A (s)</text>\n  <rect x=\"164\" y=\"72\" width=\"230\" height=\"94\" rx=\"10\" fill=\"#78350f\" stroke=\"#fbbf24\" stroke-width=\"2\"/>\n  <text x=\"279\" y=\"96\" text-anchor=\"middle\" fill=\"#fde68a\" font-size=\"14\" font-weight=\"800\">d-Bloku (Geçiş Metalleri — B Grupları)</text>\n  <text x=\"279\" y=\"118\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"12\">ns + (n−1)d elektron toplamı = B grubu</text>\n  <text x=\"279\" y=\"142\" text-anchor=\"middle\" fill=\"#fef08a\" font-size=\"12\" font-weight=\"700\">₂₅Mn: [Ar] 4s² 3d⁵ → 4. Periyot, 7B (7. Grup)</text>\n  <rect x=\"414\" y=\"48\" width=\"192\" height=\"118\" rx=\"10\" fill=\"#0c4a6e\" stroke=\"#38bdf8\" stroke-width=\"2\"/>\n  <text x=\"510\" y=\"72\" text-anchor=\"middle\" fill=\"#bae6fd\" font-size=\"14\" font-weight=\"800\">p-Bloku (3A – 8A)</text>\n  <text x=\"510\" y=\"94\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"12\">ns + np toplamı = A grubu</text>\n  <text x=\"510\" y=\"118\" text-anchor=\"middle\" fill=\"#7dd3fc\" font-size=\"11.5\" font-weight=\"700\">₁₄Si: [Ne] 3s² 3p² → 3.P, 4A (14)</text>\n  <text x=\"510\" y=\"138\" text-anchor=\"middle\" fill=\"#7dd3fc\" font-size=\"11.5\">₁₇Cl: [Ne] 3s² 3p⁵ → 3.P, 7A (17)</text>\n  <rect x=\"34\" y=\"176\" width=\"572\" height=\"32\" rx=\"8\" fill=\"#1e293b\"/>\n  <text x=\"320\" y=\"197\" text-anchor=\"middle\" fill=\"#e2e8f0\" font-size=\"12\" font-weight=\"700\">Altın Kural: En büyük baş kuantum sayısı (n) = Periyot • Son orbital türü = Blok (s, p, d)</text>\n</svg>",
+      "activity": {
+        "type": "numeric",
+        "prompt": "₁₄Si (1s² 2s² 2p⁶ 3s² 3p²) elementinin IUPAC sistemine göre grup numarası kaçtır? (İpucu: 4A grubu)",
+        "answer": 14,
+        "tolerance": 0,
+        "units": [
+          "Grup",
+          "Periyot"
+        ],
+        "unitAnswer": "Grup",
+        "explanation": "₁₄Si atomu 3s² 3p² ile biter; 4A grubundadır ve IUPAC 1–18 sisteminde 14. gruptur."
+      }
+    },
+    {
+      "id": "g9kim1b_l3",
+      "badge": "3 / 5 • Gömülü PhET Laboratuvarı",
+      "title": "PhET Atom Oluştur Laboratuvarı",
+      "curiosityHook": "Proton ve elektronları çekirdek ve katmanlara yerleştirerek nötr atomların yapısını canlı keşfet!",
+      "bodyHtml": "<p>Aşağıdaki <strong>PhET Atom Oluştur</strong> simülasyonunda <em>Atom</em> sekmesini açarak proton ve elektron ekle; katman doluluklarını ve kararlılık kurallarını doğrudan gözlemle.</p>",
+      "externalLab": {
+        "provider": "PhET Colorado (Türkçe)",
+        "title": "Atom Oluştur (Build an Atom)",
+        "url": "https://phet.colorado.edu/sims/html/build-an-atom/latest/build-an-atom_tr.html",
+        "height": 470,
+        "missions": [
+          {
+            "type": "select",
+            "prompt": "Simülasyonda 7 proton ve 7 elektron yerleştirdiğinde oluşan element hangisidir?",
+            "options": [
+              "Azot (N)",
+              "Oksijen (O)",
+              "Karbon (C)",
+              "Flor (F)"
+            ],
+            "answer": "Azot (N)"
+          },
+          {
+            "type": "select",
+            "prompt": "25 protonlu Mangan (₂₅Mn) elementinin dizilimi [Ar] 4s² 3d⁵ ise hangi periyot ve bloktadır?",
+            "options": [
+              "4. Periyot, d-Bloku",
+              "3. Periyot, d-Bloku",
+              "4. Periyot, p-Bloku",
+              "3. Periyot, s-Bloku"
+            ],
+            "answer": "4. Periyot, d-Bloku"
+          }
+        ]
+      }
+    },
+    {
+      "id": "g9kim1b_l4",
+      "badge": "4 / 5 • Hızlı Sınıflandırma Oyunu",
+      "title": "Oyun: s, p ve d Bloklarını Ayır!",
+      "curiosityHook": "Süre akarken her elementi elektron dizilimine göre doğru bloka yerleştir!",
+      "bodyHtml": "<p>Klavyede <strong>1, 2, 3</strong> tuşlarını veya kartları kullanarak 9 elementi s, p ve d bloklarına ayır.</p>",
+      "activity": {
+        "type": "sandboxGame",
+        "title": "⚡ Hızlı Sınıflandırma: s, p ve d Blokları",
+        "subtitle": "Elektron diziliminden blok belirleme hız yarışı",
+        "src": "games/rapid-sort.html?data=../data/games/g9-kim-u1-rapidsort.json"
+      }
+    },
+    {
+      "id": "g9kim1b_l5",
+      "badge": "5 / 5 • Orbital Kapısı Oyunu",
+      "title": "Oyun: Orbital ve İyon Kapısı",
+      "curiosityHook": "6 Kimya kapısını açmak için orbital ve iyon kartlarını doğru yuvalara yerleştir!",
+      "bodyHtml": "<p>Aufbau sırasını, ₁₄Si ve ₂₅Mn dizilimlerini ve iyon denklemlerini tamamlayarak kapıları aç.</p>",
+      "activity": {
+        "type": "sandboxGame",
+        "title": "🧪 Orbital & İyon Kapısı (Equation Builder)",
+        "subtitle": "6 aşamalı elektron dizilimi ve iyon kapısı",
+        "src": "games/equation-builder.html?data=../data/games/g9-kim-u1-eqbuilder.json"
+      }
+    }
+  ]
+}

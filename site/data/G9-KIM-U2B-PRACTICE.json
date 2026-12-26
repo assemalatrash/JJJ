@@ -1,0 +1,127 @@
+{
+  "meta": {
+    "unitKey": "G9-KIM-U2B",
+    "grade": "9",
+    "subjectId": "KIM",
+    "subject": "Kimya",
+    "subjectName": "Kimya",
+    "lang": "tr",
+    "title": "2.1 Alıştırmalar: Kovalent Bağ & Etkileşim Sentezi",
+    "outcomeCode": "KİM.9.2.3",
+    "version": "9.0.0"
+  },
+  "slides": [
+    {
+      "id": "g9kim2b_p1",
+      "badge": "Pratik 1 / 4 • Eşleştirme",
+      "title": "Bağ Türü – Örnek Eşleştirmesi",
+      "funIntro": "Üç güçlü etkileşimi doğru mekanizma ve bileşik örnekleriyle eşleştir!",
+      "svgHtml": "<svg viewBox=\"0 0 640 210\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0f172a;border-radius:14px;\">\n  <text x=\"320\" y=\"26\" text-anchor=\"middle\" fill=\"#a7f3d0\" font-size=\"14\" font-weight=\"800\" font-family=\"system-ui,sans-serif\">Üç Güçlü Etkileşimin Karşılaştırması (Metalik • İyonik • Kovalent)</text>\n  <rect x=\"24\" y=\"44\" width=\"186\" height=\"146\" rx=\"12\" fill=\"#78350f\" fill-opacity=\"0.5\" stroke=\"#fbbf24\"/>\n  <text x=\"117\" y=\"68\" text-anchor=\"middle\" fill=\"#fef08a\" font-size=\"13\" font-weight=\"800\">Metalik Bağ</text>\n  <text x=\"36\" y=\"94\" fill=\"#fff\" font-size=\"11.5\">• Metal atomları arası</text>\n  <text x=\"36\" y=\"116\" fill=\"#fff\" font-size=\"11.5\">• Elektron denizi + katyon</text>\n  <text x=\"36\" y=\"138\" fill=\"#fff\" font-size=\"11.5\">• Katı ve sıvı iletken</text>\n  <text x=\"36\" y=\"162\" fill=\"#fde68a\" font-size=\"11.5\" font-weight=\"700\">Örnek: Na, Mg, Al</text>\n\n  <rect x=\"227\" y=\"44\" width=\"186\" height=\"146\" rx=\"12\" fill=\"#0c4a6e\" fill-opacity=\"0.55\" stroke=\"#38bdf8\"/>\n  <text x=\"320\" y=\"68\" text-anchor=\"middle\" fill=\"#bae6fd\" font-size=\"13\" font-weight=\"800\">İyonik Bağ</text>\n  <text x=\"239\" y=\"94\" fill=\"#fff\" font-size=\"11.5\">• Metal + Ametal</text>\n  <text x=\"239\" y=\"116\" fill=\"#fff\" font-size=\"11.5\">• Elektron alışverişi</text>\n  <text x=\"239\" y=\"138\" fill=\"#fff\" font-size=\"11.5\">• Katı yalıtkan, eriyik iletken</text>\n  <text x=\"239\" y=\"162\" fill=\"#7dd3fc\" font-size=\"11.5\" font-weight=\"700\">Örnek: NaCl, MgO</text>\n\n  <rect x=\"430\" y=\"44\" width=\"186\" height=\"146\" rx=\"12\" fill=\"#4c1d95\" fill-opacity=\"0.55\" stroke=\"#f472b6\"/>\n  <text x=\"523\" y=\"68\" text-anchor=\"middle\" fill=\"#fbcfe8\" font-size=\"13\" font-weight=\"800\">Kovalent Bağ</text>\n  <text x=\"442\" y=\"94\" fill=\"#fff\" font-size=\"11.5\">• Ametal + Ametal</text>\n  <text x=\"442\" y=\"116\" fill=\"#fff\" font-size=\"11.5\">• Elektron ortaklaşması</text>\n  <text x=\"442\" y=\"138\" fill=\"#fff\" font-size=\"11.5\">• Molekül yapısı (74 pm H₂)</text>\n  <text x=\"442\" y=\"162\" fill=\"#f9a8d4\" font-size=\"11.5\" font-weight=\"700\">Örnek: H₂, Cl₂, H₂O</text>\n</svg>",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Her kavramı doğru karşılığıyla eşleştiriniz:",
+        "pairs": [
+          {
+            "left": "Kovalent Bağ (H₂)",
+            "right": "Elektron bulutlarının örtüşmesi ve 74 pm bağ uzunluğu"
+          },
+          {
+            "left": "İyonik Bağ (MgO)",
+            "right": "Katıda yalıtkan, eriyikte iletken (~2800 °C)"
+          },
+          {
+            "left": "Metalik Bağ (Al)",
+            "right": "Elektron denizi ile Al³⁺ iyonları arası çekim (2519 °C)"
+          },
+          {
+            "left": "Gözleme Dayalı Olmayan",
+            "right": "H'nin elektronegatifliğinin Na'dan büyük olması (ön bilgi)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "g9kim2b_p2",
+      "badge": "Pratik 2 / 4 • Boşluk Doldurma",
+      "title": "H₂ Bağ Uzunluğu",
+      "funIntro": "İki hidrojen atomu kararlı H₂ molekülünü oluşturduğunda çekirdekler arası uzaklık kaç pm'dir?",
+      "svgHtml": "<svg viewBox=\"0 0 640 220\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0f172a;border-radius:14px;\">\n  <text x=\"320\" y=\"25\" text-anchor=\"middle\" fill=\"#fbcfe8\" font-size=\"14\" font-weight=\"800\" font-family=\"system-ui,sans-serif\">Kovalent Bağ (H₂ Molekül Oluşumu): 3 Kareli Animasyon &amp; 74 pm Denge Uzaklığı</text>\n  <!-- Frame 1 -->\n  <g transform=\"translate(22,42)\">\n    <rect x=\"0\" y=\"0\" width=\"186\" height=\"130\" rx=\"12\" fill=\"#1e293b\" stroke=\"#64748b\"/>\n    <text x=\"93\" y=\"20\" text-anchor=\"middle\" fill=\"#cbd5e1\" font-size=\"11.5\" font-weight=\"800\">1. Kare: Uzak H Atomları</text>\n    <circle cx=\"48\" cy=\"70\" r=\"24\" fill=\"#38bdf8\" fill-opacity=\"0.3\" stroke=\"#7dd3fc\"/>\n    <circle cx=\"48\" cy=\"70\" r=\"5\" fill=\"#fde047\"/>\n    <circle cx=\"138\" cy=\"70\" r=\"24\" fill=\"#f472b6\" fill-opacity=\"0.3\" stroke=\"#fbcfe8\"/>\n    <circle cx=\"138\" cy=\"70\" r=\"5\" fill=\"#fde047\"/>\n    <text x=\"93\" y=\"116\" text-anchor=\"middle\" fill=\"#94a3b8\" font-size=\"11\">Etkileşim yok, bulutlar ayrı</text>\n  </g>\n  <!-- Frame 2 -->\n  <g transform=\"translate(227,42)\">\n    <rect x=\"0\" y=\"0\" width=\"186\" height=\"130\" rx=\"12\" fill=\"#1e293b\" stroke=\"#818cf8\"/>\n    <text x=\"93\" y=\"20\" text-anchor=\"middle\" fill=\"#c7d2fe\" font-size=\"11.5\" font-weight=\"800\">2. Kare: Yaklaşma</text>\n    <circle cx=\"68\" cy=\"70\" r=\"26\" fill=\"#38bdf8\" fill-opacity=\"0.32\" stroke=\"#7dd3fc\"/>\n    <circle cx=\"68\" cy=\"70\" r=\"5\" fill=\"#fde047\"/>\n    <circle cx=\"118\" cy=\"70\" r=\"26\" fill=\"#f472b6\" fill-opacity=\"0.32\" stroke=\"#fbcfe8\"/>\n    <circle cx=\"118\" cy=\"70\" r=\"5\" fill=\"#fde047\"/>\n    <text x=\"93\" y=\"116\" text-anchor=\"middle\" fill=\"#c7d2fe\" font-size=\"11\">Çekirdekler bulutları çeker</text>\n  </g>\n  <!-- Frame 3 -->\n  <g transform=\"translate(432,42)\">\n    <rect x=\"0\" y=\"0\" width=\"186\" height=\"130\" rx=\"12\" fill=\"#312e81\" fill-opacity=\"0.6\" stroke=\"#f472b6\" stroke-width=\"2\"/>\n    <text x=\"93\" y=\"20\" text-anchor=\"middle\" fill=\"#fbcfe8\" font-size=\"11.5\" font-weight=\"800\">3. Kare: H₂ Kovalent Bağı</text>\n    <circle cx=\"76\" cy=\"68\" r=\"28\" fill=\"#38bdf8\" fill-opacity=\"0.38\" stroke=\"#7dd3fc\" stroke-width=\"1.5\"/>\n    <circle cx=\"110\" cy=\"68\" r=\"28\" fill=\"#f472b6\" fill-opacity=\"0.38\" stroke=\"#fbcfe8\" stroke-width=\"1.5\"/>\n    <circle cx=\"76\" cy=\"68\" r=\"5\" fill=\"#fde047\"/>\n    <circle cx=\"110\" cy=\"68\" r=\"5\" fill=\"#fde047\"/>\n    <line x1=\"76\" y1=\"90\" x2=\"110\" y2=\"90\" stroke=\"#fde047\" stroke-width=\"2\"/>\n    <text x=\"93\" y=\"106\" text-anchor=\"middle\" fill=\"#fef08a\" font-size=\"11.5\" font-weight=\"800\">74 pm</text>\n    <text x=\"93\" y=\"122\" text-anchor=\"middle\" fill=\"#fbcfe8\" font-size=\"10.5\">Ortak elektron bulutu örtüşür</text>\n  </g>\n  <rect x=\"22\" y=\"180\" width=\"596\" height=\"28\" rx=\"8\" fill=\"#1e293b\"/>\n  <text x=\"320\" y=\"199\" text-anchor=\"middle\" fill=\"#e2e8f0\" font-size=\"11.5\" font-weight=\"700\">Gözlem: Elektron bulutlarının örtüşmesi (animasyonda görülür) • Ön Bilgi: H'nin elektronegatifliği &gt; Na</text>\n</svg>",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "H₂ molekülünde çekirdekler arası kararlı bağ uzunluğu ________ pm'dir.",
+        "answer": "74",
+        "acceptedAnswers": [
+          "74",
+          "74 pm"
+        ],
+        "explanation": "H₂ molekülünde çekme ve itme kuvvetlerinin dengelendiği bağ uzunluğu 74 pm'dir."
+      }
+    },
+    {
+      "id": "g9kim2b_p3",
+      "badge": "Pratik 3 / 4 • 3 Adımlı Yarıçap Hesabı",
+      "title": "Hidrojen Kovalent Yarıçapı",
+      "funIntro": "H₂ molekülünde iki çekirdek arası mesafe 74 pm ise bir H atomunun kovalent yarıçapını 3 adımda hesapla!",
+      "svgHtml": "<svg viewBox=\"0 0 640 220\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0f172a;border-radius:14px;\">\n  <text x=\"320\" y=\"25\" text-anchor=\"middle\" fill=\"#fbcfe8\" font-size=\"14\" font-weight=\"800\" font-family=\"system-ui,sans-serif\">Kovalent Bağ (H₂ Molekül Oluşumu): 3 Kareli Animasyon &amp; 74 pm Denge Uzaklığı</text>\n  <!-- Frame 1 -->\n  <g transform=\"translate(22,42)\">\n    <rect x=\"0\" y=\"0\" width=\"186\" height=\"130\" rx=\"12\" fill=\"#1e293b\" stroke=\"#64748b\"/>\n    <text x=\"93\" y=\"20\" text-anchor=\"middle\" fill=\"#cbd5e1\" font-size=\"11.5\" font-weight=\"800\">1. Kare: Uzak H Atomları</text>\n    <circle cx=\"48\" cy=\"70\" r=\"24\" fill=\"#38bdf8\" fill-opacity=\"0.3\" stroke=\"#7dd3fc\"/>\n    <circle cx=\"48\" cy=\"70\" r=\"5\" fill=\"#fde047\"/>\n    <circle cx=\"138\" cy=\"70\" r=\"24\" fill=\"#f472b6\" fill-opacity=\"0.3\" stroke=\"#fbcfe8\"/>\n    <circle cx=\"138\" cy=\"70\" r=\"5\" fill=\"#fde047\"/>\n    <text x=\"93\" y=\"116\" text-anchor=\"middle\" fill=\"#94a3b8\" font-size=\"11\">Etkileşim yok, bulutlar ayrı</text>\n  </g>\n  <!-- Frame 2 -->\n  <g transform=\"translate(227,42)\">\n    <rect x=\"0\" y=\"0\" width=\"186\" height=\"130\" rx=\"12\" fill=\"#1e293b\" stroke=\"#818cf8\"/>\n    <text x=\"93\" y=\"20\" text-anchor=\"middle\" fill=\"#c7d2fe\" font-size=\"11.5\" font-weight=\"800\">2. Kare: Yaklaşma</text>\n    <circle cx=\"68\" cy=\"70\" r=\"26\" fill=\"#38bdf8\" fill-opacity=\"0.32\" stroke=\"#7dd3fc\"/>\n    <circle cx=\"68\" cy=\"70\" r=\"5\" fill=\"#fde047\"/>\n    <circle cx=\"118\" cy=\"70\" r=\"26\" fill=\"#f472b6\" fill-opacity=\"0.32\" stroke=\"#fbcfe8\"/>\n    <circle cx=\"118\" cy=\"70\" r=\"5\" fill=\"#fde047\"/>\n    <text x=\"93\" y=\"116\" text-anchor=\"middle\" fill=\"#c7d2fe\" font-size=\"11\">Çekirdekler bulutları çeker</text>\n  </g>\n  <!-- Frame 3 -->\n  <g transform=\"translate(432,42)\">\n    <rect x=\"0\" y=\"0\" width=\"186\" height=\"130\" rx=\"12\" fill=\"#312e81\" fill-opacity=\"0.6\" stroke=\"#f472b6\" stroke-width=\"2\"/>\n    <text x=\"93\" y=\"20\" text-anchor=\"middle\" fill=\"#fbcfe8\" font-size=\"11.5\" font-weight=\"800\">3. Kare: H₂ Kovalent Bağı</text>\n    <circle cx=\"76\" cy=\"68\" r=\"28\" fill=\"#38bdf8\" fill-opacity=\"0.38\" stroke=\"#7dd3fc\" stroke-width=\"1.5\"/>\n    <circle cx=\"110\" cy=\"68\" r=\"28\" fill=\"#f472b6\" fill-opacity=\"0.38\" stroke=\"#fbcfe8\" stroke-width=\"1.5\"/>\n    <circle cx=\"76\" cy=\"68\" r=\"5\" fill=\"#fde047\"/>\n    <circle cx=\"110\" cy=\"68\" r=\"5\" fill=\"#fde047\"/>\n    <line x1=\"76\" y1=\"90\" x2=\"110\" y2=\"90\" stroke=\"#fde047\" stroke-width=\"2\"/>\n    <text x=\"93\" y=\"106\" text-anchor=\"middle\" fill=\"#fef08a\" font-size=\"11.5\" font-weight=\"800\">74 pm</text>\n    <text x=\"93\" y=\"122\" text-anchor=\"middle\" fill=\"#fbcfe8\" font-size=\"10.5\">Ortak elektron bulutu örtüşür</text>\n  </g>\n  <rect x=\"22\" y=\"180\" width=\"596\" height=\"28\" rx=\"8\" fill=\"#1e293b\"/>\n  <text x=\"320\" y=\"199\" text-anchor=\"middle\" fill=\"#e2e8f0\" font-size=\"11.5\" font-weight=\"700\">Gözlem: Elektron bulutlarının örtüşmesi (animasyonda görülür) • Ön Bilgi: H'nin elektronegatifliği &gt; Na</text>\n</svg>",
+      "activity": {
+        "type": "stepProof3",
+        "title": "H Atomu Kovalent Yarıçapı (r)",
+        "story": "H₂ molekülünde özdeş iki hidrojen çekirdeği arasındaki bağ uzunluğu d = 74 pm olarak ölçülmüştür.",
+        "prompt": "Bağ uzunluğunun yarısını alarak hidrojenin kovalent yarıçapını 3 adımda hesaplayınız.",
+        "svgHtml": "<svg viewBox=\"0 0 640 220\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0f172a;border-radius:14px;\">\n  <text x=\"320\" y=\"25\" text-anchor=\"middle\" fill=\"#fbcfe8\" font-size=\"14\" font-weight=\"800\" font-family=\"system-ui,sans-serif\">Kovalent Bağ (H₂ Molekül Oluşumu): 3 Kareli Animasyon &amp; 74 pm Denge Uzaklığı</text>\n  <!-- Frame 1 -->\n  <g transform=\"translate(22,42)\">\n    <rect x=\"0\" y=\"0\" width=\"186\" height=\"130\" rx=\"12\" fill=\"#1e293b\" stroke=\"#64748b\"/>\n    <text x=\"93\" y=\"20\" text-anchor=\"middle\" fill=\"#cbd5e1\" font-size=\"11.5\" font-weight=\"800\">1. Kare: Uzak H Atomları</text>\n    <circle cx=\"48\" cy=\"70\" r=\"24\" fill=\"#38bdf8\" fill-opacity=\"0.3\" stroke=\"#7dd3fc\"/>\n    <circle cx=\"48\" cy=\"70\" r=\"5\" fill=\"#fde047\"/>\n    <circle cx=\"138\" cy=\"70\" r=\"24\" fill=\"#f472b6\" fill-opacity=\"0.3\" stroke=\"#fbcfe8\"/>\n    <circle cx=\"138\" cy=\"70\" r=\"5\" fill=\"#fde047\"/>\n    <text x=\"93\" y=\"116\" text-anchor=\"middle\" fill=\"#94a3b8\" font-size=\"11\">Etkileşim yok, bulutlar ayrı</text>\n  </g>\n  <!-- Frame 2 -->\n  <g transform=\"translate(227,42)\">\n    <rect x=\"0\" y=\"0\" width=\"186\" height=\"130\" rx=\"12\" fill=\"#1e293b\" stroke=\"#818cf8\"/>\n    <text x=\"93\" y=\"20\" text-anchor=\"middle\" fill=\"#c7d2fe\" font-size=\"11.5\" font-weight=\"800\">2. Kare: Yaklaşma</text>\n    <circle cx=\"68\" cy=\"70\" r=\"26\" fill=\"#38bdf8\" fill-opacity=\"0.32\" stroke=\"#7dd3fc\"/>\n    <circle cx=\"68\" cy=\"70\" r=\"5\" fill=\"#fde047\"/>\n    <circle cx=\"118\" cy=\"70\" r=\"26\" fill=\"#f472b6\" fill-opacity=\"0.32\" stroke=\"#fbcfe8\"/>\n    <circle cx=\"118\" cy=\"70\" r=\"5\" fill=\"#fde047\"/>\n    <text x=\"93\" y=\"116\" text-anchor=\"middle\" fill=\"#c7d2fe\" font-size=\"11\">Çekirdekler bulutları çeker</text>\n  </g>\n  <!-- Frame 3 -->\n  <g transform=\"translate(432,42)\">\n    <rect x=\"0\" y=\"0\" width=\"186\" height=\"130\" rx=\"12\" fill=\"#312e81\" fill-opacity=\"0.6\" stroke=\"#f472b6\" stroke-width=\"2\"/>\n    <text x=\"93\" y=\"20\" text-anchor=\"middle\" fill=\"#fbcfe8\" font-size=\"11.5\" font-weight=\"800\">3. Kare: H₂ Kovalent Bağı</text>\n    <circle cx=\"76\" cy=\"68\" r=\"28\" fill=\"#38bdf8\" fill-opacity=\"0.38\" stroke=\"#7dd3fc\" stroke-width=\"1.5\"/>\n    <circle cx=\"110\" cy=\"68\" r=\"28\" fill=\"#f472b6\" fill-opacity=\"0.38\" stroke=\"#fbcfe8\" stroke-width=\"1.5\"/>\n    <circle cx=\"76\" cy=\"68\" r=\"5\" fill=\"#fde047\"/>\n    <circle cx=\"110\" cy=\"68\" r=\"5\" fill=\"#fde047\"/>\n    <line x1=\"76\" y1=\"90\" x2=\"110\" y2=\"90\" stroke=\"#fde047\" stroke-width=\"2\"/>\n    <text x=\"93\" y=\"106\" text-anchor=\"middle\" fill=\"#fef08a\" font-size=\"11.5\" font-weight=\"800\">74 pm</text>\n    <text x=\"93\" y=\"122\" text-anchor=\"middle\" fill=\"#fbcfe8\" font-size=\"10.5\">Ortak elektron bulutu örtüşür</text>\n  </g>\n  <rect x=\"22\" y=\"180\" width=\"596\" height=\"28\" rx=\"8\" fill=\"#1e293b\"/>\n  <text x=\"320\" y=\"199\" text-anchor=\"middle\" fill=\"#e2e8f0\" font-size=\"11.5\" font-weight=\"700\">Gözlem: Elektron bulutlarının örtüşmesi (animasyonda görülür) • Ön Bilgi: H'nin elektronegatifliği &gt; Na</text>\n</svg>",
+        "formulaTemplate": "r = {{f1}} / {{f2}}",
+        "formulaTiles": [
+          "d (Bağ uzunluğu)",
+          "2",
+          "4",
+          "Z"
+        ],
+        "formulaSlots": [
+          {
+            "key": "f1",
+            "answer": "d (Bağ uzunluğu)"
+          },
+          {
+            "key": "f2",
+            "answer": "2"
+          }
+        ],
+        "subTemplate": "r = {{s1}} / {{s2}}",
+        "subBoxes": [
+          {
+            "key": "s1",
+            "answer": 74,
+            "tolerance": 0
+          },
+          {
+            "key": "s2",
+            "answer": 2,
+            "tolerance": 0
+          }
+        ],
+        "finalPrefix": "r =",
+        "allowSign": false,
+        "finalAnswer": 37,
+        "tolerance": 0,
+        "units": [
+          "pm",
+          "°C"
+        ],
+        "unitAnswer": "pm",
+        "modelAnswer": "r = d / 2 = 74 / 2 = 37 pm."
+      }
+    },
+    {
+      "id": "g9kim2b_p4",
+      "badge": "Pratik 4 / 4 • Bölge Kapmaca",
+      "title": "Oyun: Atom ve Bağlar Haritası",
+      "funIntro": "9 bölgede tüm 9. sınıf kimya konularını test et!",
+      "activity": {
+        "type": "sandboxGame",
+        "title": "🗺️ Takım Bölge Kapmaca: Atom ve Bağlar",
+        "subtitle": "Kapsamlı 9. Sınıf Kimya strateji oyunu",
+        "src": "games/team-territory.html?data=../data/games/g9-kim-u2-territory.json"
+      }
+    }
+  ]
+}

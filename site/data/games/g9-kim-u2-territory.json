@@ -1,0 +1,160 @@
+{
+  "schemaVersion": "6.2",
+  "gameType": "team_territory",
+  "unitKey": "G9-KIM-U2B",
+  "title": "Atom ve Bağlar Haritası: Takım Bölge Kapmaca",
+  "subtitle": "9. Sınıf Kimya — Orbital Kuralları, Periyodik Özellikler, Metalik, İyonik & Kovalent Bağ",
+  "simLink": "https://phet.colorado.edu/sims/html/molecule-polarity/latest/molecule-polarity_tr.html",
+  "simLabel": "🔬 PhET Molekül Polarlığı",
+  "teams": [
+    {
+      "id": "team_blue",
+      "name": "Mavi Takım",
+      "color": "#2563eb",
+      "icon": "🧪"
+    },
+    {
+      "id": "team_amber",
+      "name": "Turuncu Takım",
+      "color": "#d97706",
+      "icon": "⚗️"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "KN1",
+      "name": "Aufbau Üssü",
+      "x": 110,
+      "y": 80,
+      "prompt": "Elektronların 1s, 2s, 2p sırasıyla en düşük enerjili orbitalden başlayarak dolması hangi kuraldır?",
+      "options": [
+        "Aufbau İlkesi",
+        "Hund Kuralı",
+        "Pauli İlkesi",
+        "Oktet Kuralı"
+      ],
+      "answer": 0,
+      "explanation": "Aufbau ilkesi orbitallerin artan enerji sırasına göre dolacağını belirtir."
+    },
+    {
+      "id": "KN2",
+      "name": "Hund Tepesi",
+      "x": 270,
+      "y": 65,
+      "prompt": "₇N atomunun 2p³ elektronları 3 eş enerjili orbitale nasıl yerleşir?",
+      "options": [
+        "Üç orbitale birer birer, aynı spinli (↑ ↑ ↑)",
+        "İlk orbitale iki, ikinciye bir (↑↓ ↑ _)",
+        "Hepsi tek bir orbitale",
+        "Zıt spinli olarak tek tek"
+      ],
+      "answer": 0,
+      "explanation": "Hund kuralı gereği eş enerjili orbitallere önce birer aynı spinli elektron yerleşir."
+    },
+    {
+      "id": "KN3",
+      "name": "Periyodik Kule",
+      "x": 430,
+      "y": 85,
+      "prompt": "₁₄Si (1s² 2s² 2p⁶ 3s² 3p²) elementinin periyodik tablodaki yeri nedir?",
+      "options": [
+        "3. Periyot, 4A (14. Grup), p-Bloku",
+        "3. Periyot, 2A, s-Bloku",
+        "4. Periyot, 4B, d-Bloku",
+        "2. Periyot, 6A, p-Bloku"
+      ],
+      "answer": 0,
+      "explanation": "En büyük baş kuantum sayısı 3 (periyot), 3s² 3p² toplamı 4A (14. grup), son orbital p."
+    },
+    {
+      "id": "KN4",
+      "name": "Geçiş Köprüsü",
+      "x": 140,
+      "y": 195,
+      "prompt": "₂₅Mn ([Ar] 4s² 3d⁵) elementinin periyot, grup ve bloku nedir?",
+      "options": [
+        "4. Periyot, 7B (7. Grup), d-Bloku",
+        "3. Periyot, 5B, d-Bloku",
+        "4. Periyot, 2A, s-Bloku",
+        "4. Periyot, 7A, p-Bloku"
+      ],
+      "answer": 0,
+      "explanation": "En büyük baş kuantum sayısı 4, d ile bittiği için 4s²+3d⁵ = 7B (7. grup) ve d-bloku."
+    },
+    {
+      "id": "KN5",
+      "name": "İyon Limanı",
+      "x": 300,
+      "y": 185,
+      "prompt": "₁₇Cl atomu soy gaz elektron dizilimine ulaşmak için hangi iyonu oluşturur?",
+      "options": [
+        "1 e⁻ alarak Cl⁻ (1s² 2s² 2p⁶ 3s² 3p⁶)",
+        "1 e⁻ vererek Cl⁺",
+        "2 e⁻ alarak Cl²⁻",
+        "7 e⁻ vererek Cl⁷⁺"
+      ],
+      "answer": 0,
+      "explanation": "Klor 1 elektron alarak Argon'un (18 e⁻) kararlı dizilimine ulaşır."
+    },
+    {
+      "id": "KN6",
+      "name": "Yarıçap Vadisi",
+      "x": 455,
+      "y": 195,
+      "prompt": "Aynı grupta (1A: Li → Na → K) yukarıdan aşağı gidildikçe atom yarıçapı neden artar?",
+      "options": [
+        "Katman (enerji düzeyi) sayısı arttığı için",
+        "Proton sayısı azaldığı için",
+        "Çekirdek yükü sıfırlandığı için",
+        "Valans elektronu kaybolduğu için"
+      ],
+      "answer": 0,
+      "explanation": "Grupta aşağı inildikçe yeni enerji katmanları eklenir ve atom yarıçapı büyür."
+    },
+    {
+      "id": "KN7",
+      "name": "Elektron Denizi",
+      "x": 120,
+      "y": 305,
+      "prompt": "Al (2519 °C) kaynama noktasının Na'dan (883 °C) çok yüksek olmasının temel nedeni nedir?",
+      "options": [
+        "Al'nin +3 iyon yükü ve 3 valans elektronuyla çok daha güçlü metalik bağ kurması",
+        "Al'nin kovalent bağ kurması",
+        "Na'nın ametal olması",
+        "Al'nin daha büyük yarıçaplı olması"
+      ],
+      "answer": 0,
+      "explanation": "Valans elektron sayısı ve katyon yükü arttıkça elektron denizi ile elektrostatik çekim güçlenir."
+    },
+    {
+      "id": "KN8",
+      "name": "Kristal Kalesi",
+      "x": 295,
+      "y": 310,
+      "prompt": "Na + Cl₂ deneyinde «Na'nın 3s orbitalinden elektron vermesi» ifadesi nasıl sınıflandırılır?",
+      "options": [
+        "Gözleme dayalı olmayan (mikroskobik yorum)",
+        "Gözleme dayalı olan (doğrudan görülen)",
+        "Sadece fiziksel hâl değişimi",
+        "Renk gözlemi"
+      ],
+      "answer": 0,
+      "explanation": "Orbitaller ve elektron aktarımı çıplak gözle gözlenemez; gözleme dayalı olmayan teorik açıklamadır."
+    },
+    {
+      "id": "KN9",
+      "name": "H₂ Kovalent Zirvesi",
+      "x": 450,
+      "y": 305,
+      "prompt": "H₂ molekül oluşum animasyonunda çekirdekler arası 74 pm'de dengeye ulaşıldığında ne gözlenir?",
+      "options": [
+        "İki H atomunun elektron bulutları örtüşerek ortak paylaşım alanı oluşturur",
+        "Elektronlar tamamen bir atoma aktarılır",
+        "Metalik elektron denizi oluşur",
+        "Çekirdekler birleşir"
+      ],
+      "answer": 0,
+      "explanation": "Kovalent bağda ametal atomlarının elektron bulutları örtüşür ve elektronlar ortaklaşa kullanılır."
+    }
+  ]
+}

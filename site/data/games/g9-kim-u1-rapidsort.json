@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "6.2",
+  "gameType": "rapid_sort",
+  "unitKey": "G9-KIM-U1B",
+  "title": "Hızlı Sınıflandırma: s, p ve d Blokları",
+  "subtitle": "Süre dolmadan her elementi elektron dizilimine göre doğru bloğa yerleştir! (Klavye: 1, 2, 3)",
+  "timeLimitSec": 75,
+  "simLink": "https://phet.colorado.edu/sims/html/build-an-atom/latest/build-an-atom_tr.html",
+  "simLabel": "🔬 PhET Atom Oluştur",
+  "buckets": [
+    {
+      "id": "s_blok",
+      "label": "s-Bloku (1A–2A)",
+      "sub": "Son orbital s ile biter",
+      "key": "1",
+      "icon": "🟢"
+    },
+    {
+      "id": "p_blok",
+      "label": "p-Bloku (3A–8A)",
+      "sub": "Son orbital p ile biter",
+      "key": "2",
+      "icon": "🔵"
+    },
+    {
+      "id": "d_blok",
+      "label": "d-Bloku (B Grubu)",
+      "sub": "Geçiş metali — d ile biter",
+      "key": "3",
+      "icon": "🟠"
+    }
+  ],
+  "cards": [
+    {
+      "text": "₃Li: $1s^2 2s^1$ (2. Periyot, 1A)",
+      "bucket": "s_blok",
+      "explanation": "Son elektron 2s orbitalinde olduğu için s-bloku elementidir."
+    },
+    {
+      "text": "₁₂Mg: $1s^2 2s^2 2p^6 3s^2$ (3. Periyot, 2A)",
+      "bucket": "s_blok",
+      "explanation": "Dizilim 3s² ile bittiğinden 2A grubu ve s-blokundadır."
+    },
+    {
+      "text": "₁₉K: $[Ar] 4s^1$ (4. Periyot, 1A)",
+      "bucket": "s_blok",
+      "explanation": "Son orbitali 4s olduğundan s-blokunda yer alır."
+    },
+    {
+      "text": "₈O: $1s^2 2s^2 2p^4$ (2. Periyot, 6A)",
+      "bucket": "p_blok",
+      "explanation": "Dizilim 2p⁴ ile bittiği için p-bloku elementidir."
+    },
+    {
+      "text": "₁₄Si: $1s^2 2s^2 2p^6 3s^2 3p^2$ (3. Periyot, 4A)",
+      "bucket": "p_blok",
+      "explanation": "3p² ile biter; 3. periyot, 4A (14. grup), p-blokundadır."
+    },
+    {
+      "text": "₁₇Cl: $1s^2 2s^2 2p^6 3s^2 3p^5$ (3. Periyot, 7A)",
+      "bucket": "p_blok",
+      "explanation": "3p⁵ ile biter; 7A grubu (halojen) ve p-blokundadır."
+    },
+    {
+      "text": "₂₁Sc: $[Ar] 4s^2 3d^1$ (4. Periyot, 3B)",
+      "bucket": "d_blok",
+      "explanation": "Son elektron 3d orbitaline yerleşir; d-bloku geçiş metalidir."
+    },
+    {
+      "text": "₂₃V: $[Ar] 4s^2 3d^3$ (4. Periyot, 5B)",
+      "bucket": "d_blok",
+      "explanation": "4s² 3d³ dizilimi 5B grubu ve d-blokunu gösterir."
+    },
+    {
+      "text": "₂₅Mn: $[Ar] 4s^2 3d^5$ (4. Periyot, 7B)",
+      "bucket": "d_blok",
+      "explanation": "Son orbitali 3d⁵ olduğundan 4. periyot, 7B (7. grup), d-blokundadır."
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "6.2",
+  "gameType": "live_poll_cloud",
+  "unitKey": "G9-KIM-U2A",
+  "title": "Canlı Sınıf Oylaması & Kimyasal Bağ Bulutu",
+  "subtitle": "Sınıfça gözlem vs. ön bilgi ayrımını oylayın ve Kimya kavram bulutunu oluşturun!",
+  "polls": [
+    {
+      "id": "KP1",
+      "question": "Na + Cl₂ → NaCl deneyinde «parlak sarı bir alev gözlenmesi» nasıl bir önermedir?",
+      "options": [
+        "Gözleme dayalı olan önerme",
+        "Gözleme dayalı olmayan (mikroskobik yorum)",
+        "Sadece teorik hesaplama",
+        "Kararsızım"
+      ]
+    },
+    {
+      "id": "KP2",
+      "question": "MgO katı hâlde elektriği iletmezken eriyik (sıvı) hâlde iletmesi neyi kanıtlar?",
+      "options": [
+        "Katıda iyonlar sabit, eriyikte hareketlidir",
+        "MgO metalik bağ içerir",
+        "MgO hiç iyon içermez",
+        "Sadece gazlar iletkendir"
+      ]
+    },
+    {
+      "id": "KP3",
+      "question": "Aynı periyotta soldan sağa gidildikçe atom yarıçapı neden küçülür?",
+      "options": [
+        "Katman sayısı sabit kalırken çekirdek yükü (proton sayısı) artar",
+        "Katman sayısı artar",
+        "Elektron sayısı azalır",
+        "Nötron sayısı sıfırlanır"
+      ]
+    }
+  ],
+  "cloudPrompt": "«Kimyasal Bağlar ve Periyodik Tablo» denince aklına gelen ilk 1–2 kavramı yaz:",
+  "seedWords": [
+    {
+      "word": "Elektron Denizi",
+      "count": 5
+    },
+    {
+      "word": "İyonik Bağ",
+      "count": 5
+    },
+    {
+      "word": "Kovalent Bağ",
+      "count": 4
+    },
+    {
+      "word": "Hund Kuralı",
+      "count": 4
+    },
+    {
+      "word": "Atom Yarıçapı",
+      "count": 3
+    },
+    {
+      "word": "Soy Gaz",
+      "count": 3
+    },
+    {
+      "word": "Gözlem",
+      "count": 3
+    }
+  ]
+}

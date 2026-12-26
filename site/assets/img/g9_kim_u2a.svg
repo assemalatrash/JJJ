@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 220" width="420" height="220">
+  <defs>
+    <linearGradient id="bg2a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7c2d12"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </linearGradient>
+  </defs>
+  <rect width="420" height="220" rx="18" fill="url(#bg2a)"/>
+  <text x="24" y="34" fill="#fde68a" font-family="system-ui,sans-serif" font-size="13" font-weight="700">9. SINIF KİMYA • 2. TEMA: ÇEŞİTLİLİK</text>
+  <text x="24" y="60" fill="#ffffff" font-family="system-ui,sans-serif" font-size="20" font-weight="800">Metalik Bağ &amp; İyonik Bağ</text>
+  <!-- Electron sea -->
+  <g transform="translate(24,84)">
+    <rect x="0" y="0" width="175" height="106" rx="12" fill="#fbbf24" fill-opacity="0.16" stroke="#fcd34d" stroke-width="1.5"/>
+    <text x="88" y="20" text-anchor="middle" fill="#fef3c7" font-size="12" font-weight="700">Metalik Elektron Denizi</text>
+    <circle cx="42" cy="52" r="16" fill="#f59e0b" stroke="#fff" stroke-width="1.5"/>
+    <text x="42" y="57" text-anchor="middle" fill="#fff" font-size="12" font-weight="800">Al³⁺</text>
+    <circle cx="92" cy="52" r="16" fill="#f59e0b" stroke="#fff" stroke-width="1.5"/>
+    <text x="92" y="57" text-anchor="middle" fill="#fff" font-size="12" font-weight="800">Al³⁺</text>
+    <circle cx="142" cy="52" r="16" fill="#f59e0b" stroke="#fff" stroke-width="1.5"/>
+    <text x="142" y="57" text-anchor="middle" fill="#fff" font-size="12" font-weight="800">Al³⁺</text>
+    <circle cx="67" cy="82" r="6" fill="#38bdf8"/><text x="67" y="85" text-anchor="middle" fill="#fff" font-size="9" font-weight="800">e⁻</text>
+    <circle cx="117" cy="82" r="6" fill="#38bdf8"/><text x="117" y="85" text-anchor="middle" fill="#fff" font-size="9" font-weight="800">e⁻</text>
+    <text x="88" y="100" text-anchor="middle" fill="#fde68a" font-size="10" font-weight="700">Al: 2519 °C &gt; Mg: 1090 °C &gt; Na: 883 °C</text>
+  </g>
+  <!-- Ionic lattice -->
+  <g transform="translate(216,84)">
+    <rect x="0" y="0" width="180" height="106" rx="12" fill="#ffffff" fill-opacity="0.12" stroke="#fdba74" stroke-width="1.5"/>
+    <text x="90" y="20" text-anchor="middle" fill="#ffedd5" font-size="12" font-weight="700">İyonik Kristal (NaCl / MgO)</text>
+    <circle cx="52" cy="50" r="14" fill="#3b82f6"/><text x="52" y="54" text-anchor="middle" fill="#fff" font-size="11" font-weight="800">Mg²⁺</text>
+    <circle cx="92" cy="50" r="14" fill="#ef4444"/><text x="92" y="54" text-anchor="middle" fill="#fff" font-size="11" font-weight="800">O²⁻</text>
+    <circle cx="132" cy="50" r="14" fill="#3b82f6"/><text x="132" y="54" text-anchor="middle" fill="#fff" font-size="11" font-weight="800">Mg²⁺</text>
+    <text x="90" y="84" text-anchor="middle" fill="#fef3c7" font-size="11" font-weight="700">Katı: Yalıtkan • Eriyik: İletken</text>
+    <text x="90" y="99" text-anchor="middle" fill="#fed7aa" font-size="10">MgO Erime Noktası ≈ 2800 °C</text>
+  </g>
+</svg>

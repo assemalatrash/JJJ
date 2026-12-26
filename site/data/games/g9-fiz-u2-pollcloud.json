@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "6.2",
+  "gameType": "live_poll_cloud",
+  "unitKey": "G9-FIZ-U2A",
+  "title": "Canlı Sınıf Oylaması & Kuvvet–Hareket Bulutu",
+  "subtitle": "Sınıfça anlık oylama yapın ve Kuvvet–Hareket kavram bulutunu oluşturun!",
+  "polls": [
+    {
+      "id": "P1",
+      "question": "Bir koşucu 400 m'lik atletizm pistinde tam 1 tur atıp başladığı noktaya döndüğünde hangisi SIFIR olur?",
+      "options": [
+        "Yer değiştirme ve ortalama hız",
+        "Alınan yol ve ortalama sürat",
+        "Sadece geçen süre",
+        "Hiçbiri"
+      ]
+    },
+    {
+      "id": "P2",
+      "question": "Doğadaki 4 temel kuvvetten hangisi günlük hayatta pusula iğnesini saptırır ve sürtünen balonu duvara yapıştırır?",
+      "options": [
+        "Elektromanyetik kuvvet",
+        "Kütle çekim kuvveti",
+        "Güçlü nükleer kuvvet",
+        "Zayıf nükleer kuvvet"
+      ]
+    },
+    {
+      "id": "P3",
+      "question": "Doğrusal yolda sabit süratle ilerleyen bir otomobilin dönen tekerleği hangi hareketleri birlikte yapar?",
+      "options": [
+        "Öteleme + Dönme",
+        "Sadece Öteleme",
+        "Sadece Titreşim",
+        "Dönme + Titreşim"
+      ]
+    }
+  ],
+  "cloudPrompt": "«Kuvvet ve Hareket» denince aklına gelen ilk 1–2 fizik kavramını yaz:",
+  "seedWords": [
+    {
+      "word": "Vektör",
+      "count": 5
+    },
+    {
+      "word": "KISA MUZ",
+      "count": 4
+    },
+    {
+      "word": "İvme",
+      "count": 4
+    },
+    {
+      "word": "Yer Değiştirme",
+      "count": 3
+    },
+    {
+      "word": "Kütle Çekim",
+      "count": 3
+    },
+    {
+      "word": "Sürat",
+      "count": 3
+    },
+    {
+      "word": "Newton",
+      "count": 2
+    }
+  ]
+}

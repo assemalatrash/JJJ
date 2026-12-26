@@ -1,0 +1,160 @@
+{
+  "schemaVersion": "6.2",
+  "gameType": "team_territory",
+  "unitKey": "G9-FIZ-U2",
+  "title": "Kuvvet ve Hareket Haritası: Takım Bölge Kapmaca",
+  "subtitle": "9. Sınıf Fizik — Nicelikler, Vektörler, 4 Temel Kuvvet ve Hareket",
+  "simLink": "https://phet.colorado.edu/sims/html/forces-and-motion-basics/latest/forces-and-motion-basics_tr.html",
+  "simLabel": "🔬 PhET Kuvvetler ve Hareket",
+  "teams": [
+    {
+      "id": "team_blue",
+      "name": "Mavi Takım",
+      "color": "#2563eb",
+      "icon": "⚡"
+    },
+    {
+      "id": "team_red",
+      "name": "Kırmızı Takım",
+      "color": "#e11d48",
+      "icon": "🔥"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "N1",
+      "name": "Sera Ölçüm Üssü",
+      "x": 110,
+      "y": 80,
+      "prompt": "Sıcaklığın SI birim sistemindeki temel birimi hangisidir?",
+      "options": [
+        "Kelvin (K)",
+        "Santigrat (°C)",
+        "Joule (J)",
+        "Kandela (cd)"
+      ],
+      "answer": 0,
+      "explanation": "SI'da sıcaklık birimi Kelvin (K)'dir."
+    },
+    {
+      "id": "N2",
+      "name": "Film Seti Rayı",
+      "x": 270,
+      "y": 65,
+      "prompt": "Biri Doğu'ya diğeri Batı'ya 4 s'de 8 m hareket eden iki özdeş kameranın hangi niceliği FARKLIDIR?",
+      "options": [
+        "Ortalama hızı",
+        "Alınan yolu",
+        "Ortalama sürati",
+        "Kütlesi"
+      ],
+      "answer": 0,
+      "explanation": "Ortalama hız vektöreldir; yönler zıt olduğu için ortalama hızlar farklıdır."
+    },
+    {
+      "id": "N3",
+      "name": "Şamandıra Limanı",
+      "x": 430,
+      "y": 85,
+      "prompt": "Kuzey'e $6\\text{ m/s}$ ($\\vec{v}_K$) ve Güney'e $9\\text{ m/s}$ ($\\vec{v}_P$) vektörleri için $\\vec{v}_P$ hangisine eşittir?",
+      "options": [
+        "−(3/2)·v_K",
+        "+(3/2)·v_K",
+        "−(1/2)·v_K",
+        "−2·v_K"
+      ],
+      "answer": 0,
+      "explanation": "Yön zıt (−) ve büyüklük oranı $9/6 = 3/2$ olduğundan $\\vec{v}_P = -\\frac{3}{2}\\vec{v}_K$."
+    },
+    {
+      "id": "N4",
+      "name": "Karınca Vadisi",
+      "x": 135,
+      "y": 195,
+      "prompt": "Karınca M'nin $2\\sqrt{2}$ KD, $3\\sqrt{2}$ GD ve $\\sqrt{2}$ KB hareketlerinin bileşke yer değiştirmesi nedir?",
+      "options": [
+        "4 br Doğu",
+        "4 br Kuzey",
+        "2 br Batı",
+        "0 br"
+      ],
+      "answer": 0,
+      "explanation": "Doğu: $2+3=5$, Batı: $1$ → Net $4$ br Doğu; Kuzey: $2+1=3$, Güney: $3$ → Net $0$."
+    },
+    {
+      "id": "N5",
+      "name": "Atom Çekirdeği",
+      "x": 285,
+      "y": 185,
+      "prompt": "Proton ve nötronları çekirdekte bir arada tutan doğadaki EN GÜÇLÜ temel kuvvet hangisidir?",
+      "options": [
+        "Güçlü Nükleer Kuvvet",
+        "Kütle Çekim Kuvveti",
+        "Elektromanyetik Kuvvet",
+        "Zayıf Nükleer Kuvvet"
+      ],
+      "answer": 0,
+      "explanation": "Güçlü nükleer kuvvet doğadaki en şiddetli kısa menzilli kuvvettir."
+    },
+    {
+      "id": "N6",
+      "name": "Gezegen Yörüngesi",
+      "x": 435,
+      "y": 195,
+      "prompt": "Doğadaki en zayıf, sonsuz menzilli ve yalnızca çekme uygulayan temel kuvvet hangisidir?",
+      "options": [
+        "Kütle Çekim Kuvveti",
+        "Elektromanyetik Kuvvet",
+        "Zayıf Nükleer Kuvvet",
+        "Güçlü Nükleer Kuvvet"
+      ],
+      "answer": 0,
+      "explanation": "Kütle çekim kuvveti sonsuz menzillidir ve sadece çeker."
+    },
+    {
+      "id": "N7",
+      "name": "Site Kurye Parkuru",
+      "x": 120,
+      "y": 305,
+      "prompt": "$20\\text{ s}$'de $360\\text{ m}$ yol alıp $100\\text{ m}$ yer değiştiren kuryenin ortalama sürati kaç $\\text{m/s}$'dir?",
+      "options": [
+        "18 m/s",
+        "5 m/s",
+        "10 m/s",
+        "20 m/s"
+      ],
+      "answer": 0,
+      "explanation": "Ortalama sürat = $360 / 20 = 18\\text{ m/s}$."
+    },
+    {
+      "id": "N8",
+      "name": "Sokak Lambaları",
+      "x": 280,
+      "y": 300,
+      "prompt": "Durgun halden $10\\text{ s}$'de $5\\text{ m/s}$ hıza ulaşan otomobilin ivme büyüklüğü kaç $\\text{m/s}^2$'dir?",
+      "options": [
+        "0,5 m/s²",
+        "2 m/s²",
+        "5 m/s²",
+        "50 m/s²"
+      ],
+      "answer": 0,
+      "explanation": "$a = (5 - 0) / 10 = 0{,}5\\text{ m/s}^2$."
+    },
+    {
+      "id": "N9",
+      "name": "Hareket Türleri",
+      "x": 430,
+      "y": 305,
+      "prompt": "Gitar telinin tınlaması hangi hareket türüne örnektir?",
+      "options": [
+        "Titreşim hareketi",
+        "Sadece öteleme",
+        "Sadece dönme",
+        "Sabit durma"
+      ],
+      "answer": 0,
+      "explanation": "Gitar teli denge konumu etrafında gidip geldiği için titreşim hareketi yapar."
+    }
+  ]
+}

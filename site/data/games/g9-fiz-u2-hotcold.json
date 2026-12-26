@@ -1,0 +1,48 @@
+{
+  "id": "g9-fiz-u2-hotcold",
+  "unitKey": "G9-FIZ-U2D",
+  "title": "🌡️ Sıcak–Soğuk Hareket Tahmin Ölçeri",
+  "subtitle": "Süre dolmadan sürat, hız, yer değiştirme ve ivme değerini tahmin et!",
+  "rounds": [
+    {
+      "id": 1,
+      "min": 0,
+      "max": 150,
+      "step": 5,
+      "unit": "m",
+      "answer": 100,
+      "prompt": "Kurye doğuya $60\\text{ m}$ ve kuzeye $80\\text{ m}$ net yer değiştirme yapıyor. $|\\Delta\\vec{x}| = \\sqrt{60^2+80^2}$ kaç metredir?",
+      "explanation": "6–8–10 özel dik üçgeninden $\\sqrt{3600+6400} = 100\\text{ m}$ bulunur."
+    },
+    {
+      "id": 2,
+      "min": 0,
+      "max": 40,
+      "step": 1,
+      "unit": "m/s",
+      "answer": 18,
+      "prompt": "Site içinde toplam $360\\text{ m}$ yol alan kurye bu parkuru $20\\text{ s}$'de tamamladı. Ortalama sürati kaç $\\text{m/s}$'dir?",
+      "explanation": "$v_{\\text{ort}} = x / \\Delta t = 360 / 20 = 18\\text{ m/s}$."
+    },
+    {
+      "id": 3,
+      "min": 0,
+      "max": 20,
+      "step": 1,
+      "unit": "m/s",
+      "answer": 5,
+      "prompt": "Aynı kuryenin net yer değiştirmesi $100\\text{ m}$ ve süresi $20\\text{ s}$ olduğuna göre ortalama hız büyüklüğü kaç $\\text{m/s}$'dir?",
+      "explanation": "$|\\vec{v}_{\\text{ort}}| = |\\Delta\\vec{x}| / \\Delta t = 100 / 20 = 5\\text{ m/s}$."
+    },
+    {
+      "id": 4,
+      "min": 0,
+      "max": 50,
+      "step": 5,
+      "unit": "m",
+      "answer": 25,
+      "prompt": "Aralarında $5\\text{ m}$ bulunan 6 sokak lambası boyunca 6. lambadan 1. lambaya giden otomobil kaç metre yol alır?",
+      "explanation": "6 lamba arasında 5 aralık vardır: $5 \\times 5\\text{ m} = 25\\text{ m}$."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "6.2",
+  "gameType": "rapid_sort",
+  "unitKey": "G9-FIZ-U2A",
+  "title": "Hızlı Sınıflandırma: Temel, Türetilmiş & Vektörel",
+  "subtitle": "Süre dolmadan her fiziksel niceliği doğru kategoriye yerleştir! (Klavye: 1, 2, 3)",
+  "timeLimitSec": 75,
+  "simLink": "https://phet.colorado.edu/sims/html/vector-addition/latest/vector-addition_tr.html",
+  "simLabel": "🔬 PhET Vektör Toplama",
+  "buckets": [
+    {
+      "id": "temel",
+      "label": "Temel (Skaler)",
+      "sub": "KISA MUZ — doğrudan ölçülür",
+      "key": "1",
+      "icon": "📏"
+    },
+    {
+      "id": "tur_skaler",
+      "label": "Türetilmiş (Skaler)",
+      "sub": "Yönsüz, birden çok temel nicelik",
+      "key": "2",
+      "icon": "🧪"
+    },
+    {
+      "id": "tur_vektor",
+      "label": "Türetilmiş (Vektörel)",
+      "sub": "Sayı + Birim + Yön gerekir",
+      "key": "3",
+      "icon": "🧭"
+    }
+  ],
+  "cards": [
+    {
+      "text": "Seradaki bitkinin boyu: $40\\text{ cm}$ (SI: metre)",
+      "bucket": "temel",
+      "explanation": "Uzunluk (l) 7 temel nicelikten (KISA MUZ) biridir ve skalerdir."
+    },
+    {
+      "text": "Seranın sıcaklığı: $298\\text{ K}$ (kelvin)",
+      "bucket": "temel",
+      "explanation": "Sıcaklık (T) temel ve skaler bir niceliktir."
+    },
+    {
+      "text": "Aydınlatma lambasının ışık şiddeti: $120\\text{ cd}$ (kandela)",
+      "bucket": "temel",
+      "explanation": "Işık şiddeti (I) temel ve skalerdir."
+    },
+    {
+      "text": "Suyun yoğunluğu: $1000\\text{ kg/m}^3$",
+      "bucket": "tur_skaler",
+      "explanation": "Yoğunluk kütle/hacim oranından türetilir ve yönsüzdür (skaler)."
+    },
+    {
+      "text": "Sulama suyunun borudaki sürati: $2\\text{ m/s}$",
+      "bucket": "tur_skaler",
+      "explanation": "Sürat (alınan yol/zaman) türetilmiş ve skaler bir niceliktir."
+    },
+    {
+      "text": "Kuryenin $20\\text{ s}$'de aldığı toplam yol: $360\\text{ m}$ (sürat: $18\\text{ m/s}$)",
+      "bucket": "tur_skaler",
+      "explanation": "Ortalama sürat yöne bağlı değildir; türetilmiş skalerdir."
+    },
+    {
+      "text": "Rüzgârın bitkiye uyguladığı kuvvet: $15\\text{ N}$ Doğu",
+      "bucket": "tur_vektor",
+      "explanation": "Kuvvet (N) hem türetilmiş hem de yönlü (vektörel) bir niceliktir."
+    },
+    {
+      "text": "Otomobilin Batı yönündeki ivmesi: $0{,}5\\text{ m/s}^2$",
+      "bucket": "tur_vektor",
+      "explanation": "İvme birim zamandaki hız değişimidir; türetilmiş ve vektöreldir."
+    },
+    {
+      "text": "Kameranın Doğu yönündeki yer değiştirmesi: $8\\text{ m}$",
+      "bucket": "tur_vektor",
+      "explanation": "Yer değiştirme ilk konumdan son konuma yönlü vektördür."
+    }
+  ]
+}

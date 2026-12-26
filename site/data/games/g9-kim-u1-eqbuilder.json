@@ -1,0 +1,147 @@
+{
+  "schemaVersion": "6.2",
+  "gameType": "equation_builder",
+  "unitKey": "G9-KIM-U1B",
+  "title": "Orbital & İyon Kapısı (9. Sınıf Kimya)",
+  "subtitle": "Orbital ve iyon kartlarını doğru yuvalara yerleştirerek 6 Kimya kapısını aç!",
+  "simLink": "https://phet.colorado.edu/sims/html/build-an-atom/latest/build-an-atom_tr.html",
+  "simLabel": "🔬 PhET Atom Oluştur",
+  "gates": [
+    {
+      "id": "K1",
+      "name": "Kapı 1 — Aufbau Enerji Sırası",
+      "prompt": "İlk üç alt enerji düzeyinin artan enerji sırasını kur:",
+      "parts": [
+        {
+          "ans": "1s"
+        },
+        "<",
+        {
+          "ans": "2s"
+        },
+        "<",
+        {
+          "ans": "2p"
+        }
+      ],
+      "bank": [
+        "1s",
+        "2s",
+        "2p",
+        "3d"
+      ],
+      "explanation": "Aufbau ilkesine göre elektronlar önce en düşük enerjili 1s, ardından 2s ve 2p orbitallerine yerleşir."
+    },
+    {
+      "id": "K2",
+      "name": "Kapı 2 — Silisyum (₁₄Si) Dizilimi",
+      "prompt": "₁₄Si atomunun 3. katman elektron dizilimini tamamla:",
+      "parts": [
+        "1s² 2s² 2p⁶",
+        {
+          "ans": "3s²"
+        },
+        {
+          "ans": "3p²"
+        }
+      ],
+      "bank": [
+        "3s²",
+        "3p²",
+        "3p⁴",
+        "4s²"
+      ],
+      "explanation": "14 elektron: 1s² 2s² 2p⁶ 3s² 3p² → 3. Periyot, 4A grubu (14. grup), p-bloku."
+    },
+    {
+      "id": "K3",
+      "name": "Kapı 3 — Mangan (₂₅Mn) Son Katman",
+      "prompt": "₂₅Mn geçiş metalinin [Ar] çekirdeğinden sonraki dizilimini tamamla:",
+      "parts": [
+        "[Ar]",
+        {
+          "ans": "4s²"
+        },
+        {
+          "ans": "3d⁵"
+        }
+      ],
+      "bank": [
+        "4s²",
+        "3d⁵",
+        "3d³",
+        "4p⁵"
+      ],
+      "explanation": "25 elektron: [Ar] 4s² 3d⁵ → 4. Periyot, (2+5)=7B grubu (7. grup), d-bloku."
+    },
+    {
+      "id": "K4",
+      "name": "Kapı 4 — Oksijenin Anyon Oluşumu",
+      "prompt": "₈O atomunun kararlı soy gaz dizilimine (10 e⁻) ulaşma denklemini kur:",
+      "parts": [
+        "₈O +",
+        {
+          "ans": "2 e⁻"
+        },
+        "→",
+        {
+          "ans": "O²⁻"
+        }
+      ],
+      "bank": [
+        "2 e⁻",
+        "O²⁻",
+        "O²⁺",
+        "3 e⁻"
+      ],
+      "explanation": "Oksijen 2 elektron alarak 1s² 2s² 2p⁶ (Neon) dizilimine ve O²⁻ anyonuna dönüşür."
+    },
+    {
+      "id": "K5",
+      "name": "Kapı 5 — Alüminyumun Katyon Oluşumu",
+      "prompt": "₁₃Al atomunun kararlı katyon oluşturma denklemini tamamla:",
+      "parts": [
+        "₁₃Al →",
+        {
+          "ans": "Al³⁺"
+        },
+        "+",
+        {
+          "ans": "3 e⁻"
+        }
+      ],
+      "bank": [
+        "Al³⁺",
+        "3 e⁻",
+        "Al³⁻",
+        "2 e⁻"
+      ],
+      "explanation": "Alüminyum 3 valans elektronunu vererek 1s² 2s² 2p⁶ dizilimli Al³⁺ katyonu olur."
+    },
+    {
+      "id": "K6",
+      "name": "Kapı 6 — Metalik Bağ Gücü Sıralaması",
+      "prompt": "Aynı periyottaki Na, Mg, Al metallerinin kaynama noktası (bağ gücü) sırasını kur:",
+      "parts": [
+        {
+          "ans": "Al (2519 °C)"
+        },
+        ">",
+        {
+          "ans": "Mg (1090 °C)"
+        },
+        ">",
+        {
+          "ans": "Na (883 °C)"
+        }
+      ],
+      "bank": [
+        "Al (2519 °C)",
+        "Mg (1090 °C)",
+        "Na (883 °C)",
+        "K (759 °C)"
+      ],
+      "explanation": "Valans elektron sayısı ve katyon yükü arttıkça (Na⁺ < Mg²⁺ < Al³⁺) metalik bağ güçlenir ve kaynama noktası yükselir."
+    }
+  ]
+}

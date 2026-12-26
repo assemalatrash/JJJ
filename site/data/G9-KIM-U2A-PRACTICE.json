@@ -1,0 +1,129 @@
+{
+  "meta": {
+    "unitKey": "G9-KIM-U2A",
+    "grade": "9",
+    "subjectId": "KIM",
+    "subject": "Kimya",
+    "subjectName": "Kimya",
+    "lang": "tr",
+    "title": "2.1 Alıştırmalar: Metalik & İyonik Bağ",
+    "outcomeCode": "KİM.9.2.1 • KİM.9.2.2",
+    "version": "9.0.0"
+  },
+  "slides": [
+    {
+      "id": "g9kim2a_p1",
+      "badge": "Pratik 1 / 4 • Eşleştirme",
+      "title": "Gözlem ve Bağ Özelliklerini Eşleştir",
+      "funIntro": "Metalik bağ ve iyonik bağ kanıtlarını doğru açıklamalarıyla eşleştir!",
+      "svgHtml": "<svg viewBox=\"0 0 640 220\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0f172a;border-radius:14px;\">\n  <text x=\"320\" y=\"25\" text-anchor=\"middle\" fill=\"#fde68a\" font-size=\"14\" font-weight=\"800\" font-family=\"system-ui,sans-serif\">Metalik Bağ: Elektron Denizi Modeli ve Kaynama Noktaları (Na • Mg • Al)</text>\n  <!-- Na -->\n  <g transform=\"translate(26,44)\">\n    <rect x=\"0\" y=\"0\" width=\"180\" height=\"122\" rx=\"12\" fill=\"#78350f\" fill-opacity=\"0.45\" stroke=\"#fbbf24\" stroke-width=\"1.5\"/>\n    <text x=\"90\" y=\"22\" text-anchor=\"middle\" fill=\"#fef3c7\" font-size=\"13\" font-weight=\"800\">Sodyum (Na • 1 valans e⁻)</text>\n    <circle cx=\"48\" cy=\"58\" r=\"16\" fill=\"#f59e0b\"/><text x=\"48\" y=\"63\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"12\" font-weight=\"800\">Na⁺</text>\n    <circle cx=\"132\" cy=\"58\" r=\"16\" fill=\"#f59e0b\"/><text x=\"132\" y=\"63\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"12\" font-weight=\"800\">Na⁺</text>\n    <circle cx=\"90\" cy=\"86\" r=\"7\" fill=\"#38bdf8\"/><text x=\"90\" y=\"90\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"9\" font-weight=\"800\">e⁻</text>\n    <text x=\"90\" y=\"112\" text-anchor=\"middle\" fill=\"#fde68a\" font-size=\"12\" font-weight=\"800\">Kaynama: 883 °C</text>\n  </g>\n  <!-- Mg -->\n  <g transform=\"translate(230,44)\">\n    <rect x=\"0\" y=\"0\" width=\"180\" height=\"122\" rx=\"12\" fill=\"#9a3412\" fill-opacity=\"0.5\" stroke=\"#fb923c\" stroke-width=\"1.5\"/>\n    <text x=\"90\" y=\"22\" text-anchor=\"middle\" fill=\"#ffedd5\" font-size=\"13\" font-weight=\"800\">Magnezyum (Mg • 2 e⁻)</text>\n    <circle cx=\"48\" cy=\"58\" r=\"16\" fill=\"#ea580c\"/><text x=\"48\" y=\"63\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11.5\" font-weight=\"800\">Mg²⁺</text>\n    <circle cx=\"132\" cy=\"58\" r=\"16\" fill=\"#ea580c\"/><text x=\"132\" y=\"63\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11.5\" font-weight=\"800\">Mg²⁺</text>\n    <circle cx=\"72\" cy=\"86\" r=\"7\" fill=\"#38bdf8\"/><circle cx=\"108\" cy=\"86\" r=\"7\" fill=\"#38bdf8\"/>\n    <text x=\"90\" y=\"112\" text-anchor=\"middle\" fill=\"#fed7aa\" font-size=\"12\" font-weight=\"800\">Kaynama: 1090 °C</text>\n  </g>\n  <!-- Al -->\n  <g transform=\"translate(434,44)\">\n    <rect x=\"0\" y=\"0\" width=\"180\" height=\"122\" rx=\"12\" fill=\"#7c2d12\" fill-opacity=\"0.65\" stroke=\"#f97316\" stroke-width=\"2\"/>\n    <text x=\"90\" y=\"22\" text-anchor=\"middle\" fill=\"#fef08a\" font-size=\"13\" font-weight=\"800\">Alüminyum (Al • 3 e⁻)</text>\n    <circle cx=\"48\" cy=\"58\" r=\"16\" fill=\"#dc2626\"/><text x=\"48\" y=\"63\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11.5\" font-weight=\"800\">Al³⁺</text>\n    <circle cx=\"132\" cy=\"58\" r=\"16\" fill=\"#dc2626\"/><text x=\"132\" y=\"63\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11.5\" font-weight=\"800\">Al³⁺</text>\n    <circle cx=\"62\" cy=\"86\" r=\"7\" fill=\"#38bdf8\"/><circle cx=\"90\" cy=\"86\" r=\"7\" fill=\"#38bdf8\"/><circle cx=\"118\" cy=\"86\" r=\"7\" fill=\"#38bdf8\"/>\n    <text x=\"90\" y=\"112\" text-anchor=\"middle\" fill=\"#fef08a\" font-size=\"12\" font-weight=\"800\">Kaynama: 2519 °C</text>\n  </g>\n  <rect x=\"26\" y=\"176\" width=\"588\" height=\"32\" rx=\"8\" fill=\"#1e293b\"/>\n  <text x=\"320\" y=\"197\" text-anchor=\"middle\" fill=\"#e2e8f0\" font-size=\"12\" font-weight=\"700\">Valans elektron sayısı ve katyon yükü arttıkça elektrostatik çekim (metalik bağ) güçlenir!</text>\n</svg>",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Her deneysel bulguyu doğru kimyasal açıklamayla eşleştiriniz:",
+        "pairs": [
+          {
+            "left": "Al (2519 °C) > Na (883 °C)",
+            "right": "3 valans e⁻ ve +3 yük ile daha güçlü metalik bağ"
+          },
+          {
+            "left": "Parlak sarı alev oluşması",
+            "right": "Gözleme dayalı olan makroskobik önerme"
+          },
+          {
+            "left": "3s orbitalinden elektron aktarımı",
+            "right": "Gözleme dayalı olmayan mikroskobik yorum"
+          },
+          {
+            "left": "Eriyik MgO'nun elektriği iletmesi",
+            "right": "Serbest hareket edebilen Mg²⁺ ve O²⁻ iyonlarının kanıtı"
+          }
+        ]
+      }
+    },
+    {
+      "id": "g9kim2a_p2",
+      "badge": "Pratik 2 / 4 • Boşluk Doldurma",
+      "title": "Metalik Bağın Temel Modeli",
+      "funIntro": "Pozitif metal katyonlarını bir arada tutan serbest elektron bulutuna ne ad verilir?",
+      "svgHtml": "<svg viewBox=\"0 0 640 220\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0f172a;border-radius:14px;\">\n  <text x=\"320\" y=\"25\" text-anchor=\"middle\" fill=\"#fde68a\" font-size=\"14\" font-weight=\"800\" font-family=\"system-ui,sans-serif\">Metalik Bağ: Elektron Denizi Modeli ve Kaynama Noktaları (Na • Mg • Al)</text>\n  <!-- Na -->\n  <g transform=\"translate(26,44)\">\n    <rect x=\"0\" y=\"0\" width=\"180\" height=\"122\" rx=\"12\" fill=\"#78350f\" fill-opacity=\"0.45\" stroke=\"#fbbf24\" stroke-width=\"1.5\"/>\n    <text x=\"90\" y=\"22\" text-anchor=\"middle\" fill=\"#fef3c7\" font-size=\"13\" font-weight=\"800\">Sodyum (Na • 1 valans e⁻)</text>\n    <circle cx=\"48\" cy=\"58\" r=\"16\" fill=\"#f59e0b\"/><text x=\"48\" y=\"63\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"12\" font-weight=\"800\">Na⁺</text>\n    <circle cx=\"132\" cy=\"58\" r=\"16\" fill=\"#f59e0b\"/><text x=\"132\" y=\"63\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"12\" font-weight=\"800\">Na⁺</text>\n    <circle cx=\"90\" cy=\"86\" r=\"7\" fill=\"#38bdf8\"/><text x=\"90\" y=\"90\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"9\" font-weight=\"800\">e⁻</text>\n    <text x=\"90\" y=\"112\" text-anchor=\"middle\" fill=\"#fde68a\" font-size=\"12\" font-weight=\"800\">Kaynama: 883 °C</text>\n  </g>\n  <!-- Mg -->\n  <g transform=\"translate(230,44)\">\n    <rect x=\"0\" y=\"0\" width=\"180\" height=\"122\" rx=\"12\" fill=\"#9a3412\" fill-opacity=\"0.5\" stroke=\"#fb923c\" stroke-width=\"1.5\"/>\n    <text x=\"90\" y=\"22\" text-anchor=\"middle\" fill=\"#ffedd5\" font-size=\"13\" font-weight=\"800\">Magnezyum (Mg • 2 e⁻)</text>\n    <circle cx=\"48\" cy=\"58\" r=\"16\" fill=\"#ea580c\"/><text x=\"48\" y=\"63\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11.5\" font-weight=\"800\">Mg²⁺</text>\n    <circle cx=\"132\" cy=\"58\" r=\"16\" fill=\"#ea580c\"/><text x=\"132\" y=\"63\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11.5\" font-weight=\"800\">Mg²⁺</text>\n    <circle cx=\"72\" cy=\"86\" r=\"7\" fill=\"#38bdf8\"/><circle cx=\"108\" cy=\"86\" r=\"7\" fill=\"#38bdf8\"/>\n    <text x=\"90\" y=\"112\" text-anchor=\"middle\" fill=\"#fed7aa\" font-size=\"12\" font-weight=\"800\">Kaynama: 1090 °C</text>\n  </g>\n  <!-- Al -->\n  <g transform=\"translate(434,44)\">\n    <rect x=\"0\" y=\"0\" width=\"180\" height=\"122\" rx=\"12\" fill=\"#7c2d12\" fill-opacity=\"0.65\" stroke=\"#f97316\" stroke-width=\"2\"/>\n    <text x=\"90\" y=\"22\" text-anchor=\"middle\" fill=\"#fef08a\" font-size=\"13\" font-weight=\"800\">Alüminyum (Al • 3 e⁻)</text>\n    <circle cx=\"48\" cy=\"58\" r=\"16\" fill=\"#dc2626\"/><text x=\"48\" y=\"63\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11.5\" font-weight=\"800\">Al³⁺</text>\n    <circle cx=\"132\" cy=\"58\" r=\"16\" fill=\"#dc2626\"/><text x=\"132\" y=\"63\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11.5\" font-weight=\"800\">Al³⁺</text>\n    <circle cx=\"62\" cy=\"86\" r=\"7\" fill=\"#38bdf8\"/><circle cx=\"90\" cy=\"86\" r=\"7\" fill=\"#38bdf8\"/><circle cx=\"118\" cy=\"86\" r=\"7\" fill=\"#38bdf8\"/>\n    <text x=\"90\" y=\"112\" text-anchor=\"middle\" fill=\"#fef08a\" font-size=\"12\" font-weight=\"800\">Kaynama: 2519 °C</text>\n  </g>\n  <rect x=\"26\" y=\"176\" width=\"588\" height=\"32\" rx=\"8\" fill=\"#1e293b\"/>\n  <text x=\"320\" y=\"197\" text-anchor=\"middle\" fill=\"#e2e8f0\" font-size=\"12\" font-weight=\"700\">Valans elektron sayısı ve katyon yükü arttıkça elektrostatik çekim (metalik bağ) güçlenir!</text>\n</svg>",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "Metalik bağ, pozitif yüklü metal iyonları ile serbest hareket eden ________ arasındaki elektrostatik çekimdir.",
+        "answer": "elektron denizi",
+        "acceptedAnswers": [
+          "elektron denizi",
+          "değerlik elektronları",
+          "valans elektronları",
+          "serbest elektronlar"
+        ],
+        "explanation": "Metal atomlarının değerlik elektronları tüm kristal boyunca serbestçe dolaşarak elektron denizini oluşturur."
+      }
+    },
+    {
+      "id": "g9kim2a_p3",
+      "badge": "Pratik 3 / 4 • 3 Adımlı Veri Karşılaştırması",
+      "title": "Al ve Na Kaynama Noktası Farkı",
+      "funIntro": "Alüminyum ve Sodyumun kaynama noktaları arasındaki farkı 3 adımda hesaplayarak bağ gücü artışını gör!",
+      "svgHtml": "<svg viewBox=\"0 0 640 220\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0f172a;border-radius:14px;\">\n  <text x=\"320\" y=\"25\" text-anchor=\"middle\" fill=\"#fde68a\" font-size=\"14\" font-weight=\"800\" font-family=\"system-ui,sans-serif\">Metalik Bağ: Elektron Denizi Modeli ve Kaynama Noktaları (Na • Mg • Al)</text>\n  <!-- Na -->\n  <g transform=\"translate(26,44)\">\n    <rect x=\"0\" y=\"0\" width=\"180\" height=\"122\" rx=\"12\" fill=\"#78350f\" fill-opacity=\"0.45\" stroke=\"#fbbf24\" stroke-width=\"1.5\"/>\n    <text x=\"90\" y=\"22\" text-anchor=\"middle\" fill=\"#fef3c7\" font-size=\"13\" font-weight=\"800\">Sodyum (Na • 1 valans e⁻)</text>\n    <circle cx=\"48\" cy=\"58\" r=\"16\" fill=\"#f59e0b\"/><text x=\"48\" y=\"63\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"12\" font-weight=\"800\">Na⁺</text>\n    <circle cx=\"132\" cy=\"58\" r=\"16\" fill=\"#f59e0b\"/><text x=\"132\" y=\"63\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"12\" font-weight=\"800\">Na⁺</text>\n    <circle cx=\"90\" cy=\"86\" r=\"7\" fill=\"#38bdf8\"/><text x=\"90\" y=\"90\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"9\" font-weight=\"800\">e⁻</text>\n    <text x=\"90\" y=\"112\" text-anchor=\"middle\" fill=\"#fde68a\" font-size=\"12\" font-weight=\"800\">Kaynama: 883 °C</text>\n  </g>\n  <!-- Mg -->\n  <g transform=\"translate(230,44)\">\n    <rect x=\"0\" y=\"0\" width=\"180\" height=\"122\" rx=\"12\" fill=\"#9a3412\" fill-opacity=\"0.5\" stroke=\"#fb923c\" stroke-width=\"1.5\"/>\n    <text x=\"90\" y=\"22\" text-anchor=\"middle\" fill=\"#ffedd5\" font-size=\"13\" font-weight=\"800\">Magnezyum (Mg • 2 e⁻)</text>\n    <circle cx=\"48\" cy=\"58\" r=\"16\" fill=\"#ea580c\"/><text x=\"48\" y=\"63\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11.5\" font-weight=\"800\">Mg²⁺</text>\n    <circle cx=\"132\" cy=\"58\" r=\"16\" fill=\"#ea580c\"/><text x=\"132\" y=\"63\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11.5\" font-weight=\"800\">Mg²⁺</text>\n    <circle cx=\"72\" cy=\"86\" r=\"7\" fill=\"#38bdf8\"/><circle cx=\"108\" cy=\"86\" r=\"7\" fill=\"#38bdf8\"/>\n    <text x=\"90\" y=\"112\" text-anchor=\"middle\" fill=\"#fed7aa\" font-size=\"12\" font-weight=\"800\">Kaynama: 1090 °C</text>\n  </g>\n  <!-- Al -->\n  <g transform=\"translate(434,44)\">\n    <rect x=\"0\" y=\"0\" width=\"180\" height=\"122\" rx=\"12\" fill=\"#7c2d12\" fill-opacity=\"0.65\" stroke=\"#f97316\" stroke-width=\"2\"/>\n    <text x=\"90\" y=\"22\" text-anchor=\"middle\" fill=\"#fef08a\" font-size=\"13\" font-weight=\"800\">Alüminyum (Al • 3 e⁻)</text>\n    <circle cx=\"48\" cy=\"58\" r=\"16\" fill=\"#dc2626\"/><text x=\"48\" y=\"63\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11.5\" font-weight=\"800\">Al³⁺</text>\n    <circle cx=\"132\" cy=\"58\" r=\"16\" fill=\"#dc2626\"/><text x=\"132\" y=\"63\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11.5\" font-weight=\"800\">Al³⁺</text>\n    <circle cx=\"62\" cy=\"86\" r=\"7\" fill=\"#38bdf8\"/><circle cx=\"90\" cy=\"86\" r=\"7\" fill=\"#38bdf8\"/><circle cx=\"118\" cy=\"86\" r=\"7\" fill=\"#38bdf8\"/>\n    <text x=\"90\" y=\"112\" text-anchor=\"middle\" fill=\"#fef08a\" font-size=\"12\" font-weight=\"800\">Kaynama: 2519 °C</text>\n  </g>\n  <rect x=\"26\" y=\"176\" width=\"588\" height=\"32\" rx=\"8\" fill=\"#1e293b\"/>\n  <text x=\"320\" y=\"197\" text-anchor=\"middle\" fill=\"#e2e8f0\" font-size=\"12\" font-weight=\"700\">Valans elektron sayısı ve katyon yükü arttıkça elektrostatik çekim (metalik bağ) güçlenir!</text>\n</svg>",
+      "activity": {
+        "type": "stepProof3",
+        "title": "Al ve Na Kaynama Noktası Farkı (ΔT)",
+        "story": "Alüminyumun kaynama noktası 2519 °C, Sodyumun kaynama noktası 883 °C'dir.",
+        "prompt": "Alüminyumun kaynama noktasının Sodyumdan kaç °C daha yüksek olduğunu 3 adımda hesaplayınız.",
+        "svgHtml": "<svg viewBox=\"0 0 640 220\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0f172a;border-radius:14px;\">\n  <text x=\"320\" y=\"25\" text-anchor=\"middle\" fill=\"#fde68a\" font-size=\"14\" font-weight=\"800\" font-family=\"system-ui,sans-serif\">Metalik Bağ: Elektron Denizi Modeli ve Kaynama Noktaları (Na • Mg • Al)</text>\n  <!-- Na -->\n  <g transform=\"translate(26,44)\">\n    <rect x=\"0\" y=\"0\" width=\"180\" height=\"122\" rx=\"12\" fill=\"#78350f\" fill-opacity=\"0.45\" stroke=\"#fbbf24\" stroke-width=\"1.5\"/>\n    <text x=\"90\" y=\"22\" text-anchor=\"middle\" fill=\"#fef3c7\" font-size=\"13\" font-weight=\"800\">Sodyum (Na • 1 valans e⁻)</text>\n    <circle cx=\"48\" cy=\"58\" r=\"16\" fill=\"#f59e0b\"/><text x=\"48\" y=\"63\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"12\" font-weight=\"800\">Na⁺</text>\n    <circle cx=\"132\" cy=\"58\" r=\"16\" fill=\"#f59e0b\"/><text x=\"132\" y=\"63\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"12\" font-weight=\"800\">Na⁺</text>\n    <circle cx=\"90\" cy=\"86\" r=\"7\" fill=\"#38bdf8\"/><text x=\"90\" y=\"90\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"9\" font-weight=\"800\">e⁻</text>\n    <text x=\"90\" y=\"112\" text-anchor=\"middle\" fill=\"#fde68a\" font-size=\"12\" font-weight=\"800\">Kaynama: 883 °C</text>\n  </g>\n  <!-- Mg -->\n  <g transform=\"translate(230,44)\">\n    <rect x=\"0\" y=\"0\" width=\"180\" height=\"122\" rx=\"12\" fill=\"#9a3412\" fill-opacity=\"0.5\" stroke=\"#fb923c\" stroke-width=\"1.5\"/>\n    <text x=\"90\" y=\"22\" text-anchor=\"middle\" fill=\"#ffedd5\" font-size=\"13\" font-weight=\"800\">Magnezyum (Mg • 2 e⁻)</text>\n    <circle cx=\"48\" cy=\"58\" r=\"16\" fill=\"#ea580c\"/><text x=\"48\" y=\"63\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11.5\" font-weight=\"800\">Mg²⁺</text>\n    <circle cx=\"132\" cy=\"58\" r=\"16\" fill=\"#ea580c\"/><text x=\"132\" y=\"63\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11.5\" font-weight=\"800\">Mg²⁺</text>\n    <circle cx=\"72\" cy=\"86\" r=\"7\" fill=\"#38bdf8\"/><circle cx=\"108\" cy=\"86\" r=\"7\" fill=\"#38bdf8\"/>\n    <text x=\"90\" y=\"112\" text-anchor=\"middle\" fill=\"#fed7aa\" font-size=\"12\" font-weight=\"800\">Kaynama: 1090 °C</text>\n  </g>\n  <!-- Al -->\n  <g transform=\"translate(434,44)\">\n    <rect x=\"0\" y=\"0\" width=\"180\" height=\"122\" rx=\"12\" fill=\"#7c2d12\" fill-opacity=\"0.65\" stroke=\"#f97316\" stroke-width=\"2\"/>\n    <text x=\"90\" y=\"22\" text-anchor=\"middle\" fill=\"#fef08a\" font-size=\"13\" font-weight=\"800\">Alüminyum (Al • 3 e⁻)</text>\n    <circle cx=\"48\" cy=\"58\" r=\"16\" fill=\"#dc2626\"/><text x=\"48\" y=\"63\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11.5\" font-weight=\"800\">Al³⁺</text>\n    <circle cx=\"132\" cy=\"58\" r=\"16\" fill=\"#dc2626\"/><text x=\"132\" y=\"63\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11.5\" font-weight=\"800\">Al³⁺</text>\n    <circle cx=\"62\" cy=\"86\" r=\"7\" fill=\"#38bdf8\"/><circle cx=\"90\" cy=\"86\" r=\"7\" fill=\"#38bdf8\"/><circle cx=\"118\" cy=\"86\" r=\"7\" fill=\"#38bdf8\"/>\n    <text x=\"90\" y=\"112\" text-anchor=\"middle\" fill=\"#fef08a\" font-size=\"12\" font-weight=\"800\">Kaynama: 2519 °C</text>\n  </g>\n  <rect x=\"26\" y=\"176\" width=\"588\" height=\"32\" rx=\"8\" fill=\"#1e293b\"/>\n  <text x=\"320\" y=\"197\" text-anchor=\"middle\" fill=\"#e2e8f0\" font-size=\"12\" font-weight=\"700\">Valans elektron sayısı ve katyon yükü arttıkça elektrostatik çekim (metalik bağ) güçlenir!</text>\n</svg>",
+        "formulaTemplate": "ΔT = {{f1}} − {{f2}}",
+        "formulaTiles": [
+          "T_Al",
+          "T_Na",
+          "T_Mg",
+          "T_Cl"
+        ],
+        "formulaSlots": [
+          {
+            "key": "f1",
+            "answer": "T_Al"
+          },
+          {
+            "key": "f2",
+            "answer": "T_Na"
+          }
+        ],
+        "subTemplate": "ΔT = {{s1}} − {{s2}}",
+        "subBoxes": [
+          {
+            "key": "s1",
+            "answer": 2519,
+            "tolerance": 0
+          },
+          {
+            "key": "s2",
+            "answer": 883,
+            "tolerance": 0
+          }
+        ],
+        "finalPrefix": "ΔT =",
+        "allowSign": false,
+        "finalAnswer": 1636,
+        "tolerance": 0,
+        "units": [
+          "°C",
+          "pm"
+        ],
+        "unitAnswer": "°C",
+        "modelAnswer": "ΔT = T_Al − T_Na = 2519 − 883 = 1636 °C (Al'nin metalik bağı çok daha güçlüdür)."
+      }
+    },
+    {
+      "id": "g9kim2a_p4",
+      "badge": "Pratik 4 / 4 • Kavram Bingosu",
+      "title": "Oyun: Kimya Kavram Bingosu",
+      "funIntro": "Bağ türlerini ve kuralları 3×3 bingo kartında pekiştir!",
+      "activity": {
+        "type": "sandboxGame",
+        "title": "🎯 Kimya Kavram Bingosu (3×3)",
+        "subtitle": "Hızlı kavram pekiştirme oyunu",
+        "src": "games/concept-bingo.html?data=../data/games/g9-kim-u2-bingo.json"
+      }
+    }
+  ]
+}

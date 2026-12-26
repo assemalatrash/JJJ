@@ -1,0 +1,778 @@
+{
+  "meta": {
+    "unitKey": "G9-KIM-D1Y2-SENARYO",
+    "grade": "9",
+    "subjectId": "KIM",
+    "subjectName": "Kimya",
+    "lang": "tr",
+    "title": "9. Sınıf Kimya — 1. Dönem 2. Ortak Yazılı Simülasyonu (100 Puan)",
+    "subtitle": "Resmi ortak yazılı senaryosu birebir simülasyonu • 9 soru (KİM.9.1.5–KİM.9.1.8 & KİM.9.2.1–KİM.9.2.3) • %0 Çoktan Seçmeli • %100 Otomatik Kısmi Puanlama",
+    "totalPoints": 100,
+    "version": "9.0.0"
+  },
+  "questions": [
+    {
+      "number": 1,
+      "points": 11,
+      "outcomeCode": "KİM.9.1.5",
+      "title": "Orbital Diyagramlarından Örüntü ve Genelleme (Aufbau, Pauli, Hund)",
+      "contextHtml": "<p>₂He, ₄Be, ₅B, ₆C, ₇N ve ₈O atomlarının 1s &lt; 2s &lt; 2p enerji sırasındaki orbital diyagramları verilmiştir. Elektronların orbitallere yerleşim kurallarını genelleştiriniz.</p>",
+      "svgHtml": "<svg viewBox=\"0 0 640 220\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0f172a;border-radius:14px;\">\n  <text x=\"320\" y=\"26\" text-anchor=\"middle\" fill=\"#a7f3d0\" font-size=\"14\" font-weight=\"800\" font-family=\"system-ui,sans-serif\">Orbital Enerji Sırası: 1s &lt; 2s &lt; 2p (Aufbau • Pauli • Hund)</text>\n  <g transform=\"translate(30,52)\">\n    <text x=\"0\" y=\"16\" fill=\"#f8fafc\" font-size=\"13\" font-weight=\"800\">₇N (1s² 2s² 2p³)</text>\n    <rect x=\"0\" y=\"28\" width=\"44\" height=\"44\" rx=\"8\" fill=\"#065f46\" stroke=\"#34d399\" stroke-width=\"2\"/>\n    <text x=\"22\" y=\"56\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"19\" font-weight=\"800\">↑↓</text>\n    <text x=\"22\" y=\"88\" text-anchor=\"middle\" fill=\"#6ee7b7\" font-size=\"12\" font-weight=\"700\">1s</text>\n    <rect x=\"64\" y=\"28\" width=\"44\" height=\"44\" rx=\"8\" fill=\"#115e59\" stroke=\"#2dd4bf\" stroke-width=\"2\"/>\n    <text x=\"86\" y=\"56\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"19\" font-weight=\"800\">↑↓</text>\n    <text x=\"86\" y=\"88\" text-anchor=\"middle\" fill=\"#5eead4\" font-size=\"12\" font-weight=\"700\">2s</text>\n    <rect x=\"132\" y=\"28\" width=\"42\" height=\"44\" rx=\"8\" fill=\"#0c4a6e\" stroke=\"#38bdf8\" stroke-width=\"2\"/>\n    <rect x=\"178\" y=\"28\" width=\"42\" height=\"44\" rx=\"8\" fill=\"#0c4a6e\" stroke=\"#38bdf8\" stroke-width=\"2\"/>\n    <rect x=\"224\" y=\"28\" width=\"42\" height=\"44\" rx=\"8\" fill=\"#0c4a6e\" stroke=\"#38bdf8\" stroke-width=\"2\"/>\n    <text x=\"153\" y=\"56\" text-anchor=\"middle\" fill=\"#fde047\" font-size=\"19\" font-weight=\"800\">↑</text>\n    <text x=\"199\" y=\"56\" text-anchor=\"middle\" fill=\"#fde047\" font-size=\"19\" font-weight=\"800\">↑</text>\n    <text x=\"245\" y=\"56\" text-anchor=\"middle\" fill=\"#fde047\" font-size=\"19\" font-weight=\"800\">↑</text>\n    <text x=\"199\" y=\"88\" text-anchor=\"middle\" fill=\"#7dd3fc\" font-size=\"12\" font-weight=\"700\">2p (Hund: önce tek tek, aynı spin)</text>\n  </g>\n  <g transform=\"translate(340,52)\">\n    <text x=\"0\" y=\"16\" fill=\"#f8fafc\" font-size=\"13\" font-weight=\"800\">₈O (1s² 2s² 2p⁴)</text>\n    <rect x=\"0\" y=\"28\" width=\"44\" height=\"44\" rx=\"8\" fill=\"#065f46\" stroke=\"#34d399\" stroke-width=\"2\"/>\n    <text x=\"22\" y=\"56\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"19\" font-weight=\"800\">↑↓</text>\n    <text x=\"22\" y=\"88\" text-anchor=\"middle\" fill=\"#6ee7b7\" font-size=\"12\" font-weight=\"700\">1s</text>\n    <rect x=\"64\" y=\"28\" width=\"44\" height=\"44\" rx=\"8\" fill=\"#115e59\" stroke=\"#2dd4bf\" stroke-width=\"2\"/>\n    <text x=\"86\" y=\"56\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"19\" font-weight=\"800\">↑↓</text>\n    <text x=\"86\" y=\"88\" text-anchor=\"middle\" fill=\"#5eead4\" font-size=\"12\" font-weight=\"700\">2s</text>\n    <rect x=\"132\" y=\"28\" width=\"42\" height=\"44\" rx=\"8\" fill=\"#0c4a6e\" stroke=\"#f472b6\" stroke-width=\"2\"/>\n    <rect x=\"178\" y=\"28\" width=\"42\" height=\"44\" rx=\"8\" fill=\"#0c4a6e\" stroke=\"#38bdf8\" stroke-width=\"2\"/>\n    <rect x=\"224\" y=\"28\" width=\"42\" height=\"44\" rx=\"8\" fill=\"#0c4a6e\" stroke=\"#38bdf8\" stroke-width=\"2\"/>\n    <text x=\"153\" y=\"56\" text-anchor=\"middle\" fill=\"#f9a8d4\" font-size=\"19\" font-weight=\"800\">↑↓</text>\n    <text x=\"199\" y=\"56\" text-anchor=\"middle\" fill=\"#fde047\" font-size=\"19\" font-weight=\"800\">↑</text>\n    <text x=\"245\" y=\"56\" text-anchor=\"middle\" fill=\"#fde047\" font-size=\"19\" font-weight=\"800\">↑</text>\n    <text x=\"199\" y=\"88\" text-anchor=\"middle\" fill=\"#fbcfe8\" font-size=\"12\" font-weight=\"700\">2p (4. e⁻ zıt spinle eşleşir)</text>\n  </g>\n  <rect x=\"30\" y=\"162\" width=\"580\" height=\"42\" rx=\"10\" fill=\"#1e293b\" stroke=\"#334155\"/>\n  <text x=\"320\" y=\"188\" text-anchor=\"middle\" fill=\"#e2e8f0\" font-size=\"12.5\" font-weight=\"700\">Aufbau: En düşük enerji önce • Pauli: Orbitalde max 2 zıt spinli e⁻ • Hund: Eş enerjiliye önce 1'er aynı spin</text>\n</svg>",
+      "parts": [
+        {
+          "id": "g9kim_q1p1",
+          "label": "1.1",
+          "type": "sentenceProof",
+          "points": 11,
+          "prompt": "Aufbau (3p), Pauli (4p) ve Hund (4p) kurallarını doğru karolarla tamamlayınız.",
+          "templateHtml": "<strong>Aufbau İlkesi:</strong> Elektronlar orbitallere en {{k1}} enerjili orbitalden (1s &lt; 2s &lt; 2p) başlayarak yerleşir. <strong>Pauli Dışlama İlkesi:</strong> Bir orbitalde en fazla {{k2}} elektron, birbirine {{k3}} spinli olarak bulunabilir. <strong>Hund Kuralı:</strong> Eş enerjili 2p orbitallerine elektronlar önce {{k4}} ve {{k5}} spinli olarak yerleşir.",
+          "tiles": [
+            "düşük",
+            "2",
+            "zıt",
+            "birer birer",
+            "aynı",
+            "yüksek",
+            "3",
+            "çift hâlde"
+          ],
+          "slots": [
+            {
+              "key": "k1",
+              "answer": "düşük"
+            },
+            {
+              "key": "k2",
+              "answer": "2"
+            },
+            {
+              "key": "k3",
+              "answer": "zıt"
+            },
+            {
+              "key": "k4",
+              "answer": "birer birer"
+            },
+            {
+              "key": "k5",
+              "answer": "aynı"
+            }
+          ],
+          "modelAnswer": "Aufbau: En düşük enerjili orbital önce dolar (3p). Pauli: Bir orbitalde en fazla 2 zıt spinli e⁻ bulunur (4p). Hund: Eş enerjili orbitallere önce birer birer ve aynı spinli e⁻ yerleşir (4p).",
+          "rubric": "Aufbau (3 puan) + Pauli (4 puan) + Hund (4 puan) = 11 puan."
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "points": 11,
+      "outcomeCode": "KİM.9.1.6",
+      "title": "Elektron Dizilimi ve Periyodik Tabloda Yer Belirleme (₁₄Si & ₂₅Mn)",
+      "contextHtml": "<p>₃Li, ₈O, ₁₂Mg, ₁₇Cl, ₂₁Sc, ₂₂Ti ve ₂₃V elementlerinin elektron dizilimleri ile periyodik tablo konumları arasındaki örüntüden yararlanarak soruları yanıtlayınız.</p>",
+      "svgHtml": "<svg viewBox=\"0 0 640 220\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0f172a;border-radius:14px;\">\n  <text x=\"320\" y=\"26\" text-anchor=\"middle\" fill=\"#bae6fd\" font-size=\"14\" font-weight=\"800\" font-family=\"system-ui,sans-serif\">Elektron Diziliminden Periyot, Grup (A / B) ve Blok (s / p / d) Belirleme</text>\n  <rect x=\"34\" y=\"48\" width=\"110\" height=\"118\" rx=\"10\" fill=\"#065f46\" stroke=\"#34d399\" stroke-width=\"2\"/>\n  <text x=\"89\" y=\"72\" text-anchor=\"middle\" fill=\"#a7f3d0\" font-size=\"14\" font-weight=\"800\">s-Bloku</text>\n  <text x=\"89\" y=\"94\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"12\">1A – 2A Grupları</text>\n  <text x=\"89\" y=\"116\" text-anchor=\"middle\" fill=\"#fde68a\" font-size=\"11.5\">₃Li: 2.P, 1A (s)</text>\n  <text x=\"89\" y=\"136\" text-anchor=\"middle\" fill=\"#fde68a\" font-size=\"11.5\">₁₂Mg: 3.P, 2A (s)</text>\n  <rect x=\"164\" y=\"72\" width=\"230\" height=\"94\" rx=\"10\" fill=\"#78350f\" stroke=\"#fbbf24\" stroke-width=\"2\"/>\n  <text x=\"279\" y=\"96\" text-anchor=\"middle\" fill=\"#fde68a\" font-size=\"14\" font-weight=\"800\">d-Bloku (Geçiş Metalleri — B Grupları)</text>\n  <text x=\"279\" y=\"118\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"12\">ns + (n−1)d elektron toplamı = B grubu</text>\n  <text x=\"279\" y=\"142\" text-anchor=\"middle\" fill=\"#fef08a\" font-size=\"12\" font-weight=\"700\">₂₅Mn: [Ar] 4s² 3d⁵ → 4. Periyot, 7B (7. Grup)</text>\n  <rect x=\"414\" y=\"48\" width=\"192\" height=\"118\" rx=\"10\" fill=\"#0c4a6e\" stroke=\"#38bdf8\" stroke-width=\"2\"/>\n  <text x=\"510\" y=\"72\" text-anchor=\"middle\" fill=\"#bae6fd\" font-size=\"14\" font-weight=\"800\">p-Bloku (3A – 8A)</text>\n  <text x=\"510\" y=\"94\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"12\">ns + np toplamı = A grubu</text>\n  <text x=\"510\" y=\"118\" text-anchor=\"middle\" fill=\"#7dd3fc\" font-size=\"11.5\" font-weight=\"700\">₁₄Si: [Ne] 3s² 3p² → 3.P, 4A (14)</text>\n  <text x=\"510\" y=\"138\" text-anchor=\"middle\" fill=\"#7dd3fc\" font-size=\"11.5\">₁₇Cl: [Ne] 3s² 3p⁵ → 3.P, 7A (17)</text>\n  <rect x=\"34\" y=\"176\" width=\"572\" height=\"32\" rx=\"8\" fill=\"#1e293b\"/>\n  <text x=\"320\" y=\"197\" text-anchor=\"middle\" fill=\"#e2e8f0\" font-size=\"12\" font-weight=\"700\">Altın Kural: En büyük baş kuantum sayısı (n) = Periyot • Son orbital türü = Blok (s, p, d)</text>\n</svg>",
+      "parts": [
+        {
+          "id": "g9kim_q2p1",
+          "label": "2.1",
+          "type": "sentenceProof",
+          "points": 5,
+          "prompt": "(a) Periyot, A-grubu, B-grubu ve blok belirleme genellemesini tamamlayınız (5 puan).",
+          "templateHtml": "En büyük {{p1}} periyot numarasını verir. Dizilimi s veya p ile bitenler {{p2}} grubunda, d ile bitenler ise {{p3}} grubunda yer alır. Dizilimin bittiği {{p4}} ise elementin blokunu belirler.",
+          "tiles": [
+            "baş kuantum sayısı (n)",
+            "A",
+            "B",
+            "son orbital türü",
+            "kütle numarası",
+            "nötron sayısı"
+          ],
+          "slots": [
+            {
+              "key": "p1",
+              "answer": "baş kuantum sayısı (n)"
+            },
+            {
+              "key": "p2",
+              "answer": "A"
+            },
+            {
+              "key": "p3",
+              "answer": "B"
+            },
+            {
+              "key": "p4",
+              "answer": "son orbital türü"
+            }
+          ],
+          "modelAnswer": "Periyot = en büyük n (2p); A grubu = s/p ile biten (1p); B grubu = d ile biten (1p); Blok = son orbital türü (1p).",
+          "rubric": "Periyot (2p) + A grubu (1p) + B grubu (1p) + Blok (1p) = 5 puan."
+        },
+        {
+          "id": "g9kim_q2p2",
+          "label": "2.2",
+          "type": "tableReverse",
+          "points": 6,
+          "prompt": "(b) ₁₄Si (1s² 2s² 2p⁶ 3s² 3p²) ve ₂₅Mn ([Ar] 4s² 3d⁵) elementlerinin periyot, grup ve blokunu belirleyiniz (6 puan).",
+          "headers": [
+            "Element",
+            "Periyot",
+            "Grup (A/B • IUPAC)",
+            "Blok"
+          ],
+          "rows": [
+            [
+              "₁₄Si",
+              "{{si_p}}",
+              "{{si_g}}",
+              "{{si_b}}"
+            ],
+            [
+              "₂₅Mn",
+              "{{mn_p}}",
+              "{{mn_g}}",
+              "{{mn_b}}"
+            ]
+          ],
+          "cells": [
+            {
+              "key": "si_p",
+              "inputType": "select",
+              "options": [
+                "2. Periyot",
+                "3. Periyot",
+                "4. Periyot"
+              ],
+              "answer": "3. Periyot"
+            },
+            {
+              "key": "si_g",
+              "inputType": "select",
+              "options": [
+                "4A (14. Grup)",
+                "2A (2. Grup)",
+                "4B (4. Grup)"
+              ],
+              "answer": "4A (14. Grup)"
+            },
+            {
+              "key": "si_b",
+              "inputType": "select",
+              "options": [
+                "s",
+                "p",
+                "d"
+              ],
+              "answer": "p"
+            },
+            {
+              "key": "mn_p",
+              "inputType": "select",
+              "options": [
+                "3. Periyot",
+                "4. Periyot",
+                "5. Periyot"
+              ],
+              "answer": "4. Periyot"
+            },
+            {
+              "key": "mn_g",
+              "inputType": "select",
+              "options": [
+                "7B (7. Grup)",
+                "5B (5. Grup)",
+                "7A (17. Grup)"
+              ],
+              "answer": "7B (7. Grup)"
+            },
+            {
+              "key": "mn_b",
+              "inputType": "select",
+              "options": [
+                "s",
+                "p",
+                "d"
+              ],
+              "answer": "d"
+            }
+          ],
+          "modelAnswer": "₁₄Si: 3. Periyot, 4A (14. Grup), p-bloku (3p) • ₂₅Mn: 4. Periyot, 7B (7. Grup), d-bloku (3p).",
+          "rubric": "Her doğru hücre 1 puan (toplam 6 puan)."
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "points": 12,
+      "outcomeCode": "KİM.9.1.7",
+      "title": "Maden Suyu & Diş Macunu İyonları — İyon Oluşumu (₈O, ₁₃Al, ₁₇Cl, ₁₉K)",
+      "contextHtml": "<p>Maden suyunda ₁₁Na → Na⁺ ve ₁₂Mg → Mg²⁺, diş macununda ise ₉F → F⁻ iyonları bulunmaktadır. Bu örüntüyü ₈O, ₁₃Al, ₁₇Cl ve ₁₉K için uygulayıp genelleme yapınız.</p>",
+      "svgHtml": "<svg viewBox=\"0 0 640 215\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0f172a;border-radius:14px;\">\n  <text x=\"320\" y=\"26\" text-anchor=\"middle\" fill=\"#bae6fd\" font-size=\"14\" font-weight=\"800\" font-family=\"system-ui,sans-serif\">İyon Oluşumu: Soy Gaz Elektron Dizilimine Ulaşma (Maden Suyu &amp; Diş Macunu)</text>\n  <g transform=\"translate(24,46)\">\n    <rect x=\"0\" y=\"0\" width=\"286\" height=\"148\" rx=\"12\" fill=\"#064e3b\" fill-opacity=\"0.55\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n    <text x=\"143\" y=\"24\" text-anchor=\"middle\" fill=\"#a7f3d0\" font-size=\"13\" font-weight=\"800\">Katyon Oluşumu (e⁻ Verir → + Yük)</text>\n    <text x=\"16\" y=\"54\" fill=\"#fff\" font-size=\"12.5\">• ₁₁Na → Na⁺ + e⁻  (1s² 2s² 2p⁶ • Ne)</text>\n    <text x=\"16\" y=\"80\" fill=\"#fff\" font-size=\"12.5\">• ₁₃Al → Al³⁺ + 3e⁻ (1s² 2s² 2p⁶ • Ne)</text>\n    <text x=\"16\" y=\"106\" fill=\"#fff\" font-size=\"12.5\">• ₁₉K → K⁺ + e⁻   (1s² 2s² 2p⁶ 3s² 3p⁶ • Ar)</text>\n    <text x=\"143\" y=\"134\" text-anchor=\"middle\" fill=\"#6ee7b7\" font-size=\"11.5\" font-weight=\"700\">Metaller son katmandaki e⁻ vererek kararlı olur</text>\n  </g>\n  <g transform=\"translate(330,46)\">\n    <rect x=\"0\" y=\"0\" width=\"286\" height=\"148\" rx=\"12\" fill=\"#4c1d95\" fill-opacity=\"0.55\" stroke=\"#c4b5fd\" stroke-width=\"1.5\"/>\n    <text x=\"143\" y=\"24\" text-anchor=\"middle\" fill=\"#ddd6fe\" font-size=\"13\" font-weight=\"800\">Anyon Oluşumu (e⁻ Alır → − Yük)</text>\n    <text x=\"16\" y=\"54\" fill=\"#fff\" font-size=\"12.5\">• ₉F + e⁻ → F⁻    (1s² 2s² 2p⁶ • Ne)</text>\n    <text x=\"16\" y=\"80\" fill=\"#fff\" font-size=\"12.5\">• ₈O + 2e⁻ → O²⁻  (1s² 2s² 2p⁶ • Ne)</text>\n    <text x=\"16\" y=\"106\" fill=\"#fff\" font-size=\"12.5\">• ₁₇Cl + e⁻ → Cl⁻ (1s² 2s² 2p⁶ 3s² 3p⁶ • Ar)</text>\n    <text x=\"143\" y=\"134\" text-anchor=\"middle\" fill=\"#e9d5ff\" font-size=\"11.5\" font-weight=\"700\">Ametaller e⁻ alarak en yakın soy gaza benzer</text>\n  </g>\n</svg>",
+      "parts": [
+        {
+          "id": "g9kim_q3p1",
+          "label": "3.1",
+          "type": "tableReverse",
+          "points": 8,
+          "prompt": "(a) ₈O, ₁₃Al, ₁₇Cl ve ₁₉K atomlarının kararlı iyon sembolünü ve elektron dizilimini yazınız (8 puan).",
+          "headers": [
+            "Atom",
+            "İyon Sembolü",
+            "İyonun Elektron Dizilimi"
+          ],
+          "rows": [
+            [
+              "₈O",
+              "{{o_s}}",
+              "{{o_d}}"
+            ],
+            [
+              "₁₃Al",
+              "{{al_s}}",
+              "{{al_d}}"
+            ],
+            [
+              "₁₇Cl",
+              "{{cl_s}}",
+              "{{cl_d}}"
+            ],
+            [
+              "₁₉K",
+              "{{k_s}}",
+              "{{k_d}}"
+            ]
+          ],
+          "cells": [
+            {
+              "key": "o_s",
+              "inputType": "select",
+              "options": [
+                "O²⁻",
+                "O²⁺",
+                "O⁻"
+              ],
+              "answer": "O²⁻"
+            },
+            {
+              "key": "o_d",
+              "inputType": "select",
+              "options": [
+                "1s² 2s² 2p⁶",
+                "1s² 2s² 2p⁴",
+                "1s² 2s² 2p⁶ 3s² 3p⁶"
+              ],
+              "answer": "1s² 2s² 2p⁶"
+            },
+            {
+              "key": "al_s",
+              "inputType": "select",
+              "options": [
+                "Al³⁺",
+                "Al³⁻",
+                "Al⁺"
+              ],
+              "answer": "Al³⁺"
+            },
+            {
+              "key": "al_d",
+              "inputType": "select",
+              "options": [
+                "1s² 2s² 2p⁶",
+                "1s² 2s² 2p⁶ 3s² 3p¹",
+                "1s² 2s² 2p⁶ 3s² 3p⁶"
+              ],
+              "answer": "1s² 2s² 2p⁶"
+            },
+            {
+              "key": "cl_s",
+              "inputType": "select",
+              "options": [
+                "Cl⁻",
+                "Cl⁺",
+                "Cl²⁻"
+              ],
+              "answer": "Cl⁻"
+            },
+            {
+              "key": "cl_d",
+              "inputType": "select",
+              "options": [
+                "1s² 2s² 2p⁶ 3s² 3p⁶",
+                "1s² 2s² 2p⁶ 3s² 3p⁵",
+                "1s² 2s² 2p⁶"
+              ],
+              "answer": "1s² 2s² 2p⁶ 3s² 3p⁶"
+            },
+            {
+              "key": "k_s",
+              "inputType": "select",
+              "options": [
+                "K⁺",
+                "K⁻",
+                "K²⁺"
+              ],
+              "answer": "K⁺"
+            },
+            {
+              "key": "k_d",
+              "inputType": "select",
+              "options": [
+                "1s² 2s² 2p⁶ 3s² 3p⁶",
+                "1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹",
+                "1s² 2s² 2p⁶"
+              ],
+              "answer": "1s² 2s² 2p⁶ 3s² 3p⁶"
+            }
+          ],
+          "modelAnswer": "O²⁻ ve Al³⁺: 1s² 2s² 2p⁶ • Cl⁻ ve K⁺: 1s² 2s² 2p⁶ 3s² 3p⁶.",
+          "rubric": "Her doğru hücre 1 puan (8 puan)."
+        },
+        {
+          "id": "g9kim_q3p2",
+          "label": "3.2",
+          "type": "sentenceProof",
+          "points": 4,
+          "prompt": "(b) İyon oluşumundaki ortak amacı ifade eden genellemeyi tamamlayınız (4 puan).",
+          "templateHtml": "Atomlar elektron vererek {{i1}} veya elektron alarak {{i2}} oluştururken en yakın {{i3}} elektron dizilimine ulaşarak kararlı hâle geçer.",
+          "tiles": [
+            "katyon (+)",
+            "anyon (−)",
+            "soy gaz",
+            "halojen",
+            "geçiş metali"
+          ],
+          "slots": [
+            {
+              "key": "i1",
+              "answer": "katyon (+)"
+            },
+            {
+              "key": "i2",
+              "answer": "anyon (−)"
+            },
+            {
+              "key": "i3",
+              "answer": "soy gaz"
+            }
+          ],
+          "modelAnswer": "Atomlar elektron alıp vererek en yakın soy gaz elektron dizilimine ulaşır.",
+          "rubric": "Soy gaz elektron dizilimi genellemesi (4 puan)."
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "points": 11,
+      "outcomeCode": "KİM.9.1.8",
+      "title": "Atom Yarıçapı Grafiği: 2. ve 3. Periyot Analizi",
+      "contextHtml": "<p>2. periyot (₃Li: 152 pm → ₉F: 72 pm) ve 3. periyot (₁₁Na: 186 pm → ₁₇Cl: 99 pm) atom yarıçapı sütun grafiği incelendiğinde periyot ve grup boyunca belirgin eğilimler görülmektedir.</p>",
+      "svgHtml": "<svg viewBox=\"0 0 640 230\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0f172a;border-radius:14px;\">\n  <text x=\"320\" y=\"24\" text-anchor=\"middle\" fill=\"#fde68a\" font-size=\"14\" font-weight=\"800\" font-family=\"system-ui,sans-serif\">Atom Yarıçapı (pm): 2. Periyot (Li→F) &amp; 3. Periyot (Na→Cl)</text>\n  <text x=\"165\" y=\"46\" text-anchor=\"middle\" fill=\"#7dd3fc\" font-size=\"12\" font-weight=\"700\">2. Periyot (Soldan Sağa ↓)</text>\n  <rect x=\"35\" y=\"64\" width=\"32\" height=\"114\" rx=\"4\" fill=\"#38bdf8\"/><text x=\"51\" y=\"58\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11\">152</text><text x=\"51\" y=\"194\" text-anchor=\"middle\" fill=\"#bae6fd\" font-size=\"11.5\" font-weight=\"700\">₃Li</text>\n  <rect x=\"85\" y=\"94\" width=\"32\" height=\"84\" rx=\"4\" fill=\"#38bdf8\"/><text x=\"101\" y=\"88\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11\">112</text><text x=\"101\" y=\"194\" text-anchor=\"middle\" fill=\"#bae6fd\" font-size=\"11.5\" font-weight=\"700\">₄Be</text>\n  <rect x=\"135\" y=\"114\" width=\"32\" height=\"64\" rx=\"4\" fill=\"#38bdf8\"/><text x=\"151\" y=\"108\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11\">85</text><text x=\"151\" y=\"194\" text-anchor=\"middle\" fill=\"#bae6fd\" font-size=\"11.5\" font-weight=\"700\">₅B</text>\n  <rect x=\"185\" y=\"120\" width=\"32\" height=\"58\" rx=\"4\" fill=\"#38bdf8\"/><text x=\"201\" y=\"114\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11\">77</text><text x=\"201\" y=\"194\" text-anchor=\"middle\" fill=\"#bae6fd\" font-size=\"11.5\" font-weight=\"700\">₆C</text>\n  <rect x=\"235\" y=\"124\" width=\"32\" height=\"54\" rx=\"4\" fill=\"#f472b6\"/><text x=\"251\" y=\"118\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11\">72</text><text x=\"251\" y=\"194\" text-anchor=\"middle\" fill=\"#fbcfe8\" font-size=\"11.5\" font-weight=\"700\">₉F</text>\n  <text x=\"470\" y=\"46\" text-anchor=\"middle\" fill=\"#6ee7b7\" font-size=\"12\" font-weight=\"700\">3. Periyot (Soldan Sağa ↓)</text>\n  <rect x=\"345\" y=\"48\" width=\"34\" height=\"130\" rx=\"4\" fill=\"#10b981\"/><text x=\"362\" y=\"43\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11\">186</text><text x=\"362\" y=\"194\" text-anchor=\"middle\" fill=\"#a7f3d0\" font-size=\"11.5\" font-weight=\"700\">₁₁Na</text>\n  <rect x=\"405\" y=\"66\" width=\"34\" height=\"112\" rx=\"4\" fill=\"#10b981\"/><text x=\"422\" y=\"60\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11\">160</text><text x=\"422\" y=\"194\" text-anchor=\"middle\" fill=\"#a7f3d0\" font-size=\"11.5\" font-weight=\"700\">₁₂Mg</text>\n  <rect x=\"465\" y=\"78\" width=\"34\" height=\"100\" rx=\"4\" fill=\"#10b981\"/><text x=\"482\" y=\"72\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11\">143</text><text x=\"482\" y=\"194\" text-anchor=\"middle\" fill=\"#a7f3d0\" font-size=\"11.5\" font-weight=\"700\">₁₃Al</text>\n  <rect x=\"525\" y=\"109\" width=\"34\" height=\"69\" rx=\"4\" fill=\"#f59e0b\"/><text x=\"542\" y=\"103\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11\">99</text><text x=\"542\" y=\"194\" text-anchor=\"middle\" fill=\"#fde68a\" font-size=\"11.5\" font-weight=\"700\">₁₇Cl</text>\n  <text x=\"320\" y=\"218\" text-anchor=\"middle\" fill=\"#e2e8f0\" font-size=\"11.5\" font-weight=\"700\">Aynı Periyotta Sağa: Çekirdek yükü ↑ → Yarıçap ↓ • Aynı Grupta Aşağı: Katman sayısı ↑ → Yarıçap ↑</text>\n</svg>",
+      "parts": [
+        {
+          "id": "g9kim_q4p1",
+          "label": "4.1",
+          "type": "sentenceProof",
+          "points": 6,
+          "prompt": "(a) Aynı periyotta soldan sağa atom yarıçapı değişimini nedeni ve sayısal kanıtıyla tamamlayınız (6 puan).",
+          "templateHtml": "Aynı periyotta soldan sağa gidildikçe katman sayısı sabit kalırken {{a1}} arttığı için atom yarıçapı {{a2}}. Sayısal kanıt: {{a3}}.",
+          "tiles": [
+            "çekirdek yükü (proton sayısı)",
+            "azalır",
+            "₃Li (152 pm) > ₉F (72 pm) ve ₁₁Na (186 pm) > ₁₇Cl (99 pm)",
+            "artar",
+            "katman sayısı"
+          ],
+          "slots": [
+            {
+              "key": "a1",
+              "answer": "çekirdek yükü (proton sayısı)"
+            },
+            {
+              "key": "a2",
+              "answer": "azalır"
+            },
+            {
+              "key": "a3",
+              "answer": "₃Li (152 pm) > ₉F (72 pm) ve ₁₁Na (186 pm) > ₁₇Cl (99 pm)"
+            }
+          ],
+          "modelAnswer": "Aynı periyotta sağa doğru çekirdek yükü (proton sayısı) arttığından yarıçap azalır (Li 152 > F 72 pm; Na 186 > Cl 99 pm).",
+          "rubric": "Eğilim + çekirdek yükü + 2 sayısal çift (6 puan)."
+        },
+        {
+          "id": "g9kim_q4p2",
+          "label": "4.2",
+          "type": "sentenceProof",
+          "points": 5,
+          "prompt": "(b) Aynı grupta yukarıdan aşağı atom yarıçapı değişimini nedeni ve sayısal kanıtıyla tamamlayınız (5 puan).",
+          "templateHtml": "Aynı grupta yukarıdan aşağı gidildikçe {{b1}} arttığı için atom yarıçapı {{b2}}. Sayısal kanıt: {{b3}}.",
+          "tiles": [
+            "katman (enerji düzeyi) sayısı",
+            "artar",
+            "₃Li (152 pm) < ₁₁Na (186 pm) ve ₉F (72 pm) < ₁₇Cl (99 pm)",
+            "azalır",
+            "elektronegatiflik"
+          ],
+          "slots": [
+            {
+              "key": "b1",
+              "answer": "katman (enerji düzeyi) sayısı"
+            },
+            {
+              "key": "b2",
+              "answer": "artar"
+            },
+            {
+              "key": "b3",
+              "answer": "₃Li (152 pm) < ₁₁Na (186 pm) ve ₉F (72 pm) < ₁₇Cl (99 pm)"
+            }
+          ],
+          "modelAnswer": "Aynı grupta aşağı doğru katman sayısı arttığından yarıçap artar (Li 152 < Na 186 pm; F 72 < Cl 99 pm).",
+          "rubric": "Eğilim + katman sayısı + 2 sayısal çift (5 puan)."
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "points": 11,
+      "outcomeCode": "KİM.9.1.8",
+      "title": "1. İyonlaşma Enerjisi ve Elektronegatifliği Etkileyen Faktörler",
+      "contextHtml": "<p>2. periyot (₃Li → ₉F) ve 1A grubu (₃Li, ₁₁Na, ₁₉K) için 1. iyonlaşma enerjisi (kJ/mol) ve elektronegatiflik tabloları incelenmiştir.</p>",
+      "svgHtml": "<svg viewBox=\"0 0 640 215\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0f172a;border-radius:14px;\">\n  <text x=\"320\" y=\"26\" text-anchor=\"middle\" fill=\"#fde68a\" font-size=\"14\" font-weight=\"800\" font-family=\"system-ui,sans-serif\">1. İyonlaşma Enerjisi (kJ/mol) ve Elektronegatiflik Eğilimleri</text>\n  <rect x=\"28\" y=\"44\" width=\"280\" height=\"118\" rx=\"12\" fill=\"#1e293b\" stroke=\"#38bdf8\" stroke-width=\"1.5\"/>\n  <text x=\"168\" y=\"66\" text-anchor=\"middle\" fill=\"#7dd3fc\" font-size=\"13\" font-weight=\"800\">2. Periyot (Soldan Sağa: ₃Li → ₉F)</text>\n  <text x=\"44\" y=\"92\" fill=\"#fff\" font-size=\"12\">• 1. İyonlaşma Enerjisi: 520 → 1681 kJ/mol (↑)</text>\n  <text x=\"44\" y=\"116\" fill=\"#fff\" font-size=\"12\">• Elektronegatiflik: 1,0 → 4,0 (↑)</text>\n  <text x=\"44\" y=\"142\" fill=\"#fde68a\" font-size=\"11.5\" font-weight=\"700\">Neden: Çekirdek yükü (proton sayısı) artar.</text>\n  <rect x=\"332\" y=\"44\" width=\"280\" height=\"118\" rx=\"12\" fill=\"#1e293b\" stroke=\"#f472b6\" stroke-width=\"1.5\"/>\n  <text x=\"472\" y=\"66\" text-anchor=\"middle\" fill=\"#fbcfe8\" font-size=\"13\" font-weight=\"800\">1A Grubu (Yukarıdan Aşağı: Li → Na → K)</text>\n  <text x=\"348\" y=\"92\" fill=\"#fff\" font-size=\"12\">• 1. İyonlaşma Enerjisi: 520 → 496 → 419 (↓)</text>\n  <text x=\"348\" y=\"116\" fill=\"#fff\" font-size=\"12\">• Elektronegatiflik: 1,0 → 0,9 → 0,8 (↓)</text>\n  <text x=\"348\" y=\"142\" fill=\"#f9a8d4\" font-size=\"11.5\" font-weight=\"700\">Neden: Katman sayısı ve atom yarıçapı artar.</text>\n  <rect x=\"28\" y=\"172\" width=\"584\" height=\"30\" rx=\"8\" fill=\"#065f46\"/>\n  <text x=\"320\" y=\"192\" text-anchor=\"middle\" fill=\"#ecfdf5\" font-size=\"12\" font-weight=\"800\">Ortak Sonuç: Çekirdek yükü ve katman sayısı, İE₁ ve Elektronegatifliği AYNI YÖNDE etkiler!</text>\n</svg>",
+      "parts": [
+        {
+          "id": "g9kim_q5p1",
+          "label": "5.1",
+          "type": "sentenceProof",
+          "points": 11,
+          "prompt": "İE₁ ve elektronegatifliği etkileyen iki faktörü (5p + 5p) ve etki yönünü (1p) tamamlayınız.",
+          "templateHtml": "1. iyonlaşma enerjisi ve elektronegatifliği etkileyen 1. faktör {{f1}} (periyotta sağa artar), 2. faktör ise {{f2}} (grupta aşağı artar). Bu iki faktör İE₁ ve elektronegatifliği {{f3}} yönde etkiler.",
+          "tiles": [
+            "çekirdek yükü (proton sayısı)",
+            "katman sayısı / atom yarıçapı",
+            "aynı",
+            "zıt",
+            "nötron sayısı"
+          ],
+          "slots": [
+            {
+              "key": "f1",
+              "answer": "çekirdek yükü (proton sayısı)"
+            },
+            {
+              "key": "f2",
+              "answer": "katman sayısı / atom yarıçapı"
+            },
+            {
+              "key": "f3",
+              "answer": "aynı"
+            }
+          ],
+          "modelAnswer": "Faktör 1: Çekirdek yükü / proton sayısı (5p). Faktör 2: Katman sayısı / atom yarıçapı (5p). Her ikisi de İE₁ ve elektronegatifliği aynı yönde etkiler (1p).",
+          "rubric": "Faktör 1 (5p) + Faktör 2 (5p) + Aynı yön (1p) = 11 puan."
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "points": 11,
+      "outcomeCode": "KİM.9.2.1",
+      "title": "Metalik Bağ: Na, Mg ve Al Kaynama Noktası Karşılaştırması",
+      "contextHtml": "<p>Aynı periyottaki Na (1 valans e⁻, 883 °C), Mg (2 valans e⁻, 1090 °C) ve Al (3 valans e⁻, 2519 °C) metallerinin modelleri ve kaynama noktaları verilmiştir.</p>",
+      "svgHtml": "<svg viewBox=\"0 0 640 220\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0f172a;border-radius:14px;\">\n  <text x=\"320\" y=\"25\" text-anchor=\"middle\" fill=\"#fde68a\" font-size=\"14\" font-weight=\"800\" font-family=\"system-ui,sans-serif\">Metalik Bağ: Elektron Denizi Modeli ve Kaynama Noktaları (Na • Mg • Al)</text>\n  <!-- Na -->\n  <g transform=\"translate(26,44)\">\n    <rect x=\"0\" y=\"0\" width=\"180\" height=\"122\" rx=\"12\" fill=\"#78350f\" fill-opacity=\"0.45\" stroke=\"#fbbf24\" stroke-width=\"1.5\"/>\n    <text x=\"90\" y=\"22\" text-anchor=\"middle\" fill=\"#fef3c7\" font-size=\"13\" font-weight=\"800\">Sodyum (Na • 1 valans e⁻)</text>\n    <circle cx=\"48\" cy=\"58\" r=\"16\" fill=\"#f59e0b\"/><text x=\"48\" y=\"63\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"12\" font-weight=\"800\">Na⁺</text>\n    <circle cx=\"132\" cy=\"58\" r=\"16\" fill=\"#f59e0b\"/><text x=\"132\" y=\"63\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"12\" font-weight=\"800\">Na⁺</text>\n    <circle cx=\"90\" cy=\"86\" r=\"7\" fill=\"#38bdf8\"/><text x=\"90\" y=\"90\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"9\" font-weight=\"800\">e⁻</text>\n    <text x=\"90\" y=\"112\" text-anchor=\"middle\" fill=\"#fde68a\" font-size=\"12\" font-weight=\"800\">Kaynama: 883 °C</text>\n  </g>\n  <!-- Mg -->\n  <g transform=\"translate(230,44)\">\n    <rect x=\"0\" y=\"0\" width=\"180\" height=\"122\" rx=\"12\" fill=\"#9a3412\" fill-opacity=\"0.5\" stroke=\"#fb923c\" stroke-width=\"1.5\"/>\n    <text x=\"90\" y=\"22\" text-anchor=\"middle\" fill=\"#ffedd5\" font-size=\"13\" font-weight=\"800\">Magnezyum (Mg • 2 e⁻)</text>\n    <circle cx=\"48\" cy=\"58\" r=\"16\" fill=\"#ea580c\"/><text x=\"48\" y=\"63\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11.5\" font-weight=\"800\">Mg²⁺</text>\n    <circle cx=\"132\" cy=\"58\" r=\"16\" fill=\"#ea580c\"/><text x=\"132\" y=\"63\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11.5\" font-weight=\"800\">Mg²⁺</text>\n    <circle cx=\"72\" cy=\"86\" r=\"7\" fill=\"#38bdf8\"/><circle cx=\"108\" cy=\"86\" r=\"7\" fill=\"#38bdf8\"/>\n    <text x=\"90\" y=\"112\" text-anchor=\"middle\" fill=\"#fed7aa\" font-size=\"12\" font-weight=\"800\">Kaynama: 1090 °C</text>\n  </g>\n  <!-- Al -->\n  <g transform=\"translate(434,44)\">\n    <rect x=\"0\" y=\"0\" width=\"180\" height=\"122\" rx=\"12\" fill=\"#7c2d12\" fill-opacity=\"0.65\" stroke=\"#f97316\" stroke-width=\"2\"/>\n    <text x=\"90\" y=\"22\" text-anchor=\"middle\" fill=\"#fef08a\" font-size=\"13\" font-weight=\"800\">Alüminyum (Al • 3 e⁻)</text>\n    <circle cx=\"48\" cy=\"58\" r=\"16\" fill=\"#dc2626\"/><text x=\"48\" y=\"63\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11.5\" font-weight=\"800\">Al³⁺</text>\n    <circle cx=\"132\" cy=\"58\" r=\"16\" fill=\"#dc2626\"/><text x=\"132\" y=\"63\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11.5\" font-weight=\"800\">Al³⁺</text>\n    <circle cx=\"62\" cy=\"86\" r=\"7\" fill=\"#38bdf8\"/><circle cx=\"90\" cy=\"86\" r=\"7\" fill=\"#38bdf8\"/><circle cx=\"118\" cy=\"86\" r=\"7\" fill=\"#38bdf8\"/>\n    <text x=\"90\" y=\"112\" text-anchor=\"middle\" fill=\"#fef08a\" font-size=\"12\" font-weight=\"800\">Kaynama: 2519 °C</text>\n  </g>\n  <rect x=\"26\" y=\"176\" width=\"588\" height=\"32\" rx=\"8\" fill=\"#1e293b\"/>\n  <text x=\"320\" y=\"197\" text-anchor=\"middle\" fill=\"#e2e8f0\" font-size=\"12\" font-weight=\"700\">Valans elektron sayısı ve katyon yükü arttıkça elektrostatik çekim (metalik bağ) güçlenir!</text>\n</svg>",
+      "parts": [
+        {
+          "id": "g9kim_q6p1",
+          "label": "6.1",
+          "type": "sentenceProof",
+          "points": 5,
+          "prompt": "(a) Metalik bağın oluşumunu açıklayınız (5 puan).",
+          "templateHtml": "Metalik bağ, serbest hareket eden {{m1}} ile pozitif yüklü {{m2}} arasındaki {{m3}} çekim kuvvetidir.",
+          "tiles": [
+            "elektron denizi",
+            "metal iyonları (katyonlar)",
+            "elektrostatik",
+            "anyonlar",
+            "manyetik"
+          ],
+          "slots": [
+            {
+              "key": "m1",
+              "answer": "elektron denizi"
+            },
+            {
+              "key": "m2",
+              "answer": "metal iyonları (katyonlar)"
+            },
+            {
+              "key": "m3",
+              "answer": "elektrostatik"
+            }
+          ],
+          "modelAnswer": "Elektron denizi ile pozitif yüklü metal iyonları arasındaki elektrostatik çekim kuvvetidir.",
+          "rubric": "Metalik bağ oluşumu (5 puan)."
+        },
+        {
+          "id": "g9kim_q6p2",
+          "label": "6.2",
+          "type": "sentenceProof",
+          "points": 6,
+          "prompt": "(b) Kaynama noktalarını kanıt göstererek metalik bağ gücü sıralamasını açıklayınız (6 puan).",
+          "templateHtml": "Na → Mg → Al yönünde {{s1}} ve katyon yükü (+1 → +2 → +3) arttığı için metalik bağ gücü {{s2}} sırasıyla artar; bu durum kaynama noktalarının {{s3}} olmasıyla kanıtlanır.",
+          "tiles": [
+            "valans elektron sayısı",
+            "Na < Mg < Al",
+            "883 °C < 1090 °C < 2519 °C",
+            "Al < Mg < Na",
+            "sabit kalması"
+          ],
+          "slots": [
+            {
+              "key": "s1",
+              "answer": "valans elektron sayısı"
+            },
+            {
+              "key": "s2",
+              "answer": "Na < Mg < Al"
+            },
+            {
+              "key": "s3",
+              "answer": "883 °C < 1090 °C < 2519 °C"
+            }
+          ],
+          "modelAnswer": "Valans e⁻ sayısı ve katyon yükü arttıkça metalik bağ Na < Mg < Al şeklinde güçlenir; kaynama noktaları (883 < 1090 < 2519 °C) bunu destekler.",
+          "rubric": "Metalik bağ gücü + kaynama noktası kanıtı (6 puan)."
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "points": 11,
+      "outcomeCode": "KİM.9.2.2",
+      "title": "İyonik Bağ (Na + Cl₂ → NaCl): Gözleme Dayalı Olan / Olmayan Önermeler",
+      "contextHtml": "<p>Sodyum ile klor gazı tepkimesine ait 5 deneysel gözlem sunulmuştur. Verilen iki ifadeyi gözleme dayalı olan / olmayan şeklinde sınıflandırıp gerekçelendiriniz.</p>",
+      "svgHtml": "<svg viewBox=\"0 0 640 215\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0f172a;border-radius:14px;\">\n  <text x=\"320\" y=\"26\" text-anchor=\"middle\" fill=\"#93c5fd\" font-size=\"14\" font-weight=\"800\" font-family=\"system-ui,sans-serif\">İyonik Bağ (Na + Cl₂ → NaCl): Gözleme Dayalı Olan vs. Olmayan Önermeler</text>\n  <rect x=\"24\" y=\"44\" width=\"286\" height=\"148\" rx=\"12\" fill=\"#065f46\" fill-opacity=\"0.45\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n  <text x=\"167\" y=\"68\" text-anchor=\"middle\" fill=\"#a7f3d0\" font-size=\"13\" font-weight=\"800\">Gözleme Dayalı Olan (Makroskobik)</text>\n  <text x=\"38\" y=\"96\" fill=\"#fff\" font-size=\"12\">✓ Parlak sarı alev oluşması</text>\n  <text x=\"38\" y=\"120\" fill=\"#fff\" font-size=\"12\">✓ Yeşilimsi sarı Cl₂ gazının renginin kaybolması</text>\n  <text x=\"38\" y=\"144\" fill=\"#fff\" font-size=\"12\">✓ Kabın duvarlarında beyaz katı (NaCl) birikmesi</text>\n  <text x=\"38\" y=\"170\" fill=\"#6ee7b7\" font-size=\"11.5\" font-weight=\"700\">Doğrudan duyu organları/deneyle gözlemlenir</text>\n\n  <rect x=\"330\" y=\"44\" width=\"286\" height=\"148\" rx=\"12\" fill=\"#7c2d12\" fill-opacity=\"0.45\" stroke=\"#fb923c\" stroke-width=\"1.5\"/>\n  <text x=\"473\" y=\"68\" text-anchor=\"middle\" fill=\"#fed7aa\" font-size=\"13\" font-weight=\"800\">Gözleme Dayalı Olmayan (Mikroskobik)</text>\n  <text x=\"344\" y=\"96\" fill=\"#fff\" font-size=\"12\">✗ Na atomunun 3s orbitalinden elektron vermesi</text>\n  <text x=\"344\" y=\"120\" fill=\"#fff\" font-size=\"12\">✗ Cl atomunun 3p orbitaline elektron alması</text>\n  <text x=\"344\" y=\"144\" fill=\"#fff\" font-size=\"12\">✗ Na⁺ ve Cl⁻ iyonları arası elektrostatik çekim</text>\n  <text x=\"344\" y=\"170\" fill=\"#fdba74\" font-size=\"11.5\" font-weight=\"700\">Çıplak gözle görülmez; teorik/model bilgisidir</text>\n</svg>",
+      "parts": [
+        {
+          "id": "g9kim_q7p1",
+          "label": "7.1",
+          "type": "tableReverse",
+          "points": 11,
+          "prompt": "(I) Na'nın 3s orbitalinden elektron vermesi (6p) ve (II) Parlak sarı alev oluşması (5p) ifadelerini sınıflandırınız.",
+          "headers": [
+            "İfade",
+            "Sınıflandırma",
+            "Gerekçe"
+          ],
+          "rows": [
+            [
+              "(I) Na atomu 3s orbitalinden elektron aktarır",
+              "{{c1}}",
+              "{{g1}}"
+            ],
+            [
+              "(II) Tepkimede parlak sarı bir alev gözlenir",
+              "{{c2}}",
+              "{{g2}}"
+            ]
+          ],
+          "cells": [
+            {
+              "key": "c1",
+              "inputType": "select",
+              "options": [
+                "Gözleme dayalı olmayan",
+                "Gözleme dayalı olan"
+              ],
+              "answer": "Gözleme dayalı olmayan"
+            },
+            {
+              "key": "g1",
+              "inputType": "select",
+              "options": [
+                "Orbitaller ve elektron aktarımı çıplak gözle gözlenemez",
+                "Alev rengi doğrudan gözle görülür"
+              ],
+              "answer": "Orbitaller ve elektron aktarımı çıplak gözle gözlenemez"
+            },
+            {
+              "key": "c2",
+              "inputType": "select",
+              "options": [
+                "Gözleme dayalı olan",
+                "Gözleme dayalı olmayan"
+              ],
+              "answer": "Gözleme dayalı olan"
+            },
+            {
+              "key": "g2",
+              "inputType": "select",
+              "options": [
+                "Parlak sarı alev deney sırasında doğrudan görülür",
+                "Yalnızca kuantum hesaplamalarıyla bulunur"
+              ],
+              "answer": "Parlak sarı alev deney sırasında doğrudan görülür"
+            }
+          ],
+          "modelAnswer": "(I) Gözleme dayalı olmayan — 3s orbitali ve e⁻ aktarımı doğrudan görülmez (6p). (II) Gözleme dayalı olan — parlak sarı alev doğrudan gözlemlenir (5p).",
+          "rubric": "İfade I (6 puan) + İfade II (5 puan) = 11 puan."
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "points": 11,
+      "outcomeCode": "KİM.9.2.2",
+      "title": "İyonik Bağ (Mg + O₂ → MgO): İletkenlik ve ~2800 °C Erime Noktası",
+      "contextHtml": "<p>Mg + O₂ → MgO sanal laboratuvarında: (1–2) beyaz katı oluşumu, (3) katı MgO'nun elektriği iletmemesi, (4) eriyik MgO'nun elektriği iletmesi ve (5) erime noktasının ~2800 °C olması gözlenmiştir.</p>",
+      "svgHtml": "<svg viewBox=\"0 0 640 215\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0f172a;border-radius:14px;\">\n  <text x=\"320\" y=\"26\" text-anchor=\"middle\" fill=\"#fde68a\" font-size=\"14\" font-weight=\"800\" font-family=\"system-ui,sans-serif\">MgO Sanal Laboratuvarı: İletkenlik (Katı vs. Eriyik) ve Yüksek Erime Noktası</text>\n  <rect x=\"26\" y=\"46\" width=\"184\" height=\"144\" rx=\"12\" fill=\"#1e293b\" stroke=\"#64748b\" stroke-width=\"1.5\"/>\n  <text x=\"118\" y=\"68\" text-anchor=\"middle\" fill=\"#cbd5e1\" font-size=\"12.5\" font-weight=\"800\">Katı MgO (Yalıtkan)</text>\n  <text x=\"118\" y=\"96\" text-anchor=\"middle\" fill=\"#94a3b8\" font-size=\"12\">Mg²⁺ ve O²⁻ iyonları</text>\n  <text x=\"118\" y=\"116\" text-anchor=\"middle\" fill=\"#94a3b8\" font-size=\"12\">kristal örgüde SABİT</text>\n  <text x=\"118\" y=\"150\" text-anchor=\"middle\" fill=\"#f87171\" font-size=\"13\" font-weight=\"800\">💡 Lamba YANMAZ</text>\n\n  <rect x=\"228\" y=\"46\" width=\"184\" height=\"144\" rx=\"12\" fill=\"#064e3b\" fill-opacity=\"0.55\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n  <text x=\"320\" y=\"68\" text-anchor=\"middle\" fill=\"#a7f3d0\" font-size=\"12.5\" font-weight=\"800\">Eriyik MgO (İletken)</text>\n  <text x=\"320\" y=\"96\" text-anchor=\"middle\" fill=\"#ecfdf5\" font-size=\"12\">Mg²⁺ ve O²⁻ iyonları</text>\n  <text x=\"320\" y=\"116\" text-anchor=\"middle\" fill=\"#ecfdf5\" font-size=\"12\">serbest HAREKETLİ</text>\n  <text x=\"320\" y=\"150\" text-anchor=\"middle\" fill=\"#fde047\" font-size=\"13\" font-weight=\"800\">💡 Lamba YANAR!</text>\n\n  <rect x=\"430\" y=\"46\" width=\"184\" height=\"144\" rx=\"12\" fill=\"#7c2d12\" fill-opacity=\"0.55\" stroke=\"#fb923c\" stroke-width=\"1.5\"/>\n  <text x=\"522\" y=\"68\" text-anchor=\"middle\" fill=\"#fed7aa\" font-size=\"12.5\" font-weight=\"800\">Erime Noktası ≈ 2800 °C</text>\n  <text x=\"522\" y=\"96\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"12\">Yüksek iyon yükleri</text>\n  <text x=\"522\" y=\"116\" text-anchor=\"middle\" fill=\"#fde047\" font-size=\"13\" font-weight=\"800\">(Mg²⁺ ve O²⁻)</text>\n  <text x=\"522\" y=\"148\" text-anchor=\"middle\" fill=\"#fed7aa\" font-size=\"11.5\">Çok güçlü elektrostatik</text>\n  <text x=\"522\" y=\"166\" text-anchor=\"middle\" fill=\"#fed7aa\" font-size=\"11.5\">çekim kuvveti sağlar!</text>\n</svg>",
+      "parts": [
+        {
+          "id": "g9kim_q8p1",
+          "label": "8.1",
+          "type": "sentenceProof",
+          "points": 6,
+          "prompt": "(a) 1–2. gözlemlerin tek başına neden yetersiz olduğunu ve 3–4. gözlemlerin iyonik yapıyı nasıl kanıtladığını tamamlayınız (6 puan).",
+          "templateHtml": "Yalnızca beyaz katı oluşumu iyonik bağı kanıtlamaz; ancak katı MgO'da iyonlar {{g1}} olduğu için elektrik iletilmezken, eriyik hâlde iyonlar {{g2}} hâle geçerek elektriği iletir. Bu durum maddenin {{g3}} yapıda olduğunu kanıtlar.",
+          "tiles": [
+            "sabit",
+            "serbest hareketli",
+            "iyonik",
+            "kovalent",
+            "gaz"
+          ],
+          "slots": [
+            {
+              "key": "g1",
+              "answer": "sabit"
+            },
+            {
+              "key": "g2",
+              "answer": "serbest hareketli"
+            },
+            {
+              "key": "g3",
+              "answer": "iyonik"
+            }
+          ],
+          "modelAnswer": "Katıda sabit iyonlar elektriği iletmez, eriyikte hareketli iyonlar elektriği iletir; 3–4. gözlemler iyonik yapının doğrudan kanıtıdır.",
+          "rubric": "İletkenlik ve sabit/hareketli iyon kanıtı (6 puan)."
+        },
+        {
+          "id": "g9kim_q8p2",
+          "label": "8.2",
+          "type": "sentenceProof",
+          "points": 5,
+          "prompt": "(b) MgO'nun ~2800 °C gibi çok yüksek erime noktasına sahip olmasının nedenini açıklayınız (5 puan).",
+          "templateHtml": "MgO'nun ~2800 °C erime noktası, yüksek yüklü {{e1}} iyonları arasındaki {{e2}} çekim kuvvetinin çok {{e3}} olduğunu gösterir.",
+          "tiles": [
+            "Mg²⁺ ve O²⁻",
+            "elektrostatik",
+            "güçlü",
+            "zayıf",
+            "nötr H₂"
+          ],
+          "slots": [
+            {
+              "key": "e1",
+              "answer": "Mg²⁺ ve O²⁻"
+            },
+            {
+              "key": "e2",
+              "answer": "elektrostatik"
+            },
+            {
+              "key": "e3",
+              "answer": "güçlü"
+            }
+          ],
+          "modelAnswer": "Mg²⁺ ve O²⁻ iyonlarının yüksek yükleri çok güçlü elektrostatik çekim oluşturduğundan erime noktası ~2800 °C'dir.",
+          "rubric": "Yüksek iyon yükü ve güçlü elektrostatik çekim (5 puan)."
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "points": 11,
+      "outcomeCode": "KİM.9.2.3",
+      "title": "Kovalent Bağ (H₂ Oluşum Animasyonu — 74 pm)",
+      "contextHtml": "<p>İki hidrojen atomunun 3 karelik animasyonda yaklaşarak 74 pm çekirdekler arası uzaklıkta kararlı H₂ molekülünü oluşturması verilmiştir.</p>",
+      "svgHtml": "<svg viewBox=\"0 0 640 220\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0f172a;border-radius:14px;\">\n  <text x=\"320\" y=\"25\" text-anchor=\"middle\" fill=\"#fbcfe8\" font-size=\"14\" font-weight=\"800\" font-family=\"system-ui,sans-serif\">Kovalent Bağ (H₂ Molekül Oluşumu): 3 Kareli Animasyon &amp; 74 pm Denge Uzaklığı</text>\n  <!-- Frame 1 -->\n  <g transform=\"translate(22,42)\">\n    <rect x=\"0\" y=\"0\" width=\"186\" height=\"130\" rx=\"12\" fill=\"#1e293b\" stroke=\"#64748b\"/>\n    <text x=\"93\" y=\"20\" text-anchor=\"middle\" fill=\"#cbd5e1\" font-size=\"11.5\" font-weight=\"800\">1. Kare: Uzak H Atomları</text>\n    <circle cx=\"48\" cy=\"70\" r=\"24\" fill=\"#38bdf8\" fill-opacity=\"0.3\" stroke=\"#7dd3fc\"/>\n    <circle cx=\"48\" cy=\"70\" r=\"5\" fill=\"#fde047\"/>\n    <circle cx=\"138\" cy=\"70\" r=\"24\" fill=\"#f472b6\" fill-opacity=\"0.3\" stroke=\"#fbcfe8\"/>\n    <circle cx=\"138\" cy=\"70\" r=\"5\" fill=\"#fde047\"/>\n    <text x=\"93\" y=\"116\" text-anchor=\"middle\" fill=\"#94a3b8\" font-size=\"11\">Etkileşim yok, bulutlar ayrı</text>\n  </g>\n  <!-- Frame 2 -->\n  <g transform=\"translate(227,42)\">\n    <rect x=\"0\" y=\"0\" width=\"186\" height=\"130\" rx=\"12\" fill=\"#1e293b\" stroke=\"#818cf8\"/>\n    <text x=\"93\" y=\"20\" text-anchor=\"middle\" fill=\"#c7d2fe\" font-size=\"11.5\" font-weight=\"800\">2. Kare: Yaklaşma</text>\n    <circle cx=\"68\" cy=\"70\" r=\"26\" fill=\"#38bdf8\" fill-opacity=\"0.32\" stroke=\"#7dd3fc\"/>\n    <circle cx=\"68\" cy=\"70\" r=\"5\" fill=\"#fde047\"/>\n    <circle cx=\"118\" cy=\"70\" r=\"26\" fill=\"#f472b6\" fill-opacity=\"0.32\" stroke=\"#fbcfe8\"/>\n    <circle cx=\"118\" cy=\"70\" r=\"5\" fill=\"#fde047\"/>\n    <text x=\"93\" y=\"116\" text-anchor=\"middle\" fill=\"#c7d2fe\" font-size=\"11\">Çekirdekler bulutları çeker</text>\n  </g>\n  <!-- Frame 3 -->\n  <g transform=\"translate(432,42)\">\n    <rect x=\"0\" y=\"0\" width=\"186\" height=\"130\" rx=\"12\" fill=\"#312e81\" fill-opacity=\"0.6\" stroke=\"#f472b6\" stroke-width=\"2\"/>\n    <text x=\"93\" y=\"20\" text-anchor=\"middle\" fill=\"#fbcfe8\" font-size=\"11.5\" font-weight=\"800\">3. Kare: H₂ Kovalent Bağı</text>\n    <circle cx=\"76\" cy=\"68\" r=\"28\" fill=\"#38bdf8\" fill-opacity=\"0.38\" stroke=\"#7dd3fc\" stroke-width=\"1.5\"/>\n    <circle cx=\"110\" cy=\"68\" r=\"28\" fill=\"#f472b6\" fill-opacity=\"0.38\" stroke=\"#fbcfe8\" stroke-width=\"1.5\"/>\n    <circle cx=\"76\" cy=\"68\" r=\"5\" fill=\"#fde047\"/>\n    <circle cx=\"110\" cy=\"68\" r=\"5\" fill=\"#fde047\"/>\n    <line x1=\"76\" y1=\"90\" x2=\"110\" y2=\"90\" stroke=\"#fde047\" stroke-width=\"2\"/>\n    <text x=\"93\" y=\"106\" text-anchor=\"middle\" fill=\"#fef08a\" font-size=\"11.5\" font-weight=\"800\">74 pm</text>\n    <text x=\"93\" y=\"122\" text-anchor=\"middle\" fill=\"#fbcfe8\" font-size=\"10.5\">Ortak elektron bulutu örtüşür</text>\n  </g>\n  <rect x=\"22\" y=\"180\" width=\"596\" height=\"28\" rx=\"8\" fill=\"#1e293b\"/>\n  <text x=\"320\" y=\"199\" text-anchor=\"middle\" fill=\"#e2e8f0\" font-size=\"11.5\" font-weight=\"700\">Gözlem: Elektron bulutlarının örtüşmesi (animasyonda görülür) • Ön Bilgi: H'nin elektronegatifliği &gt; Na</text>\n</svg>",
+      "parts": [
+        {
+          "id": "g9kim_q9p1",
+          "label": "9.1",
+          "type": "sentenceProof",
+          "points": 6,
+          "prompt": "(a) Animasyon karelerine dayalı 2 gözlemsel önermeyi tamamlayınız (6 puan).",
+          "templateHtml": "1) İki H atomu yaklaştıkça her bir {{h1}} diğer atomun elektron bulutunu çeker. 2) Çekirdekler arası uzaklık {{h2}} değerine ulaştığında elektron bulutları {{h3}} ve ortak kullanım ile kovalent bağ oluşur.",
+          "tiles": [
+            "çekirdek",
+            "74 pm",
+            "örtüşür",
+            "2800 °C",
+            "ayrılır"
+          ],
+          "slots": [
+            {
+              "key": "h1",
+              "answer": "çekirdek"
+            },
+            {
+              "key": "h2",
+              "answer": "74 pm"
+            },
+            {
+              "key": "h3",
+              "answer": "örtüşür"
+            }
+          ],
+          "modelAnswer": "Çekirdekler diğer atomun elektron bulutunu çeker; 74 pm uzaklıkta elektron bulutları örtüşerek ortak elektron paylaşımıyla kovalent bağ kurulur.",
+          "rubric": "2 gözleme dayalı önerme (6 puan)."
+        },
+        {
+          "id": "g9kim_q9p2",
+          "label": "9.2",
+          "type": "tableReverse",
+          "points": 5,
+          "prompt": "(b) Verilen iki ifadeyi animasyona göre gözleme dayalı olan (2p) / olmayan (3p) şeklinde sınıflandırınız.",
+          "headers": [
+            "Önerme",
+            "Sınıflandırma"
+          ],
+          "rows": [
+            [
+              "(I) İki H atomunun elektron bulutları örtüşmektedir",
+              "{{k1}}"
+            ],
+            [
+              "(II) Hidrojenin elektronegatifliği Sodyumdan büyüktür",
+              "{{k2}}"
+            ]
+          ],
+          "cells": [
+            {
+              "key": "k1",
+              "inputType": "select",
+              "options": [
+                "Gözleme dayalı olan",
+                "Gözleme dayalı olmayan (ön bilgi)"
+              ],
+              "answer": "Gözleme dayalı olan"
+            },
+            {
+              "key": "k2",
+              "inputType": "select",
+              "options": [
+                "Gözleme dayalı olmayan (ön bilgi)",
+                "Gözleme dayalı olan"
+              ],
+              "answer": "Gözleme dayalı olmayan (ön bilgi)"
+            }
+          ],
+          "modelAnswer": "(I) Gözleme dayalı olan (2p) • (II) Gözleme dayalı olmayan / ön bilgi (3p).",
+          "rubric": "İfade I (2 puan) + İfade II (3 puan) = 5 puan."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "g9-fiz-u2-vshield",
+  "unitKey": "G9-FIZ-U2B",
+  "title": "🛡️ Vektör Yön Kalkanı (9. Sınıf)",
+  "subtitle": "Verilen hareket ve hedef koşuluna göre kuvvet/vektör kalkanını doğru yöne çevir!",
+  "rounds": [
+    {
+      "id": 1,
+      "motionDir": "right",
+      "targetWork": "pos",
+      "prompt": "Şamandıra DOĞUYA ($+x$) sürükleniyor. Kalkanı **AYNI YÖNLÜ** (eşit yönlü) vektör olacak şekilde ayarla!",
+      "forceN": 6,
+      "explanation": "Aynı yönlü vektörler Doğu ($+x$) yönünde hizalanır."
+    },
+    {
+      "id": 2,
+      "motionDir": "right",
+      "targetWork": "neg",
+      "prompt": "K vektörü DOĞUYA ($+x$) bakıyor. Kalkanı **ZIT VEKTÖR** ($-\\vec{K}$) yönüne çevir!",
+      "forceN": 6,
+      "explanation": "Zıt vektör, büyüklüğü eşit ancak yönü tam tersi ($-x$, Batı) olan vektördür."
+    },
+    {
+      "id": 3,
+      "motionDir": "left",
+      "targetWork": "pos",
+      "prompt": "Otomobil 6. lambadan 1. lambaya BATIYA ($-x$) hızlanıyor. **İVME VEKTÖRÜ** yönüne kalkanı ayarla!",
+      "forceN": 5,
+      "explanation": "Hızlanan cisimde ivme vektörü hızlanma (hareket) yönüyle aynı, yani Batı yönündedir."
+    },
+    {
+      "id": 4,
+      "motionDir": "right",
+      "targetWork": "zero",
+      "prompt": "Yatay düzlemde Doğu'ya giden cisme **DİK BİLEŞEN** ($90^\\circ$) yönünde vektör oluştur!",
+      "forceN": 8,
+      "explanation": "Dik bileşen yatay eksenle $90^\\circ$ açı yapar."
+    },
+    {
+      "id": 5,
+      "motionDir": "left",
+      "targetWork": "neg",
+      "prompt": "Batı'ya giden bir araca **ZIT YÖNLÜ** fren kuvveti uygulanıyor. Kuvvet vektörünü ayarla!",
+      "forceN": 10,
+      "explanation": "Batı'ya giden cismi yavaşlatan net kuvvet Doğu ($+x$) yönündedir."
+    },
+    {
+      "id": 6,
+      "motionDir": "left",
+      "targetWork": "zero",
+      "prompt": "Batı'ya hareket eden cisme düşey eksende **DİK** bir bileşen vektörü hizala!",
+      "forceN": 4,
+      "explanation": "Düşey eksen yatay harekete $90^\\circ$ diktir."
+    }
+  ]
+}

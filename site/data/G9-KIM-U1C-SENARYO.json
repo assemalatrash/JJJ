@@ -1,0 +1,230 @@
+{
+  "meta": {
+    "unitKey": "G9-KIM-U1C-SENARYO",
+    "grade": "9",
+    "subjectId": "KIM",
+    "subjectName": "Kimya",
+    "lang": "tr",
+    "title": "1.2 İyonlar & Periyodik Özellikler Senaryo Yazılısı (100 Puan)",
+    "subtitle": "KİM.9.1.7 ve KİM.9.1.8 kazanımları • 3 açık uçlu senaryo • %0 MCQ",
+    "totalPoints": 100,
+    "version": "9.0.0"
+  },
+  "questions": [
+    {
+      "number": 1,
+      "points": 34,
+      "outcomeCode": "KİM.9.1.7",
+      "title": "İyon Sembolleri ve Kararlı Elektron Dizilimleri",
+      "contextHtml": "<p>Maden suyu ve diş macunu içeriklerindeki Na⁺, Mg²⁺, F⁻ örneklerinden yola çıkarak ₈O, ₁₃Al, ₁₇Cl ve ₁₉K elementlerinin kararlı iyonlarını belirleyiniz.</p>",
+      "svgHtml": "<svg viewBox=\"0 0 640 215\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0f172a;border-radius:14px;\">\n  <text x=\"320\" y=\"26\" text-anchor=\"middle\" fill=\"#bae6fd\" font-size=\"14\" font-weight=\"800\" font-family=\"system-ui,sans-serif\">İyon Oluşumu: Soy Gaz Elektron Dizilimine Ulaşma (Maden Suyu &amp; Diş Macunu)</text>\n  <g transform=\"translate(24,46)\">\n    <rect x=\"0\" y=\"0\" width=\"286\" height=\"148\" rx=\"12\" fill=\"#064e3b\" fill-opacity=\"0.55\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n    <text x=\"143\" y=\"24\" text-anchor=\"middle\" fill=\"#a7f3d0\" font-size=\"13\" font-weight=\"800\">Katyon Oluşumu (e⁻ Verir → + Yük)</text>\n    <text x=\"16\" y=\"54\" fill=\"#fff\" font-size=\"12.5\">• ₁₁Na → Na⁺ + e⁻  (1s² 2s² 2p⁶ • Ne)</text>\n    <text x=\"16\" y=\"80\" fill=\"#fff\" font-size=\"12.5\">• ₁₃Al → Al³⁺ + 3e⁻ (1s² 2s² 2p⁶ • Ne)</text>\n    <text x=\"16\" y=\"106\" fill=\"#fff\" font-size=\"12.5\">• ₁₉K → K⁺ + e⁻   (1s² 2s² 2p⁶ 3s² 3p⁶ • Ar)</text>\n    <text x=\"143\" y=\"134\" text-anchor=\"middle\" fill=\"#6ee7b7\" font-size=\"11.5\" font-weight=\"700\">Metaller son katmandaki e⁻ vererek kararlı olur</text>\n  </g>\n  <g transform=\"translate(330,46)\">\n    <rect x=\"0\" y=\"0\" width=\"286\" height=\"148\" rx=\"12\" fill=\"#4c1d95\" fill-opacity=\"0.55\" stroke=\"#c4b5fd\" stroke-width=\"1.5\"/>\n    <text x=\"143\" y=\"24\" text-anchor=\"middle\" fill=\"#ddd6fe\" font-size=\"13\" font-weight=\"800\">Anyon Oluşumu (e⁻ Alır → − Yük)</text>\n    <text x=\"16\" y=\"54\" fill=\"#fff\" font-size=\"12.5\">• ₉F + e⁻ → F⁻    (1s² 2s² 2p⁶ • Ne)</text>\n    <text x=\"16\" y=\"80\" fill=\"#fff\" font-size=\"12.5\">• ₈O + 2e⁻ → O²⁻  (1s² 2s² 2p⁶ • Ne)</text>\n    <text x=\"16\" y=\"106\" fill=\"#fff\" font-size=\"12.5\">• ₁₇Cl + e⁻ → Cl⁻ (1s² 2s² 2p⁶ 3s² 3p⁶ • Ar)</text>\n    <text x=\"143\" y=\"134\" text-anchor=\"middle\" fill=\"#e9d5ff\" font-size=\"11.5\" font-weight=\"700\">Ametaller e⁻ alarak en yakın soy gaza benzer</text>\n  </g>\n</svg>",
+      "parts": [
+        {
+          "id": "u1c_q1p1",
+          "label": "1.1",
+          "type": "tableReverse",
+          "points": 34,
+          "prompt": "Verilen 4 elementin kararlı iyon sembolünü ve elektron dizilimini tamamlayınız.",
+          "headers": [
+            "Element",
+            "İyon Sembolü",
+            "İyonun Elektron Dizilimi"
+          ],
+          "rows": [
+            [
+              "₈O",
+              "{{o_s}}",
+              "{{o_d}}"
+            ],
+            [
+              "₁₃Al",
+              "{{al_s}}",
+              "{{al_d}}"
+            ],
+            [
+              "₁₇Cl",
+              "{{cl_s}}",
+              "{{cl_d}}"
+            ],
+            [
+              "₁₉K",
+              "{{k_s}}",
+              "{{k_d}}"
+            ]
+          ],
+          "cells": [
+            {
+              "key": "o_s",
+              "inputType": "select",
+              "options": [
+                "O²⁻",
+                "O²⁺",
+                "O⁻"
+              ],
+              "answer": "O²⁻"
+            },
+            {
+              "key": "o_d",
+              "inputType": "select",
+              "options": [
+                "1s² 2s² 2p⁶",
+                "1s² 2s² 2p⁴",
+                "1s² 2s² 2p⁶ 3s² 3p⁶"
+              ],
+              "answer": "1s² 2s² 2p⁶"
+            },
+            {
+              "key": "al_s",
+              "inputType": "select",
+              "options": [
+                "Al³⁺",
+                "Al³⁻",
+                "Al⁺"
+              ],
+              "answer": "Al³⁺"
+            },
+            {
+              "key": "al_d",
+              "inputType": "select",
+              "options": [
+                "1s² 2s² 2p⁶",
+                "1s² 2s² 2p⁶ 3s² 3p¹",
+                "1s² 2s² 2p⁶ 3s² 3p⁶"
+              ],
+              "answer": "1s² 2s² 2p⁶"
+            },
+            {
+              "key": "cl_s",
+              "inputType": "select",
+              "options": [
+                "Cl⁻",
+                "Cl⁺",
+                "Cl²⁻"
+              ],
+              "answer": "Cl⁻"
+            },
+            {
+              "key": "cl_d",
+              "inputType": "select",
+              "options": [
+                "1s² 2s² 2p⁶ 3s² 3p⁶",
+                "1s² 2s² 2p⁶ 3s² 3p⁵",
+                "1s² 2s² 2p⁶"
+              ],
+              "answer": "1s² 2s² 2p⁶ 3s² 3p⁶"
+            },
+            {
+              "key": "k_s",
+              "inputType": "select",
+              "options": [
+                "K⁺",
+                "K⁻",
+                "K²⁺"
+              ],
+              "answer": "K⁺"
+            },
+            {
+              "key": "k_d",
+              "inputType": "select",
+              "options": [
+                "1s² 2s² 2p⁶ 3s² 3p⁶",
+                "1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹",
+                "1s² 2s² 2p⁶"
+              ],
+              "answer": "1s² 2s² 2p⁶ 3s² 3p⁶"
+            }
+          ],
+          "modelAnswer": "O²⁻ ve Al³⁺ → 1s² 2s² 2p⁶ (Ne) • Cl⁻ ve K⁺ → 1s² 2s² 2p⁶ 3s² 3p⁶ (Ar).",
+          "rubric": "8 hücre toplam 34 puan."
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "points": 33,
+      "outcomeCode": "KİM.9.1.8",
+      "title": "Atom Yarıçapının Periyot ve Grup Eğilimleri",
+      "contextHtml": "<p>2. periyot (₃Li: 152 pm → ₉F: 72 pm) ve 3. periyot (₁₁Na: 186 pm → ₁₇Cl: 99 pm) atom yarıçapı grafiğine göre genelleme yapınız.</p>",
+      "svgHtml": "<svg viewBox=\"0 0 640 230\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0f172a;border-radius:14px;\">\n  <text x=\"320\" y=\"24\" text-anchor=\"middle\" fill=\"#fde68a\" font-size=\"14\" font-weight=\"800\" font-family=\"system-ui,sans-serif\">Atom Yarıçapı (pm): 2. Periyot (Li→F) &amp; 3. Periyot (Na→Cl)</text>\n  <text x=\"165\" y=\"46\" text-anchor=\"middle\" fill=\"#7dd3fc\" font-size=\"12\" font-weight=\"700\">2. Periyot (Soldan Sağa ↓)</text>\n  <rect x=\"35\" y=\"64\" width=\"32\" height=\"114\" rx=\"4\" fill=\"#38bdf8\"/><text x=\"51\" y=\"58\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11\">152</text><text x=\"51\" y=\"194\" text-anchor=\"middle\" fill=\"#bae6fd\" font-size=\"11.5\" font-weight=\"700\">₃Li</text>\n  <rect x=\"85\" y=\"94\" width=\"32\" height=\"84\" rx=\"4\" fill=\"#38bdf8\"/><text x=\"101\" y=\"88\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11\">112</text><text x=\"101\" y=\"194\" text-anchor=\"middle\" fill=\"#bae6fd\" font-size=\"11.5\" font-weight=\"700\">₄Be</text>\n  <rect x=\"135\" y=\"114\" width=\"32\" height=\"64\" rx=\"4\" fill=\"#38bdf8\"/><text x=\"151\" y=\"108\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11\">85</text><text x=\"151\" y=\"194\" text-anchor=\"middle\" fill=\"#bae6fd\" font-size=\"11.5\" font-weight=\"700\">₅B</text>\n  <rect x=\"185\" y=\"120\" width=\"32\" height=\"58\" rx=\"4\" fill=\"#38bdf8\"/><text x=\"201\" y=\"114\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11\">77</text><text x=\"201\" y=\"194\" text-anchor=\"middle\" fill=\"#bae6fd\" font-size=\"11.5\" font-weight=\"700\">₆C</text>\n  <rect x=\"235\" y=\"124\" width=\"32\" height=\"54\" rx=\"4\" fill=\"#f472b6\"/><text x=\"251\" y=\"118\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11\">72</text><text x=\"251\" y=\"194\" text-anchor=\"middle\" fill=\"#fbcfe8\" font-size=\"11.5\" font-weight=\"700\">₉F</text>\n  <text x=\"470\" y=\"46\" text-anchor=\"middle\" fill=\"#6ee7b7\" font-size=\"12\" font-weight=\"700\">3. Periyot (Soldan Sağa ↓)</text>\n  <rect x=\"345\" y=\"48\" width=\"34\" height=\"130\" rx=\"4\" fill=\"#10b981\"/><text x=\"362\" y=\"43\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11\">186</text><text x=\"362\" y=\"194\" text-anchor=\"middle\" fill=\"#a7f3d0\" font-size=\"11.5\" font-weight=\"700\">₁₁Na</text>\n  <rect x=\"405\" y=\"66\" width=\"34\" height=\"112\" rx=\"4\" fill=\"#10b981\"/><text x=\"422\" y=\"60\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11\">160</text><text x=\"422\" y=\"194\" text-anchor=\"middle\" fill=\"#a7f3d0\" font-size=\"11.5\" font-weight=\"700\">₁₂Mg</text>\n  <rect x=\"465\" y=\"78\" width=\"34\" height=\"100\" rx=\"4\" fill=\"#10b981\"/><text x=\"482\" y=\"72\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11\">143</text><text x=\"482\" y=\"194\" text-anchor=\"middle\" fill=\"#a7f3d0\" font-size=\"11.5\" font-weight=\"700\">₁₃Al</text>\n  <rect x=\"525\" y=\"109\" width=\"34\" height=\"69\" rx=\"4\" fill=\"#f59e0b\"/><text x=\"542\" y=\"103\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11\">99</text><text x=\"542\" y=\"194\" text-anchor=\"middle\" fill=\"#fde68a\" font-size=\"11.5\" font-weight=\"700\">₁₇Cl</text>\n  <text x=\"320\" y=\"218\" text-anchor=\"middle\" fill=\"#e2e8f0\" font-size=\"11.5\" font-weight=\"700\">Aynı Periyotta Sağa: Çekirdek yükü ↑ → Yarıçap ↓ • Aynı Grupta Aşağı: Katman sayısı ↑ → Yarıçap ↑</text>\n</svg>",
+      "parts": [
+        {
+          "id": "u1c_q2p1",
+          "label": "2.1",
+          "type": "sentenceProof",
+          "points": 33,
+          "prompt": "Atom yarıçapının değişim nedenlerini doğru karolarla tamamlayınız.",
+          "templateHtml": "Aynı periyotta soldan sağa doğru katman sayısı sabit kalırken {{r1}} arttığı için atom yarıçapı {{r2}} (ör. Li 152 pm &gt; F 72 pm). Aynı grupta yukarıdan aşağı doğru {{r3}} arttığı için atom yarıçapı {{r4}} (ör. Li 152 pm &lt; Na 186 pm).",
+          "tiles": [
+            "çekirdek yükü",
+            "azalır",
+            "katman sayısı",
+            "artar",
+            "sabit kalır",
+            "nötron sayısı"
+          ],
+          "slots": [
+            {
+              "key": "r1",
+              "answer": "çekirdek yükü"
+            },
+            {
+              "key": "r2",
+              "answer": "azalır"
+            },
+            {
+              "key": "r3",
+              "answer": "katman sayısı"
+            },
+            {
+              "key": "r4",
+              "answer": "artar"
+            }
+          ],
+          "modelAnswer": "Periyotta sağa: çekirdek yükü artar, yarıçap azalır. Grupta aşağı: katman sayısı artar, yarıçap artar.",
+          "rubric": "Periyot (17p) + Grup (16p)."
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "points": 33,
+      "outcomeCode": "KİM.9.1.8",
+      "title": "1. İyonlaşma Enerjisi ve Elektronegatiflik Faktörleri",
+      "contextHtml": "<p>2. periyot ve 1A grubu elementlerinin 1. iyonlaşma enerjisi ve elektronegatiflik tabloları incelendiğinde iki temel etken öne çıkmaktadır.</p>",
+      "svgHtml": "<svg viewBox=\"0 0 640 215\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0f172a;border-radius:14px;\">\n  <text x=\"320\" y=\"26\" text-anchor=\"middle\" fill=\"#fde68a\" font-size=\"14\" font-weight=\"800\" font-family=\"system-ui,sans-serif\">1. İyonlaşma Enerjisi (kJ/mol) ve Elektronegatiflik Eğilimleri</text>\n  <rect x=\"28\" y=\"44\" width=\"280\" height=\"118\" rx=\"12\" fill=\"#1e293b\" stroke=\"#38bdf8\" stroke-width=\"1.5\"/>\n  <text x=\"168\" y=\"66\" text-anchor=\"middle\" fill=\"#7dd3fc\" font-size=\"13\" font-weight=\"800\">2. Periyot (Soldan Sağa: ₃Li → ₉F)</text>\n  <text x=\"44\" y=\"92\" fill=\"#fff\" font-size=\"12\">• 1. İyonlaşma Enerjisi: 520 → 1681 kJ/mol (↑)</text>\n  <text x=\"44\" y=\"116\" fill=\"#fff\" font-size=\"12\">• Elektronegatiflik: 1,0 → 4,0 (↑)</text>\n  <text x=\"44\" y=\"142\" fill=\"#fde68a\" font-size=\"11.5\" font-weight=\"700\">Neden: Çekirdek yükü (proton sayısı) artar.</text>\n  <rect x=\"332\" y=\"44\" width=\"280\" height=\"118\" rx=\"12\" fill=\"#1e293b\" stroke=\"#f472b6\" stroke-width=\"1.5\"/>\n  <text x=\"472\" y=\"66\" text-anchor=\"middle\" fill=\"#fbcfe8\" font-size=\"13\" font-weight=\"800\">1A Grubu (Yukarıdan Aşağı: Li → Na → K)</text>\n  <text x=\"348\" y=\"92\" fill=\"#fff\" font-size=\"12\">• 1. İyonlaşma Enerjisi: 520 → 496 → 419 (↓)</text>\n  <text x=\"348\" y=\"116\" fill=\"#fff\" font-size=\"12\">• Elektronegatiflik: 1,0 → 0,9 → 0,8 (↓)</text>\n  <text x=\"348\" y=\"142\" fill=\"#f9a8d4\" font-size=\"11.5\" font-weight=\"700\">Neden: Katman sayısı ve atom yarıçapı artar.</text>\n  <rect x=\"28\" y=\"172\" width=\"584\" height=\"30\" rx=\"8\" fill=\"#065f46\"/>\n  <text x=\"320\" y=\"192\" text-anchor=\"middle\" fill=\"#ecfdf5\" font-size=\"12\" font-weight=\"800\">Ortak Sonuç: Çekirdek yükü ve katman sayısı, İE₁ ve Elektronegatifliği AYNI YÖNDE etkiler!</text>\n</svg>",
+      "parts": [
+        {
+          "id": "u1c_q3p1",
+          "label": "3.1",
+          "type": "sentenceProof",
+          "points": 33,
+          "prompt": "İE₁ ve elektronegatifliği etkileyen iki faktörü ve yön ilişkisini tamamlayınız.",
+          "templateHtml": "1. iyonlaşma enerjisi ve elektronegatifliği etkileyen birinci faktör {{e1}}, ikinci faktör ise {{e2}} değeridir. Bu iki faktör her iki özelliği de {{e3}} yönde etkiler.",
+          "tiles": [
+            "çekirdek yükü (proton sayısı)",
+            "katman sayısı (atom yarıçapı)",
+            "aynı",
+            "zıt",
+            "kütle numarası"
+          ],
+          "slots": [
+            {
+              "key": "e1",
+              "answer": "çekirdek yükü (proton sayısı)"
+            },
+            {
+              "key": "e2",
+              "answer": "katman sayısı (atom yarıçapı)"
+            },
+            {
+              "key": "e3",
+              "answer": "aynı"
+            }
+          ],
+          "modelAnswer": "Çekirdek yükü (proton sayısı) ve katman sayısı (atom yarıçapı) her iki özelliği aynı yönde etkiler.",
+          "rubric": "Faktör 1 (12p), Faktör 2 (12p), aynı yön (9p)."
+        }
+      ]
+    }
+  ]
+}

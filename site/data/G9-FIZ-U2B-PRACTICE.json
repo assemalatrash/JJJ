@@ -1,0 +1,174 @@
+{
+  "meta": {
+    "unitKey": "G9-FIZ-U2B",
+    "grade": "9",
+    "subjectId": "FIZ",
+    "subject": "Fizik",
+    "subjectName": "Fizik",
+    "lang": "tr",
+    "title": "2.3 Vektörler, Uç Uca Ekleme ve Dik Bileşenler",
+    "unitTitle": "2.3 Vektörler, Uç Uca Ekleme ve Dik Bileşenler",
+    "outcomeCode": "FİZ.9.2.3 • FİZ.9.2.4",
+    "theme": "Kuvvet ve Hareket",
+    "version": "8.0.0"
+  },
+  "slides": [
+    {
+      "id": "G9-2B-P01",
+      "badge": "Pratik 1",
+      "title": "Deniz Şamandıraları Vektör İlişkileri",
+      "funIntro": "K (+6), L (−6), M (+6), N (+3) ve P (−9 m/s) hız vektörlerini doğru ilişkilerle eşleştir!",
+      "svgHtml": "<svg viewBox=\"0 0 680 260\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs>\n    <marker id=\"arrN\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/></marker>\n    <marker id=\"arrS\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#dc2626\"/></marker>\n  </defs>\n  <rect width=\"680\" height=\"260\" rx=\"14\" fill=\"#eff6ff\" stroke=\"#93c5fd\" stroke-width=\"2\"/>\n  <text x=\"340\" y=\"26\" text-anchor=\"middle\" fill=\"#0f172a\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"800\">Deniz Şamandıraları Hız Vektörleri (1 br = 3 m/s • Kuzey +, Güney −)</text>\n  <line x1=\"40\" y1=\"138\" x2=\"640\" y2=\"138\" stroke=\"#64748b\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/>\n  <text x=\"58\" y=\"54\" fill=\"#1d4ed8\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\">▲ Kuzey (+)</text>\n  <text x=\"58\" y=\"242\" fill=\"#b91c1c\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\">▼ Güney (−)</text>\n  <g font-family=\"sans-serif\" text-anchor=\"middle\" font-weight=\"800\">\n    <circle cx=\"150\" cy=\"138\" r=\"7\" fill=\"#0f172a\"/>\n    <line x1=\"150\" y1=\"138\" x2=\"150\" y2=\"68\" stroke=\"#2563eb\" stroke-width=\"5\" marker-end=\"url(#arrN)\"/>\n    <text x=\"150\" y=\"54\" fill=\"#1d4ed8\" font-size=\"14\">K: +6 m/s (2 br)</text>\n\n    <circle cx=\"255\" cy=\"138\" r=\"7\" fill=\"#0f172a\"/>\n    <line x1=\"255\" y1=\"138\" x2=\"255\" y2=\"208\" stroke=\"#dc2626\" stroke-width=\"5\" marker-end=\"url(#arrS)\"/>\n    <text x=\"255\" y=\"232\" fill=\"#b91c1c\" font-size=\"14\">L: −6 m/s (2 br)</text>\n\n    <circle cx=\"360\" cy=\"138\" r=\"7\" fill=\"#0f172a\"/>\n    <line x1=\"360\" y1=\"138\" x2=\"360\" y2=\"68\" stroke=\"#2563eb\" stroke-width=\"5\" marker-end=\"url(#arrN)\"/>\n    <text x=\"360\" y=\"54\" fill=\"#1d4ed8\" font-size=\"14\">M: +6 m/s (2 br)</text>\n\n    <circle cx=\"465\" cy=\"138\" r=\"7\" fill=\"#0f172a\"/>\n    <line x1=\"465\" y1=\"138\" x2=\"465\" y2=\"103\" stroke=\"#2563eb\" stroke-width=\"5\" marker-end=\"url(#arrN)\"/>\n    <text x=\"465\" y=\"90\" fill=\"#1d4ed8\" font-size=\"14\">N: +3 m/s (1 br)</text>\n\n    <circle cx=\"575\" cy=\"138\" r=\"7\" fill=\"#0f172a\"/>\n    <line x1=\"575\" y1=\"138\" x2=\"575\" y2=\"240\" stroke=\"#dc2626\" stroke-width=\"5\" marker-end=\"url(#arrS)\"/>\n    <text x=\"575\" y=\"122\" fill=\"#b91c1c\" font-size=\"14\">P: −9 m/s (3 br)</text>\n  </g>\n</svg>",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Şamandıra vektör çiftlerini doğru vektörel ilişkiyle eşleştiriniz.",
+        "pairs": [
+          {
+            "left": "v_K ve v_M",
+            "right": "Eşit vektörler (v_K = v_M)"
+          },
+          {
+            "left": "v_K ve v_L",
+            "right": "Zıt vektörler (v_K = −v_L)"
+          },
+          {
+            "left": "v_N vektörü",
+            "right": "+½ · v_K"
+          },
+          {
+            "left": "v_P vektörü",
+            "right": "−3/2 · v_K"
+          }
+        ]
+      }
+    },
+    {
+      "id": "G9-2B-P02",
+      "badge": "Senaryo Pratik 2",
+      "title": "Karınca M Bileşke Yer Değiştirme Hesabı",
+      "funIntro": "3 çapraz vektörün yatay bileşenlerini toplayarak bileşkeyi bul!",
+      "svgHtml": "<svg viewBox=\"0 0 680 265\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs>\n    <marker id=\"antBlue\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/></marker>\n    <marker id=\"antGreen\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#059669\"/></marker>\n    <marker id=\"antPurple\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#7c3aed\"/></marker>\n    <marker id=\"antRed\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#dc2626\"/></marker>\n  </defs>\n  <rect width=\"680\" height=\"265\" rx=\"14\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"2\"/>\n  <text x=\"340\" y=\"26\" text-anchor=\"middle\" fill=\"#0f172a\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"800\">Karınca M: Uç Uca Ekleme &amp; Dik Bileşenlerle Bileşke Yer Değiştirme</text>\n  <g stroke=\"#e2e8f0\" stroke-width=\"1.2\">\n    <line x1=\"80\" y1=\"45\" x2=\"80\" y2=\"225\"/><line x1=\"130\" y1=\"45\" x2=\"130\" y2=\"225\"/><line x1=\"180\" y1=\"45\" x2=\"180\" y2=\"225\"/>\n    <line x1=\"230\" y1=\"45\" x2=\"230\" y2=\"225\"/><line x1=\"280\" y1=\"45\" x2=\"280\" y2=\"225\"/><line x1=\"330\" y1=\"45\" x2=\"330\" y2=\"225\"/><line x1=\"380\" y1=\"45\" x2=\"380\" y2=\"225\"/>\n    <line x1=\"80\" y1=\"45\" x2=\"380\" y2=\"45\"/><line x1=\"80\" y1=\"90\" x2=\"380\" y2=\"90\"/><line x1=\"80\" y1=\"135\" x2=\"380\" y2=\"135\"/><line x1=\"80\" y1=\"180\" x2=\"380\" y2=\"180\"/><line x1=\"80\" y1=\"225\" x2=\"380\" y2=\"225\"/>\n  </g>\n  <circle cx=\"130\" cy=\"180\" r=\"6\" fill=\"#0f172a\"/>\n  <line x1=\"130\" y1=\"180\" x2=\"226\" y2=\"94\" stroke=\"#2563eb\" stroke-width=\"4\" marker-end=\"url(#antBlue)\"/>\n  <line x1=\"230\" y1=\"90\" x2=\"376\" y2=\"221\" stroke=\"#059669\" stroke-width=\"4\" marker-end=\"url(#antGreen)\"/>\n  <line x1=\"380\" y1=\"225\" x2=\"334\" y2=\"184\" stroke=\"#7c3aed\" stroke-width=\"4\" marker-end=\"url(#antPurple)\"/>\n  <line x1=\"130\" y1=\"180\" x2=\"324\" y2=\"180\" stroke=\"#dc2626\" stroke-width=\"5\" marker-end=\"url(#antRed)\"/>\n  <text x=\"155\" y=\"122\" fill=\"#1d4ed8\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\">2√2 KD</text>\n  <text x=\"320\" y=\"142\" fill=\"#047857\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\">3√2 GD</text>\n  <text x=\"360\" y=\"212\" fill=\"#6d28d9\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"800\">√2 KB</text>\n  <text x=\"230\" y=\"200\" text-anchor=\"middle\" fill=\"#b91c1c\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"800\">Bileşke R = 4 br Doğu</text>\n  <rect x=\"410\" y=\"55\" width=\"248\" height=\"175\" rx=\"12\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"2\"/>\n  <g font-family=\"sans-serif\" font-size=\"13\" fill=\"#0f172a\">\n    <text x=\"424\" y=\"82\" font-weight=\"800\" fill=\"#1e3a8a\">Bileşen Toplamı:</text>\n    <text x=\"424\" y=\"108\" font-weight=\"700\">1) 2√2 KD → +2 Doğu, +2 Kuzey</text>\n    <text x=\"424\" y=\"134\" font-weight=\"700\">2) 3√2 GD → +3 Doğu, −3 Güney</text>\n    <text x=\"424\" y=\"160\" font-weight=\"700\">3) √2 KB  → −1 Batı,  +1 Kuzey</text>\n    <line x1=\"422\" y1=\"174\" x2=\"644\" y2=\"174\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n    <text x=\"424\" y=\"196\" font-weight=\"800\" fill=\"#dc2626\">Rx = 2 + 3 − 1 = +4 br (Doğu)</text>\n    <text x=\"424\" y=\"218\" font-weight=\"800\" fill=\"#059669\">Ry = 2 − 3 + 1 = 0 br</text>\n  </g>\n</svg>",
+      "activity": {
+        "type": "stepProof3",
+        "title": "3 Adımlı Çözüm — Karınca M Bileşke Vektörü",
+        "story": "Karınca M sırasıyla 2√2 br Kuzeydoğu (+2 Doğu, +2 Kuzey), 3√2 br Güneydoğu (+3 Doğu, −3 Güney) ve √2 br Kuzeybatı (−1 Batı, +1 Kuzey) ilerliyor.",
+        "prompt": "Düşey bileşen toplamı sıfır (2 − 3 + 1 = 0) olduğuna göre net yatay yer değiştirmeyi ($R_x$) 3 adımda hesaplayınız.",
+        "svgHtml": "<svg viewBox=\"0 0 680 265\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs>\n    <marker id=\"antBlue\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/></marker>\n    <marker id=\"antGreen\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#059669\"/></marker>\n    <marker id=\"antPurple\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#7c3aed\"/></marker>\n    <marker id=\"antRed\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#dc2626\"/></marker>\n  </defs>\n  <rect width=\"680\" height=\"265\" rx=\"14\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"2\"/>\n  <text x=\"340\" y=\"26\" text-anchor=\"middle\" fill=\"#0f172a\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"800\">Karınca M: Uç Uca Ekleme &amp; Dik Bileşenlerle Bileşke Yer Değiştirme</text>\n  <g stroke=\"#e2e8f0\" stroke-width=\"1.2\">\n    <line x1=\"80\" y1=\"45\" x2=\"80\" y2=\"225\"/><line x1=\"130\" y1=\"45\" x2=\"130\" y2=\"225\"/><line x1=\"180\" y1=\"45\" x2=\"180\" y2=\"225\"/>\n    <line x1=\"230\" y1=\"45\" x2=\"230\" y2=\"225\"/><line x1=\"280\" y1=\"45\" x2=\"280\" y2=\"225\"/><line x1=\"330\" y1=\"45\" x2=\"330\" y2=\"225\"/><line x1=\"380\" y1=\"45\" x2=\"380\" y2=\"225\"/>\n    <line x1=\"80\" y1=\"45\" x2=\"380\" y2=\"45\"/><line x1=\"80\" y1=\"90\" x2=\"380\" y2=\"90\"/><line x1=\"80\" y1=\"135\" x2=\"380\" y2=\"135\"/><line x1=\"80\" y1=\"180\" x2=\"380\" y2=\"180\"/><line x1=\"80\" y1=\"225\" x2=\"380\" y2=\"225\"/>\n  </g>\n  <circle cx=\"130\" cy=\"180\" r=\"6\" fill=\"#0f172a\"/>\n  <line x1=\"130\" y1=\"180\" x2=\"226\" y2=\"94\" stroke=\"#2563eb\" stroke-width=\"4\" marker-end=\"url(#antBlue)\"/>\n  <line x1=\"230\" y1=\"90\" x2=\"376\" y2=\"221\" stroke=\"#059669\" stroke-width=\"4\" marker-end=\"url(#antGreen)\"/>\n  <line x1=\"380\" y1=\"225\" x2=\"334\" y2=\"184\" stroke=\"#7c3aed\" stroke-width=\"4\" marker-end=\"url(#antPurple)\"/>\n  <line x1=\"130\" y1=\"180\" x2=\"324\" y2=\"180\" stroke=\"#dc2626\" stroke-width=\"5\" marker-end=\"url(#antRed)\"/>\n  <text x=\"155\" y=\"122\" fill=\"#1d4ed8\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\">2√2 KD</text>\n  <text x=\"320\" y=\"142\" fill=\"#047857\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\">3√2 GD</text>\n  <text x=\"360\" y=\"212\" fill=\"#6d28d9\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"800\">√2 KB</text>\n  <text x=\"230\" y=\"200\" text-anchor=\"middle\" fill=\"#b91c1c\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"800\">Bileşke R = 4 br Doğu</text>\n  <rect x=\"410\" y=\"55\" width=\"248\" height=\"175\" rx=\"12\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"2\"/>\n  <g font-family=\"sans-serif\" font-size=\"13\" fill=\"#0f172a\">\n    <text x=\"424\" y=\"82\" font-weight=\"800\" fill=\"#1e3a8a\">Bileşen Toplamı:</text>\n    <text x=\"424\" y=\"108\" font-weight=\"700\">1) 2√2 KD → +2 Doğu, +2 Kuzey</text>\n    <text x=\"424\" y=\"134\" font-weight=\"700\">2) 3√2 GD → +3 Doğu, −3 Güney</text>\n    <text x=\"424\" y=\"160\" font-weight=\"700\">3) √2 KB  → −1 Batı,  +1 Kuzey</text>\n    <line x1=\"422\" y1=\"174\" x2=\"644\" y2=\"174\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n    <text x=\"424\" y=\"196\" font-weight=\"800\" fill=\"#dc2626\">Rx = 2 + 3 − 1 = +4 br (Doğu)</text>\n    <text x=\"424\" y=\"218\" font-weight=\"800\" fill=\"#059669\">Ry = 2 − 3 + 1 = 0 br</text>\n  </g>\n</svg>",
+        "formulaTemplate": "R_x = {{f1}} + {{f2}} − {{f3}}",
+        "formulaTiles": [
+          "x1",
+          "x2",
+          "x3",
+          "y1"
+        ],
+        "formulaSlots": [
+          {
+            "key": "f1",
+            "answer": "x1"
+          },
+          {
+            "key": "f2",
+            "answer": "x2"
+          },
+          {
+            "key": "f3",
+            "answer": "x3"
+          }
+        ],
+        "subTemplate": "R_x = {{s1}} + {{s2}} − {{s3}}",
+        "subBoxes": [
+          {
+            "key": "s1",
+            "answer": 2
+          },
+          {
+            "key": "s2",
+            "answer": 3
+          },
+          {
+            "key": "s3",
+            "answer": 1
+          }
+        ],
+        "finalPrefix": "R_x =",
+        "allowSign": true,
+        "finalAnswer": 4,
+        "tolerance": 0.1,
+        "units": [
+          "m/s",
+          "br",
+          "N",
+          "s"
+        ],
+        "unitAnswer": "br",
+        "modelAnswer": "R_x = 2 + 3 − 1 = +4 br (Doğu), R_y = 0 → Net yer değiştirme 4 br Doğu."
+      }
+    },
+    {
+      "id": "G9-2B-P03",
+      "badge": "Senaryo Pratik 3",
+      "title": "Dik İki Kuvvetin Bileşkesi (6–8–10)",
+      "funIntro": "Doğu'ya 8 N ve Kuzey'e 6 N kuvvetlerin bileşkesini Pisagor ile bul!",
+      "svgHtml": "<svg viewBox=\"0 0 680 245\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs>\n    <marker id=\"m345a\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/></marker>\n    <marker id=\"m345b\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#059669\"/></marker>\n    <marker id=\"m345r\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#dc2626\"/></marker>\n  </defs>\n  <rect width=\"680\" height=\"245\" rx=\"14\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"2\"/>\n  <text x=\"340\" y=\"28\" text-anchor=\"middle\" fill=\"#0f172a\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"800\">Dik Bileşenli İki Kuvvetin Bileşkesi (Pisagor: R² = Fx² + Fy²)</text>\n  <line x1=\"120\" y1=\"195\" x2=\"360\" y2=\"195\" stroke=\"#2563eb\" stroke-width=\"5\" marker-end=\"url(#m345a)\"/>\n  <line x1=\"364\" y1=\"195\" x2=\"364\" y2=\"75\" stroke=\"#059669\" stroke-width=\"5\" marker-end=\"url(#m345b)\"/>\n  <line x1=\"120\" y1=\"195\" x2=\"358\" y2=\"78\" stroke=\"#dc2626\" stroke-width=\"5.5\" marker-end=\"url(#m345r)\"/>\n  <rect x=\"346\" y=\"177\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2\"/>\n  <text x=\"240\" y=\"220\" text-anchor=\"middle\" fill=\"#1d4ed8\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"800\">Fx = 8 N (Doğu)</text>\n  <text x=\"435\" y=\"140\" text-anchor=\"middle\" fill=\"#047857\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"800\">Fy = 6 N (Kuzey)</text>\n  <text x=\"215\" y=\"120\" text-anchor=\"middle\" fill=\"#b91c1c\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"800\">R = 10 N</text>\n  <rect x=\"495\" y=\"68\" width=\"160\" height=\"120\" rx=\"12\" fill=\"#eff6ff\" stroke=\"#3b82f6\" stroke-width=\"2\"/>\n  <text x=\"575\" y=\"102\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"800\">R² = 8² + 6²</text>\n  <text x=\"575\" y=\"132\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"800\">R² = 64 + 36 = 100</text>\n  <text x=\"575\" y=\"164\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"900\">R = 10 N</text>\n</svg>",
+      "activity": {
+        "type": "stepProof3",
+        "title": "3 Adımlı Çözüm — Dik Bileşenli Bileşke",
+        "story": "Bir cisme aynı anda Doğu yönünde 8 N ve Kuzey yönünde 6 N büyüklüğünde iki dik kuvvet etki ediyor.",
+        "prompt": "Bileşke kuvvetin karesi ($R^2 = F_x^2 + F_y^2$) üzerinden bileşke büyüklüğünü ($R$) 3 adımda hesaplayınız.",
+        "svgHtml": "<svg viewBox=\"0 0 680 245\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs>\n    <marker id=\"m345a\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/></marker>\n    <marker id=\"m345b\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#059669\"/></marker>\n    <marker id=\"m345r\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#dc2626\"/></marker>\n  </defs>\n  <rect width=\"680\" height=\"245\" rx=\"14\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"2\"/>\n  <text x=\"340\" y=\"28\" text-anchor=\"middle\" fill=\"#0f172a\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"800\">Dik Bileşenli İki Kuvvetin Bileşkesi (Pisagor: R² = Fx² + Fy²)</text>\n  <line x1=\"120\" y1=\"195\" x2=\"360\" y2=\"195\" stroke=\"#2563eb\" stroke-width=\"5\" marker-end=\"url(#m345a)\"/>\n  <line x1=\"364\" y1=\"195\" x2=\"364\" y2=\"75\" stroke=\"#059669\" stroke-width=\"5\" marker-end=\"url(#m345b)\"/>\n  <line x1=\"120\" y1=\"195\" x2=\"358\" y2=\"78\" stroke=\"#dc2626\" stroke-width=\"5.5\" marker-end=\"url(#m345r)\"/>\n  <rect x=\"346\" y=\"177\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2\"/>\n  <text x=\"240\" y=\"220\" text-anchor=\"middle\" fill=\"#1d4ed8\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"800\">Fx = 8 N (Doğu)</text>\n  <text x=\"435\" y=\"140\" text-anchor=\"middle\" fill=\"#047857\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"800\">Fy = 6 N (Kuzey)</text>\n  <text x=\"215\" y=\"120\" text-anchor=\"middle\" fill=\"#b91c1c\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"800\">R = 10 N</text>\n  <rect x=\"495\" y=\"68\" width=\"160\" height=\"120\" rx=\"12\" fill=\"#eff6ff\" stroke=\"#3b82f6\" stroke-width=\"2\"/>\n  <text x=\"575\" y=\"102\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"800\">R² = 8² + 6²</text>\n  <text x=\"575\" y=\"132\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"800\">R² = 64 + 36 = 100</text>\n  <text x=\"575\" y=\"164\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"900\">R = 10 N</text>\n</svg>",
+        "formulaTemplate": "R² = {{f1}} + {{f2}}",
+        "formulaTiles": [
+          "Fx²",
+          "Fy²",
+          "m·g",
+          "Δt"
+        ],
+        "formulaSlots": [
+          {
+            "key": "f1",
+            "answer": "Fx²"
+          },
+          {
+            "key": "f2",
+            "answer": "Fy²"
+          }
+        ],
+        "subTemplate": "R² = {{s1}} + {{s2}}",
+        "subBoxes": [
+          {
+            "key": "s1",
+            "answer": 64
+          },
+          {
+            "key": "s2",
+            "answer": 36
+          }
+        ],
+        "finalPrefix": "R =",
+        "allowSign": false,
+        "finalAnswer": 10,
+        "tolerance": 0.1,
+        "units": [
+          "m",
+          "s",
+          "N",
+          "kg"
+        ],
+        "unitAnswer": "N",
+        "modelAnswer": "R² = 8² + 6² = 64 + 36 = 100 → R = 10 N."
+      }
+    },
+    {
+      "id": "G9-2B-P04",
+      "badge": "Oyun",
+      "title": "Formül ve Vektör Kapısı (Equation Builder)",
+      "funIntro": "Sembol kartlarını yerleştirerek 6 Kuvvet ve Hareket kapısını aç!",
+      "activity": {
+        "type": "sandboxGame",
+        "title": "🧪 Formül ve Vektör Kapısı",
+        "subtitle": "9. Sınıf temel hareket ve vektör bağıntılarını kur!",
+        "src": "games/equation-builder.html?data=../data/games/g9-fiz-u2-eqbuilder.json"
+      }
+    }
+  ]
+}

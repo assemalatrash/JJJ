@@ -1,0 +1,81 @@
+{
+  "id": "g9-kim-u1-domino",
+  "unitKey": "G9-KIM-U1C",
+  "title": "⚡ Hızlı İyon & Orbital Dominosu (9. Sınıf Kimya)",
+  "subtitle": "45 saniyede atom, iyon ve orbital kurallarını doğru karşılıklarıyla eşleştir!",
+  "timeLimitSec": 45,
+  "pairs": [
+    {
+      "left": "₈O → O²⁻ İyonu",
+      "right": "1s² 2s² 2p⁶ (10 e⁻)",
+      "distractors": [
+        "1s² 2s² 2p⁴",
+        "1s² 2s² 2p²",
+        "1s² 2s² 2p⁶ 3s²"
+      ]
+    },
+    {
+      "left": "₁₃Al → Al³⁺ İyonu",
+      "right": "1s² 2s² 2p⁶ (Neon dizilimi)",
+      "distractors": [
+        "1s² 2s² 2p⁶ 3s² 3p¹",
+        "1s² 2s² 2p⁶ 3s² 3p⁴",
+        "1s² 2s²"
+      ]
+    },
+    {
+      "left": "₁₇Cl → Cl⁻ İyonu",
+      "right": "1s² 2s² 2p⁶ 3s² 3p⁶ (18 e⁻)",
+      "distractors": [
+        "1s² 2s² 2p⁶ 3s² 3p⁵",
+        "1s² 2s² 2p⁶",
+        "1s² 2s² 2p⁶ 3s² 3p⁴"
+      ]
+    },
+    {
+      "left": "₁₉K → K⁺ İyonu",
+      "right": "1s² 2s² 2p⁶ 3s² 3p⁶ (Argon dizilimi)",
+      "distractors": [
+        "1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹",
+        "1s² 2s² 2p⁶",
+        "1s² 2s² 2p⁶ 3s² 3p⁶ 4s²"
+      ]
+    },
+    {
+      "left": "Aufbau İlkesi",
+      "right": "En düşük enerjili orbital önce dolar",
+      "distractors": [
+        "Aynı spinli iki e⁻ yerleşir",
+        "Eş enerjili orbitaller boş kalır",
+        "Önce 2p sonra 1s dolar"
+      ]
+    },
+    {
+      "left": "Pauli Dışlama İlkesi",
+      "right": "Bir orbitalde en fazla 2 zıt spinli e⁻",
+      "distractors": [
+        "Bir orbitalde 3 e⁻ bulunur",
+        "Elektronlar aynı spinli olur",
+        "Sadece p orbitalleri dolar"
+      ]
+    },
+    {
+      "left": "Hund Kuralı",
+      "right": "Eş enerjili orbitallere önce birer aynı spinli e⁻",
+      "distractors": [
+        "İlk orbital çiftlenmeden geçilmez",
+        "Zıt spinli tek e⁻ yerleşir",
+        "1s orbitali en son dolar"
+      ]
+    },
+    {
+      "left": "₁₄Si Periyodik Yeri",
+      "right": "3. Periyot, 4A (14. Grup), p-Bloku",
+      "distractors": [
+        "4. Periyot, 7B, d-Bloku",
+        "3. Periyot, 2A, s-Bloku",
+        "2. Periyot, 4A, p-Bloku"
+      ]
+    }
+  ]
+}

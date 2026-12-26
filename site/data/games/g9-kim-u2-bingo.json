@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "6.2",
+  "gameType": "concept_bingo",
+  "unitKey": "G9-KIM-U2A",
+  "title": "Kimya Kavram Bingosu (3×3 Atom & Bağlar)",
+  "subtitle": "İpucunu oku, kartındaki doğru kimya kavramına dokun — 3'lü sırayla BİNGO kazan!",
+  "simLink": "https://phet.colorado.edu/sims/html/molecule-polarity/latest/molecule-polarity_tr.html",
+  "simLabel": "🔬 PhET Molekül Polarlığı",
+  "items": [
+    {
+      "id": "C1",
+      "label": "Aufbau İlkesi",
+      "clue": "Elektronların orbitallere en düşük enerjiliden başlanarak (1s < 2s < 2p) yerleşmesini açıklayan kuraldır."
+    },
+    {
+      "id": "C2",
+      "label": "Pauli İlkesi",
+      "clue": "Bir orbitalde en fazla 2 elektronun zıt spinli (↑↓) olarak bulunabileceğini belirten ilkedir."
+    },
+    {
+      "id": "C3",
+      "label": "Hund Kuralı",
+      "clue": "Eş enerjili orbitallere (ör. üç 2p orbitali) elektronların önce birer birer ve aynı spinle yerleşmesidir."
+    },
+    {
+      "id": "C4",
+      "label": "Atom Yarıçapı",
+      "clue": "Aynı periyotta soldan sağa çekirdek yükü arttığı için azalan, aynı grupta yukarıdan aşağı katman sayısı arttığı için artan özelliktir."
+    },
+    {
+      "id": "C5",
+      "label": "İyonlaşma Enerjisi",
+      "clue": "Gaz hâlindeki nötr bir atomdan 1 elektron koparmak için gereken minimum enerjidir (kJ/mol)."
+    },
+    {
+      "id": "C6",
+      "label": "Elektronegatiflik",
+      "clue": "Kimyasal bağdaki elektronları bir atomun kendine çekme gücünün ölçüsüdür; periyotta sağa doğru artar."
+    },
+    {
+      "id": "C7",
+      "label": "Metalik Bağ",
+      "clue": "Pozitif yüklü metal iyonları ile serbest hareket eden elektron denizi arasındaki elektrostatik çekim kuvvetidir."
+    },
+    {
+      "id": "C8",
+      "label": "İyonik Bağ",
+      "clue": "Elektron alışverişiyle oluşan zıt yüklü katyon ve anyonların elektrostatik çekimidir (NaCl, MgO)."
+    },
+    {
+      "id": "C9",
+      "label": "Kovalent Bağ",
+      "clue": "Ametal atomlarının (ör. H₂) elektron bulutlarını örtüştürüp elektronlarını ortaklaşa kullanmasıyla oluşan bağdır."
+    }
+  ]
+}

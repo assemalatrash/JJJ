@@ -1,0 +1,144 @@
+{
+  "meta": {
+    "unitKey": "G9-FIZ-U2B",
+    "grade": "9",
+    "subjectId": "FIZ",
+    "subject": "Fizik",
+    "subjectName": "Fizik",
+    "lang": "tr",
+    "title": "2.3 Vektörler, Uç Uca Ekleme ve Dik Bileşenler",
+    "unitTitle": "2.3 Vektörler, Uç Uca Ekleme ve Dik Bileşenler",
+    "outcomeCode": "FİZ.9.2.3 • FİZ.9.2.4",
+    "theme": "Kuvvet ve Hareket",
+    "version": "8.0.0"
+  },
+  "slides": [
+    {
+      "id": "G9-2B-L01",
+      "badge": "Kavram 1",
+      "title": "Vektörün Özellikleri, Eşit ve Zıt Vektörler",
+      "curiosityHook": "Denizdeki 5 şamandıradan hangilerinin hız vektörleri eşit, hangilerininki birbirine zıttır?",
+      "bodyHtml": "<p>Bir vektör; <strong>başlangıç noktası</strong>, <strong>doğrultu</strong>, <strong>yön</strong> ve <strong>büyüklük (şiddet)</strong> ile tanımlanır.</p><div class='math-step'><strong>Eşit Vektörler:</strong> Yönleri ve büyüklükleri aynıdır $\\Rightarrow \\vec{v}_K = \\vec{v}_M$ ($+6\\text{ m/s}$ Kuzey).</div><div class='math-step'><strong>Zıt Vektörler:</strong> Büyüklükleri eşit, yönleri zıttır $\\Rightarrow \\vec{v}_K = -\\vec{v}_L$ ($+6\\text{ m/s}$ ve $-6\\text{ m/s}$).</div>",
+      "svgHtml": "<svg viewBox=\"0 0 680 260\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs>\n    <marker id=\"arrN\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/></marker>\n    <marker id=\"arrS\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#dc2626\"/></marker>\n  </defs>\n  <rect width=\"680\" height=\"260\" rx=\"14\" fill=\"#eff6ff\" stroke=\"#93c5fd\" stroke-width=\"2\"/>\n  <text x=\"340\" y=\"26\" text-anchor=\"middle\" fill=\"#0f172a\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"800\">Deniz Şamandıraları Hız Vektörleri (1 br = 3 m/s • Kuzey +, Güney −)</text>\n  <line x1=\"40\" y1=\"138\" x2=\"640\" y2=\"138\" stroke=\"#64748b\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/>\n  <text x=\"58\" y=\"54\" fill=\"#1d4ed8\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\">▲ Kuzey (+)</text>\n  <text x=\"58\" y=\"242\" fill=\"#b91c1c\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\">▼ Güney (−)</text>\n  <g font-family=\"sans-serif\" text-anchor=\"middle\" font-weight=\"800\">\n    <circle cx=\"150\" cy=\"138\" r=\"7\" fill=\"#0f172a\"/>\n    <line x1=\"150\" y1=\"138\" x2=\"150\" y2=\"68\" stroke=\"#2563eb\" stroke-width=\"5\" marker-end=\"url(#arrN)\"/>\n    <text x=\"150\" y=\"54\" fill=\"#1d4ed8\" font-size=\"14\">K: +6 m/s (2 br)</text>\n\n    <circle cx=\"255\" cy=\"138\" r=\"7\" fill=\"#0f172a\"/>\n    <line x1=\"255\" y1=\"138\" x2=\"255\" y2=\"208\" stroke=\"#dc2626\" stroke-width=\"5\" marker-end=\"url(#arrS)\"/>\n    <text x=\"255\" y=\"232\" fill=\"#b91c1c\" font-size=\"14\">L: −6 m/s (2 br)</text>\n\n    <circle cx=\"360\" cy=\"138\" r=\"7\" fill=\"#0f172a\"/>\n    <line x1=\"360\" y1=\"138\" x2=\"360\" y2=\"68\" stroke=\"#2563eb\" stroke-width=\"5\" marker-end=\"url(#arrN)\"/>\n    <text x=\"360\" y=\"54\" fill=\"#1d4ed8\" font-size=\"14\">M: +6 m/s (2 br)</text>\n\n    <circle cx=\"465\" cy=\"138\" r=\"7\" fill=\"#0f172a\"/>\n    <line x1=\"465\" y1=\"138\" x2=\"465\" y2=\"103\" stroke=\"#2563eb\" stroke-width=\"5\" marker-end=\"url(#arrN)\"/>\n    <text x=\"465\" y=\"90\" fill=\"#1d4ed8\" font-size=\"14\">N: +3 m/s (1 br)</text>\n\n    <circle cx=\"575\" cy=\"138\" r=\"7\" fill=\"#0f172a\"/>\n    <line x1=\"575\" y1=\"138\" x2=\"575\" y2=\"240\" stroke=\"#dc2626\" stroke-width=\"5\" marker-end=\"url(#arrS)\"/>\n    <text x=\"575\" y=\"122\" fill=\"#b91c1c\" font-size=\"14\">P: −9 m/s (3 br)</text>\n  </g>\n</svg>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Şekildeki deniz şamandıralarına göre aşağıdakilerden hangisi DOĞRUDUR?",
+        "options": [
+          "v_K = v_M ve v_K = −v_L",
+          "v_K = v_L ve v_N = v_P",
+          "v_L = v_M",
+          "v_P = +v_K"
+        ],
+        "answer": 0,
+        "explanation": "K ve M'nin ikisi de Kuzey'e 6 m/s olduğundan eşittir; L Güney'e 6 m/s olduğundan K'nin zıt vektörüdür."
+      }
+    },
+    {
+      "id": "G9-2B-L02",
+      "badge": "Kavram 2",
+      "title": "Vektörün Gerçek Sayı ile Çarpımı",
+      "curiosityHook": "Bir vektörü negatif bir gerçek sayıyla çarparsak yönüne ve uzunluğuna ne olur?",
+      "bodyHtml": "<p>Bir $\\vec{A}$ vektörü pozitif bir $k$ sayısıyla çarpıldığında yönü değişmez, büyüklüğü $k$ katına çıkar. Negatif bir sayı ile çarpıldığında ise <strong>yönü ters döner</strong>!</p><div class='math-step'>$\\vec{v}_N = +3\\text{ m/s} = \\frac{1}{2}\\vec{v}_K$ (aynı yön, yarı büyüklük)</div><div class='math-step'>$\\vec{v}_P = -9\\text{ m/s} = -\\frac{3}{2}\\vec{v}_K$ (zıt yön, $1{,}5$ kat büyüklük)</div>",
+      "svgHtml": "<svg viewBox=\"0 0 680 260\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs>\n    <marker id=\"arrN\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/></marker>\n    <marker id=\"arrS\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#dc2626\"/></marker>\n  </defs>\n  <rect width=\"680\" height=\"260\" rx=\"14\" fill=\"#eff6ff\" stroke=\"#93c5fd\" stroke-width=\"2\"/>\n  <text x=\"340\" y=\"26\" text-anchor=\"middle\" fill=\"#0f172a\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"800\">Deniz Şamandıraları Hız Vektörleri (1 br = 3 m/s • Kuzey +, Güney −)</text>\n  <line x1=\"40\" y1=\"138\" x2=\"640\" y2=\"138\" stroke=\"#64748b\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/>\n  <text x=\"58\" y=\"54\" fill=\"#1d4ed8\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\">▲ Kuzey (+)</text>\n  <text x=\"58\" y=\"242\" fill=\"#b91c1c\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\">▼ Güney (−)</text>\n  <g font-family=\"sans-serif\" text-anchor=\"middle\" font-weight=\"800\">\n    <circle cx=\"150\" cy=\"138\" r=\"7\" fill=\"#0f172a\"/>\n    <line x1=\"150\" y1=\"138\" x2=\"150\" y2=\"68\" stroke=\"#2563eb\" stroke-width=\"5\" marker-end=\"url(#arrN)\"/>\n    <text x=\"150\" y=\"54\" fill=\"#1d4ed8\" font-size=\"14\">K: +6 m/s (2 br)</text>\n\n    <circle cx=\"255\" cy=\"138\" r=\"7\" fill=\"#0f172a\"/>\n    <line x1=\"255\" y1=\"138\" x2=\"255\" y2=\"208\" stroke=\"#dc2626\" stroke-width=\"5\" marker-end=\"url(#arrS)\"/>\n    <text x=\"255\" y=\"232\" fill=\"#b91c1c\" font-size=\"14\">L: −6 m/s (2 br)</text>\n\n    <circle cx=\"360\" cy=\"138\" r=\"7\" fill=\"#0f172a\"/>\n    <line x1=\"360\" y1=\"138\" x2=\"360\" y2=\"68\" stroke=\"#2563eb\" stroke-width=\"5\" marker-end=\"url(#arrN)\"/>\n    <text x=\"360\" y=\"54\" fill=\"#1d4ed8\" font-size=\"14\">M: +6 m/s (2 br)</text>\n\n    <circle cx=\"465\" cy=\"138\" r=\"7\" fill=\"#0f172a\"/>\n    <line x1=\"465\" y1=\"138\" x2=\"465\" y2=\"103\" stroke=\"#2563eb\" stroke-width=\"5\" marker-end=\"url(#arrN)\"/>\n    <text x=\"465\" y=\"90\" fill=\"#1d4ed8\" font-size=\"14\">N: +3 m/s (1 br)</text>\n\n    <circle cx=\"575\" cy=\"138\" r=\"7\" fill=\"#0f172a\"/>\n    <line x1=\"575\" y1=\"138\" x2=\"575\" y2=\"240\" stroke=\"#dc2626\" stroke-width=\"5\" marker-end=\"url(#arrS)\"/>\n    <text x=\"575\" y=\"122\" fill=\"#b91c1c\" font-size=\"14\">P: −9 m/s (3 br)</text>\n  </g>\n</svg>",
+      "activity": {
+        "type": "numeric",
+        "prompt": "K şamandırasının hızı $+6\\text{ m/s}$ Kuzey ise $2\\vec{v}_K$ vektörünün büyüklüğü kaç m/s olur?",
+        "answer": 12,
+        "tolerance": 0.1,
+        "units": [
+          "m",
+          "m/s",
+          "N",
+          "s"
+        ],
+        "unitAnswer": "m/s",
+        "explanation": "2 × 6 m/s = 12 m/s (Kuzey yönünde)."
+      }
+    },
+    {
+      "id": "G9-2B-L03",
+      "badge": "PhET Laboratuvarı",
+      "title": "PhET: Vektör Toplama ve Bileşenler",
+      "curiosityHook": "Vektörleri sürükleyip uç uca ekle, «Toplam» ve «Bileşenler» kutularını açarak bileşkeyi canlı keşfet!",
+      "bodyHtml": "",
+      "externalLab": {
+        "provider": "PhET Colorado (Türkçe)",
+        "title": "Vektör Toplama (Vector Addition)",
+        "url": "https://phet.colorado.edu/sims/html/vector-addition/latest/vector-addition_tr.html",
+        "height": 470,
+        "missions": [
+          {
+            "type": "select",
+            "prompt": "Laboratuvarda Doğu'ya 8 br ve Kuzey'e 6 br iki dik vektörü topladığında bileşke vektörün büyüklüğü kaç br olur?",
+            "options": [
+              "14 br",
+              "10 br",
+              "2 br",
+              "48 br"
+            ],
+            "answer": "10 br"
+          },
+          {
+            "type": "select",
+            "prompt": "Aynı doğrultuda Doğu'ya 5 br ve Batı'ya 1 br iki vektörün bileşkesi hangi yönde kaç br olur?",
+            "options": [
+              "6 br Doğu",
+              "4 br Doğu",
+              "4 br Batı",
+              "0 br"
+            ],
+            "answer": "4 br Doğu"
+          }
+        ]
+      },
+      "activity": {
+        "type": "tf",
+        "prompt": "Uç uca ekleme yönteminde, vektörlerin eklenme sırası değiştirilse bile bileşke vektör değişmez.",
+        "answer": true,
+        "explanation": "Doğru! Vektör toplamada değişme özelliği vardır: A + B = B + A."
+      }
+    },
+    {
+      "id": "G9-2B-L04",
+      "badge": "Kavram 4",
+      "title": "Uç Uca Ekleme ve Dik Kartezyen Bileşenler",
+      "curiosityHook": "Çapraz yürüyen Karınca M'nin net yer değiştirmesini eksen bileşenlerine ayırarak kolayca bul!",
+      "bodyHtml": "<p>İki boyutta birden fazla vektörü toplarken her vektörü yatay ($x$: Doğu $+$, Batı $-$) ve düşey ($y$: Kuzey $+$, Güney $-$) bileşenlerine ayırmak en hatasız yoldur:</p><div class='math-step'>$R_x = 2 + 3 - 1 = +4\\text{ br}$ (Doğu)</div><div class='math-step'>$R_y = 2 - 3 + 1 = 0\\text{ br}$</div><div class='math-step'>$R = \\sqrt{R_x^2 + R_y^2} = \\sqrt{4^2 + 0^2} = 4\\text{ br}$ (Doğu)</div>",
+      "svgHtml": "<svg viewBox=\"0 0 680 265\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs>\n    <marker id=\"antBlue\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/></marker>\n    <marker id=\"antGreen\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#059669\"/></marker>\n    <marker id=\"antPurple\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#7c3aed\"/></marker>\n    <marker id=\"antRed\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#dc2626\"/></marker>\n  </defs>\n  <rect width=\"680\" height=\"265\" rx=\"14\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"2\"/>\n  <text x=\"340\" y=\"26\" text-anchor=\"middle\" fill=\"#0f172a\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"800\">Karınca M: Uç Uca Ekleme &amp; Dik Bileşenlerle Bileşke Yer Değiştirme</text>\n  <g stroke=\"#e2e8f0\" stroke-width=\"1.2\">\n    <line x1=\"80\" y1=\"45\" x2=\"80\" y2=\"225\"/><line x1=\"130\" y1=\"45\" x2=\"130\" y2=\"225\"/><line x1=\"180\" y1=\"45\" x2=\"180\" y2=\"225\"/>\n    <line x1=\"230\" y1=\"45\" x2=\"230\" y2=\"225\"/><line x1=\"280\" y1=\"45\" x2=\"280\" y2=\"225\"/><line x1=\"330\" y1=\"45\" x2=\"330\" y2=\"225\"/><line x1=\"380\" y1=\"45\" x2=\"380\" y2=\"225\"/>\n    <line x1=\"80\" y1=\"45\" x2=\"380\" y2=\"45\"/><line x1=\"80\" y1=\"90\" x2=\"380\" y2=\"90\"/><line x1=\"80\" y1=\"135\" x2=\"380\" y2=\"135\"/><line x1=\"80\" y1=\"180\" x2=\"380\" y2=\"180\"/><line x1=\"80\" y1=\"225\" x2=\"380\" y2=\"225\"/>\n  </g>\n  <circle cx=\"130\" cy=\"180\" r=\"6\" fill=\"#0f172a\"/>\n  <line x1=\"130\" y1=\"180\" x2=\"226\" y2=\"94\" stroke=\"#2563eb\" stroke-width=\"4\" marker-end=\"url(#antBlue)\"/>\n  <line x1=\"230\" y1=\"90\" x2=\"376\" y2=\"221\" stroke=\"#059669\" stroke-width=\"4\" marker-end=\"url(#antGreen)\"/>\n  <line x1=\"380\" y1=\"225\" x2=\"334\" y2=\"184\" stroke=\"#7c3aed\" stroke-width=\"4\" marker-end=\"url(#antPurple)\"/>\n  <line x1=\"130\" y1=\"180\" x2=\"324\" y2=\"180\" stroke=\"#dc2626\" stroke-width=\"5\" marker-end=\"url(#antRed)\"/>\n  <text x=\"155\" y=\"122\" fill=\"#1d4ed8\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\">2√2 KD</text>\n  <text x=\"320\" y=\"142\" fill=\"#047857\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\">3√2 GD</text>\n  <text x=\"360\" y=\"212\" fill=\"#6d28d9\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"800\">√2 KB</text>\n  <text x=\"230\" y=\"200\" text-anchor=\"middle\" fill=\"#b91c1c\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"800\">Bileşke R = 4 br Doğu</text>\n  <rect x=\"410\" y=\"55\" width=\"248\" height=\"175\" rx=\"12\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"2\"/>\n  <g font-family=\"sans-serif\" font-size=\"13\" fill=\"#0f172a\">\n    <text x=\"424\" y=\"82\" font-weight=\"800\" fill=\"#1e3a8a\">Bileşen Toplamı:</text>\n    <text x=\"424\" y=\"108\" font-weight=\"700\">1) 2√2 KD → +2 Doğu, +2 Kuzey</text>\n    <text x=\"424\" y=\"134\" font-weight=\"700\">2) 3√2 GD → +3 Doğu, −3 Güney</text>\n    <text x=\"424\" y=\"160\" font-weight=\"700\">3) √2 KB  → −1 Batı,  +1 Kuzey</text>\n    <line x1=\"422\" y1=\"174\" x2=\"644\" y2=\"174\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n    <text x=\"424\" y=\"196\" font-weight=\"800\" fill=\"#dc2626\">Rx = 2 + 3 − 1 = +4 br (Doğu)</text>\n    <text x=\"424\" y=\"218\" font-weight=\"800\" fill=\"#059669\">Ry = 2 − 3 + 1 = 0 br</text>\n  </g>\n</svg>",
+      "activity": {
+        "type": "numeric",
+        "prompt": "Karınca M'nin 3 hareketinin bileşke yer değiştirme büyüklüğü kaç birimdir?",
+        "answer": 4,
+        "tolerance": 0.1,
+        "units": [
+          "br",
+          "m/s",
+          "N",
+          "s"
+        ],
+        "unitAnswer": "br",
+        "explanation": "Yatayda net +4 br (Doğu), düşeyde net 0 br olduğundan bileşke 4 br Doğu'dur."
+      }
+    },
+    {
+      "id": "G9-2B-L05",
+      "badge": "Oyun",
+      "title": "Vektör Yön Kalkanı (Action 2D)",
+      "curiosityHook": "Gelen vektör görevlerine göre kalkanını doğru yöne döndür!",
+      "bodyHtml": "",
+      "activity": {
+        "type": "sandboxGame",
+        "title": "🛡️ Vektör Yön Kalkanı (9. Sınıf)",
+        "subtitle": "Aynı yönlü, zıt yönlü ve dik vektörleri kalkanla yakala!",
+        "src": "games/vector-shield.html?data=../data/games/g9-fiz-u2-vshield.json"
+      },
+      "ideaCards": [
+        {
+          "icon": "🛡️",
+          "title": "Vektör Kalkanı",
+          "text": "6 turda eşit, zıt ve dik vektör yönlerini ustaca hizala."
+        }
+      ]
+    }
+  ]
+}

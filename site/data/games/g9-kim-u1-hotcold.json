@@ -1,0 +1,48 @@
+{
+  "id": "g9-kim-u1-hotcold",
+  "unitKey": "G9-KIM-U1C",
+  "title": "🌡️ Sıcak–Soğuk Kimya Veri Tahmin Ölçeri",
+  "subtitle": "Atom yarıçapı (pm), kaynama/erime noktası (°C) ve H₂ bağ uzunluğunu tahmin et!",
+  "rounds": [
+    {
+      "id": 1,
+      "min": 50,
+      "max": 200,
+      "step": 2,
+      "unit": "pm",
+      "answer": 152,
+      "prompt": "2. periyodun ilk elementi olan ₃Li atomunun yarıçapı (pm) kaçtır? (İpucu: ₉F = 72 pm, ₁₁Na = 186 pm)",
+      "explanation": "₃Li atomunun yarıçapı 152 pm'dir. Aynı periyotta soldan sağa doğru çekirdek yükü arttığı için yarıçap 152 pm'den 72 pm'ye düşer."
+    },
+    {
+      "id": 2,
+      "min": 500,
+      "max": 3000,
+      "step": 25,
+      "unit": "°C",
+      "answer": 2525,
+      "prompt": "3 valans elektronlu Alüminyum (Al) metalinin kaynama noktası yaklaşık kaç °C'dir? (Na = 883 °C, Mg = 1090 °C)",
+      "explanation": "Alüminyumun kaynama noktası 2519 °C'dir (~2525 °C). Yüksek katyon yükü (+3) ve yoğun elektron denizi çok güçlü metalik bağ oluşturur."
+    },
+    {
+      "id": 3,
+      "min": 1000,
+      "max": 3500,
+      "step": 50,
+      "unit": "°C",
+      "answer": 2800,
+      "prompt": "Mg²⁺ ve O²⁻ iyonlarının güçlü elektrostatik çekimiyle oluşan MgO bileşiğinin erime noktası yaklaşık kaç °C'dir?",
+      "explanation": "MgO'nun erime noktası yaklaşık 2800 °C'dir. Yüksek iyon yükleri (+2 ve −2) iyonik bağı olağanüstü güçlendirir."
+    },
+    {
+      "id": 4,
+      "min": 30,
+      "max": 150,
+      "step": 2,
+      "unit": "pm",
+      "answer": 74,
+      "prompt": "İki hidrojen atomu kovalent bağ kurarak kararlı H₂ molekülünü oluşturduğunda çekirdekler arası denge uzaklığı kaç pm'dir?",
+      "explanation": "H₂ molekülünde elektron bulutları örtüştüğünde çekirdekler arası bağ uzunluğu 74 pm'dir."
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "unitKey": "G9-FIZ-U2D",
+    "grade": "9",
+    "subjectId": "FIZ",
+    "subject": "Fizik",
+    "subjectName": "Fizik",
+    "lang": "tr",
+    "title": "2.5 Hareketin Temel Kavramları, İvme & Hareket Türleri",
+    "unitTitle": "2.5 Hareketin Temel Kavramları, İvme & Hareket Türleri",
+    "outcomeCode": "FİZ.9.2.6 • FİZ.9.2.7",
+    "theme": "Kuvvet ve Hareket",
+    "version": "8.0.0"
+  },
+  "slides": [
+    {
+      "id": "G9-2D-L01",
+      "badge": "Kavram 1",
+      "title": "Konum, Alınan Yol ve Yer Değiştirme — Site Kuryesi",
+      "curiosityHook": "6 bloklu sitede 360 metre dolaşan kuryenin başlangıç ile bitiş noktası arası kuş uçuşu sadece 100 metre!",
+      "bodyHtml": "<p><strong>Alınan yol ($x$)</strong> cismin izlediği tüm yörüngenin toplam uzunluğudur (skaler). <strong>Yer değiştirme ($\\Delta\\vec{x} = \\vec{x}_{\\text{son}} - \\vec{x}_{\\text{ilk}}$)</strong> ise ilk konumdan son konuma çizilen en kısa yönlü vektördür.</p><div class='math-step'>Toplam alınan yol: $x = 60 + 65 + 30 + 50 + 30 + 65 + 60 = 360\\text{ m}$</div><div class='math-step'>Net yer değiştirme: $|\\Delta\\vec{x}| = \\sqrt{60^2 + 80^2} = \\sqrt{10000} = 100\\text{ m}$</div>",
+      "svgHtml": "<svg viewBox=\"0 0 680 265\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs>\n    <marker id=\"arrDisp\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#dc2626\"/></marker>\n  </defs>\n  <rect width=\"680\" height=\"265\" rx=\"14\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"2\"/>\n  <text x=\"340\" y=\"26\" text-anchor=\"middle\" fill=\"#0f172a\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"800\">6 Bloklu Site Kurye Parkuru (t = 20 s) — Alınan Yol vs Yer Değiştirme</text>\n  <g fill=\"#e2e8f0\" stroke=\"#94a3b8\" stroke-width=\"1.5\">\n    <rect x=\"70\" y=\"55\" width=\"75\" height=\"50\" rx=\"6\"/><rect x=\"175\" y=\"55\" width=\"75\" height=\"50\" rx=\"6\"/><rect x=\"280\" y=\"55\" width=\"75\" height=\"50\" rx=\"6\"/>\n    <rect x=\"70\" y=\"140\" width=\"75\" height=\"50\" rx=\"6\"/><rect x=\"175\" y=\"140\" width=\"75\" height=\"50\" rx=\"6\"/><rect x=\"280\" y=\"140\" width=\"75\" height=\"50\" rx=\"6\"/>\n  </g>\n  <path d=\"M 55 210 L 160 210 L 160 122 L 265 122 L 265 210 L 370 210 L 370 48 L 265 48\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\" stroke-dasharray=\"7 5\"/>\n  <line x1=\"55\" y1=\"210\" x2=\"260\" y2=\"52\" stroke=\"#dc2626\" stroke-width=\"5\" marker-end=\"url(#arrDisp)\"/>\n  <circle cx=\"55\" cy=\"210\" r=\"8\" fill=\"#16a34a\"/>\n  <text x=\"55\" y=\"234\" text-anchor=\"middle\" fill=\"#15803d\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\">K (Başlangıç)</text>\n  <circle cx=\"265\" cy=\"48\" r=\"8\" fill=\"#dc2626\"/>\n  <text x=\"265\" y=\"40\" text-anchor=\"middle\" fill=\"#b91c1c\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\">L (Varış)</text>\n  <text x=\"148\" y=\"116\" fill=\"#dc2626\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"800\">|KL| = 100 m</text>\n  <rect x=\"405\" y=\"48\" width=\"252\" height=\"192\" rx=\"12\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"2\"/>\n  <g font-family=\"sans-serif\" font-size=\"13\" fill=\"#0f172a\">\n    <text x=\"420\" y=\"76\" font-weight=\"800\" fill=\"#1d4ed8\">1) Toplam Alınan Yol (x):</text>\n    <text x=\"420\" y=\"98\" font-weight=\"700\">60+65+30+50+30+65+60 = 360 m</text>\n    <text x=\"420\" y=\"122\" font-weight=\"800\" fill=\"#059669\">Ortalama Sürat = 360 / 20 = 18 m/s</text>\n    <line x1=\"418\" y1=\"138\" x2=\"644\" y2=\"138\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n    <text x=\"420\" y=\"164\" font-weight=\"800\" fill=\"#dc2626\">2) Yer Değiştirme (|KL|):</text>\n    <text x=\"420\" y=\"186\" font-weight=\"700\">√(60² + 80²) = √10000 = 100 m</text>\n    <text x=\"420\" y=\"212\" font-weight=\"800\" fill=\"#b91c1c\">Ortalama Hız = 100 / 20 = 5 m/s</text>\n  </g>\n</svg>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Bir hareketlinin aldığı yol ile yer değiştirme büyüklüğü hangi durumda birbirine EŞİT olur?",
+        "options": [
+          "Doğrusal bir yolda yön değiştirmeden tek yöne ilerlediğinde",
+          "Dairesel bir pistte tam tur attığında",
+          "Gidip başlangıç noktasına geri döndüğünde",
+          "Zikzak çizerek ilerlediğinde"
+        ],
+        "answer": 0,
+        "explanation": "Yalnızca doğrusal ve tek yönlü harekette alınan yol ile yer değiştirme büyüklüğü eşit olur."
+      }
+    },
+    {
+      "id": "G9-2D-L02",
+      "badge": "Kavram 2",
+      "title": "Ortalama Sürat ve Ortalama Hız Farkı",
+      "curiosityHook": "Aynı 20 saniyelik teslimatta kuryenin ortalama sürati 18 m/s iken ortalama hızı neden sadece 5 m/s?",
+      "bodyHtml": "<p>Sürat alınan yola, hız ise yer değiştirmeye bağlıdır:</p><div class='math-step'>Ortalama Sürat (skaler): $v_{\\text{ort}} = \\frac{x}{\\Delta t} = \\frac{360}{20} = 18\\text{ m/s}$</div><div class='math-step'>Ortalama Hız (vektörel): $|\\vec{v}_{\\text{ort}}| = \\frac{|\\Delta\\vec{x}|}{\\Delta t} = \\frac{100}{20} = 5\\text{ m/s}$</div>",
+      "svgHtml": "<svg viewBox=\"0 0 680 265\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs>\n    <marker id=\"arrDisp\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#dc2626\"/></marker>\n  </defs>\n  <rect width=\"680\" height=\"265\" rx=\"14\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"2\"/>\n  <text x=\"340\" y=\"26\" text-anchor=\"middle\" fill=\"#0f172a\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"800\">6 Bloklu Site Kurye Parkuru (t = 20 s) — Alınan Yol vs Yer Değiştirme</text>\n  <g fill=\"#e2e8f0\" stroke=\"#94a3b8\" stroke-width=\"1.5\">\n    <rect x=\"70\" y=\"55\" width=\"75\" height=\"50\" rx=\"6\"/><rect x=\"175\" y=\"55\" width=\"75\" height=\"50\" rx=\"6\"/><rect x=\"280\" y=\"55\" width=\"75\" height=\"50\" rx=\"6\"/>\n    <rect x=\"70\" y=\"140\" width=\"75\" height=\"50\" rx=\"6\"/><rect x=\"175\" y=\"140\" width=\"75\" height=\"50\" rx=\"6\"/><rect x=\"280\" y=\"140\" width=\"75\" height=\"50\" rx=\"6\"/>\n  </g>\n  <path d=\"M 55 210 L 160 210 L 160 122 L 265 122 L 265 210 L 370 210 L 370 48 L 265 48\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\" stroke-dasharray=\"7 5\"/>\n  <line x1=\"55\" y1=\"210\" x2=\"260\" y2=\"52\" stroke=\"#dc2626\" stroke-width=\"5\" marker-end=\"url(#arrDisp)\"/>\n  <circle cx=\"55\" cy=\"210\" r=\"8\" fill=\"#16a34a\"/>\n  <text x=\"55\" y=\"234\" text-anchor=\"middle\" fill=\"#15803d\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\">K (Başlangıç)</text>\n  <circle cx=\"265\" cy=\"48\" r=\"8\" fill=\"#dc2626\"/>\n  <text x=\"265\" y=\"40\" text-anchor=\"middle\" fill=\"#b91c1c\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\">L (Varış)</text>\n  <text x=\"148\" y=\"116\" fill=\"#dc2626\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"800\">|KL| = 100 m</text>\n  <rect x=\"405\" y=\"48\" width=\"252\" height=\"192\" rx=\"12\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"2\"/>\n  <g font-family=\"sans-serif\" font-size=\"13\" fill=\"#0f172a\">\n    <text x=\"420\" y=\"76\" font-weight=\"800\" fill=\"#1d4ed8\">1) Toplam Alınan Yol (x):</text>\n    <text x=\"420\" y=\"98\" font-weight=\"700\">60+65+30+50+30+65+60 = 360 m</text>\n    <text x=\"420\" y=\"122\" font-weight=\"800\" fill=\"#059669\">Ortalama Sürat = 360 / 20 = 18 m/s</text>\n    <line x1=\"418\" y1=\"138\" x2=\"644\" y2=\"138\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n    <text x=\"420\" y=\"164\" font-weight=\"800\" fill=\"#dc2626\">2) Yer Değiştirme (|KL|):</text>\n    <text x=\"420\" y=\"186\" font-weight=\"700\">√(60² + 80²) = √10000 = 100 m</text>\n    <text x=\"420\" y=\"212\" font-weight=\"800\" fill=\"#b91c1c\">Ortalama Hız = 100 / 20 = 5 m/s</text>\n  </g>\n</svg>",
+      "activity": {
+        "type": "numeric",
+        "prompt": "Kuryenin 20 saniyede 100 m yer değiştirmesi durumunda ortalama hız büyüklüğü kaç m/s olur?",
+        "answer": 5,
+        "tolerance": 0.1,
+        "units": [
+          "m",
+          "s",
+          "m/s",
+          "m/s²"
+        ],
+        "unitAnswer": "m/s",
+        "explanation": "|v_ort| = 100 m / 20 s = 5 m/s."
+      }
+    },
+    {
+      "id": "G9-2D-L03",
+      "badge": "Kavram 3",
+      "title": "İvme Kavramı — Sokak Lambaları ve Hızlanan Otomobil",
+      "curiosityHook": "Durgun hâlden 10 saniyede 5 m/s hıza ulaşan otomobilin saniyedeki hız artışı (ivmesi) kaçtır?",
+      "bodyHtml": "<p>Birim zamandaki hız değişimine <strong>ivme ($\\vec{a}$)</strong> denir. Vektörel bir niceliktir ve SI birimi $\\text{m/s}^2$'dir:</p><div class='math-step'>$\\vec{a} = \\frac{\\Delta\\vec{v}}{\\Delta t} = \\frac{\\vec{v}_{\\text{son}} - \\vec{v}_{\\text{ilk}}}{\\Delta t}$</div><div class='math-step'>$a = \\frac{5 - 0}{10} = 0{,}5\\text{ m/s}^2$ (Batı yönünde hızlandığı için ivme yönü <strong>Batı</strong>)</div>",
+      "svgHtml": "<svg viewBox=\"0 0 680 245\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs>\n    <marker id=\"arrCarW\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#dc2626\"/></marker>\n  </defs>\n  <rect width=\"680\" height=\"245\" rx=\"14\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"2\"/>\n  <text x=\"340\" y=\"26\" text-anchor=\"middle\" fill=\"#0f172a\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"800\">Sokak Lambaları (5 m Aralıklı) — Batı'ya Hızlanan Otomobil (t = 10 s)</text>\n  <line x1=\"50\" y1=\"168\" x2=\"630\" y2=\"168\" stroke=\"#475569\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n  <g stroke=\"#64748b\" stroke-width=\"3\">\n    <line x1=\"90\" y1=\"168\" x2=\"90\" y2=\"76\"/><line x1=\"190\" y1=\"168\" x2=\"190\" y2=\"76\"/><line x1=\"290\" y1=\"168\" x2=\"290\" y2=\"76\"/>\n    <line x1=\"390\" y1=\"168\" x2=\"390\" y2=\"76\"/><line x1=\"490\" y1=\"168\" x2=\"490\" y2=\"76\"/><line x1=\"590\" y1=\"168\" x2=\"590\" y2=\"76\"/>\n  </g>\n  <g fill=\"#fde047\" stroke=\"#ca8a04\" stroke-width=\"2\">\n    <circle cx=\"90\" cy=\"72\" r=\"9\"/><circle cx=\"190\" cy=\"72\" r=\"9\"/><circle cx=\"290\" cy=\"72\" r=\"9\"/>\n    <circle cx=\"390\" cy=\"72\" r=\"9\"/><circle cx=\"490\" cy=\"72\" r=\"9\"/><circle cx=\"590\" cy=\"72\" r=\"9\"/>\n  </g>\n  <g font-family=\"sans-serif\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#1e293b\">\n    <text x=\"90\" y=\"54\">1. Lamba</text><text x=\"190\" y=\"54\">2. Lamba</text><text x=\"290\" y=\"54\">3. Lamba</text>\n    <text x=\"390\" y=\"54\">4. Lamba</text><text x=\"490\" y=\"54\">5. Lamba</text><text x=\"590\" y=\"54\">6. Lamba</text>\n    <text x=\"140\" y=\"188\" fill=\"#2563eb\">5 m</text><text x=\"240\" y=\"188\" fill=\"#2563eb\">5 m</text><text x=\"340\" y=\"188\" fill=\"#2563eb\">5 m</text>\n    <text x=\"440\" y=\"188\" fill=\"#2563eb\">5 m</text><text x=\"540\" y=\"188\" fill=\"#2563eb\">5 m</text>\n  </g>\n  <rect x=\"548\" y=\"138\" width=\"54\" height=\"24\" rx=\"6\" fill=\"#2563eb\"/>\n  <circle cx=\"560\" cy=\"164\" r=\"6\" fill=\"#0f172a\"/><circle cx=\"590\" cy=\"164\" r=\"6\" fill=\"#0f172a\"/>\n  <line x1=\"538\" y1=\"122\" x2=\"112\" y2=\"122\" stroke=\"#dc2626\" stroke-width=\"5\" marker-end=\"url(#arrCarW)\"/>\n  <text x=\"330\" y=\"112\" text-anchor=\"middle\" fill=\"#b91c1c\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"800\">← Batı Yönü: v_ilk = 0 → v_son = 5 m/s (Δt = 10 s • Toplam 25 m)</text>\n  <text x=\"340\" y=\"224\" text-anchor=\"middle\" fill=\"#047857\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"800\">İvme: a = (5 − 0) / 10 = 0,5 m/s² (Batı yönünde)</text>\n</svg>",
+      "activity": {
+        "type": "numeric",
+        "prompt": "Durgun hâlden harekete geçip 10 s'de Batı'ya 5 m/s hıza ulaşan otomobilin ivme büyüklüğü kaç m/s²'dir?",
+        "answer": 0.5,
+        "tolerance": 0.05,
+        "units": [
+          "m/s",
+          "m/s²",
+          "m",
+          "N"
+        ],
+        "unitAnswer": "m/s²",
+        "explanation": "a = (5 − 0) / 10 = 0,5 m/s² (Batı yönünde)."
+      }
+    },
+    {
+      "id": "G9-2D-L04",
+      "badge": "Kavram 4",
+      "title": "Hareket Türleri: Öteleme, Dönme ve Titreşim",
+      "curiosityHook": "Yolda ilerleyen bir bisikletin tekerleği tek bir hareket mi yapar, yoksa iki hareketi birden mi?",
+      "bodyHtml": "<p>Doğadaki hareketler üç temel türde (veya bunların birleşimi olan bileşik hareketlerde) sınıflandırılır:</p><div class='math-step'><strong>Öteleme:</strong> Düz yolda kayan kızak veya tren • <strong>Dönme:</strong> Saat yelkovanı, dönme dolap</div><div class='math-step'><strong>Titreşim:</strong> Gitar teli, salıncak • <strong>Bileşik:</strong> Yuvarlanan tekerlek (Öteleme + Dönme)</div>",
+      "svgHtml": "<svg viewBox=\"0 0 680 235\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"680\" height=\"235\" rx=\"14\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"2\"/>\n  <text x=\"340\" y=\"28\" text-anchor=\"middle\" fill=\"#0f172a\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"800\">Temel Hareket Türleri (FİZ.9.2.7)</text>\n  <g font-family=\"sans-serif\" text-anchor=\"middle\">\n    <rect x=\"24\" y=\"48\" width=\"196\" height=\"164\" rx=\"12\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n    <text x=\"122\" y=\"78\" fill=\"#1e3a8a\" font-size=\"15\" font-weight=\"800\">1. Öteleme Hareketi</text>\n    <text x=\"122\" y=\"110\" fill=\"#0f172a\" font-size=\"13\" font-weight=\"700\">Tüm noktalar aynı yön ve</text>\n    <text x=\"122\" y=\"130\" fill=\"#0f172a\" font-size=\"13\" font-weight=\"700\">miktarda yer değiştirir.</text>\n    <text x=\"122\" y=\"166\" fill=\"#1d4ed8\" font-size=\"12.5\" font-weight=\"800\">Örn: Düz rayda tren,</text>\n    <text x=\"122\" y=\"186\" fill=\"#1d4ed8\" font-size=\"12.5\" font-weight=\"800\">kaydıraktan kayan çocuk</text>\n\n    <rect x=\"242\" y=\"48\" width=\"196\" height=\"164\" rx=\"12\" fill=\"#dcfce7\" stroke=\"#059669\" stroke-width=\"2\"/>\n    <text x=\"340\" y=\"78\" fill=\"#065f46\" font-size=\"15\" font-weight=\"800\">2. Dönme Hareketi</text>\n    <text x=\"340\" y=\"110\" fill=\"#0f172a\" font-size=\"13\" font-weight=\"700\">Sabit bir eksen etrafında</text>\n    <text x=\"340\" y=\"130\" fill=\"#0f172a\" font-size=\"13\" font-weight=\"700\">çembersel hareket.</text>\n    <text x=\"340\" y=\"166\" fill=\"#047857\" font-size=\"12.5\" font-weight=\"800\">Örn: Dönme dolap,</text>\n    <text x=\"340\" y=\"186\" fill=\"#047857\" font-size=\"12.5\" font-weight=\"800\">saat yelkovanı, topaç</text>\n\n    <rect x=\"460\" y=\"48\" width=\"196\" height=\"164\" rx=\"12\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2\"/>\n    <text x=\"558\" y=\"78\" fill=\"#92400e\" font-size=\"15\" font-weight=\"800\">3. Titreşim Hareketi</text>\n    <text x=\"558\" y=\"110\" fill=\"#0f172a\" font-size=\"13\" font-weight=\"700\">Denge konumu etrafında</text>\n    <text x=\"558\" y=\"130\" fill=\"#0f172a\" font-size=\"13\" font-weight=\"700\">gidip gelme (salınım).</text>\n    <text x=\"558\" y=\"166\" fill=\"#b45309\" font-size=\"12.5\" font-weight=\"800\">Örn: Gitar teli,</text>\n    <text x=\"558\" y=\"186\" fill=\"#b45309\" font-size=\"12.5\" font-weight=\"800\">salıncak, diyapazon</text>\n  </g>\n</svg>",
+      "activity": {
+        "type": "tf",
+        "prompt": "Doğrusal yolda ilerleyen bir otomobilin dönen tekerleği hem öteleme hem dönme hareketini birlikte yapar.",
+        "answer": true,
+        "explanation": "Doğru! Tekerlek kendi ekseni etrafında dönerken aynı zamanda yol boyunca ötelenir (bileşik hareket)."
+      }
+    },
+    {
+      "id": "G9-2D-L05",
+      "badge": "Oyun",
+      "title": "Sıcak–Soğuk Hareket Tahmin Ölçeri",
+      "curiosityHook": "Sürat, hız ve yer değiştirme değerlerini ibre rehberliğiyle tam isabet tahmin et!",
+      "bodyHtml": "",
+      "activity": {
+        "type": "sandboxGame",
+        "title": "🌡️ Sıcak–Soğuk Tahmin Ölçeri",
+        "subtitle": "Site kuryesi ve sokak lambaları senaryolarında hızlı tahmin yap!",
+        "src": "games/hot-cold-gauge.html?data=../data/games/g9-fiz-u2-hotcold.json"
+      },
+      "ideaCards": [
+        {
+          "icon": "🌡️",
+          "title": "Sıcak–Soğuk Ölçer",
+          "text": "4 hareket senaryosunda doğru sayısal değeri yakala."
+        }
+      ]
+    }
+  ]
+}

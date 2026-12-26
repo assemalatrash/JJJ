@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "6.2",
+  "gameType": "concept_bingo",
+  "unitKey": "G9-FIZ-U2C",
+  "title": "Kavram Bingosu (3×3 Kuvvet & Hareket)",
+  "subtitle": "İpucunu oku, kartındaki doğru fizik kavramına dokun — 3'lü sırayla BİNGO kazan!",
+  "simLink": "https://phet.colorado.edu/sims/html/forces-and-motion-basics/latest/forces-and-motion-basics_tr.html",
+  "simLabel": "🔬 PhET Kuvvetler ve Hareket",
+  "items": [
+    {
+      "id": "B1",
+      "label": "KISA MUZ",
+      "clue": "SI sistemindeki 7 temel niceliği (Kütle, Işık şiddeti, Sıcaklık, Akım, Madde miktarı, Uzunluk, Zaman) hatırlatan kodlamadır."
+    },
+    {
+      "id": "B2",
+      "label": "Güçlü Nükleer",
+      "clue": "Doğadaki en şiddetli temel kuvvettir; atom çekirdeğindeki proton ve nötronları bir arada tutar."
+    },
+    {
+      "id": "B3",
+      "label": "Zayıf Nükleer",
+      "clue": "En kısa menzilli temel kuvvettir; kararsız çekirdeklerin radyoaktif bozunmasından sorumludur."
+    },
+    {
+      "id": "B4",
+      "label": "Elektromanyetik",
+      "clue": "Hem itme hem çekme özelliği gösteren, sonsuz menzilli kuvvettir (pusula, statik elektrik, maglev)."
+    },
+    {
+      "id": "B5",
+      "label": "Kütle Çekim",
+      "clue": "Doğadaki en zayıf temel kuvvettir; menzili sonsuzdur ve yalnızca çekme uygular (gezegenler, gelgit)."
+    },
+    {
+      "id": "B6",
+      "label": "Yer Değiştirme",
+      "clue": "İlk konumdan son konuma çizilen en kısa yönlü doğru parçasıdır ($\\Delta\\vec{x}$)."
+    },
+    {
+      "id": "B7",
+      "label": "Ortalama Sürat",
+      "clue": "Toplam alınan yolun geçen süreye bölünmesiyle bulunan skaler büyüklüktür."
+    },
+    {
+      "id": "B8",
+      "label": "İvme (a)",
+      "clue": "Birim zamandaki hız değişimidir; vektöreldir ve SI birimi $\\text{m/s}^2$'dir."
+    },
+    {
+      "id": "B9",
+      "label": "Titreşim Hareketi",
+      "clue": "Bir cismin sabit bir denge konumu etrafında gidip gelme hareketidir (gitar teli, salıncak)."
+    }
+  ]
+}

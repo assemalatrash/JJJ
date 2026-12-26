@@ -1,0 +1,97 @@
+{
+  "meta": {
+    "unitKey": "G9-KIM-U1C",
+    "grade": "9",
+    "subjectId": "KIM",
+    "subject": "Kimya",
+    "subjectName": "Kimya",
+    "lang": "tr",
+    "title": "1.2 İyon Oluşumu ve Periyodik Özellikler",
+    "unitTitle": "1.2 İyon Oluşumu ve Periyodik Özellikler",
+    "outcomeCode": "KİM.9.1.7 • KİM.9.1.8",
+    "theme": "Etkileşim",
+    "version": "9.0.0"
+  },
+  "slides": [
+    {
+      "id": "g9kim1c_l1",
+      "badge": "1 / 5 • İyon Oluşumu",
+      "title": "Katyon, Anyon ve Soy Gaz Kararlılığı",
+      "curiosityHook": "Maden suyundaki Na⁺, Mg²⁺ ve diş macunundaki F⁻ iyonları nasıl oluşur?",
+      "bodyHtml": "<p>Atomlar kararlı hâle (en yakın <strong>soy gaz elektron dizilimine</strong>) ulaşmak için elektron verir veya alır:</p><ul><li><strong>Katyon (+):</strong> Metaller son katmandaki elektronlarını vererek pozitif yüklü iyon oluşturur ($_{13}\\text{Al} \\rightarrow \\text{Al}^{3+} + 3e^-$; $_{19}\\text{K} \\rightarrow \\text{K}^+ + e^-$).</li><li><strong>Anyon (−):</strong> Ametaller elektron alarak negatif yüklü iyon oluşturur ($_{8}\\text{O} + 2e^- \\rightarrow \\text{O}^{2-}$; $_{17}\\text{Cl} + e^- \\rightarrow \\text{Cl}^-$).</li></ul>",
+      "svgHtml": "<svg viewBox=\"0 0 640 215\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0f172a;border-radius:14px;\">\n  <text x=\"320\" y=\"26\" text-anchor=\"middle\" fill=\"#bae6fd\" font-size=\"14\" font-weight=\"800\" font-family=\"system-ui,sans-serif\">İyon Oluşumu: Soy Gaz Elektron Dizilimine Ulaşma (Maden Suyu &amp; Diş Macunu)</text>\n  <g transform=\"translate(24,46)\">\n    <rect x=\"0\" y=\"0\" width=\"286\" height=\"148\" rx=\"12\" fill=\"#064e3b\" fill-opacity=\"0.55\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n    <text x=\"143\" y=\"24\" text-anchor=\"middle\" fill=\"#a7f3d0\" font-size=\"13\" font-weight=\"800\">Katyon Oluşumu (e⁻ Verir → + Yük)</text>\n    <text x=\"16\" y=\"54\" fill=\"#fff\" font-size=\"12.5\">• ₁₁Na → Na⁺ + e⁻  (1s² 2s² 2p⁶ • Ne)</text>\n    <text x=\"16\" y=\"80\" fill=\"#fff\" font-size=\"12.5\">• ₁₃Al → Al³⁺ + 3e⁻ (1s² 2s² 2p⁶ • Ne)</text>\n    <text x=\"16\" y=\"106\" fill=\"#fff\" font-size=\"12.5\">• ₁₉K → K⁺ + e⁻   (1s² 2s² 2p⁶ 3s² 3p⁶ • Ar)</text>\n    <text x=\"143\" y=\"134\" text-anchor=\"middle\" fill=\"#6ee7b7\" font-size=\"11.5\" font-weight=\"700\">Metaller son katmandaki e⁻ vererek kararlı olur</text>\n  </g>\n  <g transform=\"translate(330,46)\">\n    <rect x=\"0\" y=\"0\" width=\"286\" height=\"148\" rx=\"12\" fill=\"#4c1d95\" fill-opacity=\"0.55\" stroke=\"#c4b5fd\" stroke-width=\"1.5\"/>\n    <text x=\"143\" y=\"24\" text-anchor=\"middle\" fill=\"#ddd6fe\" font-size=\"13\" font-weight=\"800\">Anyon Oluşumu (e⁻ Alır → − Yük)</text>\n    <text x=\"16\" y=\"54\" fill=\"#fff\" font-size=\"12.5\">• ₉F + e⁻ → F⁻    (1s² 2s² 2p⁶ • Ne)</text>\n    <text x=\"16\" y=\"80\" fill=\"#fff\" font-size=\"12.5\">• ₈O + 2e⁻ → O²⁻  (1s² 2s² 2p⁶ • Ne)</text>\n    <text x=\"16\" y=\"106\" fill=\"#fff\" font-size=\"12.5\">• ₁₇Cl + e⁻ → Cl⁻ (1s² 2s² 2p⁶ 3s² 3p⁶ • Ar)</text>\n    <text x=\"143\" y=\"134\" text-anchor=\"middle\" fill=\"#e9d5ff\" font-size=\"11.5\" font-weight=\"700\">Ametaller e⁻ alarak en yakın soy gaza benzer</text>\n  </g>\n</svg>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "₁₃Al atomu soy gaz elektron dizilimine ulaştığında oluşan iyonun sembolü ve elektron dizilimi hangisidir?",
+        "options": [
+          "Al³⁺ : 1s² 2s² 2p⁶",
+          "Al³⁻ : 1s² 2s² 2p⁶ 3s² 3p⁴",
+          "Al⁺ : 1s² 2s² 2p⁶ 3s²",
+          "Al²⁺ : 1s² 2s² 2p⁶ 3s¹"
+        ],
+        "answer": 0,
+        "explanation": "Alüminyum 3 valans elektronunu vererek Al³⁺ katyonu olur ve 10 elektronlu Neon (1s² 2s² 2p⁶) dizilimine ulaşır."
+      }
+    },
+    {
+      "id": "g9kim1c_l2",
+      "badge": "2 / 5 • Atom Yarıçapı",
+      "title": "Atom Yarıçapının Periyot ve Gruptaki Değişimi",
+      "curiosityHook": "Aynı periyotta elektron sayısı arttığı hâlde atom neden daha da küçülür?",
+      "bodyHtml": "<p>Atom yarıçapı iki temel etkene bağlıdır:</p><ul><li><strong>Aynı Periyotta Soldan Sağa:</strong> Katman sayısı sabit kalırken <strong>çekirdek yükü (proton sayısı)</strong> artar; çekirdek elektronları daha güçlü çeker ve atom yarıçapı <strong>azalır</strong> (ör. $_{3}\\text{Li}=152\\text{ pm} > _{9}\\text{F}=72\\text{ pm}$).</li><li><strong>Aynı Grupta Yukarıdan Aşağı:</strong> <strong>Katman (enerji düzeyi) sayısı</strong> arttığı için atom yarıçapı <strong>artar</strong> (ör. $_{3}\\text{Li}=152\\text{ pm} < _{11}\\text{Na}=186\\text{ pm}$).</li></ul>",
+      "svgHtml": "<svg viewBox=\"0 0 640 230\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0f172a;border-radius:14px;\">\n  <text x=\"320\" y=\"24\" text-anchor=\"middle\" fill=\"#fde68a\" font-size=\"14\" font-weight=\"800\" font-family=\"system-ui,sans-serif\">Atom Yarıçapı (pm): 2. Periyot (Li→F) &amp; 3. Periyot (Na→Cl)</text>\n  <text x=\"165\" y=\"46\" text-anchor=\"middle\" fill=\"#7dd3fc\" font-size=\"12\" font-weight=\"700\">2. Periyot (Soldan Sağa ↓)</text>\n  <rect x=\"35\" y=\"64\" width=\"32\" height=\"114\" rx=\"4\" fill=\"#38bdf8\"/><text x=\"51\" y=\"58\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11\">152</text><text x=\"51\" y=\"194\" text-anchor=\"middle\" fill=\"#bae6fd\" font-size=\"11.5\" font-weight=\"700\">₃Li</text>\n  <rect x=\"85\" y=\"94\" width=\"32\" height=\"84\" rx=\"4\" fill=\"#38bdf8\"/><text x=\"101\" y=\"88\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11\">112</text><text x=\"101\" y=\"194\" text-anchor=\"middle\" fill=\"#bae6fd\" font-size=\"11.5\" font-weight=\"700\">₄Be</text>\n  <rect x=\"135\" y=\"114\" width=\"32\" height=\"64\" rx=\"4\" fill=\"#38bdf8\"/><text x=\"151\" y=\"108\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11\">85</text><text x=\"151\" y=\"194\" text-anchor=\"middle\" fill=\"#bae6fd\" font-size=\"11.5\" font-weight=\"700\">₅B</text>\n  <rect x=\"185\" y=\"120\" width=\"32\" height=\"58\" rx=\"4\" fill=\"#38bdf8\"/><text x=\"201\" y=\"114\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11\">77</text><text x=\"201\" y=\"194\" text-anchor=\"middle\" fill=\"#bae6fd\" font-size=\"11.5\" font-weight=\"700\">₆C</text>\n  <rect x=\"235\" y=\"124\" width=\"32\" height=\"54\" rx=\"4\" fill=\"#f472b6\"/><text x=\"251\" y=\"118\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11\">72</text><text x=\"251\" y=\"194\" text-anchor=\"middle\" fill=\"#fbcfe8\" font-size=\"11.5\" font-weight=\"700\">₉F</text>\n  <text x=\"470\" y=\"46\" text-anchor=\"middle\" fill=\"#6ee7b7\" font-size=\"12\" font-weight=\"700\">3. Periyot (Soldan Sağa ↓)</text>\n  <rect x=\"345\" y=\"48\" width=\"34\" height=\"130\" rx=\"4\" fill=\"#10b981\"/><text x=\"362\" y=\"43\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11\">186</text><text x=\"362\" y=\"194\" text-anchor=\"middle\" fill=\"#a7f3d0\" font-size=\"11.5\" font-weight=\"700\">₁₁Na</text>\n  <rect x=\"405\" y=\"66\" width=\"34\" height=\"112\" rx=\"4\" fill=\"#10b981\"/><text x=\"422\" y=\"60\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11\">160</text><text x=\"422\" y=\"194\" text-anchor=\"middle\" fill=\"#a7f3d0\" font-size=\"11.5\" font-weight=\"700\">₁₂Mg</text>\n  <rect x=\"465\" y=\"78\" width=\"34\" height=\"100\" rx=\"4\" fill=\"#10b981\"/><text x=\"482\" y=\"72\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11\">143</text><text x=\"482\" y=\"194\" text-anchor=\"middle\" fill=\"#a7f3d0\" font-size=\"11.5\" font-weight=\"700\">₁₃Al</text>\n  <rect x=\"525\" y=\"109\" width=\"34\" height=\"69\" rx=\"4\" fill=\"#f59e0b\"/><text x=\"542\" y=\"103\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11\">99</text><text x=\"542\" y=\"194\" text-anchor=\"middle\" fill=\"#fde68a\" font-size=\"11.5\" font-weight=\"700\">₁₇Cl</text>\n  <text x=\"320\" y=\"218\" text-anchor=\"middle\" fill=\"#e2e8f0\" font-size=\"11.5\" font-weight=\"700\">Aynı Periyotta Sağa: Çekirdek yükü ↑ → Yarıçap ↓ • Aynı Grupta Aşağı: Katman sayısı ↑ → Yarıçap ↑</text>\n</svg>",
+      "activity": {
+        "type": "tf",
+        "prompt": "Aynı periyotta soldan sağa doğru gidildikçe katman sayısı arttığı için atom yarıçapı büyür.",
+        "answer": false,
+        "explanation": "Yanlış! Aynı periyotta katman sayısı sabittir; çekirdek yükü (proton sayısı) arttığı için elektronlar merkeze daha çok çekilir ve yarıçap KÜÇÜLÜR."
+      }
+    },
+    {
+      "id": "g9kim1c_l3",
+      "badge": "3 / 5 • İE₁ ve Elektronegatiflik",
+      "title": "1. İyonlaşma Enerjisi ve Elektronegatiflik",
+      "curiosityHook": "Çekirdek yükü ve katman sayısı bu iki özelliği aynı yönde mi, yoksa zıt yönde mi etkiler?",
+      "bodyHtml": "<p><strong>1. İyonlaşma Enerjisi (İE₁)</strong> gaz hâldeki nötr atomdan 1 elektron koparmak için gereken enerjidir. <strong>Elektronegatiflik</strong> ise bağ elektronlarını çekme gücüdür.</p><ul><li><strong>Çekirdek Yükü (Proton Sayısı):</strong> Aynı periyotta soldan sağa arttıkça hem İE₁ hem elektronegatiflik genellikle <strong>artar</strong>.</li><li><strong>Katman Sayısı / Atom Yarıçapı:</strong> Aynı grupta yukarıdan aşağı arttıkça çekirdeğin çekimi zayıflar; hem İE₁ hem elektronegatiflik <strong>azalır</strong>.</li><li>Her iki faktör de İE₁ ve elektronegatifliği <strong>aynı yönde</strong> etkiler.</li></ul>",
+      "svgHtml": "<svg viewBox=\"0 0 640 215\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0f172a;border-radius:14px;\">\n  <text x=\"320\" y=\"26\" text-anchor=\"middle\" fill=\"#fde68a\" font-size=\"14\" font-weight=\"800\" font-family=\"system-ui,sans-serif\">1. İyonlaşma Enerjisi (kJ/mol) ve Elektronegatiflik Eğilimleri</text>\n  <rect x=\"28\" y=\"44\" width=\"280\" height=\"118\" rx=\"12\" fill=\"#1e293b\" stroke=\"#38bdf8\" stroke-width=\"1.5\"/>\n  <text x=\"168\" y=\"66\" text-anchor=\"middle\" fill=\"#7dd3fc\" font-size=\"13\" font-weight=\"800\">2. Periyot (Soldan Sağa: ₃Li → ₉F)</text>\n  <text x=\"44\" y=\"92\" fill=\"#fff\" font-size=\"12\">• 1. İyonlaşma Enerjisi: 520 → 1681 kJ/mol (↑)</text>\n  <text x=\"44\" y=\"116\" fill=\"#fff\" font-size=\"12\">• Elektronegatiflik: 1,0 → 4,0 (↑)</text>\n  <text x=\"44\" y=\"142\" fill=\"#fde68a\" font-size=\"11.5\" font-weight=\"700\">Neden: Çekirdek yükü (proton sayısı) artar.</text>\n  <rect x=\"332\" y=\"44\" width=\"280\" height=\"118\" rx=\"12\" fill=\"#1e293b\" stroke=\"#f472b6\" stroke-width=\"1.5\"/>\n  <text x=\"472\" y=\"66\" text-anchor=\"middle\" fill=\"#fbcfe8\" font-size=\"13\" font-weight=\"800\">1A Grubu (Yukarıdan Aşağı: Li → Na → K)</text>\n  <text x=\"348\" y=\"92\" fill=\"#fff\" font-size=\"12\">• 1. İyonlaşma Enerjisi: 520 → 496 → 419 (↓)</text>\n  <text x=\"348\" y=\"116\" fill=\"#fff\" font-size=\"12\">• Elektronegatiflik: 1,0 → 0,9 → 0,8 (↓)</text>\n  <text x=\"348\" y=\"142\" fill=\"#f9a8d4\" font-size=\"11.5\" font-weight=\"700\">Neden: Katman sayısı ve atom yarıçapı artar.</text>\n  <rect x=\"28\" y=\"172\" width=\"584\" height=\"30\" rx=\"8\" fill=\"#065f46\"/>\n  <text x=\"320\" y=\"192\" text-anchor=\"middle\" fill=\"#ecfdf5\" font-size=\"12\" font-weight=\"800\">Ortak Sonuç: Çekirdek yükü ve katman sayısı, İE₁ ve Elektronegatifliği AYNI YÖNDE etkiler!</text>\n</svg>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "Çekirdek yükü (proton sayısı) ve katman sayısı, 1. iyonlaşma enerjisi ile elektronegatifliği nasıl etkiler?",
+        "options": [
+          "Her iki faktör de İE₁ ve elektronegatifliği aynı yönde etkiler",
+          "İE₁'yi artırırken elektronegatifliği azaltır",
+          "Sadece atom yarıçapını etkiler, elektronegatifliği etkilemez",
+          "Aynı grupta aşağı inildikçe her ikisi de artar"
+        ],
+        "answer": 0,
+        "explanation": "Aynı periyotta sağa doğru ikisi de artar, aynı grupta aşağı doğru ikisi de azalır; yani aynı yönde etkilenirler."
+      }
+    },
+    {
+      "id": "g9kim1c_l4",
+      "badge": "4 / 5 • Hızlı Domino Oyunu",
+      "title": "Oyun: İyon & Orbital Dominosu",
+      "curiosityHook": "45 saniyede O²⁻, Al³⁺, Cl⁻ ve K⁺ iyonlarını doğru dizilimleriyle eşleştir!",
+      "bodyHtml": "<p>İyonların soy gaz elektron dizilimlerini ve orbital kurallarını hızla eşleştirerek yüksek puan topla.</p>",
+      "activity": {
+        "type": "sandboxGame",
+        "title": "⚡ Hızlı İyon & Orbital Dominosu",
+        "subtitle": "İyon elektron dizilimleri hız eşleştirmesi",
+        "src": "games/unit-domino.html?data=../data/games/g9-kim-u1-domino.json"
+      }
+    },
+    {
+      "id": "g9kim1c_l5",
+      "badge": "5 / 5 • Sıcak–Soğuk Tahmin",
+      "title": "Oyun: Kimya Veri Tahmin Ölçeri",
+      "curiosityHook": "Atom yarıçapı (pm), kaynama noktası ve bağ uzunluğunu termometre göstergesiyle tahmin et!",
+      "bodyHtml": "<p>Gerçek periyodik tablo ve kimyasal bağ verilerini tahmin ederek sıcak–soğuk hedefini tuttur.</p>",
+      "activity": {
+        "type": "sandboxGame",
+        "title": "🌡️ Sıcak–Soğuk Kimya Veri Tahmin Ölçeri",
+        "subtitle": "Atom yarıçapı ve bağ verileri tahmini",
+        "src": "games/hot-cold-gauge.html?data=../data/games/g9-kim-u1-hotcold.json"
+      }
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "g9-fiz-u2-domino",
+  "unitKey": "G9-FIZ-U2A",
+  "title": "⚡ Hızlı SI Birim Dominosu (9. Sınıf)",
+  "subtitle": "45 saniyede KISA MUZ ve türetilmiş nicelikleri SI birimleriyle hatasız eşleştir!",
+  "timeLimitSec": 45,
+  "pairs": [
+    {
+      "left": "Uzunluk (l)",
+      "right": "metre (m)",
+      "distractors": [
+        "cm",
+        "km",
+        "m²"
+      ]
+    },
+    {
+      "left": "Kütle (m)",
+      "right": "kilogram (kg)",
+      "distractors": [
+        "gram (g)",
+        "ton",
+        "newton (N)"
+      ]
+    },
+    {
+      "left": "Zaman (t)",
+      "right": "saniye (s)",
+      "distractors": [
+        "dakika (dk)",
+        "saat (h)",
+        "m/s"
+      ]
+    },
+    {
+      "left": "Elektrik Akımı (i)",
+      "right": "amper (A)",
+      "distractors": [
+        "volt (V)",
+        "watt (W)",
+        "ohm"
+      ]
+    },
+    {
+      "left": "Sıcaklık (T)",
+      "right": "kelvin (K)",
+      "distractors": [
+        "°C",
+        "joule (J)",
+        "cd"
+      ]
+    },
+    {
+      "left": "Işık Şiddeti (I)",
+      "right": "kandela (cd)",
+      "distractors": [
+        "lümen",
+        "watt (W)",
+        "mol"
+      ]
+    },
+    {
+      "left": "Madde Miktarı (n)",
+      "right": "mol",
+      "distractors": [
+        "kg",
+        "g/cm³",
+        "L"
+      ]
+    },
+    {
+      "left": "Kuvvet (F)",
+      "right": "newton (N)",
+      "distractors": [
+        "kg",
+        "joule (J)",
+        "m/s²"
+      ]
+    }
+  ]
+}

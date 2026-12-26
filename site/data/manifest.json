@@ -1,7 +1,192 @@
 {
-  "schemaVersion": "6.0.0",
+  "schemaVersion": "9.0.0",
   "platform": "JJJ",
   "units": [
+    {
+      "unitKey": "G9-FIZ-U2A",
+      "grade": "9",
+      "subjectId": "FIZ",
+      "subjectName": "Fizik",
+      "title": "2.1–2.2 Temel/Türetilmiş & Skaler/Vektörel",
+      "unitTitle": "2.1–2.2 Temel/Türetilmiş & Skaler/Vektörel",
+      "description": "5 etkileşimli ders, 4 senaryo pratiği, 100 puanlık Senaryo Yazılısı • KISA MUZ, Sera ölçümleri, Film Seti ve 3 oyun.",
+      "theme": "Kuvvet ve Hareket",
+      "outcomeCode": "FİZ.9.2.1 • FİZ.9.2.2",
+      "weeks": [
+        10,
+        11
+      ],
+      "coverImage": "assets/img/g9_fiz_u2a.svg",
+      "games": [
+        "⚡ Hızlı Sınıflandırma",
+        "⚡ SI Birim Dominosu",
+        "☁️ Oylama & Bulut"
+      ],
+      "labs": [
+        "Sera SI Ölçüm Analizi"
+      ]
+    },
+    {
+      "unitKey": "G9-FIZ-U2B",
+      "grade": "9",
+      "subjectId": "FIZ",
+      "subjectName": "Fizik",
+      "title": "2.3 Vektörler ve Dik Bileşenler",
+      "unitTitle": "2.3 Vektörler ve Dik Bileşenler",
+      "description": "5 etkileşimli ders, 4 senaryo pratiği, 100 puanlık Senaryo Yazılısı • Gömülü PhET Vektör Toplama (doğrulamalı), Şamandıra/Karınca senaryoları ve 2 oyun.",
+      "theme": "Kuvvet ve Hareket",
+      "outcomeCode": "FİZ.9.2.3 • FİZ.9.2.4",
+      "weeks": [
+        12,
+        13
+      ],
+      "coverImage": "assets/img/g9_fiz_u2b.svg",
+      "games": [
+        "🛡️ Vektör Yön Kalkanı",
+        "🧪 Formül & Vektör Kapısı"
+      ],
+      "labs": [
+        "PhET Vektör Toplama (Doğrulamalı)"
+      ]
+    },
+    {
+      "unitKey": "G9-FIZ-U2C",
+      "grade": "9",
+      "subjectId": "FIZ",
+      "subjectName": "Fizik",
+      "title": "2.4 Doğadaki Temel Kuvvetler",
+      "unitTitle": "2.4 Doğadaki Temel Kuvvetler",
+      "description": "5 etkileşimli ders, 3 senaryo pratiği, 100 puanlık Senaryo Yazılısı • Gömülü PhET Kuvvetler ve Hareket (doğrulamalı), 4 temel kuvvet ve 2 oyun.",
+      "theme": "Kuvvet ve Hareket",
+      "outcomeCode": "FİZ.9.2.5",
+      "weeks": [
+        14,
+        14
+      ],
+      "coverImage": "assets/img/g9_fiz_u2c.svg",
+      "games": [
+        "🎯 Kavram Bingosu (3×3)",
+        "🗺️ Takım Bölge Kapmaca"
+      ],
+      "labs": [
+        "PhET Kuvvetler ve Hareket (Doğrulamalı)"
+      ]
+    },
+    {
+      "unitKey": "G9-FIZ-U2D",
+      "grade": "9",
+      "subjectId": "FIZ",
+      "subjectName": "Fizik",
+      "title": "2.5 Hareket, İvme ve Hareket Türleri",
+      "unitTitle": "2.5 Hareket, İvme ve Hareket Türleri",
+      "description": "5 etkileşimli ders, 4 senaryo pratiği, 100 puanlık Senaryo Yazılısı • Site Kuryesi (60–80–100), Sokak Lambaları ivme analizi ve 2 oyun.",
+      "theme": "Kuvvet ve Hareket",
+      "outcomeCode": "FİZ.9.2.6 • FİZ.9.2.7",
+      "weeks": [
+        15,
+        17
+      ],
+      "coverImage": "assets/img/g9_fiz_u2d.svg",
+      "games": [
+        "🌡️ Sıcak–Soğuk Tahmin",
+        "🗺️ Takım Bölge Kapmaca"
+      ],
+      "labs": [
+        "Site Kuryesi & İvme Analizi"
+      ]
+    },
+    {
+      "unitKey": "G9-KIM-U1B",
+      "grade": "9",
+      "subjectId": "KIM",
+      "subjectName": "Kimya",
+      "title": "1.2 Elektron Dizilimi ve Periyodik Yer",
+      "unitTitle": "1.2 Elektron Dizilimi ve Periyodik Yer",
+      "description": "5 etkileşimli ders, 4 senaryo pratiği, 100 puanlık Senaryo Yazılısı • Aufbau/Pauli/Hund, ₁₄Si & ₂₅Mn, PhET Atom Oluştur ve 2 oyun.",
+      "theme": "Etkileşim",
+      "outcomeCode": "KİM.9.1.5 • KİM.9.1.6",
+      "weeks": [
+        10,
+        11
+      ],
+      "coverImage": "assets/img/g9_kim_u1b.svg",
+      "games": [
+        "⚡ Hızlı Sınıflandırma (s/p/d)",
+        "🧪 Orbital & İyon Kapısı"
+      ],
+      "labs": [
+        "PhET Atom Oluştur (Doğrulamalı)"
+      ]
+    },
+    {
+      "unitKey": "G9-KIM-U1C",
+      "grade": "9",
+      "subjectId": "KIM",
+      "subjectName": "Kimya",
+      "title": "1.2 İyon Oluşumu ve Periyodik Özellikler",
+      "unitTitle": "1.2 İyon Oluşumu ve Periyodik Özellikler",
+      "description": "5 etkileşimli ders, 4 senaryo pratiği, 100 puanlık Senaryo Yazılısı • Maden suyu/diş macunu iyonları, yarıçap, İE₁, elektronegatiflik ve 2 oyun.",
+      "theme": "Etkileşim",
+      "outcomeCode": "KİM.9.1.7 • KİM.9.1.8",
+      "weeks": [
+        12,
+        13
+      ],
+      "coverImage": "assets/img/g9_kim_u1c.svg",
+      "games": [
+        "⚡ Hızlı İyon Dominosu",
+        "🌡️ Sıcak–Soğuk Kimya Ölçeri"
+      ],
+      "labs": [
+        "Atom Yarıçapı & İE₁ Analizi"
+      ]
+    },
+    {
+      "unitKey": "G9-KIM-U2A",
+      "grade": "9",
+      "subjectId": "KIM",
+      "subjectName": "Kimya",
+      "title": "2.1 Metalik Bağ ve İyonik Bağ",
+      "unitTitle": "2.1 Metalik Bağ ve İyonik Bağ",
+      "description": "5 etkileşimli ders, 4 senaryo pratiği, 100 puanlık Senaryo Yazılısı • Elektron denizi (Na/Mg/Al), NaCl gözlem analizi, MgO (~2800 °C) ve 2 oyun.",
+      "theme": "Çeşitlilik",
+      "outcomeCode": "KİM.9.2.1 • KİM.9.2.2",
+      "weeks": [
+        14,
+        15
+      ],
+      "coverImage": "assets/img/g9_kim_u2a.svg",
+      "games": [
+        "🎯 Kimya Kavram Bingosu (3×3)",
+        "☁️ Oylama & Bağ Bulutu"
+      ],
+      "labs": [
+        "MgO İletkenlik & Erime Analizi"
+      ]
+    },
+    {
+      "unitKey": "G9-KIM-U2B",
+      "grade": "9",
+      "subjectId": "KIM",
+      "subjectName": "Kimya",
+      "title": "2.1 Kovalent Bağ ve Etkileşim Sentezi",
+      "unitTitle": "2.1 Kovalent Bağ ve Etkileşim Sentezi",
+      "description": "5 etkileşimli ders, 4 senaryo pratiği, 100 puanlık Senaryo Yazılısı • H₂ (74 pm) animasyon analizi, PhET Molekül Polarlığı ve Bölge Kapmaca.",
+      "theme": "Çeşitlilik",
+      "outcomeCode": "KİM.9.2.3",
+      "weeks": [
+        16,
+        17
+      ],
+      "coverImage": "assets/img/g9_kim_u2b.svg",
+      "games": [
+        "🗺️ Takım Bölge Kapmaca (Kimya)",
+        "🌡️ Sıcak–Soğuk Kimya Ölçeri"
+      ],
+      "labs": [
+        "PhET Molekül Polarlığı (Doğrulamalı)"
+      ]
+    },
     {
       "unitKey": "G10-FIZ-U2A",
       "grade": "10",
@@ -113,6 +298,22 @@
     }
   ],
   "fullTermExams": [
+    {
+      "id": "G9-FIZ-D1Y2-SENARYO",
+      "grade": "9",
+      "subjectName": "Fizik",
+      "term": "1. Dönem 2. Ortak Yazılı",
+      "title": "9. Sınıf Fizik — 1. Dönem 2. Ortak Yazılı Simülasyonu (100 Puan)",
+      "description": "7 soru (Sera, Kamera, Şamandıralar, Karıncalar, 4 Temel Kuvvet, Site Kuryesi, Sokak Lambaları) • %0 MCQ • Tam/Kısmi otomatik puanlama."
+    },
+    {
+      "id": "G9-KIM-D1Y2-SENARYO",
+      "grade": "9",
+      "subjectName": "Kimya",
+      "term": "1. Dönem 2. Ortak Yazılı",
+      "title": "9. Sınıf Kimya — 1. Dönem 2. Ortak Yazılı Simülasyonu (100 Puan)",
+      "description": "9 soru (Aufbau/Pauli/Hund, ₁₄Si & ₂₅Mn, İyonlar, Atom Yarıçapı, İE₁ & EN, Metalik/İyonik/Kovalent Bağ) • %0 MCQ • Tam/Kısmi otomatik puanlama."
+    },
     {
       "id": "G10-FIZ-D1Y2-SENARYO",
       "grade": "10",

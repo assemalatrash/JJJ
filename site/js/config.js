@@ -8,7 +8,7 @@ window.PLATFORM_CONFIG = {
   BRAND_NAME: "JJJ",
   PLATFORM_TITLE: "JJJ — Etkileşimli Öğrenme ve Macera Platformu",
   COPYRIGHT_TEXT: "© 2026 Assem Alatrassh. Tüm hakları saklıdır.",
-  VERSION: "6.0.0-JJJ-SENARYO-TR",
+  VERSION: "9.0.0-JJJ-SENARYO-TR",
 
   // GitHub Deposu Ayarları (Kendi GitHub kullanıcı adınızı ve depo adınızı buraya yazın)
   GITHUB_OWNER: "KULLANICI_ADINIZ",
@@ -34,7 +34,8 @@ window.PLATFORM_CONFIG = {
 
   // Aktif Sınıf Kapsamı (Yalnızca içeriği mevcut olan aktif sınıflar gösterilir)
   GRADES: [
-    { id: "10", label: "10. Sınıf", level: "Lise (5–12 Yeni Mimari)", icon: "⚡", badge: "Fizik • 2. Ünite: Enerji + Ortak Yazılı" }
+    { id: "9", label: "9. Sınıf", level: "Lise (TYMM 2026)", icon: "🧭", badge: "Fizik & Kimya • Ortak Yazılı Simülasyonları" },
+    { id: "10", label: "10. Sınıf", level: "Lise (TYMM 2026)", icon: "⚡", badge: "Fizik • 2. Ünite: Enerji + Ortak Yazılı" }
   ],
 
   // Dersler (Yalnızca içeriği mevcut aktif dersler; İngilizce ve Arapça kendi dil ve ses motorunu destekler)
@@ -50,8 +51,11 @@ window.PLATFORM_CONFIG = {
       { id: "TRF", name: "Trafik Güvenliği", icon: "🚦", color: "#ef4444", lang: "tr" }
     ],
     "9": [
-      { id: "MAT", name: "Matematik", icon: "🧮", color: "#f59e0b", lang: "tr" },
-      { id: "FIZ", name: "Fizik", icon: "⚛️", color: "#06b6d4", lang: "tr" }
+      { id: "FIZ", name: "Fizik", icon: "🧭", color: "#06b6d4", lang: "tr" },
+      { id: "KIM", name: "Kimya", icon: "🧪", color: "#10b981", lang: "tr" }
+    ],
+    "10": [
+      { id: "FIZ", name: "Fizik", icon: "⚡", color: "#0ea5e9", lang: "tr" }
     ]
   },
 

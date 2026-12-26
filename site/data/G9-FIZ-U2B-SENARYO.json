@@ -1,0 +1,316 @@
+{
+  "meta": {
+    "unitKey": "G9-FIZ-U2B-SENARYO",
+    "grade": "9",
+    "subjectId": "FIZ",
+    "subjectName": "Fizik",
+    "lang": "tr",
+    "title": "2.3 Senaryo Yazılısı: Vektörler ve Bileşenler (100 Puan)",
+    "subtitle": "FİZ.9.2.3 ve FİZ.9.2.4 kazanımları • %0 MCQ • Otomatik kısmi puanlama",
+    "totalPoints": 100,
+    "version": "8.0.0"
+  },
+  "questions": [
+    {
+      "number": 1,
+      "points": 50,
+      "outcomeCode": "FİZ.9.2.3",
+      "title": "Deniz Şamandıraları — Eşit, Zıt ve Skaler Çarpım Vektörleri",
+      "contextHtml": "Kuzey (+) ve Güney (−) yönünde hareket eden şamandıraların hızları: K = +6 m/s, L = −6 m/s, M = +6 m/s, N = +3 m/s, P = −9 m/s (1 birim = 3 m/s).",
+      "svgHtml": "<svg viewBox=\"0 0 680 260\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs>\n    <marker id=\"arrN\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/></marker>\n    <marker id=\"arrS\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#dc2626\"/></marker>\n  </defs>\n  <rect width=\"680\" height=\"260\" rx=\"14\" fill=\"#eff6ff\" stroke=\"#93c5fd\" stroke-width=\"2\"/>\n  <text x=\"340\" y=\"26\" text-anchor=\"middle\" fill=\"#0f172a\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"800\">Deniz Şamandıraları Hız Vektörleri (1 br = 3 m/s • Kuzey +, Güney −)</text>\n  <line x1=\"40\" y1=\"138\" x2=\"640\" y2=\"138\" stroke=\"#64748b\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/>\n  <text x=\"58\" y=\"54\" fill=\"#1d4ed8\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\">▲ Kuzey (+)</text>\n  <text x=\"58\" y=\"242\" fill=\"#b91c1c\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\">▼ Güney (−)</text>\n  <g font-family=\"sans-serif\" text-anchor=\"middle\" font-weight=\"800\">\n    <circle cx=\"150\" cy=\"138\" r=\"7\" fill=\"#0f172a\"/>\n    <line x1=\"150\" y1=\"138\" x2=\"150\" y2=\"68\" stroke=\"#2563eb\" stroke-width=\"5\" marker-end=\"url(#arrN)\"/>\n    <text x=\"150\" y=\"54\" fill=\"#1d4ed8\" font-size=\"14\">K: +6 m/s (2 br)</text>\n\n    <circle cx=\"255\" cy=\"138\" r=\"7\" fill=\"#0f172a\"/>\n    <line x1=\"255\" y1=\"138\" x2=\"255\" y2=\"208\" stroke=\"#dc2626\" stroke-width=\"5\" marker-end=\"url(#arrS)\"/>\n    <text x=\"255\" y=\"232\" fill=\"#b91c1c\" font-size=\"14\">L: −6 m/s (2 br)</text>\n\n    <circle cx=\"360\" cy=\"138\" r=\"7\" fill=\"#0f172a\"/>\n    <line x1=\"360\" y1=\"138\" x2=\"360\" y2=\"68\" stroke=\"#2563eb\" stroke-width=\"5\" marker-end=\"url(#arrN)\"/>\n    <text x=\"360\" y=\"54\" fill=\"#1d4ed8\" font-size=\"14\">M: +6 m/s (2 br)</text>\n\n    <circle cx=\"465\" cy=\"138\" r=\"7\" fill=\"#0f172a\"/>\n    <line x1=\"465\" y1=\"138\" x2=\"465\" y2=\"103\" stroke=\"#2563eb\" stroke-width=\"5\" marker-end=\"url(#arrN)\"/>\n    <text x=\"465\" y=\"90\" fill=\"#1d4ed8\" font-size=\"14\">N: +3 m/s (1 br)</text>\n\n    <circle cx=\"575\" cy=\"138\" r=\"7\" fill=\"#0f172a\"/>\n    <line x1=\"575\" y1=\"138\" x2=\"575\" y2=\"240\" stroke=\"#dc2626\" stroke-width=\"5\" marker-end=\"url(#arrS)\"/>\n    <text x=\"575\" y=\"122\" fill=\"#b91c1c\" font-size=\"14\">P: −9 m/s (3 br)</text>\n  </g>\n</svg>",
+      "parts": [
+        {
+          "id": "u2b_q1p1",
+          "label": "1.1",
+          "type": "tableReverse",
+          "points": 25,
+          "prompt": "Her şamandıranın yönünü ve 1 br = 3 m/s ölçeğindeki ok uzunluğunu (birim sayısı) belirleyiniz.",
+          "headers": [
+            "Şamandıra",
+            "Hız (m/s)",
+            "Yön",
+            "Birim Sayısı (br)"
+          ],
+          "rows": [
+            [
+              "K",
+              "+6",
+              "{{dk}}",
+              "{{bk}}"
+            ],
+            [
+              "L",
+              "−6",
+              "{{dl}}",
+              "{{bl}}"
+            ],
+            [
+              "M",
+              "+6",
+              "{{dm}}",
+              "{{bm}}"
+            ],
+            [
+              "N",
+              "+3",
+              "{{dn}}",
+              "{{bn}}"
+            ],
+            [
+              "P",
+              "−9",
+              "{{dp}}",
+              "{{bp}}"
+            ]
+          ],
+          "cells": [
+            {
+              "key": "dk",
+              "inputType": "select",
+              "options": [
+                "Kuzey",
+                "Güney"
+              ],
+              "answer": "Kuzey"
+            },
+            {
+              "key": "bk",
+              "inputType": "number",
+              "answer": 2,
+              "tolerance": 0.1
+            },
+            {
+              "key": "dl",
+              "inputType": "select",
+              "options": [
+                "Kuzey",
+                "Güney"
+              ],
+              "answer": "Güney"
+            },
+            {
+              "key": "bl",
+              "inputType": "number",
+              "answer": 2,
+              "tolerance": 0.1
+            },
+            {
+              "key": "dm",
+              "inputType": "select",
+              "options": [
+                "Kuzey",
+                "Güney"
+              ],
+              "answer": "Kuzey"
+            },
+            {
+              "key": "bm",
+              "inputType": "number",
+              "answer": 2,
+              "tolerance": 0.1
+            },
+            {
+              "key": "dn",
+              "inputType": "select",
+              "options": [
+                "Kuzey",
+                "Güney"
+              ],
+              "answer": "Kuzey"
+            },
+            {
+              "key": "bn",
+              "inputType": "number",
+              "answer": 1,
+              "tolerance": 0.1
+            },
+            {
+              "key": "dp",
+              "inputType": "select",
+              "options": [
+                "Kuzey",
+                "Güney"
+              ],
+              "answer": "Güney"
+            },
+            {
+              "key": "bp",
+              "inputType": "number",
+              "answer": 3,
+              "tolerance": 0.1
+            }
+          ],
+          "modelAnswer": "K: Kuzey 2 br • L: Güney 2 br • M: Kuzey 2 br • N: Kuzey 1 br • P: Güney 3 br.",
+          "rubric": {
+            "full": "10 hücre doğru = 25 puan.",
+            "partial": "Her doğru hücre 2,5 puan.",
+            "zero": "Boş/yanlış 0 puan."
+          }
+        },
+        {
+          "id": "u2b_q1p2",
+          "label": "1.2",
+          "type": "sentenceProof",
+          "points": 25,
+          "prompt": "Şamandıralar arasındaki eşit, zıt ve skaler çarpım ilişkilerini karolarla tamamlayınız.",
+          "templateHtml": "Eşit vektörler: v_K = {{s1}}. Zıt vektörler: v_K = {{s2}}. Skaler çarpımlar: v_N = {{s3}} ve v_P = {{s4}}.",
+          "tiles": [
+            "v_M",
+            "−v_L",
+            "+½·v_K",
+            "−3/2·v_K",
+            "+2·v_K",
+            "−v_N"
+          ],
+          "slots": [
+            {
+              "key": "s1",
+              "answer": "v_M"
+            },
+            {
+              "key": "s2",
+              "answer": "−v_L"
+            },
+            {
+              "key": "s3",
+              "answer": "+½·v_K"
+            },
+            {
+              "key": "s4",
+              "answer": "−3/2·v_K"
+            }
+          ],
+          "modelAnswer": "v_K = v_M • v_K = −v_L • v_N = +½·v_K • v_P = −3/2·v_K.",
+          "rubric": {
+            "full": "4 ilişki doğru = 25 puan.",
+            "partial": "Doğru ilişki oranında kısmi puan.",
+            "zero": "Boş/yanlış 0 puan."
+          }
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "points": 50,
+      "outcomeCode": "FİZ.9.2.4",
+      "title": "Karınca L ve Karınca M — Bileşke Yer Değiştirme",
+      "contextHtml": "Birim kareli düzlemde Karınca L (2 Batı, 2 Güney, 1 Doğu, 1 Kuzey) ve Karınca M (2√2 KD, 3√2 GD, √2 KB) hareket ediyor.",
+      "svgHtml": "<svg viewBox=\"0 0 680 265\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs>\n    <marker id=\"antBlue\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#2563eb\"/></marker>\n    <marker id=\"antGreen\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#059669\"/></marker>\n    <marker id=\"antPurple\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#7c3aed\"/></marker>\n    <marker id=\"antRed\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#dc2626\"/></marker>\n  </defs>\n  <rect width=\"680\" height=\"265\" rx=\"14\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"2\"/>\n  <text x=\"340\" y=\"26\" text-anchor=\"middle\" fill=\"#0f172a\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"800\">Karınca M: Uç Uca Ekleme &amp; Dik Bileşenlerle Bileşke Yer Değiştirme</text>\n  <g stroke=\"#e2e8f0\" stroke-width=\"1.2\">\n    <line x1=\"80\" y1=\"45\" x2=\"80\" y2=\"225\"/><line x1=\"130\" y1=\"45\" x2=\"130\" y2=\"225\"/><line x1=\"180\" y1=\"45\" x2=\"180\" y2=\"225\"/>\n    <line x1=\"230\" y1=\"45\" x2=\"230\" y2=\"225\"/><line x1=\"280\" y1=\"45\" x2=\"280\" y2=\"225\"/><line x1=\"330\" y1=\"45\" x2=\"330\" y2=\"225\"/><line x1=\"380\" y1=\"45\" x2=\"380\" y2=\"225\"/>\n    <line x1=\"80\" y1=\"45\" x2=\"380\" y2=\"45\"/><line x1=\"80\" y1=\"90\" x2=\"380\" y2=\"90\"/><line x1=\"80\" y1=\"135\" x2=\"380\" y2=\"135\"/><line x1=\"80\" y1=\"180\" x2=\"380\" y2=\"180\"/><line x1=\"80\" y1=\"225\" x2=\"380\" y2=\"225\"/>\n  </g>\n  <circle cx=\"130\" cy=\"180\" r=\"6\" fill=\"#0f172a\"/>\n  <line x1=\"130\" y1=\"180\" x2=\"226\" y2=\"94\" stroke=\"#2563eb\" stroke-width=\"4\" marker-end=\"url(#antBlue)\"/>\n  <line x1=\"230\" y1=\"90\" x2=\"376\" y2=\"221\" stroke=\"#059669\" stroke-width=\"4\" marker-end=\"url(#antGreen)\"/>\n  <line x1=\"380\" y1=\"225\" x2=\"334\" y2=\"184\" stroke=\"#7c3aed\" stroke-width=\"4\" marker-end=\"url(#antPurple)\"/>\n  <line x1=\"130\" y1=\"180\" x2=\"324\" y2=\"180\" stroke=\"#dc2626\" stroke-width=\"5\" marker-end=\"url(#antRed)\"/>\n  <text x=\"155\" y=\"122\" fill=\"#1d4ed8\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\">2√2 KD</text>\n  <text x=\"320\" y=\"142\" fill=\"#047857\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"800\">3√2 GD</text>\n  <text x=\"360\" y=\"212\" fill=\"#6d28d9\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"800\">√2 KB</text>\n  <text x=\"230\" y=\"200\" text-anchor=\"middle\" fill=\"#b91c1c\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"800\">Bileşke R = 4 br Doğu</text>\n  <rect x=\"410\" y=\"55\" width=\"248\" height=\"175\" rx=\"12\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"2\"/>\n  <g font-family=\"sans-serif\" font-size=\"13\" fill=\"#0f172a\">\n    <text x=\"424\" y=\"82\" font-weight=\"800\" fill=\"#1e3a8a\">Bileşen Toplamı:</text>\n    <text x=\"424\" y=\"108\" font-weight=\"700\">1) 2√2 KD → +2 Doğu, +2 Kuzey</text>\n    <text x=\"424\" y=\"134\" font-weight=\"700\">2) 3√2 GD → +3 Doğu, −3 Güney</text>\n    <text x=\"424\" y=\"160\" font-weight=\"700\">3) √2 KB  → −1 Batı,  +1 Kuzey</text>\n    <line x1=\"422\" y1=\"174\" x2=\"644\" y2=\"174\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n    <text x=\"424\" y=\"196\" font-weight=\"800\" fill=\"#dc2626\">Rx = 2 + 3 − 1 = +4 br (Doğu)</text>\n    <text x=\"424\" y=\"218\" font-weight=\"800\" fill=\"#059669\">Ry = 2 − 3 + 1 = 0 br</text>\n  </g>\n</svg>",
+      "parts": [
+        {
+          "id": "u2b_q2p1",
+          "label": "2.1",
+          "type": "tableReverse",
+          "points": 20,
+          "prompt": "Karınca L'nin yatay ve düşey net bileşenlerini ve bileşke yönünü belirleyiniz (Doğu/Kuzey +, Batı/Güney −).",
+          "headers": [
+            "Karınca L",
+            "Net x Bileşeni (br)",
+            "Net y Bileşeni (br)",
+            "Bileşke Yönü"
+          ],
+          "rows": [
+            [
+              "Net Yer Değiştirme",
+              "{{lx}}",
+              "{{ly}}",
+              "{{ldir}}"
+            ]
+          ],
+          "cells": [
+            {
+              "key": "lx",
+              "inputType": "number",
+              "answer": -1,
+              "tolerance": 0.1
+            },
+            {
+              "key": "ly",
+              "inputType": "number",
+              "answer": -1,
+              "tolerance": 0.1
+            },
+            {
+              "key": "ldir",
+              "inputType": "select",
+              "options": [
+                "Kuzeydoğu",
+                "Güneydoğu",
+                "Güneybatı",
+                "Kuzeybatı"
+              ],
+              "answer": "Güneybatı"
+            }
+          ],
+          "modelAnswer": "Net x = −2 + 1 = −1 br (Batı), Net y = −2 + 1 = −1 br (Güney) → √2 br Güneybatı.",
+          "rubric": {
+            "full": "3 hücre doğru = 20 puan.",
+            "partial": "Doğru hücre oranında kısmi puan.",
+            "zero": "Boş/yanlış 0 puan."
+          }
+        },
+        {
+          "id": "u2b_q2p2",
+          "label": "2.2",
+          "type": "stepProof3",
+          "points": 30,
+          "prompt": "Karınca M'nin bileşke yer değiştirmesini (R_y = 0 olduğundan R = R_x) 3 adımda hesaplayınız.",
+          "line1Points": 10,
+          "line2Points": 10,
+          "formulaTemplate": "R_x = {{f1}} + {{f2}} − {{f3}}",
+          "formulaTiles": [
+            "x_KD",
+            "x_GD",
+            "x_KB",
+            "y_GD"
+          ],
+          "formulaSlots": [
+            {
+              "key": "f1",
+              "answer": "x_KD"
+            },
+            {
+              "key": "f2",
+              "answer": "x_GD"
+            },
+            {
+              "key": "f3",
+              "answer": "x_KB"
+            }
+          ],
+          "subTemplate": "R_x = {{s1}} + {{s2}} − {{s3}}",
+          "subBoxes": [
+            {
+              "key": "s1",
+              "answer": 2
+            },
+            {
+              "key": "s2",
+              "answer": 3
+            },
+            {
+              "key": "s3",
+              "answer": 1
+            }
+          ],
+          "finalPrefix": "R =",
+          "allowSign": false,
+          "finalAnswer": 4,
+          "tolerance": 0.1,
+          "units": [
+            "m/s",
+            "br",
+            "N"
+          ],
+          "unitAnswer": "br",
+          "modelAnswer": "R_x = 2 + 3 − 1 = 4 br (Doğu), R_y = 2 − 3 + 1 = 0 → Net yer değiştirme 4 br Doğu.",
+          "rubric": {
+            "full": "3 satır doğru = 30 puan.",
+            "partial": "Her doğru satır 10 puan.",
+            "zero": "Boş/yanlış 0 puan."
+          }
+        }
+      ]
+    }
+  ]
+}

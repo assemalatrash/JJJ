@@ -1,0 +1,139 @@
+{
+  "schemaVersion": "6.2",
+  "gameType": "equation_builder",
+  "unitKey": "G9-FIZ-U2B",
+  "title": "Formül ve Vektör Kapısı (9. Sınıf)",
+  "subtitle": "Sembol kartlarını doğru yuvalara yerleştirerek 6 Kuvvet ve Hareket kapısını aç!",
+  "simLink": "https://phet.colorado.edu/sims/html/vector-addition/latest/vector-addition_tr.html",
+  "simLabel": "🔬 PhET Vektör Toplama",
+  "gates": [
+    {
+      "id": "G1",
+      "name": "Kapı 1 — Yer Değiştirme Bağıntısı",
+      "prompt": "Son konum ve ilk konum kullanarak yer değiştirme ($\\Delta\\vec{x}$) bağıntısını kur:",
+      "parts": [
+        "Δx =",
+        {
+          "ans": "x_son"
+        },
+        "−",
+        {
+          "ans": "x_ilk"
+        }
+      ],
+      "bank": [
+        "x_son",
+        "x_ilk",
+        "v_ort",
+        "Δt"
+      ],
+      "explanation": "Yer değiştirme her zaman son konum vektöründen ilk konum vektörünün çıkarılmasıyla bulunur."
+    },
+    {
+      "id": "G2",
+      "name": "Kapı 2 — Ortalama Sürat",
+      "prompt": "Alınan toplam yol ($x$) ve geçen süre ($\\Delta t$) ile ortalama sürat bağıntısını kur:",
+      "parts": [
+        "v_sürat =",
+        {
+          "ans": "x"
+        },
+        "/",
+        {
+          "ans": "Δt"
+        }
+      ],
+      "bank": [
+        "x",
+        "Δt",
+        "Δx",
+        "a"
+      ],
+      "explanation": "Ortalama sürat skalerdir: toplam alınan yolun geçen süreye oranıdır."
+    },
+    {
+      "id": "G3",
+      "name": "Kapı 3 — Ortalama Hız",
+      "prompt": "Yer değiştirme ($\\Delta\\vec{x}$) ve geçen süre ($\\Delta t$) ile ortalama hız bağıntısını kur:",
+      "parts": [
+        "v_hız =",
+        {
+          "ans": "Δx"
+        },
+        "/",
+        {
+          "ans": "Δt"
+        }
+      ],
+      "bank": [
+        "Δx",
+        "Δt",
+        "x",
+        "m"
+      ],
+      "explanation": "Ortalama hız vektöreldir: yer değiştirme vektörünün geçen süreye oranıdır."
+    },
+    {
+      "id": "G4",
+      "name": "Kapı 4 — İvme Bağıntısı",
+      "prompt": "Hız değişimi ($\\Delta\\vec{v}$) ve geçen süre ($\\Delta t$) ile ivme ($\\vec{a}$) bağıntısını kur:",
+      "parts": [
+        "a =",
+        {
+          "ans": "Δv"
+        },
+        "/",
+        {
+          "ans": "Δt"
+        }
+      ],
+      "bank": [
+        "Δv",
+        "Δt",
+        "x",
+        "F"
+      ],
+      "explanation": "İvme, birim zamandaki hız değişimidir ve SI birimi m/s²'dir."
+    },
+    {
+      "id": "G5",
+      "name": "Kapı 5 — Dik Bileşenlerden Bileşke",
+      "prompt": "Yatay ($R_x$) ve düşey ($R_y$) bileşenlerden bileşke büyüklüğünün karesini ($R^2$) kur:",
+      "parts": [
+        "R² =",
+        {
+          "ans": "R_x²"
+        },
+        "+",
+        {
+          "ans": "R_y²"
+        }
+      ],
+      "bank": [
+        "R_x²",
+        "R_y²",
+        "2·R_x",
+        "Δt"
+      ],
+      "explanation": "Dik bileşenli vektörlerin bileşke büyüklüğü Pisagor teoremiyle bulunur."
+    },
+    {
+      "id": "G6",
+      "name": "Kapı 6 — Zıt Vektör İlişkisi",
+      "prompt": "K ($+6\\text{ m/s}$ Kuzey) ve L ($-6\\text{ m/s}$ Güney) hız vektörleri arasındaki ilişkiyi kur:",
+      "parts": [
+        "v_K =",
+        {
+          "ans": "−v_L"
+        }
+      ],
+      "bank": [
+        "−v_L",
+        "+v_L",
+        "2·v_L",
+        "0"
+      ],
+      "explanation": "Büyüklükleri eşit, yönleri zıt olan vektörler birbirinin eksilisidir."
+    }
+  ]
+}

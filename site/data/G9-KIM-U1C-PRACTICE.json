@@ -1,0 +1,129 @@
+{
+  "meta": {
+    "unitKey": "G9-KIM-U1C",
+    "grade": "9",
+    "subjectId": "KIM",
+    "subject": "Kimya",
+    "subjectName": "Kimya",
+    "lang": "tr",
+    "title": "1.2 Alıştırmalar: İyonlar & Periyodik Özellikler",
+    "outcomeCode": "KİM.9.1.7 • KİM.9.1.8",
+    "version": "9.0.0"
+  },
+  "slides": [
+    {
+      "id": "g9kim1c_p1",
+      "badge": "Pratik 1 / 4 • İyon Eşleştirme",
+      "title": "Atom → Kararlı İyon Eşleştirmesi",
+      "funIntro": "₈O, ₁₃Al, ₁₇Cl ve ₁₉K atomlarını oluşturdukları kararlı iyonlarla eşleştir!",
+      "svgHtml": "<svg viewBox=\"0 0 640 215\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0f172a;border-radius:14px;\">\n  <text x=\"320\" y=\"26\" text-anchor=\"middle\" fill=\"#bae6fd\" font-size=\"14\" font-weight=\"800\" font-family=\"system-ui,sans-serif\">İyon Oluşumu: Soy Gaz Elektron Dizilimine Ulaşma (Maden Suyu &amp; Diş Macunu)</text>\n  <g transform=\"translate(24,46)\">\n    <rect x=\"0\" y=\"0\" width=\"286\" height=\"148\" rx=\"12\" fill=\"#064e3b\" fill-opacity=\"0.55\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n    <text x=\"143\" y=\"24\" text-anchor=\"middle\" fill=\"#a7f3d0\" font-size=\"13\" font-weight=\"800\">Katyon Oluşumu (e⁻ Verir → + Yük)</text>\n    <text x=\"16\" y=\"54\" fill=\"#fff\" font-size=\"12.5\">• ₁₁Na → Na⁺ + e⁻  (1s² 2s² 2p⁶ • Ne)</text>\n    <text x=\"16\" y=\"80\" fill=\"#fff\" font-size=\"12.5\">• ₁₃Al → Al³⁺ + 3e⁻ (1s² 2s² 2p⁶ • Ne)</text>\n    <text x=\"16\" y=\"106\" fill=\"#fff\" font-size=\"12.5\">• ₁₉K → K⁺ + e⁻   (1s² 2s² 2p⁶ 3s² 3p⁶ • Ar)</text>\n    <text x=\"143\" y=\"134\" text-anchor=\"middle\" fill=\"#6ee7b7\" font-size=\"11.5\" font-weight=\"700\">Metaller son katmandaki e⁻ vererek kararlı olur</text>\n  </g>\n  <g transform=\"translate(330,46)\">\n    <rect x=\"0\" y=\"0\" width=\"286\" height=\"148\" rx=\"12\" fill=\"#4c1d95\" fill-opacity=\"0.55\" stroke=\"#c4b5fd\" stroke-width=\"1.5\"/>\n    <text x=\"143\" y=\"24\" text-anchor=\"middle\" fill=\"#ddd6fe\" font-size=\"13\" font-weight=\"800\">Anyon Oluşumu (e⁻ Alır → − Yük)</text>\n    <text x=\"16\" y=\"54\" fill=\"#fff\" font-size=\"12.5\">• ₉F + e⁻ → F⁻    (1s² 2s² 2p⁶ • Ne)</text>\n    <text x=\"16\" y=\"80\" fill=\"#fff\" font-size=\"12.5\">• ₈O + 2e⁻ → O²⁻  (1s² 2s² 2p⁶ • Ne)</text>\n    <text x=\"16\" y=\"106\" fill=\"#fff\" font-size=\"12.5\">• ₁₇Cl + e⁻ → Cl⁻ (1s² 2s² 2p⁶ 3s² 3p⁶ • Ar)</text>\n    <text x=\"143\" y=\"134\" text-anchor=\"middle\" fill=\"#e9d5ff\" font-size=\"11.5\" font-weight=\"700\">Ametaller e⁻ alarak en yakın soy gaza benzer</text>\n  </g>\n</svg>",
+      "activity": {
+        "type": "matchPairs",
+        "prompt": "Her atomu oluşturduğu kararlı iyon ve dizilimle eşleştiriniz:",
+        "pairs": [
+          {
+            "left": "₈O (2e⁻ alır)",
+            "right": "O²⁻ : 1s² 2s² 2p⁶"
+          },
+          {
+            "left": "₁₃Al (3e⁻ verir)",
+            "right": "Al³⁺ : 1s² 2s² 2p⁶"
+          },
+          {
+            "left": "₁₇Cl (1e⁻ alır)",
+            "right": "Cl⁻ : 1s² 2s² 2p⁶ 3s² 3p⁶"
+          },
+          {
+            "left": "₁₉K (1e⁻ verir)",
+            "right": "K⁺ : 1s² 2s² 2p⁶ 3s² 3p⁶"
+          }
+        ]
+      }
+    },
+    {
+      "id": "g9kim1c_p2",
+      "badge": "Pratik 2 / 4 • Boşluk Doldurma",
+      "title": "Aynı Grupta Yarıçap Artışının Nedeni",
+      "funIntro": "₃Li (152 pm) → ₁₁Na (186 pm) geçişinde atom yarıçapı neden büyür?",
+      "svgHtml": "<svg viewBox=\"0 0 640 230\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0f172a;border-radius:14px;\">\n  <text x=\"320\" y=\"24\" text-anchor=\"middle\" fill=\"#fde68a\" font-size=\"14\" font-weight=\"800\" font-family=\"system-ui,sans-serif\">Atom Yarıçapı (pm): 2. Periyot (Li→F) &amp; 3. Periyot (Na→Cl)</text>\n  <text x=\"165\" y=\"46\" text-anchor=\"middle\" fill=\"#7dd3fc\" font-size=\"12\" font-weight=\"700\">2. Periyot (Soldan Sağa ↓)</text>\n  <rect x=\"35\" y=\"64\" width=\"32\" height=\"114\" rx=\"4\" fill=\"#38bdf8\"/><text x=\"51\" y=\"58\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11\">152</text><text x=\"51\" y=\"194\" text-anchor=\"middle\" fill=\"#bae6fd\" font-size=\"11.5\" font-weight=\"700\">₃Li</text>\n  <rect x=\"85\" y=\"94\" width=\"32\" height=\"84\" rx=\"4\" fill=\"#38bdf8\"/><text x=\"101\" y=\"88\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11\">112</text><text x=\"101\" y=\"194\" text-anchor=\"middle\" fill=\"#bae6fd\" font-size=\"11.5\" font-weight=\"700\">₄Be</text>\n  <rect x=\"135\" y=\"114\" width=\"32\" height=\"64\" rx=\"4\" fill=\"#38bdf8\"/><text x=\"151\" y=\"108\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11\">85</text><text x=\"151\" y=\"194\" text-anchor=\"middle\" fill=\"#bae6fd\" font-size=\"11.5\" font-weight=\"700\">₅B</text>\n  <rect x=\"185\" y=\"120\" width=\"32\" height=\"58\" rx=\"4\" fill=\"#38bdf8\"/><text x=\"201\" y=\"114\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11\">77</text><text x=\"201\" y=\"194\" text-anchor=\"middle\" fill=\"#bae6fd\" font-size=\"11.5\" font-weight=\"700\">₆C</text>\n  <rect x=\"235\" y=\"124\" width=\"32\" height=\"54\" rx=\"4\" fill=\"#f472b6\"/><text x=\"251\" y=\"118\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11\">72</text><text x=\"251\" y=\"194\" text-anchor=\"middle\" fill=\"#fbcfe8\" font-size=\"11.5\" font-weight=\"700\">₉F</text>\n  <text x=\"470\" y=\"46\" text-anchor=\"middle\" fill=\"#6ee7b7\" font-size=\"12\" font-weight=\"700\">3. Periyot (Soldan Sağa ↓)</text>\n  <rect x=\"345\" y=\"48\" width=\"34\" height=\"130\" rx=\"4\" fill=\"#10b981\"/><text x=\"362\" y=\"43\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11\">186</text><text x=\"362\" y=\"194\" text-anchor=\"middle\" fill=\"#a7f3d0\" font-size=\"11.5\" font-weight=\"700\">₁₁Na</text>\n  <rect x=\"405\" y=\"66\" width=\"34\" height=\"112\" rx=\"4\" fill=\"#10b981\"/><text x=\"422\" y=\"60\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11\">160</text><text x=\"422\" y=\"194\" text-anchor=\"middle\" fill=\"#a7f3d0\" font-size=\"11.5\" font-weight=\"700\">₁₂Mg</text>\n  <rect x=\"465\" y=\"78\" width=\"34\" height=\"100\" rx=\"4\" fill=\"#10b981\"/><text x=\"482\" y=\"72\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11\">143</text><text x=\"482\" y=\"194\" text-anchor=\"middle\" fill=\"#a7f3d0\" font-size=\"11.5\" font-weight=\"700\">₁₃Al</text>\n  <rect x=\"525\" y=\"109\" width=\"34\" height=\"69\" rx=\"4\" fill=\"#f59e0b\"/><text x=\"542\" y=\"103\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11\">99</text><text x=\"542\" y=\"194\" text-anchor=\"middle\" fill=\"#fde68a\" font-size=\"11.5\" font-weight=\"700\">₁₇Cl</text>\n  <text x=\"320\" y=\"218\" text-anchor=\"middle\" fill=\"#e2e8f0\" font-size=\"11.5\" font-weight=\"700\">Aynı Periyotta Sağa: Çekirdek yükü ↑ → Yarıçap ↓ • Aynı Grupta Aşağı: Katman sayısı ↑ → Yarıçap ↑</text>\n</svg>",
+      "activity": {
+        "type": "fillBlank",
+        "prompt": "Aynı grupta yukarıdan aşağı inildikçe atom yarıçapının artmasının temel nedeni ________ sayısının artmasıdır.",
+        "answer": "katman",
+        "acceptedAnswers": [
+          "katman",
+          "enerji düzeyi",
+          "yörünge",
+          "kabuk"
+        ],
+        "explanation": "Aynı grupta aşağı inildikçe yeni katman (enerji düzeyi) eklendiğinden atom yarıçapı büyür."
+      }
+    },
+    {
+      "id": "g9kim1c_p3",
+      "badge": "Pratik 3 / 4 • 3 Adımlı İyon Yükü Hesabı",
+      "title": "Al³⁺ Elektron Sayısı Kanıtı",
+      "funIntro": "Al³⁺ iyonunun elektron sayısını proton sayısı ve iyon yükünden 3 adımda hesapla!",
+      "svgHtml": "<svg viewBox=\"0 0 640 215\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0f172a;border-radius:14px;\">\n  <text x=\"320\" y=\"26\" text-anchor=\"middle\" fill=\"#bae6fd\" font-size=\"14\" font-weight=\"800\" font-family=\"system-ui,sans-serif\">İyon Oluşumu: Soy Gaz Elektron Dizilimine Ulaşma (Maden Suyu &amp; Diş Macunu)</text>\n  <g transform=\"translate(24,46)\">\n    <rect x=\"0\" y=\"0\" width=\"286\" height=\"148\" rx=\"12\" fill=\"#064e3b\" fill-opacity=\"0.55\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n    <text x=\"143\" y=\"24\" text-anchor=\"middle\" fill=\"#a7f3d0\" font-size=\"13\" font-weight=\"800\">Katyon Oluşumu (e⁻ Verir → + Yük)</text>\n    <text x=\"16\" y=\"54\" fill=\"#fff\" font-size=\"12.5\">• ₁₁Na → Na⁺ + e⁻  (1s² 2s² 2p⁶ • Ne)</text>\n    <text x=\"16\" y=\"80\" fill=\"#fff\" font-size=\"12.5\">• ₁₃Al → Al³⁺ + 3e⁻ (1s² 2s² 2p⁶ • Ne)</text>\n    <text x=\"16\" y=\"106\" fill=\"#fff\" font-size=\"12.5\">• ₁₉K → K⁺ + e⁻   (1s² 2s² 2p⁶ 3s² 3p⁶ • Ar)</text>\n    <text x=\"143\" y=\"134\" text-anchor=\"middle\" fill=\"#6ee7b7\" font-size=\"11.5\" font-weight=\"700\">Metaller son katmandaki e⁻ vererek kararlı olur</text>\n  </g>\n  <g transform=\"translate(330,46)\">\n    <rect x=\"0\" y=\"0\" width=\"286\" height=\"148\" rx=\"12\" fill=\"#4c1d95\" fill-opacity=\"0.55\" stroke=\"#c4b5fd\" stroke-width=\"1.5\"/>\n    <text x=\"143\" y=\"24\" text-anchor=\"middle\" fill=\"#ddd6fe\" font-size=\"13\" font-weight=\"800\">Anyon Oluşumu (e⁻ Alır → − Yük)</text>\n    <text x=\"16\" y=\"54\" fill=\"#fff\" font-size=\"12.5\">• ₉F + e⁻ → F⁻    (1s² 2s² 2p⁶ • Ne)</text>\n    <text x=\"16\" y=\"80\" fill=\"#fff\" font-size=\"12.5\">• ₈O + 2e⁻ → O²⁻  (1s² 2s² 2p⁶ • Ne)</text>\n    <text x=\"16\" y=\"106\" fill=\"#fff\" font-size=\"12.5\">• ₁₇Cl + e⁻ → Cl⁻ (1s² 2s² 2p⁶ 3s² 3p⁶ • Ar)</text>\n    <text x=\"143\" y=\"134\" text-anchor=\"middle\" fill=\"#e9d5ff\" font-size=\"11.5\" font-weight=\"700\">Ametaller e⁻ alarak en yakın soy gaza benzer</text>\n  </g>\n</svg>",
+      "activity": {
+        "type": "stepProof3",
+        "title": "₁₃Al³⁺ İyonu Elektron Sayısı",
+        "story": "Alüminyum atomunun proton sayısı Z = 13 olup 3 elektron vererek Al³⁺ katyonunu oluşturur.",
+        "prompt": "Al³⁺ iyonundaki elektron sayısını 3 adımda hesaplayınız.",
+        "svgHtml": "<svg viewBox=\"0 0 640 215\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0f172a;border-radius:14px;\">\n  <text x=\"320\" y=\"26\" text-anchor=\"middle\" fill=\"#bae6fd\" font-size=\"14\" font-weight=\"800\" font-family=\"system-ui,sans-serif\">İyon Oluşumu: Soy Gaz Elektron Dizilimine Ulaşma (Maden Suyu &amp; Diş Macunu)</text>\n  <g transform=\"translate(24,46)\">\n    <rect x=\"0\" y=\"0\" width=\"286\" height=\"148\" rx=\"12\" fill=\"#064e3b\" fill-opacity=\"0.55\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n    <text x=\"143\" y=\"24\" text-anchor=\"middle\" fill=\"#a7f3d0\" font-size=\"13\" font-weight=\"800\">Katyon Oluşumu (e⁻ Verir → + Yük)</text>\n    <text x=\"16\" y=\"54\" fill=\"#fff\" font-size=\"12.5\">• ₁₁Na → Na⁺ + e⁻  (1s² 2s² 2p⁶ • Ne)</text>\n    <text x=\"16\" y=\"80\" fill=\"#fff\" font-size=\"12.5\">• ₁₃Al → Al³⁺ + 3e⁻ (1s² 2s² 2p⁶ • Ne)</text>\n    <text x=\"16\" y=\"106\" fill=\"#fff\" font-size=\"12.5\">• ₁₉K → K⁺ + e⁻   (1s² 2s² 2p⁶ 3s² 3p⁶ • Ar)</text>\n    <text x=\"143\" y=\"134\" text-anchor=\"middle\" fill=\"#6ee7b7\" font-size=\"11.5\" font-weight=\"700\">Metaller son katmandaki e⁻ vererek kararlı olur</text>\n  </g>\n  <g transform=\"translate(330,46)\">\n    <rect x=\"0\" y=\"0\" width=\"286\" height=\"148\" rx=\"12\" fill=\"#4c1d95\" fill-opacity=\"0.55\" stroke=\"#c4b5fd\" stroke-width=\"1.5\"/>\n    <text x=\"143\" y=\"24\" text-anchor=\"middle\" fill=\"#ddd6fe\" font-size=\"13\" font-weight=\"800\">Anyon Oluşumu (e⁻ Alır → − Yük)</text>\n    <text x=\"16\" y=\"54\" fill=\"#fff\" font-size=\"12.5\">• ₉F + e⁻ → F⁻    (1s² 2s² 2p⁶ • Ne)</text>\n    <text x=\"16\" y=\"80\" fill=\"#fff\" font-size=\"12.5\">• ₈O + 2e⁻ → O²⁻  (1s² 2s² 2p⁶ • Ne)</text>\n    <text x=\"16\" y=\"106\" fill=\"#fff\" font-size=\"12.5\">• ₁₇Cl + e⁻ → Cl⁻ (1s² 2s² 2p⁶ 3s² 3p⁶ • Ar)</text>\n    <text x=\"143\" y=\"134\" text-anchor=\"middle\" fill=\"#e9d5ff\" font-size=\"11.5\" font-weight=\"700\">Ametaller e⁻ alarak en yakın soy gaza benzer</text>\n  </g>\n</svg>",
+        "formulaTemplate": "e⁻ = {{f1}} − {{f2}}",
+        "formulaTiles": [
+          "Z (Proton)",
+          "q (Yük)",
+          "N (Nötron)",
+          "A (Kütle)"
+        ],
+        "formulaSlots": [
+          {
+            "key": "f1",
+            "answer": "Z (Proton)"
+          },
+          {
+            "key": "f2",
+            "answer": "q (Yük)"
+          }
+        ],
+        "subTemplate": "e⁻ = {{s1}} − {{s2}}",
+        "subBoxes": [
+          {
+            "key": "s1",
+            "answer": 13,
+            "tolerance": 0
+          },
+          {
+            "key": "s2",
+            "answer": 3,
+            "tolerance": 0
+          }
+        ],
+        "finalPrefix": "e⁻ =",
+        "allowSign": false,
+        "finalAnswer": 10,
+        "tolerance": 0,
+        "units": [
+          "elektron (Ne)",
+          "proton"
+        ],
+        "unitAnswer": "elektron (Ne)",
+        "modelAnswer": "e⁻ = Z − q = 13 − 3 = 10 elektron (1s² 2s² 2p⁶ — Neon soy gaz dizilimi)."
+      }
+    },
+    {
+      "id": "g9kim1c_p4",
+      "badge": "Pratik 4 / 4 • Sıcak–Soğuk Tahmin",
+      "title": "Oyun: Yarıçap & Veri Tahmin Ölçeri",
+      "funIntro": "₃Li yarıçapını ve yüksek erime/kaynama noktalarını tahmin et!",
+      "activity": {
+        "type": "sandboxGame",
+        "title": "🌡️ Sıcak–Soğuk Kimya Veri Tahmin Ölçeri",
+        "subtitle": "Periyodik tablo ve bağ değerleri tahmini",
+        "src": "games/hot-cold-gauge.html?data=../data/games/g9-kim-u1-hotcold.json"
+      }
+    }
+  ]
+}

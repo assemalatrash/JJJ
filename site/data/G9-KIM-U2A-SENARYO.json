@@ -1,0 +1,181 @@
+{
+  "meta": {
+    "unitKey": "G9-KIM-U2A-SENARYO",
+    "grade": "9",
+    "subjectId": "KIM",
+    "subjectName": "Kimya",
+    "lang": "tr",
+    "title": "2.1 Metalik & İyonik Bağ Senaryo Yazılısı (100 Puan)",
+    "subtitle": "KİM.9.2.1 ve KİM.9.2.2 kazanımları • 3 açık uçlu senaryo • %0 MCQ",
+    "totalPoints": 100,
+    "version": "9.0.0"
+  },
+  "questions": [
+    {
+      "number": 1,
+      "points": 34,
+      "outcomeCode": "KİM.9.2.1",
+      "title": "Na, Mg ve Al Metallerinde Metalik Bağ Gücü",
+      "contextHtml": "<p>Aynı periyottaki Na (883 °C), Mg (1090 °C) ve Al (2519 °C) metallerinin elektron denizi modelleri ve kaynama noktaları verilmiştir.</p>",
+      "svgHtml": "<svg viewBox=\"0 0 640 220\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0f172a;border-radius:14px;\">\n  <text x=\"320\" y=\"25\" text-anchor=\"middle\" fill=\"#fde68a\" font-size=\"14\" font-weight=\"800\" font-family=\"system-ui,sans-serif\">Metalik Bağ: Elektron Denizi Modeli ve Kaynama Noktaları (Na • Mg • Al)</text>\n  <!-- Na -->\n  <g transform=\"translate(26,44)\">\n    <rect x=\"0\" y=\"0\" width=\"180\" height=\"122\" rx=\"12\" fill=\"#78350f\" fill-opacity=\"0.45\" stroke=\"#fbbf24\" stroke-width=\"1.5\"/>\n    <text x=\"90\" y=\"22\" text-anchor=\"middle\" fill=\"#fef3c7\" font-size=\"13\" font-weight=\"800\">Sodyum (Na • 1 valans e⁻)</text>\n    <circle cx=\"48\" cy=\"58\" r=\"16\" fill=\"#f59e0b\"/><text x=\"48\" y=\"63\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"12\" font-weight=\"800\">Na⁺</text>\n    <circle cx=\"132\" cy=\"58\" r=\"16\" fill=\"#f59e0b\"/><text x=\"132\" y=\"63\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"12\" font-weight=\"800\">Na⁺</text>\n    <circle cx=\"90\" cy=\"86\" r=\"7\" fill=\"#38bdf8\"/><text x=\"90\" y=\"90\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"9\" font-weight=\"800\">e⁻</text>\n    <text x=\"90\" y=\"112\" text-anchor=\"middle\" fill=\"#fde68a\" font-size=\"12\" font-weight=\"800\">Kaynama: 883 °C</text>\n  </g>\n  <!-- Mg -->\n  <g transform=\"translate(230,44)\">\n    <rect x=\"0\" y=\"0\" width=\"180\" height=\"122\" rx=\"12\" fill=\"#9a3412\" fill-opacity=\"0.5\" stroke=\"#fb923c\" stroke-width=\"1.5\"/>\n    <text x=\"90\" y=\"22\" text-anchor=\"middle\" fill=\"#ffedd5\" font-size=\"13\" font-weight=\"800\">Magnezyum (Mg • 2 e⁻)</text>\n    <circle cx=\"48\" cy=\"58\" r=\"16\" fill=\"#ea580c\"/><text x=\"48\" y=\"63\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11.5\" font-weight=\"800\">Mg²⁺</text>\n    <circle cx=\"132\" cy=\"58\" r=\"16\" fill=\"#ea580c\"/><text x=\"132\" y=\"63\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11.5\" font-weight=\"800\">Mg²⁺</text>\n    <circle cx=\"72\" cy=\"86\" r=\"7\" fill=\"#38bdf8\"/><circle cx=\"108\" cy=\"86\" r=\"7\" fill=\"#38bdf8\"/>\n    <text x=\"90\" y=\"112\" text-anchor=\"middle\" fill=\"#fed7aa\" font-size=\"12\" font-weight=\"800\">Kaynama: 1090 °C</text>\n  </g>\n  <!-- Al -->\n  <g transform=\"translate(434,44)\">\n    <rect x=\"0\" y=\"0\" width=\"180\" height=\"122\" rx=\"12\" fill=\"#7c2d12\" fill-opacity=\"0.65\" stroke=\"#f97316\" stroke-width=\"2\"/>\n    <text x=\"90\" y=\"22\" text-anchor=\"middle\" fill=\"#fef08a\" font-size=\"13\" font-weight=\"800\">Alüminyum (Al • 3 e⁻)</text>\n    <circle cx=\"48\" cy=\"58\" r=\"16\" fill=\"#dc2626\"/><text x=\"48\" y=\"63\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11.5\" font-weight=\"800\">Al³⁺</text>\n    <circle cx=\"132\" cy=\"58\" r=\"16\" fill=\"#dc2626\"/><text x=\"132\" y=\"63\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"11.5\" font-weight=\"800\">Al³⁺</text>\n    <circle cx=\"62\" cy=\"86\" r=\"7\" fill=\"#38bdf8\"/><circle cx=\"90\" cy=\"86\" r=\"7\" fill=\"#38bdf8\"/><circle cx=\"118\" cy=\"86\" r=\"7\" fill=\"#38bdf8\"/>\n    <text x=\"90\" y=\"112\" text-anchor=\"middle\" fill=\"#fef08a\" font-size=\"12\" font-weight=\"800\">Kaynama: 2519 °C</text>\n  </g>\n  <rect x=\"26\" y=\"176\" width=\"588\" height=\"32\" rx=\"8\" fill=\"#1e293b\"/>\n  <text x=\"320\" y=\"197\" text-anchor=\"middle\" fill=\"#e2e8f0\" font-size=\"12\" font-weight=\"700\">Valans elektron sayısı ve katyon yükü arttıkça elektrostatik çekim (metalik bağ) güçlenir!</text>\n</svg>",
+      "parts": [
+        {
+          "id": "u2a_q1p1",
+          "label": "1.1",
+          "type": "sentenceProof",
+          "points": 34,
+          "prompt": "Metalik bağın oluşumunu ve kaynama noktası sırasının nedenini karolarla tamamlayınız.",
+          "templateHtml": "Metalik bağ, pozitif yüklü metal iyonları ile serbest {{m1}} arasındaki elektrostatik çekimdir. Na'dan Al'ye doğru {{m2}} ve katyon yükü arttığı için metalik bağ {{m3}} ve kaynama noktası {{m4}} (Al 2519 °C &gt; Mg 1090 °C &gt; Na 883 °C).",
+          "tiles": [
+            "elektron denizi",
+            "valans elektron sayısı",
+            "güçlenir",
+            "yükselir",
+            "zayıflar",
+            "düşer"
+          ],
+          "slots": [
+            {
+              "key": "m1",
+              "answer": "elektron denizi"
+            },
+            {
+              "key": "m2",
+              "answer": "valans elektron sayısı"
+            },
+            {
+              "key": "m3",
+              "answer": "güçlenir"
+            },
+            {
+              "key": "m4",
+              "answer": "yükselir"
+            }
+          ],
+          "modelAnswer": "Pozitif metal iyonları ile elektron denizi arasındaki elektrostatik çekimdir; valans e⁻ sayısı ve yük arttıkça bağ güçlenir, kaynama noktası yükselir.",
+          "rubric": "Metalik bağ tanımı (16p) + kaynama noktası gerekçesi (18p)."
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "points": 33,
+      "outcomeCode": "KİM.9.2.2",
+      "title": "Na + Cl₂ → NaCl Deneyinde Gözlem Sınıflandırması",
+      "contextHtml": "<p>Na ve Cl₂ tepkimesine ait iki ifade verilmiştir: (I) Na atomu 3s orbitalinden elektron verir. (II) Tepkime sırasında parlak sarı bir alev oluşur.</p>",
+      "svgHtml": "<svg viewBox=\"0 0 640 215\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0f172a;border-radius:14px;\">\n  <text x=\"320\" y=\"26\" text-anchor=\"middle\" fill=\"#93c5fd\" font-size=\"14\" font-weight=\"800\" font-family=\"system-ui,sans-serif\">İyonik Bağ (Na + Cl₂ → NaCl): Gözleme Dayalı Olan vs. Olmayan Önermeler</text>\n  <rect x=\"24\" y=\"44\" width=\"286\" height=\"148\" rx=\"12\" fill=\"#065f46\" fill-opacity=\"0.45\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n  <text x=\"167\" y=\"68\" text-anchor=\"middle\" fill=\"#a7f3d0\" font-size=\"13\" font-weight=\"800\">Gözleme Dayalı Olan (Makroskobik)</text>\n  <text x=\"38\" y=\"96\" fill=\"#fff\" font-size=\"12\">✓ Parlak sarı alev oluşması</text>\n  <text x=\"38\" y=\"120\" fill=\"#fff\" font-size=\"12\">✓ Yeşilimsi sarı Cl₂ gazının renginin kaybolması</text>\n  <text x=\"38\" y=\"144\" fill=\"#fff\" font-size=\"12\">✓ Kabın duvarlarında beyaz katı (NaCl) birikmesi</text>\n  <text x=\"38\" y=\"170\" fill=\"#6ee7b7\" font-size=\"11.5\" font-weight=\"700\">Doğrudan duyu organları/deneyle gözlemlenir</text>\n\n  <rect x=\"330\" y=\"44\" width=\"286\" height=\"148\" rx=\"12\" fill=\"#7c2d12\" fill-opacity=\"0.45\" stroke=\"#fb923c\" stroke-width=\"1.5\"/>\n  <text x=\"473\" y=\"68\" text-anchor=\"middle\" fill=\"#fed7aa\" font-size=\"13\" font-weight=\"800\">Gözleme Dayalı Olmayan (Mikroskobik)</text>\n  <text x=\"344\" y=\"96\" fill=\"#fff\" font-size=\"12\">✗ Na atomunun 3s orbitalinden elektron vermesi</text>\n  <text x=\"344\" y=\"120\" fill=\"#fff\" font-size=\"12\">✗ Cl atomunun 3p orbitaline elektron alması</text>\n  <text x=\"344\" y=\"144\" fill=\"#fff\" font-size=\"12\">✗ Na⁺ ve Cl⁻ iyonları arası elektrostatik çekim</text>\n  <text x=\"344\" y=\"170\" fill=\"#fdba74\" font-size=\"11.5\" font-weight=\"700\">Çıplak gözle görülmez; teorik/model bilgisidir</text>\n</svg>",
+      "parts": [
+        {
+          "id": "u2a_q2p1",
+          "label": "2.1",
+          "type": "tableReverse",
+          "points": 33,
+          "prompt": "İfadeleri gözleme dayalı olan / olmayan şeklinde sınıflandırınız ve gerekçesini seçiniz.",
+          "headers": [
+            "İfade",
+            "Sınıflandırma",
+            "Gerekçe"
+          ],
+          "rows": [
+            [
+              "(I) Na'nın 3s orbitalinden e⁻ vermesi",
+              "{{c1}}",
+              "{{g1}}"
+            ],
+            [
+              "(II) Parlak sarı alev oluşması",
+              "{{c2}}",
+              "{{g2}}"
+            ]
+          ],
+          "cells": [
+            {
+              "key": "c1",
+              "inputType": "select",
+              "options": [
+                "Gözleme dayalı olmayan",
+                "Gözleme dayalı olan"
+              ],
+              "answer": "Gözleme dayalı olmayan"
+            },
+            {
+              "key": "g1",
+              "inputType": "select",
+              "options": [
+                "Orbitaller ve e⁻ aktarımı çıplak gözle gözlenemez",
+                "Deneyde renk değişimi doğrudan görülür"
+              ],
+              "answer": "Orbitaller ve e⁻ aktarımı çıplak gözle gözlenemez"
+            },
+            {
+              "key": "c2",
+              "inputType": "select",
+              "options": [
+                "Gözleme dayalı olan",
+                "Gözleme dayalı olmayan"
+              ],
+              "answer": "Gözleme dayalı olan"
+            },
+            {
+              "key": "g2",
+              "inputType": "select",
+              "options": [
+                "Alevin rengi deneyde doğrudan gözlemlenir",
+                "Sadece teorik hesaplamayla bulunur"
+              ],
+              "answer": "Alevin rengi deneyde doğrudan gözlemlenir"
+            }
+          ],
+          "modelAnswer": "(I) Gözleme dayalı olmayan (mikroskobik yorum) • (II) Gözleme dayalı olan (doğrudan görülen alev).",
+          "rubric": "İfade I (17p) + İfade II (16p)."
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "points": 33,
+      "outcomeCode": "KİM.9.2.2",
+      "title": "MgO İyonik Bileşiğinin İletkenliği ve Erime Noktası",
+      "contextHtml": "<p>Mg + O₂ → MgO sanal deneyinde MgO katısı elektriği iletmezken eriyiği elektriği iletmekte ve erime noktası ~2800 °C ölçülmektedir.</p>",
+      "svgHtml": "<svg viewBox=\"0 0 640 215\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0f172a;border-radius:14px;\">\n  <text x=\"320\" y=\"26\" text-anchor=\"middle\" fill=\"#fde68a\" font-size=\"14\" font-weight=\"800\" font-family=\"system-ui,sans-serif\">MgO Sanal Laboratuvarı: İletkenlik (Katı vs. Eriyik) ve Yüksek Erime Noktası</text>\n  <rect x=\"26\" y=\"46\" width=\"184\" height=\"144\" rx=\"12\" fill=\"#1e293b\" stroke=\"#64748b\" stroke-width=\"1.5\"/>\n  <text x=\"118\" y=\"68\" text-anchor=\"middle\" fill=\"#cbd5e1\" font-size=\"12.5\" font-weight=\"800\">Katı MgO (Yalıtkan)</text>\n  <text x=\"118\" y=\"96\" text-anchor=\"middle\" fill=\"#94a3b8\" font-size=\"12\">Mg²⁺ ve O²⁻ iyonları</text>\n  <text x=\"118\" y=\"116\" text-anchor=\"middle\" fill=\"#94a3b8\" font-size=\"12\">kristal örgüde SABİT</text>\n  <text x=\"118\" y=\"150\" text-anchor=\"middle\" fill=\"#f87171\" font-size=\"13\" font-weight=\"800\">💡 Lamba YANMAZ</text>\n\n  <rect x=\"228\" y=\"46\" width=\"184\" height=\"144\" rx=\"12\" fill=\"#064e3b\" fill-opacity=\"0.55\" stroke=\"#34d399\" stroke-width=\"1.5\"/>\n  <text x=\"320\" y=\"68\" text-anchor=\"middle\" fill=\"#a7f3d0\" font-size=\"12.5\" font-weight=\"800\">Eriyik MgO (İletken)</text>\n  <text x=\"320\" y=\"96\" text-anchor=\"middle\" fill=\"#ecfdf5\" font-size=\"12\">Mg²⁺ ve O²⁻ iyonları</text>\n  <text x=\"320\" y=\"116\" text-anchor=\"middle\" fill=\"#ecfdf5\" font-size=\"12\">serbest HAREKETLİ</text>\n  <text x=\"320\" y=\"150\" text-anchor=\"middle\" fill=\"#fde047\" font-size=\"13\" font-weight=\"800\">💡 Lamba YANAR!</text>\n\n  <rect x=\"430\" y=\"46\" width=\"184\" height=\"144\" rx=\"12\" fill=\"#7c2d12\" fill-opacity=\"0.55\" stroke=\"#fb923c\" stroke-width=\"1.5\"/>\n  <text x=\"522\" y=\"68\" text-anchor=\"middle\" fill=\"#fed7aa\" font-size=\"12.5\" font-weight=\"800\">Erime Noktası ≈ 2800 °C</text>\n  <text x=\"522\" y=\"96\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"12\">Yüksek iyon yükleri</text>\n  <text x=\"522\" y=\"116\" text-anchor=\"middle\" fill=\"#fde047\" font-size=\"13\" font-weight=\"800\">(Mg²⁺ ve O²⁻)</text>\n  <text x=\"522\" y=\"148\" text-anchor=\"middle\" fill=\"#fed7aa\" font-size=\"11.5\">Çok güçlü elektrostatik</text>\n  <text x=\"522\" y=\"166\" text-anchor=\"middle\" fill=\"#fed7aa\" font-size=\"11.5\">çekim kuvveti sağlar!</text>\n</svg>",
+      "parts": [
+        {
+          "id": "u2a_q3p1",
+          "label": "3.1",
+          "type": "sentenceProof",
+          "points": 33,
+          "prompt": "MgO'nun iletkenlik farkını ve ~2800 °C erime noktasını bilimsel gerekçesiyle tamamlayınız.",
+          "templateHtml": "Katı MgO'da iyonlar kristal örgüde {{i1}} olduğu için elektrik iletilmez; eriyikte ise iyonlar {{i2}} hâle geçtiği için elektrik iletilir. Erime noktasının ~2800 °C olması {{i3}} iyonları arasındaki elektrostatik çekimin çok {{i4}} olduğunu gösterir.",
+          "tiles": [
+            "sabit",
+            "hareketli",
+            "Mg²⁺ ve O²⁻",
+            "güçlü",
+            "zayıf",
+            "nötr"
+          ],
+          "slots": [
+            {
+              "key": "i1",
+              "answer": "sabit"
+            },
+            {
+              "key": "i2",
+              "answer": "hareketli"
+            },
+            {
+              "key": "i3",
+              "answer": "Mg²⁺ ve O²⁻"
+            },
+            {
+              "key": "i4",
+              "answer": "güçlü"
+            }
+          ],
+          "modelAnswer": "Katıda iyonlar sabit, eriyikte hareketlidir. ~2800 °C erime noktası Mg²⁺ ve O²⁻ arasındaki çok güçlü elektrostatik çekimin kanıtıdır.",
+          "rubric": "İletkenlik kanıtı (17p) + Erime noktası (16p)."
+        }
+      ]
+    }
+  ]
+}

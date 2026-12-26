@@ -1,0 +1,114 @@
+{
+  "meta": {
+    "unitKey": "G9-KIM-U2B",
+    "grade": "9",
+    "subjectId": "KIM",
+    "subject": "Kimya",
+    "subjectName": "Kimya",
+    "lang": "tr",
+    "title": "2.1 Kovalent Bağ ve Etkileşim Sentezi",
+    "unitTitle": "2.1 Kovalent Bağ ve Etkileşim Sentezi",
+    "outcomeCode": "KİM.9.2.3",
+    "theme": "Çeşitlilik",
+    "version": "9.0.0"
+  },
+  "slides": [
+    {
+      "id": "g9kim2b_l1",
+      "badge": "1 / 5 • Kovalent Bağ (H₂)",
+      "title": "H₂ Molekül Oluşumu ve Elektron Bulutu Örtüşmesi",
+      "curiosityHook": "İki hidrojen atomu birbirine yaklaştığında neden tam 74 pm uzaklıkta kararlı bir bağ kurar?",
+      "bodyHtml": "<p>Ametal atomları elektron vermeye yatkın olmadıklarından değerlik elektronlarını <strong>ortaklaşa kullanarak</strong> <strong>kovalent bağ</strong> oluşturur:</p><ul><li>İki H atomu yaklaştıkça her bir çekirdek diğer atomun elektron bulutunu çeker ve bulutlar <strong>örtüşür</strong>.</li><li>Çekme ve itme kuvvetlerinin dengelendiği <strong>74 pm</strong> çekirdekler arası uzaklıkta kararlı $H_2$ molekülü oluşur.</li></ul>",
+      "svgHtml": "<svg viewBox=\"0 0 640 220\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0f172a;border-radius:14px;\">\n  <text x=\"320\" y=\"25\" text-anchor=\"middle\" fill=\"#fbcfe8\" font-size=\"14\" font-weight=\"800\" font-family=\"system-ui,sans-serif\">Kovalent Bağ (H₂ Molekül Oluşumu): 3 Kareli Animasyon &amp; 74 pm Denge Uzaklığı</text>\n  <!-- Frame 1 -->\n  <g transform=\"translate(22,42)\">\n    <rect x=\"0\" y=\"0\" width=\"186\" height=\"130\" rx=\"12\" fill=\"#1e293b\" stroke=\"#64748b\"/>\n    <text x=\"93\" y=\"20\" text-anchor=\"middle\" fill=\"#cbd5e1\" font-size=\"11.5\" font-weight=\"800\">1. Kare: Uzak H Atomları</text>\n    <circle cx=\"48\" cy=\"70\" r=\"24\" fill=\"#38bdf8\" fill-opacity=\"0.3\" stroke=\"#7dd3fc\"/>\n    <circle cx=\"48\" cy=\"70\" r=\"5\" fill=\"#fde047\"/>\n    <circle cx=\"138\" cy=\"70\" r=\"24\" fill=\"#f472b6\" fill-opacity=\"0.3\" stroke=\"#fbcfe8\"/>\n    <circle cx=\"138\" cy=\"70\" r=\"5\" fill=\"#fde047\"/>\n    <text x=\"93\" y=\"116\" text-anchor=\"middle\" fill=\"#94a3b8\" font-size=\"11\">Etkileşim yok, bulutlar ayrı</text>\n  </g>\n  <!-- Frame 2 -->\n  <g transform=\"translate(227,42)\">\n    <rect x=\"0\" y=\"0\" width=\"186\" height=\"130\" rx=\"12\" fill=\"#1e293b\" stroke=\"#818cf8\"/>\n    <text x=\"93\" y=\"20\" text-anchor=\"middle\" fill=\"#c7d2fe\" font-size=\"11.5\" font-weight=\"800\">2. Kare: Yaklaşma</text>\n    <circle cx=\"68\" cy=\"70\" r=\"26\" fill=\"#38bdf8\" fill-opacity=\"0.32\" stroke=\"#7dd3fc\"/>\n    <circle cx=\"68\" cy=\"70\" r=\"5\" fill=\"#fde047\"/>\n    <circle cx=\"118\" cy=\"70\" r=\"26\" fill=\"#f472b6\" fill-opacity=\"0.32\" stroke=\"#fbcfe8\"/>\n    <circle cx=\"118\" cy=\"70\" r=\"5\" fill=\"#fde047\"/>\n    <text x=\"93\" y=\"116\" text-anchor=\"middle\" fill=\"#c7d2fe\" font-size=\"11\">Çekirdekler bulutları çeker</text>\n  </g>\n  <!-- Frame 3 -->\n  <g transform=\"translate(432,42)\">\n    <rect x=\"0\" y=\"0\" width=\"186\" height=\"130\" rx=\"12\" fill=\"#312e81\" fill-opacity=\"0.6\" stroke=\"#f472b6\" stroke-width=\"2\"/>\n    <text x=\"93\" y=\"20\" text-anchor=\"middle\" fill=\"#fbcfe8\" font-size=\"11.5\" font-weight=\"800\">3. Kare: H₂ Kovalent Bağı</text>\n    <circle cx=\"76\" cy=\"68\" r=\"28\" fill=\"#38bdf8\" fill-opacity=\"0.38\" stroke=\"#7dd3fc\" stroke-width=\"1.5\"/>\n    <circle cx=\"110\" cy=\"68\" r=\"28\" fill=\"#f472b6\" fill-opacity=\"0.38\" stroke=\"#fbcfe8\" stroke-width=\"1.5\"/>\n    <circle cx=\"76\" cy=\"68\" r=\"5\" fill=\"#fde047\"/>\n    <circle cx=\"110\" cy=\"68\" r=\"5\" fill=\"#fde047\"/>\n    <line x1=\"76\" y1=\"90\" x2=\"110\" y2=\"90\" stroke=\"#fde047\" stroke-width=\"2\"/>\n    <text x=\"93\" y=\"106\" text-anchor=\"middle\" fill=\"#fef08a\" font-size=\"11.5\" font-weight=\"800\">74 pm</text>\n    <text x=\"93\" y=\"122\" text-anchor=\"middle\" fill=\"#fbcfe8\" font-size=\"10.5\">Ortak elektron bulutu örtüşür</text>\n  </g>\n  <rect x=\"22\" y=\"180\" width=\"596\" height=\"28\" rx=\"8\" fill=\"#1e293b\"/>\n  <text x=\"320\" y=\"199\" text-anchor=\"middle\" fill=\"#e2e8f0\" font-size=\"11.5\" font-weight=\"700\">Gözlem: Elektron bulutlarının örtüşmesi (animasyonda görülür) • Ön Bilgi: H'nin elektronegatifliği &gt; Na</text>\n</svg>",
+      "activity": {
+        "type": "mcq",
+        "prompt": "H₂ molekül oluşum animasyonunda «Hidrojenin elektronegatifliği Sodyumdan büyüktür» önermesi nasıl sınıflandırılır?",
+        "options": [
+          "Gözleme dayalı olmayan (animasyonda görülmeyen ön bilgi)",
+          "Animasyondan doğrudan gözlenen önerme",
+          "Bağ uzunluğu ölçümü",
+          "İyonik bağ gözlemi"
+        ],
+        "answer": 0,
+        "explanation": "Animasyonda sadece iki H atomu ve elektron bulutlarının örtüşmesi görülür; Na ile elektronegatiflik karşılaştırması gözleme dayalı olmayan ön bilgidir."
+      }
+    },
+    {
+      "id": "g9kim2b_l2",
+      "badge": "2 / 5 • Güçlü Etkileşim Sentezi",
+      "title": "Metalik, İyonik ve Kovalent Bağ Karşılaştırması",
+      "curiosityHook": "Bir maddenin formülüne ve özelliklerine bakarak hangi güçlü etkileşimi içerdiğini hemen tanıyabilir misin?",
+      "bodyHtml": "<p>Üç güçlü etkileşimi birbirinden ayıran temel mekanizmalar:</p><ul><li><strong>Metalik Bağ:</strong> Metal katyonları + serbest elektron denizi (Na, Mg, Al).</li><li><strong>İyonik Bağ:</strong> Metal–ametal arası elektron alışverişi ve zıt yüklü iyon çekimi (NaCl, MgO).</li><li><strong>Kovalent Bağ:</strong> Ametal–ametal arası elektron ortaklaşması ve elektron bulutu örtüşmesi ($H_2$).</li></ul>",
+      "svgHtml": "<svg viewBox=\"0 0 640 210\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0f172a;border-radius:14px;\">\n  <text x=\"320\" y=\"26\" text-anchor=\"middle\" fill=\"#a7f3d0\" font-size=\"14\" font-weight=\"800\" font-family=\"system-ui,sans-serif\">Üç Güçlü Etkileşimin Karşılaştırması (Metalik • İyonik • Kovalent)</text>\n  <rect x=\"24\" y=\"44\" width=\"186\" height=\"146\" rx=\"12\" fill=\"#78350f\" fill-opacity=\"0.5\" stroke=\"#fbbf24\"/>\n  <text x=\"117\" y=\"68\" text-anchor=\"middle\" fill=\"#fef08a\" font-size=\"13\" font-weight=\"800\">Metalik Bağ</text>\n  <text x=\"36\" y=\"94\" fill=\"#fff\" font-size=\"11.5\">• Metal atomları arası</text>\n  <text x=\"36\" y=\"116\" fill=\"#fff\" font-size=\"11.5\">• Elektron denizi + katyon</text>\n  <text x=\"36\" y=\"138\" fill=\"#fff\" font-size=\"11.5\">• Katı ve sıvı iletken</text>\n  <text x=\"36\" y=\"162\" fill=\"#fde68a\" font-size=\"11.5\" font-weight=\"700\">Örnek: Na, Mg, Al</text>\n\n  <rect x=\"227\" y=\"44\" width=\"186\" height=\"146\" rx=\"12\" fill=\"#0c4a6e\" fill-opacity=\"0.55\" stroke=\"#38bdf8\"/>\n  <text x=\"320\" y=\"68\" text-anchor=\"middle\" fill=\"#bae6fd\" font-size=\"13\" font-weight=\"800\">İyonik Bağ</text>\n  <text x=\"239\" y=\"94\" fill=\"#fff\" font-size=\"11.5\">• Metal + Ametal</text>\n  <text x=\"239\" y=\"116\" fill=\"#fff\" font-size=\"11.5\">• Elektron alışverişi</text>\n  <text x=\"239\" y=\"138\" fill=\"#fff\" font-size=\"11.5\">• Katı yalıtkan, eriyik iletken</text>\n  <text x=\"239\" y=\"162\" fill=\"#7dd3fc\" font-size=\"11.5\" font-weight=\"700\">Örnek: NaCl, MgO</text>\n\n  <rect x=\"430\" y=\"44\" width=\"186\" height=\"146\" rx=\"12\" fill=\"#4c1d95\" fill-opacity=\"0.55\" stroke=\"#f472b6\"/>\n  <text x=\"523\" y=\"68\" text-anchor=\"middle\" fill=\"#fbcfe8\" font-size=\"13\" font-weight=\"800\">Kovalent Bağ</text>\n  <text x=\"442\" y=\"94\" fill=\"#fff\" font-size=\"11.5\">• Ametal + Ametal</text>\n  <text x=\"442\" y=\"116\" fill=\"#fff\" font-size=\"11.5\">• Elektron ortaklaşması</text>\n  <text x=\"442\" y=\"138\" fill=\"#fff\" font-size=\"11.5\">• Molekül yapısı (74 pm H₂)</text>\n  <text x=\"442\" y=\"162\" fill=\"#f9a8d4\" font-size=\"11.5\" font-weight=\"700\">Örnek: H₂, Cl₂, H₂O</text>\n</svg>",
+      "activity": {
+        "type": "tf",
+        "prompt": "Kovalent bağda elektronlar bir atomdan diğerine tamamen aktarılır.",
+        "answer": false,
+        "explanation": "Yanlış! Elektron aktarımı iyonik bağda olur; kovalent bağda elektronlar iki çekirdek arasında ortaklaşa kullanılır."
+      }
+    },
+    {
+      "id": "g9kim2b_l3",
+      "badge": "3 / 5 • Gömülü PhET Laboratuvarı",
+      "title": "PhET Molekül Polarlığı ve Kovalent Paylaşım",
+      "curiosityHook": "İki atomun elektronegatifliğini değiştirerek elektron bulutunun nasıl dağıldığını canlı gör!",
+      "bodyHtml": "<p>Aşağıdaki <strong>PhET Molekül Polarlığı</strong> simülasyonunda <em>İki Atom</em> sekmesini kullan; iki atomun elektronegatifliğini eşit yaptığında ($H_2$ gibi) elektron bulutunun simetrik paylaşıldığını gözlemle.</p>",
+      "externalLab": {
+        "provider": "PhET Colorado (Türkçe)",
+        "title": "Molekül Polarlığı (Molecule Polarity)",
+        "url": "https://phet.colorado.edu/sims/html/molecule-polarity/latest/molecule-polarity_tr.html",
+        "height": 470,
+        "missions": [
+          {
+            "type": "select",
+            "prompt": "Simülasyonda A ve B atomlarının elektronegatifliği eşit olduğunda (H₂ gibi) elektron yoğunluğu nasıl dağılır?",
+            "options": [
+              "İki çekirdek arasında eşit/simetrik dağılır",
+              "Tamamen A atomuna geçer",
+              "Tamamen B atomuna geçer",
+              "Elektron bulutu kaybolur"
+            ],
+            "answer": "İki çekirdek arasında eşit/simetrik dağılır"
+          },
+          {
+            "type": "select",
+            "prompt": "H₂ molekülünde iki çekirdek arasındaki kararlı bağ uzunluğu kaç pm'dir?",
+            "options": [
+              "74 pm",
+              "152 pm",
+              "186 pm",
+              "2800 pm"
+            ],
+            "answer": "74 pm"
+          }
+        ]
+      }
+    },
+    {
+      "id": "g9kim2b_l4",
+      "badge": "4 / 5 • Takım Bölge Kapmaca",
+      "title": "Oyun: Atom ve Bağlar Haritası (9 Bölge)",
+      "curiosityHook": "Tüm 9. Sınıf Kimya konularını kapsayan haritada 9 stratejik bölgeyi fethet!",
+      "bodyHtml": "<p>Aufbau, Hund, periyodik yer, iyon oluşumu, atom yarıçapı ve üç güçlü etkileşim sorularıyla bölgeleri ele geçir.</p>",
+      "activity": {
+        "type": "sandboxGame",
+        "title": "🗺️ Takım Bölge Kapmaca: Atom ve Bağlar",
+        "subtitle": "9 bölgeli kapsamlı 9. Sınıf Kimya strateji oyunu",
+        "src": "games/team-territory.html?data=../data/games/g9-kim-u2-territory.json"
+      }
+    },
+    {
+      "id": "g9kim2b_l5",
+      "badge": "5 / 5 • Veri Tahmin Yarışı",
+      "title": "Oyun: Sıcak–Soğuk Kimya Veri Ölçeri",
+      "curiosityHook": "74 pm bağ uzunluğunu ve 2800 °C erime noktasını tam isabetle tahmin et!",
+      "bodyHtml": "<p>Sınavda karşına çıkacak sayısal değerleri (152 pm, 2519 °C, 2800 °C, 74 pm) akılda kalıcı oyunla pekiştir.</p>",
+      "activity": {
+        "type": "sandboxGame",
+        "title": "🌡️ Sıcak–Soğuk Kimya Veri Tahmin Ölçeri",
+        "subtitle": "Yarıçap, kaynama/erime noktası ve bağ uzunluğu tahmini",
+        "src": "games/hot-cold-gauge.html?data=../data/games/g9-kim-u1-hotcold.json"
+      }
+    }
+  ]
+}
