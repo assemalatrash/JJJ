@@ -111,5 +111,6 @@
         }
       ]
     }
-  ]
+  ],
+  "cheatSheetHtml": "<div style=\"display:grid;gap:12px;\">\n  <div style=\"background:#ecfdf5;border-left:4px solid #059669;padding:12px 14px;border-radius:10px;\">\n    <h3 style=\"margin:0 0 6px;color:#047857;\">🚀 Temel Hareket Bağıntıları</h3>\n    <ul style=\"margin:0;padding-left:18px;line-height:1.65;\">\n      <li><strong>Yer Değiştirme (vektörel):</strong> $\\Delta \\vec{x} = \\vec{x}_{\\text{son}} - \\vec{x}_{\\text{ilk}}$ (en kısa yönlü uzaklık).</li>\n      <li><strong>Ortalama Sürat (skaler):</strong> $v_{\\text{sürat}} = \\text{Alınan Yol} / \\Delta t$ (m/s).</li>\n      <li><strong>Ortalama Hız (vektörel):</strong> $\\vec{v}_{\\text{ort}} = \\Delta \\vec{x} / \\Delta t$ (m/s).</li>\n      <li><strong>İvme (vektörel):</strong> $\\vec{a} = \\Delta \\vec{v} / \\Delta t = (\\vec{v}_{\\text{son}} - \\vec{v}_{\\text{ilk}}) / \\Delta t$ (m/s²).</li>\n    </ul>\n  </div>\n  <div style=\"background:#f8fafc;border:1px solid #cbd5e1;padding:12px 14px;border-radius:10px;\">\n    <h3 style=\"margin:0 0 6px;color:#0f172a;\">🔄 Hareket Türleri</h3>\n    <p style=\"margin:0;line-height:1.6;\"><strong>Öteleme:</strong> Cismin tüm noktaları aynı yönde ilerler (düz yolda araba). <strong>Dönme:</strong> Sabit eksen etrafında döner (vantilatör). <strong>Titreşim:</strong> Denge konumu etrafında gidip gelme (salıncak, diyapazon).</p>\n  </div>\n</div>"
 }

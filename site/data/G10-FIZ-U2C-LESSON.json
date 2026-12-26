@@ -195,5 +195,6 @@
         "src": "games/hot-cold-gauge.html?data=../data/games/g10-fiz-u2-hotcold.json"
       }
     }
-  ]
+  ],
+  "cheatSheetHtml": "<div style=\"display:grid;gap:12px;\">\n  <div style=\"background:#f5f3ff;border-left:4px solid #7c3aed;padding:12px 14px;border-radius:10px;\">\n    <h3 style=\"margin:0 0 6px;color:#5b21b6;\">🎢 Mekanik Enerji ve Korunumu</h3>\n    <ul style=\"margin:0;padding-left:18px;line-height:1.65;\">\n      <li><strong>Kinetik Enerji:</strong> $E_k = \\frac{1}{2} m v^2$ (Hız 2 katına çıkarsa $E_k$ 4 katına çıkar).</li>\n      <li><strong>Yer Çekimi Potansiyel Enerjisi:</strong> $E_p = m g h$.</li>\n      <li><strong>Mekanik Enerji:</strong> $E_m = E_k + E_p$. Sürtünmesiz sistemde $E_m$ sabittir; sürtünme varsa kayıp enerji ısıya dönüşür ($W_{\\text{sürtünme}} = \\Delta E_m$).</li>\n    </ul>\n  </div>\n</div>"
 }

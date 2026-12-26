@@ -4213,3 +4213,22 @@ body.jjj-fs-open {
     gap: 12px;
   }
 }
+
+
+/* v9.1 Box-Containment & Cheat-Sheet Safeguards */
+.card, .modal-box, .modal-card, #cheatBody, .sen-part, .sp-template, .option-btn, .tile-btn {
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+.card svg, .sen-part svg, #slideMount svg, #quizBody svg {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+#cheatBody {
+  max-height: 68vh;
+  overflow-y: auto;
+  padding-right: 4px;
+}

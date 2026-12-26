@@ -197,5 +197,6 @@
         "src": "games/energy-pipe-puzzle.html?data=../data/games/g10-fiz-u2-pipes.json"
       }
     }
-  ]
+  ],
+  "cheatSheetHtml": "<div style=\"display:grid;gap:12px;\">\n  <div style=\"background:#ecfdf5;border-left:4px solid #059669;padding:12px 14px;border-radius:10px;\">\n    <h3 style=\"margin:0 0 6px;color:#047857;\">🔋 Enerji Biçimleri ve Dönüşümleri</h3>\n    <ul style=\"margin:0;padding-left:18px;line-height:1.65;\">\n      <li>Enerji yoktan var olmaz, vardan yok olmaz; bir biçimden diğerine dönüşür (<strong>Enerjinin Korunumu</strong>).</li>\n      <li>Başlıca biçimler: Mekanik (kinetik + potansiyel), Isıl, Kimyasal (pil/besin), Elektrik, Nükleer, Işık (EM dalga — boşlukta yayılır) ve Ses (mekanik dalga — boşlukta yayılmaz).</li>\n    </ul>\n  </div>\n</div>"
 }

@@ -130,5 +130,6 @@
         }
       ]
     }
-  ]
+  ],
+  "cheatSheetHtml": "<div style=\"display:grid;gap:12px;\">\n  <div style=\"background:#fef3c7;border-left:4px solid #d97706;padding:12px 14px;border-radius:10px;\">\n    <h3 style=\"margin:0 0 6px;color:#92400e;\">🌌 Doğadaki 4 Temel Kuvvet (En Güçlüden En Zayıfa)</h3>\n    <ol style=\"margin:0;padding-left:18px;line-height:1.65;\">\n      <li><strong>Güçlü Nükleer Kuvvet:</strong> En şiddetli • Kısa menzil (çekirdek içi) • Proton ve nötronları bir arada tutar.</li>\n      <li><strong>Elektromanyetik Kuvvet:</strong> 2. şiddetli • Sonsuz menzil • Yüklü parçacıklar arası itme/çekme, atom ve molekülleri bir arada tutar.</li>\n      <li><strong>Zayıf Nükleer Kuvvet:</strong> 3. şiddetli • Çok kısa menzil • Radyoaktif bozunmalardan (beta bozunması) sorumludur.</li>\n      <li><strong>Kütle Çekim Kuvveti:</strong> En zayıf • Sonsuz menzil • Yalnızca çekme uygular; gezegen yörüngeleri ve gelgiti oluşturur.</li>\n    </ol>\n  </div>\n</div>"
 }

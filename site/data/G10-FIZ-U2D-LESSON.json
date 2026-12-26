@@ -142,5 +142,6 @@
         "src": "games/crane-stacker-3d.html?data=../data/games/g10-fiz-u2-crane3d.json"
       }
     }
-  ]
+  ],
+  "cheatSheetHtml": "<div style=\"display:grid;gap:12px;\">\n  <div style=\"background:#fffbeb;border-left:4px solid #d97706;padding:12px 14px;border-radius:10px;\">\n    <h3 style=\"margin:0 0 6px;color:#92400e;\">🌱 Enerji Kaynakları ve Verim</h3>\n    <ul style=\"margin:0;padding-left:18px;line-height:1.65;\">\n      <li><strong>Yenilenebilir:</strong> Güneş, rüzgâr, hidroelektrik, jeotermal, biyokütle (temiz, tükenmez).</li>\n      <li><strong>Yenilenemez:</strong> Kömür, petrol, doğal gaz, nükleer (rezervi sınırlı, fosil yakıtlar sera gazı salar).</li>\n      <li><strong>Verim:</strong> $\\eta = (E_{\\text{yararlı}} / E_{\\text{harcanan}}) \\times 100\\%$ (Sürtünme ve ısı kayıpları nedeniyle gerçek makinelerde $\\eta < 100\\%$).</li>\n    </ul>\n  </div>\n</div>"
 }
