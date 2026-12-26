@@ -43,8 +43,7 @@
 <div class="wrap">
   <div class="top">
     <div><strong id="gTitle">🎯 Enerji Sapanı Pro</strong><div style="font-size:.8rem;color:#94a3b8" id="gSub"></div></div>
-    <button class="btn btn-ghost" data-jjj-datasaver-btn>⚡ Veri Tasarrufu</button>
-  </div>
+</div>
   <div class="hud">
     <div class="stat"><small>Atış</small><strong id="hRound">1/5</strong></div>
     <div class="stat"><small>Puan</small><strong id="hScore">0</strong></div>
@@ -82,7 +81,7 @@
   const cv = document.getElementById("cv"), ctx = cv.getContext("2d");
   const ANCHOR = { x: 145, y: 185 };
   let idx=0, score=0, hits=0, combo=0, mistakes=0;
-  let selectedVal = null, dragging = false, fired = false, hitOk = false;
+  let selectedVal = null, dragging = false, fired = false, hitOk = false, shotOutcome = 'exact';
   let pull = { x: ANCHOR.x - 16, y: ANCHOR.y + 8 };
   let orb = { x: ANCHOR.x, y: ANCHOR.y };
   let projT = 0, trail = [], ripples = [], sparks = [], shake = 0, pulseT = 0;
@@ -144,7 +143,9 @@
     if(fired || selectedVal === null) return;
     fired = true; projT = 0; trail = [];
     const r = cfg.rounds[idx];
-    hitOk = Number(selectedVal) === Number(r.answer);
+    const sv = Number(selectedVal), av = Number(r.answer);
+    hitOk = sv === av;
+    shotOutcome = sv === av ? 'exact' : (sv < av ? 'under' : 'over');
     if(window.JJJFX) JJJFX.playNote(hitOk ? 440 : 310, 0.16, "triangle", 0.06, 0);
     addRipple(ANCHOR.x, ANCHOR.y, "#fbbf24");
     document.getElementById("launchBar").classList.remove("show");
@@ -166,11 +167,15 @@
     } else {
       combo = 0; mistakes++;
       shake = 6;
-      addRipple(tx - 150, 205, "#f43f5e");
-      addSparks(tx - 150, 205, "#f43f5e", 16);
+      const missX = shotOutcome === 'over' ? Math.min(cv.width - 28, tx + 98) : tx - 150;
+      const missTxt = shotOutcome === 'over'
+        ? "Enerji <strong>gereğinden fazla</strong> olduğu için küre hedefi <strong>AŞTI</strong>!"
+        : "Enerji <strong>yetersiz</strong> olduğu için küre hedefin <strong>ÖNÜNDE</strong> düştü!";
+      addRipple(missX, 205, "#f43f5e");
+      addSparks(missX, 205, "#f43f5e", 16);
       JJJGameHub.MicroSFX.err();
       fb.className="fb show err";
-      fb.innerHTML=`❌ Hedef ıskalandı! Doğru enerji: <strong>${r.answer} ${r.unit}</strong>. ` + JJJGameHub.renderMath(r.explain);
+      fb.innerHTML=`❌ ${missTxt} Doğru enerji: <strong>${r.answer} ${r.unit}</strong>. ` + JJJGameHub.renderMath(r.explain);
     }
     document.getElementById("hScore").textContent = score;
     document.getElementById("hHits").textContent = hits;
@@ -221,10 +226,11 @@
     // Update projectile
     if(fired && projT < 1){
       projT = Math.min(1, projT + 0.036);
-      const endX = hitOk ? tx : tx - 150;
-      const endY = hitOk ? ty - 18 : 202;
+      const endX = shotOutcome === 'exact' ? tx : (shotOutcome === 'over' ? Math.min(cv.width - 28, tx + 98) : tx - 150);
+      const endY = shotOutcome === 'exact' ? ty - 18 : 202;
+      const arcH = shotOutcome === 'exact' ? 115 : (shotOutcome === 'over' ? 148 : 62);
       orb.x = ANCHOR.x + (endX - ANCHOR.x)*projT;
-      orb.y = ANCHOR.y*(1-projT) + endY*projT - Math.sin(projT*Math.PI)*(hitOk ? 115 : 62);
+      orb.y = ANCHOR.y*(1-projT) + endY*projT - Math.sin(projT*Math.PI)*arcH;
       trail.push({ x: orb.x, y: orb.y });
       if(trail.length > 18) trail.shift();
       if(projT >= 1) resolveShot();

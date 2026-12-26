@@ -41,12 +41,12 @@
         {
           "icon": "🔬",
           "title": "Adım Adım Çözüm",
-          "text": "Görseldeki S ve T cisimleri için:<div class=\"math-step\">$E_S = 4mgh + \\frac{1}{2}(4m)v^2 = 4mgh + 2mv^2$</div><div class=\"math-step\">$E_T = mg(4h) + \\frac{1}{2}m(2v)^2 = 4mgh + 2mv^2$</div>"
+          "text": "S ve T cisimleri için:<div class=\"math-step\">$E_S = 4mgh + \\frac{1}{2}(4m)v^2$<br>$= 4mgh + 2mv^2$</div><div class=\"math-step\">$E_T = mg(4h) + \\frac{1}{2}m(2v)^2$<br>$= 4mgh + 2mv^2$</div>"
         },
         {
           "icon": "🎯",
           "title": "Sonuç",
-          "text": "İki cismin başlangıç mekanik enerjileri birbirine eşittir:<div class=\"math-step\">$E_S = E_T$</div>"
+          "text": "İki cismin başlangıç enerjileri eşittir:<div class=\"math-step\">$E_S = E_T$</div>"
         }
       ]
     },

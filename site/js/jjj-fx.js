@@ -1,12 +1,16 @@
 /**
- * JJJ Platform v7.0 — Pro Visual & Musical FX Runtime (Zero Dependencies, ~5 KB)
- * Provides: Ripple waves, Particle sparks, Liquid pop, Subtle 3D tilt,
- * and an Audio-Reactive Pentatonic Musical Synthesizer with Mute Toggle.
+ * JJJ Platform v7.1 — Pro Visual & Studio Web Audio SFX Runtime
+ * - ZERO background music loop (silent during reading & study)
+ * - ZERO floating dock blocking mobile controls
+ * - Rich harmonic bell/marimba Web Audio SFX ONLY on:
+ *     * Button taps (subtle tactile pop)
+ *     * Check Answer -> Correct (warm ascending harmonic chime) / Wrong (soft muted drop)
+ *     * Game Win (layered celebratory fanfare + sparkle burst)
+ * - Offline-first, zero external downloads, Data-Saver aware
  */
 (function (global) {
   "use strict";
-  const MUSIC_KEY = "jjj_music_fx_v1";
-  let ac = null, bgTimer = null, musicOn = false;
+  let ac = null;
   let particles = [], rafId = null, fxCanvas = null, fxCtx = null;
 
   function isDataSaver() {
@@ -24,47 +28,70 @@
     } catch (_) { return null; }
   }
 
-  function playNote(freq, dur, type = "sine", vol = 0.045, delay = 0) {
+  // Warm bell/marimba note with fundamental + soft harmonic overtone + smooth envelope
+  function playBell(freq, dur = 0.28, vol = 0.08, delay = 0) {
     const ctx = ensureAC();
     if (!ctx) return;
     try {
-      const o = ctx.createOscillator();
-      const g = ctx.createGain();
-      o.type = type;
-      o.frequency.setValueAtTime(freq, ctx.currentTime + delay);
       const t0 = ctx.currentTime + delay;
+      const o1 = ctx.createOscillator();
+      const o2 = ctx.createOscillator();
+      const g = ctx.createGain();
+      o1.type = "triangle";
+      o2.type = "sine";
+      o1.frequency.setValueAtTime(freq, t0);
+      o2.frequency.setValueAtTime(freq * 2, t0); // octave shimmer
+
+      const g2 = ctx.createGain();
+      g2.gain.setValueAtTime(0.28, t0);
+
       g.gain.setValueAtTime(0.0001, t0);
-      g.gain.exponentialRampToValueAtTime(vol, t0 + 0.02);
+      g.gain.exponentialRampToValueAtTime(vol, t0 + 0.015);
       g.gain.exponentialRampToValueAtTime(0.0001, t0 + dur);
-      o.connect(g); g.connect(ctx.destination);
-      o.start(t0); o.stop(t0 + dur + 0.03);
-      pulseVisualizer();
+
+      o1.connect(g);
+      o2.connect(g2); g2.connect(g);
+      g.connect(ctx.destination);
+
+      o1.start(t0); o2.start(t0);
+      o1.stop(t0 + dur + 0.03); o2.stop(t0 + dur + 0.03);
     } catch (_) {}
   }
 
-  // Pleasant Pentatonic Ambient Loop (soft & educational, never distracting)
-  const SCALE = [261.63, 293.66, 329.63, 392.00, 440.00, 523.25, 587.33, 659.25];
-  let noteStep = 0;
-  function startAmbientLoop() {
-    stopAmbientLoop();
-    if (isDataSaver()) return;
-    bgTimer = setInterval(() => {
-      if (!musicOn || isDataSaver() || document.hidden) return;
-      const f = SCALE[(noteStep * 3 + (noteStep % 2)) % SCALE.length];
-      playNote(f, 0.55, "triangle", 0.022, 0);
-      if (noteStep % 4 === 0) playNote(f * 0.5, 0.8, "sine", 0.018, 0.05);
-      noteStep++;
-    }, 850);
-  }
-  function stopAmbientLoop() {
-    if (bgTimer) { clearInterval(bgTimer); bgTimer = null; }
+  // Crisp tactile click for buttons
+  function playTap() {
+    const ctx = ensureAC();
+    if (!ctx) return;
+    try {
+      const t0 = ctx.currentTime;
+      const o = ctx.createOscillator();
+      const g = ctx.createGain();
+      o.type = "sine";
+      o.frequency.setValueAtTime(520, t0);
+      o.frequency.exponentialRampToValueAtTime(280, t0 + 0.045);
+      g.gain.setValueAtTime(0.045, t0);
+      g.gain.exponentialRampToValueAtTime(0.0001, t0 + 0.05);
+      o.connect(g); g.connect(ctx.destination);
+      o.start(t0); o.stop(t0 + 0.06);
+    } catch (_) {}
   }
 
-  function pulseVisualizer() {
-    const bars = document.querySelectorAll(".jjj-eq i");
-    bars.forEach(b => {
-      b.style.height = (5 + Math.floor(Math.random() * 10)) + "px";
-    });
+  // Gentle low muted tone for wrong answer
+  function playSoftError() {
+    const ctx = ensureAC();
+    if (!ctx) return;
+    try {
+      const t0 = ctx.currentTime;
+      const o = ctx.createOscillator();
+      const g = ctx.createGain();
+      o.type = "triangle";
+      o.frequency.setValueAtTime(240, t0);
+      o.frequency.exponentialRampToValueAtTime(165, t0 + 0.18);
+      g.gain.setValueAtTime(0.065, t0);
+      g.gain.exponentialRampToValueAtTime(0.0001, t0 + 0.22);
+      o.connect(g); g.connect(ctx.destination);
+      o.start(t0); o.stop(t0 + 0.24);
+    } catch (_) {}
   }
 
   // Particle Spark / Confetti Burst Canvas
@@ -94,7 +121,7 @@
       particles.push({
         x, y,
         vx: Math.cos(ang) * spd,
-        vy: Math.sin(ang) * spd - 1.5,
+        vy: Math.sin(ang) * spd - 1.6,
         r: 2.5 + Math.random() * 4,
         alpha: 1,
         color: colors[i % colors.length]
@@ -126,12 +153,13 @@
     else rafId = null;
   }
 
-  // Click Ripple + Liquid Pop on interactive controls
+  // Click Ripple + Liquid Pop + Subtle Tactile Tap
   function attachRipples() {
     document.addEventListener("pointerdown", (e) => {
-      if (isDataSaver()) return;
       const btn = e.target.closest("button, .opt-btn, .ch-btn, .dir-btn, .c-btn, .o-btn, .p-btn, .tile, .bucket-btn, .bingo-cell, .option-btn");
       if (!btn) return;
+      playTap();
+      if (isDataSaver()) return;
       const rect = btn.getBoundingClientRect();
       const rip = document.createElement("span");
       rip.className = "jjj-ripple";
@@ -144,52 +172,41 @@
       btn.classList.remove("jjj-liquid-pop");
       void btn.offsetWidth;
       btn.classList.add("jjj-liquid-pop");
-      if (musicOn) playNote(523.25 + (Math.random() * 120), 0.08, "sine", 0.03, 0);
     }, { passive: true });
-  }
-
-  // Floating Musical FX Toggle Dock
-  function mountMusicDock() {
-    if (document.querySelector(".jjj-music-dock")) return;
-    musicOn = localStorage.getItem(MUSIC_KEY) === "1";
-    const dock = document.createElement("button");
-    dock.type = "button";
-    dock.className = "jjj-music-dock" + (musicOn ? " playing" : "");
-    dock.setAttribute("aria-label", "Müzik ve Görsel Efektler");
-    dock.innerHTML = `<span class="jjj-eq"><i></i><i></i><i></i><i></i></span><span class="jjj-m-lbl">${musicOn ? "🎵 Müzik: AÇIK" : "🔇 Müzik: Kapalı"}</span>`;
-    dock.onclick = () => {
-      musicOn = !musicOn;
-      localStorage.setItem(MUSIC_KEY, musicOn ? "1" : "0");
-      dock.classList.toggle("playing", musicOn);
-      dock.querySelector(".jjj-m-lbl").textContent = musicOn ? "🎵 Müzik: AÇIK" : "🔇 Müzik: Kapalı";
-      if (musicOn) {
-        ensureAC();
-        playNote(523.25, 0.14, "triangle", 0.06, 0);
-        playNote(659.25, 0.18, "triangle", 0.06, 0.08);
-        startAmbientLoop();
-      } else {
-        stopAmbientLoop();
-      }
-    };
-    document.body.appendChild(dock);
-    if (musicOn) startAmbientLoop();
   }
 
   document.addEventListener("DOMContentLoaded", () => {
     attachRipples();
-    mountMusicDock();
   });
 
   global.JJJFX = {
     burst,
-    playNote,
+    playNote: (f, d, _t, v, dl) => playBell(f, d || 0.24, v || 0.06, dl || 0),
+    tap: playTap,
+    correct() {
+      // Crisp, joyful ascending triad chime (ONLY on verified correct answer)
+      playBell(523.25, 0.26, 0.075, 0.00);
+      playBell(659.25, 0.30, 0.075, 0.07);
+      playBell(783.99, 0.42, 0.085, 0.14);
+      burst(window.innerWidth / 2, window.innerHeight * 0.42, ["#34d399", "#38bdf8", "#fbbf24"], 20);
+    },
+    error() {
+      playSoftError();
+    },
     celebrate() {
-      const cx = window.innerWidth / 2, cy = window.innerHeight * 0.4;
-      burst(cx, cy, ["#34d399", "#38bdf8", "#fbbf24", "#f472b6"], 36);
-      [523.25, 659.25, 783.99, 1046.5].forEach((f, i) => playNote(f, 0.24, "triangle", 0.07, i * 0.07));
+      // Rich celebratory fanfare (ONLY on game win / completion)
+      const cx = window.innerWidth / 2, cy = window.innerHeight * 0.38;
+      burst(cx, cy, ["#34d399", "#38bdf8", "#fbbf24", "#f472b6", "#a78bfa"], 42);
+      playBell(523.25, 0.30, 0.08, 0.00);
+      playBell(659.25, 0.32, 0.08, 0.09);
+      playBell(783.99, 0.34, 0.085, 0.18);
+      playBell(1046.5, 0.65, 0.10, 0.27);
+      playBell(783.99, 0.55, 0.06, 0.27);
     },
     sparkAt(x, y, color) {
       burst(x, y, color ? [color, "#ffffff", "#fbbf24"] : null, 18);
+      playBell(659.25, 0.22, 0.065, 0);
+      playBell(880.00, 0.28, 0.065, 0.06);
     }
   };
 })(window);

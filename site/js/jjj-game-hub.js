@@ -36,40 +36,12 @@
   }
 
   const DataSaver = {
-    isEnabled() {
-      const saved = localStorage.getItem(DS_KEY);
-      if (saved === "1") return true;
-      if (saved === "0") return false;
-      return detectWeakNetwork();
-    },
-    setEnabled(val) {
-      localStorage.setItem(DS_KEY, val ? "1" : "0");
-      this.apply();
-      try {
-        window.dispatchEvent(new CustomEvent("jjj:datasaver", { detail: { enabled: !!val } }));
-      } catch (_) {}
-      return !!val;
-    },
-    toggle() {
-      return this.setEnabled(!this.isEnabled());
-    },
+    isEnabled() { return false; },
+    setEnabled() { return false; },
+    toggle() { return false; },
     apply() {
-      const on = this.isEnabled();
-      document.documentElement.dataset.datasaver = on ? "1" : "0";
-      if (on) {
-        // Pause any running Lottie / heavy animations automatically
-        document.querySelectorAll("lottie-player, .lottie-box, .particles-layer").forEach(el => {
-          el.style.display = "none";
-        });
-      } else {
-        document.querySelectorAll("lottie-player, .lottie-box, .particles-layer").forEach(el => {
-          el.style.display = "";
-        });
-      }
-      document.querySelectorAll("[data-jjj-datasaver-btn]").forEach(btn => {
-        btn.textContent = on ? "⚡ Veri Tasarrufu: AÇIK" : "⚡ Veri Tasarrufu: Kapalı";
-        btn.classList.toggle("active", on);
-      });
+      try { localStorage.removeItem(DS_KEY); } catch (_) {}
+      document.documentElement.dataset.datasaver = "0";
     }
   };
 
@@ -95,8 +67,8 @@
       } catch (_) {}
     }
     return {
-      ok() { tone(523.25, 0.12, "triangle", 0.09, 0); tone(659.25, 0.16, "triangle", 0.09, 0.07); if (window.JJJFX) window.JJJFX.sparkAt(window.innerWidth/2, window.innerHeight*0.42, "#34d399"); },
-      err() { tone(220, 0.16, "sawtooth", 0.06, 0); tone(185, 0.18, "sawtooth", 0.05, 0.09); },
+      ok() { if (window.JJJFX && window.JJJFX.correct) { window.JJJFX.correct(); } else { tone(523.25, 0.12, "triangle", 0.09, 0); tone(659.25, 0.16, "triangle", 0.09, 0.07); } },
+      err() { if (window.JJJFX && window.JJJFX.error) { window.JJJFX.error(); } else { tone(220, 0.16, "sawtooth", 0.06, 0); tone(185, 0.18, "sawtooth", 0.05, 0.09); } },
       win() { [523.25, 659.25, 783.99, 1046.5].forEach((f, i) => tone(f, 0.22, "triangle", 0.1, i * 0.08)); if (window.JJJFX) window.JJJFX.celebrate(); },
       tap() { tone(440, 0.04, "sine", 0.04, 0); }
     };

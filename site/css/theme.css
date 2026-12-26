@@ -174,7 +174,7 @@ body.theme-space .hud-pill.xp { background: rgba(59,130,246,0.18); color: #93c5f
 
 /* Grid Layouts */
 .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
-.grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+.grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px), 1fr)); gap: 14px; }
 .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: 12px; }
 
 /* Badges & Tags */
@@ -319,7 +319,7 @@ body.theme-space .feedback-banner.ok { background: rgba(16,185,129,0.2); color: 
 body.theme-space .feedback-banner.err { background: rgba(239,68,68,0.2); color: #fecaca; }
 
 /* Sort Buckets & Match Pairs */
-.bucket-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-top: 10px; }
+.bucket-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px), 1fr)); gap: 12px; margin-top: 10px; }
 .bucket-card {
   background: var(--surface);
   border: 2px solid var(--border);
@@ -3122,7 +3122,7 @@ html[data-theme="dark"] .katex { color: #f1f5f9; }
 }
 .jjj-ms-btn.active { background: #0284c7; border-color: #38bdf8; color: #fff; }
 .jjj-ms-grid3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 10px; }
-.jjj-ms-grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; }
+.jjj-ms-grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px), 1fr)); gap: 10px; }
 .jjj-ms-card {
   background: #0b1220; border: 1px solid #334155; border-radius: 12px;
   padding: 10px 12px; text-align: center;
@@ -4009,7 +4009,7 @@ body.jjj-fs-open {
 /* ===== JJJ v6.1 UX UPGRADE: Visual Info Cards, Numeric+Unit Dropdown, Split 3-Line Problems ===== */
 .idea-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px), 1fr));
   gap: 12px;
   margin: 12px 0 16px;
 }
@@ -4159,10 +4159,25 @@ body.jjj-fs-open {
 .math-step {
   display: block;
   margin: 7px 0;
-  padding: 6px 10px;
+  padding: 7px 10px;
   border-radius: 9px;
-  background: rgba(37, 99, 235, 0.06);
+  background: rgba(37, 99, 235, 0.065);
   border-left: 3.5px solid #2563eb;
-  overflow-x: auto;
-  white-space: nowrap;
+  overflow: visible;
+  white-space: normal;
+  overflow-wrap: break-word;
+  line-height: 1.9;
+}
+.idea-card, .idea-card > div, .callout, .sp3-box, .feedback-banner {
+  box-sizing: border-box;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+  max-width: 100%;
+}
+@media (max-width: 720px) {
+  .idea-grid { grid-template-columns: 1fr !important; gap: 10px; }
+  .sp3-grid, .sp3-layout { grid-template-columns: 1fr !important; }
+  .num-unit-row { flex-direction: column; align-items: stretch; }
+  .num-unit-row input, .num-unit-row select { width: 100% !important; min-height: 46px; }
+  .slide-card, .activity-card, .lesson-card { padding: 12px !important; }
 }

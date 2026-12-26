@@ -5,37 +5,35 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>İzometrik Enerji Labirenti 3D — JJJ Platform</title>
   <link rel="stylesheet" href="../vendor/katex/katex.min.css" />
+  <link rel="stylesheet" href="../css/jjj-fx.css" />
   <style>
     :root { --bg:#071022; --panel:#101c36; --border:#253a63; --text:#f8fafc; --muted:#94a3b8; }
     * { box-sizing:border-box; }
     body { margin:0; padding:12px; font-family:'Segoe UI',system-ui,sans-serif; background:radial-gradient(circle at top,#192b54,var(--bg) 70%); color:var(--text); }
-    [data-datasaver="1"] body { background:var(--bg); }
-    .wrap { max-width:820px; margin:0 auto; display:grid; gap:10px; }
+    .wrap { max-width:840px; margin:0 auto; display:grid; gap:10px; }
     .top { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; background:var(--panel); border:1.5px solid var(--border); border-radius:14px; padding:10px 14px; }
-    canvas { width:100%; height:235px; display:block; background:#091326; border:1.5px solid var(--border); border-radius:16px; }
-    .prompt { background:#132344; border:1.5px solid #38bdf8; border-radius:14px; padding:11px 14px; font-size:.96rem; font-weight:700; line-height:1.5; }
-    .opts { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; }
+    canvas { width:100%; height:260px; display:block; background:linear-gradient(180deg,#08142b,#0b1f3d); border:2px solid #38bdf8; border-radius:16px; box-shadow:0 10px 28px rgba(0,0,0,.4); }
+    .prompt { background:#132344; border:1.5px solid #38bdf8; border-radius:14px; padding:12px 14px; font-size:clamp(.92rem,1vw + .55rem,1.02rem); font-weight:700; line-height:1.55; }
+    .opts { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; }
     @media (max-width:560px) { .opts { grid-template-columns:1fr; } }
-    .o-btn { min-height:58px; border-radius:14px; border:2px solid #475569; background:#162544; color:#fff; font-weight:900; font-size:1.05rem; cursor:pointer; }
-    .o-btn:hover { border-color:#38bdf8; background:#1e3561; }
-    .fb { padding:10px 14px; border-radius:12px; font-size:.92rem; display:none; }
+    .o-btn { min-height:58px; border-radius:14px; border:2px solid #475569; background:linear-gradient(180deg,#1a2f57,#13223f); color:#fff; font-weight:900; font-size:1.08rem; cursor:pointer; }
+    .o-btn.active { border-color:#38bdf8; background:#0369a1; box-shadow:0 0 18px rgba(56,189,248,.45); }
+    .fb { padding:11px 14px; border-radius:12px; font-size:.94rem; line-height:1.5; display:none; }
     .fb.show { display:block; }
     .fb.ok { background:rgba(16,185,129,.18); border:1.5px solid #10b981; color:#d1fae5; }
     .fb.err { background:rgba(244,63,94,.18); border:1.5px solid #f43f5e; color:#ffe4e6; }
-    .btn { padding:8px 14px; border-radius:10px; border:1px solid #38bdf8; background:#0284c7; color:#fff; font-weight:800; cursor:pointer; }
-    .btn-ghost { background:#1e293b; border-color:#475569; }
+    .btn { padding:10px 18px; border-radius:12px; border:1px solid #38bdf8; background:#0284c7; color:#fff; font-weight:800; cursor:pointer; }
     .end-box { display:none; text-align:center; background:var(--panel); border:2px solid #10b981; border-radius:16px; padding:18px; }
     .end-box.show { display:block; }
   </style>
-  <link rel="stylesheet" href="../css/jjj-fx.css" />
 </head>
 <body>
 <div class="wrap">
   <div class="top">
     <div><strong id="gTitle">🧊 İzometrik Enerji Labirenti 3D</strong><div style="font-size:.8rem;color:#94a3b8" id="gSub"></div></div>
-    <button class="btn btn-ghost" data-jjj-datasaver-btn>⚡ Veri Tasarrufu</button>
+    <div style="font-size:.85rem;font-weight:800;color:#7dd3fc" id="lvlBadge">Seviye 1 / 4</div>
   </div>
-  <canvas id="cv" width="780" height="235"></canvas>
+  <canvas id="cv" width="800" height="260"></canvas>
   <div class="prompt" id="promptBox">Yükleniyor...</div>
   <div class="opts" id="optsBox"></div>
   <div class="fb" id="fbBox"></div>
@@ -48,6 +46,7 @@
 </div>
 <script src="../vendor/katex/katex.min.js"></script>
 <script src="../js/jjj-game-hub.js"></script>
+<script src="../js/jjj-fx.js"></script>
 <script>
 (async function(){
   const qs = new URLSearchParams(location.search);
@@ -56,94 +55,220 @@
   document.getElementById("gSub").textContent = cfg.subtitle;
 
   const cv = document.getElementById("cv"), ctx = cv.getContext("2d");
-  let idx=0, score=0, mistakes=0, locked=false, ballT=-1, reached=false;
+  const BASE_Y = 222, SCALE_Y = 17, START_X = 115, END_X = 710;
+  let idx=0, score=0, mistakes=0, animating=false, chosenH=null;
+  let ballPos=0, dir=1, maxReachT=1, trail=[], statusTxt="Bir yükseklik seç ve kürenin nereye kadar çıkacağını izle!";
+  let raf=null;
   const tStart = Date.now();
 
-  function trackY(t, startH, targetH){
-    const yL = 185 - startH*14;
-    const yR = 185 - targetH*14;
-    const dip = 195;
-    if(t < 0.5){ const u = t*2; return yL + (dip-yL)*Math.sin(u*Math.PI/2); }
-    const u = (t-0.5)*2; return dip - (dip-yR)*(1-Math.cos(u*Math.PI/2));
+  // Real track profile (true 2-hill ramp for level 3!)
+  function heightAt(t, r){
+    const startWallH = Math.max(r.answer, 9);
+    if(r.id === 3){
+      // Two hills: valley -> 6m hill -> valley -> 8m target hill
+      if(t < 0.25){ return startWallH * Math.pow(1 - t/0.25, 1.5); }
+      if(t < 0.50){ const u = (t-0.25)/0.25; return 6 * Math.sin(u*Math.PI/2); }
+      if(t < 0.72){ const u = (t-0.50)/0.22; return 6 * (1 - Math.sin(u*Math.PI/2)); }
+      const u = (t-0.72)/0.28; return r.targetH * Math.sin(u*Math.PI/2);
+    }
+    if(t < 0.5){ const u = t/0.5; return startWallH * Math.pow(1-u, 1.6); }
+    const u = (t-0.5)/0.5; return r.targetH * Math.pow(u, 1.6);
+  }
+
+  function findStartT(h, r){
+    for(let t=0; t<=0.3; t+=0.002){
+      if(heightAt(t, r) <= h) return t;
+    }
+    return 0;
+  }
+
+  function findMaxReachT(startH, r){
+    const lossH = (r.friction || 0) / 10; // m=1 kg, g=10 => 10 J = 1 m
+    const availH = Math.max(0, startH - lossH);
+    const startT = findStartT(startH, r);
+    // Find furthest point past valley that ball can climb
+    let passedLow = false;
+    for(let t=startT+0.01; t<=1; t+=0.004){
+      const curH = heightAt(t, r);
+      if(curH < 0.6) passedLow = true;
+      if(passedLow && t > 0.35 && curH > availH) return Math.max(0.32, t - 0.008);
+    }
+    return 1.0;
   }
 
   function drawScene(){
     const r = cfg.rounds[Math.min(idx, cfg.rounds.length-1)];
     ctx.clearRect(0,0,cv.width,cv.height);
-    // 3D depth ribbon (pseudo-isometric track)
-    const pts = [];
-    for(let i=0;i<=40;i++){
-      const t = i/40;
-      pts.push([110 + t*560, trackY(t, r.answer, r.targetH)]);
+
+    // Subtle elevation grid & meter ruler (0..10 m)
+    ctx.strokeStyle="rgba(148,163,184,0.16)"; ctx.lineWidth=1;
+    ctx.fillStyle="#94a3b8"; ctx.font="bold 11px Segoe UI"; ctx.textAlign="right";
+    for(let m=0; m<=10; m+=2){
+      const gy = BASE_Y - m*SCALE_Y;
+      ctx.beginPath(); ctx.moveTo(64, gy); ctx.lineTo(745, gy); ctx.stroke();
+      ctx.fillText(m+" m", 56, gy+4);
     }
-    // Extruded side face (3D feel)
+
+    // Track points
+    const pts = [];
+    for(let i=0; i<=90; i++){
+      const t = i/90;
+      const x = START_X + t*(END_X - START_X);
+      const y = BASE_Y - heightAt(t, r)*SCALE_Y;
+      pts.push([x,y]);
+    }
+
+    // 3D Extruded side face
     ctx.beginPath();
     pts.forEach(([x,y],i)=> i===0 ? ctx.moveTo(x,y) : ctx.lineTo(x,y));
-    for(let i=pts.length-1;i>=0;i--) ctx.lineTo(pts[i][0]+18, pts[i][1]+16);
-    ctx.closePath(); ctx.fillStyle="rgba(56,189,248,0.22)"; ctx.fill();
-    ctx.strokeStyle="#38bdf8"; ctx.lineWidth=3.5;
-    ctx.beginPath(); pts.forEach(([x,y],i)=> i===0 ? ctx.moveTo(x,y) : ctx.lineTo(x,y)); ctx.stroke();
+    for(let i=pts.length-1; i>=0; i--) ctx.lineTo(pts[i][0]+16, pts[i][1]+16);
+    ctx.closePath();
+    ctx.fillStyle="rgba(56,189,248,0.20)";
+    ctx.fill();
 
-    // Friction zone glow if friction > 0
+    // Glowing top rail
+    ctx.strokeStyle="#38bdf8"; ctx.lineWidth=4;
+    ctx.beginPath();
+    pts.forEach(([x,y],i)=> i===0 ? ctx.moveTo(x,y) : ctx.lineTo(x,y));
+    ctx.stroke();
+
+    // First hill marker on level 3
+    if(r.id === 3){
+      const hx = START_X + 0.50*(END_X - START_X), hy = BASE_Y - 6*SCALE_Y;
+      ctx.fillStyle="#fde047"; ctx.font="bold 12px Segoe UI"; ctx.textAlign="center";
+      ctx.fillText("1. Tepe: 6 m", hx, hy-14);
+    }
+
+    // Friction zone
     if(r.friction > 0){
-      ctx.fillStyle="rgba(249,115,22,0.35)";
-      ctx.fillRect(320, 186, 140, 14);
+      const fx = START_X + 0.42*(END_X - START_X);
+      ctx.fillStyle="rgba(249,115,22,0.42)";
+      ctx.fillRect(fx, BASE_Y-6, 130, 12);
       ctx.fillStyle="#fdba74"; ctx.font="bold 12px Segoe UI"; ctx.textAlign="center";
-      ctx.fillText(`🔥 Sürtünme (−${r.friction} J)`, 390, 222);
+      ctx.fillText(`🔥 Sürtünme (−${r.friction} J)`, fx+65, BASE_Y+24);
     }
 
     // Target gate
-    const gx = 670, gy = trackY(1, r.answer, r.targetH);
-    ctx.fillStyle="#10b981"; ctx.fillRect(gx-6, gy-34, 12, 34);
+    const gy = BASE_Y - r.targetH*SCALE_Y;
+    ctx.save();
+    ctx.shadowBlur=16; ctx.shadowColor="#10b981";
+    ctx.fillStyle="#10b981"; ctx.fillRect(END_X-6, gy-36, 12, 36);
+    ctx.restore();
     ctx.fillStyle="#a7f3d0"; ctx.font="bold 12px Segoe UI"; ctx.textAlign="center";
-    ctx.fillText(`Hedef: ${r.targetH} m`, gx, gy-42);
+    ctx.fillText(`Hedef: ${r.targetH} m`, END_X-10, gy-44);
 
-    // Ball
-    const tPos = ballT < 0 ? 0.02 : Math.min(reached ? 0.98 : 0.72, ballT);
-    const bx = 110 + tPos*560;
-    const by = trackY(tPos, r.answer, r.targetH) - 12;
-    const grad = ctx.createRadialGradient(bx-4,by-4,2,bx,by,12);
-    grad.addColorStop(0,"#e0f2fe"); grad.addColorStop(1,"#0284c7");
-    ctx.beginPath(); ctx.arc(bx, by, 12, 0, Math.PI*2); ctx.fillStyle=grad; ctx.fill();
+    // Ball motion trail
+    trail.forEach((p,i)=>{
+      ctx.beginPath(); ctx.arc(p.x, p.y, 4 + (i/trail.length)*7, 0, Math.PI*2);
+      ctx.fillStyle=`rgba(56,189,248,${(i/trail.length)*0.4})`; ctx.fill();
+    });
 
-    if(ballT>=0 && ballT < (reached?0.98:0.72) && !JJJGameHub.DataSaver.isEnabled()){
-      ballT += 0.035; requestAnimationFrame(drawScene);
+    // Ball position
+    const bx = START_X + ballPos*(END_X - START_X);
+    const by = BASE_Y - heightAt(ballPos, r)*SCALE_Y - 12;
+    ctx.save();
+    ctx.shadowBlur=18; ctx.shadowColor="#38bdf8";
+    const grad = ctx.createRadialGradient(bx-4,by-4,2,bx,by,13);
+    grad.addColorStop(0,"#ffffff"); grad.addColorStop(0.5,"#38bdf8"); grad.addColorStop(1,"#0369a1");
+    ctx.beginPath(); ctx.arc(bx, by, 13, 0, Math.PI*2); ctx.fillStyle=grad; ctx.fill();
+    ctx.restore();
+
+    // Live height badge on ball
+    if(chosenH !== null){
+      ctx.fillStyle="#fef08a"; ctx.font="bold 12px Segoe UI"; ctx.textAlign="center";
+      ctx.fillText(`h = ${heightAt(ballPos, r).toFixed(1)} m`, bx, by-20);
     }
+
+    // Status banner
+    ctx.fillStyle="#e0f2fe"; ctx.font="bold 12.5px Segoe UI"; ctx.textAlign="left";
+    ctx.fillText(statusTxt, 74, 22);
+  }
+
+  function animateRoll(h, r){
+    const startT = findStartT(h, r);
+    ballPos = startT; dir = 1; trail = [];
+    maxReachT = findMaxReachT(h, r);
+    const success = maxReachT >= 0.99;
+    let rolledBack = false;
+    animating = true;
+
+    function step(){
+      const bx = START_X + ballPos*(END_X - START_X);
+      const by = BASE_Y - heightAt(ballPos, r)*SCALE_Y - 12;
+      trail.push({ x:bx, y:by });
+      if(trail.length > 16) trail.shift();
+
+      // Speed proportional to sqrt(energy kinetic)
+      const hCur = heightAt(ballPos, r);
+      const speed = 0.0055 + Math.sqrt(Math.max(0.15, h - hCur)) * 0.0042;
+      ballPos += dir * speed;
+
+      if(dir > 0 && ballPos >= maxReachT){
+        if(success){
+          ballPos = 1; animating = false;
+          statusTxt = "✅ Hedef kapıya ulaştı!";
+          drawScene();
+          finishRound(true, r);
+          return;
+        } else {
+          // Ball stops & rolls back!
+          dir = -1; rolledBack = true;
+          statusTxt = "⚠️ Enerji yetersiz! Küre geri yuvarlanıyor...";
+        }
+      }
+      if(dir < 0 && rolledBack && ballPos <= startT + 0.08){
+        animating = false;
+        drawScene();
+        finishRound(false, r);
+        return;
+      }
+      drawScene();
+      raf = requestAnimationFrame(step);
+    }
+    cancelAnimationFrame(raf);
+    raf = requestAnimationFrame(step);
+  }
+
+  function finishRound(ok, r){
+    const fb = document.getElementById("fbBox");
+    if(ok){
+      score += 25; JJJGameHub.MicroSFX.ok();
+      fb.className="fb show ok";
+      fb.innerHTML="✅ Küre hedef kapıya ulaştı! " + JJJGameHub.renderMath(r.explain);
+    } else {
+      mistakes++; JJJGameHub.MicroSFX.err();
+      fb.className="fb show err";
+      fb.innerHTML=`❌ Seçtiğin yükseklik (<strong>${chosenH} m</strong>) yeterli olmadı — küre geri döndü! Doğru cevap: <strong>${r.answer} m</strong>. ` + JJJGameHub.renderMath(r.explain);
+    }
+    JJJGameHub.reportStep(idx+1, cfg.rounds.length);
+    setTimeout(()=>{ idx++; renderRound(); }, 2200);
   }
 
   function renderRound(){
-    if(idx>=cfg.rounds.length){ finish(); return; }
-    locked=false; ballT=-1; reached=false;
+    if(idx >= cfg.rounds.length){ finish(); return; }
+    animating=false; trail=[];
     const r = cfg.rounds[idx];
+    chosenH = r.answer;
+    ballPos = findStartT(r.answer, r);
+    statusTxt = "Bir başlangıç yüksekliği seç ve kürenin hareketini izle!";
+    document.getElementById("lvlBadge").textContent = `Seviye ${idx+1} / ${cfg.rounds.length}`;
     document.getElementById("promptBox").innerHTML = `<strong>Seviye ${idx+1}/${cfg.rounds.length}:</strong> ` + JJJGameHub.renderMath(r.prompt);
     const box = document.getElementById("optsBox"); box.innerHTML="";
     r.startOpts.forEach(h=>{
       const b=document.createElement("button"); b.className="o-btn";
-      b.textContent = `h = ${h} m`;
-      b.onclick=()=>pick(h);
+      b.textContent=`h = ${h} m`;
+      b.onclick=()=>{
+        if(animating) return;
+        box.querySelectorAll(".o-btn").forEach(x=>x.classList.remove("active"));
+        b.classList.add("active");
+        chosenH = h;
+        statusTxt = `🚀 Küre h = ${h} m yüksekliğinden bırakılıyor...`;
+        animateRoll(h, r);
+      };
       box.appendChild(b);
     });
-    const fb=document.getElementById("fbBox"); fb.className="fb"; fb.innerHTML="";
+    document.getElementById("fbBox").className="fb";
     drawScene(); JJJGameHub.autoResize();
-  }
-
-  function pick(h){
-    if(locked) return;
-    locked=true;
-    const r = cfg.rounds[idx];
-    reached = Number(h) === Number(r.answer);
-    ballT = JJJGameHub.DataSaver.isEnabled() ? (reached?0.98:0.72) : 0.02;
-    drawScene();
-    const fb = document.getElementById("fbBox");
-    if(reached){
-      score+=25; JJJGameHub.MicroSFX.ok();
-      fb.className="fb show ok"; fb.innerHTML="✅ Küre hedef kapıya ulaştı! " + JJJGameHub.renderMath(r.explain);
-    } else {
-      mistakes++; JJJGameHub.MicroSFX.err();
-      fb.className="fb show err"; fb.innerHTML=`❌ Enerji yetersiz kaldı! Doğru başlangıç: <strong>${r.answer} m</strong>. ` + JJJGameHub.renderMath(r.explain);
-    }
-    JJJGameHub.reportStep(idx+1, cfg.rounds.length);
-    setTimeout(()=>{ idx++; renderRound(); }, 2100);
   }
 
   function finish(){
@@ -174,6 +299,5 @@
   renderRound();
 })();
 </script>
-  <script src="../js/jjj-fx.js"></script>
 </body>
 </html>

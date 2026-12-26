@@ -1,17 +1,20 @@
-/* JJJ Platform v7.0 — Pro Visual & Audio-Reactive FX Layer */
+/* JJJ Platform v7.1 — Pro Visual FX + Clean Mobile-First Layer */
 :root {
-  --jjj-glow-cyan: rgba(56, 189, 248, 0.48);
-  --jjj-glow-emerald: rgba(16, 185, 129, 0.52);
-  --jjj-glow-amber: rgba(251, 191, 36, 0.5);
+  --jjj-glow-cyan: rgba(56, 189, 248, 0.45);
+  --jjj-glow-emerald: rgba(16, 185, 129, 0.50);
   --jjj-elastic: cubic-bezier(0.34, 1.56, 0.64, 1);
 }
 
-/* Interactive Reflection Sweep + Liquid Elastic + Glow */
-.jjj-fx-btn, .opt-btn, .ch-btn, .dir-btn, .c-btn, .o-btn, .p-btn, .tile, .bucket-btn, .bingo-cell, .idea-card, .option-btn, .action-btn {
+*, *::before, *::after { box-sizing: border-box; }
+html, body { max-width: 100vw; overflow-x: hidden; }
+
+/* Reflection Sweep + Liquid Elastic + Glow */
+.jjj-fx-btn, .opt-btn, .ch-btn, .dir-btn, .c-btn, .o-btn, .p-btn, .tile, .bucket-btn, .bingo-cell, .option-btn, .action-btn {
   position: relative;
   overflow: hidden;
-  transition: transform 0.24s var(--jjj-elastic), box-shadow 0.28s ease, border-color 0.22s ease, filter 0.22s ease !important;
-  will-change: transform;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+  transition: transform 0.22s var(--jjj-elastic), box-shadow 0.25s ease, border-color 0.22s ease !important;
 }
 
 .jjj-fx-btn::after, .opt-btn::after, .ch-btn::after, .dir-btn::after, .c-btn::after, .o-btn::after, .p-btn::after, .tile::after, .bucket-btn::after, .bingo-cell::after {
@@ -24,46 +27,46 @@
   background: linear-gradient(115deg, transparent 0%, rgba(255,255,255,0.22) 48%, rgba(255,255,255,0.04) 60%, transparent 100%);
   transform: skewX(-22deg);
   pointer-events: none;
-  transition: left 0.55s ease;
+  transition: left 0.52s ease;
 }
 
 .jjj-fx-btn:hover::after, .opt-btn:hover::after, .ch-btn:hover::after, .dir-btn:hover::after, .c-btn:hover::after, .o-btn:hover::after, .p-btn:hover::after, .tile:hover::after, .bucket-btn:hover::after, .bingo-cell:hover::after {
   left: 145%;
 }
 
-.opt-btn:hover, .ch-btn:hover, .dir-btn:hover, .c-btn:hover, .o-btn:hover, .p-btn:hover, .tile:hover, .bucket-btn:hover, .bingo-cell:hover {
-  transform: translateY(-3px) scale(1.025) perspective(600px) rotateX(2deg);
-  box-shadow: 0 10px 26px var(--jjj-glow-cyan), 0 0 14px rgba(56,189,248,0.28);
+@media (hover: hover) {
+  .opt-btn:hover, .ch-btn:hover, .dir-btn:hover, .c-btn:hover, .o-btn:hover, .p-btn:hover, .tile:hover, .bucket-btn:hover, .bingo-cell:hover {
+    transform: translateY(-2.5px) scale(1.02) perspective(600px) rotateX(1.5deg);
+    box-shadow: 0 9px 24px var(--jjj-glow-cyan);
+  }
 }
 
 .opt-btn:active, .ch-btn:active, .dir-btn:active, .c-btn:active, .o-btn:active, .p-btn:active, .tile:active, .bucket-btn:active, .bingo-cell:active {
-  transform: scale(0.94, 1.04);
+  transform: scale(0.95, 1.03);
 }
 
-/* Liquid Elastic Pop for cards & correct states */
 @keyframes jjjLiquidPop {
-  0% { transform: scale(0.92, 1.08); }
-  45% { transform: scale(1.06, 0.95); }
-  75% { transform: scale(0.98, 1.02); }
+  0% { transform: scale(0.93, 1.06); }
+  45% { transform: scale(1.05, 0.96); }
   100% { transform: scale(1, 1); }
 }
-.jjj-liquid-pop { animation: jjjLiquidPop 0.48s var(--jjj-elastic); }
+.jjj-liquid-pop { animation: jjjLiquidPop 0.42s var(--jjj-elastic); }
 
 @keyframes jjjGlowBreath {
-  0%, 100% { box-shadow: 0 0 12px rgba(56,189,248,0.24), inset 0 0 8px rgba(56,189,248,0.08); }
-  50% { box-shadow: 0 0 24px rgba(56,189,248,0.48), inset 0 0 14px rgba(56,189,248,0.16); }
+  0%, 100% { box-shadow: 0 0 10px rgba(56,189,248,0.22); }
+  50% { box-shadow: 0 0 20px rgba(56,189,248,0.42); }
 }
 .prompt, .card-stage, .scenario, .domino-tile, .clue-box {
-  animation: jjjGlowBreath 3.6s ease-in-out infinite;
+  animation: jjjGlowBreath 3.8s ease-in-out infinite;
+  overflow-wrap: break-word;
 }
 
-/* Expanding Touch / Click Ripple Wave */
 .jjj-ripple {
   position: absolute;
   border-radius: 50%;
   background: radial-gradient(circle, rgba(255,255,255,0.65) 0%, rgba(56,189,248,0.35) 55%, transparent 75%);
   transform: scale(0);
-  animation: jjjRippleAnim 0.6s ease-out forwards;
+  animation: jjjRippleAnim 0.55s ease-out forwards;
   pointer-events: none;
   z-index: 5;
 }
@@ -71,44 +74,6 @@
   to { transform: scale(4.2); opacity: 0; }
 }
 
-/* Audio-Reactive Musical Equalizer Pill */
-.jjj-music-dock {
-  position: fixed;
-  bottom: 12px;
-  right: 12px;
-  z-index: 9990;
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 6px 12px;
-  border-radius: 999px;
-  background: rgba(15, 23, 42, 0.86);
-  border: 1.5px solid rgba(56, 189, 248, 0.55);
-  color: #e0f2fe;
-  font-size: 0.78rem;
-  font-weight: 800;
-  cursor: pointer;
-  backdrop-filter: blur(8px);
-  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35), 0 0 14px rgba(56, 189, 248, 0.25);
-  user-select: none;
-}
-.jjj-music-dock:hover { transform: translateY(-2px); border-color: #38bdf8; }
-.jjj-eq { display: inline-flex; align-items: flex-end; gap: 2.5px; height: 14px; }
-.jjj-eq i {
-  display: block; width: 3px; height: 4px; border-radius: 2px;
-  background: linear-gradient(180deg, #38bdf8, #34d399);
-  transition: height 0.14s ease;
-}
-.jjj-music-dock.playing .jjj-eq i:nth-child(1) { animation: jjjEqBar 0.72s ease-in-out infinite; }
-.jjj-music-dock.playing .jjj-eq i:nth-child(2) { animation: jjjEqBar 0.54s ease-in-out 0.15s infinite; }
-.jjj-music-dock.playing .jjj-eq i:nth-child(3) { animation: jjjEqBar 0.64s ease-in-out 0.3s infinite; }
-.jjj-music-dock.playing .jjj-eq i:nth-child(4) { animation: jjjEqBar 0.48s ease-in-out 0.1s infinite; }
-@keyframes jjjEqBar {
-  0%, 100% { height: 4px; }
-  50% { height: 14px; }
-}
-
-/* Particle Burst Canvas Overlay */
 #jjjFxCanvas {
   position: fixed;
   inset: 0;
@@ -118,23 +83,39 @@
   z-index: 9985;
 }
 
-/* Step-by-step math lines (never wrap mid-equation) */
+/* ZERO Scrollbars / ZERO Arrow Buttons around Equations */
 .math-step {
   display: block;
-  margin: 6px 0;
-  padding: 5px 10px;
-  border-radius: 8px;
-  background: rgba(37, 99, 235, 0.06);
-  border-left: 3px solid #3b82f6;
-  overflow-x: auto;
-  white-space: nowrap;
-  line-height: 1.65;
+  margin: 7px 0;
+  padding: 7px 10px;
+  border-radius: 9px;
+  background: rgba(37, 99, 235, 0.065);
+  border-left: 3.5px solid #2563eb;
+  overflow: visible !important;
+  white-space: normal !important;
+  overflow-wrap: break-word;
+  line-height: 1.9;
+  font-size: clamp(0.86rem, 0.9vw + 0.55rem, 1rem);
+}
+.math-step .katex { font-size: 0.96em; }
+
+/* Mobile-First Polish */
+@media (max-width: 720px) {
+  body { padding: 8px !important; }
+  .wrap, .container, .page-wrap, main { padding-left: 6px !important; padding-right: 6px !important; max-width: 100% !important; }
+  .topbar, .top { padding: 8px 10px !important; gap: 6px !important; }
+  .prompt, .card-stage, .scenario, .clue-box { padding: 10px 12px !important; font-size: 0.94rem !important; }
+  .idea-card { padding: 12px !important; }
+  .math-step { padding: 6px 8px; font-size: 0.88rem; }
+  .katex { font-size: 0.94em !important; }
+  button, .opt-btn, .ch-btn, .dir-btn, .c-btn, .o-btn, .p-btn, .tile, .bucket-btn, .bingo-cell {
+    min-height: 48px !important;
+    font-size: 0.92rem !important;
+  }
 }
 
-/* Respect Data-Saver Mode */
 [data-datasaver="1"] .prompt,
 [data-datasaver="1"] .card-stage,
-[data-datasaver="1"] .jjj-eq i,
 [data-datasaver="1"] .jjj-ripple {
   animation: none !important;
   transition: none !important;
