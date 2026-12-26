@@ -61,25 +61,25 @@
   let raf=null;
   const tStart = Date.now();
 
-  // Real track profile (true 2-hill ramp for level 3!)
+  // Real smooth track profile (true smooth 2-hill ramp for level 3, always starts at 10 m wall!)
+  const WALL_H = 10;
   function heightAt(t, r){
-    const startWallH = Math.max(r.answer, 9);
     if(r.id === 3){
-      // Two hills: valley -> 6m hill -> valley -> 8m target hill
-      if(t < 0.25){ return startWallH * Math.pow(1 - t/0.25, 1.5); }
-      if(t < 0.50){ const u = (t-0.25)/0.25; return 6 * Math.sin(u*Math.PI/2); }
-      if(t < 0.72){ const u = (t-0.50)/0.22; return 6 * (1 - Math.sin(u*Math.PI/2)); }
-      const u = (t-0.72)/0.28; return r.targetH * Math.sin(u*Math.PI/2);
+      // Smooth cosine transitions: 10m -> 0m -> 6m hill -> 0m -> 8m target hill
+      if(t < 0.24){ const u = t/0.24; return WALL_H * 0.5 * (1 + Math.cos(u * Math.PI)); }
+      if(t < 0.48){ const u = (t-0.24)/0.24; return 6 * 0.5 * (1 - Math.cos(u * Math.PI)); }
+      if(t < 0.72){ const u = (t-0.48)/0.24; return 6 * 0.5 * (1 + Math.cos(u * Math.PI)); }
+      const u = Math.min(1, (t-0.72)/0.28); return r.targetH * 0.5 * (1 - Math.cos(u * Math.PI));
     }
-    if(t < 0.5){ const u = t/0.5; return startWallH * Math.pow(1-u, 1.6); }
-    const u = (t-0.5)/0.5; return r.targetH * Math.pow(u, 1.6);
+    if(t < 0.5){ const u = t/0.5; return WALL_H * 0.5 * (1 + Math.cos(u * Math.PI)); }
+    const u = Math.min(1, (t-0.5)/0.5); return r.targetH * 0.5 * (1 - Math.cos(u * Math.PI));
   }
 
+  // Exact analytical inverse of the left descending cosine wall: h = WALL_H * 0.5 * (1 + cos(u*PI))
   function findStartT(h, r){
-    for(let t=0; t<=0.3; t+=0.002){
-      if(heightAt(t, r) <= h) return t;
-    }
-    return 0;
+    const clamped = Math.max(0, Math.min(WALL_H, h));
+    const u = Math.acos(2 * (clamped / WALL_H) - 1) / Math.PI;
+    return u * (r.id === 3 ? 0.24 : 0.5);
   }
 
   function findMaxReachT(startH, r){
@@ -134,7 +134,7 @@
 
     // First hill marker on level 3
     if(r.id === 3){
-      const hx = START_X + 0.50*(END_X - START_X), hy = BASE_Y - 6*SCALE_Y;
+      const hx = START_X + 0.48*(END_X - START_X), hy = BASE_Y - 6*SCALE_Y;
       ctx.fillStyle="#fde047"; ctx.font="bold 12px Segoe UI"; ctx.textAlign="center";
       ctx.fillText("1. Tepe: 6 m", hx, hy-14);
     }
@@ -163,20 +163,32 @@
       ctx.fillStyle=`rgba(56,189,248,${(i/trail.length)*0.4})`; ctx.fill();
     });
 
-    // Ball position
-    const bx = START_X + ballPos*(END_X - START_X);
-    const by = BASE_Y - heightAt(ballPos, r)*SCALE_Y - 12;
-    ctx.save();
-    ctx.shadowBlur=18; ctx.shadowColor="#38bdf8";
-    const grad = ctx.createRadialGradient(bx-4,by-4,2,bx,by,13);
-    grad.addColorStop(0,"#ffffff"); grad.addColorStop(0.5,"#38bdf8"); grad.addColorStop(1,"#0369a1");
-    ctx.beginPath(); ctx.arc(bx, by, 13, 0, Math.PI*2); ctx.fillStyle=grad; ctx.fill();
-    ctx.restore();
-
-    // Live height badge on ball
-    if(chosenH !== null){
+    // Ball position: BEFORE choice, keep neutral at top waiting dock (no answer spoiler!)
+    if(chosenH === null){
+      const dx = START_X + 22, dy = 42;
+      ctx.save();
+      ctx.strokeStyle="rgba(250,204,21,0.55)"; ctx.setLineDash([5,4]); ctx.lineWidth=2;
+      ctx.beginPath(); ctx.arc(dx, dy, 18, 0, Math.PI*2); ctx.stroke(); ctx.setLineDash([]);
+      ctx.shadowBlur=14; ctx.shadowColor="#38bdf8";
+      const grad = ctx.createRadialGradient(dx-4,dy-4,2,dx,dy,13);
+      grad.addColorStop(0,"#ffffff"); grad.addColorStop(0.5,"#38bdf8"); grad.addColorStop(1,"#0369a1");
+      ctx.beginPath(); ctx.arc(dx, dy, 13, 0, Math.PI*2); ctx.fillStyle=grad; ctx.fill();
+      ctx.restore();
+      ctx.fillStyle="#fef08a"; ctx.font="bold 12.5px Segoe UI"; ctx.textAlign="left";
+      ctx.fillText("h = ? (Aşağıdan seç)", dx + 26, dy + 4);
+    } else {
+      const bx = START_X + ballPos*(END_X - START_X);
+      const exactH = heightAt(ballPos, r);
+      const by = BASE_Y - exactH*SCALE_Y - 12;
+      ctx.save();
+      ctx.shadowBlur=18; ctx.shadowColor="#38bdf8";
+      const grad = ctx.createRadialGradient(bx-4,by-4,2,bx,by,13);
+      grad.addColorStop(0,"#ffffff"); grad.addColorStop(0.5,"#38bdf8"); grad.addColorStop(1,"#0369a1");
+      ctx.beginPath(); ctx.arc(bx, by, 13, 0, Math.PI*2); ctx.fillStyle=grad; ctx.fill();
+      ctx.restore();
+      const dispH = Math.abs(exactH - Math.round(exactH)) < 0.08 ? Math.round(exactH).toFixed(1) : exactH.toFixed(1);
       ctx.fillStyle="#fef08a"; ctx.font="bold 12px Segoe UI"; ctx.textAlign="center";
-      ctx.fillText(`h = ${heightAt(ballPos, r).toFixed(1)} m`, bx, by-20);
+      ctx.fillText(`h = ${dispH} m`, bx, by-20);
     }
 
     // Status banner
@@ -248,8 +260,8 @@
     if(idx >= cfg.rounds.length){ finish(); return; }
     animating=false; trail=[];
     const r = cfg.rounds[idx];
-    chosenH = r.answer;
-    ballPos = findStartT(r.answer, r);
+    chosenH = null;
+    ballPos = 0;
     statusTxt = "Bir başlangıç yüksekliği seç ve kürenin hareketini izle!";
     document.getElementById("lvlBadge").textContent = `Seviye ${idx+1} / ${cfg.rounds.length}`;
     document.getElementById("promptBox").innerHTML = `<strong>Seviye ${idx+1}/${cfg.rounds.length}:</strong> ` + JJJGameHub.renderMath(r.prompt);
