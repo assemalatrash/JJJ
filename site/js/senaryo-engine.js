@@ -413,6 +413,13 @@
   }
 
   function gradePart(part) {
+    if (part.type === "multiField") {
+      const r = gradeMultiField(part);
+      state.scores[part.id] = r;
+      state.checked[part.id] = true;
+      saveState();
+      return r;
+    }
     let res;
     switch (part.type) {
       case "stepProof3": res = gradeStepProof3(part); break;
@@ -803,6 +810,9 @@
       body.appendChild(box);
       wireTileGroup(box, part.id, ans.slots);
 
+    } else if (part.type === "multiField") {
+      renderMultiField(part, body);
+
     } else if (part.type === "labelDiagram") {
       if (!state.answers[part.id]) state.answers[part.id] = { slots: {} };
       const ans = state.answers[part.id];
@@ -900,6 +910,22 @@
   }
 
   function renderFeedback(part, fbBox, res) {
+    renderFeedbackBase(part, fbBox, res);
+    if (!res) return;
+    fbBox.querySelectorAll(".sn-rubric-body p").forEach((p) => { p.style.whiteSpace = "pre-line"; });
+    if (Array.isArray(part.rubric) && part.rubric.length) {
+      const sum = fbBox.querySelector("summary");
+      if (sum) sum.textContent = `📋 Örnek Yanıt ve Puanlama Anahtarı (Soru: ${part.qPoints || part.points} Puan)`;
+      const body = fbBox.querySelector(".sn-rubric-body");
+      if (body) {
+        body.appendChild(el("ul", { style: "margin:6px 0 0;padding-left:20px;" },
+          part.rubric.map((r) => `<li>${esc(r.part)} — <strong>${esc(r.maxPoints)} puan</strong></li>`).join("")));
+      }
+    }
+    renderKatexIn(fbBox);
+  }
+
+  function renderFeedbackBase(part, fbBox, res) {
     if (!res) { fbBox.innerHTML = ""; return; }
     const rubric = part.rubric ? `
       <details class="sn-rubric">
@@ -1005,7 +1031,187 @@
     });
   }
 
+  // ---------------------------------------------------------------------------
+  // v2.2 CONTRACT ADAPTER: question.component + componentData  ->  engine parts[]
+  // ---------------------------------------------------------------------------
+  function niceStep(span) {
+    const raw = span / 6;
+    const cands = [0.1, 0.2, 0.25, 0.5, 1, 2, 2.5, 5, 10, 20, 25, 50, 100, 200, 250, 500, 1000];
+    return cands.find((c) => c >= raw) || 1000;
+  }
+
+  function buildPartsFromComponent(q, qi) {
+    const cd = q.componentData || {};
+    const n = q.number || (qi + 1);
+    const pts = Number(q.points) || 0;
+    const base = (suffix) => ({
+      id: `q${n}${suffix || ""}`,
+      label: suffix ? `Soru ${n}${suffix}` : `Soru ${n}`,
+      prompt: "",
+      wrongHint: q.wrongHint || "",
+      qPoints: pts,
+      points: pts
+    });
+    const attachModel = (parts) => {
+      const last = parts[parts.length - 1];
+      last.modelAnswer = q.modelAnswer || "";
+      last.rubric = Array.isArray(q.rubric) ? q.rubric : [];
+      return parts;
+    };
+
+    switch (q.component) {
+      case "sentenceProof": {
+        const p = Object.assign({}, cd, base(), { type: "sentenceProof" });
+        p.templateHtml = p.templateHtml || esc(cd.template || "");
+        p.tiles = cd.tiles || cd.wordBank || [];
+        p.slots = cd.slots || (cd.blanks || []).map((b) => ({ key: b.key, answer: b.answer }));
+        return attachModel([p]);
+      }
+      case "stepProof3": {
+        const p = Object.assign({}, cd, base(), { type: "stepProof3" });
+        if (!p.subTemplate && Array.isArray(cd.subBoxes)) {
+          p.subTemplate = cd.subBoxes.map((b) => `<span style="font-weight:700;">${esc(b.label || b.key)}:</span> {{${b.key}}}`).join("<br>");
+        }
+        return attachModel([p]);
+      }
+      case "tableReverse": {
+        if (Array.isArray(cd.rows) && cd.rows.length && !Array.isArray(cd.rows[0])) {
+          const p = Object.assign({}, base(), {
+            type: "multiField",
+            headers: cd.headers || ["Madde", "Yanıtın"],
+            fields: cd.rows.map((r, i) => ({ key: `r${i + 1}`, label: r.label, answer: r.answer, options: r.choices || r.options, tolerance: r.tolerance }))
+          });
+          return attachModel([p]);
+        }
+        return attachModel([Object.assign({}, cd, base(), { type: "tableReverse" })]);
+      }
+      case "symbolCompare": {
+        if (Array.isArray(cd.items)) {
+          const p = Object.assign({}, base(), {
+            type: "multiField",
+            headers: ["İfade", "Seçimin"],
+            fields: cd.items.map((it, i) => ({ key: it.id || `c${i + 1}`, label: it.statement, answer: it.answer, options: it.options }))
+          });
+          return attachModel([p]);
+        }
+        return attachModel([Object.assign({}, cd, base(), { type: "symbolCompare" })]);
+      }
+      case "stepGraph": {
+        if (Array.isArray(cd.keyPoints) && Array.isArray(cd.steps)) {
+          const xr = cd.xRange || [0, 10], yr = cd.yRange || [0, 10];
+          const xStep = niceStep(xr[1] - xr[0]), yStep = niceStep(yr[1] - yr[0]);
+          const aligned = (v, s, o) => Math.abs(((v - o) / s) - Math.round((v - o) / s)) < 1e-9;
+          const snapOk = cd.keyPoints.every((k) => aligned(k.x, xStep, xr[0]) && aligned(k.y, yStep, 0));
+          const snapX = snapOk ? xStep : 1, snapY = snapOk ? yStep : 1;
+          const plotPts = Math.max(1, Math.round(pts * 0.4));
+          const plot = Object.assign({}, base("a"), {
+            type: "stepGraph",
+            points: plotPts,
+            prompt: "Grafiği çiz: kritik noktaları sırayla işaretle.",
+            graph: { mode: "linear", xMin: xr[0], xMax: xr[1], xStep, yMin: yr[0], yMax: yr[1], yStep, snapX, snapY, xLabel: cd.xLabel || "x", yLabel: cd.yLabel || "y" },
+            targetPoints: cd.keyPoints.map((k) => ({ x: k.x, y: k.y })),
+            tolX: snapX * 0.5, tolY: snapY * 0.5
+          });
+          const choose = Object.assign({}, base("b"), {
+            type: "multiField",
+            points: pts - plotPts,
+            headers: ["Adım", "Seçimin"],
+            fields: cd.steps.map((s, i) => ({ key: `s${i + 1}`, label: s.prompt, answer: s.answer, options: s.options }))
+          });
+          return attachModel([plot, choose]);
+        }
+        return attachModel([Object.assign({}, cd, base(), { type: "stepGraph" })]);
+      }
+      case "dataPredict": {
+        if (Array.isArray(cd.fields)) {
+          const p = Object.assign({}, base(), {
+            type: "multiField",
+            headers: ["Büyüklük", "Yanıtın"],
+            fields: cd.fields.map((f) => ({ key: f.key, label: f.label, answer: f.answer, options: f.options, tolerance: f.tolerance }))
+          });
+          return attachModel([p]);
+        }
+        return attachModel([Object.assign({}, cd, base(), { type: "dataPredict" })]);
+      }
+      default:
+        return attachModel([Object.assign({}, cd, base(), { type: q.component })]);
+    }
+  }
+
+  function gradeMultiField(part) {
+    const ans = state.answers[part.id] || {};
+    const fields = part.fields || [];
+    let ok = 0;
+    const details = {};
+    fields.forEach((f) => {
+      const v = ans[f.key];
+      let hit;
+      if (Array.isArray(f.options) && f.options.length) {
+        hit = norm(v) === norm(f.answer);
+      } else {
+        const num = parseNum(v);
+        hit = !Number.isNaN(num) && Math.abs(num - Number(f.answer)) <= (f.tolerance ?? 0.1);
+      }
+      details[f.key] = hit;
+      if (hit) ok++;
+    });
+    const total = fields.length || 1;
+    const earned = Math.min(part.points, roundHalf((ok / total) * part.points));
+    const tier = ok === total ? "TAM PUAN" : ok > 0 ? "KISMİ PUAN" : "SIFIR PUAN";
+    return {
+      earned, max: part.points, tier, details,
+      feedback: `${total} maddeden ${ok} tanesi doğru (${earned}/${part.points} puan).`
+    };
+  }
+
+  function renderMultiField(part, body) {
+    if (!state.answers[part.id]) state.answers[part.id] = {};
+    const ans = state.answers[part.id];
+    const tw = el("div", { className: "sn-table-wrap" });
+    const tbl = el("table", { className: "sn-table" });
+    const thead = el("thead"), thr = el("tr");
+    (part.headers && part.headers.length ? part.headers : ["Madde", "Yanıtın"]).forEach((h) => thr.appendChild(el("th", {}, esc(h))));
+    thead.appendChild(thr);
+    tbl.appendChild(thead);
+    const tbody = el("tbody");
+    (part.fields || []).forEach((f) => {
+      const tr = el("tr");
+      tr.appendChild(el("td", {}, esc(f.label)));
+      const td = el("td", { className: "sn-cell-edit", "data-cell-key": f.key });
+      if (Array.isArray(f.options) && f.options.length) {
+        const sel = el("select", { className: "sn-select sn-table-ctrl" });
+        sel.appendChild(el("option", { value: "" }, "Seç…"));
+        (f.options.length <= 2 ? f.options : shuffleArr(f.options)).forEach((o) => {
+          const opt = el("option", { value: o }, esc(o));
+          if (ans[f.key] === o) opt.selected = true;
+          sel.appendChild(opt);
+        });
+        sel.addEventListener("change", () => { ans[f.key] = sel.value; saveState(); });
+        td.appendChild(sel);
+      } else {
+        const inp = el("input", { type: "text", inputmode: "decimal", className: "sn-input sn-table-ctrl", placeholder: "?", value: ans[f.key] || "" });
+        inp.addEventListener("input", () => { ans[f.key] = inp.value; saveState(); });
+        td.appendChild(inp);
+      }
+      tr.appendChild(td);
+      tbody.appendChild(tr);
+    });
+    tbl.appendChild(tbody);
+    tw.appendChild(tbl);
+    body.appendChild(tw);
+  }
+
   function normalizeExam(raw) {
+    raw = normalizeExamBase(raw);
+    if (raw && Array.isArray(raw.questions)) {
+      raw.questions.forEach((q, qi) => {
+        if (q && q.component && q.componentData) q.parts = buildPartsFromComponent(q, qi);
+      });
+    }
+    return raw;
+  }
+
+  function normalizeExamBase(raw) {
     if (!raw || typeof raw !== "object") return raw;
     if (!raw.meta) {
       raw.meta = {
