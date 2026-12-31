@@ -150,6 +150,24 @@
 
   <footer class="site-footer" id="siteFooter"></footer>
 
+  <script>
+    /* Clean up the legacy v2.1 service worker / caches that kept serving the old shell. */
+    (function () {
+      try {
+        if ("serviceWorker" in navigator) {
+          navigator.serviceWorker.getRegistrations().then(function (regs) {
+            regs.forEach(function (r) { r.unregister(); });
+          }).catch(function () {});
+        }
+        if (window.caches && caches.keys) {
+          caches.keys().then(function (ks) {
+            ks.filter(function (k) { return /^jjj-(static|data|media)-v2\.1/.test(k); })
+              .forEach(function (k) { caches.delete(k); });
+          }).catch(function () {});
+        }
+      } catch (e) {}
+    })();
+  </script>
   <script src="js/config.js?v=5.4.0"></script>
   <script src="js/svg-radicals.js?v=5.4.0"></script>
   <script src="js/engine-core.js?v=5.4.0"></script>
