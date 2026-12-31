@@ -1099,9 +1099,107 @@
     const root = document.getElementById("senaryoRoot");
     if (!root) return;
     root.innerHTML = "";
+
+    // 1) NotebookLM WebP Slides Viewer (auto-loaded from manifest slidesCount + basePath)
+    const slidesCount = Number((examMeta && examMeta.slidesCount) || 0);
+    const basePath = (examMeta && examMeta.basePath) ? String(examMeta.basePath).replace(/\/+$/, "") : "";
+    if (slidesCount > 0 && basePath) {
+      let curSlide = 1;
+      const slideUrl = (n) => `data/${basePath}/img/s${String(n).padStart(2, "0")}.webp`;
+      const slideCard = el("section", { className: "card sn-q-card", id: "snNotebookSlidesCard" });
+      slideCard.innerHTML = `
+        <div class="sn-q-meta" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+          <span class="sn-q-num">🎞️ Özet Slaytları (NotebookLM)</span>
+          <span class="sn-q-outcome" id="snSlideCounter">Slayt 1 / ${slidesCount}</span>
+        </div>
+        <div style="margin-top:10px;text-align:center;background:#f8fafc;border:1.5px solid #e2e8f0;border-radius:14px;padding:10px;">
+          <a id="snSlideLink" href="${slideUrl(1)}" target="_blank" rel="noopener" title="Tam boyutta aç">
+            <img id="snSlideImg" src="${slideUrl(1)}" alt="Slayt 1" style="width:100%;max-width:1000px;height:auto;border-radius:10px;display:block;margin:0 auto;box-shadow:0 4px 14px rgba(15,23,42,.08);" />
+          </a>
+        </div>
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:12px;flex-wrap:wrap;">
+          <button type="button" class="btn btn-sm btn-outline" id="snSlidePrev">⬅ Önceki Slayt</button>
+          <div id="snSlideDots" style="display:flex;gap:6px;flex-wrap:wrap;justify-content:center;"></div>
+          <button type="button" class="btn btn-sm btn-primary" id="snSlideNext">Sonraki Slayt ➡</button>
+        </div>
+      `;
+      root.appendChild(slideCard);
+
+      const imgEl = slideCard.querySelector("#snSlideImg");
+      const linkEl = slideCard.querySelector("#snSlideLink");
+      const counterEl = slideCard.querySelector("#snSlideCounter");
+      const prevBtn = slideCard.querySelector("#snSlidePrev");
+      const nextBtn = slideCard.querySelector("#snSlideNext");
+      const dotsWrap = slideCard.querySelector("#snSlideDots");
+
+      const updateSlide = (n) => {
+        curSlide = Math.max(1, Math.min(slidesCount, n));
+        const url = slideUrl(curSlide);
+        imgEl.src = url;
+        imgEl.alt = `Slayt ${curSlide}`;
+        linkEl.href = url;
+        counterEl.textContent = `Slayt ${curSlide} / ${slidesCount}`;
+        prevBtn.disabled = curSlide <= 1;
+        nextBtn.disabled = curSlide >= slidesCount;
+        dotsWrap.querySelectorAll("button").forEach((b, i) => {
+          const active = (i + 1) === curSlide;
+          b.className = active ? "btn btn-sm btn-primary" : "btn btn-sm btn-outline";
+          b.style.minWidth = "34px";
+          b.style.padding = "4px 8px";
+        });
+      };
+
+      for (let i = 1; i <= slidesCount; i++) {
+        const dot = el("button", { type: "button", className: i === 1 ? "btn btn-sm btn-primary" : "btn btn-sm btn-outline" }, String(i));
+        dot.style.minWidth = "34px";
+        dot.style.padding = "4px 8px";
+        dot.addEventListener("click", () => updateSlide(i));
+        dotsWrap.appendChild(dot);
+      }
+      prevBtn.addEventListener("click", () => updateSlide(curSlide - 1));
+      nextBtn.addEventListener("click", () => updateSlide(curSlide + 1));
+      updateSlide(1);
+    }
+
+    // 2) Quick Foundation cards (Sıfırdan Konu Temeli)
+    const foundations = Array.isArray(prepData.quickFoundation) ? prepData.quickFoundation : [];
+    if (foundations.length) {
+      const fHeader = el("div", { style: "margin:18px 0 8px;padding:12px 16px;border-radius:14px;background:linear-gradient(135deg,#eef2ff,#f0f9ff);border:1.5px solid #c7d2fe;" },
+        `<h2 style="margin:0;font-size:1.15rem;color:#1e3a8a;">📚 Sıfırdan Konu Temeli (${foundations.length} Başlık)</h2>`
+      );
+      root.appendChild(fHeader);
+
+      foundations.forEach((fnd, idx) => {
+        const fCard = el("section", { className: "card sn-q-card" });
+        fCard.innerHTML = `
+          <div class="sn-q-meta">
+            <span class="sn-q-num">Temel ${idx + 1}</span>
+            ${fnd.outcomeCode ? `<span class="sn-q-outcome">${esc(fnd.outcomeCode)}</span>` : ""}
+          </div>
+          <h3 class="sn-q-title">${esc(fnd.title || "Konu Özeti")}</h3>
+          ${fnd.summary ? `<p class="sn-q-story">${esc(fnd.summary)}</p>` : ""}
+          ${fnd.svgHtml ? `<div style="margin:10px 0;text-align:center;overflow-x:auto;background:#ffffff;border-radius:12px;padding:6px;">${fnd.svgHtml}</div>` : ""}
+          ${Array.isArray(fnd.keyRules) && fnd.keyRules.length ? `
+            <div class="sn-part" style="background:#f0fdf4;border-color:#bbf7d0;">
+              <strong>✅ Temel Kurallar:</strong>
+              <ul style="margin:6px 0 0;padding-left:20px;">${fnd.keyRules.map(r => `<li>${esc(r)}</li>`).join("")}</ul>
+            </div>` : ""}
+          ${Array.isArray(fnd.fatalMistakes) && fnd.fatalMistakes.length ? `
+            <div class="sn-part" style="background:#fef2f2;border-color:#fecaca;">
+              <strong>⚠️ Sık Yapılan Hatalar:</strong>
+              <ul style="margin:6px 0 0;padding-left:20px;">${fnd.fatalMistakes.map(m => `<li>${esc(m)}</li>`).join("")}</ul>
+            </div>` : ""}
+        `;
+        root.appendChild(fCard);
+      });
+    }
+
+    // 3) Question Patterns
     const patterns = prepData.patterns || prepData.topics || [];
     if (!patterns.length) {
-      root.innerHTML = `<div class="card"><p>Bu hazırlık paketinde henüz kalıp bulunmuyor.</p></div>`;
+      if (!slidesCount && !foundations.length) {
+        root.innerHTML = `<div class="card"><p>Bu hazırlık paketinde henüz kalıp bulunmuyor.</p></div>`;
+      }
       return;
     }
 
