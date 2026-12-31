@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>JJJ Lab — Fermantasyon Balon Deneyi (37 °C)</title>
+<style>
+  *{box-sizing:border-box} body{margin:0;padding:12px;font-family:'Nunito',system-ui,sans-serif;background:linear-gradient(160deg,#172554,#0f172a);color:#f8fafc}
+  .wrap{max-width:980px;margin:0 auto;display:grid;gap:12px}
+  .bar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;background:rgba(15,23,42,.88);border:1.5px solid #334155;border-radius:14px;padding:10px 14px}
+  button{padding:9px 14px;border-radius:10px;border:none;background:#16a34a;color:#fff;font-weight:800;cursor:pointer;font-family:inherit}
+  button.rst{background:#334155}
+  .stage{background:#0f172a;border:1.5px solid #334155;border-radius:14px;padding:14px}
+  .note{background:rgba(56,189,248,.12);border-left:4px solid #38bdf8;padding:10px 12px;border-radius:8px;font-size:.9rem;line-height:1.5}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="bar">
+    <div><strong>🎈 Fermantasyon Balon Deneyi (37 °C • Oksijensiz Ortam)</strong><div style="font-size:.8rem;color:#94a3b8;">K (Kontrol), L (A mikroorganizması) ve M (B mikroorganizması) düzeneklerini 0→30 dk gözlemle!</div></div>
+    <div style="display:flex;gap:8px;align-items:center;">
+      <span id="tLabel" style="font-weight:900;color:#fbbf24;">0 dk</span>
+      <button id="btnRun">▶ Başlat (0→30 dk)</button>
+      <button id="btnReset" class="rst">↺ Sıfırla</button>
+    </div>
+  </div>
+  <div class="stage"><svg id="svg" viewBox="0 0 760 270" style="width:100%;height:auto;display:block;"></svg></div>
+  <div class="note" id="note">Başlat düğmesine basarak hangi balonda <strong>CO₂ gazı</strong> biriktiğini gözlemle!</div>
+</div>
+<script>
+(function(){
+  let t=0, timer=null;
+  function render(){
+    const p=Math.min(1,t/30);
+    const rxM = 16 + p*38, ryM = 20 + p*44;
+    const bubblesM = p>0.05 ? [0,1,2,3,4].map(i=>`<circle cx="${580+(i%2?8:-8)}" cy="${165-((t*6+i*18)%45)}" r="4" fill="#d1fae5" opacity="0.8"/>`).join("") : "";
+    document.getElementById("tLabel").textContent = Math.round(t) + " dk";
+    document.getElementById("svg").innerHTML = `
+      <rect width="760" height="270" rx="14" fill="#0f172a"/>
+      <text x="380" y="26" text-anchor="middle" fill="#7dd3fc" font-weight="800" font-size="14">37 °C Oksijensiz Ortam — Gaz Çıkışı Karşılaştırması</text>
+      <!-- K -->
+      <ellipse cx="160" cy="128" rx="15" ry="18" fill="#64748b"/>
+      <rect x="130" y="144" width="60" height="82" rx="10" fill="#1e3a8a" stroke="#93c5fd" stroke-width="2.5"/>
+      <text x="160" y="190" text-anchor="middle" fill="#fff" font-weight="900" font-size="15">K</text>
+      <text x="160" y="246" text-anchor="middle" fill="#cbd5e1" font-weight="800" font-size="11.5">Su + Şeker (Kontrol)</text>
+      <!-- L -->
+      <ellipse cx="380" cy="128" rx="15" ry="18" fill="#94a3b8"/>
+      <rect x="350" y="144" width="60" height="82" rx="10" fill="#7c2d12" stroke="#fdba74" stroke-width="2.5"/>
+      <text x="380" y="190" text-anchor="middle" fill="#fff" font-weight="900" font-size="15">L</text>
+      <text x="380" y="246" text-anchor="middle" fill="#fde68a" font-weight="800" font-size="11.5">Su + Şeker + A (CO₂ yok)</text>
+      <!-- M -->
+      <ellipse cx="580" cy="${144 - ryM}" rx="${rxM}" ry="${ryM}" fill="#10b981" stroke="#d1fae5" stroke-width="2.5"/>
+      ${p>0.35?`<text x="580" y="${148 - ryM}" text-anchor="middle" fill="#0f172a" font-weight="900" font-size="14">CO₂!</text>`:''}
+      <rect x="550" y="144" width="60" height="82" rx="10" fill="#065f46" stroke="#6ee7b7" stroke-width="2.5"/>
+      ${bubblesM}
+      <text x="580" y="190" text-anchor="middle" fill="#fff" font-weight="900" font-size="15">M</text>
+      <text x="580" y="246" text-anchor="middle" fill="#86efac" font-weight="800" font-size="11.5">Su + Şeker + B (Etil Alkol)</text>
+    `;
+    if(t>=30){
+      document.getElementById("note").innerHTML = "✅ <strong>30. dk sonucu:</strong> <strong>K</strong> (kontrol) şişmedi. <strong>L (A mikroorganizması)</strong> = <em>Laktik asit fermantasyonu</em> (CO₂ çıkmadığı için balon şişmedi). <strong>M (B mikroorganizması)</strong> = <em>Etil alkol fermantasyonu</em> (CO₂ gazı açığa çıktığı için balon şişti)!";
+    }
+  }
+  document.getElementById("btnRun").addEventListener("click",()=>{
+    if(timer) clearInterval(timer);
+    if(t>=30) t=0;
+    timer=setInterval(()=>{ t+=1; render(); if(t>=30){ clearInterval(timer); timer=null; } }, 90);
+  });
+  document.getElementById("btnReset").addEventListener("click",()=>{
+    if(timer){ clearInterval(timer); timer=null; } t=0; render();
+    document.getElementById("note").innerHTML = "Başlat düğmesine basarak hangi balonda <strong>CO₂ gazı</strong> biriktiğini gözlemle!";
+  });
+  render();
+})();
+</script>
+</body>
+</html>

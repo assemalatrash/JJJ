@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>JJJ v5.0 — Etiketli Şema Editörü</title>
+  <style>
+    * { box-sizing: border-box; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+    body { margin: 0; padding: 18px; background: #0b1220; color: #f1f5f9; }
+    .wrap { max-width: 1120px; margin: 0 auto; }
+    .top { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 14px; }
+    .top h1 { margin: 0; font-size: 19px; color: #38bdf8; }
+    .layout { display: grid; grid-template-columns: 1.4fr 1fr; gap: 16px; }
+    @media (max-width: 860px) { .layout { grid-template-columns: 1fr; } }
+    .panel { background: #1e293b; border: 1.5px solid #334155; border-radius: 14px; padding: 14px; }
+    .stage { position: relative; background: #0f172a; border: 2px dashed #475569; border-radius: 12px; min-height: 320px; overflow: hidden; cursor: crosshair; display: flex; align-items: center; justify-content: center; }
+    .stage img { width: 100%; height: auto; display: block; pointer-events: none; }
+    .pin { position: absolute; transform: translate(-50%, -50%); background: #0284c7; color: #fff; border: 2px solid #fff; border-radius: 999px; width: 26px; height: 26px; font-size: 12px; font-weight: 800; display: flex; align-items: center; justify-content: center; box-shadow: 0 3px 10px rgba(0,0,0,0.5); }
+    .field { margin-bottom: 10px; }
+    .field label { display: block; font-size: 12px; font-weight: 700; color: #94a3b8; margin-bottom: 4px; }
+    .field input, textarea { width: 100%; padding: 8px 10px; border-radius: 9px; border: 1.5px solid #475569; background: #0f172a; color: #f8fafc; font-size: 13px; }
+    .btn { padding: 8px 14px; border-radius: 9px; border: none; font-weight: 800; font-size: 13px; cursor: pointer; background: #0284c7; color: #fff; }
+    .btn.green { background: #10b981; color: #052e16; }
+    .btn.red { background: #ef4444; color: #fff; }
+    .item { background: #0f172a; border: 1px solid #334155; border-radius: 10px; padding: 8px 10px; margin-bottom: 8px; }
+    .item-row { display: flex; gap: 6px; margin-top: 5px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="top">
+      <h1>🏷️ JJJ Etiketli Şema Editörü (<code>annotatedDiagram</code>)</h1>
+      <a href="index.html" class="btn" style="text-decoration:none;">← Stüdyoya Dön</a>
+    </div>
+    <div class="layout">
+      <div class="panel">
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px;align-items:center;">
+          <input type="file" id="fileIn" accept="image/*" />
+          <input type="text" id="imgPath" value="assets/img/g9_fiz_u2a.webp" placeholder="site içindeki yol (ör. assets/img/hucre.svg)" style="flex:1;padding:7px 9px;border-radius:8px;border:1px solid #475569;background:#0f172a;color:#fff;" />
+        </div>
+        <div class="field">
+          <label>Şema Başlığı:</label>
+          <input type="text" id="diagTitle" value="Etkileşimli Etiketli Şema" />
+        </div>
+        <div style="font-size:12px;color:#bae6fd;margin-bottom:8px;">Görsel üzerinde etiket koymak istediğiniz herhangi bir noktaya <strong>tıklayın</strong>:</div>
+        <div class="stage" id="stage">
+          <img id="previewImg" src="../site/assets/img/g9_fiz_u2a.webp" alt="Önizleme" />
+        </div>
+      </div>
+      <div class="panel">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+          <strong style="color:#fbbf24;">Etiketler (<span id="lblCnt">0</span>)</strong>
+          <button type="button" class="btn red" id="btnClear">Temizle</button>
+        </div>
+        <div id="listMount" style="max-height:240px;overflow-y:auto;margin-bottom:10px;"></div>
+        <div class="field">
+          <label>Üretilen <code>annotatedDiagram</code> JSON Kodu:</label>
+          <textarea id="jsonOut" rows="10" readonly></textarea>
+        </div>
+        <button type="button" class="btn green" id="btnCopy" style="width:100%;">📋 JSON Kodunu Kopyala</button>
+      </div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      let labels = [
+        { x: 22, y: 45, label: "Hassas Terazi", note: "Kütle (kg) ölçüm aracıdır." },
+        { x: 45, y: 24, label: "Kronometre", note: "Zaman (s) ölçüm aracıdır." }
+      ];
+      const stage = document.getElementById("stage");
+      const previewImg = document.getElementById("previewImg");
+      const imgPath = document.getElementById("imgPath");
+      const diagTitle = document.getElementById("diagTitle");
+      const listMount = document.getElementById("listMount");
+      const jsonOut = document.getElementById("jsonOut");
+
+      function render() {
+        stage.querySelectorAll(".pin").forEach((p) => p.remove());
+        labels.forEach((lb, i) => {
+          const d = document.createElement("div");
+          d.className = "pin";
+          d.style.left = lb.x + "%";
+          d.style.top = lb.y + "%";
+          d.textContent = String(i + 1);
+          stage.appendChild(d);
+        });
+        document.getElementById("lblCnt").textContent = String(labels.length);
+        listMount.innerHTML = "";
+        labels.forEach((lb, i) => {
+          const it = document.createElement("div");
+          it.className = "item";
+          it.innerHTML = `
+            <div style="display:flex;justify-content:space-between;font-size:12px;color:#38bdf8;font-weight:800;">
+              <span>#${i + 1} (x: ${lb.x}%, y: ${lb.y}%)</span>
+              <button type="button" data-del="${i}" style="background:none;border:none;color:#f87171;cursor:pointer;font-weight:800;">Sil ×</button>
+            </div>
+            <div class="item-row">
+              <input type="text" data-k="label" data-i="${i}" value="${lb.label.replace(/"/g, "&quot;")}" placeholder="Etiket adı" />
+              <input type="text" data-k="note" data-i="${i}" value="${lb.note.replace(/"/g, "&quot;")}" placeholder="Kısa açıklama" />
+            </div>
+          `;
+          listMount.appendChild(it);
+        });
+        listMount.querySelectorAll("[data-del]").forEach((b) => {
+          b.onclick = () => { labels.splice(Number(b.dataset.del), 1); render(); };
+        });
+        listMount.querySelectorAll("input").forEach((inp) => {
+          inp.oninput = () => {
+            labels[Number(inp.dataset.i)][inp.dataset.k] = inp.value;
+            updateJson();
+          };
+        });
+        updateJson();
+      }
+
+      function updateJson() {
+        const obj = {
+          annotatedDiagram: {
+            title: diagTitle.value.trim(),
+            img: imgPath.value.trim(),
+            labels: labels
+          }
+        };
+        jsonOut.value = JSON.stringify(obj, null, 2);
+      }
+
+      stage.onclick = (e) => {
+        const rect = stage.getBoundingClientRect();
+        const x = Math.round(((e.clientX - rect.left) / rect.width) * 100);
+        const y = Math.round(((e.clientY - rect.top) / rect.height) * 100);
+        labels.push({ x, y, label: "Yeni Etiket " + (labels.length + 1), note: "Kısa açıklama..." });
+        render();
+      };
+
+      document.getElementById("fileIn").onchange = (e) => {
+        const f = e.target.files[0];
+        if (!f) return;
+        imgPath.value = "assets/img/" + f.name;
+        const r = new FileReader();
+        r.onload = () => { previewImg.src = r.result; updateJson(); };
+        r.readAsDataURL(f);
+      };
+      imgPath.oninput = updateJson;
+      diagTitle.oninput = updateJson;
+      document.getElementById("btnClear").onclick = () => { labels = []; render(); };
+      document.getElementById("btnCopy").onclick = () => {
+        navigator.clipboard.writeText(jsonOut.value);
+        document.getElementById("btnCopy").textContent = "✅ Kopyalandı!";
+        setTimeout(() => { document.getElementById("btnCopy").textContent = "📋 JSON Kodunu Kopyala"; }, 1400);
+      };
+      render();
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+# JJJ Platform v2.2 — Local PC dependencies for scripts/import_temp.py
+# Install once: pip install -r scripts/requirements-local.txt
+pypdfium2>=4.30.0
+Pillow>=10.0.0

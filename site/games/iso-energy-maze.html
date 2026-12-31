@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>İzometrik Enerji Labirenti 3D — JJJ Platform</title>
+  <link rel="stylesheet" href="../vendor/katex/katex.min.css" />
+  <link rel="stylesheet" href="../css/jjj-fx.css" />
+  <style>
+    :root { --bg:#071022; --panel:#101c36; --border:#253a63; --text:#f8fafc; --muted:#94a3b8; }
+    * { box-sizing:border-box; }
+    body { margin:0; padding:12px; font-family:'Segoe UI',system-ui,sans-serif; background:radial-gradient(circle at top,#192b54,var(--bg) 70%); color:var(--text); }
+    .wrap { max-width:840px; margin:0 auto; display:grid; gap:10px; }
+    .top { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; background:var(--panel); border:1.5px solid var(--border); border-radius:14px; padding:10px 14px; }
+    canvas { width:100%; height:260px; display:block; background:linear-gradient(180deg,#08142b,#0b1f3d); border:2px solid #38bdf8; border-radius:16px; box-shadow:0 10px 28px rgba(0,0,0,.4); }
+    .prompt { background:#132344; border:1.5px solid #38bdf8; border-radius:14px; padding:12px 14px; font-size:clamp(.92rem,1vw + .55rem,1.02rem); font-weight:700; line-height:1.55; }
+    .opts { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; }
+    @media (max-width:560px) { .opts { grid-template-columns:1fr; } }
+    .o-btn { min-height:58px; border-radius:14px; border:2px solid #475569; background:linear-gradient(180deg,#1a2f57,#13223f); color:#fff; font-weight:900; font-size:1.08rem; cursor:pointer; }
+    .o-btn.active { border-color:#38bdf8; background:#0369a1; box-shadow:0 0 18px rgba(56,189,248,.45); }
+    .fb { padding:11px 14px; border-radius:12px; font-size:.94rem; line-height:1.5; display:none; }
+    .fb.show { display:block; }
+    .fb.ok { background:rgba(16,185,129,.18); border:1.5px solid #10b981; color:#d1fae5; }
+    .fb.err { background:rgba(244,63,94,.18); border:1.5px solid #f43f5e; color:#ffe4e6; }
+    .btn { padding:10px 18px; border-radius:12px; border:1px solid #38bdf8; background:#0284c7; color:#fff; font-weight:800; cursor:pointer; }
+    .end-box { display:none; text-align:center; background:var(--panel); border:2px solid #10b981; border-radius:16px; padding:18px; }
+    .end-box.show { display:block; }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div><strong id="gTitle">🧊 İzometrik Enerji Labirenti 3D</strong><div style="font-size:.8rem;color:#94a3b8" id="gSub"></div></div>
+    <div style="font-size:.85rem;font-weight:800;color:#7dd3fc" id="lvlBadge">Seviye 1 / 4</div>
+  </div>
+  <canvas id="cv" width="800" height="260"></canvas>
+  <div class="prompt" id="promptBox">Yükleniyor...</div>
+  <div class="opts" id="optsBox"></div>
+  <div class="fb" id="fbBox"></div>
+  <div class="end-box" id="endBox">
+    <h2 style="margin:0 0 6px">🧊 3D Labirent Tamamlandı!</h2>
+    <p id="endTxt" style="margin:6px 0 12px;color:#cbd5e1"></p>
+    <div id="giftBox" style="margin-bottom:12px"></div>
+    <button class="btn" id="replayBtn">🔄 Tekrar Oyna</button>
+  </div>
+</div>
+<script src="../vendor/katex/katex.min.js"></script>
+<script src="../js/jjj-game-hub.js"></script>
+<script src="../js/jjj-fx.js"></script>
+<script>
+(async function(){
+  const qs = new URLSearchParams(location.search);
+  const cfg = await JJJGameHub.loadGameConfig(qs.get("data") || "../data/games/g10-fiz-u2-isomaze.json");
+  document.getElementById("gTitle").textContent = cfg.title;
+  document.getElementById("gSub").textContent = cfg.subtitle;
+
+  const cv = document.getElementById("cv"), ctx = cv.getContext("2d");
+  const BASE_Y = 222, SCALE_Y = 17, START_X = 115, END_X = 710;
+  let idx=0, score=0, mistakes=0, animating=false, chosenH=null;
+  let ballPos=0, dir=1, maxReachT=1, trail=[], statusTxt="Bir yükseklik seç ve kürenin nereye kadar çıkacağını izle!";
+  let raf=null;
+  const tStart = Date.now();
+
+  // Real smooth track profile (true smooth 2-hill ramp for level 3, always starts at 10 m wall!)
+  const WALL_H = 10;
+  function heightAt(t, r){
+    if(r.id === 3){
+      // Smooth cosine transitions: 10m -> 0m -> 6m hill -> 0m -> 8m target hill
+      if(t < 0.24){ const u = t/0.24; return WALL_H * 0.5 * (1 + Math.cos(u * Math.PI)); }
+      if(t < 0.48){ const u = (t-0.24)/0.24; return 6 * 0.5 * (1 - Math.cos(u * Math.PI)); }
+      if(t < 0.72){ const u = (t-0.48)/0.24; return 6 * 0.5 * (1 + Math.cos(u * Math.PI)); }
+      const u = Math.min(1, (t-0.72)/0.28); return r.targetH * 0.5 * (1 - Math.cos(u * Math.PI));
+    }
+    if(t < 0.5){ const u = t/0.5; return WALL_H * 0.5 * (1 + Math.cos(u * Math.PI)); }
+    const u = Math.min(1, (t-0.5)/0.5); return r.targetH * 0.5 * (1 - Math.cos(u * Math.PI));
+  }
+
+  // Exact analytical inverse of the left descending cosine wall: h = WALL_H * 0.5 * (1 + cos(u*PI))
+  function findStartT(h, r){
+    const clamped = Math.max(0, Math.min(WALL_H, h));
+    const u = Math.acos(2 * (clamped / WALL_H) - 1) / Math.PI;
+    return u * (r.id === 3 ? 0.24 : 0.5);
+  }
+
+  function findMaxReachT(startH, r){
+    const lossH = (r.friction || 0) / 10; // m=1 kg, g=10 => 10 J = 1 m
+    const availH = Math.max(0, startH - lossH);
+    const startT = findStartT(startH, r);
+    // Find furthest point past valley that ball can climb
+    let passedLow = false;
+    for(let t=startT+0.01; t<=1; t+=0.004){
+      const curH = heightAt(t, r);
+      if(curH < 0.6) passedLow = true;
+      if(passedLow && t > 0.35 && curH > availH) return Math.max(0.32, t - 0.008);
+    }
+    return 1.0;
+  }
+
+  function drawScene(){
+    const r = cfg.rounds[Math.min(idx, cfg.rounds.length-1)];
+    ctx.clearRect(0,0,cv.width,cv.height);
+
+    // Subtle elevation grid & meter ruler (0..10 m)
+    ctx.strokeStyle="rgba(148,163,184,0.16)"; ctx.lineWidth=1;
+    ctx.fillStyle="#94a3b8"; ctx.font="bold 11px Segoe UI"; ctx.textAlign="right";
+    for(let m=0; m<=10; m+=2){
+      const gy = BASE_Y - m*SCALE_Y;
+      ctx.beginPath(); ctx.moveTo(64, gy); ctx.lineTo(745, gy); ctx.stroke();
+      ctx.fillText(m+" m", 56, gy+4);
+    }
+
+    // Track points
+    const pts = [];
+    for(let i=0; i<=90; i++){
+      const t = i/90;
+      const x = START_X + t*(END_X - START_X);
+      const y = BASE_Y - heightAt(t, r)*SCALE_Y;
+      pts.push([x,y]);
+    }
+
+    // 3D Extruded side face
+    ctx.beginPath();
+    pts.forEach(([x,y],i)=> i===0 ? ctx.moveTo(x,y) : ctx.lineTo(x,y));
+    for(let i=pts.length-1; i>=0; i--) ctx.lineTo(pts[i][0]+16, pts[i][1]+16);
+    ctx.closePath();
+    ctx.fillStyle="rgba(56,189,248,0.20)";
+    ctx.fill();
+
+    // Glowing top rail
+    ctx.strokeStyle="#38bdf8"; ctx.lineWidth=4;
+    ctx.beginPath();
+    pts.forEach(([x,y],i)=> i===0 ? ctx.moveTo(x,y) : ctx.lineTo(x,y));
+    ctx.stroke();
+
+    // First hill marker on level 3
+    if(r.id === 3){
+      const hx = START_X + 0.48*(END_X - START_X), hy = BASE_Y - 6*SCALE_Y;
+      ctx.fillStyle="#fde047"; ctx.font="bold 12px Segoe UI"; ctx.textAlign="center";
+      ctx.fillText("1. Tepe: 6 m", hx, hy-14);
+    }
+
+    // Friction zone
+    if(r.friction > 0){
+      const fx = START_X + 0.42*(END_X - START_X);
+      ctx.fillStyle="rgba(249,115,22,0.42)";
+      ctx.fillRect(fx, BASE_Y-6, 130, 12);
+      ctx.fillStyle="#fdba74"; ctx.font="bold 12px Segoe UI"; ctx.textAlign="center";
+      ctx.fillText(`🔥 Sürtünme (−${r.friction} J)`, fx+65, BASE_Y+24);
+    }
+
+    // Target gate
+    const gy = BASE_Y - r.targetH*SCALE_Y;
+    ctx.save();
+    ctx.shadowBlur=16; ctx.shadowColor="#10b981";
+    ctx.fillStyle="#10b981"; ctx.fillRect(END_X-6, gy-36, 12, 36);
+    ctx.restore();
+    ctx.fillStyle="#a7f3d0"; ctx.font="bold 12px Segoe UI"; ctx.textAlign="center";
+    ctx.fillText(`Hedef: ${r.targetH} m`, END_X-10, gy-44);
+
+    // Ball motion trail
+    trail.forEach((p,i)=>{
+      ctx.beginPath(); ctx.arc(p.x, p.y, 4 + (i/trail.length)*7, 0, Math.PI*2);
+      ctx.fillStyle=`rgba(56,189,248,${(i/trail.length)*0.4})`; ctx.fill();
+    });
+
+    // Ball position: BEFORE choice, keep neutral at top waiting dock (no answer spoiler!)
+    if(chosenH === null){
+      const dx = START_X + 22, dy = 42;
+      ctx.save();
+      ctx.strokeStyle="rgba(250,204,21,0.55)"; ctx.setLineDash([5,4]); ctx.lineWidth=2;
+      ctx.beginPath(); ctx.arc(dx, dy, 18, 0, Math.PI*2); ctx.stroke(); ctx.setLineDash([]);
+      ctx.shadowBlur=14; ctx.shadowColor="#38bdf8";
+      const grad = ctx.createRadialGradient(dx-4,dy-4,2,dx,dy,13);
+      grad.addColorStop(0,"#ffffff"); grad.addColorStop(0.5,"#38bdf8"); grad.addColorStop(1,"#0369a1");
+      ctx.beginPath(); ctx.arc(dx, dy, 13, 0, Math.PI*2); ctx.fillStyle=grad; ctx.fill();
+      ctx.restore();
+      ctx.fillStyle="#fef08a"; ctx.font="bold 12.5px Segoe UI"; ctx.textAlign="left";
+      ctx.fillText("h = ? (Aşağıdan seç)", dx + 26, dy + 4);
+    } else {
+      const bx = START_X + ballPos*(END_X - START_X);
+      const exactH = heightAt(ballPos, r);
+      const by = BASE_Y - exactH*SCALE_Y - 12;
+      ctx.save();
+      ctx.shadowBlur=18; ctx.shadowColor="#38bdf8";
+      const grad = ctx.createRadialGradient(bx-4,by-4,2,bx,by,13);
+      grad.addColorStop(0,"#ffffff"); grad.addColorStop(0.5,"#38bdf8"); grad.addColorStop(1,"#0369a1");
+      ctx.beginPath(); ctx.arc(bx, by, 13, 0, Math.PI*2); ctx.fillStyle=grad; ctx.fill();
+      ctx.restore();
+      const dispH = Math.abs(exactH - Math.round(exactH)) < 0.08 ? Math.round(exactH).toFixed(1) : exactH.toFixed(1);
+      ctx.fillStyle="#fef08a"; ctx.font="bold 12px Segoe UI"; ctx.textAlign="center";
+      ctx.fillText(`h = ${dispH} m`, bx, by-20);
+    }
+
+    // Status banner
+    ctx.fillStyle="#e0f2fe"; ctx.font="bold 12.5px Segoe UI"; ctx.textAlign="left";
+    ctx.fillText(statusTxt, 74, 22);
+  }
+
+  function animateRoll(h, r){
+    const startT = findStartT(h, r);
+    ballPos = startT; dir = 1; trail = [];
+    maxReachT = findMaxReachT(h, r);
+    const success = maxReachT >= 0.99;
+    let rolledBack = false;
+    animating = true;
+
+    function step(){
+      const bx = START_X + ballPos*(END_X - START_X);
+      const by = BASE_Y - heightAt(ballPos, r)*SCALE_Y - 12;
+      trail.push({ x:bx, y:by });
+      if(trail.length > 16) trail.shift();
+
+      // Speed proportional to sqrt(energy kinetic)
+      const hCur = heightAt(ballPos, r);
+      const speed = 0.0055 + Math.sqrt(Math.max(0.15, h - hCur)) * 0.0042;
+      ballPos += dir * speed;
+
+      if(dir > 0 && ballPos >= maxReachT){
+        if(success){
+          ballPos = 1; animating = false;
+          statusTxt = "✅ Hedef kapıya ulaştı!";
+          drawScene();
+          finishRound(true, r);
+          return;
+        } else {
+          // Ball stops & rolls back!
+          dir = -1; rolledBack = true;
+          statusTxt = "⚠️ Enerji yetersiz! Küre geri yuvarlanıyor...";
+        }
+      }
+      if(dir < 0 && rolledBack && ballPos <= startT + 0.08){
+        animating = false;
+        drawScene();
+        finishRound(false, r);
+        return;
+      }
+      drawScene();
+      raf = requestAnimationFrame(step);
+    }
+    cancelAnimationFrame(raf);
+    raf = requestAnimationFrame(step);
+  }
+
+  function finishRound(ok, r){
+    const fb = document.getElementById("fbBox");
+    if(ok){
+      score += 25; JJJGameHub.MicroSFX.ok();
+      fb.className="fb show ok";
+      fb.innerHTML="✅ Küre hedef kapıya ulaştı! " + JJJGameHub.renderMath(r.explain);
+    } else {
+      mistakes++; JJJGameHub.MicroSFX.err();
+      fb.className="fb show err";
+      fb.innerHTML=`❌ Seçtiğin yükseklik (<strong>${chosenH} m</strong>) yeterli olmadı — küre geri döndü! Doğru cevap: <strong>${r.answer} m</strong>. ` + JJJGameHub.renderMath(r.explain);
+    }
+    JJJGameHub.reportStep(idx+1, cfg.rounds.length);
+    setTimeout(()=>{ idx++; renderRound(); }, 2200);
+  }
+
+  function renderRound(){
+    if(idx >= cfg.rounds.length){ finish(); return; }
+    animating=false; trail=[];
+    const r = cfg.rounds[idx];
+    chosenH = null;
+    ballPos = 0;
+    statusTxt = "Bir başlangıç yüksekliği seç ve kürenin hareketini izle!";
+    document.getElementById("lvlBadge").textContent = `Seviye ${idx+1} / ${cfg.rounds.length}`;
+    document.getElementById("promptBox").innerHTML = `<strong>Seviye ${idx+1}/${cfg.rounds.length}:</strong> ` + JJJGameHub.renderMath(r.prompt);
+    const box = document.getElementById("optsBox"); box.innerHTML="";
+    r.startOpts.forEach(h=>{
+      const b=document.createElement("button"); b.className="o-btn";
+      b.textContent=`h = ${h} m`;
+      b.onclick=()=>{
+        if(animating) return;
+        box.querySelectorAll(".o-btn").forEach(x=>x.classList.remove("active"));
+        b.classList.add("active");
+        chosenH = h;
+        statusTxt = `🚀 Küre h = ${h} m yüksekliğinden bırakılıyor...`;
+        animateRoll(h, r);
+      };
+      box.appendChild(b);
+    });
+    document.getElementById("fbBox").className="fb";
+    drawScene(); JJJGameHub.autoResize();
+  }
+
+  function finish(){
+    document.getElementById("optsBox").style.display="none";
+    document.getElementById("promptBox").style.display="none";
+    document.getElementById("fbBox").className="fb";
+    const res = JJJGameHub.reportGameComplete({
+      gameType:"iso_energy_maze", unitKey:cfg.unitKey, score,
+      correct:cfg.rounds.length-mistakes, total:cfg.rounds.length, mistakes,
+      durationSec:(Date.now()-tStart)/1000,
+      missionsDone:cfg.rounds.length, totalMissions:cfg.rounds.length,
+      roomCode:qs.get("room")||"", nickname:qs.get("nick")||""
+    });
+    JJJGameHub.MicroSFX.win();
+    document.getElementById("endTxt").textContent=`Puan: ${score}/100 • +${res.xp} XP`;
+    if(res.gift) document.getElementById("giftBox").innerHTML=`<img src="../${res.gift.img}" style="width:64px;height:64px;border-radius:12px"><div style="color:#fde68a;font-weight:800">🎁 ${res.gift.name}</div>`;
+    document.getElementById("endBox").classList.add("show");
+    JJJGameHub.autoResize();
+  }
+
+  document.getElementById("replayBtn").onclick=()=>{
+    idx=0; score=0; mistakes=0;
+    document.getElementById("optsBox").style.display="";
+    document.getElementById("promptBox").style.display="";
+    document.getElementById("endBox").classList.remove("show");
+    renderRound();
+  };
+  renderRound();
+})();
+</script>
+</body>
+</html>

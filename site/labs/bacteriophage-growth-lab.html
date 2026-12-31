@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>JJJ Lab — Bakteri ve Bakteriyofaj Çoğalma Simülasyonu</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; font-family: 'Nunito', system-ui, -apple-system, sans-serif;
+    background: linear-gradient(160deg,#0f172a,#1e1b4b); color: #f8fafc;
+    min-height: 100vh; padding: 12px;
+  }
+  .wrap { max-width: 1120px; margin: 0 auto; }
+  .head {
+    display: flex; justify-content: space-between; align-items: center; gap: 10px;
+    flex-wrap: wrap; background: rgba(15,23,42,.82); border: 1px solid #334155;
+    border-radius: 14px; padding: 10px 14px; margin-bottom: 12px;
+  }
+  .head h1 { margin: 0; font-size: 1.08rem; color: #f8fafc; }
+  .head small { color: #94a3b8; font-weight: 700; display: block; }
+  .controls { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  button {
+    border: none; border-radius: 10px; padding: 9px 14px; font-weight: 800; cursor: pointer;
+    font-family: inherit; font-size: 0.88rem; transition: transform .15s, opacity .15s;
+  }
+  button:active { transform: scale(.96); }
+  .btn-play { background: linear-gradient(135deg,#10b981,#059669); color: #fff; }
+  .btn-reset { background: #334155; color: #e2e8f0; }
+  .btn-mute { background: #1e293b; color: #cbd5e1; border: 1px solid #475569; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  @media (max-width: 780px) { .grid { grid-template-columns: 1fr; } }
+  .dish-card {
+    background: rgba(15,23,42,.9); border: 1.5px solid #334155; border-radius: 14px; padding: 12px;
+  }
+  .dish-card.o1 { border-color: #38bdf8; }
+  .dish-card.o2 { border-color: #f472b6; }
+  .dish-title { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; font-weight: 900; font-size: .95rem; }
+  .stats { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; font-size: .82rem; font-weight: 800; }
+  .pill { padding: 4px 10px; border-radius: 999px; background: #1e293b; }
+  .pill.bac { color: #86efac; border: 1px solid #16a34a; }
+  .pill.ph { color: #fbcfe8; border: 1px solid #db2777; }
+  canvas { width: 100%; height: 190px; display: block; border-radius: 12px; background: radial-gradient(circle at 50% 45%, #1e293b, #020617); border: 1px solid #334155; }
+  .slider-bar {
+    margin-top: 12px; background: rgba(15,23,42,.88); border: 1px solid #334155;
+    border-radius: 14px; padding: 12px 16px; display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
+  }
+  .slider-bar input[type=range] { flex: 1; min-width: 180px; accent-color: #38bdf8; }
+  .time-badge { font-weight: 900; font-size: 1rem; color: #fbbf24; min-width: 82px; text-align: center; }
+  .chart-card {
+    margin-top: 12px; background: rgba(15,23,42,.92); border: 1px solid #334155; border-radius: 14px; padding: 12px;
+  }
+  .note { margin-top: 10px; font-size: .84rem; color: #cbd5e1; line-height: 1.5; background: rgba(56,189,248,.1); border-left: 3px solid #38bdf8; padding: 8px 12px; border-radius: 8px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="head">
+    <div>
+      <h1>🧫 Bakteri ve Bakteriyofaj (Virüs) Çoğalma Laboratuvarı</h1>
+      <small>Ortam I (konak hücre yok) ile Ortam II (canlı konak bakteri var) 24 saatlik değişimini gözlemle</small>
+    </div>
+    <div class="controls">
+      <button class="btn-play" id="btnPlay">▶ Başlat (0→24 sa)</button>
+      <button class="btn-reset" id="btnReset">↺ Sıfırla</button>
+      <button class="btn-mute" id="btnMute">🔊 Ses Açık</button>
+    </div>
+  </div>
+
+  <div class="grid">
+    <div class="dish-card o1">
+      <div class="dish-title"><span style="color:#7dd3fc;">Ortam I — Besinli Kültür (Ayrı Deney)</span><span style="font-size:.76rem;color:#94a3b8;">Konak yok</span></div>
+      <div class="stats">
+        <span class="pill bac">🦠 Bakteri: <strong id="o1Bac">100</strong></span>
+        <span class="pill ph">🧬 Bakteriyofaj: <strong id="o1Ph">100</strong> (sabit!)</span>
+      </div>
+      <canvas id="c1" width="520" height="220"></canvas>
+    </div>
+    <div class="dish-card o2">
+      <div class="dish-title"><span style="color:#f9a8d4;">Ortam II — Canlı Konak Bakteri İçeren Ortam</span><span style="font-size:.76rem;color:#94a3b8;">Enfeksiyon var</span></div>
+      <div class="stats">
+        <span class="pill bac">🦠 Konak Bakteri: <strong id="o2Bac">1000</strong></span>
+        <span class="pill ph">🧬 Bakteriyofaj: <strong id="o2Ph">100</strong></span>
+      </div>
+      <canvas id="c2" width="520" height="220"></canvas>
+    </div>
+  </div>
+
+  <div class="slider-bar">
+    <span style="font-weight:800;font-size:.88rem;">⏱️ Zaman Kaydırıcısı:</span>
+    <input type="range" id="timeSlider" min="0" max="24" step="0.5" value="0" />
+    <span class="time-badge" id="timeLabel">0.0 saat</span>
+  </div>
+
+  <div class="chart-card">
+    <div style="font-weight:800;font-size:.9rem;margin-bottom:6px;color:#e2e8f0;">📈 Canlı Birim Sayısı Grafiği (0–24 Saat)</div>
+    <svg id="liveChart" viewBox="0 0 760 200" style="width:100%;height:auto;display:block;"></svg>
+    <div class="note" id="labInsight">
+      Başlat düğmesine bas veya zaman kaydırıcısını <strong>24. saate</strong> taşı. Virüsün (bakteriyofaj) neden yalnızca <strong>Ortam II</strong>'de çoğaldığına ve konak bakteri sayısının neden düştüğüne dikkat et!
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  let t = 0, playing = false, muted = false, ac = null, raf = null, lastTs = 0, doneSent = false;
+  const c1 = document.getElementById("c1"), x1 = c1.getContext("2d");
+  const c2 = document.getElementById("c2"), x2 = c2.getContext("2d");
+  const sl = document.getElementById("timeSlider");
+  const btnPlay = document.getElementById("btnPlay");
+  const btnMute = document.getElementById("btnMute");
+
+  function tone(f, d=0.14, v=0.05) {
+    if (muted) return;
+    try {
+      ac = ac || new (window.AudioContext || window.webkitAudioContext)();
+      const o = ac.createOscillator(), g = ac.createGain();
+      o.type = "sine"; o.frequency.value = f;
+      g.gain.setValueAtTime(0.0001, ac.currentTime);
+      g.gain.exponentialRampToValueAtTime(v, ac.currentTime + 0.01);
+      g.gain.exponentialRampToValueAtTime(0.0001, ac.currentTime + d);
+      o.connect(g); g.connect(ac.destination);
+      o.start(); o.stop(ac.currentTime + d + 0.02);
+    } catch(_){}
+  }
+
+  // Exact modeled curves matching TYMM exam scenario (0h -> 24h)
+  function vals(hour) {
+    const p = Math.max(0, Math.min(1, hour / 24));
+    const o1Bac = Math.round(100 + 1500 * Math.pow(p, 1.45));   // 100 -> 1600
+    const o1Ph  = 100;                                         // 100 -> 100
+    const o2Bac = Math.round(1000 - 750 * Math.pow(p, 1.15));  // 1000 -> 250
+    const o2Ph  = Math.round(100 + 2300 * Math.pow(p, 1.55));  // 100 -> 2400
+    return { o1Bac, o1Ph, o2Bac, o2Ph };
+  }
+
+  // Deterministic pseudo-random particles
+  function rng(seed) { let s = seed; return () => { s = (s * 1664525 + 1013904223) % 4294967296; return s / 4294967296; }; }
+
+  function drawDish(ctx, bacCount, phCount, showLysis, hour) {
+    const W = ctx.canvas.width, H = ctx.canvas.height;
+    ctx.clearRect(0, 0, W, H);
+    const r = rng(showLysis ? 99 : 42);
+    const bDots = Math.min(80, Math.max(4, Math.round(bacCount / 22)));
+    const pDots = Math.min(95, Math.max(4, Math.round(phCount / 28)));
+
+    // Subtle petri rings
+    ctx.strokeStyle = "rgba(148,163,184,0.12)";
+    ctx.lineWidth = 2;
+    ctx.beginPath(); ctx.ellipse(W/2, H/2, W*0.44, H*0.42, 0, 0, Math.PI*2); ctx.stroke();
+
+    // Bacteria (green capsules)
+    for (let i = 0; i < bDots; i++) {
+      const bx = 46 + r() * (W - 92) + Math.sin(hour * 0.8 + i) * 6;
+      const by = 28 + r() * (H - 56) + Math.cos(hour * 0.7 + i) * 5;
+      ctx.save(); ctx.translate(bx, by); ctx.rotate(r() * Math.PI);
+      ctx.fillStyle = "#22c55e";
+      ctx.strokeStyle = "#86efac"; ctx.lineWidth = 1.4;
+      ctx.beginPath(); ctx.roundRect(-8, -4.5, 16, 9, 4.5); ctx.fill(); ctx.stroke();
+      ctx.restore();
+    }
+
+    // Bacteriophages (pink hexagons + tail)
+    for (let i = 0; i < pDots; i++) {
+      const px = 44 + r() * (W - 88) + Math.cos(hour * 1.1 + i * 1.7) * 7;
+      const py = 26 + r() * (H - 52) + Math.sin(hour * 0.9 + i * 1.3) * 6;
+      ctx.save(); ctx.translate(px, py);
+      ctx.fillStyle = "#ec4899"; ctx.strokeStyle = "#fbcfe8"; ctx.lineWidth = 1;
+      ctx.beginPath(); ctx.arc(0, -2, 3.6, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(0, 1.5); ctx.lineTo(0, 7); ctx.stroke();
+      ctx.restore();
+    }
+
+    if (showLysis && hour > 8) {
+      ctx.fillStyle = "rgba(244,114,182,0.16)";
+      ctx.font = "800 13px Nunito,sans-serif";
+      ctx.fillText("Konak hücre lizisi aktif →", 16, H - 14);
+    }
+  }
+
+  function drawChart(hour) {
+    const svg = document.getElementById("liveChart");
+    const ox = 56, oy = 166, gw = 670, gh = 138;
+    const maxY = 2600;
+    const X = h => ox + (h / 24) * gw;
+    const Y = v => oy - (v / maxY) * gh;
+
+    function pathFor(key) {
+      let d = "";
+      for (let h = 0; h <= hour; h += 0.5) {
+        const vv = vals(h)[key];
+        d += (h === 0 ? "M" : "L") + X(h).toFixed(1) + "," + Y(vv).toFixed(1) + " ";
+      }
+      return d;
+    }
+
+    const grid = [0, 500, 1000, 1500, 2000, 2500].map(v =>
+      `<line x1="${ox}" y1="${Y(v)}" x2="${ox+gw}" y2="${Y(v)}" stroke="#334155" stroke-dasharray="4 4"/>` +
+      `<text x="${ox-8}" y="${Y(v)+4}" text-anchor="end" fill="#94a3b8" font-size="11" font-weight="700">${v}</text>`
+    ).join("");
+
+    const ticks = [0, 6, 12, 18, 24].map(h =>
+      `<text x="${X(h)}" y="${oy+18}" text-anchor="middle" fill="#94a3b8" font-size="11" font-weight="700">${h} sa</text>`
+    ).join("");
+
+    svg.innerHTML = `
+      <rect width="760" height="200" rx="10" fill="#0f172a"/>
+      ${grid} ${ticks}
+      <path d="${pathFor('o1Bac')}" fill="none" stroke="#4ade80" stroke-width="3"/>
+      <path d="${pathFor('o1Ph')}" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-dasharray="6 4"/>
+      <path d="${pathFor('o2Bac')}" fill="none" stroke="#fbbf24" stroke-width="3"/>
+      <path d="${pathFor('o2Ph')}" fill="none" stroke="#f472b6" stroke-width="3.5"/>
+      <g font-size="11" font-weight="800" transform="translate(66,18)">
+        <rect width="12" height="4" y="-4" fill="#4ade80"/><text x="16" y="1" fill="#86efac">Ortam I Bakteri</text>
+        <rect x="135" width="12" height="4" y="-4" fill="#38bdf8"/><text x="151" y="1" fill="#7dd3fc">Ortam I Faj (100)</text>
+        <rect x="280" width="12" height="4" y="-4" fill="#fbbf24"/><text x="296" y="1" fill="#fde68a">Ortam II Konak Bakteri</text>
+        <rect x="465" width="12" height="4" y="-4" fill="#f472b6"/><text x="481" y="1" fill="#fbcfe8">Ortam II Faj (2400)</text>
+      </g>
+    `;
+  }
+
+  function render() {
+    const v = vals(t);
+    document.getElementById("o1Bac").textContent = v.o1Bac;
+    document.getElementById("o1Ph").textContent = v.o1Ph;
+    document.getElementById("o2Bac").textContent = v.o2Bac;
+    document.getElementById("o2Ph").textContent = v.o2Ph;
+    document.getElementById("timeLabel").textContent = t.toFixed(1) + " saat";
+    sl.value = t;
+    drawDish(x1, v.o1Bac, v.o1Ph, false, t);
+    drawDish(x2, v.o2Bac, v.o2Ph, true, t);
+    drawChart(t);
+    if (t >= 24) {
+      document.getElementById("labInsight").innerHTML =
+        "✅ <strong>24. saat sonucu:</strong> Ortam I'de bakteri <strong>100→1600</strong> olurken faj <strong>100'de sabit</strong> kaldı. Ortam II'de faj konak hücreyi kullanarak <strong>100→2400</strong> oldu ve bakteri <strong>1000→250</strong>'ye düştü!";
+      if (!doneSent) {
+        doneSent = true;
+        tone(659.25, 0.25, 0.06);
+        try { window.parent.postMessage({ type: "JJJ_MISSION_STEP", step: 1, done: 1, total: 1 }, "*"); } catch(_){}
+      }
+    }
+  }
+
+  function tick(ts) {
+    if (!playing) return;
+    if (!lastTs) lastTs = ts;
+    const dt = (ts - lastTs) / 1000;
+    lastTs = ts;
+    t = Math.min(24, t + dt * 4.5);
+    render();
+    if (t >= 24) { playing = false; btnPlay.textContent = "▶ Tekrar Oynat"; lastTs = 0; return; }
+    raf = requestAnimationFrame(tick);
+  }
+
+  btnPlay.addEventListener("click", () => {
+    tone(520, 0.08, 0.04);
+    if (t >= 24) t = 0;
+    playing = !playing;
+    btnPlay.textContent = playing ? "⏸ Duraklat" : "▶ Devam Et";
+    if (playing) { lastTs = 0; raf = requestAnimationFrame(tick); }
+  });
+  document.getElementById("btnReset").addEventListener("click", () => {
+    playing = false; t = 0; lastTs = 0; btnPlay.textContent = "▶ Başlat (0→24 sa)";
+    tone(360, 0.08, 0.04); render();
+  });
+  btnMute.addEventListener("click", () => {
+    muted = !muted; btnMute.textContent = muted ? "🔇 Sessiz" : "🔊 Ses Açık";
+  });
+  sl.addEventListener("input", () => { playing = false; btnPlay.textContent = "▶ Devam Et"; t = Number(sl.value); render(); });
+  render();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>JJJ v5.0 — İçerik Tasarımcı Stüdyosu (Yerel Araçlar)</title>
+  <style>
+    * { box-sizing: border-box; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+    body { margin: 0; padding: 24px; background: #0b1220; color: #f1f5f9; }
+    .wrap { max-width: 960px; margin: 0 auto; }
+    .hero { background: linear-gradient(135deg, #0c4a6e, #1e1b4b); border: 1.5px solid #38bdf8; border-radius: 18px; padding: 22px 24px; margin-bottom: 20px; }
+    .hero h1 { margin: 0 0 6px; font-size: 22px; color: #f8fafc; }
+    .hero p { margin: 0; color: #bae6fd; font-size: 14px; line-height: 1.5; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 16px; }
+    .card { background: #1e293b; border: 1.5px solid #334155; border-radius: 16px; padding: 18px; display: flex; flex-direction: column; justify-content: space-between; }
+    .card h2 { margin: 0 0 8px; font-size: 17px; color: #38bdf8; }
+    .card p { margin: 0 0 14px; font-size: 13.5px; color: #cbd5e1; line-height: 1.5; }
+    .btn { display: inline-block; padding: 10px 16px; border-radius: 10px; background: #0284c7; color: #fff; text-decoration: none; font-weight: 800; font-size: 13.5px; text-align: center; }
+    .btn:hover { background: #0369a1; }
+    .note { margin-top: 20px; background: #0f172a; border: 1px solid #334155; border-radius: 12px; padding: 14px 16px; font-size: 13px; color: #94a3b8; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hero">
+      <h1>🛠️ JJJ v5.0 — İçerik Tasarımcı Stüdyosu (Yerel Araçlar)</h1>
+      <p>Bu klasör (<code>tools/</code>) yalnızca yerel bilgisayarınızda yeni ders, etiketli görsel ve oyun şablonu hazırlamak içindir; öğrencilere yayınlanacak kısım yalnızca <code>site/</code> klasörüdür.</p>
+    </div>
+    <div class="grid">
+      <div class="card">
+        <div>
+          <h2>🏷️ Etiketli Şema Editörü (label-editor.html)</h2>
+          <p>Biyoloji, Fizik, Coğrafya, Tarih, Edebiyat veya Din Kültürü için herhangi bir metinsiz görsel/SVG yükleyin, noktaya tıklayıp Türkçe etiket &amp; açıklama girin ve tek tıkla <code>annotatedDiagram</code> JSON kodunu kopyalayın.</p>
+        </div>
+        <a href="label-editor.html" class="btn">Etiket Editörünü Aç →</a>
+      </div>
+      <div class="card">
+        <div>
+          <h2>🎮 Oyun Şablonu Test Stüdyosu (game-tester.html)</h2>
+          <p>4 evrensel JSON tabanlı oyun şablonunu (<strong>Bilgi Labirenti</strong>, <strong>3 Kilitli Kaçış Odası</strong>, <strong>Hafıza Kartları</strong>, <strong>Şema Yapbozu</strong>) canlı JSON düzenleyerek test edin ve telemetri olaylarını anlık görün.</p>
+        </div>
+        <a href="game-tester.html" class="btn">Oyun Test Stüdyosunu Aç →</a>
+      </div>
+    </div>
+    <div class="note">
+      <strong>İpucu:</strong> Yerel dosyalar arasında <code>fetch</code> kısıtlaması yaşamamak için proje kök klasöründe <code>python3 -m http.server 8080</code> çalıştırıp tarayıcıdan <code>http://localhost:8080/tools/</code> adresini açabilirsiniz.
+    </div>
+  </div>
+</body>
+</html>

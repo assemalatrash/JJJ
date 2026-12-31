@@ -1,0 +1,277 @@
+/* Tactile Voxel 3D-Pressable Buttons */
+.btn-voxel {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  padding: 0.65rem 1.15rem;
+  border: 2px solid transparent;
+  border-radius: var(--radius-sm);
+  font-weight: 700;
+  font-size: 0.95rem;
+  cursor: pointer;
+  background: var(--brand-primary);
+  color: #ffffff;
+  box-shadow: 0 var(--press-depth) 0 var(--brand-primary-shade);
+  transition: transform 0.08s ease, box-shadow 0.08s ease;
+}
+.btn-voxel:active {
+  transform: translateY(var(--press-depth));
+  box-shadow: 0 0 0 transparent;
+}
+.btn-voxel.btn-secondary {
+  background: var(--brand-secondary);
+  box-shadow: 0 var(--press-depth) 0 var(--brand-secondary-shade);
+}
+.btn-voxel.btn-accent {
+  background: var(--brand-accent);
+  color: #1e293b;
+  box-shadow: 0 var(--press-depth) 0 var(--brand-accent-shade);
+}
+.btn-voxel.btn-ghost {
+  background: var(--bg-subtle);
+  color: var(--text-primary);
+  border-color: var(--border-color);
+  box-shadow: 0 3px 0 var(--border-color);
+}
+.btn-voxel.btn-sm {
+  padding: 0.45rem 0.85rem;
+  font-size: 0.85rem;
+}
+
+.btn-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: var(--radius-sm);
+  border: 2px solid var(--border-color);
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  cursor: pointer;
+  display: inline-grid;
+  place-items: center;
+  font-size: 1rem;
+  box-shadow: 0 3px 0 var(--border-color);
+}
+.btn-icon:active {
+  transform: translateY(3px);
+  box-shadow: none;
+}
+
+.btn-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.4rem 0.75rem;
+  border-radius: 999px;
+  border: 2px solid var(--border-color);
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  font-weight: 600;
+  font-size: 0.84rem;
+  cursor: pointer;
+}
+
+.count-badge {
+  background: var(--brand-danger);
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 800;
+  padding: 0.08rem 0.42rem;
+  border-radius: 999px;
+}
+
+/* Sync Status Pill */
+.sync-pill {
+  font-size: 0.76rem;
+  font-weight: 700;
+  padding: 0.28rem 0.65rem;
+  border-radius: 999px;
+  border: 1.5px solid var(--border-color);
+  background: var(--bg-subtle);
+  color: var(--text-secondary);
+}
+.sync-pill[data-state="synced"] { background: var(--ok-bg); color: var(--ok-text); border-color: transparent; }
+.sync-pill[data-state="pending"] { background: var(--warn-bg); color: var(--warn-text); border-color: transparent; }
+.sync-pill[data-state="error"] { background: var(--err-bg); color: var(--err-text); border-color: transparent; }
+
+/* Card Grids */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.voxel-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1.15rem;
+  border-radius: var(--radius-md);
+  background: var(--bg-surface);
+  border: 2px solid var(--border-color);
+  box-shadow: var(--card-shadow);
+  text-align: left;
+  cursor: pointer;
+  color: inherit;
+  transition: transform 0.12s ease, border-color 0.12s ease;
+}
+.voxel-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--brand-primary);
+}
+
+.voxel-card-icon {
+  font-size: 1.8rem;
+  line-height: 1;
+}
+
+.voxel-card-title {
+  font-family: var(--font-display);
+  font-size: 1.12rem;
+  font-weight: 700;
+}
+
+.voxel-card-meta {
+  font-size: 0.84rem;
+  color: var(--text-muted);
+}
+
+/* Continue Learning Banner */
+.continue-card {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1.25rem;
+  border-radius: var(--radius-md);
+  background: var(--bg-surface);
+  border: 2px solid var(--brand-primary);
+  box-shadow: var(--card-shadow);
+}
+
+/* Breadcrumbs */
+.breadcrumb-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  margin-bottom: 1rem;
+  font-size: 0.88rem;
+}
+.crumb-btn {
+  background: var(--bg-subtle);
+  border: 1.5px solid var(--border-color);
+  color: var(--text-primary);
+  padding: 0.28rem 0.65rem;
+  border-radius: 999px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.crumb-sep { color: var(--text-muted); }
+
+/* Section Launcher Cards (3 Core + 2 Conditional Senaryo) */
+.section-tier-title {
+  margin-top: 1.5rem;
+  font-size: 0.92rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+}
+
+.empty-state {
+  text-align: center;
+  padding: 3rem 1.5rem;
+  border-radius: var(--radius-lg);
+  background: var(--bg-surface);
+  border: 2px dashed var(--border-strong);
+}
+
+/* Modals & Lightbox */
+.modal-backdrop, .lightbox-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  background: rgba(15, 23, 42, 0.72);
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+}
+.modal-backdrop[hidden], .lightbox-backdrop[hidden] {
+  display: none;
+}
+
+.modal-card {
+  width: min(760px, 100%);
+  max-height: 88dvh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-surface);
+  border-radius: var(--radius-lg);
+  border: 2px solid var(--border-color);
+  overflow: hidden;
+}
+.modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.85rem 1.15rem;
+  border-bottom: 2px solid var(--border-color);
+}
+.modal-body {
+  padding: 1.15rem;
+  overflow-y: auto;
+}
+
+.lightbox-backdrop {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+}
+.lightbox-controls {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  padding: 0.75rem 1rem;
+}
+.lightbox-viewport {
+  flex: 1;
+  overflow: auto;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+  touch-action: pinch-zoom;
+}
+.lightbox-content {
+  transform-origin: center center;
+  transition: transform 0.15s ease;
+}
+.lightbox-content img, .lightbox-content svg {
+  max-width: 92vw;
+  max-height: 80dvh;
+  border-radius: var(--radius-md);
+  background: #ffffff;
+}
+
+/* Toast Region */
+.toast-region {
+  position: fixed;
+  bottom: 1rem;
+  right: 1rem;
+  z-index: 3000;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  pointer-events: none;
+}
+.toast-item {
+  background: var(--text-primary);
+  color: var(--bg-surface);
+  padding: 0.65rem 1rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.88rem;
+  font-weight: 600;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}

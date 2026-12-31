@@ -1,0 +1,110 @@
+/* JJJ v2.1 Design Tokens — Copyright-Safe Tactile Voxel/Blocky Aesthetic */
+:root {
+  --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'Fredoka', 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Light Mode Default Palette */
+  --bg-page: #f4f7fb;
+  --bg-surface: #ffffff;
+  --bg-subtle: #eaf0f8;
+  --border-color: #d6e0ee;
+  --border-strong: #b6c6dd;
+
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+
+  /* Tactile Voxel Action Colors */
+  --brand-primary: #2563eb;
+  --brand-primary-shade: #1d4ed8;
+  --brand-secondary: #10b981;
+  --brand-secondary-shade: #059669;
+  --brand-accent: #f59e0b;
+  --brand-accent-shade: #d97706;
+  --brand-danger: #ef4444;
+  --brand-danger-shade: #dc2626;
+
+  --ok-bg: #dcfce7;
+  --ok-text: #166534;
+  --err-bg: #fee2e2;
+  --err-text: #991b1b;
+  --warn-bg: #fef3c7;
+  --warn-text: #92400e;
+
+  /* Tactile Geometry & 3D Depth */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --press-depth: 4px;
+  --card-shadow: 0 4px 0 var(--border-color), 0 8px 20px rgba(15, 23, 42, 0.06);
+  --focus-ring: 0 0 0 3px rgba(37, 99, 235, 0.45);
+}
+
+/* Primary Band (Grades 1–4): Playful, chunky tactile voxel feel */
+html[data-band="primary"] {
+  --bg-page: #f3f9ff;
+  --brand-primary: #0ea5e9;
+  --brand-primary-shade: #0284c7;
+  --brand-secondary: #22c55e;
+  --brand-secondary-shade: #16a34a;
+  --brand-accent: #f97316;
+  --brand-accent-shade: #ea580c;
+  --radius-md: 20px;
+  --radius-lg: 26px;
+  --press-depth: 5px;
+}
+
+/* Middle Band (Grades 5–8): Balanced playful-modern */
+html[data-band="middle"] {
+  --brand-primary: #2563eb;
+  --brand-primary-shade: #1d4ed8;
+  --brand-secondary: #10b981;
+  --brand-secondary-shade: #059669;
+  --press-depth: 4px;
+}
+
+/* High Band (Grades 9–12): Calm high-contrast academic with subtle tactile depth */
+html[data-band="high"] {
+  --bg-page: #f8fafc;
+  --brand-primary: #4f46e5;
+  --brand-primary-shade: #4338ca;
+  --brand-secondary: #0d9488;
+  --brand-secondary-shade: #0f766e;
+  --brand-accent: #d97706;
+  --brand-accent-shade: #b45309;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --press-depth: 3px;
+}
+
+/* Optional Dark Mode (Accessible toggle, especially for High School) */
+html[data-theme="dark"] {
+  --bg-page: #0b1120;
+  --bg-surface: #111c33;
+  --bg-subtle: #1a2847;
+  --border-color: #26385e;
+  --border-strong: #395182;
+
+  --text-primary: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+
+  --ok-bg: #052e16;
+  --ok-text: #86efac;
+  --err-bg: #450a0a;
+  --err-text: #fca5a5;
+  --warn-bg: #451a03;
+  --warn-text: #fcd34d;
+
+  --card-shadow: 0 4px 0 #070c17, 0 10px 24px rgba(0, 0, 0, 0.35);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

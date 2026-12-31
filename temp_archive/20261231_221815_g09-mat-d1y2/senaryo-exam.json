@@ -1,0 +1,572 @@
+{
+  "schemaVersion": "2.2",
+  "examKey": "g09-mat-d1y2",
+  "title": "1. Dönem 2. Yazılı Sınav — 9. Sınıf Matematik",
+  "curriculumNote": "TYMM 2026 kazanımlarına göre hazırlanmıştır",
+  "totalPoints": 100,
+  "durationMinutes": 40,
+  "mcqRatio": 0,
+  "questions": [
+    {
+      "number": 1,
+      "points": 10,
+      "outcomeCode": "MAT.9.1.3",
+      "title": "Dijital Kalibrasyon Yarışması ve Arada Olma Özelliği",
+      "prompt": "Bir dijital kalibrasyon oyununda yarışmacılar, aynı sayı kümesinden seçilen birbirinden farklı herhangi iki sayının arasında bulunan ve yine o kümeye ait bir sayı girmek zorundadır. Kuralın kümedeki her farklı sayı çifti için çalışması gerekmektedir.\n\n• Kâşif Deniz: 'Doğal sayılar kümesi ($\\mathbb{N}$) seçilebilir; farklı iki doğal sayı arasında her zaman bir doğal sayı bulunur.'\n• Bilgin Ece: 'Rasyonel sayılar kümesi ($\\mathbb{Q}$) seçilebilir; farklı herhangi iki rasyonel sayı arasında her zaman bir rasyonel sayı bulunur.'\n\na) Kâşif Deniz'in görüşünü bir karşıt örnek sunarak değerlendiriniz.\nb) Bilgin Ece'nin görüşünü $a < b$ olan herhangi iki rasyonel sayı için cebirsel olarak ispatlayınız.",
+      "svgHtml": "<svg viewBox=\"0 0 600 165\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"600\" height=\"165\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/><text x=\"300\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">Sayı Doğrusu Üzerinde Kalibrasyon Aralığı</text><line x1=\"55\" y1=\"86\" x2=\"545\" y2=\"86\" stroke=\"#334155\" stroke-width=\"2\"/><circle cx=\"140\" cy=\"86\" r=\"6\" fill=\"#ef4444\"/><text x=\"140\" y=\"110\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#0f172a\">4</text><circle cx=\"240\" cy=\"86\" r=\"6\" fill=\"#ef4444\"/><text x=\"240\" y=\"110\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#0f172a\">5</text><rect x=\"152\" y=\"52\" width=\"76\" height=\"22\" rx=\"6\" fill=\"#fee2e2\"/><text x=\"190\" y=\"67\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#b91c1c\">ℕ elemanı?</text><circle cx=\"350\" cy=\"86\" r=\"6\" fill=\"#2563eb\"/><text x=\"350\" y=\"110\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#0f172a\">a</text><circle cx=\"490\" cy=\"86\" r=\"6\" fill=\"#2563eb\"/><text x=\"490\" y=\"110\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#0f172a\">b</text><circle cx=\"420\" cy=\"86\" r=\"6\" fill=\"#10b981\"/><text x=\"420\" y=\"112\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#047857\">(a+b)/2</text><rect x=\"368\" y=\"52\" width=\"104\" height=\"22\" rx=\"6\" fill=\"#dcfce7\"/><text x=\"420\" y=\"67\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#166534\">ℚ için daima var</text></svg>",
+      "component": "sentenceProof",
+      "componentData": {
+        "noUnit": true,
+        "template": "Kâşif Deniz'in görüşü {{b1}}; çünkü {{b2}} koşulunu sağlayan bir doğal sayı yoktur. Bilgin Ece'nin görüşü {{b3}}; $a < b$ olan $a, b \\in \\mathbb{Q}$ için {{b4}} sayısı rasyoneldir ve {{b5}} eşitsizliğini sağlar.",
+        "wordBank": [
+          "yanlıştır",
+          "doğrudur",
+          "4 < x < 5",
+          "x = (a+b)/2",
+          "a < (a+b)/2 < b",
+          "x = a·b",
+          "4 < x < 6"
+        ],
+        "blanks": [
+          {
+            "key": "b1",
+            "answer": "yanlıştır"
+          },
+          {
+            "key": "b2",
+            "answer": "4 < x < 5"
+          },
+          {
+            "key": "b3",
+            "answer": "doğrudur"
+          },
+          {
+            "key": "b4",
+            "answer": "x = (a+b)/2"
+          },
+          {
+            "key": "b5",
+            "answer": "a < (a+b)/2 < b"
+          }
+        ]
+      },
+      "wrongHint": "Ardışık iki doğal sayı (örneğin 4 ve 5) arasında doğal sayı olmadığını ve iki rasyonel sayının aritmetik ortalamasının daima aralarında kaldığını hatırla.",
+      "modelAnswer": "a) Kâşif Deniz'in görüşü yanlıştır. 4 ve 5 farklı iki doğal sayıdır ancak $4 < x < 5$ koşulunu sağlayan bir doğal sayı yoktur; bu karşıt örnek $\\mathbb{N}$ kümesinin kuralı sağlamadığını gösterir.\nb) Bilgin Ece'nin görüşü doğrudur. $a, b \\in \\mathbb{Q}$ ve $a < b$ olsun. Rasyonel sayılar toplama ve sıfırdan farklı bir rasyonel sayıya bölme işlemlerine göre kapalı olduğundan $x = \\frac{a+b}{2} \\in \\mathbb{Q}$ olur. $a < b$ eşitsizliğine önce $a$, sonra $b$ eklenirse $2a < a + b < 2b$ elde edilir; her taraf $2$'ye bölündüğünde $a < \\frac{a+b}{2} < b$ bulunur.",
+      "rubric": [
+        {
+          "part": "Deniz'in görüşü ve karşıt örnek",
+          "maxPoints": 4
+        },
+        {
+          "part": "Ortalamanın rasyonelliği",
+          "maxPoints": 3
+        },
+        {
+          "part": "Eşitsizlik ispatı ve sonuç",
+          "maxPoints": 3
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "points": 15,
+      "outcomeCode": "MAT.9.1.4",
+      "title": "Güneş Paneli Çerçevesinde Özdeşlik Doğrulama",
+      "prompt": "$x$ ve $y$ gerçek sayıları için\n$$(x + 3y)^2 - (x - 3y)^2 = 12xy$$\nözdeşliği veriliyor.\n\na) Bu özdeşliğin doğruluğunu çarpmanın toplama ve çıkarma üzerine dağılma özelliğini kullanarak cebirsel olarak gösteriniz.\nb) $x > 3y > 0$ olmak üzere kenar uzunluğu $x + 3y$ birim olan kare biçimindeki bir güneş paneli çerçevesi, kenarları $x$ ve $3y$ birim olan 4 eş dikdörtgen modül ile ortadaki bir kare boşluğa ayrılmıştır. Bölgelerin alanlarından yararlanarak özdeşliği doğrulayınız ve $x = 10$, $y = 2$ için 4 modülün toplam alanını bulunuz.",
+      "svgHtml": "<svg viewBox=\"0 0 600 200\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"600\" height=\"200\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/><text x=\"300\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">Güneş Paneli Alan Modeli: Kenar Uzunluğu (x + 3y)</text><rect x=\"190\" y=\"42\" width=\"140\" height=\"140\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/><rect x=\"190\" y=\"42\" width=\"100\" height=\"40\" fill=\"#fef3c7\" stroke=\"#334155\"/><text x=\"240\" y=\"66\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#92400e\">I (3xy)</text><rect x=\"290\" y=\"42\" width=\"40\" height=\"100\" fill=\"#dbeafe\" stroke=\"#334155\"/><text x=\"310\" y=\"96\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e40af\">II</text><rect x=\"230\" y=\"142\" width=\"100\" height=\"40\" fill=\"#dcfce7\" stroke=\"#334155\"/><text x=\"280\" y=\"166\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#166534\">III</text><rect x=\"190\" y=\"82\" width=\"40\" height=\"100\" fill=\"#fee2e2\" stroke=\"#334155\"/><text x=\"210\" y=\"136\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#991b1b\">IV</text><rect x=\"230\" y=\"82\" width=\"60\" height=\"60\" fill=\"#ffffff\" stroke=\"#334155\"/><text x=\"260\" y=\"116\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\">(x−3y)²</text><text x=\"240\" y=\"36\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#0f172a\">x</text><text x=\"310\" y=\"36\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#0f172a\">3y</text><text x=\"180\" y=\"66\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#0f172a\">3y</text><text x=\"180\" y=\"136\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#0f172a\">x</text><text x=\"360\" y=\"85\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Dış kare = (x + 3y)²</text><text x=\"360\" y=\"110\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">İç kare = (x − 3y)²</text><text x=\"360\" y=\"135\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#2563eb\">4 Modül = 12xy</text></svg>",
+      "component": "stepProof3",
+      "componentData": {
+        "noUnit": true,
+        "formulaTemplate": "{{f1}} - {{f2}} = {{f3}}",
+        "formulaTiles": [
+          "(x+3y)²",
+          "(x-3y)²",
+          "12xy",
+          "6xy",
+          "9y²"
+        ],
+        "formulaSlots": [
+          {
+            "key": "f1",
+            "answer": "(x+3y)²"
+          },
+          {
+            "key": "f2",
+            "answer": "(x-3y)²"
+          },
+          {
+            "key": "f3",
+            "answer": "12xy"
+          }
+        ],
+        "subBoxes": [
+          {
+            "key": "s1",
+            "label": "Dış kare alanı (x=10, y=2)",
+            "answer": 256,
+            "tolerance": 0.1
+          },
+          {
+            "key": "s2",
+            "label": "İç kare alanı (x=10, y=2)",
+            "answer": 16,
+            "tolerance": 0.1
+          }
+        ],
+        "finalAnswer": 240,
+        "tolerance": 0.1
+      },
+      "wrongHint": "$(x+3y)^2 = x^2 + 6xy + 9y^2$ ve $(x-3y)^2 = x^2 - 6xy + 9y^2$ açılımlarını çıkar; $x=10, y=2$ için $12 \\cdot 10 \\cdot 2 = 240$ elde edilir.",
+      "modelAnswer": "a) $(x+3y)^2 = x^2 + 6xy + 9y^2$ ve $(x-3y)^2 = x^2 - 6xy + 9y^2$. Farkları: $(x^2+6xy+9y^2) - (x^2-6xy+9y^2) = 12xy$.\nb) Bir dikdörtgenin alanı $x \\cdot 3y = 3xy$, dış karenin alanı $(x+3y)^2$, iç karenin kenarı $(x+3y) - 6y = x - 3y$ ve alanı $(x-3y)^2$ birimkaredir. Dış kareden iç kare çıkarılınca $(x+3y)^2 - (x-3y)^2 = 4 \\cdot (3xy) = 12xy$ bulunur. $x=10, y=2$ için $16^2 - 4^2 = 256 - 16 = 240$ birimkare olur.",
+      "rubric": [
+        {
+          "part": "Cebirsel açılım ve çıkarma",
+          "maxPoints": 6
+        },
+        {
+          "part": "Alan modeli ve iç kare kenarı",
+          "maxPoints": 6
+        },
+        {
+          "part": "Sayısal doğrulama (240)",
+          "maxPoints": 3
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "points": 15,
+      "outcomeCode": "MAT.9.2.1",
+      "title": "Elektrikli Otobüs Batarya Şarj Modeli",
+      "prompt": "650 kWh kapasiteli bir elektrikli otobüs bataryası, içinde bir miktar enerji varken sabit güçle şarj edilmeye başlanmıştır. Batarya dolunca şarj otomatik olarak kesilmektedir. Geçen süre $t$ (dakika) ve bataryadaki enerji $E(t)$ (kWh) olmak üzere iki ölçüm tabloda verilmiştir:\n• $t = 3\\text{ dk} \\to E(3) = 146\\text{ kWh}$\n• $t = 8\\text{ dk} \\to E(8) = 206\\text{ kWh}$\n\na) $E(t)$ fonksiyonunu $f(t) = t$ doğrusal referans fonksiyonuna uygulanan dönüşümleri belirterek oluşturunuz, bataryanın kaç dakikada dolacağını ve tanım kümesini yazınız.\nb) Süre kaydedilmeden yalnızca bataryadaki enerji miktarı kaydedilseydi her kaydın şarj başlangıcından kaç dakika sonra alındığı tekil olarak belirlenebilir miydi? Nitel özelliklerle gerekçelendiriniz.",
+      "svgHtml": "<svg viewBox=\"0 0 600 170\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"600\" height=\"170\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/><text x=\"300\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">Batarya Şarj Ölçüm Tablosu (Kapasite: 650 kWh)</text><rect x=\"55\" y=\"44\" width=\"230\" height=\"96\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><line x1=\"55\" y1=\"76\" x2=\"285\" y2=\"76\" stroke=\"#cbd5e1\"/><line x1=\"55\" y1=\"108\" x2=\"285\" y2=\"108\" stroke=\"#cbd5e1\"/><line x1=\"170\" y1=\"44\" x2=\"170\" y2=\"140\" stroke=\"#cbd5e1\"/><text x=\"112\" y=\"65\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#334155\">Süre t (dk)</text><text x=\"227\" y=\"65\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#334155\">Enerji E(t) (kWh)</text><text x=\"112\" y=\"97\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#0f172a\">3</text><text x=\"227\" y=\"97\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#0f172a\">146</text><text x=\"112\" y=\"128\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#0f172a\">8</text><text x=\"227\" y=\"128\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#0f172a\">206</text><rect x=\"330\" y=\"52\" width=\"210\" height=\"80\" rx=\"10\" fill=\"#ecfdf5\" stroke=\"#34d399\" stroke-width=\"2\"/><rect x=\"540\" y=\"76\" width=\"12\" height=\"32\" rx=\"3\" fill=\"#34d399\"/><rect x=\"342\" y=\"64\" width=\"58\" height=\"56\" rx=\"6\" fill=\"#10b981\"/><text x=\"465\" y=\"88\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#065f46\">Sabit Şarj Hızı</text><text x=\"465\" y=\"108\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#047857\">Hedef: 650 kWh</text></svg>",
+      "component": "stepProof3",
+      "componentData": {
+        "formulaTemplate": "{{f1}} = {{f2}} · f(t) + {{f3}}",
+        "formulaTiles": [
+          "E(t)",
+          "12",
+          "110",
+          "15",
+          "146"
+        ],
+        "formulaSlots": [
+          {
+            "key": "f1",
+            "answer": "E(t)"
+          },
+          {
+            "key": "f2",
+            "answer": "12"
+          },
+          {
+            "key": "f3",
+            "answer": "110"
+          }
+        ],
+        "subBoxes": [
+          {
+            "key": "s1",
+            "label": "Dakika başına şarj (kWh/dk)",
+            "answer": 12,
+            "tolerance": 0.1
+          },
+          {
+            "key": "s2",
+            "label": "Başlangıç enerjisi (kWh)",
+            "answer": 110,
+            "tolerance": 0.1
+          }
+        ],
+        "finalAnswer": 45,
+        "tolerance": 0.1,
+        "units": [
+          "dk",
+          "kWh",
+          "sa",
+          "kWh/dk"
+        ],
+        "unitAnswer": "dk"
+      },
+      "wrongHint": "5 dakikada $206 - 146 = 60\\text{ kWh}$ artış olduğundan hız $12\\text{ kWh/dk}$ ve başlangıç $146 - 3 \\cdot 12 = 110\\text{ kWh}$ olur. $12t + 110 = 650$ denklemini çöz.",
+      "modelAnswer": "a) Şarj hızı $\\frac{206-146}{8-3} = 12\\text{ kWh/dk}$, başlangıç enerjisi $146 - 3 \\cdot 12 = 110\\text{ kWh}$'tir. $E(t) = 12f(t) + 110 = 12t + 110$ ($f(t)=t$ değerleri $12$ katı ile eşlenip $110$ birim yukarı ötelenir). $12t + 110 = 650 \\Rightarrow t = 45\\text{ dk}$ olduğundan tanım kümesi $[0, 45]$, görüntü kümesi $[110, 650]$'dir.\nb) Belirlenebilir. $E(t)$ fonksiyonu $[0, 45]$ aralığında artandır; artan bir doğrusal fonksiyon bire bir olduğundan her enerji değeri yalnızca tek bir anda gözlenir ve süre $t = (E(t) - 110)/12$ ile bulunur.",
+      "rubric": [
+        {
+          "part": "Hız, başlangıç ve dönüşüm kuralı",
+          "maxPoints": 6
+        },
+        {
+          "part": "Dolum süresi (45 dk) ve tanım kümesi",
+          "maxPoints": 4
+        },
+        {
+          "part": "Artanlık ve bire birlik gerekçesi",
+          "maxPoints": 5
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "points": 10,
+      "outcomeCode": "MAT.9.2.1",
+      "title": "Akıllı Sera Sensörü Doğrusal Kalibrasyonu",
+      "prompt": "Bir akıllı sera sisteminde sensör voltaj kodu ($V$) ile ortam sıcaklığı ($T$, °C) arasında doğrusal bir ilişki vardır. Tabloda iki ölçüm eşleşmesi verilmiştir:\n• $V = 20 \\to T = 0\\text{ °C}$\n• $V = 45 \\to T = 15\\text{ °C}$\nSistemdeki sensör kayıtları sınırlar dâhil $V = 10$ ile $V = 70$ arasındadır.\n\na) Bir öğrenci $f(x) = x$ referansından yararlanarak $T(V) = \\frac{3}{5}f(V) - 20$ olduğunu ileri sürmüştür. Öğrencinin düşüncesini değerlendirip doğru cebirsel temsili yazınız.\nb) Sensör kayıtlarının sıcaklık (°C) karşılıklarının oluşturduğu aralığı bulunuz ve uç noktaların neden $V = 10$ ile $V = 70$'ten elde edildiğini $T$ fonksiyonunun nitel bir özelliğiyle gerekçelendiriniz.",
+      "svgHtml": "<svg viewBox=\"0 0 600 165\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"600\" height=\"165\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/><text x=\"300\" y=\"25\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">Akıllı Sera Sensörü: Voltaj Kodu (V) → Sıcaklık (°C)</text><rect x=\"75\" y=\"45\" width=\"210\" height=\"95\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><line x1=\"75\" y1=\"76\" x2=\"285\" y2=\"76\" stroke=\"#cbd5e1\"/><line x1=\"75\" y1=\"108\" x2=\"285\" y2=\"108\" stroke=\"#cbd5e1\"/><line x1=\"180\" y1=\"45\" x2=\"180\" y2=\"140\" stroke=\"#cbd5e1\"/><text x=\"127\" y=\"65\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#334155\">Voltaj Kodu (V)</text><text x=\"232\" y=\"65\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#334155\">Sıcaklık (°C)</text><text x=\"127\" y=\"97\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#0f172a\">20</text><text x=\"232\" y=\"97\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#0f172a\">0</text><text x=\"127\" y=\"128\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#0f172a\">45</text><text x=\"232\" y=\"128\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#0f172a\">15</text><rect x=\"320\" y=\"48\" width=\"220\" height=\"88\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#93c5fd\"/><text x=\"430\" y=\"76\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#1e40af\">Ölçüm Aralığı: V ∈ [10, 70]</text><text x=\"430\" y=\"100\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1e3a8a\">Öneri: T(V) = (3/5)f(V) − 20 (?)</text><text x=\"430\" y=\"120\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#3b82f6\">Doğru kuralı ve °C aralığını bul</text></svg>",
+      "component": "tableReverse",
+      "componentData": {
+        "noUnit": true,
+        "headers": [
+          "Adım / Değer",
+          "Sonuç"
+        ],
+        "rows": [
+          {
+            "label": "Öğrencinin önerisinde T(20)",
+            "answer": "-8",
+            "choices": [
+              "-8",
+              "0",
+              "12",
+              "-20"
+            ]
+          },
+          {
+            "label": "Doğru cebirsel kural T(V)",
+            "answer": "(3/5)(V - 20)",
+            "choices": [
+              "(3/5)(V - 20)",
+              "(3/5)V - 20",
+              "(5/3)(V - 20)",
+              "(3/5)(V + 20)"
+            ]
+          },
+          {
+            "label": "V = 10 için en küçük sıcaklık (°C)",
+            "answer": "-6",
+            "choices": [
+              "-6",
+              "-10",
+              "0",
+              "6"
+            ]
+          },
+          {
+            "label": "V = 70 için en büyük sıcaklık (°C)",
+            "answer": "30",
+            "choices": [
+              "30",
+              "22",
+              "42",
+              "50"
+            ]
+          }
+        ]
+      },
+      "wrongHint": "Önce $V$'den $20$ çıkarılıp sonra $\\frac{15}{45-20} = \\frac{3}{5}$ ile çarpılmalıdır: $T(V) = \\frac{3}{5}(V - 20)$.",
+      "modelAnswer": "a) Öğrencinin ifadesinde $T(20) = \\frac{3}{5}\\cdot 20 - 20 = -8 \\neq 0$ çıktığından düşüncesi yanlıştır. $V=20$ karşılığı $0$ olduğundan önce $20$ birim sağa ötelenip ardından $\\frac{15}{45-20} = \\frac{3}{5}$ ile çarpılır: $T(V) = \\frac{3}{5}f(V-20) = \\frac{3}{5}(V-20)$.\nb) $V$'nin katsayısı $\\frac{3}{5} > 0$ olduğundan $T$ artandır ($u < v \\Rightarrow T(u) < T(v)$). Bu nedenle en küçük değer $T(10) = -6\\text{ °C}$, en büyük değer $T(70) = 30\\text{ °C}$ olup sıcaklık aralığı $[-6, 30]$'dur.",
+      "rubric": [
+        {
+          "part": "Öğrenci hatasının tespiti ve düzeltme",
+          "maxPoints": 5
+        },
+        {
+          "part": "Artanlık gerekçesi ve [-6, 30] aralığı",
+          "maxPoints": 5
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "points": 10,
+      "outcomeCode": "MAT.9.2.1",
+      "title": "Doğrusal Grafik Dönüşümü ve Nitel Özellik Önermeleri",
+      "prompt": "Gerçek sayılarda tanımlı $f(x) = x$ doğrusal referans fonksiyonuna dönüşümler uygulanarak elde edilen $h: \\mathbb{R} \\to \\mathbb{R}$ fonksiyonunun grafiği $(0, 6)$ ve $(2, 0)$ noktalarından geçmektedir.\n\na) $f$ fonksiyonuna uygulanan dönüşümleri belirterek $h$ fonksiyonunun cebirsel ifadesini yazınız.\nb) Grafik ve kuraldan yararlanarak aşağıdaki üç önermenin doğruluğunu gerekçelendiriniz:\n• (b.1) $h(x) > 0$ eşitsizliğinin çözüm kümesi $(-\\infty, 2)$'dir.\n• (b.2) $h$ fonksiyonunun en büyük değeri $6$'dır.\n• (b.3) $h$ fonksiyonu bire birdir.",
+      "svgHtml": "<svg viewBox=\"0 0 600 190\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"600\" height=\"190\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/><line x1=\"140\" y1=\"130\" x2=\"460\" y2=\"130\" stroke=\"#334155\" stroke-width=\"1.8\"/><line x1=\"280\" y1=\"20\" x2=\"280\" y2=\"175\" stroke=\"#334155\" stroke-width=\"1.8\"/><line x1=\"250\" y1=\"24\" x2=\"360\" y2=\"172\" stroke=\"#ef4444\" stroke-width=\"3\"/><circle cx=\"280\" cy=\"64\" r=\"5\" fill=\"#0f172a\"/><text x=\"268\" y=\"68\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">6</text><circle cx=\"328\" cy=\"130\" r=\"5\" fill=\"#0f172a\"/><text x=\"334\" y=\"148\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">2</text><text x=\"452\" y=\"122\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">x</text><text x=\"290\" y=\"32\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">y</text><text x=\"368\" y=\"166\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"bold\" fill=\"#b91c1c\">h</text><text x=\"268\" y=\"145\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#64748b\">O</text></svg>",
+      "component": "symbolCompare",
+      "componentData": {
+        "noUnit": true,
+        "items": [
+          {
+            "id": "c1",
+            "statement": "h(x) cebirsel kuralı",
+            "options": [
+              "−3x + 6",
+              "−2x + 6",
+              "3x + 6"
+            ],
+            "answer": "−3x + 6"
+          },
+          {
+            "id": "c2",
+            "statement": "b.1) h(x) > 0 çözüm kümesi (−∞, 2) dir",
+            "options": [
+              "Doğru",
+              "Yanlış"
+            ],
+            "answer": "Doğru"
+          },
+          {
+            "id": "c3",
+            "statement": "b.2) h fonksiyonunun en büyük değeri 6'dır",
+            "options": [
+              "Doğru",
+              "Yanlış"
+            ],
+            "answer": "Yanlış"
+          },
+          {
+            "id": "c4",
+            "statement": "b.3) h fonksiyonu bire birdir",
+            "options": [
+              "Doğru",
+              "Yanlış"
+            ],
+            "answer": "Doğru"
+          }
+        ]
+      },
+      "wrongHint": "Eğim $\\frac{0-6}{2-0} = -3$ olup $h(x) = -3x + 6$'dır. Tanım kümesi $\\mathbb{R}$ olduğundan $h(-1) = 9 > 6$ olur; yani en büyük değer yoktur.",
+      "modelAnswer": "a) Grafik $(0, 6)$ ve $(2, 0)$ noktalarından geçtiğinden eğim $\\frac{0-6}{2-0} = -3$, sabit terim $6$'dır. $f(x)=x$ fonksiyonunun değerleri $-3$ katı ile eşlenip y ekseni boyunca pozitif yönde $6$ birim ötelenir: $h(x) = -3f(x) + 6 = -3x + 6$.\nb.1) Doğrudur: $x < 2$ için grafik x ekseninin üstündedir ($-3x + 6 > 0 \\Leftrightarrow x < 2$).\nb.2) Yanlıştır: $h(-1) = 9 > 6$ olup $x$ azaldıkça $h(x)$ sınırsız büyüdüğünden en büyük değeri yoktur.\nb.3) Doğrudur: $h(a) = h(b) \\Rightarrow -3a + 6 = -3b + 6 \\Rightarrow a = b$ bulunur (yatay doğru grafiği en fazla bir noktada keser).",
+      "rubric": [
+        {
+          "part": "Dönüşümler ve h(x) = -3x + 6",
+          "maxPoints": 4
+        },
+        {
+          "part": "b.1 önermesi ve gerekçesi",
+          "maxPoints": 2
+        },
+        {
+          "part": "b.2 önermesi ve karşıt gerekçe",
+          "maxPoints": 2
+        },
+        {
+          "part": "b.3 bire birlik gerekçesi",
+          "maxPoints": 2
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "points": 15,
+      "outcomeCode": "MAT.9.2.2",
+      "title": "Kahve Paketleme Hattında Mutlak Değer Fonksiyonu",
+      "prompt": "Bir kahve kavurma tesisinde paketlere $250\\text{ g}$ kahve doldurulması hedeflenmektedir. Kontrol edilen paketlerin kütleleri sınırlar dâhil $235\\text{ g}$ ile $265\\text{ g}$ arasındadır. Paketteki kahve kütlesi $x\\text{ g}$ olmak üzere hedef kütleden sapmayı veren fonksiyon $h: [235, 265] \\to \\mathbb{R}$, $h(x) = x - 250$ olarak tanımlanmıştır. Farkın büyüklüğü ise $m(x)$ ile gösterilmektedir.\n\na) $m$ fonksiyonunu $h$ cinsinden ifade ediniz ve $m$ grafiğinin $h$ grafiğinden nasıl elde edileceğini açıklayınız.\nb) Paketleme görevlisi hedefe ulaşmak için hangi aralıktaki paketlere kahve eklemeli, hangilerinden kahve almalıdır? Kararınızı $m$ fonksiyonunun artan ve azalan olduğu aralıklarla açıklayınız.\nc) $m$ fonksiyonunu parçalı fonksiyon olarak yazınız ve aralıkları nasıl belirlediğinizi açıklayınız.",
+      "svgHtml": "<svg viewBox=\"0 0 600 185\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"600\" height=\"185\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/><text x=\"300\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">Kahve Paketleme Sapma Grafiği: h(x) = x − 250</text><line x1=\"90\" y1=\"105\" x2=\"510\" y2=\"105\" stroke=\"#334155\" stroke-width=\"1.8\"/><line x1=\"150\" y1=\"36\" x2=\"150\" y2=\"168\" stroke=\"#334155\" stroke-width=\"1.8\"/><line x1=\"230\" y1=\"155\" x2=\"410\" y2=\"55\" stroke=\"#ef4444\" stroke-width=\"2.8\"/><circle cx=\"230\" cy=\"155\" r=\"4.5\" fill=\"#ef4444\"/><circle cx=\"320\" cy=\"105\" r=\"4.5\" fill=\"#0f172a\"/><circle cx=\"410\" cy=\"55\" r=\"4.5\" fill=\"#ef4444\"/><line x1=\"150\" y1=\"55\" x2=\"410\" y2=\"55\" stroke=\"#cbd5e1\" stroke-dasharray=\"4,4\"/><line x1=\"150\" y1=\"155\" x2=\"230\" y2=\"155\" stroke=\"#cbd5e1\" stroke-dasharray=\"4,4\"/><text x=\"142\" y=\"59\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#0f172a\">15</text><text x=\"142\" y=\"109\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#0f172a\">0</text><text x=\"142\" y=\"159\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#0f172a\">−15</text><text x=\"230\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#0f172a\">235</text><text x=\"320\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\">250</text><text x=\"410\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#0f172a\">265</text><text x=\"420\" y=\"54\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#b91c1c\">h(x) = x − 250</text></svg>",
+      "component": "stepGraph",
+      "componentData": {
+        "noUnit": true,
+        "xRange": [
+          235,
+          265
+        ],
+        "yRange": [
+          -15,
+          15
+        ],
+        "keyPoints": [
+          {
+            "x": 235,
+            "y": 15,
+            "label": "(235, 15)"
+          },
+          {
+            "x": 250,
+            "y": 0,
+            "label": "(250, 0)"
+          },
+          {
+            "x": 265,
+            "y": 15,
+            "label": "(265, 15)"
+          }
+        ],
+        "steps": [
+          {
+            "prompt": "m(x) kuralı",
+            "options": [
+              "|x - 250|",
+              "x - 250",
+              "-|x - 250|"
+            ],
+            "answer": "|x - 250|"
+          },
+          {
+            "prompt": "m fonksiyonunun azalan olduğu (kahve eklenecek) aralık",
+            "options": [
+              "[235, 250)",
+              "(250, 265]",
+              "[235, 265]"
+            ],
+            "answer": "[235, 250)"
+          },
+          {
+            "prompt": "235 ≤ x < 250 aralığındaki parçalı kural",
+            "options": [
+              "250 - x",
+              "x - 250",
+              "x + 250"
+            ],
+            "answer": "250 - x"
+          },
+          {
+            "prompt": "250 ≤ x ≤ 265 aralığındaki parçalı kural",
+            "options": [
+              "x - 250",
+              "250 - x",
+              "250 + x"
+            ],
+            "answer": "x - 250"
+          }
+        ]
+      },
+      "wrongHint": "$m(x) = |x - 250|$ grafiği, $h$'nin x ekseni altındaki kısmının yukarı yansıtılmasıyla oluşur; $x < 250$ için ifade işaret değiştirerek $250 - x$ olur.",
+      "modelAnswer": "a) $m(x) = |h(x)| = |x - 250|$'dir. $h$ grafiğinin x ekseni altında kalan kısmı ($235 \\le x < 250$) x eksenine göre yansıtılır; üstte kalan bölüm ve $(250, 0)$ noktası değişmez.\nb) $m$ fonksiyonu $[235, 250]$ aralığında azalandır (kütle arttıkça sapma küçülür), bu nedenle $[235, 250)$ aralığındaki paketlere kahve eklenmelidir. $[250, 265]$ aralığında artandır, bu nedenle $(250, 265]$ aralığındaki paketlerden kahve alınmalıdır ($250\\text{ g}$ paketlere işlem yapılmaz).\nc) Kırılma noktası $h$'nin sıfırı olan $x = 250$'ye göre parçalı gösterim:\n$$m(x) = \\begin{cases} 250 - x, & 235 \\le x < 250 \\\\ x - 250, & 250 \\le x \\le 265 \\end{cases}$$",
+      "rubric": [
+        {
+          "part": "m(x) = |h(x)| ve yansıma açıklaması",
+          "maxPoints": 5
+        },
+        {
+          "part": "Artan/azalan aralıklar ve ekleme/alma kararı",
+          "maxPoints": 5
+        },
+        {
+          "part": "Parçalı fonksiyon ve sınır gerekçesi",
+          "maxPoints": 5
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "points": 10,
+      "outcomeCode": "MAT.9.2.3",
+      "title": "3B Yazıcı Stüdyosunda Gelir-Gider ve Kâr Eşitsizliği",
+      "prompt": "Bir 3B yazıcı tasarım stüdyosunun bu döneme ait kira ve elektrik gibi sabit giderleri toplam $18\\,000\\text{ TL}$'dir. Üretilen bir modelin filament ve işçilik maliyeti $300\\text{ TL}$ olup satış fiyatı bu maliyetin $\\%25$ fazlası olarak belirlenmiştir. Üretilen tüm modeller aynı dönemde satılmaktadır.\n\na) Üretilip satılan ürün sayısı $x$ olmak üzere stüdyonun dönemlik toplam giderini veren $G(x)$ ve toplam satış gelirini veren $S(x)$ fonksiyonlarını oluşturunuz.\nb) Stüdyonun dönem sonunda kâr elde edebilmesi için en az kaç adet ürün satması gerektiğini hesaplayınız.",
+      "svgHtml": "<svg viewBox=\"0 0 600 160\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"600\" height=\"160\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/><text x=\"300\" y=\"25\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">3B Tasarım Stüdyosu Maliyet ve Satış Verileri</text><rect x=\"45\" y=\"48\" width=\"155\" height=\"82\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><text x=\"122\" y=\"74\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#475569\">Sabit Gider</text><text x=\"122\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#0f172a\">18 000 TL</text><rect x=\"222\" y=\"48\" width=\"155\" height=\"82\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#93c5fd\"/><text x=\"300\" y=\"74\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#1e40af\">Birim Maliyet</text><text x=\"300\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#1e3a8a\">300 TL / adet</text><rect x=\"400\" y=\"48\" width=\"155\" height=\"82\" rx=\"10\" fill=\"#ecfdf5\" stroke=\"#6ee7b7\"/><text x=\"477\" y=\"74\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#047857\">Satış Fiyatı</text><text x=\"477\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#065f46\">Maliyet + %25</text></svg>",
+      "component": "stepProof3",
+      "componentData": {
+        "formulaTemplate": "{{f1}} > {{f2}} + {{f3}}",
+        "formulaTiles": [
+          "375x",
+          "18000",
+          "300x",
+          "325x",
+          "75x"
+        ],
+        "formulaSlots": [
+          {
+            "key": "f1",
+            "answer": "375x"
+          },
+          {
+            "key": "f2",
+            "answer": "18000"
+          },
+          {
+            "key": "f3",
+            "answer": "300x"
+          }
+        ],
+        "subBoxes": [
+          {
+            "key": "s1",
+            "label": "Birim satış fiyatı (TL)",
+            "answer": 375,
+            "tolerance": 0.1
+          },
+          {
+            "key": "s2",
+            "label": "Başabaş satış adedi (x)",
+            "answer": 240,
+            "tolerance": 0.1
+          }
+        ],
+        "finalAnswer": 241,
+        "tolerance": 0.1,
+        "units": [
+          "adet",
+          "TL",
+          "sa",
+          "%"
+        ],
+        "unitAnswer": "adet"
+      },
+      "wrongHint": "Satış fiyatı $300 + 300 \\cdot 0,25 = 375\\text{ TL}$'dir. $375x > 18000 + 300x \\Rightarrow x > 240$ bulunur; kâr için $240$'tan büyük en küçük doğal sayı olan $241$ seçilmelidir.",
+      "modelAnswer": "a) Toplam gider $G(x) = 18\\,000 + 300x$, birim satış fiyatı $300 + 300 \\cdot 0,25 = 375\\text{ TL}$ olduğundan toplam gelir $S(x) = 375x$ ($x \\in \\mathbb{N}$).\nb) Kâr için $S(x) > G(x) \\Rightarrow 375x > 18\\,000 + 300x \\Rightarrow 75x > 18\\,000 \\Rightarrow x > 240$. $240$ üründe kâr oluşmaz; en az $241$ adet ürün satılmalıdır.",
+      "rubric": [
+        {
+          "part": "G(x) ve S(x) fonksiyonları",
+          "maxPoints": 4
+        },
+        {
+          "part": "Eşitsizlik kurulumu ve x > 240 çözümü",
+          "maxPoints": 3
+        },
+        {
+          "part": "En az 241 adet yorumu",
+          "maxPoints": 3
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "points": 15,
+      "outcomeCode": "MAT.9.2.3",
+      "title": "Kargo Dronu ve Lojistik Kamyonu Konum-Zaman Analizi",
+      "prompt": "Bir kargo dronu (D1) ile bir lojistik kamyonu (D2) aynı anda ve aynı yönde harekete başlamıştır. Başlangıçta D1, D2'nin $90\\text{ km}$ gerisindedir ve $3\\text{ saat}$ sonra $270\\text{ km}$ konumunda D2'ye yetişmektedir. İki araç da hareketleri boyunca sabit hızla ilerlemektedir.\n\na) Hareketin başlamasından kaç saat sonra araçlar arasındaki uzaklığın $120\\text{ km}$ olacağını işlem adımlarını göstererek hesaplayınız.\nb) D1'in başlangıç konumundan $450\\text{ km}$ ileride bir aktarma istasyonu bulunmaktadır. Aktarma istasyonunun D1 ve D2 araçları arasında kaldığı (araçların hiçbirinin istasyonda bulunmadığı) zaman aralığını hesaplayınız.",
+      "svgHtml": "<svg viewBox=\"0 0 600 195\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"600\" height=\"195\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/><text x=\"300\" y=\"22\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">D1 ve D2 Araçlarının Konum-Zaman Grafiği</text><line x1=\"95\" y1=\"160\" x2=\"505\" y2=\"160\" stroke=\"#334155\" stroke-width=\"1.8\"/><line x1=\"130\" y1=\"34\" x2=\"130\" y2=\"172\" stroke=\"#334155\" stroke-width=\"1.8\"/><line x1=\"130\" y1=\"160\" x2=\"455\" y2=\"44\" stroke=\"#10b981\" stroke-width=\"2.8\"/><line x1=\"130\" y1=\"135\" x2=\"455\" y2=\"66\" stroke=\"#ef4444\" stroke-width=\"2.8\"/><circle cx=\"310\" cy=\"96\" r=\"5\" fill=\"#0f172a\"/><line x1=\"310\" y1=\"96\" x2=\"310\" y2=\"160\" stroke=\"#94a3b8\" stroke-dasharray=\"4,4\"/><line x1=\"130\" y1=\"96\" x2=\"310\" y2=\"96\" stroke=\"#94a3b8\" stroke-dasharray=\"4,4\"/><text x=\"122\" y=\"139\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#0f172a\">90</text><text x=\"122\" y=\"100\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\">270</text><text x=\"310\" y=\"176\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#0f172a\">3</text><text x=\"505\" y=\"176\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">Zaman (sa)</text><text x=\"136\" y=\"42\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">Konum (km)</text><text x=\"462\" y=\"48\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#047857\">D1</text><text x=\"462\" y=\"70\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#b91c1c\">D2</text></svg>",
+      "component": "dataPredict",
+      "componentData": {
+        "unit": "sa",
+        "fields": [
+          {
+            "key": "v1",
+            "label": "D1 hızı (km/sa)",
+            "answer": 90,
+            "tolerance": 0.1
+          },
+          {
+            "key": "v2",
+            "label": "D2 hızı (km/sa)",
+            "answer": 60,
+            "tolerance": 0.1
+          },
+          {
+            "key": "t_dist",
+            "label": "Aralarındaki uzaklığın 120 km olduğu süre (sa)",
+            "answer": 7,
+            "tolerance": 0.1
+          },
+          {
+            "key": "interval",
+            "label": "450 km istasyonunun arada kaldığı zaman aralığı",
+            "options": [
+              "(5, 6)",
+              "[5, 6]",
+              "(4, 5)",
+              "(5, 7)"
+            ],
+            "answer": "(5, 6)"
+          }
+        ]
+      },
+      "wrongHint": "D1'in hızı $270/3 = 90\\text{ km/sa}$, D2'nin hızı $(270-90)/3 = 60\\text{ km/sa}$'tir. Yetişme sonrası uzaklık $30t - 90 = 120 \\Rightarrow t = 7\\text{ sa}$ olur.",
+      "modelAnswer": "a) D1'in hızı $270 / 3 = 90\\text{ km/sa}$, D2'nin hızı $(270 - 90) / 3 = 60\\text{ km/sa}$'tir. Konumlar $x_1(t) = 90t$ ve $x_2(t) = 90 + 60t$ olur. İlk 3 saatte uzaklık $90$'dan $0$'a iner; yetiştikten sonra uzaklık $90t - (90 + 60t) = 30t - 90$ olur. $30t - 90 = 120 \\Rightarrow 30t = 210 \\Rightarrow t = 7\\text{ sa}$ bulunur.\nb) $450\\text{ km}$ konumuna D1 $450 / 90 = 5\\text{ sa}$, D2 ise $(450 - 90) / 60 = 6\\text{ sa}$ sonra ulaşır. $5 < t < 6$ iken D1 istasyonu geçmiş, D2 henüz ulaşmamıştır; uç anlar dâhil olmadığından zaman aralığı $(5, 6)$ saat olur.",
+      "rubric": [
+        {
+          "part": "Hızlar ve konum fonksiyonları",
+          "maxPoints": 4
+        },
+        {
+          "part": "120 km uzaklık denklemi (t = 7 sa)",
+          "maxPoints": 5
+        },
+        {
+          "part": "450 km ulaşma süreleri ve (5, 6) aralığı",
+          "maxPoints": 6
+        }
+      ]
+    }
+  ]
+}

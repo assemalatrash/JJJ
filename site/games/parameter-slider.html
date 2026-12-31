@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ne Olur? Parametre Tahmin Laboratuvarı — JJJ Platform</title>
+  <link rel="stylesheet" href="../vendor/katex/katex.min.css" />
+  <link rel="stylesheet" href="../css/jjj-fx.css" />
+  <style>
+    :root { --bg:#071022; --panel:#0f1d38; --border:#253a63; --text:#f8fafc; --muted:#94a3b8; }
+    * { box-sizing:border-box; }
+    body { margin:0; padding:12px; font-family:'Segoe UI',system-ui,sans-serif; background:radial-gradient(circle at top,#1a2f57,var(--bg) 72%); color:var(--text); }
+    .wrap { max-width:920px; margin:0 auto; display:grid; gap:12px; }
+    .top { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; background:var(--panel); border:1.5px solid var(--border); border-radius:14px; padding:10px 14px; }
+    .grid { display:grid; grid-template-columns:1.15fr 1fr; gap:12px; align-items:stretch; }
+    @media (max-width:740px) { .grid { grid-template-columns:1fr; } }
+    .panel { background:var(--panel); border:1.5px solid var(--border); border-radius:16px; padding:14px; display:grid; gap:10px; }
+    .formula-pill { display:inline-flex; align-items:center; gap:8px; background:#1e3a5f; border:1px solid #38bdf8; color:#e0f2fe; padding:6px 12px; border-radius:999px; font-weight:900; font-size:.95rem; white-space:nowrap; }
+    canvas { width:100%; height:230px; display:block; background:linear-gradient(180deg,#08142b,#0c2240); border:1.5px solid #334155; border-radius:14px; }
+    .slider-card { background:#0b172e; border:1.5px solid #334155; border-radius:12px; padding:12px; display:grid; gap:6px; }
+    .slider-head { display:flex; justify-content:space-between; align-items:center; font-weight:800; }
+    input[type="range"] { width:100%; accent-color:#38bdf8; height:10px; cursor:pointer; }
+    .mode-badge { display:inline-block; font-size:.76rem; font-weight:900; padding:4px 10px; border-radius:999px; background:rgba(251,191,36,.18); border:1px solid #fbbf24; color:#fde68a; }
+    .choices { display:grid; gap:8px; }
+    .opt-btn { min-height:52px; padding:10px 14px; border-radius:12px; border:2px solid #334155; background:#152542; color:#f8fafc; font-weight:800; font-size:.98rem; text-align:left; cursor:pointer; }
+    .opt-btn.selected { border-color:#fbbf24; background:rgba(251,191,36,.18); color:#fef3c7; }
+    .btn { min-height:48px; padding:10px 18px; border-radius:12px; border:none; background:linear-gradient(90deg,#06b6d4,#2563eb); color:#fff; font-weight:900; font-size:1rem; cursor:pointer; }
+    .fb { padding:11px 14px; border-radius:12px; font-size:.93rem; line-height:1.5; display:none; }
+    .fb.show { display:block; }
+    .fb.ok { background:rgba(16,185,129,.18); border:1.5px solid #10b981; color:#d1fae5; }
+    .fb.err { background:rgba(244,63,94,.18); border:1.5px solid #f43f5e; color:#ffe4e6; }
+    .end-box { display:none; text-align:center; background:var(--panel); border:2px solid #10b981; border-radius:16px; padding:18px; }
+    .end-box.show { display:block; }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div><strong id="gTitle">🎛️ Ne Olur? Parametre Tahmin Laboratuvarı</strong><div style="font-size:.8rem;color:#94a3b8" id="gSub"></div></div>
+    <div style="font-size:.9rem;font-weight:900;color:#7dd3fc" id="hProg">1 / 4</div>
+  </div>
+  <div class="grid" id="mainGrid">
+    <div class="panel">
+      <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px">
+        <span class="formula-pill" id="fPill">Eₚ = m · g · h</span>
+        <span class="mode-badge" id="modeBadge">🎯 Tahmin Modu</span>
+      </div>
+      <div style="font-size:.84rem;color:#cbd5e1" id="baseInfo"></div>
+      <canvas id="cv" width="460" height="230"></canvas>
+      <div class="slider-card" id="sliderCard">
+        <div class="slider-head"><span id="sLbl">Yükseklik (h)</span><span style="color:#38bdf8" id="sVal">2 m</span></div>
+        <input type="range" id="rng" min="1" max="10" step="1" value="2" />
+        <div style="font-size:.8rem;color:#94a3b8" id="sHint"></div>
+      </div>
+    </div>
+    <div class="panel" style="align-content:start">
+      <div style="font-size:clamp(.98rem,1vw + .6rem,1.12rem);font-weight:800;line-height:1.5" id="promptBox"></div>
+      <div class="choices" id="choicesBox"></div>
+      <div id="reverseBox" style="display:none;background:#0b172e;border:1.5px dashed #38bdf8;border-radius:12px;padding:12px;color:#e0f2fe;font-size:.94rem;line-height:1.55"></div>
+      <button class="btn" id="runBtn">▶️ Simülasyonu Çalıştır ve Doğrula</button>
+      <div class="fb" id="fbBox"></div>
+    </div>
+  </div>
+  <div class="end-box" id="endBox">
+    <h2 style="margin:0 0 6px">🏆 Tahmin Laboratuvarı Tamamlandı!</h2>
+    <p id="endTxt" style="margin:6px 0 12px;color:#cbd5e1"></p>
+    <div id="giftBox" style="margin-bottom:12px"></div>
+    <button class="btn" id="replayBtn">🔄 Tekrar Oyna</button>
+  </div>
+</div>
+<script src="../vendor/katex/katex.min.js"></script>
+<script src="../js/jjj-game-hub.js"></script>
+<script src="../js/jjj-fx.js"></script>
+<script>
+(async function(){
+  const qs = new URLSearchParams(location.search);
+  const cfg = await JJJGameHub.loadGameConfig(qs.get("data") || "../data/games/g10-fiz-u2-whatif.json");
+  const rounds = cfg.challenges || cfg.rounds || cfg.scenarios || [
+    { varName:"h", varLabel:"Yükseklik (h)", unit:"m", min:1, max:8, baseVal:2, targetVal:6, baseEnergy:80, targetEnergy:240, formula:"Eₚ = m · g · h", baseText:"Başlangıç: m = 4 kg, g = 10 m/s², h = 2 m → Eₚ₀ = 80 J", prompt:"Cismin yüksekliğini 3 katına (h = 6 m) çıkarırsak yer çekimi potansiyel enerjisi (Eₚ) ne olur?", options:["160 J (2 kat)","240 J (3 kat)","720 J (9 kat)","80 J (Sabit)"], answer:1, explain:"Yükseklik ile potansiyel enerji doğru orantılıdır: 3 kat artarsa enerji de 3 kat (240 J) olur." }
+  ];
+
+  // Clean rounds helper supporting challenges/rounds schemas & linear/inverse/quadratic physics
+  function norm(raw){
+    const fRaw = String(raw.formulaLabel || raw.formula || "Eₚ = m · g · h");
+    const isInverse = /\//.test(fRaw);
+    const isQuad = /v²|v\^2|E_k/i.test(fRaw);
+    const minV = Number(raw.min ?? 1);
+    const maxV = Number(raw.max ?? 8);
+    const stepV = Number(raw.step ?? 1);
+    const baseVal = Number(raw.baseVal ?? raw.startVal ?? (isInverse ? 10 : minV));
+    const targetVal = Number(raw.targetVal ?? raw.newVal ?? baseVal*2);
+    const baseE = Number(raw.baseOutput ?? raw.baseEnergy ?? raw.e0 ?? 80);
+    const targetE = Number(raw.newOutput ?? raw.targetEnergy ?? raw.e1 ?? Math.round(baseE * (targetVal/Math.max(1,baseVal))));
+    const outUnit = raw.outUnit || "J";
+    const cleanFormula = fRaw.replace(/E_p/g,"Eₚ").replace(/E_k/g,"Eₖ");
+    const cleanBase = String(raw.baseLabel || raw.baseText || raw.setup || `Başlangıç: ${baseVal} → ${baseE} ${outUnit}`).replace(/E_p0/g,"Eₚ₀").replace(/E_k0/g,"Eₖ₀").replace(/E_p/g,"Eₚ").replace(/E_k/g,"Eₖ");
+    return {
+      isInverse, isQuad, outUnit, step: stepV,
+      varName: raw.varName || raw.variable || "x",
+      varLabel: raw.sliderLabel || raw.varLabel || "Parametre",
+      unit: raw.unit || raw.sliderUnit || "",
+      min: minV, max: maxV,
+      baseVal, targetVal, baseEnergy: baseE, targetEnergy: targetE,
+      formula: cleanFormula, baseText: cleanBase,
+      prompt: raw.prompt || raw.question || "",
+      options: raw.options || raw.choices || [],
+      answer: Number(raw.answerIndex ?? raw.answer ?? raw.correctIndex ?? 0),
+      explain: raw.explanation || raw.explain || ""
+    };
+  }
+
+  const cv = document.getElementById("cv"), ctx = cv.getContext("2d");
+  let idx=0, score=0, mistakes=0, selectedOpt=null, revealed=false, animVal=0;
+  let mode = "A"; // Randomly A (Predict first) or B (Reverse slider challenge) per round
+  const tStart = Date.now();
+
+  function calcEnergyAt(r, val){
+    const safeV = Math.max(0.5, val), safeB = Math.max(0.5, r.baseVal);
+    if(r.isInverse) return Math.round(r.baseEnergy * (safeB / safeV));
+    if(r.isQuad) return Math.round(r.baseEnergy * Math.pow(safeV / safeB, 2));
+    return Math.round(r.baseEnergy * (safeV / safeB));
+  }
+
+  function drawPhysicalScene(r, curVal, showTarget){
+    ctx.clearRect(0,0,cv.width,cv.height);
+    const curE = calcEnergyAt(r, curVal);
+    const maxE = Math.max(r.targetEnergy, r.baseEnergy, curE) * 1.2;
+
+    // Graduated Elevation Tower on Left (Real physical context)
+    const groundY = 198, towerX = 95, maxHpx = 148;
+    ctx.fillStyle="#14532d"; ctx.fillRect(20, groundY, 270, 8);
+    // Ruler ticks
+    ctx.strokeStyle="#475569"; ctx.lineWidth=2;
+    ctx.beginPath(); ctx.moveTo(48, groundY); ctx.lineTo(48, groundY - maxHpx); ctx.stroke();
+    ctx.fillStyle="#94a3b8"; ctx.font="bold 11px Segoe UI"; ctx.textAlign="right";
+    for(let t=0; t<=4; t++){
+      const y = groundY - (t/4)*maxHpx;
+      const vLbl = Math.round((t/4)*r.max);
+      ctx.beginPath(); ctx.moveTo(42,y); ctx.lineTo(54,y); ctx.stroke();
+      ctx.fillText(vLbl + r.unit, 38, y+4);
+    }
+
+    // Ghost Initial Box (Başlangıç)
+    const baseY = groundY - (r.baseVal / r.max) * maxHpx;
+    ctx.strokeStyle="rgba(148,163,184,0.55)"; ctx.setLineDash([5,4]); ctx.lineWidth=2;
+    ctx.strokeRect(towerX-24, baseY-28, 48, 28); ctx.setLineDash([]);
+    ctx.fillStyle="#cbd5e1"; ctx.font="bold 11px Segoe UI"; ctx.textAlign="center";
+    ctx.fillText(`İlk (${r.baseVal}${r.unit})`, towerX, baseY-34);
+
+    // Active Physical Block/Ball + Crane cable
+    const curY = groundY - (curVal / r.max) * maxHpx;
+    ctx.strokeStyle="#f59e0b"; ctx.lineWidth=2.5;
+    ctx.beginPath(); ctx.moveTo(towerX+115, 22); ctx.lineTo(towerX+115, curY-28); ctx.stroke();
+    ctx.save();
+    ctx.shadowBlur=16; ctx.shadowColor=showTarget ? "#10b981" : "#38bdf8";
+    ctx.fillStyle=showTarget ? "#10b981" : "#38bdf8";
+    ctx.beginPath(); ctx.roundRect(towerX+91, curY-28, 48, 28, 7); ctx.fill();
+    ctx.restore();
+    ctx.fillStyle="#0f172a"; ctx.font="bold 11px Segoe UI"; ctx.textAlign="center";
+    ctx.fillText(`${curVal}${r.unit}`, towerX+115, curY-10);
+
+    // Energy Tube / Battery Meter on Right (Visual Ratio Comparison!)
+    const gx = 328, gy = 46, gw = 44, gh = 152;
+    ctx.fillStyle="#0f172a"; ctx.strokeStyle="#475569"; ctx.lineWidth=2;
+    ctx.beginPath(); ctx.roundRect(gx, gy, gw, gh, 10); ctx.fill(); ctx.stroke();
+    const fillH = Math.min(gh-4, (curE / maxE) * (gh-4));
+    const grad = ctx.createLinearGradient(0, gy+gh, 0, gy);
+    grad.addColorStop(0,"#0284c7"); grad.addColorStop(1,"#10b981");
+    ctx.fillStyle = showTarget || mode==="B" ? grad : "#64748b";
+    ctx.beginPath(); ctx.roundRect(gx+3, gy+gh-fillH-2, gw-6, fillH, 8); ctx.fill();
+
+    // Ratio Badge (e.g., ×3)
+    const mult = (curE / Math.max(1, r.baseEnergy)).toFixed(1).replace(/\.0$/,"");
+    ctx.fillStyle="#fde047"; ctx.font="bold 15px Segoe UI"; ctx.textAlign="center";
+    ctx.fillText(`×${mult}`, gx + gw/2, gy - 12);
+    ctx.fillStyle="#e2e8f0"; ctx.font="bold 12px Segoe UI";
+    ctx.fillText(showTarget || mode==="B" ? `${curE} ${r.outUnit}` : "? J", gx + gw/2, gy + gh + 18);
+
+    // Initial Energy tiny reference bar
+    const rx = 398, rfH = Math.min(gh-4, (r.baseEnergy / maxE) * (gh-4));
+    ctx.fillStyle="#334155"; ctx.beginPath(); ctx.roundRect(rx, gy, 32, gh, 8); ctx.fill();
+    ctx.fillStyle="#94a3b8"; ctx.beginPath(); ctx.roundRect(rx+3, gy+gh-rfH-2, 26, rfH, 6); ctx.fill();
+    ctx.fillStyle="#cbd5e1"; ctx.font="bold 11px Segoe UI";
+    ctx.fillText("İlk", rx+16, gy-12);
+    ctx.fillText(`${r.baseEnergy}${r.outUnit}`, rx+16, gy+gh+18);
+  }
+
+  function renderRound(){
+    if(idx >= rounds.length){ finish(); return; }
+    const r = norm(rounds[idx]);
+    mode = Math.random() < 0.5 ? "A" : "B"; // Random Option A or Option B each round!
+    selectedOpt = null; revealed = false; animVal = r.baseVal;
+    document.getElementById("hProg").textContent = `${idx+1} / ${rounds.length}`;
+    document.getElementById("fPill").textContent = r.formula;
+    document.getElementById("baseInfo").textContent = r.baseText;
+    document.getElementById("sLbl").textContent = r.varLabel;
+    const rng = document.getElementById("rng");
+    rng.min = r.min; rng.max = r.max; rng.step = r.step; rng.value = r.baseVal;
+    document.getElementById("sVal").textContent = `${r.baseVal} ${r.unit}`;
+    document.getElementById("fbBox").className = "fb";
+    document.getElementById("runBtn").disabled = false;
+
+    const cBox = document.getElementById("choicesBox");
+    const rBox = document.getElementById("reverseBox");
+
+    if(mode === "A"){
+      document.getElementById("modeBadge").textContent = "🔮 Mod A: Önce Tahmin Et";
+      document.getElementById("promptBox").innerHTML = JJJGameHub.renderMath(r.prompt);
+      document.getElementById("sHint").textContent = "Tahminini seçtikten sonra 'Simülasyonu Çalıştır'a bas ve canlı hareketi izle!";
+      cBox.style.display = "grid"; rBox.style.display = "none"; cBox.innerHTML = "";
+      rng.disabled = true;
+      const sh = r.options.map((opt, origIdx) => ({ opt, origIdx }));
+      for (let k = sh.length - 1; k > 0; k--) { const rn = Math.floor(Math.random() * (k + 1)); [sh[k], sh[rn]] = [sh[rn], sh[k]]; }
+      sh.forEach(({ opt, origIdx }, dispIdx) => {
+        const b = document.createElement("button"); b.className = "opt-btn";
+        b.innerHTML = `<strong>${dispIdx+1})</strong> ` + JJJGameHub.renderMath(opt);
+        b.onclick = () => {
+          if(revealed) return;
+          selectedOpt = origIdx;
+          cBox.querySelectorAll(".opt-btn").forEach(x=>x.classList.remove("selected"));
+          b.classList.add("selected");
+        };
+        cBox.appendChild(b);
+      });
+    } else {
+      document.getElementById("modeBadge").textContent = "🎚️ Mod B: Ters Mühendislik (Sürgü)";
+      document.getElementById("promptBox").innerHTML = `Sürgüyü kendin kaydırarak enerjiyi tam <strong>${r.targetEnergy} ${r.outUnit}</strong> yap!`;
+      document.getElementById("sHint").textContent = "Sürgüyü sağa/sola kaydır, enerji tüpünü canlı takip et.";
+      cBox.style.display = "none"; rBox.style.display = "block";
+      rBox.innerHTML = `🎯 Hedef Enerji: <strong style="color:#fde047">${r.targetEnergy} ${r.outUnit}</strong><br>İpucu: Şu anki enerjiyi sağdaki tüpte görebilirsin.`;
+      rng.disabled = false;
+    }
+
+    rng.oninput = () => {
+      const v = Number(rng.value);
+      document.getElementById("sVal").textContent = `${v} ${r.unit}`;
+      drawPhysicalScene(r, v, mode==="B" || revealed);
+    };
+
+    drawPhysicalScene(r, r.baseVal, false);
+    JJJGameHub.autoResize();
+  }
+
+  document.getElementById("runBtn").onclick = () => {
+    if(revealed) return;
+    const r = norm(rounds[idx]);
+    const fb = document.getElementById("fbBox");
+    const rng = document.getElementById("rng");
+
+    if(mode === "A"){
+      if(selectedOpt === null){
+        fb.className="fb show err"; fb.textContent="Lütfen önce bir tahmin seçeneği seç!"; return;
+      }
+      revealed = true;
+      // Smoothly animate slider & physical block from baseVal to targetVal!
+      let step = 0; const steps = 28;
+      const timer = setInterval(() => {
+        step++;
+        const v = r.baseVal + (r.targetVal - r.baseVal) * (step / steps);
+        const disp = Number(v.toFixed(1));
+        rng.value = Math.round(v);
+        document.getElementById("sVal").textContent = `${disp} ${r.unit}`;
+        drawPhysicalScene(r, v, true);
+        if(step >= steps){
+          clearInterval(timer);
+          rng.disabled = false;
+          const ok = selectedOpt === r.answer;
+          if(ok){ score += 25; JJJGameHub.MicroSFX.ok(); fb.className="fb show ok"; fb.innerHTML="✅ DOĞRU TAHMİN! " + JJJGameHub.renderMath(r.explain); }
+          else { mistakes++; JJJGameHub.MicroSFX.err(); fb.className="fb show err"; fb.innerHTML="❌ Tahmin tutmadı! " + JJJGameHub.renderMath(r.explain); }
+          JJJGameHub.reportStep(idx+1, rounds.length);
+          setTimeout(()=>{ idx++; renderRound(); }, 2500);
+        }
+      }, 28);
+    } else {
+      const curV = Number(rng.value);
+      const curE = calcEnergyAt(r, curV);
+      revealed = true;
+      const ok = curV === r.targetVal || curE === r.targetEnergy;
+      drawPhysicalScene(r, curV, true);
+      if(ok){ score += 25; JJJGameHub.MicroSFX.ok(); fb.className="fb show ok"; fb.innerHTML=`✅ HARİKA! ${curV} ${r.unit} ayarlayarak ${r.targetEnergy} ${r.outUnit} hedefini yakaladın. ` + JJJGameHub.renderMath(r.explain); }
+      else { mistakes++; JJJGameHub.MicroSFX.err(); fb.className="fb show err"; fb.innerHTML=`❌ Şu an ${curE} ${r.outUnit} oldu. Doğru ayar: <strong>${r.targetVal} ${r.unit}</strong> (${r.targetEnergy} ${r.outUnit}). ` + JJJGameHub.renderMath(r.explain); }
+      JJJGameHub.reportStep(idx+1, rounds.length);
+      setTimeout(()=>{ idx++; renderRound(); }, 2500);
+    }
+  };
+
+  function finish(){
+    document.getElementById("mainGrid").style.display="none";
+    const pct = Math.min(100, score);
+    const res = JJJGameHub.reportGameComplete({
+      gameType:"parameter_slider", unitKey:cfg.unitKey||"G10-FIZ-U2C", score:pct,
+      correct:rounds.length-mistakes, total:rounds.length, mistakes,
+      durationSec:(Date.now()-tStart)/1000,
+      missionsDone:rounds.length, totalMissions:rounds.length,
+      roomCode:qs.get("room")||"", nickname:qs.get("nick")||""
+    });
+    JJJGameHub.MicroSFX.win();
+    document.getElementById("endTxt").textContent=`Puan: ${pct}/100 • +${res.xp} XP`;
+    if(res.gift) document.getElementById("giftBox").innerHTML=`<img src="../${res.gift.img}" style="width:64px;height:64px;border-radius:12px"><div style="color:#fde68a;font-weight:800">🎁 ${res.gift.name}</div>`;
+    document.getElementById("endBox").classList.add("show");
+    JJJGameHub.autoResize();
+  }
+
+  document.getElementById("replayBtn").onclick=()=>{
+    idx=0; score=0; mistakes=0;
+    document.getElementById("mainGrid").style.display="grid";
+    document.getElementById("endBox").classList.remove("show");
+    renderRound();
+  };
+  renderRound();
+})();
+</script>
+</body>
+</html>

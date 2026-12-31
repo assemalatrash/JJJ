@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>JJJ Lab — Su Özellikleri ve Mineraller Laboratuvarı</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; font-family: 'Nunito', system-ui, sans-serif;
+    background: linear-gradient(160deg,#082f49,#0f172a); color: #f8fafc;
+    min-height: 100vh; padding: 12px;
+  }
+  .wrap { max-width: 1120px; margin: 0 auto; }
+  .tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
+  .tab {
+    flex: 1; min-width: 160px; padding: 10px 12px; border-radius: 12px; border: 1.5px solid #334155;
+    background: #1e293b; color: #cbd5e1; font-weight: 800; cursor: pointer; font-family: inherit;
+  }
+  .tab.active { background: linear-gradient(135deg,#0284c7,#0369a1); color: #fff; border-color: #7dd3fc; }
+  .panel { display: none; background: rgba(15,23,42,.92); border: 1.5px solid #334155; border-radius: 16px; padding: 14px; }
+  .panel.active { display: block; }
+  .row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin-bottom: 10px; }
+  button.act {
+    padding: 8px 14px; border-radius: 10px; border: 1.5px solid #475569; background: #1e293b;
+    color: #f8fafc; font-weight: 800; cursor: pointer; font-family: inherit;
+  }
+  button.act.on { background: #16a34a; border-color: #86efac; }
+  button.act.warn { background: #b45309; border-color: #fcd34d; }
+  .info { margin-top: 10px; padding: 10px 12px; border-radius: 10px; background: rgba(56,189,248,.12); border-left: 4px solid #38bdf8; font-size: .9rem; line-height: 1.55; }
+  .min-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  @media (max-width: 720px) { .min-grid { grid-template-columns: 1fr; } }
+  .min-card { background: #1e293b; border: 1.5px solid #334155; border-radius: 14px; padding: 12px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="tabs">
+    <button class="tab active" data-tab="surface">1️⃣ Yüzey Gerilimi &amp; Kohezyon</button>
+    <button class="tab" data-tab="ice">2️⃣ +4 °C Yoğunluk &amp; Buz</button>
+    <button class="tab" data-tab="minerals">3️⃣ Mg &amp; Fe Mineral Görevleri</button>
+  </div>
+
+  <!-- TAB 1: SURFACE TENSION -->
+  <div class="panel active" id="panel-surface">
+    <div class="row">
+      <button class="act on" id="btnPure">💧 Saf Su (Yüksek Kohezyon)</button>
+      <button class="act" id="btnSoap">🧼 Sabunlu Su (Düşük Yüzey Gerilimi)</button>
+      <button class="act warn" id="btnMute">🔊 Ses Açık</button>
+    </div>
+    <svg id="surfaceSvg" viewBox="0 0 640 230" style="width:100%;height:auto;display:block;border-radius:12px;"></svg>
+    <div class="info" id="surfaceInfo">
+      <strong>Saf Su:</strong> Su molekülleri arasındaki <strong>kohezyon</strong> kuvveti güçlüdür ve yüzeyde görünmez bir film (<strong>yüzey gerilimi</strong>) oluşturur. Su örümceği batmadan yürüyebilir!
+    </div>
+  </div>
+
+  <!-- TAB 2: +4 C ANOMALY -->
+  <div class="panel" id="panel-ice">
+    <div class="row">
+      <label style="font-weight:800;">🌡️ Hava / Yüzey Sıcaklığı:</label>
+      <input type="range" id="tempSlider" min="-10" max="20" step="1" value="12" style="flex:1;min-width:180px;accent-color:#38bdf8;" />
+      <span id="tempVal" style="font-weight:900;color:#fbbf24;min-width:72px;">+12 °C</span>
+    </div>
+    <svg id="iceSvg" viewBox="0 0 640 235" style="width:100%;height:auto;display:block;border-radius:12px;"></svg>
+    <div class="info" id="iceInfo">
+      Sıcaklığı <strong>0 °C ve altına</strong> indirerek gölün nasıl donduğuna ve su altındaki balıkların nasıl hayatta kaldığına bak!
+    </div>
+  </div>
+
+  <!-- TAB 3: MG & FE MINERALS -->
+  <div class="panel" id="panel-minerals">
+    <div class="row">
+      <button class="act on" id="btnMg">🌿 Mg²⁺: Yeterli</button>
+      <button class="act on" id="btnFe">🩸 Fe²⁺: Yeterli</button>
+    </div>
+    <div class="min-grid">
+      <div class="min-card" id="plantCard"></div>
+      <div class="min-card" id="humanCard"></div>
+    </div>
+    <div class="info" id="mineralInfo">
+      Aynı mineral farklı canlılarda farklı görevler üstlenir. <strong>Mg²⁺</strong> ve <strong>Fe²⁺</strong> düğmelerine basarak eksikliğinde görülen belirtileri gözlemle!
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  let muted = false, ac = null, isSoap = false, mgOk = true, feOk = true;
+  function beep(f, d=0.12, v=0.05) {
+    if (muted) return;
+    try {
+      ac = ac || new (window.AudioContext || window.webkitAudioContext)();
+      const o = ac.createOscillator(), g = ac.createGain();
+      o.type = "triangle"; o.frequency.value = f;
+      g.gain.setValueAtTime(0.0001, ac.currentTime);
+      g.gain.exponentialRampToValueAtTime(v, ac.currentTime + 0.01);
+      g.gain.exponentialRampToValueAtTime(0.0001, ac.currentTime + d);
+      o.connect(g); g.connect(ac.destination); o.start(); o.stop(ac.currentTime + d + 0.02);
+    } catch(_){}
+  }
+
+  document.querySelectorAll(".tab").forEach(btn => {
+    btn.addEventListener("click", () => {
+      beep(500, 0.07, 0.04);
+      document.querySelectorAll(".tab").forEach(b => b.classList.remove("active"));
+      document.querySelectorAll(".panel").forEach(p => p.classList.remove("active"));
+      btn.classList.add("active");
+      document.getElementById("panel-" + btn.dataset.tab).classList.add("active");
+    });
+  });
+
+  document.getElementById("btnMute").addEventListener("click", function(){
+    muted = !muted; this.textContent = muted ? "🔇 Sessiz" : "🔊 Ses Açık";
+  });
+
+  // TAB 1
+  function renderSurface() {
+    const svg = document.getElementById("surfaceSvg");
+    const bend = isSoap ? "M0,108 Q320,108 640,108" : "M0,106 Q260,106 290,118 Q320,124 350,118 Q380,106 640,106";
+    const bugY = isSoap ? 168 : 98;
+    const bugColor = isSoap ? "#f87171" : "#34d399";
+    const label = isSoap ? "Sabun yüzey gerilimini düşürdü → Böcek suya battı!" : "Kohezyon > Adezyon → Yüzey gerilimi böceği taşır!";
+    svg.innerHTML = `
+      <rect width="640" height="230" rx="12" fill="#0f172a"/>
+      <rect x="0" y="108" width="640" height="122" fill="${isSoap ? '#0c4a6e' : '#0284c7'}" fill-opacity="0.72"/>
+      <path d="${bend}" fill="none" stroke="${isSoap ? '#94a3b8' : '#7dd3fc'}" stroke-width="5"/>
+      <!-- Water molecules showing cohesion -->
+      ${[80,160,240,400,480,560].map(x => `<circle cx="${x}" cy="136" r="11" fill="#38bdf8" stroke="#e0f2fe" stroke-width="2"/>`).join("")}
+      ${isSoap ? '' : `<line x1="91" y1="136" x2="149" y2="136" stroke="#fbbf24" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <line x1="171" y1="136" x2="229" y2="136" stroke="#fbbf24" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <line x1="411" y1="136" x2="469" y2="136" stroke="#fbbf24" stroke-width="2.5" stroke-dasharray="4 3"/>`}
+      <!-- Water strider insect -->
+      <g transform="translate(320,${bugY})">
+        <ellipse cx="0" cy="0" rx="22" ry="9" fill="${bugColor}" stroke="#f8fafc" stroke-width="2"/>
+        <line x1="-14" y1="4" x2="-40" y2="16" stroke="#f8fafc" stroke-width="2.5"/>
+        <line x1="14" y1="4" x2="40" y2="16" stroke="#f8fafc" stroke-width="2.5"/>
+        <line x1="-4" y1="7" x2="-22" y2="18" stroke="#f8fafc" stroke-width="2.5"/>
+        <line x1="4" y1="7" x2="22" y2="18" stroke="#f8fafc" stroke-width="2.5"/>
+      </g>
+      <text x="320" y="34" text-anchor="middle" fill="#f8fafc" font-weight="900" font-size="15">${label}</text>
+      <text x="320" y="210" text-anchor="middle" fill="#bae6fd" font-weight="700" font-size="12">
+        ${isSoap ? 'Deterjan/sabun H-bağlarını zayıflattığı için yüzey filmi koptu.' : 'H₂O–H₂O kohezyonu (yüzey gerilimi) böcek ağırlığını dengeledi.'}
+      </text>
+    `;
+    document.getElementById("surfaceInfo").innerHTML = isSoap
+      ? "<strong>Sabunlu Su:</strong> Yüzey aktif madde (sabun) su molekülleri arasındaki <strong>kohezyon</strong> çekimini azaltır; <strong>yüzey gerilimi</strong> düşer ve böcek batar."
+      : "<strong>Saf Su:</strong> Su molekülleri arasındaki <strong>kohezyon</strong> kuvveti güçlüdür ve yüzeyde görünmez bir film (<strong>yüzey gerilimi</strong>) oluşturur. Su örümceği batmadan yürüyebilir!";
+  }
+  document.getElementById("btnPure").addEventListener("click", () => {
+    isSoap = false; beep(620);
+    document.getElementById("btnPure").classList.add("on");
+    document.getElementById("btnSoap").classList.remove("on");
+    renderSurface();
+  });
+  document.getElementById("btnSoap").addEventListener("click", () => {
+    isSoap = true; beep(240);
+    document.getElementById("btnSoap").classList.add("on");
+    document.getElementById("btnPure").classList.remove("on");
+    renderSurface();
+  });
+
+  // TAB 2
+  const tempSlider = document.getElementById("tempSlider");
+  function renderIce() {
+    const temp = Number(tempSlider.value);
+    document.getElementById("tempVal").textContent = (temp > 0 ? "+" : "") + temp + " °C";
+    const frozen = temp <= 0;
+    const iceH = frozen ? Math.min(54, 18 + Math.abs(temp) * 3.5) : 0;
+    const density = frozen ? "0,92 g/cm³ (Buz — düşük!)" : (temp === 4 ? "1,000 g/cm³ (EN YÜKSEK!)" : "0,998 g/cm³ (Sıvı)");
+    const bottomTemp = temp <= 4 ? "+4 °C" : "+" + temp + " °C";
+    const svg = document.getElementById("iceSvg");
+    svg.innerHTML = `
+      <rect width="640" height="235" rx="12" fill="#0f172a"/>
+      <rect x="0" y="0" width="640" height="58" fill="${frozen ? '#1e3a8a' : '#0ea5e9'}" fill-opacity="0.32"/>
+      <text x="20" y="34" fill="#f8fafc" font-weight="900" font-size="14">Hava: ${(temp > 0 ? "+" : "") + temp} °C • Yüzey yoğunluğu: ${density}</text>
+      <rect x="0" y="58" width="640" height="177" fill="#0369a1"/>
+      ${frozen ? `<rect x="0" y="58" width="640" height="${iceH}" fill="#e0f2fe" stroke="#bae6fd" stroke-width="2"/>
+        <text x="320" y="${58 + iceH/2 + 5}" text-anchor="middle" fill="#0c4a6e" font-weight="900" font-size="13">🧊 Buz Tabakası (Isı Yalıtımı — Üstte Yüzer!)</text>` : ''}
+      <text x="320" y="156" text-anchor="middle" fill="#e0f2fe" font-weight="900" font-size="18">🐟 🐠 Dip Su Sıcaklığı: ${bottomTemp}</text>
+      <text x="320" y="198" text-anchor="middle" fill="#bae6fd" font-weight="700" font-size="12.5">
+        ${frozen ? 'Buz daha az yoğun olduğu için yüzer; altındaki +4 °C sıvı su canlıları donmaktan korur.' : (temp === 4 ? 'Su tam +4 °C sıcaklıkta en yüksek yoğunluğa ulaşır ve dibe çöker!' : 'Su molekülleri sıvı hâlde akıcıdır; soğudukça +4 °C\'ye kadar yoğunlaşır.')}
+      </text>
+    `;
+    document.getElementById("iceInfo").innerHTML = frozen
+      ? `<strong>❄️ ${temp} °C (Donma!):</strong> Katı suyun (buzun) yoğunluğu sıvı sudan <strong>düşük</strong> olduğu için buz üstte kalır ve yalıtım sağlar. Dipteki <strong>+4 °C</strong> su sayesinde balıklar yaşar!`
+      : `<strong>🌡️ +${temp} °C:</strong> Su en yüksek yoğunluğa <strong>+4 °C</strong>'de ulaşır. Sıcaklığı 0 °C veya altına düşürerek buz tabakasını oluştur.`;
+  }
+  tempSlider.addEventListener("input", renderIce);
+
+  // TAB 3
+  function renderMinerals() {
+    const leafCol = mgOk && feOk ? "#22c55e" : "#eab308";
+    const leafNote = mgOk && feOk
+      ? "✅ Klorofil tam → Fotosentez hızlı, yapraklar canlı yeşil!"
+      : (!mgOk && !feOk ? "⚠️ Mg²⁺ ve Fe²⁺ eksik → Yapraklarda belirgin sararma (kloroz)!"
+         : (!mgOk ? "⚠️ Mg²⁺ eksik → Klorofilin YAPISINA katılamadı, yaprak sarardı!"
+            : "⚠️ Fe²⁺ eksik → Klorofil SENTEZİNDE görev alamadı, yaprak sarardı!"));
+    const rbCol = feOk ? "#ef4444" : "#fda4af";
+    const musNote = mgOk ? "✅ Kas ve sinir iletimi düzenli" : "⚠️ Mg²⁺ eksik → Kas krampları ve sinirsel iletim aksaması";
+    const hemNote = feOk ? "✅ Hemoglobin yeterli → O₂ taşınması normal" : "⚠️ Fe²⁺ eksik → Hemoglobin azalır, O₂ taşınması aksar (kansızlık)";
+
+    document.getElementById("plantCard").innerHTML = `
+      <h3 style="margin:0 0 8px;color:#86efac;">🌿 Bitkilerde Mg²⁺ ve Fe²⁺</h3>
+      <svg viewBox="0 0 260 95" style="width:100%;height:auto;">
+        <rect width="260" height="95" rx="10" fill="#0f172a"/>
+        <path d="M55,70 Q110,12 205,28 Q165,82 55,70 Z" fill="${leafCol}" stroke="#f8fafc" stroke-width="2"/>
+        <line x1="60" y1="68" x2="195" y2="30" stroke="#0f172a" stroke-width="2.5"/>
+      </svg>
+      <p style="margin:6px 0 0;font-size:.86rem;line-height:1.45;">${leafNote}</p>
+    `;
+    document.getElementById("humanCard").innerHTML = `
+      <h3 style="margin:0 0 8px;color:#fca5a5;">🩸 İnsanlarda Mg²⁺ ve Fe²⁺</h3>
+      <svg viewBox="0 0 260 95" style="width:100%;height:auto;">
+        <rect width="260" height="95" rx="10" fill="#0f172a"/>
+        <circle cx="80" cy="48" r="24" fill="${rbCol}" stroke="#fecaca" stroke-width="2.5"/>
+        <circle cx="145" cy="48" r="24" fill="${rbCol}" stroke="#fecaca" stroke-width="2.5"/>
+        <circle cx="205" cy="48" r="14" fill="${mgOk ? '#38bdf8' : '#64748b'}"/>
+        <text x="205" y="53" text-anchor="middle" fill="#fff" font-size="11" font-weight="900">Mg</text>
+      </svg>
+      <p style="margin:6px 0 0;font-size:.84rem;line-height:1.45;">${musNote}<br>${hemNote}</p>
+    `;
+    const bMg = document.getElementById("btnMg"), bFe = document.getElementById("btnFe");
+    bMg.textContent = mgOk ? "🌿 Mg²⁺: Yeterli" : "⚠️ Mg²⁺: EKSİK";
+    bMg.className = "act " + (mgOk ? "on" : "warn");
+    bFe.textContent = feOk ? "🩸 Fe²⁺: Yeterli" : "⚠️ Fe²⁺: EKSİK";
+    bFe.className = "act " + (feOk ? "on" : "warn");
+  }
+  document.getElementById("btnMg").addEventListener("click", () => { mgOk = !mgOk; beep(mgOk ? 600 : 260); renderMinerals(); });
+  document.getElementById("btnFe").addEventListener("click", () => { feOk = !feOk; beep(feOk ? 600 : 260); renderMinerals(); });
+
+  renderSurface(); renderIce(); renderMinerals();
+})();
+</script>
+</body>
+</html>
