@@ -949,11 +949,120 @@
     `;
   }
 
+  function renderKatexIn(container) {
+    if (!container) return;
+    if (window.renderMathInElement) {
+      try {
+        window.renderMathInElement(container, {
+          delimiters: [{ left: "$$", right: "$$", display: true }, { left: "$", right: "$", display: false }],
+          throwOnError: false
+        });
+      } catch (_) {}
+      return;
+    }
+    if (!window.katex || typeof window.katex.renderToString !== "function") return;
+    const skipTags = new Set(["SCRIPT", "STYLE", "SVG", "TEXTAREA", "INPUT", "CODE", "PRE", "OPTION"]);
+    const walker = document.createTreeWalker(container, NodeFilter.SHOW_TEXT, null);
+    const textNodes = [];
+    let node;
+    while ((node = walker.nextNode())) {
+      const val = node.nodeValue;
+      if (!val || !val.includes("$")) continue;
+      let p = node.parentNode;
+      let skip = false;
+      while (p && p !== container) {
+        if (skipTags.has(p.tagName) || (p.classList && p.classList.contains("katex"))) {
+          skip = true;
+          break;
+        }
+        p = p.parentNode;
+      }
+      if (!skip) textNodes.push(node);
+    }
+    const re = /\$\$([\s\S]+?)\$\$|\$([^$\n]+?)\$/g;
+    textNodes.forEach((tn) => {
+      const txt = tn.nodeValue;
+      if (!re.test(txt)) return;
+      re.lastIndex = 0;
+      const frag = document.createDocumentFragment();
+      let last = 0;
+      let m;
+      while ((m = re.exec(txt))) {
+        if (m.index > last) frag.appendChild(document.createTextNode(txt.slice(last, m.index)));
+        const displayMode = m[1] !== undefined;
+        const expr = displayMode ? m[1] : m[2];
+        const span = document.createElement("span");
+        try {
+          span.innerHTML = window.katex.renderToString(expr, { displayMode, throwOnError: false });
+        } catch (_) {
+          span.textContent = m[0];
+        }
+        frag.appendChild(span);
+        last = m.index + m[0].length;
+      }
+      if (last < txt.length) frag.appendChild(document.createTextNode(txt.slice(last)));
+      tn.parentNode.replaceChild(frag, tn);
+    });
+  }
+
+  function normalizeExam(raw) {
+    if (!raw || typeof raw !== "object") return raw;
+    if (!raw.meta) {
+      raw.meta = {
+        title: raw.title || raw.examKey || "Yazılı Sınav",
+        subtitle: raw.subtitle || raw.curriculumNote || "",
+        unitKey: raw.examKey || state.examId || ""
+      };
+    }
+    if (Array.isArray(raw.questions)) {
+      raw.questions.forEach((q, qi) => {
+        if (!q.storyHtml && q.prompt) {
+          q.storyHtml = esc(q.prompt).replace(/\n/g, "<br>");
+        }
+        if (!Array.isArray(q.parts) && q.component) {
+          const cd = q.componentData || {};
+          const part = Object.assign({}, cd, {
+            id: q.id || `q${q.number || (qi + 1)}a`,
+            type: q.component,
+            label: q.label || `Soru ${q.number || (qi + 1)}`,
+            prompt: q.partPrompt || "",
+            points: q.points || 0,
+            wrongHint: q.wrongHint || "",
+            modelAnswer: q.modelAnswer || "",
+            rubric: q.rubric || []
+          });
+          if (part.type === "sentenceProof") {
+            if (!part.templateHtml && part.template) part.templateHtml = part.template;
+            if (!part.tiles && Array.isArray(part.wordBank)) part.tiles = part.wordBank;
+            if (!part.answers && Array.isArray(part.blanks)) {
+              part.answers = {};
+              part.blanks.forEach((b) => { if (b && b.key) part.answers[b.key] = b.answer; });
+            }
+          } else if (part.type === "stepProof3") {
+            if (!part.formulaAnswers && Array.isArray(part.formulaSlots)) {
+              part.formulaAnswers = {};
+              part.formulaSlots.forEach((s) => { if (s && s.key) part.formulaAnswers[s.key] = s.answer; });
+            }
+            if (!part.subTemplate && Array.isArray(part.subBoxes) && part.subBoxes.length) {
+              part.subTemplate = part.subBoxes.map((b) => `${esc(b.label || "")} {{${esc(b.key)}}}`).join(" &nbsp;|&nbsp; ");
+              part.subAnswers = {};
+              part.subBoxes.forEach((b) => { if (b && b.key) part.subAnswers[b.key] = b.answer; });
+            }
+          }
+          q.parts = [part];
+        } else if (!Array.isArray(q.parts)) {
+          q.parts = [];
+        }
+      });
+    }
+    return raw;
+  }
+
   function renderExam() {
     const root = document.getElementById("senaryoRoot");
     if (!root || !state.exam) return;
-    document.getElementById("senaryoTitle").textContent = state.exam.meta.title;
-    document.getElementById("senaryoSub").textContent = state.exam.meta.subtitle || "";
+    document.getElementById("senaryoTitle").textContent = (state.exam.meta && state.exam.meta.title) || state.exam.title || state.examId || "Yazılı Sınav";
+    document.getElementById("senaryoSub").textContent = (state.exam.meta && state.exam.meta.subtitle) || state.exam.subtitle || state.exam.curriculumNote || "";
 
     root.innerHTML = "";
     state.exam.questions.forEach((q) => {
@@ -1011,14 +1120,7 @@
     });
 
     updateScoreboard();
-    if (window.renderMathInElement) {
-      try {
-        window.renderMathInElement(root, {
-          delimiters: [{ left: "$$", right: "$$", display: true }, { left: "$", right: "$", display: false }],
-          throwOnError: false
-        });
-      } catch (_) {}
-    }
+    renderKatexIn(root);
   }
 
   async function submitAll() {
@@ -1062,7 +1164,7 @@
           headers: { "Content-Type": "text/plain;charset=utf-8" },
           body: JSON.stringify({
             action: "submitQuiz",
-            unitKey: state.exam.meta.unitKey || state.examId,
+            unitKey: (state.exam.meta && state.exam.meta.unitKey) || state.exam.examKey || state.examId,
             studentName,
             score: earned,
             maxScore: max,
@@ -1215,7 +1317,7 @@
         ${Array.isArray(pat.thinkingSteps) && pat.thinkingSteps.length ? `
           <div class="sn-part">
             <strong>🧭 Çözüm Adımları:</strong>
-            <ol style="margin:6px 0 0;padding-left:20px;">${pat.thinkingSteps.map(s => `<li>${esc(s)}</li>`).join("")}</ol>
+            <ol style="margin:6px 0 0;padding-left:20px;">${pat.thinkingSteps.map(s => `<li>${esc(String(s).replace(/^\s*\d+[.)]\s*/, ""))}</li>`).join("")}</ol>
           </div>` : ""}
         ${Array.isArray(pat.commonTraps) && pat.commonTraps.length ? `
           <div class="sn-part" style="background:#fef2f2;border-color:#fecaca;">
@@ -1287,6 +1389,7 @@
       goExam.innerHTML = `<a class="btn btn-warning" href="senaryo.html?mode=exam&exam=${encodeURIComponent(examMeta.examKey)}" style="background:linear-gradient(135deg,#d97706,#b45309);color:#fff;border:none;padding:12px 22px;font-size:1rem;">🚀 Hazırım! 100 Puanlık Yazılı Sınavına Geç (4B)</a>`;
       root.appendChild(goExam);
     }
+    renderKatexIn(root);
   }
 
   async function init() {
@@ -1325,14 +1428,14 @@
         loadState();
         const er = await fetch(`data/${ex.examFile}?v=${Date.now()}`);
         if (!er.ok) throw new Error("Sınav dosyası bulunamadı: " + ex.examFile);
-        state.exam = await er.json();
+        state.exam = normalizeExam(await er.json());
         renderExam();
       } else {
         state.examId = legacyId || "G9-BIY-D1Y2-SENARYO";
         loadState();
         const res = await fetch(`data/${state.examId}.json?v=${Date.now()}`);
         if (!res.ok) throw new Error("Sınav dosyası bulunamadı: " + state.examId);
-        state.exam = await res.json();
+        state.exam = normalizeExam(await res.json());
         renderExam();
       }
     } catch (err) {
