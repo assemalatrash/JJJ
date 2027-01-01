@@ -137,7 +137,8 @@
 
       const fillSlot = (val) => {
         slotAnswersObj[key] = val;
-        slot.textContent = val || "?";
+        slot.innerHTML = val ? esc(val) : "?";
+        if (val) renderKatexIn(slot);
         slot.classList.toggle("is-filled", Boolean(val));
         slot.classList.remove("slot-ok", "slot-bad");
         saveState();
@@ -146,7 +147,8 @@
 
       // Restore
       if (slotAnswersObj[key]) {
-        slot.textContent = slotAnswersObj[key];
+        slot.innerHTML = esc(slotAnswersObj[key]);
+        renderKatexIn(slot);
         slot.classList.add("is-filled");
       }
 
@@ -178,7 +180,27 @@
   // ---------------------------------------------------------------------------
   function gradeStepProof3(part) {
     const ans = state.answers[part.id] || {};
-    const maxPts = part.points;
+    const maxPts = part.points || 10;
+
+    // Mode A: 3-step constructive proof with steps: [{ label, expected, distractors }]
+    if (Array.isArray(part.steps) && part.steps.length) {
+      const choices = ans.stepChoices || {};
+      const stepStatus = {};
+      let ok = 0;
+      part.steps.forEach((st, idx) => {
+        const expected = st.expected ?? st.answer ?? "";
+        const isOk = norm(choices[idx]) === norm(expected);
+        stepStatus[idx] = isOk;
+        if (isOk) ok++;
+      });
+      const total = part.steps.length;
+      const earned = roundHalf((ok / total) * maxPts);
+      const tier = ok === total ? "TAM PUAN" : ok > 0 ? "KISMİ PUAN" : "SIFIR PUAN";
+      return {
+        earned, max: maxPts, tier, stepStatus,
+        feedback: `${total} ispat adımından ${ok} tanesi doğru oluşturuldu (${earned}/${maxPts} puan).`
+      };
+    }
     const w1 = part.line1Points ?? Math.floor(maxPts * 0.35);
     const w2 = part.line2Points ?? Math.floor(maxPts * 0.30);
     const w3 = maxPts - w1 - w2;
@@ -586,13 +608,13 @@
 
   function normalizePart(p, q, qi, pi) {
     let np = Object.assign({}, p || {});
+    if (!np.id && np.partId) np.id = np.partId;
     if (!np.id) np.id = `q${q.number || (qi + 1)}p${pi + 1}`;
     if (!np.label) np.label = `${q.number || (qi + 1)}.${pi + 1}`;
     if (np.points === undefined) np.points = q.points || 10;
 
-    // Unwrap nested component + componentData even inside q.parts[]
-    if ((np.component || np.componentData) && (!np.type || np.componentData)) {
-      const cd = np.componentData || {};
+    // Unwrap nested componentData if present; otherwise promote np.component -> np.type directly
+    if (np.componentData && typeof np.componentData === "object") {
       const built = buildPartsFromComponent({
         number: q.number || (qi + 1),
         points: np.points,
@@ -602,11 +624,18 @@
         modelAnswer: np.modelAnswer || q.modelAnswer || "",
         rubric: np.rubric || q.rubric,
         component: np.type || np.component,
-        componentData: cd
+        componentData: np.componentData
       }, qi);
       if (built && built.length) {
-        np = Object.assign({}, built[0], { id: np.id, label: np.label, points: np.points, prompt: np.prompt || built[0].prompt });
+        np = Object.assign({}, np, built[0], {
+          id: np.id,
+          label: np.label,
+          points: np.points,
+          prompt: np.prompt || built[0].prompt
+        });
       }
+    } else if (np.component && !np.type) {
+      np.type = np.component;
     }
 
     // Alias common type names
@@ -629,23 +658,100 @@
     if (typeAlias[tLow]) np.type = typeAlias[tLow];
     if (!np.type) np.type = "dataPredict";
 
-    // Normalize common field aliases inside parts
-    if (np.type === "sentenceProof") {
+    // --- Component-specific schema normalization ---
+    if (np.type === "dataPredict") {
+      if (np.answer === undefined && np.expectedValue !== undefined) np.answer = np.expectedValue;
+      if (np.answer === undefined && np.expected !== undefined) np.answer = np.expected;
+      if (!np.unitAnswer && typeof np.unit === "string" && np.unit.trim()) {
+        np.unitLabel = np.unit.trim();
+      }
+    } else if (np.type === "sentenceProof") {
       if (!np.templateHtml && np.template) np.templateHtml = np.template;
-      if (!np.tiles && np.wordBank) np.tiles = np.wordBank;
       if (!np.slots && np.blanks) np.slots = np.blanks;
+      if (Array.isArray(np.slots)) {
+        np.slots = np.slots.map((s, si) => ({
+          key: s.key || s.id || `SLOT${si + 1}`,
+          answer: s.answer ?? s.expected ?? "",
+          accept: s.accept
+        }));
+        // Convert [SLOT1] placeholders matching known slot keys into {{SLOT1}} without touching math intervals like [0, 24]
+        if (np.templateHtml) {
+          np.slots.forEach((s) => {
+            const escapedKey = String(s.key).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+            np.templateHtml = np.templateHtml.replace(new RegExp(`\\[${escapedKey}\\]`, "g"), `{{${s.key}}}`);
+          });
+        }
+      }
+      if (!np.tiles && np.wordBank) np.tiles = np.wordBank;
+      if (!Array.isArray(np.tiles) || !np.tiles.length) {
+        const expectedTiles = (np.slots || []).map((s) => s.answer).filter(Boolean);
+        const dist = Array.isArray(np.distractors) ? np.distractors : [];
+        np.tiles = Array.from(new Set([...expectedTiles, ...dist]));
+      }
     } else if (np.type === "stepOrder") {
+      if (!np.steps && Array.isArray(np.orderedSteps)) np.steps = np.orderedSteps;
       if (!np.steps && Array.isArray(np.correctOrder)) np.steps = np.correctOrder;
       if (!np.steps && Array.isArray(np.items)) np.steps = np.items;
     } else if (np.type === "labelDiagram") {
       if (!np.targets && Array.isArray(np.slots)) np.targets = np.slots;
+      if (Array.isArray(np.targets)) {
+        np.targets = np.targets.map((t, ti) => ({
+          id: t.id || t.key || `t${ti + 1}`,
+          label: t.label || t.name || t.id || `Etiket ${ti + 1}`,
+          answer: t.answer ?? t.expected ?? ""
+        }));
+      }
       if (!np.labels && Array.isArray(np.wordBank)) np.labels = np.wordBank;
       if (!np.labels && Array.isArray(np.bank)) np.labels = np.bank;
+      if (!Array.isArray(np.labels) || !np.labels.length) {
+        const expectedLabels = (np.targets || []).map((t) => t.answer).filter(Boolean);
+        const dist = Array.isArray(np.distractors) ? np.distractors : [];
+        np.labels = Array.from(new Set([...expectedLabels, ...dist]));
+      }
+    } else if (np.type === "tableReverse") {
+      // Support flat object rows: [{ label, expected, tolerance, options? }]
+      if (Array.isArray(np.rows) && np.rows.length && !Array.isArray(np.rows[0]) && typeof np.rows[0] === "object") {
+        np.type = "multiField";
+        np.fields = np.rows.map((r, ri) => ({
+          key: r.key || r.id || `r${ri}`,
+          label: r.label || r.name || `Satır ${ri + 1}`,
+          inputType: Array.isArray(r.options) && r.options.length ? "select" : (r.inputType || "number"),
+          options: r.options,
+          answer: r.answer ?? r.expected,
+          tolerance: r.tolerance ?? 0.2
+        }));
+      }
+    } else if (np.type === "stepGraph") {
+      // Support checkpoint-based graph reading/analysis: checkpoints: [{ label, expected, tolerance }]
+      if (Array.isArray(np.checkpoints) && np.checkpoints.length && !np.graph && !np.targetPoints && !np.targetSteps) {
+        np.type = "multiField";
+        np.fields = np.checkpoints.map((c, ci) => ({
+          key: c.key || c.id || `cp${ci}`,
+          label: c.label || c.name || `Değer ${ci + 1}`,
+          inputType: Array.isArray(c.options) && c.options.length ? "select" : (c.inputType || "number"),
+          options: c.options,
+          answer: c.answer ?? c.expected,
+          tolerance: c.tolerance ?? 0.2
+        }));
+      }
+    } else if (np.type === "symbolCompare") {
+      // Support statement verification items: items: [{ statement, expected, options }]
+      if (Array.isArray(np.items) && np.items.length && !np.templateHtml) {
+        np.type = "multiField";
+        np.fields = np.items.map((it, ii) => ({
+          key: it.key || it.id || `it${ii}`,
+          label: it.statement || it.label || it.prompt || `Önerme ${ii + 1}`,
+          inputType: "select",
+          options: Array.isArray(it.options) && it.options.length ? it.options : ["Doğru", "Yanlış"],
+          answer: it.answer ?? it.expected ?? ""
+        }));
+      }
     } else if (np.type === "stepProof3") {
       if (!np.subTemplate && Array.isArray(np.subBoxes)) {
         np.subTemplate = np.subBoxes.map(b => `{{${b.key}}}`).join(" , ");
       }
     }
+
     if (Array.isArray(np.rubric) && !np.rubricList) {
       np.rubricList = np.rubric;
       np.rubric = null;
@@ -658,13 +764,13 @@
     if (!out.meta || typeof out.meta !== "object") {
       out.meta = {
         title: out.title || (examMeta && examMeta.title) || "Yazılı Sınav Simülasyonu (100 Puan)",
-        subtitle: out.subtitle || "100 Puan • %0 MCQ • Otomatik Kısmi Puanlama",
+        subtitle: out.subtitle || out.curriculumNote || "100 Puan • %0 MCQ • Otomatik Kısmi Puanlama",
         totalPoints: out.totalPoints || 100
       };
     }
     out.questions = (out.questions || []).map((q, qi) => {
       const nq = Object.assign({}, q);
-      if (!nq.storyHtml && nq.prompt) nq.storyHtml = nq.prompt;
+      if (!nq.storyHtml) nq.storyHtml = nq.stem || nq.prompt || "";
       if (!Array.isArray(nq.parts) || !nq.parts.length) {
         nq.parts = buildPartsFromComponent(nq, qi);
       } else {
@@ -883,7 +989,44 @@
   }
 
   function renderPartBody(part, body) {
-    if (part.type === "stepProof3") {
+    if (part.type === "stepProof3" && Array.isArray(part.steps) && part.steps.length) {
+      if (!state.answers[part.id] || !state.answers[part.id].stepChoices) {
+        state.answers[part.id] = { stepChoices: {} };
+      }
+      const ans = state.answers[part.id];
+      part.steps.forEach((st, idx) => {
+        const box = el("div", { className: "sn-line-box", "data-step-idx": String(idx) });
+        box.appendChild(el("div", { className: "sn-line-tag" }, esc(st.label || `${idx + 1}. Adım`)));
+        const optsWrap = el("div", { style: "display:grid;gap:8px;margin-top:6px;" });
+        const allOpts = shuffleArr([st.expected ?? st.answer ?? "", ...(Array.isArray(st.distractors) ? st.distractors : [])].filter(Boolean));
+        allOpts.forEach((optTxt) => {
+          const isPicked = ans.stepChoices[idx] === optTxt;
+          const btn = el("button", {
+            type: "button",
+            className: "sn-tile sn-tile-text" + (isPicked ? " is-picked" : ""),
+            style: "text-align:left;width:100%;padding:10px 12px;line-height:1.45;white-space:normal;font-weight:600;" + (isPicked ? "background:#dbeafe;border-color:#2563eb;color:#1e3a8a;" : "")
+          }, esc(optTxt));
+          btn.addEventListener("click", () => {
+            ans.stepChoices[idx] = optTxt;
+            saveState();
+            optsWrap.querySelectorAll("button").forEach((b) => {
+              b.classList.remove("is-picked");
+              b.style.background = "";
+              b.style.borderColor = "";
+              b.style.color = "";
+            });
+            btn.classList.add("is-picked");
+            btn.style.background = "#dbeafe";
+            btn.style.borderColor = "#2563eb";
+            btn.style.color = "#1e3a8a";
+            box.classList.remove("slot-ok", "slot-bad");
+          });
+          optsWrap.appendChild(btn);
+        });
+        box.appendChild(optsWrap);
+        body.appendChild(box);
+      });
+    } else if (part.type === "stepProof3") {
       if (!state.answers[part.id]) {
         state.answers[part.id] = { formula: {}, sub: {}, sign: "+", finalValue: "", unit: "" };
       }
@@ -1038,6 +1181,8 @@
         });
         sel.addEventListener("change", () => { ans.unit = sel.value; saveState(); });
         row.appendChild(sel);
+      } else if (!part.noUnit && part.unitLabel) {
+        row.appendChild(el("span", { className: "sn-eq-prefix", style: "font-weight:800;color:#334155;" }, esc(part.unitLabel)));
       }
       body.appendChild(row);
 
@@ -1154,6 +1299,7 @@
           row.appendChild(dnBtn);
           box.appendChild(row);
         });
+        renderKatexIn(box);
       };
       drawOrder();
       body.appendChild(box);
@@ -1168,7 +1314,27 @@
         const tr = el("tr");
         tr.appendChild(el("td", { style: "text-align:left;font-weight:700;" }, esc(f.label || f.key)));
         const td = el("td", { className: "sn-cell-edit", "data-cell-key": f.key });
-        if (f.inputType === "select" && Array.isArray(f.options)) {
+        if (f.inputType === "select" && Array.isArray(f.options) && f.options.length <= 4) {
+          const pillWrap = el("div", { style: "display:flex;gap:6px;flex-wrap:wrap;justify-content:center;" });
+          const keepOrder = f.options.length <= 3;
+          (keepOrder ? f.options : shuffleArr(f.options)).forEach((o) => {
+            const isSel = ans.vals[f.key] === o;
+            const pb = el("button", {
+              type: "button",
+              className: isSel ? "btn btn-sm btn-primary" : "btn btn-sm btn-outline",
+              style: "min-height:38px;min-width:74px;font-weight:700;"
+            }, esc(o));
+            pb.addEventListener("click", () => {
+              ans.vals[f.key] = o;
+              saveState();
+              pillWrap.querySelectorAll("button").forEach((b) => { b.className = "btn btn-sm btn-outline"; });
+              pb.className = "btn btn-sm btn-primary";
+              td.classList.remove("cell-ok", "cell-bad");
+            });
+            pillWrap.appendChild(pb);
+          });
+          td.appendChild(pillWrap);
+        } else if (f.inputType === "select" && Array.isArray(f.options)) {
           const sel = el("select", { className: "sn-select sn-table-ctrl" });
           sel.appendChild(el("option", { value: "" }, "Seç…"));
           shuffleArr(f.options).forEach((o) => {
@@ -1221,6 +1387,17 @@
         const k = inp.getAttribute("data-sub-key");
         inp.classList.remove("slot-ok", "slot-bad");
         if (k in res.subStatus) inp.classList.add(res.subStatus[k] ? "slot-ok" : "slot-bad");
+      });
+    }
+    if (res.stepStatus) {
+      wrap.querySelectorAll("[data-step-idx]").forEach((box) => {
+        const k = box.getAttribute("data-step-idx");
+        box.classList.remove("slot-ok", "slot-bad");
+        if (k in res.stepStatus) {
+          box.classList.add(res.stepStatus[k] ? "slot-ok" : "slot-bad");
+          box.style.borderColor = res.stepStatus[k] ? "#10b981" : "#ef4444";
+          box.style.background = res.stepStatus[k] ? "#f0fdf4" : "#fef2f2";
+        }
       });
     }
   }
