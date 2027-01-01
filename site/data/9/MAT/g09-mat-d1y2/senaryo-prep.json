@@ -1,0 +1,677 @@
+{
+  "schemaVersion": "2.2",
+  "examKey": "g09-mat-d1y2",
+  "grade": 9,
+  "subjectId": "MAT",
+  "title": "1. Dönem 2. Yazılı Hazırlık — 9. Sınıf Matematik",
+  "subtitle": "TYMM 2026 kazanımlarına göre hazırlanmıştır",
+  "slideCount": 12,
+  "labDisplayPolicy": {
+    "desktop": "embedded",
+    "tabletAndMobile": "interactiveLink"
+  },
+  "slides": [
+    {
+      "slideNumber": 1,
+      "outcomeCode": "MAT.9.1.3",
+      "title": "Sayı Kümeleri, Sıralama ve Kapalılık",
+      "layout": "split",
+      "summaryBullets": [
+        "Doğal sayılar ($\\mathbb{N}$), tam sayılar ($\\mathbb{Z}$), rasyonel sayılar ($\\mathbb{Q}$) ve gerçek sayılar ($\\mathbb{R}$) iç içe $\\mathbb{N} \\subset \\mathbb{Z} \\subset \\mathbb{Q} \\subset \\mathbb{R}$ biçiminde sıralanır.",
+        "Bir kümenin bir işleme göre kapalı olması, o kümeden seçilen her iki elemanla yapılan işlemin sonucunun yine aynı kümede yer almasıdır.",
+        "Sıralama ilişkisinde her iki tarafa aynı gerçek sayı eklenebilir; ancak negatif bir sayı ile çarpma/bölme yapıldığında eşitsizlik yön değiştirir."
+      ],
+      "traps": [
+        "Tam sayılar kümesi ($\\mathbb{Z}$) bölme işlemine göre kapalı değildir (örneğin $3 \\div 4 = 0{,}75 \\notin \\mathbb{Z}$)."
+      ],
+      "svgHtml": "<svg viewBox=\"0 0 560 210\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" style=\"max-width:560px;height:auto;display:block;margin:0 auto;\"><rect width=\"560\" height=\"210\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"280\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\">Sayı Kümeleri Hiyerarşisi (ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ)</text>\n  <rect x=\"40\" y=\"45\" width=\"480\" height=\"145\" rx=\"16\" fill=\"#eff6ff\" stroke=\"#3b82f6\" stroke-width=\"2\"/>\n  <text x=\"58\" y=\"68\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1d4ed8\">ℝ (Gerçek Sayılar: √2, π, ...)</text>\n  <rect x=\"75\" y=\"78\" width=\"340\" height=\"100\" rx=\"14\" fill=\"#ecfdf5\" stroke=\"#10b981\" stroke-width=\"2\"/>\n  <text x=\"92\" y=\"100\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#047857\">ℚ (Rasyonel: 1/3, -5/4, 0,6)</text>\n  <rect x=\"115\" y=\"110\" width=\"235\" height=\"58\" rx=\"12\" fill=\"#fef3c7\" stroke=\"#f59e0b\" stroke-width=\"2\"/>\n  <text x=\"130\" y=\"132\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#b45309\">ℤ (Tam: ..., -3, -2, -1)</text>\n  <rect x=\"245\" y=\"122\" width=\"92\" height=\"36\" rx=\"10\" fill=\"#fce7f3\" stroke=\"#ec4899\" stroke-width=\"2\"/>\n  <text x=\"291\" y=\"145\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#be185d\">ℕ (0,1,2...)</text>\n</svg>",
+      "guidedProblem": {
+        "question": "Tam sayılar kümesinin ($\\mathbb{Z}$) bölme işlemine göre kapalı olmadığını bir karşıt örnekle gösteriniz.",
+        "hints": [
+          "Kapalılığın bozulması için seçeceğiniz iki tam sayının bölümü tam sayı çıkmamalıdır.",
+          "Örneğin $a = 3 \\in \\mathbb{Z}$ ve $b = 4 \\in \\mathbb{Z}$ seçiniz.",
+          "$\\frac{3}{4} = 0{,}75 \\notin \\mathbb{Z}$ olduğu için $\\mathbb{Z}$ bölme işlemine göre kapalı değildir."
+        ],
+        "solution": "$3 \\in \\mathbb{Z}$ ve $4 \\in \\mathbb{Z}$ olmasına karşın $3 \\div 4 = \\frac{3}{4} \\notin \\mathbb{Z}$ olduğundan tam sayılar kümesi bölme işlemine göre kapalı değildir."
+      },
+      "mission": {
+        "question": "Negatif bir sayı ile çarpılan $a < b$ eşitsizliğinin yönü nasıl değişir?",
+        "answer": "Tersine döner (>)",
+        "hint": "$c < 0$ için $a \\cdot c$ ile $b \\cdot c$ değerlerini karşılaştırın.",
+        "explanation": "Eşitsizliğin her iki tarafı negatif bir gerçek sayı ile çarpıldığında $a < b \\Rightarrow a\\cdot c > b\\cdot c$ olur."
+      }
+    },
+    {
+      "slideNumber": 2,
+      "outcomeCode": "MAT.9.1.3",
+      "title": "Arada Olma Özelliği, Karşıt Örnek ve İspat",
+      "layout": "split",
+      "summaryBullets": [
+        "Arada olma özelliği: Farklı herhangi iki sayı arasında aynı kümeden en az bir sayı bulunabilmesidir.",
+        "$\\mathbb{N}$ ve $\\mathbb{Z}$ kümelerinde ardışık iki eleman (örneğin $7$ ve $8$) arasında başka eleman bulunmadığından arada olma özelliği yoktur.",
+        "$\\mathbb{Q}$ ve $\\mathbb{R}$ kümelerinde $p < q$ ise aritmetik ortalama $\\frac{p+q}{2}$ her zaman $p < \\frac{p+q}{2} < q$ koşulunu sağlar."
+      ],
+      "traps": [
+        "Bir önermenin yanlışlığını göstermek için tek bir karşıt örnek yeterlidir; doğruluğunu göstermek içinse genel cebirsel ispat gerekir."
+      ],
+      "svgHtml": "<svg viewBox=\"0 0 560 200\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" style=\"max-width:560px;height:auto;display:block;margin:0 auto;\"><rect width=\"560\" height=\"200\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"280\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\">Arada Olma Özelliği: ℕ ve ℤ'de Yok, ℚ ve ℝ'de Var</text>\n  <line x1=\"60\" y1=\"85\" x2=\"500\" y2=\"85\" stroke=\"#64748b\" stroke-width=\"2\"/>\n  <circle cx=\"170\" cy=\"85\" r=\"6\" fill=\"#ef4444\"/>\n  <circle cx=\"350\" cy=\"85\" r=\"6\" fill=\"#ef4444\"/>\n  <text x=\"170\" y=\"110\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">7</text>\n  <text x=\"350\" y=\"110\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">8</text>\n  <text x=\"260\" y=\"72\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#dc2626\">Doğal sayı yok!</text>\n  <line x1=\"60\" y1=\"150\" x2=\"500\" y2=\"150\" stroke=\"#0ea5e9\" stroke-width=\"2\"/>\n  <circle cx=\"140\" cy=\"150\" r=\"6\" fill=\"#0284c7\"/>\n  <circle cx=\"280\" cy=\"150\" r=\"7\" fill=\"#10b981\"/>\n  <circle cx=\"420\" cy=\"150\" r=\"6\" fill=\"#0284c7\"/>\n  <text x=\"140\" y=\"175\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">1/3</text>\n  <text x=\"280\" y=\"175\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#047857\">(1/3+1/2)/2 = 5/12</text>\n  <text x=\"420\" y=\"175\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">1/2</text>\n</svg>",
+      "guidedProblem": {
+        "question": "$\\frac{1}{3}$ ve $\\frac{1}{2}$ rasyonel sayıları arasında yer alan bir rasyonel sayıyı aritmetik ortalama yöntemiyle bulunuz.",
+        "hints": [
+          "İki rasyonel sayının ortalaması $m = \\frac{p+q}{2}$ formülüyle hesaplanır.",
+          "Paydaları eşitleyerek $\\frac{1}{3} + \\frac{1}{2} = \\frac{2+3}{6} = \\frac{5}{6}$ toplamını bulunuz.",
+          "Toplamı $2$'ye bölerek $m = \\frac{5}{12}$ sonucuna ulaşınız."
+        ],
+        "solution": "$m = \\frac{\\frac{1}{3} + \\frac{1}{2}}{2} = \\frac{\\frac{5}{6}}{2} = \\frac{5}{12}$ olup $\\frac{1}{3} < \\frac{5}{12} < \\frac{1}{2}$ eşitsizliği sağlanır."
+      },
+      "mission": {
+        "question": "$-4$ ve $-3$ tam sayıları arasında kaç tane tam sayı vardır?",
+        "answer": "0",
+        "hint": "Ardışık tam sayılar arasında başka tam sayı bulunmaz.",
+        "explanation": "$-4$ ve $-3$ ardışık tam sayılar olduğu için aralarında tam sayı yoktur ($0$ tanedir)."
+      }
+    },
+    {
+      "slideNumber": 3,
+      "outcomeCode": "MAT.9.1.4",
+      "title": "Gerçek Sayılarda İşlem Özellikleri ve Özdeşlikler",
+      "layout": "split",
+      "summaryBullets": [
+        "Gerçek sayılarda toplama ve çarpma işlemlerinin değişme, birleşme, birim eleman, ters eleman ve çarpmanın toplama üzerine dağılma özellikleri cebirsel özdeşliklerin temelidir.",
+        "Temel özdeşlikler: $(a+b)^2 = a^2 + 2ab + b^2$, $(a-b)^2 = a^2 - 2ab + b^2$ ve $a^2 - b^2 = (a-b)(a+b)$.",
+        "Özdeşlikler tüm gerçek sayı değerleri için doğru iken denklemler yalnızca belirli kökler için sağlanır."
+      ],
+      "traps": [
+        "$(a-b)^2$ açılımında ortadaki $-2ab$ terimini unutmak veya çıkarma işleminde parantez içindeki işaretleri dağıtmamak en sık yapılan hatadır."
+      ],
+      "svgHtml": "<svg viewBox=\"0 0 560 200\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" style=\"max-width:560px;height:auto;display:block;margin:0 auto;\"><rect width=\"560\" height=\"200\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"280\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\">Gerçek Sayılarda İşlem Özellikleri ve Özdeşlik Köprüsü</text>\n  <rect x=\"35\" y=\"52\" width=\"150\" height=\"58\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#3b82f6\"/>\n  <text x=\"110\" y=\"76\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e40af\">Dağılma Özelliği</text>\n  <text x=\"110\" y=\"96\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">a·(b+c) = a·b + a·c</text>\n  <rect x=\"205\" y=\"52\" width=\"150\" height=\"58\" rx=\"10\" fill=\"#ecfdf5\" stroke=\"#10b981\"/>\n  <text x=\"280\" y=\"76\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#065f46\">Tam Kare Toplam</text>\n  <text x=\"280\" y=\"96\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">(a+b)² = a²+2ab+b²</text>\n  <rect x=\"375\" y=\"52\" width=\"150\" height=\"58\" rx=\"10\" fill=\"#fef3c7\" stroke=\"#f59e0b\"/>\n  <text x=\"450\" y=\"76\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#92400e\">İki Kare Farkı</text>\n  <text x=\"450\" y=\"96\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">a² - b² = (a-b)(a+b)</text>\n  <rect x=\"95\" y=\"130\" width=\"370\" height=\"46\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#94a3b8\"/>\n  <text x=\"280\" y=\"158\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">(a+2b)² - (a-2b)² = 8ab  (Sadeleştirme Kuralı)</text>\n</svg>",
+      "guidedProblem": {
+        "question": "$(a + 2b)^2 - (a - 2b)^2$ ifadesinin $8ab$'ye eşit olduğunu cebirsel olarak gösteriniz.",
+        "hints": [
+          "Önce $(a + 2b)^2 = a^2 + 4ab + 4b^2$ açılımını yazınız.",
+          "Sonra $(a - 2b)^2 = a^2 - 4ab + 4b^2$ açılımını parantez içinde çıkarınız.",
+          "$a^2$ ve $4b^2$ terimleri birbirini götürür; $4ab - (-4ab) = 8ab$ kalır."
+        ],
+        "solution": "$(a^2 + 4ab + 4b^2) - (a^2 - 4ab + 4b^2) = a^2 + 4ab + 4b^2 - a^2 + 4ab - 4b^2 = 8ab$."
+      },
+      "mission": {
+        "question": "$(m + 5)^2 - (m - 5)^2$ ifadesinin en sade hali nedir?",
+        "answer": "20m",
+        "hint": "$4 \\cdot m \\cdot 5$ sonucunu hesaplayın.",
+        "explanation": "$(m^2+10m+25)-(m^2-10m+25) = 20m$ bulunur."
+      }
+    },
+    {
+      "slideNumber": 4,
+      "outcomeCode": "MAT.9.1.4",
+      "title": "Özdeşliklerin Geometrik (Alan) İspatı",
+      "layout": "split",
+      "summaryBullets": [
+        "Pozitif kenar uzunlukları ($a > 2b > 0$) kullanılarak cebirsel özdeşlikler kare ve dikdörtgen alanlarıyla görsel olarak ispatlanır.",
+        "Kenar uzunluğu $a + 2b$ olan büyük karenin içine köşelerden çevrelenecek biçimde $a \\times 2b$ boyutlarında $4$ eş dikdörtgen yerleştirilir.",
+        "Ortada kalan boş karenin kenar uzunluğu $(a+2b) - 4b = a - 2b$ olduğundan $4$ dikdörtgenin toplam alanı $(a+2b)^2 - (a-2b)^2 = 8ab$ olur."
+      ],
+      "traps": [
+        "Geometrik ispatta kenar uzunluklarının pozitif olması için $a > 2b > 0$ koşulunu mutlaka kontrol ediniz."
+      ],
+      "svgHtml": "<svg viewBox=\"0 0 560 220\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" style=\"max-width:560px;height:auto;display:block;margin:0 auto;\"><rect width=\"560\" height=\"220\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"280\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\">Geometrik Alan İspatı: (a + 2b)² - (a - 2b)² = 8ab</text>\n  <rect x=\"190\" y=\"42\" width=\"160\" height=\"160\" fill=\"#e0f2fe\" stroke=\"#0284c7\" stroke-width=\"2\"/>\n  <rect x=\"190\" y=\"42\" width=\"112\" height=\"48\" fill=\"#bae6fd\" stroke=\"#0284c7\" stroke-width=\"1.5\"/>\n  <rect x=\"302\" y=\"42\" width=\"48\" height=\"112\" fill=\"#bae6fd\" stroke=\"#0284c7\" stroke-width=\"1.5\"/>\n  <rect x=\"238\" y=\"154\" width=\"112\" height=\"48\" fill=\"#bae6fd\" stroke=\"#0284c7\" stroke-width=\"1.5\"/>\n  <rect x=\"190\" y=\"90\" width=\"48\" height=\"112\" fill=\"#bae6fd\" stroke=\"#0284c7\" stroke-width=\"1.5\"/>\n  <rect x=\"238\" y=\"90\" width=\"64\" height=\"64\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2\"/>\n  <text x=\"246\" y=\"70\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0369a1\">2ab</text>\n  <text x=\"326\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0369a1\">2ab</text>\n  <text x=\"294\" y=\"182\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0369a1\">2ab</text>\n  <text x=\"214\" y=\"150\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0369a1\">2ab</text>\n  <text x=\"270\" y=\"126\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#92400e\">(a-2b)²</text>\n  <text x=\"455\" y=\"110\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">4 eş dikdörtgen:</text>\n  <text x=\"455\" y=\"132\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0369a1\">4 · (2ab) = 8ab</text>\n</svg>",
+      "guidedProblem": {
+        "question": "Kenar uzunluğu $a + 2b$ birim olan bir karenin içinden kenar uzunluğu $a - 2b$ birim olan bir kare kesilip çıkarılıyor. Kalan bölgenin alanını dikdörtgen alanları toplamıyla açıklayınız.",
+        "hints": [
+          "Büyük karenin alanı $(a+2b)^2$, çıkarılan iç karenin alanı $(a-2b)^2$ birimkaredir.",
+          "Kalan çerçeve bölgesi, her biri $a$ ve $2b$ kenarlı $4$ eş dikdörtgenden oluşur.",
+          "Bir dikdörtgenin alanı $2ab$ olduğundan toplam alan $4 \\cdot 2ab = 8ab$ olur."
+        ],
+        "solution": "Büyük karenin alanından iç karenin alanı çıkarıldığında $(a+2b)^2 - (a-2b)^2$ elde edilir. Bu bölge $4$ eş $a \\times 2b$ dikdörtgenden oluştuğundan toplam alan $4 \\cdot (2ab) = 8ab$'dir."
+      },
+      "mission": {
+        "question": "$a = 10$ ve $b = 2$ için kenar uzunluğu $a - 2b$ olan iç karenin alanı kaç birimkaredir?",
+        "answer": "36",
+        "hint": "Önce $a - 2b = 10 - 4$ kenar uzunluğunu bulunuz.",
+        "explanation": "İç karenin kenarı $10 - 4 = 6$ birim, alanı $6^2 = 36$ birimkaredir."
+      }
+    },
+    {
+      "slideNumber": 5,
+      "outcomeCode": "MAT.9.2.1",
+      "title": "Referans Fonksiyon f(x) = x ve Nitel Özellikler",
+      "layout": "studio",
+      "summaryBullets": [
+        "$f: \\mathbb{R} \\to \\mathbb{R},\\; f(x) = x$ doğrusal referans fonksiyonunun grafiği orijinden geçen ve eğimi $1$ olan doğrudur.",
+        "Tanım kümesi ve görüntü kümesi $\\mathbb{R}$'dir; sıfırı $x = 0$ noktasıdır.",
+        "Tüm $\\mathbb{R}$ üzerinde artan ve bire birdir; gerçek sayılarda en büyük ya da en küçük değeri yoktur."
+      ],
+      "traps": [
+        "Tanım kümesi $\\mathbb{R}$ olduğunda doğrusal fonksiyonun en büyük/en küçük değeri yoktur; ancak kapalı bir $[c, d]$ aralığında uç noktalarda maks-min oluşur."
+      ],
+      "lab": {
+        "title": "Desmos Etkileşimli Laboratuvar: f(x) = x Referans Fonksiyonu",
+        "url": "https://www.desmos.com/calculator",
+        "desktopEmbed": true,
+        "mobileLink": true,
+        "activityPrompt": "Desmos ekranına f(x)=x yazın; x<0 ve x>0 bölgelerindeki işaret değişimini ve (0,0) sıfır noktasını inceleyin."
+      },
+      "svgHtml": "<svg viewBox=\"0 0 560 210\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" style=\"max-width:560px;height:auto;display:block;margin:0 auto;\"><rect width=\"560\" height=\"210\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"280\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\">Referans Fonksiyon f(x) = x ve Nitel Özellikleri</text>\n  <line x1=\"120\" y1=\"120\" x2=\"440\" y2=\"120\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/>\n  <line x1=\"280\" y1=\"45\" x2=\"280\" y2=\"195\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/>\n  <line x1=\"190\" y1=\"185\" x2=\"370\" y2=\"55\" stroke=\"#2563eb\" stroke-width=\"3\"/>\n  <circle cx=\"280\" cy=\"120\" r=\"5\" fill=\"#dc2626\"/>\n  <text x=\"385\" y=\"62\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#2563eb\">f(x) = x</text>\n  <text x=\"292\" y=\"138\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#dc2626\">Sıfırı: (0,0)</text>\n  <text x=\"155\" y=\"110\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#64748b\">x &lt; 0: Negatif</text>\n  <text x=\"345\" y=\"110\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#047857\">x &gt; 0: Pozitif</text>\n</svg>",
+      "guidedProblem": {
+        "question": "$f(x) = x$ fonksiyonunun hangi aralıkta negatif değer aldığını ve neden bire bir olduğunu açıklayınız.",
+        "hints": [
+          "$f(x) < 0$ eşitsizliğini $x$ cinsinden yazınız.",
+          "Negatif değerler $x < 0$, yani $(-\\infty, 0)$ aralığındadır.",
+          "Her farklı $x_1 \\neq x_2$ için $f(x_1) \\neq f(x_2)$ olduğundan bire birdir."
+        ],
+        "solution": "$f(x) = x < 0 \\iff x \\in (-\\infty, 0)$ aralığında negatiftir. Farklı her $x_1, x_2$ girdisi farklı çıktılar ürettiği için ($x_1 \\neq x_2 \\Rightarrow f(x_1) \\neq f(x_2)$) fonksiyon bire birdir."
+      },
+      "mission": {
+        "question": "$f(x) = x$ fonksiyonunun sıfırı hangi $x$ değeridir?",
+        "answer": "0",
+        "hint": "$f(x) = 0$ denklemini çözünüz.",
+        "explanation": "$f(x) = x = 0 \\Rightarrow x = 0$ fonksiyonun sıfırıdır."
+      }
+    },
+    {
+      "slideNumber": 6,
+      "outcomeCode": "MAT.9.2.1",
+      "title": "Doğrusal Fonksiyon Dönüşümleri: g(x) = a·f(x ± r) ± k",
+      "layout": "studio",
+      "summaryBullets": [
+        "$a$ katsayısı doğrunun eğimini (değişim oranını) belirler: $a > 0$ ise artan, $a < 0$ ise azalan, $a = 0$ ise sabit fonksiyondur.",
+        "$f(x - r)$ grafiği $r$ birim sağa, $f(x + r)$ ise $r$ birim sola öteler.",
+        "$a\\cdot f(x - r) = ax - ar$ ile $a\\cdot f(x) - r = ax - r$ birbirinden farklıdır; parantez içi yatay ötelemeyi temsil eder."
+      ],
+      "traps": [
+        "$\\frac{2}{5}f(x - 10)$ ile $\\frac{2}{5}f(x) - 10$ ifadelerini karıştırmak! Birincisi $x=10$'da sıfırlanır, ikincisi $x=25$'te sıfırlanır."
+      ],
+      "lab": {
+        "title": "Desmos Etkileşimli Laboratuvar: a, r ve k Sürgüleri",
+        "url": "https://www.desmos.com/calculator",
+        "desktopEmbed": true,
+        "mobileLink": true,
+        "activityPrompt": "g(x)=a*(x-r)+k yazıp a, r, k sürgülerini ekleyin; r ile k arasındaki farkı grafikte gözlemleyin."
+      },
+      "svgHtml": "<svg viewBox=\"0 0 560 210\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" style=\"max-width:560px;height:auto;display:block;margin:0 auto;\"><rect width=\"560\" height=\"210\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"280\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\">Dönüşüm Haritası: g(x) = a·f(x ± r) ± k</text>\n  <rect x=\"35\" y=\"55\" width=\"150\" height=\"115\" rx=\"12\" fill=\"#eff6ff\" stroke=\"#3b82f6\"/>\n  <text x=\"110\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1d4ed8\">a (Eğim)</text>\n  <text x=\"110\" y=\"105\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">a &gt; 0: Artan</text>\n  <text x=\"110\" y=\"125\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">a &lt; 0: Azalan</text>\n  <text x=\"110\" y=\"145\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">|a| büyüdükçe dikleşir</text>\n  <rect x=\"205\" y=\"55\" width=\"150\" height=\"115\" rx=\"12\" fill=\"#ecfdf5\" stroke=\"#10b981\"/>\n  <text x=\"280\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#047857\">x ± r (Yatay)</text>\n  <text x=\"280\" y=\"108\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">f(x - r): r br SAĞA</text>\n  <text x=\"280\" y=\"132\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">f(x + r): r br SOLA</text>\n  <rect x=\"375\" y=\"55\" width=\"150\" height=\"115\" rx=\"12\" fill=\"#fef3c7\" stroke=\"#f59e0b\"/>\n  <text x=\"450\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\">± k (Dikey)</text>\n  <text x=\"450\" y=\"108\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">+ k: k br YUKARI</text>\n  <text x=\"450\" y=\"132\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#334155\">- k: k br AŞAĞI</text>\n</svg>",
+      "guidedProblem": {
+        "question": "Bir sıcaklık sensöründe $(10, 0)$ ve $(35, 10)$ noktalarından geçen doğrusal $T(x)$ fonksiyonunu $f(x)=x$ cinsinden yazınız.",
+        "hints": [
+          "Önce eğimi hesaplayınız: $a = \\frac{10 - 0}{35 - 10} = \\frac{10}{25} = \\frac{2}{5}$.",
+          "$T(10) = 0$ olduğundan yatay öteleme $x - 10$ biçimindedir.",
+          "$T(x) = \\frac{2}{5}f(x - 10) = \\frac{2}{5}x - 4$ kuralını elde ediniz."
+        ],
+        "solution": "Eğim $a = \\frac{10-0}{35-10} = \\frac{2}{5}$'tir. $(10,0)$ noktasından geçtiği için $T(x) = \\frac{2}{5}(x - 10) = \\frac{2}{5}f(x - 10) = \\frac{2}{5}x - 4$ olur."
+      },
+      "mission": {
+        "question": "$T(x) = \\frac{2}{5}(x - 10)$ fonksiyonunda $x = 60$ için çıktı değeri kaçtır?",
+        "answer": "20",
+        "hint": "$x - 10 = 50$ değerini $\\frac{2}{5}$ ile çarpınız.",
+        "explanation": "$T(60) = \\frac{2}{5}(60 - 10) = \\frac{2}{5} \\cdot 50 = 20$."
+      }
+    },
+    {
+      "slideNumber": 7,
+      "outcomeCode": "MAT.9.2.1",
+      "title": "Grafikten Kural Bulma, Sıfır ve İşaret İncelemesi",
+      "layout": "split",
+      "summaryBullets": [
+        "Grafiği $(0, n)$ ve $(m, 0)$ noktalarından geçen doğrunun eğimi $a = \\frac{0 - n}{m - 0} = -\\frac{n}{m}$ ve kuralı $h(x) = ax + n$'dir.",
+        "Grafiğin $x$ ekseninin üstünde kaldığı aralıkta fonksiyon pozitif ($h(x) > 0$), altında kaldığı aralıkta negatiftir ($h(x) < 0$).",
+        "Negatif eğimli bir doğru ($a < 0$) soldan sağa inerek azalır; sıfırından sonra negatif değerler alır."
+      ],
+      "traps": [
+        "Eğim hesabında $(y_2 - y_1) / (x_2 - x_1)$ sırasını ters çevirerek işareti yanlış bulmamaya dikkat ediniz."
+      ],
+      "svgHtml": "<svg viewBox=\"0 0 560 210\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" style=\"max-width:560px;height:auto;display:block;margin:0 auto;\"><rect width=\"560\" height=\"210\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"280\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\">Grafik Okuma: h(x) = -2x + 8 (Eğim, Sıfır ve İşaret)</text>\n  <line x1=\"120\" y1=\"150\" x2=\"450\" y2=\"150\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/>\n  <line x1=\"200\" y1=\"45\" x2=\"200\" y2=\"190\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/>\n  <line x1=\"175\" y1=\"50\" x2=\"355\" y2=\"185\" stroke=\"#dc2626\" stroke-width=\"3\"/>\n  <circle cx=\"200\" cy=\"69\" r=\"5\" fill=\"#1d4ed8\"/>\n  <circle cx=\"308\" cy=\"150\" r=\"5\" fill=\"#1d4ed8\"/>\n  <text x=\"212\" y=\"68\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\">(0, 8)</text>\n  <text x=\"316\" y=\"142\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\">(4, 0)</text>\n  <text x=\"370\" y=\"176\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#dc2626\">x &gt; 4 için h(x) &lt; 0</text>\n</svg>",
+      "guidedProblem": {
+        "question": "Grafiği $(0, 8)$ ve $(4, 0)$ noktalarından geçen $h: \\mathbb{R} \\to \\mathbb{R}$ fonksiyonunun kuralını ve $h(x) < 0$ olduğu aralığı bulunuz.",
+        "hints": [
+          "Eğim $a = \\frac{0 - 8}{4 - 0} = -2$ ve $y$-keseni $n = 8$'dir.",
+          "Kural $h(x) = -2x + 8 = -2f(x) + 8$ olur.",
+          "$-2x + 8 < 0 \\Rightarrow x > 4$ olduğundan negatif aralık $(4, \\infty)$'dur."
+        ],
+        "solution": "$a = -2$ ve $h(0) = 8$ olduğundan $h(x) = -2x + 8$'dir. $x > 4$ için $h(x) < 0$ olduğundan negatif aralık $(4, \\infty)$ olarak bulunur."
+      },
+      "mission": {
+        "question": "$h(x) = -2x + 8$ fonksiyonunun $x = 7$ noktasındaki değeri kaçtır?",
+        "answer": "-6",
+        "hint": "$-2(7) + 8$ işlemini yapınız.",
+        "explanation": "$h(7) = -14 + 8 = -6$."
+      }
+    },
+    {
+      "slideNumber": 8,
+      "outcomeCode": "MAT.9.2.1",
+      "title": "Sınırlı Aralıkta Maks-Min, Görüntü Kümesi ve Bire Birlik",
+      "layout": "split",
+      "summaryBullets": [
+        "Gerçek yaşam problemlerinde tanım kümesi fiziksel sınırlarla $[t_1, t_2]$ kapalı aralığına kısıtlanır (örneğin depo kapasitesi veya batarya dolumu).",
+        "Artan doğrusal fonksiyonda en küçük değer sol uçta, en büyük değer sağ uçta oluşur; azalan fonksiyonda ise tam tersidir.",
+        "Eğimi sıfırdan farklı ($a \\neq 0$) her doğrusal fonksiyon kesin artan veya kesin azalan olduğundan bire birdir."
+      ],
+      "traps": [
+        "Depo tam dolduğunda sürenin durduğunu unutup tanım kümesini $\\mathbb{R}$ yazmayınız; $[0, t_{\\text{maks}}]$ sınırını mutlaka hesaplayınız."
+      ],
+      "svgHtml": "<svg viewBox=\"0 0 560 210\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" style=\"max-width:560px;height:auto;display:block;margin:0 auto;\"><rect width=\"560\" height=\"210\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"280\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\">Sınırlı Aralıkta Maks-Min ve Görüntü Kümesi</text>\n  <line x1=\"100\" y1=\"165\" x2=\"460\" y2=\"165\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/>\n  <line x1=\"140\" y1=\"45\" x2=\"140\" y2=\"185\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/>\n  <line x1=\"140\" y1=\"140\" x2=\"380\" y2=\"65\" stroke=\"#10b981\" stroke-width=\"3.5\"/>\n  <circle cx=\"140\" cy=\"140\" r=\"5.5\" fill=\"#047857\"/>\n  <circle cx=\"380\" cy=\"65\" r=\"5.5\" fill=\"#047857\"/>\n  <line x1=\"380\" y1=\"65\" x2=\"380\" y2=\"165\" stroke=\"#cbd5e1\" stroke-dasharray=\"4 4\"/>\n  <text x=\"150\" y=\"156\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#047857\">Min: (0, 40)</text>\n  <text x=\"390\" y=\"70\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#047857\">Maks: (30, 490)</text>\n  <text x=\"260\" y=\"190\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#334155\">Tanım: [0, 30] → Görüntü: [40, 490]</text>\n</svg>",
+      "guidedProblem": {
+        "question": "İçinde $40\\text{ L}$ su bulunan $490\\text{ L}$ kapasiteli bir depo saatte $15\\text{ L}$ hızla dolduruluyor. $V(t)$ fonksiyonunun tanım ve görüntü kümesini bulunuz.",
+        "hints": [
+          "Fonksiyon kuralı $V(t) = 15t + 40$ olur.",
+          "Tam dolum için $15t + 40 = 490 \\Rightarrow 15t = 450 \\Rightarrow t = 30\\text{ sa.}$ bulunur.",
+          "Tanım kümesi $[0, 30]$, görüntü kümesi $[40, 490]$ olur."
+        ],
+        "solution": "$V(t) = 15t + 40$ kuralında $V(t) = 490 \\Rightarrow t = 30\\text{ sa.}$ çıkar. Tanım kümesi $[0, 30]$, görüntü kümesi $[40, 490]$ olup fonksiyon artan olduğu için bire birdir."
+      },
+      "mission": {
+        "question": "$V(t) = 15t + 40$ fonksiyonu $t = 12\\text{ sa.}$ anında depoda kaç litre su olduğunu gösterir?",
+        "answer": "220",
+        "hint": "$15 \\cdot 12 + 40$ işlemini yapınız.",
+        "explanation": "$V(12) = 180 + 40 = 220\\text{ L}$."
+      }
+    },
+    {
+      "slideNumber": 9,
+      "outcomeCode": "MAT.9.2.2",
+      "title": "Mutlak Değer Fonksiyonu ve x Eksenine Yansıma",
+      "layout": "studio",
+      "summaryBullets": [
+        "$m(x) = |ax + b|$ fonksiyonunun grafiği, $y = ax + b$ doğrusunun $x$ ekseninin altında kalan negatif kısmının $x$ eksenine göre yansıtılmasıyla elde edilir.",
+        "V biçimindeki grafiğin kırılma (tepe) noktası $ax + b = 0 \\Rightarrow x = -\\frac{b}{a}$ sıfır noktasıdır.",
+        "Mutlak değer fonksiyonu $x = -\\frac{b}{a}$ simetri eksenine göre iki farklı $x$ değeri için aynı çıktıyı verdiğinden $\\mathbb{R}$ üzerinde bire bir değildir."
+      ],
+      "traps": [
+        "$m(x) = |ax + b|$ fonksiyonu tepe noktasının solunda azalan, sağında artandır; başında eksi varsa ($-|ax+b|$) kollar aşağı döner."
+      ],
+      "lab": {
+        "title": "Desmos Etkileşimli Laboratuvar: Mutlak Değer Yansıması",
+        "url": "https://www.desmos.com/calculator",
+        "desktopEmbed": true,
+        "mobileLink": true,
+        "activityPrompt": "Aynı ekrana h(x)=x-3 ve m(x)=|x-3| yazın; x<3 bölgesindeki yansımayı ve (3,0) kırılma noktasını inceleyin."
+      },
+      "svgHtml": "<svg viewBox=\"0 0 560 210\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" style=\"max-width:560px;height:auto;display:block;margin:0 auto;\"><rect width=\"560\" height=\"210\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"280\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\">Mutlak Değer: x Eksenine Yansıma (m(x) = |x - 3|)</text>\n  <line x1=\"100\" y1=\"145\" x2=\"460\" y2=\"145\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/>\n  <line x1=\"170\" y1=\"45\" x2=\"170\" y2=\"190\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/>\n  <line x1=\"170\" y1=\"185\" x2=\"280\" y2=\"145\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-dasharray=\"5 5\"/>\n  <polyline points=\"170,105 280,145 390,105\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"3\"/>\n  <circle cx=\"280\" cy=\"145\" r=\"5\" fill=\"#7c3aed\"/>\n  <text x=\"280\" y=\"166\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#6d28d9\">Tepe: (3, 0)</text>\n  <text x=\"215\" y=\"102\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#6d28d9\">Yansıyan kol</text>\n  <text x=\"345\" y=\"102\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#6d28d9\">Artan kol</text>\n</svg>",
+      "guidedProblem": {
+        "question": "$m(x) = |x - 3|$ fonksiyonunun kırılma noktasını, azalan/artan aralıklarını ve bire bir olup olmadığını belirleyiniz.",
+        "hints": [
+          "İçeriyi sıfırlayan değer $x - 3 = 0 \\Rightarrow x = 3$ kırılma noktasıdır.",
+          "$(-\\infty, 3]$ aralığında azalan, $[3, \\infty)$ aralığında artandır.",
+          "$m(2) = 1$ ve $m(4) = 1$ olduğundan bire bir değildir."
+        ],
+        "solution": "Kırılma noktası $(3, 0)$'dır. $(-\\infty, 3]$ aralığında azalan, $[3, \\infty)$ aralığında artandır. $m(2) = m(4) = 1$ olduğundan bire bir değildir."
+      },
+      "mission": {
+        "question": "$m(x) = |2x - 6|$ fonksiyonunun alabileceği en küçük değer kaçtır?",
+        "answer": "0",
+        "hint": "Mutlak değer hiçbir zaman negatif olamaz.",
+        "explanation": "$x = 3$ için $m(3) = |6 - 6| = 0$ en küçük değerdir."
+      }
+    },
+    {
+      "slideNumber": 10,
+      "outcomeCode": "MAT.9.2.2",
+      "title": "Parçalı Fonksiyon Gösterimi ve Sapma Problemleri",
+      "layout": "split",
+      "summaryBullets": [
+        "Kalite kontrolde hedef değer $H$'den mutlak sapma $d(x) = |x - H|$ ile modellenir.",
+        "Kritik nokta $x = H$ olmak üzere parçalı gösterim: $x < H$ iken $d(x) = H - x$, $x \\ge H$ iken $d(x) = x - H$ biçimindedir.",
+        "Sapma $[H - t, H]$ aralığında azalır (hedefe yaklaşılır), $[H, H + t]$ aralığında artar (hedeften uzaklaşılır)."
+      ],
+      "traps": [
+        "Parçalı gösterimde $x < H$ dalında işareti ters çevirip $-(x - H) = H - x$ yazmayı unutmayınız."
+      ],
+      "svgHtml": "<svg viewBox=\"0 0 560 200\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" style=\"max-width:560px;height:auto;display:block;margin:0 auto;\"><rect width=\"560\" height=\"200\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"280\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\">Parçalı Gösterim ve Tolerans: d(x) = |x - 400|</text>\n  <rect x=\"45\" y=\"55\" width=\"215\" height=\"110\" rx=\"12\" fill=\"#fef2f2\" stroke=\"#ef4444\"/>\n  <text x=\"152\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#b91c1c\">x &lt; 400 (Eksik Dolum)</text>\n  <text x=\"152\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">d(x) = 400 - x</text>\n  <text x=\"152\" y=\"132\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#475569\">Azalan aralık → Ekleme yapılır</text>\n  <rect x=\"300\" y=\"55\" width=\"215\" height=\"110\" rx=\"12\" fill=\"#ecfdf5\" stroke=\"#10b981\"/>\n  <text x=\"407\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#047857\">x ≥ 400 (Fazla Dolum)</text>\n  <text x=\"407\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">d(x) = x - 400</text>\n  <text x=\"407\" y=\"132\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" fill=\"#475569\">Artan aralık → Eksiltme yapılır</text>\n</svg>",
+      "guidedProblem": {
+        "question": "Hedef kütlesi $400\\text{ g}$ olan çay kutuları $[380, 420]$ aralığında denetleniyor. $d(x) = |x - 400|$ fonksiyonunu parçalı biçimde yazıp en büyük sapmayı bulunuz.",
+        "hints": [
+          "Kritik nokta $x = 400$'dür.",
+          "$380 \\le x < 400$ için $d(x) = 400 - x$, $400 \\le x \\le 420$ için $d(x) = x - 400$ olur.",
+          "Uç noktalarda $d(380) = d(420) = 20\\text{ g}$ en büyük sapmadır."
+        ],
+        "solution": "$d(x) = \\begin{cases} 400 - x, & 380 \\le x < 400 \\\\ x - 400, & 400 \\le x \\le 420 \\end{cases}$ olup en büyük sapma $20\\text{ g}$'dır."
+      },
+      "mission": {
+        "question": "$d(x) = |x - 400|$ modelinde kütlesi $387\\text{ g}$ olan kutunun hedef kütleden sapması kaç gramdır?",
+        "answer": "13",
+        "hint": "$|387 - 400|$ değerini hesaplayınız.",
+        "explanation": "$d(387) = |387 - 400| = 13\\text{ g}$."
+      }
+    },
+    {
+      "slideNumber": 11,
+      "outcomeCode": "MAT.9.2.3",
+      "title": "Maliyet, Gelir ve Kâr Eşitsizlikleri",
+      "layout": "split",
+      "summaryBullets": [
+        "Toplam maliyet fonksiyonu $M(x) = \\text{Sabit Gider} + (\\text{Birim Maliyet}) \\cdot x$ ve toplam gelir fonksiyonu $G(x) = (\\text{Birim Satış Fiyatı}) \\cdot x$ ile kurulur.",
+        "Başa baş noktası $G(x) = M(x)$ denkleminin çözümüdür; bu noktada kâr sıfırdır.",
+        "Kâra geçme koşulu $G(x) > M(x)$ eşitsizliğidir; ürün adedi tam sayı olduğundan sınır değerin bir üst tam sayısı alınır."
+      ],
+      "traps": [
+        "$x > 400$ eşitsizliğinde kâra geçmek için en az $400$ değil, $401$ adet ürün satılması gerektiğini unutmayınız ($x = 400$ kâr değil, başa baş noktasıdır)."
+      ],
+      "svgHtml": "<svg viewBox=\"0 0 560 210\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" style=\"max-width:560px;height:auto;display:block;margin:0 auto;\"><rect width=\"560\" height=\"210\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"280\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\">Maliyet - Gelir - Kâr Analizi (Başa Baş Noktası)</text>\n  <line x1=\"90\" y1=\"168\" x2=\"470\" y2=\"168\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/>\n  <line x1=\"120\" y1=\"45\" x2=\"120\" y2=\"185\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/>\n  <line x1=\"120\" y1=\"138\" x2=\"430\" y2=\"78\" stroke=\"#ef4444\" stroke-width=\"2.5\"/>\n  <line x1=\"120\" y1=\"168\" x2=\"430\" y2=\"55\" stroke=\"#10b981\" stroke-width=\"2.5\"/>\n  <circle cx=\"296\" cy=\"104\" r=\"5.5\" fill=\"#1d4ed8\"/>\n  <text x=\"305\" y=\"122\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1d4ed8\">Başa Baş (x = 400)</text>\n  <text x=\"435\" y=\"58\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#047857\">G(x)=60x</text>\n  <text x=\"435\" y=\"84\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#b91c1c\">M(x)=8000+40x</text>\n</svg>",
+      "guidedProblem": {
+        "question": "Aylık $8\\,000\\text{ TL}$ sabit gideri ve birim maliyeti $40\\text{ TL}$ olan bir defter atölyesi her defteri $60\\text{ TL}$'ye satıyor. Kâra geçmek için en az kaç defter satılmalıdır?",
+        "hints": [
+          "$M(x) = 8\\,000 + 40x$ ve $G(x) = 60x$ fonksiyonlarını yazınız.",
+          "$G(x) > M(x) \\Rightarrow 60x > 8\\,000 + 40x$ eşitsizliğini kurunuz.",
+          "$20x > 8\\,000 \\Rightarrow x > 400$ olduğundan en az $401$ defter gerekir."
+        ],
+        "solution": "$60x > 8\\,000 + 40x \\Rightarrow 20x > 8\\,000 \\Rightarrow x > 400$. Kâra geçmek için en az $401\\text{ adet}$ defter satılmalıdır."
+      },
+      "mission": {
+        "question": "Birim maliyeti $200\\text{ TL}$ olan bir ürün $\\%25$ kârla kaç TL'ye satılır?",
+        "answer": "250",
+        "hint": "$200 + 200 \\cdot 0{,}25$ işlemini yapınız.",
+        "explanation": "$200 \\cdot 1{,}25 = 250\\text{ TL}$."
+      }
+    },
+    {
+      "slideNumber": 12,
+      "outcomeCode": "MAT.9.2.3",
+      "title": "İki Doğrusal Fonksiyonun Kesişimi ve Aralık Analizi",
+      "layout": "studio",
+      "summaryBullets": [
+        "Aynı yönde hareket eden iki aracın konumları $x_A(t) = v_A t$ ve $x_B(t) = d_0 + v_B t$ doğrusal fonksiyonlarıyla gösterilir.",
+        "İki doğrunun kesişim noktası, arkadaki hızlı aracın öndeki araca yetiştiği zamanı ve konumu verir.",
+        "Belirli bir $D$ mesafesindeki kontrol noktasını hızlı aracın geçip yavaş aracın henüz geçmediği zaman aralığı $(t_A, t_B)$ açık aralığıdır."
+      ],
+      "traps": [
+        "Yetişme anından sonra aradaki mesafe farkını hesaplarken hızlı aracın konumundan yavaş aracın konumunu çıkarınız: $x_A(t) - x_B(t) = \\Delta x$."
+      ],
+      "lab": {
+        "title": "Desmos Etkileşimli Laboratuvar: İki Hareketli Grafiği",
+        "url": "https://www.desmos.com/calculator",
+        "desktopEmbed": true,
+        "mobileLink": true,
+        "activityPrompt": "y=80x ve y=120+50x doğrularını çizin; (4, 320) kesişim noktasını ve y=400 yatay doğrusunu kestiği anları gözlemleyin."
+      },
+      "svgHtml": "<svg viewBox=\"0 0 560 210\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" style=\"max-width:560px;height:auto;display:block;margin:0 auto;\"><rect width=\"560\" height=\"210\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"280\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\">İki Hareketli Kesişimi ve Aralık Analizi</text>\n  <line x1=\"90\" y1=\"168\" x2=\"470\" y2=\"168\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/>\n  <line x1=\"120\" y1=\"45\" x2=\"120\" y2=\"185\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/>\n  <line x1=\"120\" y1=\"168\" x2=\"400\" y2=\"55\" stroke=\"#2563eb\" stroke-width=\"2.5\"/>\n  <line x1=\"120\" y1=\"130\" x2=\"430\" y2=\"68\" stroke=\"#f59e0b\" stroke-width=\"2.5\"/>\n  <circle cx=\"272\" cy=\"100\" r=\"5.5\" fill=\"#0f172a\"/>\n  <text x=\"280\" y=\"118\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">Yetişme: (4 sa., 320 km)</text>\n  <text x=\"405\" y=\"58\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">A: 80t</text>\n  <text x=\"435\" y=\"74\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#b45309\">B: 120+50t</text>\n</svg>",
+      "guidedProblem": {
+        "question": "$A$ aracı $80\\text{ km/sa.}$ hızla başlangıçtan, $B$ aracı $50\\text{ km/sa.}$ hızla $120\\text{ km}$ önden aynı anda hareket ediyor. $A$ aracı $B$'nin $90\\text{ km}$ önüne kaçıncı saatte geçer?",
+        "hints": [
+          "Konum fonksiyonları: $x_A(t) = 80t$ ve $x_B(t) = 120 + 50t$.",
+          "$x_A(t) - x_B(t) = 90$ denklemini kurunuz.",
+          "$30t - 120 = 90 \\Rightarrow 30t = 210 \\Rightarrow t = 7\\text{ sa.}$ bulunur."
+        ],
+        "solution": "$80t - (120 + 50t) = 90 \\Rightarrow 30t - 120 = 90 \\Rightarrow 30t = 210 \\Rightarrow t = 7\\text{ sa.}$"
+      },
+      "mission": {
+        "question": "$x_A(t)=80t$ ve $x_B(t)=120+50t$ için iki araç kaçıncı saatte yan yana gelir?",
+        "answer": "4",
+        "hint": "$80t = 120 + 50t$ denklemini çözünüz.",
+        "explanation": "$30t = 120 \\Rightarrow t = 4\\text{ sa.}$"
+      }
+    }
+  ],
+  "quickFoundation": [
+    {
+      "outcomeCode": "MAT.9.1.3",
+      "title": "Sayı Kümeleri, Sıralama ve Arada Olma",
+      "coreIdea": "Doğal ve tam sayılarda ardışık elemanlar arasında boşluk vardır; rasyonel ve gerçek sayılarda ise her iki sayı arasında sonsuz sayı bulunur.",
+      "keyFormulas": [
+        "$\\mathbb{N} \\subset \\mathbb{Z} \\subset \\mathbb{Q} \\subset \\mathbb{R}$",
+        "$p < q \\Rightarrow p < \\frac{p+q}{2} < q$"
+      ],
+      "thinkingSteps": [
+        "Önermenin hangi sayı kümesi için verildiğini kontrol et.",
+        "Yanlış bir iddiayı çürütmek için tek bir somut karşıt örnek seç.",
+        "Rasyonel veya gerçek sayılarda arada olma ispatı için $m = \\frac{p+q}{2}$ ortalamasını kur."
+      ]
+    },
+    {
+      "outcomeCode": "MAT.9.1.4",
+      "title": "Cebirsel Özdeşlikler ve Geometrik Alan İspatı",
+      "coreIdea": "Tam kare ve iki kare farkı özdeşlikleri hem dağılma özelliğiyle cebirsel olarak hem de kare-dikdörtgen alanlarıyla geometrik olarak doğrulanır.",
+      "keyFormulas": [
+        "$(a \\pm b)^2 = a^2 \\pm 2ab + b^2$",
+        "$a^2 - b^2 = (a-b)(a+b)$"
+      ],
+      "thinkingSteps": [
+        "Parantez karelerini açarken ortadaki $2ab$ teriminin işaretini denetle.",
+        "Çıkarma işleminde eksi işaretini ikinci parantezin tüm terimlerine dağıt.",
+        "Alan ispatında büyük karenin alanını alt parçalara ayırarak eşitle."
+      ]
+    },
+    {
+      "outcomeCode": "MAT.9.2.1",
+      "title": "Doğrusal Fonksiyonlar ve Nitel Özellikler",
+      "coreIdea": "Her doğrusal fonksiyon $f(x)=x$ referans fonksiyonunun ölçekleme ($a$) ve öteleme ($r, k$) dönüşümleriyle üretilir.",
+      "keyFormulas": [
+        "$g(x) = a \\cdot f(x \\pm r) \\pm k$",
+        "$a = \\frac{y_2 - y_1}{x_2 - x_1}$"
+      ],
+      "thinkingSteps": [
+        "Tablo veya grafikten iki nokta seçip eğimi ($a$) hesapla.",
+        "Başlangıç değerini veya sıfır noktasını kullanarak fonksiyon kuralını yaz.",
+        "Tanım kümesinin sınırlı olup olmadığına göre maks-min, işaret ve bire birliği yorumla."
+      ]
+    },
+    {
+      "outcomeCode": "MAT.9.2.2",
+      "title": "Mutlak Değer Fonksiyonu ve Parçalı Gösterim",
+      "coreIdea": "$m(x) = |ax+b|$ grafiği, doğrunun negatif kısmının $x$ eksenine yansımasıdır ve kritik noktada yön değiştirir.",
+      "keyFormulas": [
+        "$m(x) = |x - H|$",
+        "$x < H \\Rightarrow H - x,\\quad x \\ge H \\Rightarrow x - H$"
+      ],
+      "thinkingSteps": [
+        "Mutlak değerin içini sıfır yapan kritik noktayı bul.",
+        "Kritik noktanın solunda ve sağında artan/azalan davranışı belirle.",
+        "İşaret değişimine göre parçalı fonksiyon dallarını açıkça yaz."
+      ]
+    },
+    {
+      "outcomeCode": "MAT.9.2.3",
+      "title": "Doğrusal Fonksiyonlarla Denklem ve Eşitsizlikler",
+      "coreIdea": "Maliyet-gelir ve hareket problemlerinde iki doğrusal fonksiyonun eşitliği kesişim anını, eşitsizliği ise üstünlük aralığını verir.",
+      "keyFormulas": [
+        "$G(x) > M(x)$ (Kâr Koşulu)",
+        "$x_A(t) - x_B(t) = \\Delta x$"
+      ],
+      "thinkingSteps": [
+        "Sabit ve değişken bileşenleri ayırarak her iki doğrusal fonksiyonu kur.",
+        "Eşitlik veya eşitsizlik koşulunu tek değişkene indirgeyip çöz.",
+        "Bulduğun sonucu tam sayı veya açık/kapalı aralık bağlamında yorumla."
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "P1",
+      "outcomeCode": "MAT.9.1.3",
+      "title": "Kalıp 1: Karşıt Örnek ve Arada Olma İspatı",
+      "thinkingSteps": [
+        "Doğal veya tam sayılarda iddiayı çürütmek için ardışık iki sayı seç.",
+        "Rasyonel sayılarda $p < q$ için eşitsizliğin her iki yanına önce $p$, sonra $q$ ekle.",
+        "İki sonucu $2$'ye bölerek $p < \\frac{p+q}{2} < q$ zincirini tamamla."
+      ],
+      "guidedProblem": {
+        "question": "$11$ ve $12$ doğal sayıları arasında doğal sayı olmadığını belirtip, genel $p < q$ rasyonel sayıları arasında $\\frac{p+q}{2}$ bulunduğunu gösteriniz.",
+        "hints": [
+          "$11$ ve $12$ ardışık doğal sayılardır; aralarında başka doğal sayı yoktur.",
+          "$p < q$ eşitsizliğine $p$ eklenince $2p < p+q \\Rightarrow p < \\frac{p+q}{2}$ elde edilir.",
+          "$p < q$ eşitsizliğine $q$ eklenince $p+q < 2q \\Rightarrow \\frac{p+q}{2} < q$ elde edilir."
+        ],
+        "solution": "$11$ ile $12$ arasında doğal sayı olmadığından $\\mathbb{N}$'de arada olma özelliği yoktur. $p, q \\in \\mathbb{Q}$ için $p < \\frac{p+q}{2} < q$ ve $\\frac{p+q}{2} \\in \\mathbb{Q}$ olduğundan $\\mathbb{Q}$'da bu özellik sağlanır."
+      },
+      "similarProblem": {
+        "question": "$\\frac{2}{5}$ ve $\\frac{3}{5}$ rasyonel sayılarının tam ortasındaki rasyonel sayı nedir?",
+        "answer": "0,5",
+        "unit": "",
+        "solution": "$\\frac{\\frac{2}{5}+\\frac{3}{5}}{2} = \\frac{1}{2} = 0{,}5$."
+      }
+    },
+    {
+      "id": "P2",
+      "outcomeCode": "MAT.9.1.4",
+      "title": "Kalıp 2: Özdeşliğin Cebirsel ve Alan İspatı",
+      "thinkingSteps": [
+        "İki tam kare açılımını ayrı ayrı yazıp eksi işaretini paranteze dağıt.",
+        "Benzer terimleri sadeleştirerek sağ taraftaki çarpım ifadesine ulaş.",
+        "Geometrik modelde büyük kare alanından iç kare alanını çıkarıp dikdörtgenlere eşitle."
+      ],
+      "guidedProblem": {
+        "question": "$a > 2b > 0$ için $(a+2b)^2 - (a-2b)^2 = 8ab$ özdeşliğini doğrulayınız.",
+        "hints": [
+          "$(a+2b)^2 = a^2 + 4ab + 4b^2$ ve $(a-2b)^2 = a^2 - 4ab + 4b^2$.",
+          "Fark: $4ab - (-4ab) = 8ab$.",
+          "Geometrik olarak $4$ adet $a \\times 2b$ dikdörtgeninin toplam alanı $8ab$'dir."
+        ],
+        "solution": "Cebirsel fark $8ab$ verir; geometrik olarak kenarı $a+2b$ olan kareden kenarı $a-2b$ olan iç kare çıkarılınca $4$ eş $2ab$ alanlı dikdörtgen kalır."
+      },
+      "similarProblem": {
+        "question": "$(p + 4r)^2 - (p - 4r)^2$ özdeşliği $k \\cdot pr$ biçiminde yazılırsa $k$ kaç olur?",
+        "answer": "16",
+        "unit": "",
+        "solution": "$8pr - (-8pr) = 16pr \\Rightarrow k = 16$."
+      }
+    },
+    {
+      "id": "P3",
+      "outcomeCode": "MAT.9.2.1",
+      "title": "Kalıp 3: Tablodan Doğrusal Model, Tanım Kümesi ve Bire Birlik",
+      "thinkingSteps": [
+        "Tablodaki iki sıralı ikiliden değişim oranını (eğimi) bul.",
+        "Eğimi kullanarak $t = 0$ başlangıç değerini ve fonksiyon kuralını oluştur.",
+        "Kapasite sınırını eşitleyip tanım kümesini bul; artan/azalan durumdan bire birliği gerekçelendir."
+      ],
+      "guidedProblem": {
+        "question": "Kapasitesi $490\\text{ L}$ olan bir su deposunda $t=2\\text{ sa.}$ anında $70\\text{ L}$, $t=6\\text{ sa.}$ anında $130\\text{ L}$ su vardır. $V(t)$ kuralını ve tanım kümesini bulunuz.",
+        "hints": [
+          "Eğim $a = \\frac{130 - 70}{6 - 2} = 15\\text{ L/sa.}$ olur.",
+          "$V(0) = 70 - 15(2) = 40\\text{ L} \\Rightarrow V(t) = 15t + 40$.",
+          "$15t + 40 = 490 \\Rightarrow t = 30\\text{ sa.}$ olduğundan tanım kümesi $[0, 30]$'dur."
+        ],
+        "solution": "$V(t) = 15f(t) + 40 = 15t + 40$, tanım kümesi $[0, 30]$ ve $a = 15 > 0$ (artan) olduğundan bire birdir."
+      },
+      "similarProblem": {
+        "question": "$V(t) = 15t + 40$ deposu kaçıncı saatte $340\\text{ L}$ seviyesine ulaşır?",
+        "answer": "20",
+        "unit": "sa.",
+        "solution": "$15t + 40 = 340 \\Rightarrow 15t = 300 \\Rightarrow t = 20\\text{ sa.}$"
+      }
+    },
+    {
+      "id": "P4",
+      "outcomeCode": "MAT.9.2.1",
+      "title": "Kalıp 4: Dönüşüm Hatasını Düzeltme ve Görüntü Kümesi",
+      "thinkingSteps": [
+        "Verilen iki noktadan doğru eğimi ve $x$-kesenini (yatay ötelemeyi) hesapla.",
+        "Öğrencinin formülünde bir test noktası yerine koyarak hatayı kanıtla.",
+        "Verilen kapalı tanım aralığının uç değerlerini doğru kuralda yerine koyarak görüntü kümesini yaz."
+      ],
+      "guidedProblem": {
+        "question": "$(10, 0)$ ve $(35, 10)$ noktalarından geçen $T(x)$ için bir öğrenci $\\frac{2}{5}f(x) - 10$ yazıyor. Hatayı düzeltip $[-15, 60]$ için görüntü kümesini bulunuz.",
+        "hints": [
+          "Eğim $\\frac{10-0}{35-10} = \\frac{2}{5}$ ve doğru kural $T(x) = \\frac{2}{5}f(x-10) = \\frac{2}{5}x - 4$'tür.",
+          "Öğrencinin kuralı $x=10$'da $-6 \\neq 0$ verir (yatay öteleme yerine dikey öteleme yapmıştır).",
+          "$T(-15) = -10$ ve $T(60) = 20$ olduğundan görüntü kümesi $[-10, 20]$'dir."
+        ],
+        "solution": "Doğru kural $T(x) = \\frac{2}{5}(x - 10)$ olup $[-15, 60]$ aralığındaki görüntü kümesi $[-10, 20]$'dir."
+      },
+      "similarProblem": {
+        "question": "$T(x) = \\frac{2}{5}(x - 10)$ fonksiyonu için $T(-5)$ değeri kaçtır?",
+        "answer": "-6",
+        "unit": "",
+        "solution": "$T(-5) = \\frac{2}{5}(-15) = -6$."
+      }
+    },
+    {
+      "id": "P5",
+      "outcomeCode": "MAT.9.2.1",
+      "title": "Kalıp 5: Grafikten Nitel Özellikler ve İşaret Analizi",
+      "thinkingSteps": [
+        "Eksenleri kesen noktalardan eğimi ve $y$-kesenini oku.",
+        "Fonksiyonun sıfırına göre $x$ ekseninin üstünde ve altında kalan aralıkları belirle.",
+        "Tanım kümesi $\\mathbb{R}$ ise maks/min olmadığını ve $a \\neq 0$ ise bire bir olduğunu vurgula."
+      ],
+      "guidedProblem": {
+        "question": "$(0, 8)$ ve $(4, 0)$ noktalarından geçen $h: \\mathbb{R} \\to \\mathbb{R}$ fonksiyonunun kuralını, negatif olduğu aralığı ve maks/min durumunu inceleyiniz.",
+        "hints": [
+          "$a = \\frac{0-8}{4-0} = -2 \\Rightarrow h(x) = -2x + 8$.",
+          "$-2x + 8 < 0 \\Rightarrow x > 4$, yani $(4, \\infty)$.",
+          "Tanım kümesi $\\mathbb{R}$ olduğu için en büyük veya en küçük değer yoktur; bire birdir."
+        ],
+        "solution": "$h(x) = -2x + 8$, negatif aralık $(4, \\infty)$, maks/min yoktur ve fonksiyon bire birdir."
+      },
+      "similarProblem": {
+        "question": "$(0, 10)$ ve $(5, 0)$ noktalarından geçen doğrunun eğimi kaçtır?",
+        "answer": "-2",
+        "unit": "",
+        "solution": "$a = \\frac{0 - 10}{5 - 0} = -2$."
+      }
+    },
+    {
+      "id": "P6",
+      "outcomeCode": "MAT.9.2.2",
+      "title": "Kalıp 6: Mutlak Değer Grafiği, Yorum ve Parçalı Gösterim",
+      "thinkingSteps": [
+        "Hata doğrusunun negatif kısmını $x$ eksenine yansıtarak V biçimli grafiği çiz.",
+        "Kritik noktanın solunda azalan, sağında artan davranışı problem bağlamıyla ilişkilendir.",
+        "İki dalı kritik noktaya göre parçalı fonksiyon olarak yaz."
+      ],
+      "guidedProblem": {
+        "question": "$[380, 420]$ aralığında $d(x) = |x - 400|$ sapma fonksiyonunun artan/azalan aralıklarını ve parçalı biçimini yazınız.",
+        "hints": [
+          "Kritik nokta $x = 400$'dür.",
+          "$[380, 400]$ aralığında azalan (ekleme), $[400, 420]$ aralığında artandır (eksiltme).",
+          "$x < 400$ için $400 - x$, $x \\ge 400$ için $x - 400$ yazılır."
+        ],
+        "solution": "$[380, 400]$'de azalan, $[400, 420]$'de artandır; $d(x) = 400 - x$ ($380 \\le x < 400$) ve $d(x) = x - 400$ ($400 \\le x \\le 420$)."
+      },
+      "similarProblem": {
+        "question": "$[380, 420]$ aralığında $d(x) = |x - 400|$ fonksiyonunun alabileceği en büyük değer kaç gramdır?",
+        "answer": "20",
+        "unit": "g",
+        "solution": "$d(380) = d(420) = 20\\text{ g}$."
+      }
+    },
+    {
+      "id": "P7",
+      "outcomeCode": "MAT.9.2.3",
+      "title": "Kalıp 7: Maliyet-Gelir-Kâr Eşitsizliği",
+      "thinkingSteps": [
+        "Yüzde kâr oranını kullanarak birim satış fiyatını hesapla.",
+        "Sabit gider + değişken maliyet ile $M(x)$, satış fiyatı ile $G(x)$ fonksiyonlarını yaz.",
+        "$G(x) > M(x)$ eşitsizliğini çözüp en küçük tam sayı değerini belirle."
+      ],
+      "guidedProblem": {
+        "question": "Sabit gideri $8\\,000\\text{ TL}$, birim maliyeti $40\\text{ TL}$ olan bir ürün $\\%50$ kârla satılıyor. Kâra geçmek için en az kaç adet satılmalıdır?",
+        "hints": [
+          "Satış fiyatı $40 \\cdot 1{,}50 = 60\\text{ TL}$.",
+          "$M(x) = 8\\,000 + 40x$, $G(x) = 60x$.",
+          "$60x > 8\\,000 + 40x \\Rightarrow x > 400 \\Rightarrow 401\\text{ adet}$."
+        ],
+        "solution": "$20x > 8\\,000 \\Rightarrow x > 400$ olduğundan en az $401\\text{ adet}$ satılmalıdır."
+      },
+      "similarProblem": {
+        "question": "Sabit gideri $6\\,000\\text{ TL}$, birim maliyeti $100\\text{ TL}$ ve satış fiyatı $130\\text{ TL}$ olan işletmenin başa baş noktası kaç adettir?",
+        "answer": "200",
+        "unit": "adet",
+        "solution": "$130x = 6\\,000 + 100x \\Rightarrow 30x = 6\\,000 \\Rightarrow x = 200\\text{ adet}$."
+      }
+    },
+    {
+      "id": "P8",
+      "outcomeCode": "MAT.9.2.3",
+      "title": "Kalıp 8: İki Hareketli Kesişimi ve Kontrol Noktası Aralığı",
+      "thinkingSteps": [
+        "Hız ve başlangıç mesafesine göre iki hareketlinin konum fonksiyonlarını yaz.",
+        "Mesafe farkı koşulunu denklem olarak kurup $t$ süresini bul.",
+        "Verilen kontrol mesafesini her iki fonksiyona eşitleyerek geçiş sürelerini bul ve açık aralığı yaz."
+      ],
+      "guidedProblem": {
+        "question": "$x_A(t) = 80t$ ve $x_B(t) = 120 + 50t$ araçlarının $400\\text{ km}$'deki noktayı $A$'nın geçip $B$'nin henüz geçmediği zaman aralığını bulunuz.",
+        "hints": [
+          "$A$ için $80t = 400 \\Rightarrow t = 5\\text{ sa.}$",
+          "$B$ için $120 + 50t = 400 \\Rightarrow 50t = 280 \\Rightarrow t = 5{,}6\\text{ sa.}$",
+          "İstenen aralık $5 < t < 5{,}6$, yani $(5,\\; 5{,}6)$ olur."
+        ],
+        "solution": "$A$ aracı $5.\\text{ saatte}$, $B$ aracı $5{,}6.\\text{ saatte}$ geçer; istenen zaman aralığı $(5,\\; 5{,}6)$'dır."
+      },
+      "similarProblem": {
+        "question": "$x_A(t) = 80t$ aracı $480\\text{ km}$'deki istasyona kaçıncı saatte ulaşır?",
+        "answer": "6",
+        "unit": "sa.",
+        "solution": "$80t = 480 \\Rightarrow t = 6\\text{ sa.}$"
+      }
+    }
+  ]
+}
