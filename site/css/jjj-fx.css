@@ -569,3 +569,54 @@ html, body { max-width: 100vw; overflow-x: hidden; }
 @keyframes avScratchHead { 0%,100% { transform: rotate(0); } 30%,70% { transform: rotate(-148deg); } }
 @keyframes avAngryShake { 0%,100% { transform: translateX(0); } 25% { transform: translateX(-4px); } 75% { transform: translateX(4px); } }
 @keyframes avStomp { 0%,100% { transform: translateY(0); } 45% { transform: translateY(-7px) rotate(-14deg); } }
+
+
+/* JJJ v2.5 INTERACTIVE AVATAR CARDS (NO BG CIRCLE + CONTINUOUS WIGGLE + HOVER GLOW/SMILE) */
+.jjj-av-card-stage {
+  display: inline-flex; align-items: center; justify-content: center;
+  background: transparent !important; border: none !important;
+  transition: transform 0.22s ease, filter 0.22s ease;
+}
+.jjj-av-card-stage .av-svg { overflow: visible; }
+.jjj-av-card-stage .av-rig { transform-origin: 32px 62px; animation: avGentleWobble 2.4s ease-in-out infinite; }
+.jjj-av-card-stage .av-arm-l { transform-origin: 18px 38px; animation: avArmSwayL 2.2s ease-in-out infinite; }
+.jjj-av-card-stage .av-arm-r { transform-origin: 46px 38px; animation: avArmSwayR 2.2s ease-in-out infinite; }
+.jjj-av-card-stage .av-eyes { transform-origin: 32px 20.5px; animation: avBlink 4.4s infinite; }
+.jjj-av-card-stage .av-tail { transform-origin: 44px 48px; animation: avTailWag 1.8s ease-in-out infinite; }
+
+/* Hover on avatar card: glow + scale + big smile + wave! */
+button[data-av]:hover .jjj-av-card-stage,
+button[data-pick-av]:hover .jjj-av-card-stage,
+.hero-avatar-box:hover .jjj-av-card-stage {
+  transform: scale(1.13) translateY(-3px);
+  filter: drop-shadow(0 0 13px rgba(59, 130, 246, 0.78));
+}
+button[data-av]:hover .av-mouth-normal,
+button[data-pick-av]:hover .av-mouth-normal,
+.hero-avatar-box:hover .av-mouth-normal { opacity: 0; }
+button[data-av]:hover .av-mouth-happy,
+button[data-pick-av]:hover .av-mouth-happy,
+.hero-avatar-box:hover .av-mouth-happy { opacity: 1; }
+button[data-av]:hover .av-blush,
+button[data-pick-av]:hover .av-blush,
+.hero-avatar-box:hover .av-blush { opacity: 0.95; }
+button[data-av]:hover .av-arm-r,
+button[data-pick-av]:hover .av-arm-r { animation: avWave 0.9s ease-in-out infinite; }
+
+/* Selected celebration animations on card stage */
+.jjj-av-card-stage.av-hop-chaos .av-rig { animation: avHopChaos 0.85s cubic-bezier(.22,1,.36,1) !important; }
+.jjj-av-card-stage.av-react-ecstatic .av-rig { animation: avJoyJump 0.42s ease-in-out 3 !important; }
+.jjj-av-card-stage.av-react-ecstatic .av-arm-l { animation: avCheerL 0.42s ease-in-out 3 !important; }
+.jjj-av-card-stage.av-react-ecstatic .av-arm-r { animation: avCheerR 0.42s ease-in-out 3 !important; }
+.jjj-av-card-stage.av-react-ecstatic .av-mouth-normal,
+.jjj-av-card-stage.av-hop-chaos .av-mouth-normal,
+.jjj-av-card-stage.av-react-happy .av-mouth-normal { opacity: 0; }
+.jjj-av-card-stage.av-react-ecstatic .av-mouth-happy,
+.jjj-av-card-stage.av-hop-chaos .av-mouth-happy,
+.jjj-av-card-stage.av-react-happy .av-mouth-happy { opacity: 1; }
+.jjj-av-card-stage.av-react-happy .av-rig { animation: avJoyJump 0.46s ease-in-out 2 !important; }
+
+@keyframes avGentleWobble {
+  0%, 100% { transform: translateY(0) rotate(-2deg); }
+  50% { transform: translateY(-2.5px) rotate(2deg); }
+}

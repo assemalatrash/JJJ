@@ -208,69 +208,93 @@
   }
 
   /* ==========================================================================
-     FULL-BODY ARTICULATED SVG AVATAR ABOVE SLIDE NUMBERS (NO TEXT BUBBLE)
+     UNIFIED TRANSPARENT FULL-BODY ARTICULATED SVG AVATARS + MOUSE EYE-TRACKING
      ========================================================================== */
+  function normalizeAvatarKey(rawId) {
+    const raw = String(rawId || "").toLowerCase();
+    if (raw.includes("astro") || raw.includes("🚀")) return "av_astronaut";
+    if (raw.includes("scientist") || raw.includes("🔬")) return "av_scientist";
+    if (raw.includes("inventor") || raw.includes("🔧")) return "av_inventor";
+    if (raw.includes("owl") || raw.includes("🦉")) return "av_owl";
+    if (raw.includes("fox") || raw.includes("🦊")) return "av_fox";
+    if (raw.includes("robot") || raw.includes("🤖")) return "av_robot";
+    if (raw.includes("explorer") || raw.includes("🧭") || raw.includes("dino")) return "av_explorer";
+    if (raw.includes("star") || raw.includes("🌟") || raw.includes("champ")) return "av_star";
+    return "av_astronaut";
+  }
+
   function getStudentAvatarId() {
     try {
       let raw = "";
       if (global.AssemEngine && typeof global.AssemEngine.getProfile === "function") {
         const p = global.AssemEngine.getProfile();
-        raw = String((p && (p.avatarId || p.avatar)) || "").toLowerCase();
+        raw = String((p && (p.avatarId || p.avatar)) || "");
       }
       if (!raw) {
         const stored = localStorage.getItem("assem_profile_v1") || localStorage.getItem("jjj_profile_v1") || "";
         if (stored) {
           const p = JSON.parse(stored);
-          raw = String((p && (p.avatarId || p.avatar)) || "").toLowerCase();
+          raw = String((p && (p.avatarId || p.avatar)) || "");
         }
       }
-      if (raw.includes("owl") || raw.includes("🦉")) return "owl";
-      if (raw.includes("robot") || raw.includes("🤖")) return "robot";
-      if (raw.includes("astro") || raw.includes("🚀")) return "astro";
-      if (raw.includes("scientist") || raw.includes("🔬")) return "panda";
-      if (raw.includes("inventor") || raw.includes("🔧")) return "lion";
-      if (raw.includes("explorer") || raw.includes("🧭")) return "dino";
-      if (raw.includes("star") || raw.includes("🌟")) return "bunny";
-      if (raw.includes("cat") || raw.includes("🐱")) return "cat";
-      if (raw.includes("fox") || raw.includes("🦊")) return "fox";
+      if (raw) return normalizeAvatarKey(raw);
     } catch (_) {}
-    return "fox";
+    return "av_astronaut";
   }
 
-  function buildFullBodyAvatarSVG(kind) {
-    const palettes = {
-      fox:   { body: "#f97316", belly: "#fff7ed", head: "#fb923c", ear: "#ea580c", earIn: "#fed7aa", limb: "#ea580c", foot: "#7c2d12", cheek: "#fda4af", extra: "fox" },
-      cat:   { body: "#f59e0b", belly: "#fef3c7", head: "#fbbf24", ear: "#d97706", earIn: "#fde68a", limb: "#d97706", foot: "#92400e", cheek: "#fda4af", extra: "cat" },
-      owl:   { body: "#7c3aed", belly: "#ede9fe", head: "#8b5cf6", ear: "#6d28d9", earIn: "#ddd6fe", limb: "#6d28d9", foot: "#f59e0b", cheek: "#f9a8d4", extra: "owl" },
-      robot: { body: "#0ea5e9", belly: "#e0f2fe", head: "#38bdf8", ear: "#0284c7", earIn: "#bae6fd", limb: "#0284c7", foot: "#0f172a", cheek: "#67e8f9", extra: "robot" },
-      astro: { body: "#e2e8f0", belly: "#ffffff", head: "#f8fafc", ear: "#2563eb", earIn: "#93c5fd", limb: "#cbd5e1", foot: "#1e40af", cheek: "#fda4af", extra: "astro" },
-      panda: { body: "#f8fafc", belly: "#ffffff", head: "#ffffff", ear: "#0f172a", earIn: "#334155", limb: "#0f172a", foot: "#0f172a", cheek: "#fda4af", extra: "panda" },
-      lion:  { body: "#eab308", belly: "#fef9c3", head: "#facc15", ear: "#b45309", earIn: "#fde047", limb: "#ca8a04", foot: "#854d0e", cheek: "#fda4af", extra: "lion" },
-      dino:  { body: "#10b981", belly: "#d1fae5", head: "#34d399", ear: "#059669", earIn: "#a7f3d0", limb: "#059669", foot: "#065f46", cheek: "#fda4af", extra: "dino" },
-      bunny: { body: "#ec4899", belly: "#fce7f3", head: "#f472b6", ear: "#db2777", earIn: "#fbcfe8", limb: "#db2777", foot: "#9d174d", cheek: "#fda4af", extra: "bunny" }
-    };
-    const c = palettes[kind] || palettes.fox;
+  function buildFullBodyAvatarSVG(avatarId, sizePx) {
+    const kind = normalizeAvatarKey(avatarId);
+    const w = Number(sizePx || 56);
+    const h = Math.round(w * 1.14);
 
-    let ears = `<polygon points="18,16 14,3 27,11" fill="${c.ear}"/><polygon points="19,14 17,7 24,12" fill="${c.earIn}"/><polygon points="46,16 50,3 37,11" fill="${c.ear}"/><polygon points="45,14 47,7 40,12" fill="${c.earIn}"/>`;
-    if (c.extra === "panda") {
-      ears = `<circle cx="17" cy="11" r="6" fill="${c.ear}"/><circle cx="47" cy="11" r="6" fill="${c.ear}"/>`;
-    } else if (c.extra === "bunny") {
-      ears = `<ellipse cx="22" cy="8" rx="4.5" ry="9" fill="${c.ear}"/><ellipse cx="22" cy="8" rx="2.2" ry="6" fill="${c.earIn}"/><ellipse cx="42" cy="8" rx="4.5" ry="9" fill="${c.ear}"/><ellipse cx="42" cy="8" rx="2.2" ry="6" fill="${c.earIn}"/>`;
+    const palettes = {
+      av_astronaut: { body: "#f1f5f9", belly: "#3b82f6", head: "#ffffff", limb: "#cbd5e1", foot: "#1d4ed8", cheek: "#93c5fd", skin: "#fde68a", extra: "astro" },
+      av_scientist: { body: "#ffffff", belly: "#06b6d4", head: "#fde68a", limb: "#e2e8f0", foot: "#0e7490", cheek: "#fda4af", skin: "#fde68a", extra: "scientist" },
+      av_inventor:  { body: "#2563eb", belly: "#f59e0b", head: "#fde68a", limb: "#1d4ed8", foot: "#92400e", cheek: "#fda4af", skin: "#fde68a", extra: "inventor" },
+      av_owl:       { body: "#7c3aed", belly: "#ede9fe", head: "#8b5cf6", limb: "#6d28d9", foot: "#f59e0b", cheek: "#f9a8d4", skin: "#ede9fe", extra: "owl" },
+      av_fox:       { body: "#f97316", belly: "#fff7ed", head: "#fb923c", limb: "#ea580c", foot: "#7c2d12", cheek: "#fda4af", skin: "#fff7ed", extra: "fox" },
+      av_robot:     { body: "#10b981", belly: "#d1fae5", head: "#34d399", limb: "#059669", foot: "#064e3b", cheek: "#6ee7b7", skin: "#ecfdf5", extra: "robot" },
+      av_explorer:  { body: "#0d9488", belly: "#fef3c7", head: "#fde68a", limb: "#0f766e", foot: "#78350f", cheek: "#fda4af", skin: "#fde68a", extra: "explorer" },
+      av_star:      { body: "#ec4899", belly: "#fef08a", head: "#fde68a", limb: "#db2777", foot: "#be185d", cheek: "#f9a8d4", skin: "#fde68a", extra: "star" }
+    };
+    const c = palettes[kind] || palettes.av_astronaut;
+
+    let headTop = "";
+    let faceExtra = "";
+    let backExtra = "";
+
+    if (c.extra === "astro") {
+      headTop = `<line x1="32" y1="7" x2="32" y2="1.5" stroke="#2563eb" stroke-width="2.2"/><circle cx="32" cy="1.8" r="2.4" fill="#facc15"/><circle cx="32" cy="22" r="15.5" fill="none" stroke="#93c5fd" stroke-width="2.2"/>`;
+      faceExtra = `<rect x="20" y="15" width="24" height="12" rx="6" fill="rgba(219,234,254,0.45)" stroke="#60a5fa" stroke-width="1.2"/>`;
+    } else if (c.extra === "scientist") {
+      headTop = `<path d="M18,20 Q20,6 32,7 Q44,6 46,20 Q41,13 32,13 Q23,13 18,20 Z" fill="#0e7490"/>`;
+      faceExtra = `<circle cx="25.5" cy="20.5" r="4.6" fill="none" stroke="#0891b2" stroke-width="1.5"/><circle cx="38.5" cy="20.5" r="4.6" fill="none" stroke="#0891b2" stroke-width="1.5"/><line x1="30.1" y1="20.5" x2="33.9" y2="20.5" stroke="#0891b2" stroke-width="1.5"/>`;
+    } else if (c.extra === "inventor") {
+      headTop = `<path d="M17,17 Q20,6 32,6 Q44,6 47,17 Z" fill="#f59e0b"/><rect x="15" y="15" width="34" height="3.5" rx="1.8" fill="#d97706"/><circle cx="25" cy="12" r="3.4" fill="#e0f2fe" stroke="#0f172a" stroke-width="1.4"/><circle cx="39" cy="12" r="3.4" fill="#e0f2fe" stroke="#0f172a" stroke-width="1.4"/>`;
+    } else if (c.extra === "owl") {
+      headTop = `<polygon points="18,16 14,5 26,11" fill="#6d28d9"/><polygon points="46,16 50,5 38,11" fill="#6d28d9"/>`;
+      faceExtra = `<polygon points="30,23 34,23 32,27" fill="#f59e0b"/>`;
+    } else if (c.extra === "fox") {
+      headTop = `<polygon points="18,16 14,3 27,11" fill="#ea580c"/><polygon points="19,14 17,7 24,12" fill="#fed7aa"/><polygon points="46,16 50,3 37,11" fill="#ea580c"/><polygon points="45,14 47,7 40,12" fill="#fed7aa"/>`;
+      faceExtra = `<ellipse cx="32" cy="27" rx="8" ry="5" fill="#fff7ed"/><polygon points="30.2,23.5 33.8,23.5 32,25.6" fill="#0f172a"/>`;
+      backExtra = `<g class="av-tail"><path d="M44,50 Q59,46 56,34 Q51,38 44,44 Z" fill="#ea580c"/><circle cx="55.5" cy="35" r="2.7" fill="#fff7ed"/></g>`;
     } else if (c.extra === "robot") {
-      ears = `<line x1="32" y1="9" x2="32" y2="2" stroke="#0284c7" stroke-width="2.5"/><circle cx="32" cy="2.5" r="2.8" fill="#facc15"/>`;
-    } else if (c.extra === "lion") {
-      ears = `<circle cx="32" cy="22" r="17" fill="#b45309"/><circle cx="18" cy="11" r="4.5" fill="${c.head}"/><circle cx="46" cy="11" r="4.5" fill="${c.head}"/>`;
+      headTop = `<line x1="32" y1="8" x2="32" y2="2" stroke="#059669" stroke-width="2.5"/><circle cx="32" cy="2.2" r="2.8" fill="#facc15"/><rect x="16" y="18" width="3" height="7" rx="1.5" fill="#047857"/><rect x="45" y="18" width="3" height="7" rx="1.5" fill="#047857"/>`;
+    } else if (c.extra === "explorer") {
+      headTop = `<ellipse cx="32" cy="14.5" rx="19" ry="3.8" fill="#15803d"/><path d="M20,14 Q23,5 32,5 Q41,5 44,14 Z" fill="#16a34a"/><rect x="21" y="12" width="22" height="2.4" fill="#f59e0b"/>`;
+    } else if (c.extra === "star") {
+      headTop = `<polygon points="32,1 35,8 42,8.5 36.5,12.5 38.5,19 32,15 25.5,19 27.5,12.5 22,8.5 29,8" fill="#facc15" stroke="#d97706" stroke-width="1"/>`;
+      backExtra = `<path d="M20,38 L10,58 L54,58 L44,38 Z" fill="#f43f5e" opacity="0.82"/>`;
     }
 
-    const tail = (c.extra === "fox" || c.extra === "cat" || c.extra === "dino")
-      ? `<g class="av-tail"><path d="M44,50 Q58,46 56,35 Q51,38 44,44 Z" fill="${c.ear}"/><circle cx="55.5" cy="36" r="2.6" fill="${c.belly}"/></g>`
-      : "";
+    const headShape = (c.extra === "robot")
+      ? `<rect x="18" y="9" width="28" height="25" rx="9" fill="${c.head}" stroke="rgba(15,23,42,0.1)" stroke-width="1"/>`
+      : `<circle cx="32" cy="22" r="14" fill="${c.head}" stroke="rgba(15,23,42,0.08)" stroke-width="1"/>`;
 
     return `
-      <svg class="av-svg" viewBox="0 0 64 72" width="52" height="58" aria-hidden="true">
-        <ellipse class="av-shadow" cx="32" cy="68" rx="14" ry="3.5" fill="rgba(15,23,42,0.16)"/>
+      <svg class="av-svg" viewBox="0 0 64 72" width="${w}" height="${h}" aria-hidden="true">
         <g class="av-rig">
-          ${tail}
+          ${backExtra}
           <g class="av-leg-l">
             <rect x="21" y="51" width="7.5" height="13" rx="3.8" fill="${c.limb}"/>
             <ellipse cx="24" cy="64" rx="5.2" ry="3" fill="${c.foot}"/>
@@ -280,42 +304,78 @@
             <ellipse cx="40" cy="64" rx="5.2" ry="3" fill="${c.foot}"/>
           </g>
           <g class="av-torso">
-            <rect x="19" y="34" width="26" height="21" rx="10" fill="${c.body}"/>
-            <ellipse cx="32" cy="45" rx="8.5" ry="7.5" fill="${c.belly}"/>
+            <rect x="19" y="34" width="26" height="21" rx="10" fill="${c.body}" stroke="rgba(15,23,42,0.08)" stroke-width="1"/>
+            <ellipse cx="32" cy="45" rx="8" ry="7" fill="${c.belly}"/>
           </g>
           <g class="av-arm-l">
             <rect x="11" y="35" width="7.5" height="15" rx="3.8" fill="${c.limb}"/>
-            <circle cx="14.7" cy="49.5" r="3.4" fill="${c.belly}"/>
+            <circle cx="14.7" cy="49.5" r="3.4" fill="${c.skin}"/>
           </g>
           <g class="av-arm-r">
             <rect x="45.5" y="35" width="7.5" height="15" rx="3.8" fill="${c.limb}"/>
-            <circle cx="49.3" cy="49.5" r="3.4" fill="${c.belly}"/>
+            <circle cx="49.3" cy="49.5" r="3.4" fill="${c.skin}"/>
           </g>
           <g class="av-head">
-            ${ears}
-            <circle cx="32" cy="22" r="14" fill="${c.head}" stroke="rgba(15,23,42,0.08)" stroke-width="1"/>
-            <ellipse cx="32" cy="26.5" rx="8" ry="5.5" fill="${c.belly}"/>
-            <ellipse class="av-blush" cx="22.5" cy="24.5" rx="3" ry="1.8" fill="${c.cheek}" opacity="0.55"/>
-            <ellipse class="av-blush" cx="41.5" cy="24.5" rx="3" ry="1.8" fill="${c.cheek}" opacity="0.55"/>
+            ${headShape}
+            ${headTop}
+            ${faceExtra}
+            <ellipse class="av-blush" cx="21.5" cy="25" rx="2.8" ry="1.7" fill="${c.cheek}" opacity="0.5"/>
+            <ellipse class="av-blush" cx="42.5" cy="25" rx="2.8" ry="1.7" fill="${c.cheek}" opacity="0.5"/>
             <g class="av-brows">
-              <line class="av-brow-l" x1="22.5" y1="16" x2="28" y2="16" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
-              <line class="av-brow-r" x1="36" y1="16" x2="41.5" y2="16" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+              <line class="av-brow-l" x1="22.5" y1="15.5" x2="28" y2="15.5" stroke="#0f172a" stroke-width="1.9" stroke-linecap="round"/>
+              <line class="av-brow-r" x1="36" y1="15.5" x2="41.5" y2="15.5" stroke="#0f172a" stroke-width="1.9" stroke-linecap="round"/>
             </g>
             <g class="av-eyes">
-              <circle class="av-eye-l" cx="25.5" cy="20.5" r="2.4" fill="#0f172a"/>
-              <circle cx="26.3" cy="19.7" r="0.8" fill="#ffffff"/>
-              <circle class="av-eye-r" cx="38.5" cy="20.5" r="2.4" fill="#0f172a"/>
-              <circle cx="39.3" cy="19.7" r="0.8" fill="#ffffff"/>
+              <circle cx="25.5" cy="20.5" r="3.7" fill="#ffffff" stroke="#0f172a" stroke-width="0.9"/>
+              <g class="av-pupil-l">
+                <circle cx="25.5" cy="20.5" r="2.1" fill="#0f172a"/>
+                <circle cx="26.2" cy="19.8" r="0.75" fill="#ffffff"/>
+              </g>
+              <circle cx="38.5" cy="20.5" r="3.7" fill="#ffffff" stroke="#0f172a" stroke-width="0.9"/>
+              <g class="av-pupil-r">
+                <circle cx="38.5" cy="20.5" r="2.1" fill="#0f172a"/>
+                <circle cx="39.2" cy="19.8" r="0.75" fill="#ffffff"/>
+              </g>
             </g>
-            <polygon points="30.2,23.5 33.8,23.5 32,25.6" fill="#0f172a"/>
-            <path class="av-mouth-normal" d="M28.5,27.5 Q32,30.5 35.5,27.5" fill="none" stroke="#0f172a" stroke-width="1.9" stroke-linecap="round"/>
-            <path class="av-mouth-happy" d="M27,26.8 Q32,33 37,26.8 Z" fill="#dc2626" stroke="#0f172a" stroke-width="1.4" opacity="0"/>
-            <path class="av-mouth-think" d="M29,28.5 Q32,27 35,28.5" fill="none" stroke="#0f172a" stroke-width="1.9" stroke-linecap="round" opacity="0"/>
-            <path class="av-mouth-angry" d="M28,30 Q32,26.5 36,30" fill="none" stroke="#0f172a" stroke-width="2" stroke-linecap="round" opacity="0"/>
+            <path class="av-mouth-normal" d="M28.5,27.8 Q32,30.5 35.5,27.8" fill="none" stroke="#0f172a" stroke-width="1.9" stroke-linecap="round"/>
+            <path class="av-mouth-happy" d="M26.8,26.8 Q32,33.4 37.2,26.8 Z" fill="#ef4444" stroke="#0f172a" stroke-width="1.4" opacity="0"/>
+            <path class="av-mouth-think" d="M29,28.8 Q32,27.2 35,28.8" fill="none" stroke="#0f172a" stroke-width="1.9" stroke-linecap="round" opacity="0"/>
+            <path class="av-mouth-angry" d="M28,30.2 Q32,26.6 36,30.2" fill="none" stroke="#0f172a" stroke-width="2" stroke-linecap="round" opacity="0"/>
           </g>
         </g>
       </svg>`;
   }
+
+  // Global Mouse Eye-Tracking: ALL visible avatars follow the cursor!
+  let _eyeRaf = 0;
+  let _mouseX = 0, _mouseY = 0;
+  function updateAllAvatarEyes() {
+    _eyeRaf = 0;
+    const svgs = document.querySelectorAll("svg.av-svg");
+    if (!svgs.length) return;
+    svgs.forEach((svg) => {
+      const r = svg.getBoundingClientRect();
+      if (!r.width || !r.height) return;
+      const cx = r.left + r.width * 0.5;
+      const cy = r.top + r.height * 0.34;
+      const dx = _mouseX - cx;
+      const dy = _mouseY - cy;
+      const angle = Math.atan2(dy, dx);
+      const dist = Math.min(1, Math.hypot(dx, dy) / 220);
+      const px = (Math.cos(angle) * 1.9 * dist).toFixed(2);
+      const py = (Math.sin(angle) * 1.6 * dist).toFixed(2);
+      const pl = svg.querySelector(".av-pupil-l");
+      const pr = svg.querySelector(".av-pupil-r");
+      if (pl) pl.setAttribute("transform", `translate(${px},${py})`);
+      if (pr) pr.setAttribute("transform", `translate(${px},${py})`);
+    });
+  }
+  document.addEventListener("pointermove", (e) => {
+    if (prefersReducedMotion()) return;
+    _mouseX = e.clientX;
+    _mouseY = e.clientY;
+    if (!_eyeRaf) _eyeRaf = requestAnimationFrame(updateAllAvatarEyes);
+  }, { passive: true });
 
   const avatarState = {
     el: null,
@@ -359,6 +419,24 @@
   }
 
   const avatarApi = {
+    renderSVG(avatarId, sizePx) {
+      return buildFullBodyAvatarSVG(avatarId || getStudentAvatarId(), sizePx || 56);
+    },
+
+    celebrateCard(cardEl) {
+      if (!cardEl || prefersReducedMotion()) return;
+      const stage = cardEl.querySelector(".jjj-av-card-stage") || cardEl;
+      const modes = ["av-hop-chaos", "av-react-ecstatic", "av-react-happy"];
+      const pick = modes[Math.floor(Math.random() * modes.length)];
+      stage.classList.remove("av-hop-chaos", "av-react-ecstatic", "av-react-happy");
+      void stage.offsetWidth;
+      stage.classList.add(pick);
+      const r = stage.getBoundingClientRect();
+      burstSparkles(r.left + r.width / 2, r.top + r.height / 2, 16);
+      playCorrect();
+      setTimeout(() => stage.classList.remove(pick), 1300);
+    },
+
     moveTo(dotsHost, slideIdx) {
       if (!dotsHost) return;
       dotsHost.classList.add("jjj-dots-host");
@@ -368,7 +446,7 @@
         if (!av) {
           av = document.createElement("div");
           av.className = "jjj-live-avatar av-idle";
-          av.innerHTML = buildFullBodyAvatarSVG(getStudentAvatarId());
+          av.innerHTML = buildFullBodyAvatarSVG(getStudentAvatarId(), 52);
           dotsHost.appendChild(av);
         }
         avatarState.el = av;
@@ -414,7 +492,7 @@
 
     refresh() {
       if (avatarState.el) {
-        avatarState.el.innerHTML = buildFullBodyAvatarSVG(getStudentAvatarId());
+        avatarState.el.innerHTML = buildFullBodyAvatarSVG(getStudentAvatarId(), 52);
       }
     }
   };

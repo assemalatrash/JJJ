@@ -28,7 +28,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;700;800;900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/theme.css?v=5.4.0" />
-  <link rel="stylesheet" href="css/jjj-fx.css?v=2.4" />
+  <link rel="stylesheet" href="css/jjj-fx.css?v=2.5" />
 </head>
 <body class="arcade-student">
   <header class="topbar">
@@ -169,7 +169,8 @@
 
   <script src="js/config.js?v=5.4.0"></script>
   <script src="js/svg-radicals.js?v=5.4.0"></script>
-  <script src="js/engine-core.js?v=5.4.0"></script>
+  <script src="js/jjj-fx.js?v=2.5"></script>
+  <script src="js/engine-core.js?v=5.4.1"></script>
   <script>
     (async function () {
       const cfg = window.PLATFORM_CONFIG;
@@ -299,33 +300,46 @@
         const frame = AssemEngine.getEquippedFrameStyle(profile);
         const title = AssemEngine.getEquippedTitle(profile);
         const comp = AssemEngine.getEquippedCompanion(profile);
+        const svgHtml = (window.JJJFx && JJJFx.avatar && JJJFx.avatar.renderSVG)
+          ? `<div class="jjj-av-card-stage" style="margin:0 auto 6px;${frame ? "padding:6px;border-radius:18px;" + frame : ""}">${JJJFx.avatar.renderSVG(av.id, 78)}</div>`
+          : `<div style="font-size:2.4rem;margin-bottom:6px;">${av.emoji}</div>`;
         document.getElementById("heroAvatarPreview").innerHTML = `
-          <div style="width:74px;height:74px;margin:0 auto 8px;border-radius:50%;display:grid;place-items:center;font-size:2.3rem;background:${av.bg};${frame}">${av.emoji}</div>
+          ${svgHtml}
           <div style="font-weight:800;font-size:1.05rem;">${AssemEngine.escapeHtml(profile.name || av.name)} ${comp}</div>
           <div style="font-size:0.84rem;opacity:0.9;">${title || av.desc}</div>
         `;
       }
 
-      function renderAvatars() {
+      function renderAvatars(celebrateId) {
         const grid = document.getElementById("avatarGrid");
         grid.innerHTML = cfg.AVATARS.map(av => {
           const active = profile.avatarId === av.id;
+          const avSvg = (window.JJJFx && JJJFx.avatar && JJJFx.avatar.renderSVG)
+            ? `<div class="jjj-av-card-stage" style="margin:0 auto 6px;">${JJJFx.avatar.renderSVG(av.id, 66)}</div>`
+            : `<div style="font-size:2rem;margin-bottom:6px;">${av.emoji}</div>`;
           return `
-            <button class="card" data-av="${av.id}" style="margin:0;padding:14px;text-align:center;cursor:pointer;border:2.5px solid ${active ? "var(--primary)" : "var(--border)"};background:${active ? "rgba(37,99,235,0.08)" : "var(--surface)"};">
-              <div style="width:52px;height:52px;margin:0 auto 8px;border-radius:50%;display:grid;place-items:center;font-size:1.7rem;background:${av.bg};">${av.emoji}</div>
+            <button class="card" data-av="${av.id}" style="margin:0;padding:14px 10px;text-align:center;cursor:pointer;border:2.5px solid ${active ? "var(--primary)" : "var(--border)"};background:${active ? "rgba(37,99,235,0.08)" : "var(--surface)"};">
+              ${avSvg}
               <div style="font-weight:800;font-size:0.95rem;color:var(--text);">${av.name}</div>
               <div style="font-size:0.78rem;color:var(--text-muted);margin-top:3px;">${av.desc}</div>
             </button>
           `;
         }).join("");
         grid.querySelectorAll("button").forEach(btn => {
+          if (celebrateId && btn.dataset.av === celebrateId && window.JJJFx && JJJFx.avatar && JJJFx.avatar.celebrateCard) {
+            requestAnimationFrame(() => JJJFx.avatar.celebrateCard(btn));
+          }
           btn.onclick = () => {
             profile.avatarId = btn.dataset.av;
             AssemEngine.saveProfile(profile);
             AssemEngine.sfx.click();
-            renderAvatars();
+            renderAvatars(profile.avatarId);
             renderHeroAvatar();
             AssemEngine.renderTopbarHUD();
+            const hero = document.getElementById("heroAvatarPreview");
+            if (hero && window.JJJFx && JJJFx.avatar && JJJFx.avatar.celebrateCard) {
+              JJJFx.avatar.celebrateCard(hero);
+            }
           };
         });
       }
@@ -847,6 +861,5 @@
     })();
   </script>
   <script src="js/jjj-game-hub.js"></script>
-  <script src="js/jjj-fx.js?v=2.4"></script>
 </body>
 </html>

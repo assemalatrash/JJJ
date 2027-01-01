@@ -2601,9 +2601,10 @@ window.AssemEngine = (function () {
   ];
 
   function getAvatarSvg(avatarId, sizePx = 32) {
-    const mapLegacy = { av_scientist: "av_inventor", av_owl: "av_guardian", av_fox: "av_pilot", av_star: "av_mecha" };
-    const id = mapLegacy[avatarId] || avatarId;
-    const found = SVG_AVATARS.find(a => a.id === id) || SVG_AVATARS[0];
+    if (window.JJJFx && window.JJJFx.avatar && typeof window.JJJFx.avatar.renderSVG === "function") {
+      return `<span class="jjj-av-card-stage" style="width:${sizePx}px;height:${Math.round(sizePx * 1.1)}px;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;">${window.JJJFx.avatar.renderSVG(avatarId, sizePx)}</span>`;
+    }
+    const found = SVG_AVATARS.find(a => a.id === avatarId) || SVG_AVATARS[0];
     return `<span class="jjj-svg-avatar" style="width:${sizePx}px;height:${sizePx}px;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;">${found.svg}</span>`;
   }
 
@@ -2633,9 +2634,7 @@ window.AssemEngine = (function () {
         <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:10px;">
           ${list.map(av => {
             const active = p.avatarId === av.id;
-            const iconHtml = av.emoji
-              ? `<span style="width:46px;height:46px;border-radius:50%;background:${av.bg || "#2563eb"};display:inline-flex;align-items:center;justify-content:center;font-size:1.55rem;">${av.emoji}</span>`
-              : getAvatarSvg(av.id, 46);
+            const iconHtml = getAvatarSvg(av.id, 52);
             return `<button type="button" class="card av-pick-card ${active ? "active" : ""}" data-pick-av="${av.id}" style="margin:0;padding:10px 6px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:6px;border:2.5px solid ${active ? "var(--primary)" : "var(--border)"};">
               ${iconHtml}
               <span style="font-weight:800;font-size:0.78rem;color:var(--text);">${escapeHtml(av.name)}</span>
