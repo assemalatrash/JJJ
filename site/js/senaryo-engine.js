@@ -58,6 +58,7 @@
       .replace(/\s+/g, " ")
       .trim();
   }
+  const normText = norm;
 
   function parseNum(v) {
     if (v === null || v === undefined) return NaN;
@@ -439,7 +440,7 @@
     const nodes = [];
     let n;
     while ((n = walker.nextNode())) {
-      if (n.nodeValue && n.nodeValue.includes("$")) {
+      if (n.nodeValue && (n.nodeValue.includes("$") || n.nodeValue.includes("\\(") || n.nodeValue.includes("\\["))) {
         const pTag = n.parentElement && n.parentElement.tagName;
         if (pTag && !["SCRIPT", "STYLE", "CODE", "PRE", "TEXTAREA", "INPUT"].includes(pTag)) {
           nodes.push(n);
@@ -448,15 +449,15 @@
     }
     nodes.forEach((txtNode) => {
       const val = txtNode.nodeValue;
-      const re = /\$\$([\s\S]+?)\$\$|\$([^$\n]+?)\$/g;
+      const re = /\$\$([\s\S]+?)\$\$|\\\[([\s\S]+?)\\\]|\$([^$\n]+?)\$|\\\(([^)\n]+?)\\\)/g;
       if (!re.test(val)) return;
       re.lastIndex = 0;
       const frag = document.createDocumentFragment();
       let last = 0, m;
       while ((m = re.exec(val)) !== null) {
         if (m.index > last) frag.appendChild(document.createTextNode(val.slice(last, m.index)));
-        const displayMode = m[1] !== undefined;
-        const expr = (m[1] !== undefined ? m[1] : m[2]).trim();
+        const displayMode = (m[1] !== undefined || m[2] !== undefined);
+        const expr = (m[1] ?? m[2] ?? m[3] ?? m[4] ?? "").trim();
         const span = document.createElement("span");
         try {
           span.innerHTML = window.katex.renderToString(expr, { displayMode, throwOnError: false });
@@ -583,6 +584,75 @@
     return [{ ...base, type: comp || "dataPredict", ...cd }];
   }
 
+  function normalizePart(p, q, qi, pi) {
+    let np = Object.assign({}, p || {});
+    if (!np.id) np.id = `q${q.number || (qi + 1)}p${pi + 1}`;
+    if (!np.label) np.label = `${q.number || (qi + 1)}.${pi + 1}`;
+    if (np.points === undefined) np.points = q.points || 10;
+
+    // Unwrap nested component + componentData even inside q.parts[]
+    if ((np.component || np.componentData) && (!np.type || np.componentData)) {
+      const cd = np.componentData || {};
+      const built = buildPartsFromComponent({
+        number: q.number || (qi + 1),
+        points: np.points,
+        prompt: np.prompt || "",
+        title: q.title || "",
+        wrongHint: np.wrongHint || q.wrongHint || "",
+        modelAnswer: np.modelAnswer || q.modelAnswer || "",
+        rubric: np.rubric || q.rubric,
+        component: np.type || np.component,
+        componentData: cd
+      }, qi);
+      if (built && built.length) {
+        np = Object.assign({}, built[0], { id: np.id, label: np.label, points: np.points, prompt: np.prompt || built[0].prompt });
+      }
+    }
+
+    // Alias common type names
+    const tLow = String(np.type || "").trim();
+    const typeAlias = {
+      numeric: "dataPredict",
+      number: "dataPredict",
+      shortNumber: "dataPredict",
+      shortAnswer: "dataPredict",
+      openEnded: "dataPredict",
+      fillBlank: "sentenceProof",
+      fillBlanks: "sentenceProof",
+      cloze: "sentenceProof",
+      order: "stepOrder",
+      sequence: "stepOrder",
+      sequenceOrder: "stepOrder",
+      diagram: "labelDiagram",
+      label: "labelDiagram"
+    };
+    if (typeAlias[tLow]) np.type = typeAlias[tLow];
+    if (!np.type) np.type = "dataPredict";
+
+    // Normalize common field aliases inside parts
+    if (np.type === "sentenceProof") {
+      if (!np.templateHtml && np.template) np.templateHtml = np.template;
+      if (!np.tiles && np.wordBank) np.tiles = np.wordBank;
+      if (!np.slots && np.blanks) np.slots = np.blanks;
+    } else if (np.type === "stepOrder") {
+      if (!np.steps && Array.isArray(np.correctOrder)) np.steps = np.correctOrder;
+      if (!np.steps && Array.isArray(np.items)) np.steps = np.items;
+    } else if (np.type === "labelDiagram") {
+      if (!np.targets && Array.isArray(np.slots)) np.targets = np.slots;
+      if (!np.labels && Array.isArray(np.wordBank)) np.labels = np.wordBank;
+      if (!np.labels && Array.isArray(np.bank)) np.labels = np.bank;
+    } else if (np.type === "stepProof3") {
+      if (!np.subTemplate && Array.isArray(np.subBoxes)) {
+        np.subTemplate = np.subBoxes.map(b => `{{${b.key}}}`).join(" , ");
+      }
+    }
+    if (Array.isArray(np.rubric) && !np.rubricList) {
+      np.rubricList = np.rubric;
+      np.rubric = null;
+    }
+    return np;
+  }
+
   function normalizeExamBase(raw, examMeta) {
     const out = Object.assign({}, raw || {});
     if (!out.meta || typeof out.meta !== "object") {
@@ -597,6 +667,8 @@
       if (!nq.storyHtml && nq.prompt) nq.storyHtml = nq.prompt;
       if (!Array.isArray(nq.parts) || !nq.parts.length) {
         nq.parts = buildPartsFromComponent(nq, qi);
+      } else {
+        nq.parts = nq.parts.map((p, pi) => normalizePart(p, nq, qi, pi));
       }
       return nq;
     });
@@ -1117,6 +1189,14 @@
       tbl.appendChild(tb);
       wrap.appendChild(tbl);
       body.appendChild(wrap);
+    } else {
+      if (!state.answers[part.id]) state.answers[part.id] = { sign: "+", value: "", unit: "" };
+      const ans = state.answers[part.id];
+      const row = el("div", { className: "sn-num-row" });
+      const inp = el("input", { type: "text", className: "sn-input", style: "flex:1;min-width:180px;", placeholder: "Yanıtınızı yazınız…", value: ans.value || "" });
+      inp.addEventListener("input", () => { ans.value = inp.value; saveState(); });
+      row.appendChild(inp);
+      body.appendChild(row);
     }
   }
 
@@ -1218,7 +1298,7 @@
       card.appendChild(el("div", { className: "sn-q-meta" }, `
         <span class="sn-q-num">SORU ${q.number}</span>
         <span class="sn-q-outcome">${esc(q.outcomeCode)}</span>
-        <span class="sn-q-skill">${esc(q.skill || "")}</span>
+        ${q.skill ? `<span class="sn-q-skill">${esc(q.skill)}</span>` : ""}
         <span class="sn-q-pts">${q.points} Puan</span>
       `));
 
@@ -1270,14 +1350,7 @@
     });
 
     updateScoreboard();
-    if (window.renderMathInElement) {
-      try {
-        window.renderMathInElement(root, {
-          delimiters: [{ left: "$$", right: "$$", display: true }, { left: "$", right: "$", display: false }],
-          throwOnError: false
-        });
-      } catch (_) {}
-    }
+    renderKatexIn(root);
   }
 
   async function submitAll() {
