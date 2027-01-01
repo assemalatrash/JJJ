@@ -212,21 +212,27 @@
      ========================================================================== */
   function getStudentAvatarId() {
     try {
+      let raw = "";
       if (global.AssemEngine && typeof global.AssemEngine.getProfile === "function") {
         const p = global.AssemEngine.getProfile();
-        if (p && p.avatar) {
-          const raw = String(p.avatar).toLowerCase();
-          if (raw.includes("cat") || raw.includes("🐱")) return "cat";
-          if (raw.includes("owl") || raw.includes("🦉")) return "owl";
-          if (raw.includes("robot") || raw.includes("🤖")) return "robot";
-          if (raw.includes("astro") || raw.includes("🚀") || raw.includes("👩")) return "astro";
-          if (raw.includes("panda") || raw.includes("🐼")) return "panda";
-          if (raw.includes("lion") || raw.includes("🦁")) return "lion";
-          if (raw.includes("dino") || raw.includes("🦖")) return "dino";
-          if (raw.includes("bunny") || raw.includes("🐰")) return "bunny";
-          if (raw.includes("fox") || raw.includes("🦊")) return "fox";
+        raw = String((p && (p.avatarId || p.avatar)) || "").toLowerCase();
+      }
+      if (!raw) {
+        const stored = localStorage.getItem("assem_profile_v1") || localStorage.getItem("jjj_profile_v1") || "";
+        if (stored) {
+          const p = JSON.parse(stored);
+          raw = String((p && (p.avatarId || p.avatar)) || "").toLowerCase();
         }
       }
+      if (raw.includes("owl") || raw.includes("🦉")) return "owl";
+      if (raw.includes("robot") || raw.includes("🤖")) return "robot";
+      if (raw.includes("astro") || raw.includes("🚀")) return "astro";
+      if (raw.includes("scientist") || raw.includes("🔬")) return "panda";
+      if (raw.includes("inventor") || raw.includes("🔧")) return "lion";
+      if (raw.includes("explorer") || raw.includes("🧭")) return "dino";
+      if (raw.includes("star") || raw.includes("🌟")) return "bunny";
+      if (raw.includes("cat") || raw.includes("🐱")) return "cat";
+      if (raw.includes("fox") || raw.includes("🦊")) return "fox";
     } catch (_) {}
     return "fox";
   }
@@ -403,6 +409,12 @@
       } else if (level === "angry" || level === "wrong") {
         triggerAnim(av, "av-react-angry", 1100);
         playSoftError();
+      }
+    },
+
+    refresh() {
+      if (avatarState.el) {
+        avatarState.el.innerHTML = buildFullBodyAvatarSVG(getStudentAvatarId());
       }
     }
   };

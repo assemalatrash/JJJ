@@ -2608,26 +2608,37 @@ window.AssemEngine = (function () {
   }
 
   function openAvatarModal() {
+    // On index.html, 1. Adım already has the full avatar picker — scroll to it instead of duplicating!
+    const existingGrid = document.getElementById("avatarGrid");
+    if (existingGrid) {
+      existingGrid.scrollIntoView({ behavior: "smooth", block: "center" });
+      return;
+    }
     const p = loadProfile();
     const existing = document.getElementById("jjjAvatarModal");
     if (existing) existing.remove();
+    const list = (window.PLATFORM_CONFIG && Array.isArray(window.PLATFORM_CONFIG.AVATARS) && window.PLATFORM_CONFIG.AVATARS.length)
+      ? window.PLATFORM_CONFIG.AVATARS
+      : SVG_AVATARS;
     const backdrop = document.createElement("div");
     backdrop.id = "jjjAvatarModal";
     backdrop.className = "modal-backdrop open";
     backdrop.style.zIndex = "9999";
     backdrop.innerHTML = `
-      <div class="modal-box" style="max-width:480px;text-align:center;">
+      <div class="modal-box" style="max-width:520px;text-align:center;">
         <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
-          <h3 style="margin:0;">🧑‍🚀 Kahraman Avatarını Seç</h3>
+          <h3 style="margin:0;">🧑‍🚀 Avatarını Değiştir</h3>
           <button type="button" class="btn btn-outline btn-sm" id="avModalClose">✕</button>
         </div>
-        <p style="margin:0 0 12px;font-size:0.86rem;color:var(--text-muted);">6 özgün karakterden birini seç; şerit üzerinde seninle zıplasın!</p>
-        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;">
-          ${SVG_AVATARS.map(av => {
+        <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:10px;">
+          ${list.map(av => {
             const active = p.avatarId === av.id;
-            return `<button type="button" class="card av-pick-card ${active ? "active" : ""}" data-pick-av="${av.id}" style="margin:0;padding:12px 8px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:6px;border:2.5px solid ${active ? "var(--primary)" : "var(--border)"};">
-              ${getAvatarSvg(av.id, 54)}
-              <span style="font-weight:800;font-size:0.82rem;color:var(--text);">${escapeHtml(av.name)}</span>
+            const iconHtml = av.emoji
+              ? `<span style="width:46px;height:46px;border-radius:50%;background:${av.bg || "#2563eb"};display:inline-flex;align-items:center;justify-content:center;font-size:1.55rem;">${av.emoji}</span>`
+              : getAvatarSvg(av.id, 46);
+            return `<button type="button" class="card av-pick-card ${active ? "active" : ""}" data-pick-av="${av.id}" style="margin:0;padding:10px 6px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:6px;border:2.5px solid ${active ? "var(--primary)" : "var(--border)"};">
+              ${iconHtml}
+              <span style="font-weight:800;font-size:0.78rem;color:var(--text);">${escapeHtml(av.name)}</span>
             </button>`;
           }).join("")}
         </div>
@@ -2643,9 +2654,9 @@ window.AssemEngine = (function () {
         saveProfile(prof);
         sfx.avatar();
         renderTopbarHUD();
-        // Refresh jumping avatar on slide strip if present
-        const jumper = document.querySelector(".pill-jumper-avatar");
-        if (jumper) jumper.innerHTML = getAvatarSvg(prof.avatarId, 44);
+        if (window.JJJFx && window.JJJFx.avatar && typeof window.JJJFx.avatar.refresh === "function") {
+          window.JJJFx.avatar.refresh();
+        }
         backdrop.remove();
       };
     });
