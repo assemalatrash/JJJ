@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220">
+  <defs>
+    <linearGradient id="bg9b" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0c4a6e"/><stop offset="100%" stop-color="#4f46e5"/></linearGradient>
+    <marker id="arrB1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#fbbf24"/></marker>
+    <marker id="arrB2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#34d399"/></marker>
+    <marker id="arrBR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#f43f5e"/></marker>
+  </defs>
+  <rect width="360" height="220" rx="18" fill="url(#bg9b)"/>
+  <g stroke="rgba(255,255,255,0.16)" stroke-width="1">
+    <line x1="60" y1="24" x2="60" y2="132"/><line x1="120" y1="24" x2="120" y2="132"/><line x1="180" y1="24" x2="180" y2="132"/><line x1="240" y1="24" x2="240" y2="132"/><line x1="300" y1="24" x2="300" y2="132"/>
+    <line x1="40" y1="44" x2="320" y2="44"/><line x1="40" y1="84" x2="320" y2="84"/><line x1="40" y1="124" x2="320" y2="124"/>
+  </g>
+  <line x1="75" y1="120" x2="215" y2="120" stroke="#fbbf24" stroke-width="4.5" marker-end="url(#arrB1)"/>
+  <line x1="220" y1="120" x2="220" y2="42" stroke="#34d399" stroke-width="4.5" marker-end="url(#arrB2)"/>
+  <line x1="75" y1="120" x2="216" y2="44" stroke="#f43f5e" stroke-width="5" marker-end="url(#arrBR)"/>
+  <text x="145" y="112" text-anchor="middle" fill="#fde047" font-family="sans-serif" font-size="14" font-weight="800">Ax</text>
+  <text x="236" y="84" fill="#6ee7b7" font-family="sans-serif" font-size="14" font-weight="800">Ay</text>
+  <text x="132" y="68" fill="#fda4af" font-family="sans-serif" font-size="15" font-weight="800">R = A + B</text>
+  <text x="180" y="164" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="18" font-weight="800">Vektörler ve Bileşenler</text>
+  <text x="180" y="188" text-anchor="middle" fill="#c7d2fe" font-family="sans-serif" font-size="13" font-weight="600">9. Sınıf Fizik • FİZ.9.2.3 – FİZ.9.2.4</text>
+</svg>

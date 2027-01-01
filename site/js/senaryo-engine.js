@@ -412,14 +412,226 @@
     };
   }
 
-  function gradePart(part) {
-    if (part.type === "multiField") {
-      const r = gradeMultiField(part);
-      state.scores[part.id] = r;
-      state.checked[part.id] = true;
-      saveState();
-      return r;
+
+  // ===========================================================================
+  // JJJ v2.3 HELPERS: Local KaTeX, Exam Normalization, Flat v2.2 Adapter & Mode
+  // ===========================================================================
+  let examModeType = "guided"; // "guided" | "real"
+  let examTimerSec = 40 * 60;
+  let examTimerId = null;
+
+  function renderKatexIn(container) {
+    if (!container) return;
+    if (typeof window.renderMathInElement === "function") {
+      try {
+        window.renderMathInElement(container, {
+          delimiters: [
+            { left: "$$", right: "$$", display: true },
+            { left: "$", right: "$", display: false }
+          ],
+          throwOnError: false
+        });
+        return;
+      } catch (_) {}
     }
+    if (!window.katex || typeof window.katex.renderToString !== "function") return;
+    const walker = document.createTreeWalker(container, NodeFilter.SHOW_TEXT, null);
+    const nodes = [];
+    let n;
+    while ((n = walker.nextNode())) {
+      if (n.nodeValue && n.nodeValue.includes("$")) {
+        const pTag = n.parentElement && n.parentElement.tagName;
+        if (pTag && !["SCRIPT", "STYLE", "CODE", "PRE", "TEXTAREA", "INPUT"].includes(pTag)) {
+          nodes.push(n);
+        }
+      }
+    }
+    nodes.forEach((txtNode) => {
+      const val = txtNode.nodeValue;
+      const re = /\$\$([\s\S]+?)\$\$|\$([^$\n]+?)\$/g;
+      if (!re.test(val)) return;
+      re.lastIndex = 0;
+      const frag = document.createDocumentFragment();
+      let last = 0, m;
+      while ((m = re.exec(val)) !== null) {
+        if (m.index > last) frag.appendChild(document.createTextNode(val.slice(last, m.index)));
+        const displayMode = m[1] !== undefined;
+        const expr = (m[1] !== undefined ? m[1] : m[2]).trim();
+        const span = document.createElement("span");
+        try {
+          span.innerHTML = window.katex.renderToString(expr, { displayMode, throwOnError: false });
+        } catch (_) {
+          span.textContent = m[0];
+        }
+        frag.appendChild(span);
+        last = re.lastIndex;
+      }
+      if (last < val.length) frag.appendChild(document.createTextNode(val.slice(last)));
+      if (txtNode.parentNode) txtNode.parentNode.replaceChild(frag, txtNode);
+    });
+  }
+
+  function niceStep(span) {
+    if (!span || span <= 0) return 1;
+    const raw = span / 6;
+    const mag = Math.pow(10, Math.floor(Math.log10(raw)));
+    const norm = raw / mag;
+    if (norm <= 1.5) return mag;
+    if (norm <= 3) return 2 * mag;
+    if (norm <= 7) return 5 * mag;
+    return 10 * mag;
+  }
+
+  function buildPartsFromComponent(q, qi) {
+    const comp = q.component;
+    const cd = q.componentData || {};
+    const pid = `q${q.number || (qi + 1)}p1`;
+    const base = {
+      id: pid,
+      label: `${q.number || (qi + 1)}.1`,
+      points: q.points || 10,
+      prompt: q.prompt || q.title || "",
+      wrongHint: q.wrongHint || "",
+      modelAnswer: q.modelAnswer || "",
+      rubricList: Array.isArray(q.rubric) ? q.rubric : null,
+      rubric: (!Array.isArray(q.rubric) && q.rubric) ? q.rubric : null
+    };
+
+    if (comp === "sentenceProof") {
+      return [{
+        ...base,
+        type: "sentenceProof",
+        templateHtml: cd.templateHtml || cd.template || "",
+        tiles: cd.tiles || cd.wordBank || [],
+        slots: cd.slots || cd.blanks || []
+      }];
+    }
+    if (comp === "stepProof3") {
+      return [{
+        ...base,
+        type: "stepProof3",
+        formulaTemplate: cd.formulaTemplate || "",
+        formulaTiles: cd.formulaTiles || [],
+        formulaSlots: cd.formulaSlots || [],
+        subTemplate: cd.subTemplate || (cd.subBoxes ? cd.subBoxes.map(b => `{{${b.key}}}`).join(" , ") : ""),
+        subBoxes: cd.subBoxes || [],
+        finalAnswer: cd.finalAnswer,
+        tolerance: cd.tolerance ?? 0.2,
+        allowSign: cd.allowSign,
+        finalPrefix: cd.finalPrefix || "",
+        units: cd.units || [],
+        unitAnswer: cd.unitAnswer || "",
+        noUnit: cd.noUnit
+      }];
+    }
+    if (comp === "stepGraph") {
+      const gPts = Math.round(base.points * 0.4);
+      const sPts = base.points - gPts;
+      const pts = cd.targetPoints || cd.points || [];
+      const xs = pts.map(p => Number(p.x)).filter(v => !Number.isNaN(v));
+      const ys = pts.map(p => Number(p.y)).filter(v => !Number.isNaN(v));
+      const xMin = cd.xMin ?? (xs.length ? Math.min(0, ...xs) : 0);
+      const xMax = cd.xMax ?? (xs.length ? Math.max(...xs) + niceStep(Math.max(...xs) - xMin) : 10);
+      const yMin = cd.yMin ?? (ys.length ? Math.min(0, ...ys) : 0);
+      const yMax = cd.yMax ?? (ys.length ? Math.max(...ys) + niceStep(Math.max(...ys) - yMin) : 10);
+      const out = [{
+        ...base,
+        id: `${pid}_g`,
+        label: `${q.number || (qi + 1)}.a`,
+        points: cd.steps && cd.steps.length ? gPts : base.points,
+        type: "stepGraph",
+        graph: {
+          mode: cd.mode || "linear",
+          xMin, xMax, xStep: cd.xStep || niceStep(xMax - xMin),
+          yMin, yMax, yStep: cd.yStep || niceStep(yMax - yMin),
+          targetPoints: pts,
+          targetSteps: cd.targetSteps || []
+        }
+      }];
+      if (Array.isArray(cd.steps) && cd.steps.length) {
+        out.push({
+          ...base,
+          id: `${pid}_s`,
+          label: `${q.number || (qi + 1)}.b`,
+          points: sPts,
+          prompt: cd.stepsPrompt || "Çözüm adımlarını doğru sıraya diziniz:",
+          type: "stepOrder",
+          steps: cd.steps
+        });
+      }
+      return out;
+    }
+    if (comp === "labelDiagram" || comp === "stepOrder") {
+      return [{ ...base, type: comp, ...cd }];
+    }
+    // tableReverse, symbolCompare, dataPredict -> multiField adapter
+    const fields = [];
+    if (Array.isArray(cd.fields)) {
+      cd.fields.forEach((f, fi) => fields.push({ key: f.key || `f${fi}`, ...f }));
+    } else if (Array.isArray(cd.cells)) {
+      cd.cells.forEach((c, ci) => fields.push({ key: c.key || `c${ci}`, label: c.label || c.key, inputType: c.inputType || (c.options ? "select" : "number"), options: c.options, answer: c.answer, tolerance: c.tolerance }));
+    } else if (Array.isArray(cd.rows)) {
+      cd.rows.forEach((r, ri) => {
+        if (r && typeof r === "object" && "answer" in r) {
+          fields.push({ key: `r${ri}`, label: r.label || r.name || `Satır ${ri + 1}`, inputType: r.options ? "select" : "number", options: r.options, answer: r.answer, tolerance: r.tolerance });
+        }
+      });
+    }
+    if (fields.length) {
+      return [{ ...base, type: "multiField", fields }];
+    }
+    return [{ ...base, type: comp || "dataPredict", ...cd }];
+  }
+
+  function normalizeExamBase(raw, examMeta) {
+    const out = Object.assign({}, raw || {});
+    if (!out.meta || typeof out.meta !== "object") {
+      out.meta = {
+        title: out.title || (examMeta && examMeta.title) || "Yazılı Sınav Simülasyonu (100 Puan)",
+        subtitle: out.subtitle || "100 Puan • %0 MCQ • Otomatik Kısmi Puanlama",
+        totalPoints: out.totalPoints || 100
+      };
+    }
+    out.questions = (out.questions || []).map((q, qi) => {
+      const nq = Object.assign({}, q);
+      if (!nq.storyHtml && nq.prompt) nq.storyHtml = nq.prompt;
+      if (!Array.isArray(nq.parts) || !nq.parts.length) {
+        nq.parts = buildPartsFromComponent(nq, qi);
+      }
+      return nq;
+    });
+    return out;
+  }
+
+  function gradeMultiField(part) {
+    const maxPts = part.points || 10;
+    const ans = state.answers[part.id] || { vals: {} };
+    const fields = part.fields || [];
+    let ok = 0;
+    const details = {};
+    fields.forEach((f) => {
+      const got = (ans.vals && ans.vals[f.key]) ?? "";
+      let isOk = false;
+      if (f.inputType === "select" || typeof f.answer === "string") {
+        isOk = normText(got) === normText(f.answer);
+      } else {
+        const gn = parseNum(got);
+        const en = Number(f.answer);
+        isOk = !Number.isNaN(gn) && Math.abs(gn - en) <= (f.tolerance ?? 0.2);
+      }
+      details[f.key] = isOk;
+      if (isOk) ok++;
+    });
+    const total = fields.length || 1;
+    const earned = roundHalf((ok / total) * maxPts);
+    const tier = ok === total ? "TAM PUAN" : ok > 0 ? "KISMİ PUAN" : "SIFIR PUAN";
+    return {
+      earned, max: maxPts, tier, details,
+      feedback: `${total} alandan ${ok} tanesi doğru (${earned}/${maxPts} puan).`
+    };
+  }
+
+  function gradePart(part) {
     let res;
     switch (part.type) {
       case "stepProof3": res = gradeStepProof3(part); break;
@@ -430,6 +642,7 @@
       case "symbolCompare": res = gradeSymbolCompare(part); break;
       case "labelDiagram": res = gradeLabelDiagram(part); break;
       case "stepOrder": res = gradeStepOrder(part); break;
+      case "multiField": res = gradeMultiField(part); break;
       default: res = gradeDataPredict(part);
     }
     state.scores[part.id] = res;
@@ -810,9 +1023,6 @@
       body.appendChild(box);
       wireTileGroup(box, part.id, ans.slots);
 
-    } else if (part.type === "multiField") {
-      renderMultiField(part, body);
-
     } else if (part.type === "labelDiagram") {
       if (!state.answers[part.id]) state.answers[part.id] = { slots: {} };
       const ans = state.answers[part.id];
@@ -875,6 +1085,38 @@
       };
       drawOrder();
       body.appendChild(box);
+    } else if (part.type === "multiField") {
+      if (!state.answers[part.id]) state.answers[part.id] = { vals: {} };
+      const ans = state.answers[part.id];
+      const wrap = el("div", { className: "sn-table-wrap" });
+      const tbl = el("table", { className: "sn-table" });
+      tbl.innerHTML = "<thead><tr><th>Bileşen / İfade</th><th>Yanıtın</th></tr></thead>";
+      const tb = el("tbody");
+      (part.fields || []).forEach((f) => {
+        const tr = el("tr");
+        tr.appendChild(el("td", { style: "text-align:left;font-weight:700;" }, esc(f.label || f.key)));
+        const td = el("td", { className: "sn-cell-edit", "data-cell-key": f.key });
+        if (f.inputType === "select" && Array.isArray(f.options)) {
+          const sel = el("select", { className: "sn-select sn-table-ctrl" });
+          sel.appendChild(el("option", { value: "" }, "Seç…"));
+          shuffleArr(f.options).forEach((o) => {
+            const opt = el("option", { value: o }, o);
+            if (ans.vals[f.key] === o) opt.selected = true;
+            sel.appendChild(opt);
+          });
+          sel.addEventListener("change", () => { ans.vals[f.key] = sel.value; saveState(); });
+          td.appendChild(sel);
+        } else {
+          const inp = el("input", { type: "text", inputmode: "decimal", className: "sn-input sn-table-ctrl", placeholder: "?", value: ans.vals[f.key] || "" });
+          inp.addEventListener("input", () => { ans.vals[f.key] = inp.value; saveState(); });
+          td.appendChild(inp);
+        }
+        tr.appendChild(td);
+        tb.appendChild(tr);
+      });
+      tbl.appendChild(tb);
+      wrap.appendChild(tbl);
+      body.appendChild(wrap);
     }
   }
 
@@ -910,31 +1152,19 @@
   }
 
   function renderFeedback(part, fbBox, res) {
-    renderFeedbackBase(part, fbBox, res);
-    if (!res) return;
-    fbBox.querySelectorAll(".sn-rubric-body p").forEach((p) => { p.style.whiteSpace = "pre-line"; });
-    if (Array.isArray(part.rubric) && part.rubric.length) {
-      const sum = fbBox.querySelector("summary");
-      if (sum) sum.textContent = `📋 Örnek Yanıt ve Puanlama Anahtarı (Soru: ${part.qPoints || part.points} Puan)`;
-      const body = fbBox.querySelector(".sn-rubric-body");
-      if (body) {
-        body.appendChild(el("ul", { style: "margin:6px 0 0;padding-left:20px;" },
-          part.rubric.map((r) => `<li>${esc(r.part)} — <strong>${esc(r.maxPoints)} puan</strong></li>`).join("")));
-      }
-    }
-    renderKatexIn(fbBox);
-  }
-
-  function renderFeedbackBase(part, fbBox, res) {
     if (!res) { fbBox.innerHTML = ""; return; }
-    const rubric = part.rubric ? `
+    const rubricItemsHtml = Array.isArray(part.rubricList) && part.rubricList.length
+      ? `<ul style="margin:6px 0 0;padding-left:18px;">${part.rubricList.map(r => `<li><strong>${esc(r.part || r.criterion || "Ölçüt")}:</strong> ${esc(String(r.maxPoints ?? r.points ?? ""))} puan</li>`).join("")}</ul>`
+      : "";
+    const rubric = (part.rubric || rubricItemsHtml || part.modelAnswer) ? `
       <details class="sn-rubric">
         <summary>📋 Örnek Yanıt ve Puanlama Anahtarı (${part.points} Puan)</summary>
-        <div class="sn-rubric-body">
+        <div class="sn-rubric-body" style="white-space:pre-line;">
           ${part.modelAnswer ? `<p><strong>Örnek Yanıt:</strong> ${esc(part.modelAnswer)}</p>` : ""}
-          ${part.rubric.full ? `<p><span class="sn-badge sn-badge-full">TAM PUAN</span> ${esc(part.rubric.full)}</p>` : ""}
-          ${part.rubric.partial ? `<p><span class="sn-badge sn-badge-partial">KISMİ PUAN</span> ${esc(part.rubric.partial)}</p>` : ""}
-          ${part.rubric.zero ? `<p><span class="sn-badge sn-badge-zero">SIFIR PUAN</span> ${esc(part.rubric.zero)}</p>` : ""}
+          ${part.rubric && part.rubric.full ? `<p><span class="sn-badge sn-badge-full">TAM PUAN</span> ${esc(part.rubric.full)}</p>` : ""}
+          ${part.rubric && part.rubric.partial ? `<p><span class="sn-badge sn-badge-partial">KISMİ PUAN</span> ${esc(part.rubric.partial)}</p>` : ""}
+          ${part.rubric && part.rubric.zero ? `<p><span class="sn-badge sn-badge-zero">SIFIR PUAN</span> ${esc(part.rubric.zero)}</p>` : ""}
+          ${rubricItemsHtml}
         </div>
       </details>` : "";
     fbBox.innerHTML = `
@@ -948,6 +1178,7 @@
         ${rubric}
       </div>
     `;
+    renderKatexIn(fbBox);
   }
 
   function updateScoreboard() {
@@ -975,300 +1206,11 @@
     `;
   }
 
-  function renderKatexIn(container) {
-    if (!container) return;
-    if (window.renderMathInElement) {
-      try {
-        window.renderMathInElement(container, {
-          delimiters: [{ left: "$$", right: "$$", display: true }, { left: "$", right: "$", display: false }],
-          throwOnError: false
-        });
-      } catch (_) {}
-      return;
-    }
-    if (!window.katex || typeof window.katex.renderToString !== "function") return;
-    const skipTags = new Set(["SCRIPT", "STYLE", "SVG", "TEXTAREA", "INPUT", "CODE", "PRE", "OPTION"]);
-    const walker = document.createTreeWalker(container, NodeFilter.SHOW_TEXT, null);
-    const textNodes = [];
-    let node;
-    while ((node = walker.nextNode())) {
-      const val = node.nodeValue;
-      if (!val || !val.includes("$")) continue;
-      let p = node.parentNode;
-      let skip = false;
-      while (p && p !== container) {
-        if (skipTags.has(p.tagName) || (p.classList && p.classList.contains("katex"))) {
-          skip = true;
-          break;
-        }
-        p = p.parentNode;
-      }
-      if (!skip) textNodes.push(node);
-    }
-    const re = /\$\$([\s\S]+?)\$\$|\$([^$\n]+?)\$/g;
-    textNodes.forEach((tn) => {
-      const txt = tn.nodeValue;
-      if (!re.test(txt)) return;
-      re.lastIndex = 0;
-      const frag = document.createDocumentFragment();
-      let last = 0;
-      let m;
-      while ((m = re.exec(txt))) {
-        if (m.index > last) frag.appendChild(document.createTextNode(txt.slice(last, m.index)));
-        const displayMode = m[1] !== undefined;
-        const expr = displayMode ? m[1] : m[2];
-        const span = document.createElement("span");
-        try {
-          span.innerHTML = window.katex.renderToString(expr, { displayMode, throwOnError: false });
-        } catch (_) {
-          span.textContent = m[0];
-        }
-        frag.appendChild(span);
-        last = m.index + m[0].length;
-      }
-      if (last < txt.length) frag.appendChild(document.createTextNode(txt.slice(last)));
-      tn.parentNode.replaceChild(frag, tn);
-    });
-  }
-
-  // ---------------------------------------------------------------------------
-  // v2.2 CONTRACT ADAPTER: question.component + componentData  ->  engine parts[]
-  // ---------------------------------------------------------------------------
-  function niceStep(span) {
-    const raw = span / 6;
-    const cands = [0.1, 0.2, 0.25, 0.5, 1, 2, 2.5, 5, 10, 20, 25, 50, 100, 200, 250, 500, 1000];
-    return cands.find((c) => c >= raw) || 1000;
-  }
-
-  function buildPartsFromComponent(q, qi) {
-    const cd = q.componentData || {};
-    const n = q.number || (qi + 1);
-    const pts = Number(q.points) || 0;
-    const base = (suffix) => ({
-      id: `q${n}${suffix || ""}`,
-      label: suffix ? `Soru ${n}${suffix}` : `Soru ${n}`,
-      prompt: "",
-      wrongHint: q.wrongHint || "",
-      qPoints: pts,
-      points: pts
-    });
-    const attachModel = (parts) => {
-      const last = parts[parts.length - 1];
-      last.modelAnswer = q.modelAnswer || "";
-      last.rubric = Array.isArray(q.rubric) ? q.rubric : [];
-      return parts;
-    };
-
-    switch (q.component) {
-      case "sentenceProof": {
-        const p = Object.assign({}, cd, base(), { type: "sentenceProof" });
-        p.templateHtml = p.templateHtml || esc(cd.template || "");
-        p.tiles = cd.tiles || cd.wordBank || [];
-        p.slots = cd.slots || (cd.blanks || []).map((b) => ({ key: b.key, answer: b.answer }));
-        return attachModel([p]);
-      }
-      case "stepProof3": {
-        const p = Object.assign({}, cd, base(), { type: "stepProof3" });
-        if (!p.subTemplate && Array.isArray(cd.subBoxes)) {
-          p.subTemplate = cd.subBoxes.map((b) => `<span style="font-weight:700;">${esc(b.label || b.key)}:</span> {{${b.key}}}`).join("<br>");
-        }
-        return attachModel([p]);
-      }
-      case "tableReverse": {
-        if (Array.isArray(cd.rows) && cd.rows.length && !Array.isArray(cd.rows[0])) {
-          const p = Object.assign({}, base(), {
-            type: "multiField",
-            headers: cd.headers || ["Madde", "Yanıtın"],
-            fields: cd.rows.map((r, i) => ({ key: `r${i + 1}`, label: r.label, answer: r.answer, options: r.choices || r.options, tolerance: r.tolerance }))
-          });
-          return attachModel([p]);
-        }
-        return attachModel([Object.assign({}, cd, base(), { type: "tableReverse" })]);
-      }
-      case "symbolCompare": {
-        if (Array.isArray(cd.items)) {
-          const p = Object.assign({}, base(), {
-            type: "multiField",
-            headers: ["İfade", "Seçimin"],
-            fields: cd.items.map((it, i) => ({ key: it.id || `c${i + 1}`, label: it.statement, answer: it.answer, options: it.options }))
-          });
-          return attachModel([p]);
-        }
-        return attachModel([Object.assign({}, cd, base(), { type: "symbolCompare" })]);
-      }
-      case "stepGraph": {
-        if (Array.isArray(cd.keyPoints) && Array.isArray(cd.steps)) {
-          const xr = cd.xRange || [0, 10], yr = cd.yRange || [0, 10];
-          const xStep = niceStep(xr[1] - xr[0]), yStep = niceStep(yr[1] - yr[0]);
-          const aligned = (v, s, o) => Math.abs(((v - o) / s) - Math.round((v - o) / s)) < 1e-9;
-          const snapOk = cd.keyPoints.every((k) => aligned(k.x, xStep, xr[0]) && aligned(k.y, yStep, 0));
-          const snapX = snapOk ? xStep : 1, snapY = snapOk ? yStep : 1;
-          const plotPts = Math.max(1, Math.round(pts * 0.4));
-          const plot = Object.assign({}, base("a"), {
-            type: "stepGraph",
-            points: plotPts,
-            prompt: "Grafiği çiz: kritik noktaları sırayla işaretle.",
-            graph: { mode: "linear", xMin: xr[0], xMax: xr[1], xStep, yMin: yr[0], yMax: yr[1], yStep, snapX, snapY, xLabel: cd.xLabel || "x", yLabel: cd.yLabel || "y" },
-            targetPoints: cd.keyPoints.map((k) => ({ x: k.x, y: k.y })),
-            tolX: snapX * 0.5, tolY: snapY * 0.5
-          });
-          const choose = Object.assign({}, base("b"), {
-            type: "multiField",
-            points: pts - plotPts,
-            headers: ["Adım", "Seçimin"],
-            fields: cd.steps.map((s, i) => ({ key: `s${i + 1}`, label: s.prompt, answer: s.answer, options: s.options }))
-          });
-          return attachModel([plot, choose]);
-        }
-        return attachModel([Object.assign({}, cd, base(), { type: "stepGraph" })]);
-      }
-      case "dataPredict": {
-        if (Array.isArray(cd.fields)) {
-          const p = Object.assign({}, base(), {
-            type: "multiField",
-            headers: ["Büyüklük", "Yanıtın"],
-            fields: cd.fields.map((f) => ({ key: f.key, label: f.label, answer: f.answer, options: f.options, tolerance: f.tolerance }))
-          });
-          return attachModel([p]);
-        }
-        return attachModel([Object.assign({}, cd, base(), { type: "dataPredict" })]);
-      }
-      default:
-        return attachModel([Object.assign({}, cd, base(), { type: q.component })]);
-    }
-  }
-
-  function gradeMultiField(part) {
-    const ans = state.answers[part.id] || {};
-    const fields = part.fields || [];
-    let ok = 0;
-    const details = {};
-    fields.forEach((f) => {
-      const v = ans[f.key];
-      let hit;
-      if (Array.isArray(f.options) && f.options.length) {
-        hit = norm(v) === norm(f.answer);
-      } else {
-        const num = parseNum(v);
-        hit = !Number.isNaN(num) && Math.abs(num - Number(f.answer)) <= (f.tolerance ?? 0.1);
-      }
-      details[f.key] = hit;
-      if (hit) ok++;
-    });
-    const total = fields.length || 1;
-    const earned = Math.min(part.points, roundHalf((ok / total) * part.points));
-    const tier = ok === total ? "TAM PUAN" : ok > 0 ? "KISMİ PUAN" : "SIFIR PUAN";
-    return {
-      earned, max: part.points, tier, details,
-      feedback: `${total} maddeden ${ok} tanesi doğru (${earned}/${part.points} puan).`
-    };
-  }
-
-  function renderMultiField(part, body) {
-    if (!state.answers[part.id]) state.answers[part.id] = {};
-    const ans = state.answers[part.id];
-    const tw = el("div", { className: "sn-table-wrap" });
-    const tbl = el("table", { className: "sn-table" });
-    const thead = el("thead"), thr = el("tr");
-    (part.headers && part.headers.length ? part.headers : ["Madde", "Yanıtın"]).forEach((h) => thr.appendChild(el("th", {}, esc(h))));
-    thead.appendChild(thr);
-    tbl.appendChild(thead);
-    const tbody = el("tbody");
-    (part.fields || []).forEach((f) => {
-      const tr = el("tr");
-      tr.appendChild(el("td", {}, esc(f.label)));
-      const td = el("td", { className: "sn-cell-edit", "data-cell-key": f.key });
-      if (Array.isArray(f.options) && f.options.length) {
-        const sel = el("select", { className: "sn-select sn-table-ctrl" });
-        sel.appendChild(el("option", { value: "" }, "Seç…"));
-        (f.options.length <= 2 ? f.options : shuffleArr(f.options)).forEach((o) => {
-          const opt = el("option", { value: o }, esc(o));
-          if (ans[f.key] === o) opt.selected = true;
-          sel.appendChild(opt);
-        });
-        sel.addEventListener("change", () => { ans[f.key] = sel.value; saveState(); });
-        td.appendChild(sel);
-      } else {
-        const inp = el("input", { type: "text", inputmode: "decimal", className: "sn-input sn-table-ctrl", placeholder: "?", value: ans[f.key] || "" });
-        inp.addEventListener("input", () => { ans[f.key] = inp.value; saveState(); });
-        td.appendChild(inp);
-      }
-      tr.appendChild(td);
-      tbody.appendChild(tr);
-    });
-    tbl.appendChild(tbody);
-    tw.appendChild(tbl);
-    body.appendChild(tw);
-  }
-
-  function normalizeExam(raw) {
-    raw = normalizeExamBase(raw);
-    if (raw && Array.isArray(raw.questions)) {
-      raw.questions.forEach((q, qi) => {
-        if (q && q.component && q.componentData) q.parts = buildPartsFromComponent(q, qi);
-      });
-    }
-    return raw;
-  }
-
-  function normalizeExamBase(raw) {
-    if (!raw || typeof raw !== "object") return raw;
-    if (!raw.meta) {
-      raw.meta = {
-        title: raw.title || raw.examKey || "Yazılı Sınav",
-        subtitle: raw.subtitle || raw.curriculumNote || "",
-        unitKey: raw.examKey || state.examId || ""
-      };
-    }
-    if (Array.isArray(raw.questions)) {
-      raw.questions.forEach((q, qi) => {
-        if (!q.storyHtml && q.prompt) {
-          q.storyHtml = esc(q.prompt).replace(/\n/g, "<br>");
-        }
-        if (!Array.isArray(q.parts) && q.component) {
-          const cd = q.componentData || {};
-          const part = Object.assign({}, cd, {
-            id: q.id || `q${q.number || (qi + 1)}a`,
-            type: q.component,
-            label: q.label || `Soru ${q.number || (qi + 1)}`,
-            prompt: q.partPrompt || "",
-            points: q.points || 0,
-            wrongHint: q.wrongHint || "",
-            modelAnswer: q.modelAnswer || "",
-            rubric: q.rubric || []
-          });
-          if (part.type === "sentenceProof") {
-            if (!part.templateHtml && part.template) part.templateHtml = part.template;
-            if (!part.tiles && Array.isArray(part.wordBank)) part.tiles = part.wordBank;
-            if (!part.answers && Array.isArray(part.blanks)) {
-              part.answers = {};
-              part.blanks.forEach((b) => { if (b && b.key) part.answers[b.key] = b.answer; });
-            }
-          } else if (part.type === "stepProof3") {
-            if (!part.formulaAnswers && Array.isArray(part.formulaSlots)) {
-              part.formulaAnswers = {};
-              part.formulaSlots.forEach((s) => { if (s && s.key) part.formulaAnswers[s.key] = s.answer; });
-            }
-            if (!part.subTemplate && Array.isArray(part.subBoxes) && part.subBoxes.length) {
-              part.subTemplate = part.subBoxes.map((b) => `${esc(b.label || "")} {{${esc(b.key)}}}`).join(" &nbsp;|&nbsp; ");
-              part.subAnswers = {};
-              part.subBoxes.forEach((b) => { if (b && b.key) part.subAnswers[b.key] = b.answer; });
-            }
-          }
-          q.parts = [part];
-        } else if (!Array.isArray(q.parts)) {
-          q.parts = [];
-        }
-      });
-    }
-    return raw;
-  }
-
   function renderExam() {
     const root = document.getElementById("senaryoRoot");
     if (!root || !state.exam) return;
-    document.getElementById("senaryoTitle").textContent = (state.exam.meta && state.exam.meta.title) || state.exam.title || state.examId || "Yazılı Sınav";
-    document.getElementById("senaryoSub").textContent = (state.exam.meta && state.exam.meta.subtitle) || state.exam.subtitle || state.exam.curriculumNote || "";
+    document.getElementById("senaryoTitle").textContent = state.exam.meta.title;
+    document.getElementById("senaryoSub").textContent = state.exam.meta.subtitle || "";
 
     root.innerHTML = "";
     state.exam.questions.forEach((q) => {
@@ -1322,11 +1264,20 @@
       split.appendChild(left);
       split.appendChild(right);
       card.appendChild(split);
+      const scratch = el("details", { style: "margin-top:10px;font-size:.84rem;" }, '<summary style="cursor:pointer;font-weight:700;color:#475569;">✏️ Karalama Alanı (Puanlanmaz)</summary><textarea class="sn-input" rows="2" style="width:100%;margin-top:6px;font-weight:500;" placeholder="Kendi işlem notlarını buraya yazabilirsin…"></textarea>');
+      card.appendChild(scratch);
       root.appendChild(card);
     });
 
     updateScoreboard();
-    renderKatexIn(root);
+    if (window.renderMathInElement) {
+      try {
+        window.renderMathInElement(root, {
+          delimiters: [{ left: "$$", right: "$$", display: true }, { left: "$", right: "$", display: false }],
+          throwOnError: false
+        });
+      } catch (_) {}
+    }
   }
 
   async function submitAll() {
@@ -1348,6 +1299,9 @@
     });
     earned = roundHalf(earned);
     state.submitted = true;
+    clearInterval(examTimerId);
+    const _sb = document.getElementById("senaryoScoreboard"); if (_sb) _sb.style.display = "";
+    document.querySelectorAll(".sn-part-actions, .sn-feedback").forEach(el => { el.style.display = ""; });
     saveState();
     updateScoreboard();
 
@@ -1370,7 +1324,7 @@
           headers: { "Content-Type": "text/plain;charset=utf-8" },
           body: JSON.stringify({
             action: "submitQuiz",
-            unitKey: (state.exam.meta && state.exam.meta.unitKey) || state.exam.examKey || state.examId,
+            unitKey: state.exam.meta.unitKey || state.examId,
             studentName,
             score: earned,
             maxScore: max,
@@ -1398,121 +1352,101 @@
     const titleEl = document.getElementById("senaryoTitle");
     const subEl = document.getElementById("senaryoSub");
     const sb = document.getElementById("senaryoScoreboard");
+    const modeBar = document.getElementById("senaryoExamModeBar");
     const submitBar = document.querySelector(".sn-bottom-bar");
     if (sb) sb.style.display = "none";
+    if (modeBar) modeBar.style.display = "none";
     if (submitBar) submitBar.style.display = "none";
     if (titleEl) titleEl.textContent = (prepData.title || (examMeta && examMeta.title) || "Yazılı Sınav Hazırlık (4A)");
-    if (subEl) subEl.textContent = prepData.subtitle || "Sıfırdan konu temeli, adım adım soru kalıpları ve Benzer Soru pratiği";
+    if (subEl) subEl.textContent = prepData.subtitle || "Sıfırdan konu temeli, görsel özet slaytları ve Benzer Soru pratiği";
 
     const root = document.getElementById("senaryoRoot");
     if (!root) return;
     root.innerHTML = "";
 
-    // 1) NotebookLM WebP Slides Viewer (auto-loaded from manifest slidesCount + basePath)
-    const slidesCount = Number((examMeta && examMeta.slidesCount) || 0);
-    const basePath = (examMeta && examMeta.basePath) ? String(examMeta.basePath).replace(/\/+$/, "") : "";
-    if (slidesCount > 0 && basePath) {
-      let curSlide = 1;
-      const slideUrl = (n) => `data/${basePath}/img/s${String(n).padStart(2, "0")}.webp`;
-      const slideCard = el("section", { className: "card sn-q-card", id: "snNotebookSlidesCard" });
-      slideCard.innerHTML = `
-        <div class="sn-q-meta" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
-          <span class="sn-q-num">🎞️ Özet Slaytları (NotebookLM)</span>
-          <span class="sn-q-outcome" id="snSlideCounter">Slayt 1 / ${slidesCount}</span>
+    // 1. NotebookLM Comics Slide Viewer (with Live Reactive Avatar!)
+    const totalSlides = Number((examMeta && examMeta.slidesCount) || 0);
+    const basePath = (examMeta && examMeta.basePath) || "";
+    if (totalSlides > 0 && basePath) {
+      let curSlide = 0;
+      const viewer = el("section", { className: "card sn-q-card" });
+      viewer.innerHTML = `
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+          <span class="tag" style="background:#dbeafe;color:#1d4ed8;font-weight:800;">🎞️ Özet Slaytları (NotebookLM Comics)</span>
+          <span id="prepSlideCounter" style="font-weight:800;color:#334155;">Slayt 1 / ${totalSlides}</span>
         </div>
-        <div style="margin-top:10px;text-align:center;background:#f8fafc;border:1.5px solid #e2e8f0;border-radius:14px;padding:10px;">
-          <a id="snSlideLink" href="${slideUrl(1)}" target="_blank" rel="noopener" title="Tam boyutta aç">
-            <img id="snSlideImg" src="${slideUrl(1)}" alt="Slayt 1" style="width:100%;max-width:1000px;height:auto;border-radius:10px;display:block;margin:0 auto;box-shadow:0 4px 14px rgba(15,23,42,.08);" />
-          </a>
+        <div id="prepSlideDots" style="display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin-bottom:10px;"></div>
+        <div class="slide-img-box" style="margin-bottom:12px;">
+          <img id="prepSlideImg" src="data/${esc(basePath)}/img/s01.webp" alt="Hazırlık Slaytı" loading="lazy" />
         </div>
-        <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:12px;flex-wrap:wrap;">
-          <button type="button" class="btn btn-sm btn-outline" id="snSlidePrev">⬅ Önceki Slayt</button>
-          <div id="snSlideDots" style="display:flex;gap:6px;flex-wrap:wrap;justify-content:center;"></div>
-          <button type="button" class="btn btn-sm btn-primary" id="snSlideNext">Sonraki Slayt ➡</button>
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;">
+          <button type="button" id="prepPrevBtn" class="btn btn-outline btn-sm">← Önceki Slayt</button>
+          <a id="prepFullLink" href="data/${esc(basePath)}/img/s01.webp" target="_blank" rel="noopener" class="btn btn-outline btn-sm">🔍 Tam Boyut Aç</a>
+          <button type="button" id="prepNextBtn" class="btn btn-primary btn-sm">Sonraki Slayt →</button>
         </div>
       `;
-      root.appendChild(slideCard);
+      root.appendChild(viewer);
 
-      const imgEl = slideCard.querySelector("#snSlideImg");
-      const linkEl = slideCard.querySelector("#snSlideLink");
-      const counterEl = slideCard.querySelector("#snSlideCounter");
-      const prevBtn = slideCard.querySelector("#snSlidePrev");
-      const nextBtn = slideCard.querySelector("#snSlideNext");
-      const dotsWrap = slideCard.querySelector("#snSlideDots");
+      const dotsHost = viewer.querySelector("#prepSlideDots");
+      const imgEl = viewer.querySelector("#prepSlideImg");
+      const cntEl = viewer.querySelector("#prepSlideCounter");
+      const fullEl = viewer.querySelector("#prepFullLink");
+      const prevBtn = viewer.querySelector("#prepPrevBtn");
+      const nextBtn = viewer.querySelector("#prepNextBtn");
 
-      const updateSlide = (n) => {
-        curSlide = Math.max(1, Math.min(slidesCount, n));
-        const url = slideUrl(curSlide);
+      const updatePrepSlide = () => {
+        const num = String(curSlide + 1).padStart(2, "0");
+        const url = `data/${basePath}/img/s${num}.webp`;
         imgEl.src = url;
-        imgEl.alt = `Slayt ${curSlide}`;
-        linkEl.href = url;
-        counterEl.textContent = `Slayt ${curSlide} / ${slidesCount}`;
-        prevBtn.disabled = curSlide <= 1;
-        nextBtn.disabled = curSlide >= slidesCount;
-        dotsWrap.querySelectorAll("button").forEach((b, i) => {
-          const active = (i + 1) === curSlide;
-          b.className = active ? "btn btn-sm btn-primary" : "btn btn-sm btn-outline";
-          b.style.minWidth = "34px";
-          b.style.padding = "4px 8px";
+        fullEl.href = url;
+        cntEl.textContent = `Slayt ${curSlide + 1} / ${totalSlides}`;
+        prevBtn.disabled = curSlide === 0;
+        nextBtn.disabled = curSlide === totalSlides - 1;
+        dotsHost.querySelectorAll("[data-prep-jump]").forEach((b, bi) => {
+          b.className = bi === curSlide ? "btn btn-sm btn-primary slide-dot active" : "btn btn-sm btn-outline slide-dot";
+        });
+        requestAnimationFrame(() => {
+          if (window.JJJFx && JJJFx.avatar) JJJFx.avatar.moveTo(dotsHost, curSlide);
         });
       };
 
-      for (let i = 1; i <= slidesCount; i++) {
-        const dot = el("button", { type: "button", className: i === 1 ? "btn btn-sm btn-primary" : "btn btn-sm btn-outline" }, String(i));
-        dot.style.minWidth = "34px";
-        dot.style.padding = "4px 8px";
-        dot.addEventListener("click", () => updateSlide(i));
-        dotsWrap.appendChild(dot);
+      for (let i = 0; i < totalSlides; i++) {
+        const db = el("button", { type: "button", className: "btn btn-sm btn-outline slide-dot", "data-prep-jump": String(i) }, String(i + 1));
+        db.addEventListener("click", () => { curSlide = i; updatePrepSlide(); });
+        dotsHost.appendChild(db);
       }
-      prevBtn.addEventListener("click", () => updateSlide(curSlide - 1));
-      nextBtn.addEventListener("click", () => updateSlide(curSlide + 1));
-      updateSlide(1);
+      prevBtn.addEventListener("click", () => { if (curSlide > 0) { curSlide--; updatePrepSlide(); } });
+      nextBtn.addEventListener("click", () => { if (curSlide < totalSlides - 1) { curSlide++; updatePrepSlide(); } });
+      updatePrepSlide();
     }
 
-    // 2) Quick Foundation cards (Sıfırdan Konu Temeli)
-    const foundations = Array.isArray(prepData.quickFoundation) ? prepData.quickFoundation : [];
-    if (foundations.length) {
-      const fHeader = el("div", { style: "margin:18px 0 8px;padding:12px 16px;border-radius:14px;background:linear-gradient(135deg,#eef2ff,#f0f9ff);border:1.5px solid #c7d2fe;" },
-        `<h2 style="margin:0;font-size:1.15rem;color:#1e3a8a;">📚 Sıfırdan Konu Temeli (${foundations.length} Başlık)</h2>`
-      );
-      root.appendChild(fHeader);
-
-      foundations.forEach((fnd, idx) => {
-        const fCard = el("section", { className: "card sn-q-card" });
-        fCard.innerHTML = `
-          <div class="sn-q-meta">
-            <span class="sn-q-num">Temel ${idx + 1}</span>
-            ${fnd.outcomeCode ? `<span class="sn-q-outcome">${esc(fnd.outcomeCode)}</span>` : ""}
+    // 2. quickFoundation[] cards
+    const qfList = Array.isArray(prepData.quickFoundation) ? prepData.quickFoundation : [];
+    if (qfList.length) {
+      const qfSec = el("section", { className: "card sn-q-card", style: "background:#f8fafc;" });
+      qfSec.innerHTML = `<h2 class="sn-q-title">⚡ Hızlı Temel Özeti (Sıfırdan Başlayanlar İçin)</h2>`;
+      qfList.forEach((qf) => {
+        const item = el("div", { className: "sn-part", style: "background:#ffffff;" });
+        item.innerHTML = `
+          <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:6px;">
+            ${qf.outcomeCode ? `<span class="sn-q-outcome">${esc(qf.outcomeCode)}</span>` : ""}
+            <strong style="font-size:1.02rem;color:#0f172a;">${esc(qf.title || "")}</strong>
           </div>
-          <h3 class="sn-q-title">${esc(fnd.title || "Konu Özeti")}</h3>
-          ${fnd.summary ? `<p class="sn-q-story">${esc(fnd.summary)}</p>` : ""}
-          ${fnd.svgHtml ? `<div style="margin:10px 0;text-align:center;overflow-x:auto;background:#ffffff;border-radius:12px;padding:6px;">${fnd.svgHtml}</div>` : ""}
-          ${Array.isArray(fnd.keyRules) && fnd.keyRules.length ? `
-            <div class="sn-part" style="background:#f0fdf4;border-color:#bbf7d0;">
-              <strong>✅ Temel Kurallar:</strong>
-              <ul style="margin:6px 0 0;padding-left:20px;">${fnd.keyRules.map(r => `<li>${esc(r)}</li>`).join("")}</ul>
-            </div>` : ""}
-          ${Array.isArray(fnd.fatalMistakes) && fnd.fatalMistakes.length ? `
-            <div class="sn-part" style="background:#fef2f2;border-color:#fecaca;">
-              <strong>⚠️ Sık Yapılan Hatalar:</strong>
-              <ul style="margin:6px 0 0;padding-left:20px;">${fnd.fatalMistakes.map(m => `<li>${esc(m)}</li>`).join("")}</ul>
-            </div>` : ""}
+          ${qf.summary ? `<p style="margin:0 0 8px;color:#334155;">${esc(qf.summary)}</p>` : ""}
+          ${qf.svgHtml ? `<div class="sn-q-svg" style="margin:8px 0;">${qf.svgHtml}</div>` : ""}
+          ${Array.isArray(qf.keyRules) && qf.keyRules.length ? `<div style="margin:6px 0;"><strong>📌 Temel Kurallar:</strong><ul style="margin:4px 0 0;padding-left:20px;">${qf.keyRules.map(r => `<li>${esc(r)}</li>`).join("")}</ul></div>` : ""}
+          ${Array.isArray(qf.fatalMistakes) && qf.fatalMistakes.length ? `<div style="margin:6px 0;padding:8px 10px;border-radius:10px;background:#fef2f2;border:1px solid #fecaca;"><strong>🚫 Kritik Hatalar:</strong><ul style="margin:4px 0 0;padding-left:20px;">${qf.fatalMistakes.map(m => `<li>${esc(m)}</li>`).join("")}</ul></div>` : ""}
         `;
-        root.appendChild(fCard);
+        qfSec.appendChild(item);
       });
+      root.appendChild(qfSec);
     }
 
-    // 3) Question Patterns
+    // 3. patterns[] with deduped <ol> steps, 3 progressive hints, and interactive Benzer Soru
     const patterns = prepData.patterns || prepData.topics || [];
-    if (!patterns.length) {
-      if (!slidesCount && !foundations.length) {
-        root.innerHTML = `<div class="card"><p>Bu hazırlık paketinde henüz kalıp bulunmuyor.</p></div>`;
-      }
-      return;
-    }
-
     patterns.forEach((pat, idx) => {
       const card = el("section", { className: "card sn-q-card" });
+      const cleanSteps = (pat.thinkingSteps || []).map(s => String(s).replace(/^\s*\d+[.)]\s*/, ""));
       card.innerHTML = `
         <div class="sn-q-meta">
           <span class="sn-q-num">Kalıp ${idx + 1}</span>
@@ -1520,10 +1454,10 @@
         </div>
         <h2 class="sn-q-title">${esc(pat.title || "Soru Kalıbı")}</h2>
         ${pat.whatIsAsked ? `<p class="sn-q-story"><strong>🎯 Ne Sorulur?</strong> ${esc(pat.whatIsAsked)}</p>` : ""}
-        ${Array.isArray(pat.thinkingSteps) && pat.thinkingSteps.length ? `
+        ${cleanSteps.length ? `
           <div class="sn-part">
             <strong>🧭 Çözüm Adımları:</strong>
-            <ol style="margin:6px 0 0;padding-left:20px;">${pat.thinkingSteps.map(s => `<li>${esc(String(s).replace(/^\s*\d+[.)]\s*/, ""))}</li>`).join("")}</ol>
+            <ol style="margin:6px 0 0;padding-left:20px;">${cleanSteps.map(s => `<li>${esc(s)}</li>`).join("")}</ol>
           </div>` : ""}
         ${Array.isArray(pat.commonTraps) && pat.commonTraps.length ? `
           <div class="sn-part" style="background:#fef2f2;border-color:#fecaca;">
@@ -1532,11 +1466,10 @@
           </div>` : ""}
       `;
 
-      // Guided Problem with 3 progressive hints
       if (pat.guidedProblem) {
         const gp = pat.guidedProblem;
         const gpBox = el("div", { className: "sn-part", style: "background:#eff6ff;border-color:#bfdbfe;" });
-        gpBox.innerHTML = `<h3 style="margin:0 0 6px;font-size:1rem;">🧩 Rehberli Örnek Soru</h3><p style="margin:0 0 10px;">${esc(gp.question || gp.prompt || "")}</p>`;
+        gpBox.innerHTML = `<h3 style="margin:0 0 6px;font-size:1rem;">🧩 Rehberli Örnek Soru</h3><p style="margin:0 0 10px;">${esc(gp.question || gp.prompt || "")}</p>${gp.svgHtml ? `<div class="sn-q-svg" style="margin:8px 0;">${gp.svgHtml}</div>` : ""}`;
         const hints = Array.isArray(gp.hints) ? gp.hints : [];
         if (hints.length) {
           let shown = 0;
@@ -1544,7 +1477,9 @@
           const hintBtn = el("button", { type: "button", className: "btn btn-sm btn-outline" }, `💡 İpucu Göster (0/${hints.length})`);
           hintBtn.addEventListener("click", () => {
             if (shown < hints.length) {
-              hintOut.appendChild(el("div", { style: "padding:6px 10px;border-radius:8px;background:#fffbeb;border:1px solid #fcd34d;font-size:.88rem;" }, `<strong>İpucu ${shown + 1}:</strong> ${esc(hints[shown])}`));
+              const hDiv = el("div", { style: "padding:6px 10px;border-radius:8px;background:#fffbeb;border:1px solid #fcd34d;font-size:.88rem;" }, `<strong>İpucu ${shown + 1}:</strong> ${esc(hints[shown])}`);
+              hintOut.appendChild(hDiv);
+              renderKatexIn(hDiv);
               shown++;
               hintBtn.textContent = shown < hints.length ? `💡 Sonraki İpucu (${shown}/${hints.length})` : "✅ Tüm İpuçları Açıldı";
               if (shown >= hints.length) hintBtn.disabled = true;
@@ -1553,13 +1488,13 @@
           gpBox.appendChild(hintOut);
           gpBox.appendChild(hintBtn);
         }
-        if (gp.solution || gp.answer) {
-          gpBox.appendChild(el("details", { className: "sn-rubric", style: "margin-top:8px;" }, `<summary>✅ Adım Adım Çözümü Gör</summary><div class="sn-rubric-body">${esc(gp.solution || gp.answer)}</div>`));
+        const solText = gp.solution || gp.modelAnswer || gp.answer;
+        if (solText) {
+          gpBox.appendChild(el("details", { className: "sn-rubric", style: "margin-top:8px;" }, `<summary>✅ Adım Adım Çözümü Gör</summary><div class="sn-rubric-body" style="white-space:pre-line;">${esc(solText)}</div>`));
         }
         card.appendChild(gpBox);
       }
 
-      // Interactive Benzer Soru (similarProblem)
       if (pat.similarProblem) {
         const sp = pat.similarProblem;
         const spBox = el("div", { className: "sn-part", style: "background:#f0fdf4;border-color:#bbf7d0;" });
@@ -1570,15 +1505,17 @@
         const fb = el("div", { style: "margin-top:8px;font-size:.88rem;" });
         chk.addEventListener("click", () => {
           const val = normText(inp.value);
-          const exp = normText(sp.answer || "");
+          const expectedRaw = sp.answer || sp.modelAnswer || "";
+          const exp = normText(expectedRaw);
           if (!val) { fb.innerHTML = `<span style="color:#b45309;">Lütfen önce bir yanıt yaz.</span>`; return; }
           if (exp && (val === exp || val.includes(exp))) {
             fb.innerHTML = `<div class="sn-feedback sn-badge-full">🎉 Harika! Doğru yanıt. ${sp.explanation ? esc(sp.explanation) : ""}</div>`;
-            if (window.JJJFx) window.JJJFx.playCorrect();
+            if (window.JJJFx && JJJFx.avatar) JJJFx.avatar.react("happy");
           } else {
-            fb.innerHTML = `<div class="sn-feedback sn-badge-partial">💡 Tekrar kontrol et! ${sp.hint ? "İpucu: " + esc(sp.hint) : ""} ${sp.answer ? `<details class="sn-rubric"><summary>Doğru Yanıtı Gör</summary><div class="sn-rubric-body">${esc(sp.answer)} ${sp.explanation ? "— " + esc(sp.explanation) : ""}</div></details>` : ""}</div>`;
-            if (window.JJJFx) window.JJJFx.playSoftError();
+            fb.innerHTML = `<div class="sn-feedback sn-badge-partial">💡 Tekrar kontrol et! ${sp.hint ? "İpucu: " + esc(sp.hint) : ""} ${expectedRaw ? `<details class="sn-rubric"><summary>Doğru Yanıtı Gör</summary><div class="sn-rubric-body" style="white-space:pre-line;">${esc(expectedRaw)} ${sp.explanation ? "— " + esc(sp.explanation) : ""}</div></details>` : ""}</div>`;
+            if (window.JJJFx && JJJFx.avatar) JJJFx.avatar.react("angry");
           }
+          renderKatexIn(fb);
         });
         row.appendChild(inp);
         row.appendChild(chk);
@@ -1596,6 +1533,54 @@
       root.appendChild(goExam);
     }
     renderKatexIn(root);
+  }
+
+  function setupRealVsGuidedBar() {
+    const bar = document.getElementById("senaryoExamModeBar");
+    if (!bar) return;
+    bar.style.display = "flex";
+    const fmtTime = (sec) => `${String(Math.floor(sec / 60)).padStart(2, "0")}:${String(sec % 60).padStart(2, "0")}`;
+    const applyModeUI = () => {
+      const isReal = examModeType === "real" && !state.submitted;
+      document.querySelectorAll(".sn-part-actions").forEach(el => { el.style.display = isReal ? "none" : "flex"; });
+      document.querySelectorAll(".sn-feedback").forEach(el => { el.style.display = isReal ? "none" : ""; });
+      const sb = document.getElementById("senaryoScoreboard");
+      if (sb) sb.style.display = isReal ? "none" : "";
+    };
+    const renderBar = () => {
+      bar.innerHTML = `
+        <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+          <button type="button" id="btnModeGuided" class="btn btn-sm ${examModeType === "guided" ? "btn-primary" : "btn-outline"}" style="color:#fff;border-color:rgba(255,255,255,0.35);">🧭 Rehberli Mod (Anlık Kontrol)</button>
+          <button type="button" id="btnModeReal" class="btn btn-sm ${examModeType === "real" ? "btn-warning" : "btn-outline"}" style="${examModeType === "real" ? "background:#f59e0b;color:#0f172a;font-weight:800;" : "color:#fff;border-color:rgba(255,255,255,0.35);"}">🎯 Gerçek Sınav Modu (40 dk • İpuçsuz)</button>
+        </div>
+        <div id="senaryoTimerBadge" style="font-weight:900;font-size:1rem;color:${examModeType === "real" ? "#fde047" : "#94a3b8"};">⏱️ ${fmtTime(examTimerSec)}</div>
+      `;
+      bar.querySelector("#btnModeGuided").addEventListener("click", () => {
+        examModeType = "guided";
+        clearInterval(examTimerId);
+        renderBar();
+        applyModeUI();
+      });
+      bar.querySelector("#btnModeReal").addEventListener("click", () => {
+        examModeType = "real";
+        clearInterval(examTimerId);
+        examTimerId = setInterval(() => {
+          if (state.submitted) { clearInterval(examTimerId); return; }
+          if (examTimerSec > 0) {
+            examTimerSec--;
+            const tb = document.getElementById("senaryoTimerBadge");
+            if (tb) tb.textContent = "⏱️ " + fmtTime(examTimerSec);
+          } else {
+            clearInterval(examTimerId);
+            submitAll();
+          }
+        }, 1000);
+        renderBar();
+        applyModeUI();
+      });
+    };
+    renderBar();
+    setTimeout(applyModeUI, 60);
   }
 
   async function init() {
@@ -1634,15 +1619,21 @@
         loadState();
         const er = await fetch(`data/${ex.examFile}?v=${Date.now()}`);
         if (!er.ok) throw new Error("Sınav dosyası bulunamadı: " + ex.examFile);
-        state.exam = normalizeExam(await er.json());
+        document.documentElement.dataset.examLocked = "1";
+        state.exam = normalizeExamBase(await er.json(), ex);
         renderExam();
+        setupRealVsGuidedBar();
+        renderKatexIn(document.getElementById("senaryoRoot"));
       } else {
         state.examId = legacyId || "G9-BIY-D1Y2-SENARYO";
         loadState();
         const res = await fetch(`data/${state.examId}.json?v=${Date.now()}`);
         if (!res.ok) throw new Error("Sınav dosyası bulunamadı: " + state.examId);
-        state.exam = normalizeExam(await res.json());
+        document.documentElement.dataset.examLocked = "1";
+        state.exam = normalizeExamBase(await res.json(), null);
         renderExam();
+        setupRealVsGuidedBar();
+        renderKatexIn(document.getElementById("senaryoRoot"));
       }
     } catch (err) {
       document.getElementById("senaryoRoot").innerHTML = `<div class="card"><p>⚠️ ${esc(err.message)}</p><a href="index.html" class="btn btn-primary">Ana Sayfaya Dön</a></div>`;

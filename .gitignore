@@ -1,0 +1,7 @@
+backups/
+*.zip
+Thumbs.db
+.DS_Store
+temp_archive/
+__pycache__/
+*.pyc

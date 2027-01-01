@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 220" width="420" height="220">
+  <defs>
+    <linearGradient id="bg2b" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#312e81"/>
+      <stop offset="100%" stop-color="#831843"/>
+    </linearGradient>
+  </defs>
+  <rect width="420" height="220" rx="18" fill="url(#bg2b)"/>
+  <text x="24" y="34" fill="#fbcfe8" font-family="system-ui,sans-serif" font-size="13" font-weight="700">9. SINIF KİMYA • 2. TEMA: ÇEŞİTLİLİK</text>
+  <text x="24" y="60" fill="#ffffff" font-family="system-ui,sans-serif" font-size="20" font-weight="800">Kovalent Bağ &amp; Etkileşim Sentezi</text>
+  <!-- H2 overlapping electron clouds -->
+  <g transform="translate(36,84)">
+    <circle cx="76" cy="54" r="46" fill="#38bdf8" fill-opacity="0.32" stroke="#7dd3fc" stroke-width="2"/>
+    <circle cx="136" cy="54" r="46" fill="#f472b6" fill-opacity="0.32" stroke="#fbcfe8" stroke-width="2"/>
+    <circle cx="76" cy="54" r="9" fill="#fef08a"/><text x="76" y="58" text-anchor="middle" fill="#713f12" font-size="11" font-weight="800">+</text>
+    <circle cx="136" cy="54" r="9" fill="#fef08a"/><text x="136" y="58" text-anchor="middle" fill="#713f12" font-size="11" font-weight="800">+</text>
+    <line x1="76" y1="80" x2="136" y2="80" stroke="#fde047" stroke-width="2"/>
+    <text x="106" y="96" text-anchor="middle" fill="#fef08a" font-size="12" font-weight="800">74 pm (H₂)</text>
+  </g>
+  <g transform="translate(242,92)">
+    <rect x="0" y="0" width="154" height="94" rx="12" fill="#ffffff" fill-opacity="0.12" stroke="#c4b5fd" stroke-width="1.5"/>
+    <text x="77" y="24" text-anchor="middle" fill="#e0e7ff" font-size="12" font-weight="800">Güçlü Etkileşimler</text>
+    <text x="14" y="46" fill="#fde68a" font-size="11" font-weight="700">• Metalik: Elektron denizi</text>
+    <text x="14" y="65" fill="#93c5fd" font-size="11" font-weight="700">• İyonik: e⁻ alışverişi</text>
+    <text x="14" y="84" fill="#f9a8d4" font-size="11" font-weight="700">• Kovalent: e⁻ ortaklaşması</text>
+  </g>
+</svg>

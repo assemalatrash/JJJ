@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220">
+  <defs>
+    <linearGradient id="bg9a" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0f172a"/><stop offset="100%" stop-color="#1d4ed8"/></linearGradient>
+    <marker id="arr9a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/></marker>
+  </defs>
+  <rect width="360" height="220" rx="18" fill="url(#bg9a)"/>
+  <rect x="20" y="22" width="146" height="92" rx="12" fill="rgba(255,255,255,0.1)" stroke="#38bdf8" stroke-width="2"/>
+  <text x="93" y="48" text-anchor="middle" fill="#fde047" font-family="sans-serif" font-size="15" font-weight="800">KISA MUZ (SI)</text>
+  <text x="93" y="72" text-anchor="middle" fill="#e2e8f0" font-family="sans-serif" font-size="13" font-weight="700">m • kg • s • A</text>
+  <text x="93" y="96" text-anchor="middle" fill="#93c5fd" font-family="sans-serif" font-size="13" font-weight="700">K • cd • mol</text>
+  <rect x="194" y="22" width="146" height="92" rx="12" fill="rgba(255,255,255,0.1)" stroke="#34d399" stroke-width="2"/>
+  <text x="267" y="48" text-anchor="middle" fill="#34d399" font-family="sans-serif" font-size="14" font-weight="800">VEKTÖREL</text>
+  <line x1="218" y1="80" x2="310" y2="80" stroke="#38bdf8" stroke-width="5" marker-end="url(#arr9a)"/>
+  <text x="264" y="102" text-anchor="middle" fill="#f8fafc" font-family="sans-serif" font-size="12" font-weight="700">Sayı + Birim + Yön</text>
+  <text x="180" y="156" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="18" font-weight="800">Temel, Türetilmiş &amp; Vektörel</text>
+  <text x="180" y="182" text-anchor="middle" fill="#bae6fd" font-family="sans-serif" font-size="13" font-weight="600">9. Sınıf Fizik • FİZ.9.2.1 – FİZ.9.2.2</text>
+</svg>

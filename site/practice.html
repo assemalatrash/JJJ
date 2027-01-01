@@ -26,7 +26,7 @@
     </div>
   </header>
 
-  <main class="container">
+  <main class="container jjj-wide-stage">
     <div id="slideMeta" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;"></div>
     <div class="progress-wrap"><div class="progress-bar" id="progBar" style="width:0%"></div></div>
     <div id="quickChallengeBarMount"></div>
@@ -124,6 +124,9 @@
           AssemEngine.sfx.fanfare();
         } else {
           AssemEngine.sfx.correct(streak);
+          if (window.JJJFx && JJJFx.avatar) JJJFx.avatar.react(streak >= 3 ? "ecstatic" : "happy");
+          const nb = document.getElementById("btnNext");
+          if (nb) nb.classList.add("jjj-next-ready");
           AssemEngine.fireConfetti(32);
           AssemEngine.showMascotCheer && AssemEngine.showMascotCheer();
         }
@@ -136,6 +139,100 @@
         sp.textContent = `🔥 Seri: 0`;
         sp.classList.remove("streak-hot");
         AssemEngine.sfx.tryAgain();
+        if (window.JJJFx && JJJFx.avatar) JJJFx.avatar.react("angry");
+      }
+
+
+      function pickSlideLayout(s) {
+        if (s && s.layout && ["split", "studio", "focus"].includes(s.layout)) return s.layout;
+        if (s && (s.externalLab || s.liveSim)) return "studio";
+        if (s && s.activity && (s.activity.type === "sandboxGame" || s.activity.type === "stepGraph")) return "focus";
+        if (s && s.image) return "split";
+        return "classic";
+      }
+
+      function applyAdaptiveSlideLayout(mountEl, s) {
+        const nb = document.getElementById("btnNext");
+        if (nb) nb.classList.remove("jjj-next-ready");
+        if (!mountEl || !s) return;
+        const layout = pickSlideLayout(s);
+        if (layout === "classic") return;
+        const card = mountEl.querySelector("article.card");
+        if (!card) return;
+
+        const imgBox = card.querySelector(".slide-img-box");
+        const actMount = card.querySelector("#activityMount") || card.querySelector(".activity-box");
+        const labMount = card.querySelector(".external-lab-wrap, .lab-frame-wrap, #simMount");
+        const ttsBar = card.querySelector(".tts-bar");
+        const ideaGrid = card.querySelector(".idea-grid");
+        const formulaBox = card.querySelector(".formula-box");
+
+        if (layout === "split" && imgBox && actMount) {
+          const grid = document.createElement("div");
+          grid.className = "jjj-stage-split";
+          const colMedia = document.createElement("div");
+          colMedia.className = "jjj-col-media";
+          const colAct = document.createElement("div");
+          colAct.className = "jjj-col-action";
+          const panel = document.createElement("div");
+          panel.className = "jjj-action-panel";
+
+          colMedia.appendChild(imgBox);
+          if (ttsBar) colMedia.appendChild(ttsBar);
+          if (ideaGrid) colMedia.appendChild(ideaGrid);
+          if (formulaBox && !formulaBox.textContent.includes("Merak Kıvılcımı")) colMedia.appendChild(formulaBox);
+
+          panel.appendChild(actMount);
+          colAct.appendChild(panel);
+          grid.appendChild(colMedia);
+          grid.appendChild(colAct);
+          card.appendChild(grid);
+        } else if (layout === "studio" && labMount) {
+          const tabs = document.createElement("div");
+          tabs.className = "jjj-studio-mobile-tabs";
+          tabs.innerHTML = '<button type="button" class="btn btn-sm btn-primary" data-stab="lab">🔬 Laboratuvar</button><button type="button" class="btn btn-sm btn-outline" data-stab="story">📖 Hikâye &amp; Görev</button>';
+
+          const grid = document.createElement("div");
+          grid.className = "jjj-stage-studio";
+          const left = document.createElement("div");
+          left.className = "jjj-studio-left";
+          const right = document.createElement("div");
+          right.className = "jjj-studio-right";
+
+          if (imgBox) left.appendChild(imgBox);
+          if (ttsBar) left.appendChild(ttsBar);
+          if (actMount) left.appendChild(actMount);
+          right.appendChild(labMount);
+
+          grid.appendChild(left);
+          grid.appendChild(right);
+          card.appendChild(tabs);
+          card.appendChild(grid);
+
+          tabs.querySelectorAll("[data-stab]").forEach(btn => {
+            btn.addEventListener("click", () => {
+              const mode = btn.dataset.stab;
+              tabs.querySelectorAll("[data-stab]").forEach(b => {
+                b.className = b.dataset.stab === mode ? "btn btn-sm btn-primary" : "btn btn-sm btn-outline";
+              });
+              right.classList.toggle("jjj-studio-tab-hide", mode !== "lab");
+              left.classList.toggle("jjj-studio-tab-hide", mode === "lab");
+            });
+          });
+        } else if (layout === "focus" && imgBox) {
+          const wrap = document.createElement("div");
+          wrap.className = "jjj-stage-focus";
+          const tBtn = document.createElement("button");
+          tBtn.type = "button";
+          tBtn.className = "jjj-focus-comic-toggle";
+          tBtn.textContent = "🖼️ Hikâye Görselini Gizle / Göster";
+          tBtn.addEventListener("click", () => {
+            imgBox.style.display = imgBox.style.display === "none" ? "" : "none";
+          });
+          imgBox.parentNode.insertBefore(wrap, imgBox);
+          wrap.appendChild(tBtn);
+          wrap.appendChild(imgBox);
+        }
       }
 
       function renderSlide(opts = {}) {
@@ -154,7 +251,7 @@
           dotsEl.querySelectorAll("[data-jump]").forEach(db => {
             db.onclick = () => { AssemEngine.tts.stop(); idx = Number(db.dataset.jump); AssemEngine.sfx.flip(); renderSlide(); window.scrollTo(0, 0); };
           });
-          requestAnimationFrame(() => AssemEngine.updateSlideStripAvatar(dotsEl, idx));
+          requestAnimationFrame(() => { if (window.JJJFx && JJJFx.avatar) JJJFx.avatar.moveTo(dotsEl, idx); else if (AssemEngine.updateSlideStripAvatar) AssemEngine.updateSlideStripAvatar(dotsEl, idx); });
         }
         document.getElementById("slideMeta").innerHTML = `
           <div><span class="tag green">${s.badge || "Alıştırma"}</span> <span class="tag">${data.meta.grade}. Sınıf • ${data.meta.subject}</span></div>
@@ -204,6 +301,7 @@
         html += `</article>`;
 
         document.getElementById("slideMount").innerHTML = html;
+        applyAdaptiveSlideLayout(document.getElementById("slideMount"), s);
         if (s.liveSim) {
           AssemLiveSims.mount(document.getElementById("simMount"), s.liveSim, {
             onMissionComplete: () => { labDoneSlides.add(idx); onCorrect(idx); }

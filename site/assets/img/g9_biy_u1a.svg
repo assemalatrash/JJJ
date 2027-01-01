@@ -1,0 +1,38 @@
+<svg viewBox="0 0 600 320" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg1a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#052e16"/>
+      <stop offset="55%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#0c4a6e"/>
+    </linearGradient>
+    <radialGradient id="glow1a" cx="72%" cy="38%" r="42%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="320" rx="18" fill="url(#bg1a)"/>
+  <rect width="600" height="320" rx="18" fill="url(#glow1a)"/>
+  <g stroke="#34d399" stroke-opacity="0.14" stroke-width="1">
+    <line x1="0" y1="80" x2="600" y2="80"/><line x1="0" y1="160" x2="600" y2="160"/><line x1="0" y1="240" x2="600" y2="240"/>
+  </g>
+  <!-- Timeline curve -->
+  <path d="M55 215 Q160 205 250 155 T470 110 T550 85" fill="none" stroke="#34d399" stroke-width="3.5" stroke-dasharray="6 4"/>
+  <!-- Milestone nodes -->
+  <circle cx="95" cy="212" r="9" fill="#fbbf24" stroke="#0f172a" stroke-width="2.5"/>
+  <text x="95" y="242" text-anchor="middle" fill="#fde68a" font-family="Nunito,sans-serif" font-weight="800" font-size="12">1450s</text>
+  <text x="95" y="258" text-anchor="middle" fill="#cbd5e1" font-family="Nunito,sans-serif" font-size="10">Akşemseddin</text>
+  <circle cx="245" cy="158" r="9" fill="#38bdf8" stroke="#0f172a" stroke-width="2.5"/>
+  <text x="245" y="138" text-anchor="middle" fill="#bae6fd" font-family="Nunito,sans-serif" font-weight="800" font-size="12">1928</text>
+  <text x="245" y="182" text-anchor="middle" fill="#cbd5e1" font-family="Nunito,sans-serif" font-size="10">Penisilin</text>
+  <circle cx="385" cy="120" r="9" fill="#a78bfa" stroke="#0f172a" stroke-width="2.5"/>
+  <text x="385" y="100" text-anchor="middle" fill="#ddd6fe" font-family="Nunito,sans-serif" font-weight="800" font-size="12">1953</text>
+  <text x="385" y="146" text-anchor="middle" fill="#cbd5e1" font-family="Nunito,sans-serif" font-size="10">DNA Yapısı</text>
+  <circle cx="510" cy="96" r="10" fill="#34d399" stroke="#0f172a" stroke-width="2.5"/>
+  <text x="510" y="75" text-anchor="middle" fill="#a7f3d0" font-family="Nunito,sans-serif" font-weight="800" font-size="12">mRNA / CRISPR</text>
+  <!-- Title badge -->
+  <rect x="34" y="28" width="160" height="28" rx="14" fill="#16a34a" fill-opacity="0.28" stroke="#4ade80"/>
+  <text x="114" y="47" text-anchor="middle" fill="#86efac" font-family="Nunito,sans-serif" font-weight="800" font-size="12">BİY.9.1.1 • YAŞAM</text>
+  <text x="34" y="92" fill="#f8fafc" font-family="Nunito,sans-serif" font-weight="900" font-size="25">Biyolojideki</text>
+  <text x="34" y="122" fill="#6ee7b7" font-family="Nunito,sans-serif" font-weight="900" font-size="25">Dönüm Noktaları</text>
+  <text x="34" y="294" fill="#94a3b8" font-family="Nunito,sans-serif" font-weight="700" font-size="12">Antibiyotik • Aşı • DNA • Biyoteknoloji</text>
+</svg>
