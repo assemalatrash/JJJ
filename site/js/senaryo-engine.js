@@ -2078,6 +2078,30 @@
         };
 
         if (Array.isArray(m.options) && m.options.length) {
+          const modeRow = el("div", { style: "display:flex;gap:8px;flex-wrap:wrap;margin:8px 0;" });
+          const arcadeHost = el("div", { style: "display:none;margin-top:8px;" });
+          if (window.JJJArcade && window.JJJArcade.mount) {
+            const playBtn = el("button", { type: "button", className: "btn btn-sm btn-primary", style: "background:linear-gradient(135deg,#6366f1,#2563eb);border:none;" }, "🎮 60 FPS Oyun Modunda Çöz");
+            let playing = false;
+            playBtn.addEventListener("click", () => {
+              playing = !playing;
+              arcadeHost.style.display = playing ? "block" : "none";
+              optsBox.style.display = playing ? "none" : "grid";
+              playBtn.textContent = playing ? "📋 Klasik Seçeneklere Dön" : "🎮 60 FPS Oyun Modunda Çöz";
+              if (playing) {
+                const exp = m.answer ?? m.expected ?? m.options[0];
+                const dist = m.options.filter((o) => norm(o) !== norm(exp));
+                window.JJJArcade.mount(arcadeHost, {
+                  mode: m.gameType || "arcade-shooter",
+                  questions: [{ prompt: (m.question || m.prompt || "").replace(/\$/g, ""), answer: exp, distractors: dist }],
+                  onComplete: () => markSolved(m.explanation || "60 FPS oyun görevini başarıyla tamamladın!")
+                });
+              }
+            });
+            modeRow.appendChild(playBtn);
+            spBox.appendChild(modeRow);
+            spBox.appendChild(arcadeHost);
+          }
           const optsBox = el("div", { style: "display:grid;gap:8px;margin-top:8px;" });
           shuffleArr(m.options).forEach((optTxt) => {
             const ob = el("button", { type: "button", className: "sn-tile sn-tile-text", style: "width:100%;padding:10px 12px;" }, esc(optTxt));

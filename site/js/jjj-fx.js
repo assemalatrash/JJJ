@@ -144,6 +144,7 @@
   }
 
   function burstSparkles(x, y, count) {
+    if (global.JJJArcade && global.JJJArcade.fx && global.JJJArcade.fx.burst) { global.JJJArcade.fx.burst(x, y, { count: count || 24 }); return; }
     const ctx = ensureCanvas();
     if (!ctx) return;
     const palette = isKids()
