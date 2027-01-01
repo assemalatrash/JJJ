@@ -1,5 +1,5 @@
 /**
- * JJJ Platform v2.3 — Universal Motion, Web Audio SFX, Floating Study Toolkit
+ * JJJ Platform v3.1 (Studio Chibi Avatars + Musical SFX) — Universal Motion, Web Audio SFX, Floating Study Toolkit
  * (Notes + Desmos Scientific/Graphing) & Live Reactive Jumping Avatar
  * - ZERO background music loop
  * - Toolkit (Notes + Desmos) enabled on Lesson, Practice, Quiz & 4A Prep;
@@ -11,10 +11,13 @@
   const MUTE_KEY = "jjj_sfx_muted";
   let ac = null;
   let lastHoverSfxAt = 0;
+  let hoverNoteIdx = 0;
   let particles = [];
   let rafId = null;
   let fxCanvas = null;
   let fxCtx = null;
+
+  const PENTATONIC = [523.25, 587.33, 659.25, 783.99, 880.0, 1046.5];
 
   function isMuted() {
     try { return localStorage.getItem(MUTE_KEY) === "1"; } catch (_) { return false; }
@@ -51,79 +54,157 @@
     }
   }
 
-  function playTone(freq, dur, vol, type, delay) {
+  // Warm layered bell/marimba note with optional harmonic overtone & lowpass filter
+  function playVoice(freq, dur, vol, type, delay, harmonicRatio, slideTo) {
     const ctx = ensureAC();
     if (!ctx) return;
     try {
       const t0 = ctx.currentTime + (delay || 0);
+      const d = dur || 0.18;
+      const v = vol || 0.055;
+
       const osc = ctx.createOscillator();
       const gain = ctx.createGain();
+      const filter = ctx.createBiquadFilter();
+      filter.type = "lowpass";
+      filter.frequency.setValueAtTime(Math.min(4800, freq * 4.5), t0);
+
       osc.type = type || "triangle";
       osc.frequency.setValueAtTime(freq, t0);
+      if (slideTo) {
+        osc.frequency.exponentialRampToValueAtTime(Math.max(40, slideTo), t0 + d * 0.85);
+      }
+
       gain.gain.setValueAtTime(0.0001, t0);
-      gain.gain.exponentialRampToValueAtTime(vol || 0.05, t0 + 0.012);
-      gain.gain.exponentialRampToValueAtTime(0.0001, t0 + (dur || 0.16));
-      osc.connect(gain);
+      gain.gain.linearRampToValueAtTime(v, t0 + 0.012);
+      gain.gain.exponentialRampToValueAtTime(0.0001, t0 + d);
+
+      osc.connect(filter);
+      filter.connect(gain);
       gain.connect(ctx.destination);
       osc.start(t0);
-      osc.stop(t0 + (dur || 0.16) + 0.02);
+      osc.stop(t0 + d + 0.03);
+
+      if (harmonicRatio) {
+        const hOsc = ctx.createOscillator();
+        const hGain = ctx.createGain();
+        hOsc.type = "sine";
+        hOsc.frequency.setValueAtTime(freq * harmonicRatio, t0);
+        if (slideTo) {
+          hOsc.frequency.exponentialRampToValueAtTime(Math.max(80, slideTo * harmonicRatio), t0 + d * 0.85);
+        }
+        hGain.gain.setValueAtTime(0.0001, t0);
+        hGain.gain.linearRampToValueAtTime(v * 0.34, t0 + 0.01);
+        hGain.gain.exponentialRampToValueAtTime(0.0001, t0 + d * 0.72);
+        hOsc.connect(hGain);
+        hGain.connect(ctx.destination);
+        hOsc.start(t0);
+        hOsc.stop(t0 + d + 0.02);
+      }
+    } catch (_) {}
+  }
+
+  function playWhoosh(dur, vol, delay) {
+    const ctx = ensureAC();
+    if (!ctx) return;
+    try {
+      const t0 = ctx.currentTime + (delay || 0);
+      const d = dur || 0.22;
+      const sampleCount = Math.floor(ctx.sampleRate * d);
+      const buf = ctx.createBuffer(1, sampleCount, ctx.sampleRate);
+      const data = buf.getChannelData(0);
+      for (let i = 0; i < sampleCount; i++) {
+        data[i] = (Math.random() * 2 - 1) * Math.sin((i / sampleCount) * Math.PI);
+      }
+      const src = ctx.createBufferSource();
+      src.buffer = buf;
+      const bp = ctx.createBiquadFilter();
+      bp.type = "bandpass";
+      bp.frequency.setValueAtTime(420, t0);
+      bp.frequency.exponentialRampToValueAtTime(1950, t0 + d * 0.7);
+      bp.Q.value = 1.6;
+      const g = ctx.createGain();
+      g.gain.setValueAtTime(0.0001, t0);
+      g.gain.linearRampToValueAtTime(vol || 0.04, t0 + d * 0.25);
+      g.gain.exponentialRampToValueAtTime(0.0001, t0 + d);
+      src.connect(bp);
+      bp.connect(g);
+      g.connect(ctx.destination);
+      src.start(t0);
     } catch (_) {}
   }
 
   function playHover() {
     const now = Date.now();
-    if (now - lastHoverSfxAt < 140) return;
+    if (now - lastHoverSfxAt < 120) return;
     lastHoverSfxAt = now;
-    playTone(isKids() ? 680 : 540, isKids() ? 0.055 : 0.04, 0.014, "sine", 0);
+    const base = PENTATONIC[hoverNoteIdx % PENTATONIC.length];
+    hoverNoteIdx = (hoverNoteIdx + 1) % PENTATONIC.length;
+    const f = isKids() ? base * 1.12 : base;
+    playVoice(f, 0.095, 0.018, "sine", 0, 2);
   }
 
   function playTap() {
-    const ctx = ensureAC();
-    if (!ctx) return;
-    try {
-      const t0 = ctx.currentTime;
-      const o = ctx.createOscillator();
-      const g = ctx.createGain();
-      o.type = isKids() ? "triangle" : "sine";
-      o.frequency.setValueAtTime(isKids() ? 660 : 520, t0);
-      o.frequency.exponentialRampToValueAtTime(isKids() ? 420 : 280, t0 + 0.05);
-      g.gain.setValueAtTime(0.04, t0);
-      g.gain.exponentialRampToValueAtTime(0.0001, t0 + 0.055);
-      o.connect(g);
-      g.connect(ctx.destination);
-      o.start(t0);
-      o.stop(t0 + 0.065);
-    } catch (_) {}
+    // Crisp glass-bubble pop
+    const startF = isKids() ? 640 : 520;
+    const endF = isKids() ? 920 : 740;
+    playVoice(startF, 0.075, 0.042, "sine", 0, 1.5, endF);
+  }
+
+  function playSelect() {
+    playVoice(659.25, 0.14, 0.05, "triangle", 0, 2);
+    playVoice(987.77, 0.22, 0.055, "sine", 0.065, 2);
+  }
+
+  function playSparkle() {
+    [1046.5, 1318.5, 1567.98, 2093.0].forEach((f, i) => {
+      playVoice(f, 0.16, 0.028, "sine", i * 0.042, 0);
+    });
   }
 
   function playHop(isChaotic) {
     if (isChaotic) {
-      [340, 520, 740, 620, 880].forEach((f, i) => playTone(f, 0.09, 0.035, "triangle", i * 0.055));
+      playWhoosh(0.28, 0.045, 0);
+      [392.0, 523.25, 659.25, 783.99, 1046.5].forEach((f, i) => {
+        playVoice(f, 0.13, 0.04, "triangle", i * 0.052, 2);
+      });
     } else {
-      playTone(460, 0.08, 0.03, "sine", 0);
-      playTone(640, 0.09, 0.03, "triangle", 0.05);
+      // Elastic cartoon boing
+      playVoice(340, 0.16, 0.045, "sine", 0, 1.5, 690);
+      playVoice(587.33, 0.11, 0.028, "triangle", 0.065, 2);
     }
   }
 
   function playCorrect() {
-    const notes = isKids() ? [523.25, 659.25, 783.99, 1046.5] : [523.25, 659.25, 783.99];
-    notes.forEach((f, i) => playTone(f, 0.22, 0.065, "triangle", i * 0.075));
+    const notes = isKids()
+      ? [523.25, 659.25, 783.99, 1046.5]
+      : [523.25, 659.25, 783.99];
+    notes.forEach((f, i) => playVoice(f, 0.26, 0.06, "triangle", i * 0.072, 2));
   }
 
   function playPartial() {
-    playTone(440, 0.14, 0.045, "triangle", 0);
-    playTone(523.25, 0.18, 0.045, "triangle", 0.09);
+    playVoice(440.0, 0.17, 0.045, "triangle", 0, 1.5);
+    playVoice(523.25, 0.22, 0.045, "sine", 0.095, 2);
   }
 
   function playSoftError() {
-    playTone(230, 0.16, 0.05, "sine", 0);
-    playTone(175, 0.22, 0.045, "sawtooth", 0.09);
+    // Gentle comical cartoon wobble down (never harsh)
+    playVoice(311.13, 0.17, 0.052, "triangle", 0, 0, 246.94);
+    playVoice(246.94, 0.24, 0.05, "sine", 0.11, 0, 185.0);
   }
 
   function playWin() {
-    const notes = [523.25, 659.25, 783.99, 1046.5, 1318.5];
-    notes.forEach((f, i) => playTone(f, 0.28, 0.07, "triangle", i * 0.08));
-    burstSparkles(window.innerWidth * 0.5, window.innerHeight * 0.32, 38);
+    // Celebratory harmonic fanfare + sparkle
+    const seq = [
+      { f: 523.25, d: 0.22, t: 0.00 },
+      { f: 659.25, d: 0.22, t: 0.07 },
+      { f: 783.99, d: 0.24, t: 0.14 },
+      { f: 1046.5, d: 0.44, t: 0.22 },
+      { f: 1318.5, d: 0.46, t: 0.28 },
+      { f: 1567.98, d: 0.52, t: 0.34 }
+    ];
+    seq.forEach((n) => playVoice(n.f, n.d, 0.062, "triangle", n.t, 2));
+    burstSparkles(window.innerWidth * 0.5, window.innerHeight * 0.32, 42);
   }
 
   function ensureCanvas() {
@@ -209,8 +290,10 @@
   }
 
   /* ==========================================================================
-     UNIFIED TRANSPARENT FULL-BODY ARTICULATED SVG AVATARS + MOUSE EYE-TRACKING
+     STUDIO-GRADE CHIBI VECTOR AVATARS v3.1 (NO BG CIRCLE + SPRING EYE-TRACK)
      ========================================================================== */
+  let _avUid = 0;
+
   function normalizeAvatarKey(rawId) {
     const raw = String(rawId || "").toLowerCase();
     if (raw.includes("astro") || raw.includes("🚀")) return "av_astronaut";
@@ -245,115 +328,380 @@
 
   function buildFullBodyAvatarSVG(avatarId, sizePx) {
     const kind = normalizeAvatarKey(avatarId);
-    const w = Number(sizePx || 56);
-    const h = Math.round(w * 1.14);
+    const w = Number(sizePx || 64);
+    const h = Math.round(w * 1.16);
+    const uid = `a${++_avUid}`;
 
-    const palettes = {
-      av_astronaut: { body: "#f1f5f9", belly: "#3b82f6", head: "#ffffff", limb: "#cbd5e1", foot: "#1d4ed8", cheek: "#93c5fd", skin: "#fde68a", extra: "astro" },
-      av_scientist: { body: "#ffffff", belly: "#06b6d4", head: "#fde68a", limb: "#e2e8f0", foot: "#0e7490", cheek: "#fda4af", skin: "#fde68a", extra: "scientist" },
-      av_inventor:  { body: "#2563eb", belly: "#f59e0b", head: "#fde68a", limb: "#1d4ed8", foot: "#92400e", cheek: "#fda4af", skin: "#fde68a", extra: "inventor" },
-      av_owl:       { body: "#7c3aed", belly: "#ede9fe", head: "#8b5cf6", limb: "#6d28d9", foot: "#f59e0b", cheek: "#f9a8d4", skin: "#ede9fe", extra: "owl" },
-      av_fox:       { body: "#f97316", belly: "#fff7ed", head: "#fb923c", limb: "#ea580c", foot: "#7c2d12", cheek: "#fda4af", skin: "#fff7ed", extra: "fox" },
-      av_robot:     { body: "#10b981", belly: "#d1fae5", head: "#34d399", limb: "#059669", foot: "#064e3b", cheek: "#6ee7b7", skin: "#ecfdf5", extra: "robot" },
-      av_explorer:  { body: "#0d9488", belly: "#fef3c7", head: "#fde68a", limb: "#0f766e", foot: "#78350f", cheek: "#fda4af", skin: "#fde68a", extra: "explorer" },
-      av_star:      { body: "#ec4899", belly: "#fef08a", head: "#fde68a", limb: "#db2777", foot: "#be185d", cheek: "#f9a8d4", skin: "#fde68a", extra: "star" }
+    const themes = {
+      av_astronaut: {
+        skin1: "#ffedd5", skin2: "#fdba74",
+        body1: "#ffffff", body2: "#cbd5e1",
+        accent1: "#3b82f6", accent2: "#1d4ed8",
+        limb1: "#f1f5f9", limb2: "#94a3b8",
+        boot1: "#2563eb", boot2: "#1e3a8a",
+        iris: "#2563eb", cheek: "#fb7185", outline: "#1e293b",
+        hand: "#e2e8f0"
+      },
+      av_scientist: {
+        skin1: "#ffedd5", skin2: "#fed7aa",
+        body1: "#ffffff", body2: "#e2e8f0",
+        accent1: "#06b6d4", accent2: "#0e7490",
+        limb1: "#f8fafc", limb2: "#cbd5e1",
+        boot1: "#0e7490", boot2: "#164e63",
+        iris: "#0891b2", cheek: "#fda4af", outline: "#1e293b",
+        hand: "#fed7aa"
+      },
+      av_inventor: {
+        skin1: "#ffedd5", skin2: "#fdba74",
+        body1: "#3b82f6", body2: "#1d4ed8",
+        accent1: "#f59e0b", accent2: "#d97706",
+        limb1: "#fbbf24", limb2: "#d97706",
+        boot1: "#92400e", boot2: "#451a03",
+        iris: "#b45309", cheek: "#fda4af", outline: "#1e293b",
+        hand: "#fdba74"
+      },
+      av_owl: {
+        skin1: "#c4b5fd", skin2: "#8b5cf6",
+        body1: "#8b5cf6", body2: "#5b21b6",
+        accent1: "#f5f3ff", accent2: "#ddd6fe",
+        limb1: "#7c3aed", limb2: "#4c1d95",
+        boot1: "#f59e0b", boot2: "#b45309",
+        iris: "#d97706", cheek: "#f472b6", outline: "#2e1065",
+        hand: "#6d28d9"
+      },
+      av_fox: {
+        skin1: "#fb923c", skin2: "#ea580c",
+        body1: "#f97316", body2: "#c2410c",
+        accent1: "#fff7ed", accent2: "#fed7aa",
+        limb1: "#ea580c", limb2: "#9a3412",
+        boot1: "#431407", boot2: "#1c1917",
+        iris: "#15803d", cheek: "#fda4af", outline: "#431407",
+        hand: "#431407"
+      },
+      av_robot: {
+        skin1: "#34d399", skin2: "#059669",
+        body1: "#10b981", body2: "#047857",
+        accent1: "#a7f3d0", accent2: "#34d399",
+        limb1: "#6ee7b7", limb2: "#059669",
+        boot1: "#065f46", boot2: "#022c22",
+        iris: "#38bdf8", cheek: "#5eead4", outline: "#064e3b",
+        hand: "#047857"
+      },
+      av_explorer: {
+        skin1: "#ffedd5", skin2: "#fdba74",
+        body1: "#14b8a6", body2: "#0f766e",
+        accent1: "#fef3c7", accent2: "#fcd34d",
+        limb1: "#0d9488", limb2: "#115e59",
+        boot1: "#78350f", boot2: "#451a03",
+        iris: "#0f766e", cheek: "#fda4af", outline: "#134e4a",
+        hand: "#fdba74"
+      },
+      av_star: {
+        skin1: "#ffedd5", skin2: "#fed7aa",
+        body1: "#ec4899", body2: "#be185d",
+        accent1: "#fde047", accent2: "#eab308",
+        limb1: "#f43f5e", limb2: "#be123c",
+        boot1: "#f59e0b", boot2: "#b45309",
+        iris: "#be185d", cheek: "#f9a8d4", outline: "#4c0519",
+        hand: "#fde047"
+      }
     };
-    const c = palettes[kind] || palettes.av_astronaut;
+    const t = themes[kind] || themes.av_astronaut;
 
-    let headTop = "";
-    let faceExtra = "";
-    let backExtra = "";
-
-    if (c.extra === "astro") {
-      headTop = `<line x1="32" y1="7" x2="32" y2="1.5" stroke="#2563eb" stroke-width="2.2"/><circle cx="32" cy="1.8" r="2.4" fill="#facc15"/><circle cx="32" cy="22" r="15.5" fill="none" stroke="#93c5fd" stroke-width="2.2"/>`;
-      faceExtra = `<rect x="20" y="15" width="24" height="12" rx="6" fill="rgba(219,234,254,0.45)" stroke="#60a5fa" stroke-width="1.2"/>`;
-    } else if (c.extra === "scientist") {
-      headTop = `<path d="M18,20 Q20,6 32,7 Q44,6 46,20 Q41,13 32,13 Q23,13 18,20 Z" fill="#0e7490"/>`;
-      faceExtra = `<circle cx="25.5" cy="20.5" r="4.6" fill="none" stroke="#0891b2" stroke-width="1.5"/><circle cx="38.5" cy="20.5" r="4.6" fill="none" stroke="#0891b2" stroke-width="1.5"/><line x1="30.1" y1="20.5" x2="33.9" y2="20.5" stroke="#0891b2" stroke-width="1.5"/>`;
-    } else if (c.extra === "inventor") {
-      headTop = `<path d="M17,17 Q20,6 32,6 Q44,6 47,17 Z" fill="#f59e0b"/><rect x="15" y="15" width="34" height="3.5" rx="1.8" fill="#d97706"/><circle cx="25" cy="12" r="3.4" fill="#e0f2fe" stroke="#0f172a" stroke-width="1.4"/><circle cx="39" cy="12" r="3.4" fill="#e0f2fe" stroke="#0f172a" stroke-width="1.4"/>`;
-    } else if (c.extra === "owl") {
-      headTop = `<polygon points="18,16 14,5 26,11" fill="#6d28d9"/><polygon points="46,16 50,5 38,11" fill="#6d28d9"/>`;
-      faceExtra = `<polygon points="30,23 34,23 32,27" fill="#f59e0b"/>`;
-    } else if (c.extra === "fox") {
-      headTop = `<polygon points="18,16 14,3 27,11" fill="#ea580c"/><polygon points="19,14 17,7 24,12" fill="#fed7aa"/><polygon points="46,16 50,3 37,11" fill="#ea580c"/><polygon points="45,14 47,7 40,12" fill="#fed7aa"/>`;
-      faceExtra = `<ellipse cx="32" cy="27" rx="8" ry="5" fill="#fff7ed"/><polygon points="30.2,23.5 33.8,23.5 32,25.6" fill="#0f172a"/>`;
-      backExtra = `<g class="av-tail"><path d="M44,50 Q59,46 56,34 Q51,38 44,44 Z" fill="#ea580c"/><circle cx="55.5" cy="35" r="2.7" fill="#fff7ed"/></g>`;
-    } else if (c.extra === "robot") {
-      headTop = `<line x1="32" y1="8" x2="32" y2="2" stroke="#059669" stroke-width="2.5"/><circle cx="32" cy="2.2" r="2.8" fill="#facc15"/><rect x="16" y="18" width="3" height="7" rx="1.5" fill="#047857"/><rect x="45" y="18" width="3" height="7" rx="1.5" fill="#047857"/>`;
-    } else if (c.extra === "explorer") {
-      headTop = `<ellipse cx="32" cy="14.5" rx="19" ry="3.8" fill="#15803d"/><path d="M20,14 Q23,5 32,5 Q41,5 44,14 Z" fill="#16a34a"/><rect x="21" y="12" width="22" height="2.4" fill="#f59e0b"/>`;
-    } else if (c.extra === "star") {
-      headTop = `<polygon points="32,1 35,8 42,8.5 36.5,12.5 38.5,19 32,15 25.5,19 27.5,12.5 22,8.5 29,8" fill="#facc15" stroke="#d97706" stroke-width="1"/>`;
-      backExtra = `<path d="M20,38 L10,58 L54,58 L44,38 Z" fill="#f43f5e" opacity="0.82"/>`;
+    // Back layer (capes, jetpacks, fluffy tails)
+    let backLayer = "";
+    if (kind === "av_astronaut") {
+      backLayer = `
+        <rect x="26" y="72" width="68" height="36" rx="14" fill="url(#${uid}_limb)" stroke="${t.outline}" stroke-width="2.5"/>
+        <circle cx="32" cy="108" r="5" fill="#38bdf8" opacity="0.75"/>
+        <circle cx="88" cy="108" r="5" fill="#38bdf8" opacity="0.75"/>`;
+    } else if (kind === "av_fox") {
+      backLayer = `
+        <g class="av-tail">
+          <path d="M78,104 C108,104 118,80 107,65 C98,54 88,68 82,82 Z" fill="url(#${uid}_body)" stroke="${t.outline}" stroke-width="2.6" stroke-linejoin="round"/>
+          <path d="M107,65 C102,60 95,67 93,74 C98,74 105,74 107,65 Z" fill="#fff7ed"/>
+        </g>`;
+    } else if (kind === "av_star") {
+      backLayer = `
+        <g class="av-cape">
+          <path d="M38,76 L16,120 Q60,128 104,120 L82,76 Z" fill="url(#${uid}_cape)" stroke="${t.outline}" stroke-width="2.4" stroke-linejoin="round"/>
+        </g>`;
+    } else if (kind === "av_explorer") {
+      backLayer = `
+        <rect x="28" y="74" width="64" height="34" rx="12" fill="#b45309" stroke="${t.outline}" stroke-width="2.4"/>`;
     }
 
-    const headShape = (c.extra === "robot")
-      ? `<rect x="18" y="9" width="28" height="25" rx="9" fill="${c.head}" stroke="rgba(15,23,42,0.1)" stroke-width="1"/>`
-      : `<circle cx="32" cy="22" r="14" fill="${c.head}" stroke="rgba(15,23,42,0.08)" stroke-width="1"/>`;
+    // Chest detail per character
+    let chestDetail = "";
+    if (kind === "av_astronaut") {
+      chestDetail = `
+        <rect x="44" y="81" width="32" height="22" rx="7" fill="url(#${uid}_acc)" stroke="${t.outline}" stroke-width="2"/>
+        <circle cx="52" cy="89" r="3" fill="#fde047"/>
+        <circle cx="60" cy="89" r="3" fill="#4ade80"/>
+        <circle cx="68" cy="89" r="3" fill="#fb7185"/>
+        <rect x="50" y="95" width="20" height="4" rx="2" fill="#e0f2fe"/>`;
+    } else if (kind === "av_scientist") {
+      chestDetail = `
+        <path d="M46,74 L60,92 L74,74" fill="url(#${uid}_acc)" stroke="${t.outline}" stroke-width="2" stroke-linejoin="round"/>
+        <line x1="60" y1="92" x2="60" y2="112" stroke="#cbd5e1" stroke-width="2"/>
+        <rect x="66" y="92" width="11" height="9" rx="2.5" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+        <line x1="70" y1="88" x2="70" y2="93" stroke="#ef4444" stroke-width="2.2" stroke-linecap="round"/>`;
+    } else if (kind === "av_inventor") {
+      chestDetail = `
+        <rect x="45" y="75" width="30" height="34" rx="8" fill="url(#${uid}_body)" stroke="${t.outline}" stroke-width="2"/>
+        <circle cx="50" cy="82" r="2.8" fill="#fde047" stroke="${t.outline}" stroke-width="1.4"/>
+        <circle cx="70" cy="82" r="2.8" fill="#fde047" stroke="${t.outline}" stroke-width="1.4"/>
+        <path d="M51,92 H69 V101 Q60,106 51,101 Z" fill="#1e40af" opacity="0.65"/>`;
+    } else if (kind === "av_owl") {
+      chestDetail = `
+        <ellipse cx="60" cy="94" rx="18" ry="15" fill="url(#${uid}_acc)"/>
+        <path d="M50,88 Q54,93 58,88 M62,88 Q66,93 70,88 M54,97 Q60,103 66,97" fill="none" stroke="#a78bfa" stroke-width="2.2" stroke-linecap="round"/>`;
+    } else if (kind === "av_fox") {
+      chestDetail = `
+        <path d="M44,82 Q60,76 76,82 Q74,108 60,109 Q46,108 44,82 Z" fill="url(#${uid}_acc)"/>`;
+    } else if (kind === "av_robot") {
+      chestDetail = `
+        <rect x="44" y="81" width="32" height="22" rx="8" fill="#064e3b" stroke="${t.outline}" stroke-width="2"/>
+        <circle cx="60" cy="92" r="6.5" fill="#38bdf8"/>
+        <circle cx="60" cy="92" r="3" fill="#e0f2fe"/>`;
+    } else if (kind === "av_explorer") {
+      chestDetail = `
+        <path d="M45,74 L60,88 L75,74 Z" fill="#ef4444" stroke="${t.outline}" stroke-width="2" stroke-linejoin="round"/>
+        <rect x="44" y="92" width="11" height="10" rx="3" fill="#fef3c7" stroke="${t.outline}" stroke-width="1.6"/>
+        <rect x="65" y="92" width="11" height="10" rx="3" fill="#fef3c7" stroke="${t.outline}" stroke-width="1.6"/>`;
+    } else if (kind === "av_star") {
+      chestDetail = `
+        <polygon points="60,80 63.5,88.5 72.5,89 65.5,94.8 67.8,103.5 60,98.6 52.2,103.5 54.5,94.8 47.5,89 56.5,88.5" fill="url(#${uid}_acc)" stroke="${t.outline}" stroke-width="1.8" stroke-linejoin="round"/>`;
+    }
+
+    // Arm props (flask for scientist, wrench for inventor)
+    let leftHandProp = "";
+    let rightHandProp = "";
+    if (kind === "av_scientist") {
+      leftHandProp = `
+        <g transform="translate(14,88) rotate(-14)">
+          <path d="M5,0 H11 V6 L16,16 Q16,19 13,19 H3 Q0,19 0,16 L5,6 Z" fill="#e0f2fe" stroke="${t.outline}" stroke-width="1.8"/>
+          <path d="M2,13 H14 L15,16 Q15,18 13,18 H3 Q1,18 1,16 Z" fill="#10b981"/>
+          <circle cx="8" cy="11" r="1.5" fill="#6ee7b7"/>
+        </g>`;
+    } else if (kind === "av_inventor") {
+      rightHandProp = `
+        <g transform="translate(92,82) rotate(22)">
+          <rect x="4" y="8" width="5" height="16" rx="2.5" fill="#cbd5e1" stroke="${t.outline}" stroke-width="1.6"/>
+          <path d="M1,6 A6,6 0 1,1 12,6 L9,9 L4,9 Z" fill="#94a3b8" stroke="${t.outline}" stroke-width="1.6"/>
+        </g>`;
+    }
+
+    // Head shape, ears, hair, hats, helmets
+    let headBehind = "";
+    let headShape = `<ellipse cx="60" cy="46" rx="30" ry="27" fill="url(#${uid}_skin)" stroke="${t.outline}" stroke-width="2.6"/>`;
+    let headFront = "";
+    let faceMid = "";
+
+    if (kind === "av_astronaut") {
+      headFront = `
+        <line x1="60" y1="15" x2="60" y2="5" stroke="#2563eb" stroke-width="3.2" stroke-linecap="round"/>
+        <circle cx="60" cy="5" r="4.5" fill="#fde047" stroke="${t.outline}" stroke-width="2"/>
+        <ellipse cx="60" cy="46" rx="33" ry="30" fill="none" stroke="#ffffff" stroke-width="4.5"/>
+        <ellipse cx="60" cy="46" rx="34.5" ry="31.5" fill="none" stroke="${t.outline}" stroke-width="2.5"/>
+        <path d="M36,30 Q48,20 66,22" fill="none" stroke="rgba(255,255,255,0.85)" stroke-width="4" stroke-linecap="round"/>`;
+      faceMid = `
+        <rect x="36" y="32" width="48" height="27" rx="13" fill="rgba(59,130,246,0.14)" stroke="#60a5fa" stroke-width="2"/>`;
+    } else if (kind === "av_scientist") {
+      headFront = `
+        <path d="M29,44 C28,20 44,12 60,13 C77,12 92,22 91,44 C84,30 74,25 60,26 C47,25 36,31 29,44 Z" fill="url(#${uid}_acc)" stroke="${t.outline}" stroke-width="2.4" stroke-linejoin="round"/>
+        <path d="M44,19 Q56,15 70,19" fill="none" stroke="rgba(255,255,255,0.55)" stroke-width="2.8" stroke-linecap="round"/>`;
+      faceMid = `
+        <circle cx="47" cy="46" r="10.5" fill="rgba(224,242,254,0.35)" stroke="#0e7490" stroke-width="2.4"/>
+        <circle cx="73" cy="46" r="10.5" fill="rgba(224,242,254,0.35)" stroke="#0e7490" stroke-width="2.4"/>
+        <line x1="57.5" y1="46" x2="62.5" y2="46" stroke="#0e7490" stroke-width="2.4"/>`;
+    } else if (kind === "av_inventor") {
+      headFront = `
+        <path d="M28,36 C30,15 44,11 60,11 C76,11 90,15 92,36 Z" fill="url(#${uid}_acc)" stroke="${t.outline}" stroke-width="2.5" stroke-linejoin="round"/>
+        <rect x="24" y="32" width="72" height="7" rx="3.5" fill="#d97706" stroke="${t.outline}" stroke-width="2.2"/>
+        <circle cx="46" cy="24" r="7.5" fill="#bae6fd" stroke="${t.outline}" stroke-width="2.4"/>
+        <circle cx="74" cy="24" r="7.5" fill="#bae6fd" stroke="${t.outline}" stroke-width="2.4"/>
+        <line x1="53.5" y1="24" x2="66.5" y2="24" stroke="${t.outline}" stroke-width="2.6"/>
+        <circle cx="43.5" cy="21.5" r="2.2" fill="#ffffff"/>
+        <circle cx="71.5" cy="21.5" r="2.2" fill="#ffffff"/>`;
+    } else if (kind === "av_owl") {
+      headBehind = `
+        <polygon points="34,32 24,10 49,21" fill="url(#${uid}_body)" stroke="${t.outline}" stroke-width="2.5" stroke-linejoin="round"/>
+        <polygon points="86,32 96,10 71,21" fill="url(#${uid}_body)" stroke="${t.outline}" stroke-width="2.5" stroke-linejoin="round"/>`;
+      faceMid = `
+        <circle cx="47" cy="46" r="12" fill="#f5f3ff" opacity="0.9"/>
+        <circle cx="73" cy="46" r="12" fill="#f5f3ff" opacity="0.9"/>
+        <polygon points="56,51 64,51 60,59" fill="#f59e0b" stroke="${t.outline}" stroke-width="1.8" stroke-linejoin="round"/>`;
+      headFront = `
+        <polygon points="60,8 82,16 60,23 38,16" fill="#1e293b" stroke="${t.outline}" stroke-width="2"/>
+        <line x1="80" y1="16" x2="83" y2="27" stroke="#facc15" stroke-width="2.2" stroke-linecap="round"/>
+        <circle cx="83" cy="28" r="2.5" fill="#facc15"/>`;
+    } else if (kind === "av_fox") {
+      headBehind = `
+        <polygon points="33,34 24,8 51,21" fill="url(#${uid}_body)" stroke="${t.outline}" stroke-width="2.5" stroke-linejoin="round"/>
+        <polygon points="35,30 30,15 46,23" fill="#ffedd5"/>
+        <polygon points="87,34 96,8 69,21" fill="url(#${uid}_body)" stroke="${t.outline}" stroke-width="2.5" stroke-linejoin="round"/>
+        <polygon points="85,30 90,15 74,23" fill="#ffedd5"/>`;
+      faceMid = `
+        <path d="M31,52 Q45,46 60,52 Q75,46 89,52 C86,68 74,73 60,73 C46,73 34,68 31,52 Z" fill="#fff7ed"/>
+        <polygon points="55.5,51.5 64.5,51.5 60,56.8" fill="#1e293b" stroke="${t.outline}" stroke-width="1.4" stroke-linejoin="round"/>`;
+    } else if (kind === "av_robot") {
+      headShape = `
+        <rect x="29" y="19" width="62" height="53" rx="18" fill="url(#${uid}_skin)" stroke="${t.outline}" stroke-width="2.6"/>
+        <rect x="37" y="29" width="46" height="33" rx="11" fill="#0f172a" stroke="#065f46" stroke-width="2"/>`;
+      headFront = `
+        <line x1="60" y1="19" x2="60" y2="7" stroke="#059669" stroke-width="3.2" stroke-linecap="round"/>
+        <circle cx="60" cy="6.5" r="4.8" fill="#fde047" stroke="${t.outline}" stroke-width="2"/>
+        <rect x="22" y="37" width="7" height="16" rx="3.5" fill="#047857" stroke="${t.outline}" stroke-width="2"/>
+        <rect x="91" y="37" width="7" height="16" rx="3.5" fill="#047857" stroke="${t.outline}" stroke-width="2"/>`;
+    } else if (kind === "av_explorer") {
+      headFront = `
+        <ellipse cx="60" cy="29" rx="37" ry="7.5" fill="#15803d" stroke="${t.outline}" stroke-width="2.4"/>
+        <path d="M36,28 C39,11 49,9 60,9 C71,9 81,11 84,28 Z" fill="#16a34a" stroke="${t.outline}" stroke-width="2.4"/>
+        <rect x="37" y="23" width="46" height="5" rx="2" fill="#f59e0b" stroke="${t.outline}" stroke-width="1.6"/>
+        <path d="M77,23 Q86,14 91,18 Q85,24 77,25 Z" fill="#fde047" stroke="${t.outline}" stroke-width="1.4"/>`;
+    } else if (kind === "av_star") {
+      headFront = `
+        <path d="M31,38 C32,18 45,14 60,15 C75,14 88,18 89,38 C80,26 70,24 60,25 C50,24 40,26 31,38 Z" fill="#9d174d" stroke="${t.outline}" stroke-width="2.2"/>
+        <polygon points="60,2 64.5,12 75.5,13 67,20 69.5,30 60,24.5 50.5,30 53,20 44.5,13 55.5,12" fill="url(#${uid}_acc)" stroke="${t.outline}" stroke-width="2" stroke-linejoin="round"/>`;
+    }
+
+    // Studio Eyes (Robot uses neon cyan LED eyes; others use layered iris + dual catchlights)
+    const eyesMarkup = (kind === "av_robot")
+      ? `
+        <g class="av-eyes-open">
+          <g class="av-pupil-l">
+            <rect x="42" y="39" width="12" height="12" rx="6" fill="#38bdf8"/>
+            <circle cx="46" cy="43" r="2.3" fill="#ffffff"/>
+          </g>
+          <g class="av-pupil-r">
+            <rect x="66" y="39" width="12" height="12" rx="6" fill="#38bdf8"/>
+            <circle cx="70" cy="43" r="2.3" fill="#ffffff"/>
+          </g>
+        </g>
+        <g class="av-eyes-happy" opacity="0">
+          <path d="M42,46 Q48,38 54,46" fill="none" stroke="#38bdf8" stroke-width="3.6" stroke-linecap="round"/>
+          <path d="M66,46 Q72,38 78,46" fill="none" stroke="#38bdf8" stroke-width="3.6" stroke-linecap="round"/>
+        </g>`
+      : `
+        <g class="av-eyes-open">
+          <ellipse cx="47" cy="46" rx="7.2" ry="7.8" fill="#ffffff" stroke="${t.outline}" stroke-width="1.9"/>
+          <g class="av-pupil-l">
+            <circle cx="47" cy="46.5" r="4.6" fill="${t.iris}"/>
+            <circle cx="47" cy="46.5" r="2.6" fill="#0f172a"/>
+            <circle cx="45" cy="44" r="1.9" fill="#ffffff"/>
+            <circle cx="49.2" cy="48.6" r="0.9" fill="#ffffff"/>
+          </g>
+          <ellipse cx="73" cy="46" rx="7.2" ry="7.8" fill="#ffffff" stroke="${t.outline}" stroke-width="1.9"/>
+          <g class="av-pupil-r">
+            <circle cx="73" cy="46.5" r="4.6" fill="${t.iris}"/>
+            <circle cx="73" cy="46.5" r="2.6" fill="#0f172a"/>
+            <circle cx="71" cy="44" r="1.9" fill="#ffffff"/>
+            <circle cx="75.2" cy="48.6" r="0.9" fill="#ffffff"/>
+          </g>
+        </g>
+        <g class="av-eyes-happy" opacity="0">
+          <path d="M41,47 Q47,39 53,47" fill="none" stroke="${t.outline}" stroke-width="3.2" stroke-linecap="round"/>
+          <path d="M67,47 Q73,39 79,47" fill="none" stroke="${t.outline}" stroke-width="3.2" stroke-linecap="round"/>
+        </g>`;
+
+    const mouthColor = (kind === "av_robot") ? "#38bdf8" : t.outline;
+    const browColor = (kind === "av_robot") ? "#5eead4" : t.outline;
 
     return `
-      <svg class="av-svg" viewBox="0 0 64 72" width="${w}" height="${h}" aria-hidden="true">
+      <svg class="av-svg" viewBox="0 0 120 140" width="${w}" height="${h}" aria-hidden="true">
+        <defs>
+          <linearGradient id="${uid}_skin" x1="0" y1="0" x2="0.2" y2="1">
+            <stop offset="0%" stop-color="${t.skin1}"/>
+            <stop offset="100%" stop-color="${t.skin2}"/>
+          </linearGradient>
+          <linearGradient id="${uid}_body" x1="0" y1="0" x2="0.2" y2="1">
+            <stop offset="0%" stop-color="${t.body1}"/>
+            <stop offset="100%" stop-color="${t.body2}"/>
+          </linearGradient>
+          <linearGradient id="${uid}_acc" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="${t.accent1}"/>
+            <stop offset="100%" stop-color="${t.accent2}"/>
+          </linearGradient>
+          <linearGradient id="${uid}_limb" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="${t.limb1}"/>
+            <stop offset="100%" stop-color="${t.limb2}"/>
+          </linearGradient>
+          <linearGradient id="${uid}_boot" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="${t.boot1}"/>
+            <stop offset="100%" stop-color="${t.boot2}"/>
+          </linearGradient>
+          <linearGradient id="${uid}_cape" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#fb7185"/>
+            <stop offset="100%" stop-color="#be123c"/>
+          </linearGradient>
+        </defs>
+        <ellipse class="av-shadow" cx="60" cy="131" rx="28" ry="5.5" fill="rgba(15,23,42,0.16)"/>
         <g class="av-rig">
-          ${backExtra}
+          ${backLayer}
           <g class="av-leg-l">
-            <rect x="21" y="51" width="7.5" height="13" rx="3.8" fill="${c.limb}"/>
-            <ellipse cx="24" cy="64" rx="5.2" ry="3" fill="${c.foot}"/>
+            <rect x="41" y="102" width="14" height="22" rx="7" fill="url(#${uid}_limb)" stroke="${t.outline}" stroke-width="2.4"/>
+            <path d="M36,120 Q47,115 56,121 Q56,129 45,129 Q35,129 36,120 Z" fill="url(#${uid}_boot)" stroke="${t.outline}" stroke-width="2.4"/>
+            <ellipse cx="43" cy="122" rx="3.5" ry="1.5" fill="rgba(255,255,255,0.4)"/>
           </g>
           <g class="av-leg-r">
-            <rect x="35.5" y="51" width="7.5" height="13" rx="3.8" fill="${c.limb}"/>
-            <ellipse cx="40" cy="64" rx="5.2" ry="3" fill="${c.foot}"/>
+            <rect x="65" y="102" width="14" height="22" rx="7" fill="url(#${uid}_limb)" stroke="${t.outline}" stroke-width="2.4"/>
+            <path d="M64,121 Q73,115 84,120 Q85,129 75,129 Q64,129 64,121 Z" fill="url(#${uid}_boot)" stroke="${t.outline}" stroke-width="2.4"/>
+            <ellipse cx="77" cy="122" rx="3.5" ry="1.5" fill="rgba(255,255,255,0.4)"/>
           </g>
           <g class="av-torso">
-            <rect x="19" y="34" width="26" height="21" rx="10" fill="${c.body}" stroke="rgba(15,23,42,0.08)" stroke-width="1"/>
-            <ellipse cx="32" cy="45" rx="8" ry="7" fill="${c.belly}"/>
+            <rect x="35" y="70" width="50" height="42" rx="18" fill="url(#${uid}_body)" stroke="${t.outline}" stroke-width="2.6"/>
+            ${chestDetail}
           </g>
           <g class="av-arm-l">
-            <rect x="11" y="35" width="7.5" height="15" rx="3.8" fill="${c.limb}"/>
-            <circle cx="14.7" cy="49.5" r="3.4" fill="${c.skin}"/>
+            <path d="M37,76 C24,78 19,92 23,104 C25,109 32,109 35,103 L39,88 Z" fill="url(#${uid}_limb)" stroke="${t.outline}" stroke-width="2.4" stroke-linejoin="round"/>
+            <circle cx="27" cy="103" r="6.2" fill="${t.hand}" stroke="${t.outline}" stroke-width="2.2"/>
+            ${leftHandProp}
           </g>
           <g class="av-arm-r">
-            <rect x="45.5" y="35" width="7.5" height="15" rx="3.8" fill="${c.limb}"/>
-            <circle cx="49.3" cy="49.5" r="3.4" fill="${c.skin}"/>
+            <path d="M83,76 C96,78 101,92 97,104 C95,109 88,109 85,103 L81,88 Z" fill="url(#${uid}_limb)" stroke="${t.outline}" stroke-width="2.4" stroke-linejoin="round"/>
+            <circle cx="93" cy="103" r="6.2" fill="${t.hand}" stroke="${t.outline}" stroke-width="2.2"/>
+            ${rightHandProp}
           </g>
           <g class="av-head">
+            ${headBehind}
             ${headShape}
-            ${headTop}
-            ${faceExtra}
-            <ellipse class="av-blush" cx="21.5" cy="25" rx="2.8" ry="1.7" fill="${c.cheek}" opacity="0.5"/>
-            <ellipse class="av-blush" cx="42.5" cy="25" rx="2.8" ry="1.7" fill="${c.cheek}" opacity="0.5"/>
+            ${faceMid}
+            <ellipse class="av-blush" cx="37" cy="54" rx="5.2" ry="3.1" fill="${t.cheek}" opacity="0.55"/>
+            <ellipse class="av-blush" cx="83" cy="54" rx="5.2" ry="3.1" fill="${t.cheek}" opacity="0.55"/>
             <g class="av-brows">
-              <line class="av-brow-l" x1="22.5" y1="15.5" x2="28" y2="15.5" stroke="#0f172a" stroke-width="1.9" stroke-linecap="round"/>
-              <line class="av-brow-r" x1="36" y1="15.5" x2="41.5" y2="15.5" stroke="#0f172a" stroke-width="1.9" stroke-linecap="round"/>
+              <path class="av-brow-l" d="M41,36 Q47,33.5 53,36" fill="none" stroke="${browColor}" stroke-width="2.6" stroke-linecap="round"/>
+              <path class="av-brow-r" d="M67,36 Q73,33.5 79,36" fill="none" stroke="${browColor}" stroke-width="2.6" stroke-linecap="round"/>
             </g>
             <g class="av-eyes">
-              <circle cx="25.5" cy="20.5" r="3.7" fill="#ffffff" stroke="#0f172a" stroke-width="0.9"/>
-              <g class="av-pupil-l">
-                <circle cx="25.5" cy="20.5" r="2.1" fill="#0f172a"/>
-                <circle cx="26.2" cy="19.8" r="0.75" fill="#ffffff"/>
-              </g>
-              <circle cx="38.5" cy="20.5" r="3.7" fill="#ffffff" stroke="#0f172a" stroke-width="0.9"/>
-              <g class="av-pupil-r">
-                <circle cx="38.5" cy="20.5" r="2.1" fill="#0f172a"/>
-                <circle cx="39.2" cy="19.8" r="0.75" fill="#ffffff"/>
-              </g>
+              ${eyesMarkup}
             </g>
-            <path class="av-mouth-normal" d="M28.5,27.8 Q32,30.5 35.5,27.8" fill="none" stroke="#0f172a" stroke-width="1.9" stroke-linecap="round"/>
-            <path class="av-mouth-happy" d="M26.8,26.8 Q32,33.4 37.2,26.8 Z" fill="#ef4444" stroke="#0f172a" stroke-width="1.4" opacity="0"/>
-            <path class="av-mouth-think" d="M29,28.8 Q32,27.2 35,28.8" fill="none" stroke="#0f172a" stroke-width="1.9" stroke-linecap="round" opacity="0"/>
-            <path class="av-mouth-angry" d="M28,30.2 Q32,26.6 36,30.2" fill="none" stroke="#0f172a" stroke-width="2" stroke-linecap="round" opacity="0"/>
+            <path class="av-mouth-normal" d="M52,58 Q60,64.5 68,58" fill="none" stroke="${mouthColor}" stroke-width="2.8" stroke-linecap="round"/>
+            <g class="av-mouth-happy" opacity="0">
+              <path d="M49,56.5 Q60,70 71,56.5 Z" fill="#ef4444" stroke="${t.outline}" stroke-width="2.2" stroke-linejoin="round"/>
+              <path d="M54,63.5 Q60,68 66,63.5 Q60,60.5 54,63.5 Z" fill="#fda4af"/>
+            </g>
+            <path class="av-mouth-think" d="M53,60 Q60,57 67,60" fill="none" stroke="${mouthColor}" stroke-width="2.8" stroke-linecap="round" opacity="0"/>
+            <path class="av-mouth-angry" d="M51,63 Q60,55.5 69,63" fill="none" stroke="${mouthColor}" stroke-width="3" stroke-linecap="round" opacity="0"/>
+            ${headFront}
           </g>
         </g>
       </svg>`;
   }
 
-  // Global Mouse Eye-Tracking: ALL visible avatars follow the cursor!
-  let _eyeRaf = 0;
-  let _mouseX = 0, _mouseY = 0;
-  function updateAllAvatarEyes() {
-    _eyeRaf = 0;
+  // Spring-Damped 60 FPS Global Eye-Tracking + Subtle Head Tilt
+  let _eyeLoopActive = false;
+  let _mouseX = window.innerWidth * 0.5;
+  let _mouseY = window.innerHeight * 0.35;
+  const _eyeState = new WeakMap();
+
+  function tickAvatarEyes() {
     const svgs = document.querySelectorAll("svg.av-svg");
-    if (!svgs.length) return;
+    if (!svgs.length) {
+      _eyeLoopActive = false;
+      return;
+    }
+    let stillMoving = false;
     svgs.forEach((svg) => {
       const r = svg.getBoundingClientRect();
       if (!r.width || !r.height) return;
@@ -362,20 +710,43 @@
       const dx = _mouseX - cx;
       const dy = _mouseY - cy;
       const angle = Math.atan2(dy, dx);
-      const dist = Math.min(1, Math.hypot(dx, dy) / 220);
-      const px = (Math.cos(angle) * 1.9 * dist).toFixed(2);
-      const py = (Math.sin(angle) * 1.6 * dist).toFixed(2);
+      const dist = Math.min(1, Math.hypot(dx, dy) / 260);
+      const tx = Math.cos(angle) * 3.1 * dist;
+      const ty = Math.sin(angle) * 2.5 * dist;
+
+      let st = _eyeState.get(svg);
+      if (!st) {
+        st = { x: 0, y: 0 };
+        _eyeState.set(svg, st);
+      }
+      st.x += (tx - st.x) * 0.22;
+      st.y += (ty - st.y) * 0.22;
+      if (Math.abs(tx - st.x) > 0.04 || Math.abs(ty - st.y) > 0.04) {
+        stillMoving = true;
+      }
+
       const pl = svg.querySelector(".av-pupil-l");
       const pr = svg.querySelector(".av-pupil-r");
-      if (pl) pl.setAttribute("transform", `translate(${px},${py})`);
-      if (pr) pr.setAttribute("transform", `translate(${px},${py})`);
+      const tStr = `translate(${st.x.toFixed(2)},${st.y.toFixed(2)})`;
+      if (pl) pl.setAttribute("transform", tStr);
+      if (pr) pr.setAttribute("transform", tStr);
     });
+
+    if (stillMoving) {
+      requestAnimationFrame(tickAvatarEyes);
+    } else {
+      _eyeLoopActive = false;
+    }
   }
+
   document.addEventListener("pointermove", (e) => {
     if (prefersReducedMotion()) return;
     _mouseX = e.clientX;
     _mouseY = e.clientY;
-    if (!_eyeRaf) _eyeRaf = requestAnimationFrame(updateAllAvatarEyes);
+    if (!_eyeLoopActive) {
+      _eyeLoopActive = true;
+      requestAnimationFrame(tickAvatarEyes);
+    }
   }, { passive: true });
 
   const avatarState = {
@@ -434,7 +805,8 @@
       stage.classList.add(pick);
       const r = stage.getBoundingClientRect();
       burstSparkles(r.left + r.width / 2, r.top + r.height / 2, 16);
-      playCorrect();
+      playSelect();
+      setTimeout(playSparkle, 90);
       setTimeout(() => stage.classList.remove(pick), 1300);
     },
 
@@ -663,6 +1035,8 @@
 
   global.JJJFx = {
     playTap,
+    playSelect,
+    playSparkle,
     playHover,
     playHop,
     playCorrect,

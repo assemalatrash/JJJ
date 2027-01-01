@@ -465,29 +465,35 @@ html, body { max-width: 100vw; overflow-x: hidden; }
 }
 
 
-/* JJJ v2.4 FULL-BODY ARTICULATED AVATAR */
-.jjj-dots-host { position: relative !important; padding-top: 62px !important; }
+/* JJJ v3.1 STUDIO FULL-BODY ARTICULATED AVATAR (120x140 coordinate space) */
+.jjj-dots-host { position: relative !important; padding-top: 68px !important; }
 .jjj-live-avatar {
-  position: absolute; top: 0; left: 0; width: 52px; height: 58px;
+  position: absolute; top: 0; left: 0; width: 56px; height: 64px;
   pointer-events: none; z-index: 12;
-  transition: left 0.42s cubic-bezier(.34,1.56,.64,1);
+  transition: left 0.44s cubic-bezier(.34,1.56,.64,1);
   display: flex; align-items: flex-end; justify-content: center;
 }
-.jjj-live-avatar .av-svg { overflow: visible; filter: drop-shadow(0 3px 4px rgba(15,23,42,.15)); }
-.jjj-live-avatar .av-rig { transform-origin: 32px 62px; }
-.jjj-live-avatar .av-head { transform-origin: 32px 32px; }
-.jjj-live-avatar .av-torso { transform-origin: 32px 46px; }
-.jjj-live-avatar .av-arm-l { transform-origin: 18px 38px; }
-.jjj-live-avatar .av-arm-r { transform-origin: 46px 38px; }
-.jjj-live-avatar .av-leg-l { transform-origin: 25px 52px; }
-.jjj-live-avatar .av-leg-r { transform-origin: 39px 52px; }
-.jjj-live-avatar .av-tail { transform-origin: 44px 48px; animation: avTailWag 1.8s ease-in-out infinite; }
-.jjj-live-avatar .av-eyes { transform-origin: 32px 20.5px; animation: avBlink 4.2s infinite; }
+.jjj-live-avatar .av-svg,
+.jjj-av-card-stage .av-svg {
+  overflow: visible;
+  filter: drop-shadow(0 4px 6px rgba(15,23,42,.16));
+}
+.av-rig   { transform-origin: 60px 124px; }
+.av-head  { transform-origin: 60px 70px; }
+.av-torso { transform-origin: 60px 92px; }
+.av-arm-l { transform-origin: 36px 80px; }
+.av-arm-r { transform-origin: 84px 80px; }
+.av-leg-l { transform-origin: 48px 104px; }
+.av-leg-r { transform-origin: 72px 104px; }
+.av-tail  { transform-origin: 80px 102px; animation: avTailWag 1.7s ease-in-out infinite; }
+.av-cape  { transform-origin: 60px 76px; animation: avCapeFlutter 2.2s ease-in-out infinite; }
+.av-eyes  { transform-origin: 60px 46px; animation: avBlink 4.3s infinite; }
+.av-shadow { transform-origin: 60px 131px; transition: transform 0.25s ease, opacity 0.25s ease; }
 
-/* Continuous subtle idle breathing */
-.jjj-live-avatar.av-idle .av-rig { animation: avBreathe 2.1s ease-in-out infinite; }
-.jjj-live-avatar.av-idle .av-arm-l { animation: avArmSwayL 2.1s ease-in-out infinite; }
-.jjj-live-avatar.av-idle .av-arm-r { animation: avArmSwayR 2.1s ease-in-out infinite; }
+/* Continuous organic idle breathing */
+.jjj-live-avatar.av-idle .av-rig { animation: avBreathe 2.2s ease-in-out infinite; }
+.jjj-live-avatar.av-idle .av-arm-l { animation: avArmSwayL 2.2s ease-in-out infinite; }
+.jjj-live-avatar.av-idle .av-arm-r { animation: avArmSwayR 2.2s ease-in-out infinite; }
 
 /* Random idle gestures */
 .jjj-live-avatar.av-idle-wave .av-arm-r { animation: avWave 1.1s ease-in-out; }
@@ -496,36 +502,46 @@ html, body { max-width: 100vw; overflow-x: hidden; }
 .jjj-live-avatar.av-idle-bounce .av-leg-l { animation: avFootTap 0.9s ease-in-out; }
 .jjj-live-avatar.av-idle-tilt .av-head { animation: avHeadLook 1.2s ease-in-out; }
 
-/* 1-step smooth hop */
-.jjj-live-avatar.av-hop-step .av-rig { animation: avHopStep 0.52s cubic-bezier(.28,.84,.42,1); }
-.jjj-live-avatar.av-hop-step .av-arm-l { animation: avArmsUpL 0.52s ease; }
-.jjj-live-avatar.av-hop-step .av-arm-r { animation: avArmsUpR 0.52s ease; }
-.jjj-live-avatar.av-hop-step .av-leg-l { animation: avLegsTuck 0.52s ease; }
-.jjj-live-avatar.av-hop-step .av-leg-r { animation: avLegsTuck 0.52s ease; }
+/* 1-step smooth squash-and-stretch hop */
+.jjj-live-avatar.av-hop-step .av-rig { animation: avHopStep 0.54s cubic-bezier(.28,.84,.42,1); }
+.jjj-live-avatar.av-hop-step .av-shadow { animation: avShadowJump 0.54s ease; }
+.jjj-live-avatar.av-hop-step .av-arm-l { animation: avArmsUpL 0.54s ease; }
+.jjj-live-avatar.av-hop-step .av-arm-r { animation: avArmsUpR 0.54s ease; }
+.jjj-live-avatar.av-hop-step .av-leg-l { animation: avLegsTuck 0.54s ease; }
+.jjj-live-avatar.av-hop-step .av-leg-r { animation: avLegsTuck 0.54s ease; }
 
 /* Multi-step chaotic somersault jump */
-.jjj-live-avatar.av-hop-chaos .av-rig { animation: avHopChaos 0.82s cubic-bezier(.22,1,.36,1); }
-.jjj-live-avatar.av-hop-chaos .av-arm-l { animation: avFlailL 0.82s linear; }
-.jjj-live-avatar.av-hop-chaos .av-arm-r { animation: avFlailR 0.82s linear; }
-.jjj-live-avatar.av-hop-chaos .av-leg-l { animation: avFlailR 0.82s linear; }
-.jjj-live-avatar.av-hop-chaos .av-leg-r { animation: avFlailL 0.82s linear; }
-.jjj-live-avatar.av-hop-chaos .av-mouth-normal { opacity: 0; }
-.jjj-live-avatar.av-hop-chaos .av-mouth-happy { opacity: 1; }
+.jjj-live-avatar.av-hop-chaos .av-rig { animation: avHopChaos 0.84s cubic-bezier(.22,1,.36,1); }
+.jjj-live-avatar.av-hop-chaos .av-shadow { animation: avShadowJump 0.84s ease; }
+.jjj-live-avatar.av-hop-chaos .av-arm-l { animation: avFlailL 0.84s linear; }
+.jjj-live-avatar.av-hop-chaos .av-arm-r { animation: avFlailR 0.84s linear; }
+.jjj-live-avatar.av-hop-chaos .av-leg-l { animation: avFlailR 0.84s linear; }
+.jjj-live-avatar.av-hop-chaos .av-leg-r { animation: avFlailL 0.84s linear; }
+.jjj-live-avatar.av-hop-chaos .av-mouth-normal,
+.jjj-live-avatar.av-hop-chaos .av-eyes-open { opacity: 0; }
+.jjj-live-avatar.av-hop-chaos .av-mouth-happy,
+.jjj-live-avatar.av-hop-chaos .av-eyes-happy { opacity: 1; }
 
 /* Reaction: Ecstatic (full score / win) */
-.jjj-live-avatar.av-react-ecstatic .av-rig { animation: avJoyJump 0.45s ease-in-out 3; }
-.jjj-live-avatar.av-react-ecstatic .av-arm-l { animation: avCheerL 0.45s ease-in-out 3; }
-.jjj-live-avatar.av-react-ecstatic .av-arm-r { animation: avCheerR 0.45s ease-in-out 3; }
-.jjj-live-avatar.av-react-ecstatic .av-mouth-normal { opacity: 0; }
-.jjj-live-avatar.av-react-ecstatic .av-mouth-happy { opacity: 1; }
+.jjj-live-avatar.av-react-ecstatic .av-rig { animation: avJoyJump 0.44s ease-in-out 3; }
+.jjj-live-avatar.av-react-ecstatic .av-shadow { animation: avShadowJump 0.44s ease-in-out 3; }
+.jjj-live-avatar.av-react-ecstatic .av-arm-l { animation: avCheerL 0.44s ease-in-out 3; }
+.jjj-live-avatar.av-react-ecstatic .av-arm-r { animation: avCheerR 0.44s ease-in-out 3; }
+.jjj-live-avatar.av-react-ecstatic .av-mouth-normal,
+.jjj-live-avatar.av-react-ecstatic .av-eyes-open { opacity: 0; }
+.jjj-live-avatar.av-react-ecstatic .av-mouth-happy,
+.jjj-live-avatar.av-react-ecstatic .av-eyes-happy { opacity: 1; }
 .jjj-live-avatar.av-react-ecstatic .av-blush { opacity: 0.95; }
 
 /* Reaction: Happy (correct) */
-.jjj-live-avatar.av-react-happy .av-rig { animation: avJoyJump 0.52s ease-in-out 2; }
-.jjj-live-avatar.av-react-happy .av-arm-l { animation: avClapL 0.35s ease-in-out 3; }
-.jjj-live-avatar.av-react-happy .av-arm-r { animation: avClapR 0.35s ease-in-out 3; }
-.jjj-live-avatar.av-react-happy .av-mouth-normal { opacity: 0; }
-.jjj-live-avatar.av-react-happy .av-mouth-happy { opacity: 1; }
+.jjj-live-avatar.av-react-happy .av-rig { animation: avJoyJump 0.5s ease-in-out 2; }
+.jjj-live-avatar.av-react-happy .av-shadow { animation: avShadowJump 0.5s ease-in-out 2; }
+.jjj-live-avatar.av-react-happy .av-arm-l { animation: avClapL 0.34s ease-in-out 3; }
+.jjj-live-avatar.av-react-happy .av-arm-r { animation: avClapR 0.34s ease-in-out 3; }
+.jjj-live-avatar.av-react-happy .av-mouth-normal,
+.jjj-live-avatar.av-react-happy .av-eyes-open { opacity: 0; }
+.jjj-live-avatar.av-react-happy .av-mouth-happy,
+.jjj-live-avatar.av-react-happy .av-eyes-happy { opacity: 1; }
 
 /* Reaction: Partial (thinking / head scratch) */
 .jjj-live-avatar.av-react-partial .av-head { animation: avHeadTilt 1.05s ease-in-out; }
@@ -534,89 +550,105 @@ html, body { max-width: 100vw; overflow-x: hidden; }
 .jjj-live-avatar.av-react-partial .av-mouth-think { opacity: 1; }
 
 /* Reaction: Angry (wrong — furrowed brows, stomp, hands on hips) */
-.jjj-live-avatar.av-react-angry .av-rig { animation: avAngryShake 0.55s ease-in-out 2; }
-.jjj-live-avatar.av-react-angry .av-leg-r { animation: avStomp 0.36s ease-in-out 3; }
-.jjj-live-avatar.av-react-angry .av-arm-l { transform: rotate(28deg); }
-.jjj-live-avatar.av-react-angry .av-arm-r { transform: rotate(-28deg); }
-.jjj-live-avatar.av-react-angry .av-brow-l { transform: translateY(1.5px) rotate(18deg); transform-origin: 25px 16px; }
-.jjj-live-avatar.av-react-angry .av-brow-r { transform: translateY(1.5px) rotate(-18deg); transform-origin: 39px 16px; }
+.jjj-live-avatar.av-react-angry .av-rig { animation: avAngryShake 0.52s ease-in-out 2; }
+.jjj-live-avatar.av-react-angry .av-leg-r { animation: avStomp 0.34s ease-in-out 3; }
+.jjj-live-avatar.av-react-angry .av-arm-l { transform: rotate(26deg); }
+.jjj-live-avatar.av-react-angry .av-arm-r { transform: rotate(-26deg); }
+.jjj-live-avatar.av-react-angry .av-brow-l { transform: translateY(3px) rotate(18deg); transform-origin: 47px 36px; }
+.jjj-live-avatar.av-react-angry .av-brow-r { transform: translateY(3px) rotate(-18deg); transform-origin: 73px 36px; }
 .jjj-live-avatar.av-react-angry .av-mouth-normal { opacity: 0; }
 .jjj-live-avatar.av-react-angry .av-mouth-angry { opacity: 1; }
 .jjj-live-avatar.av-react-angry .av-blush { fill: #ef4444; opacity: 0.9; }
 
-@keyframes avBreathe { 0%,100% { transform: translateY(0) scaleY(1); } 50% { transform: translateY(-2px) scaleY(1.03); } }
-@keyframes avTailWag { 0%,100% { transform: rotate(-6deg); } 50% { transform: rotate(10deg); } }
-@keyframes avBlink { 0%,92%,100% { transform: scaleY(1); } 96% { transform: scaleY(0.1); } }
-@keyframes avArmSwayL { 0%,100% { transform: rotate(4deg); } 50% { transform: rotate(-6deg); } }
-@keyframes avArmSwayR { 0%,100% { transform: rotate(-4deg); } 50% { transform: rotate(6deg); } }
-@keyframes avWave { 0%,100% { transform: rotate(0deg); } 25% { transform: rotate(-135deg); } 45% { transform: rotate(-105deg); } 65% { transform: rotate(-140deg); } 85% { transform: rotate(-105deg); } }
-@keyframes avHeadTilt { 0%,100% { transform: rotate(0deg); } 35%,70% { transform: rotate(-14deg); } }
-@keyframes avHeadLook { 0%,100% { transform: rotate(0deg); } 30% { transform: rotate(12deg); } 70% { transform: rotate(-12deg); } }
-@keyframes avMiniBounce { 0%,100% { transform: translateY(0); } 40% { transform: translateY(-7px); } }
-@keyframes avFootTap { 0%,100% { transform: rotate(0deg); } 30%,65% { transform: rotate(-18deg); } }
-@keyframes avHopStep { 0% { transform: translateY(0) scaleY(.88); } 45% { transform: translateY(-18px) scaleY(1.08); } 85% { transform: translateY(1px) scaleY(.92); } 100% { transform: translateY(0) scaleY(1); } }
-@keyframes avArmsUpL { 0%,100% { transform: rotate(0); } 50% { transform: rotate(120deg); } }
-@keyframes avArmsUpR { 0%,100% { transform: rotate(0); } 50% { transform: rotate(-120deg); } }
-@keyframes avLegsTuck { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-5px) rotate(12deg); } }
-@keyframes avHopChaos { 0% { transform: translateY(0) rotate(0deg) scale(.9); } 30% { transform: translateY(-28px) rotate(-140deg) scale(1.1); } 65% { transform: translateY(-20px) rotate(-320deg) scale(1.05); } 88% { transform: translateY(2px) rotate(-365deg) scale(.92); } 100% { transform: translateY(0) rotate(-360deg) scale(1); } }
-@keyframes avFlailL { 0%,100% { transform: rotate(0); } 25% { transform: rotate(140deg); } 50% { transform: rotate(-40deg); } 75% { transform: rotate(130deg); } }
-@keyframes avFlailR { 0%,100% { transform: rotate(0); } 25% { transform: rotate(-140deg); } 50% { transform: rotate(40deg); } 75% { transform: rotate(-130deg); } }
-@keyframes avJoyJump { 0%,100% { transform: translateY(0) scaleY(1); } 45% { transform: translateY(-16px) scaleY(1.08); } }
-@keyframes avCheerL { 0%,100% { transform: rotate(115deg); } 50% { transform: rotate(150deg); } }
-@keyframes avCheerR { 0%,100% { transform: rotate(-115deg); } 50% { transform: rotate(-150deg); } }
-@keyframes avClapL { 0%,100% { transform: rotate(-20deg); } 50% { transform: rotate(-65deg); } }
-@keyframes avClapR { 0%,100% { transform: rotate(20deg); } 50% { transform: rotate(65deg); } }
-@keyframes avScratchHead { 0%,100% { transform: rotate(0); } 30%,70% { transform: rotate(-148deg); } }
-@keyframes avAngryShake { 0%,100% { transform: translateX(0); } 25% { transform: translateX(-4px); } 75% { transform: translateX(4px); } }
-@keyframes avStomp { 0%,100% { transform: translateY(0); } 45% { transform: translateY(-7px) rotate(-14deg); } }
+@keyframes avBreathe { 0%,100% { transform: translateY(0) scale(1, 1); } 50% { transform: translateY(-2.5px) scale(0.985, 1.028); } }
+@keyframes avTailWag { 0%,100% { transform: rotate(-8deg); } 50% { transform: rotate(12deg); } }
+@keyframes avCapeFlutter { 0%,100% { transform: skewX(-2deg) scaleY(1); } 50% { transform: skewX(3deg) scaleY(1.03); } }
+@keyframes avBlink { 0%,92%,100% { transform: scaleY(1); } 96% { transform: scaleY(0.08); } }
+@keyframes avShadowJump { 0%,100% { transform: scale(1); opacity: 0.18; } 45% { transform: scale(0.55); opacity: 0.06; } }
+@keyframes avArmSwayL { 0%,100% { transform: rotate(5deg); } 50% { transform: rotate(-7deg); } }
+@keyframes avArmSwayR { 0%,100% { transform: rotate(-5deg); } 50% { transform: rotate(7deg); } }
+@keyframes avWave { 0%,100% { transform: rotate(0deg); } 25% { transform: rotate(-132deg); } 45% { transform: rotate(-102deg); } 65% { transform: rotate(-138deg); } 85% { transform: rotate(-102deg); } }
+@keyframes avHeadTilt { 0%,100% { transform: rotate(0deg); } 35%,70% { transform: rotate(-12deg); } }
+@keyframes avHeadLook { 0%,100% { transform: rotate(0deg); } 30% { transform: rotate(10deg); } 70% { transform: rotate(-10deg); } }
+@keyframes avMiniBounce { 0%,100% { transform: translateY(0) scale(1, 1); } 20% { transform: translateY(2px) scale(1.06, 0.92); } 50% { transform: translateY(-9px) scale(0.95, 1.07); } }
+@keyframes avFootTap { 0%,100% { transform: rotate(0deg); } 30%,65% { transform: rotate(-16deg); } }
+@keyframes avHopStep { 0% { transform: translateY(0) scale(1.09, 0.87); } 45% { transform: translateY(-22px) scale(0.93, 1.1); } 84% { transform: translateY(2px) scale(1.07, 0.9); } 100% { transform: translateY(0) scale(1, 1); } }
+@keyframes avArmsUpL { 0%,100% { transform: rotate(0); } 50% { transform: rotate(118deg); } }
+@keyframes avArmsUpR { 0%,100% { transform: rotate(0); } 50% { transform: rotate(-118deg); } }
+@keyframes avLegsTuck { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-7px) rotate(10deg); } }
+@keyframes avHopChaos { 0% { transform: translateY(0) rotate(0deg) scale(1.08, 0.88); } 30% { transform: translateY(-34px) rotate(-140deg) scale(0.95, 1.1); } 65% { transform: translateY(-22px) rotate(-320deg) scale(1.04); } 88% { transform: translateY(3px) rotate(-365deg) scale(1.1, 0.88); } 100% { transform: translateY(0) rotate(-360deg) scale(1); } }
+@keyframes avFlailL { 0%,100% { transform: rotate(0); } 25% { transform: rotate(135deg); } 50% { transform: rotate(-35deg); } 75% { transform: rotate(125deg); } }
+@keyframes avFlailR { 0%,100% { transform: rotate(0); } 25% { transform: rotate(-135deg); } 50% { transform: rotate(35deg); } 75% { transform: rotate(-125deg); } }
+@keyframes avJoyJump { 0%,100% { transform: translateY(0) scale(1.06, 0.92); } 45% { transform: translateY(-20px) scale(0.94, 1.09); } }
+@keyframes avCheerL { 0%,100% { transform: rotate(112deg); } 50% { transform: rotate(148deg); } }
+@keyframes avCheerR { 0%,100% { transform: rotate(-112deg); } 50% { transform: rotate(-148deg); } }
+@keyframes avClapL { 0%,100% { transform: rotate(-18deg); } 50% { transform: rotate(-62deg); } }
+@keyframes avClapR { 0%,100% { transform: rotate(18deg); } 50% { transform: rotate(62deg); } }
+@keyframes avScratchHead { 0%,100% { transform: rotate(0); } 30%,70% { transform: rotate(-144deg); } }
+@keyframes avAngryShake { 0%,100% { transform: translateX(0); } 25% { transform: translateX(-5px); } 75% { transform: translateX(5px); } }
+@keyframes avStomp { 0%,100% { transform: translateY(0); } 45% { transform: translateY(-9px) rotate(-14deg); } }
 
-
-/* JJJ v2.5 INTERACTIVE AVATAR CARDS (NO BG CIRCLE + CONTINUOUS WIGGLE + HOVER GLOW/SMILE) */
+/* JJJ v3.1 INTERACTIVE AVATAR CARDS (NO BG CIRCLE + CONTINUOUS WIGGLE + HOVER GLOW & ^ ^ SMILE) */
 .jjj-av-card-stage {
   display: inline-flex; align-items: center; justify-content: center;
   background: transparent !important; border: none !important;
-  transition: transform 0.22s ease, filter 0.22s ease;
+  transition: transform 0.28s cubic-bezier(.34,1.56,.64,1), filter 0.25s ease;
 }
-.jjj-av-card-stage .av-svg { overflow: visible; }
-.jjj-av-card-stage .av-rig { transform-origin: 32px 62px; animation: avGentleWobble 2.4s ease-in-out infinite; }
-.jjj-av-card-stage .av-arm-l { transform-origin: 18px 38px; animation: avArmSwayL 2.2s ease-in-out infinite; }
-.jjj-av-card-stage .av-arm-r { transform-origin: 46px 38px; animation: avArmSwayR 2.2s ease-in-out infinite; }
-.jjj-av-card-stage .av-eyes { transform-origin: 32px 20.5px; animation: avBlink 4.4s infinite; }
-.jjj-av-card-stage .av-tail { transform-origin: 44px 48px; animation: avTailWag 1.8s ease-in-out infinite; }
+.jjj-av-card-stage .av-rig { animation: avGentleWobble 2.5s ease-in-out infinite; }
+.jjj-av-card-stage .av-arm-l { animation: avArmSwayL 2.3s ease-in-out infinite; }
+.jjj-av-card-stage .av-arm-r { animation: avArmSwayR 2.3s ease-in-out infinite; }
 
-/* Hover on avatar card: glow + scale + big smile + wave! */
+/* Hover on avatar card: studio rim glow + joyful ^ ^ eyes + smile + blush + wave! */
 button[data-av]:hover .jjj-av-card-stage,
 button[data-pick-av]:hover .jjj-av-card-stage,
 .hero-avatar-box:hover .jjj-av-card-stage {
-  transform: scale(1.13) translateY(-3px);
-  filter: drop-shadow(0 0 13px rgba(59, 130, 246, 0.78));
+  transform: scale(1.14) translateY(-4px);
+  filter: drop-shadow(0 0 14px rgba(59, 130, 246, 0.72)) drop-shadow(0 6px 10px rgba(15, 23, 42, 0.18));
 }
 button[data-av]:hover .av-mouth-normal,
 button[data-pick-av]:hover .av-mouth-normal,
-.hero-avatar-box:hover .av-mouth-normal { opacity: 0; }
+.hero-avatar-box:hover .av-mouth-normal,
+button[data-av]:hover .av-eyes-open,
+button[data-pick-av]:hover .av-eyes-open,
+.hero-avatar-box:hover .av-eyes-open { opacity: 0; }
+
 button[data-av]:hover .av-mouth-happy,
 button[data-pick-av]:hover .av-mouth-happy,
-.hero-avatar-box:hover .av-mouth-happy { opacity: 1; }
+.hero-avatar-box:hover .av-mouth-happy,
+button[data-av]:hover .av-eyes-happy,
+button[data-pick-av]:hover .av-eyes-happy,
+.hero-avatar-box:hover .av-eyes-happy { opacity: 1; }
+
 button[data-av]:hover .av-blush,
 button[data-pick-av]:hover .av-blush,
 .hero-avatar-box:hover .av-blush { opacity: 0.95; }
+
 button[data-av]:hover .av-arm-r,
-button[data-pick-av]:hover .av-arm-r { animation: avWave 0.9s ease-in-out infinite; }
+button[data-pick-av]:hover .av-arm-r { animation: avWave 0.88s ease-in-out infinite; }
 
 /* Selected celebration animations on card stage */
-.jjj-av-card-stage.av-hop-chaos .av-rig { animation: avHopChaos 0.85s cubic-bezier(.22,1,.36,1) !important; }
+.jjj-av-card-stage.av-hop-chaos .av-rig { animation: avHopChaos 0.86s cubic-bezier(.22,1,.36,1) !important; }
+.jjj-av-card-stage.av-hop-chaos .av-shadow { animation: avShadowJump 0.86s ease !important; }
 .jjj-av-card-stage.av-react-ecstatic .av-rig { animation: avJoyJump 0.42s ease-in-out 3 !important; }
+.jjj-av-card-stage.av-react-ecstatic .av-shadow { animation: avShadowJump 0.42s ease-in-out 3 !important; }
 .jjj-av-card-stage.av-react-ecstatic .av-arm-l { animation: avCheerL 0.42s ease-in-out 3 !important; }
 .jjj-av-card-stage.av-react-ecstatic .av-arm-r { animation: avCheerR 0.42s ease-in-out 3 !important; }
+.jjj-av-card-stage.av-react-happy .av-rig { animation: avJoyJump 0.46s ease-in-out 2 !important; }
+.jjj-av-card-stage.av-react-happy .av-shadow { animation: avShadowJump 0.46s ease-in-out 2 !important; }
 .jjj-av-card-stage.av-react-ecstatic .av-mouth-normal,
 .jjj-av-card-stage.av-hop-chaos .av-mouth-normal,
-.jjj-av-card-stage.av-react-happy .av-mouth-normal { opacity: 0; }
+.jjj-av-card-stage.av-react-happy .av-mouth-normal,
+.jjj-av-card-stage.av-react-ecstatic .av-eyes-open,
+.jjj-av-card-stage.av-hop-chaos .av-eyes-open,
+.jjj-av-card-stage.av-react-happy .av-eyes-open { opacity: 0; }
 .jjj-av-card-stage.av-react-ecstatic .av-mouth-happy,
 .jjj-av-card-stage.av-hop-chaos .av-mouth-happy,
-.jjj-av-card-stage.av-react-happy .av-mouth-happy { opacity: 1; }
-.jjj-av-card-stage.av-react-happy .av-rig { animation: avJoyJump 0.46s ease-in-out 2 !important; }
+.jjj-av-card-stage.av-react-happy .av-mouth-happy,
+.jjj-av-card-stage.av-react-ecstatic .av-eyes-happy,
+.jjj-av-card-stage.av-hop-chaos .av-eyes-happy,
+.jjj-av-card-stage.av-react-happy .av-eyes-happy { opacity: 1; }
 
 @keyframes avGentleWobble {
-  0%, 100% { transform: translateY(0) rotate(-2deg); }
-  50% { transform: translateY(-2.5px) rotate(2deg); }
+  0%, 100% { transform: translateY(0) rotate(-2.2deg) scale(1, 1); }
+  50% { transform: translateY(-3px) rotate(2.2deg) scale(0.985, 1.025); }
 }
