@@ -34,14 +34,14 @@
     /* 2-Column Exam Split */
     .sn-split { display:grid; grid-template-columns:minmax(300px,0.95fr) minmax(340px,1.15fr); gap:18px; align-items:start; }
     .sn-q-title { margin:0 0 8px; font-size:1.12rem; color:#0f172a; border-left:4px solid #2563eb; padding-left:10px; }
-    .sn-q-story { color:#334155; line-height:1.55; margin-bottom:12px; font-size:.94rem; }
+    .sn-q-story { color:#0f172a; line-height:1.75; margin-bottom:14px; font-size:1.05rem; }
     .sn-q-svg { border:1px solid #e2e8f0; border-radius:14px; overflow:hidden; background:#fff; }
     .sn-q-svg svg { width:100%; height:auto; display:block; }
     .sn-part { background:#f8fafc; border:1px solid #e2e8f0; border-radius:14px; padding:13px; margin-bottom:12px; }
     .sn-part:last-child { margin-bottom:0; }
     .sn-part-head { display:flex; gap:8px; align-items:flex-start; flex-wrap:wrap; margin-bottom:10px; }
     .sn-part-label { background:#0f172a; color:#fff; font-weight:800; font-size:.8rem; padding:3px 9px; border-radius:8px; }
-    .sn-part-prompt { flex:1; font-weight:700; color:#0f172a; font-size:.93rem; line-height:1.42; min-width:180px; }
+    .sn-part-prompt { flex:1; font-weight:700; color:#0f172a; font-size:1.02rem; line-height:1.6; min-width:180px; }
     .sn-part-pts { font-weight:800; font-size:.78rem; color:#0369a1; background:#e0f2fe; padding:3px 9px; border-radius:999px; }
     /* 3-Line Proof & Tiles */
     .sn-line-box { background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:11px 12px; margin-bottom:9px; }
@@ -83,10 +83,28 @@
     .sn-hint-note { font-size:.78rem; color:#475569; margin-top:5px; }
     /* Feedback */
     .sn-part-actions { margin-top:9px; display:flex; gap:8px; }
-    .sn-feedback { margin-top:9px; border-radius:12px; padding:9px 11px; border:1.5px solid #cbd5e1; background:#fff; font-size:.88rem; }
-    .sn-feedback.sn-badge-full { border-color:#22c55e; background:#f0fdf4; }
-    .sn-feedback.sn-badge-partial { border-color:#f59e0b; background:#fffbeb; }
-    .sn-feedback.sn-badge-zero { border-color:#ef4444; background:#fef2f2; }
+    .sn-feedback { margin-top:9px; border-radius:12px; padding:11px 13px; border:1.5px solid #cbd5e1; background:#fff; color:#0f172a !important; font-size:.94rem; line-height:1.6; }
+    .sn-feedback.sn-badge-full { border-color:#22c55e; background:#f0fdf4; color:#0f172a !important; }
+    .sn-feedback.sn-badge-partial { border-color:#f59e0b; background:#fffbeb; color:#0f172a !important; }
+    .sn-feedback.sn-badge-zero { border-color:#ef4444; background:#fef2f2; color:#0f172a !important; }
+    .sn-feedback p, .sn-feedback strong, .sn-feedback li, .sn-rubric-body, .sn-rubric-body p, .sn-rubric-body li { color:#0f172a !important; }
+    .sn-hint-box { margin:8px 0; padding:10px 13px; border-radius:11px; background:#fffbeb !important; border:1.5px solid #f59e0b !important; color:#78350f !important; font-size:.93rem; line-height:1.6; }
+    .sn-hint-box strong { color:#92400e !important; }
+    .sn-stem-lines { display:grid; gap:10px; margin-bottom:14px; }
+    .sn-stem-line { font-size:1.06rem; line-height:1.75; color:#0f172a; margin:0; }
+    .sn-stem-callout { background:#eff6ff; border-left:4px solid #2563eb; border-radius:10px; padding:10px 13px; font-size:1.03rem; line-height:1.7; color:#1e293b; }
+    .sn-score-cell { cursor:pointer; transition:transform .12s, box-shadow .12s; }
+    .sn-score-cell:hover { transform:translateY(-2px); box-shadow:0 3px 8px rgba(15,23,42,.12); }
+    .sn-field-flex { display:flex; align-items:center; gap:6px; justify-content:center; flex-wrap:wrap; }
+    .sn-unit-ctrl { min-width:86px; padding:5px 7px; font-size:.86rem; }
+    .sn-ai-rubric-box { background:#eff6ff; border:1.5px solid #93c5fd; border-radius:12px; padding:10px 13px; margin-bottom:10px; color:#0f172a; font-size:.9rem; line-height:1.55; }
+    .sn-ai-rubric-box ul { margin:6px 0 0; padding-left:18px; }
+    .sn-ai-textarea { width:100%; min-height:125px; padding:11px 13px; border:2px solid #94a3b8; border-radius:12px; font-size:1rem; line-height:1.65; color:#0f172a; background:#fff; box-sizing:border-box; resize:vertical; font-family:inherit; }
+    .sn-ai-breakdown { margin:8px 0 0; padding:0; list-style:none; display:grid; gap:6px; }
+    .sn-ai-breakdown li { background:#fff; border:1px solid #cbd5e1; border-radius:9px; padding:7px 10px; font-size:.88rem; color:#0f172a !important; }
+    .sn-prep-summary-box { background:#f8fafc; border:1.5px solid #cbd5e1; border-left:4px solid #2563eb; border-radius:12px; padding:12px 14px; margin-top:10px; }
+    .sn-prep-summary-box ul { margin:6px 0 0; padding-left:18px; display:grid; gap:8px; font-size:1.02rem; line-height:1.68; color:#0f172a; }
+    .sn-prep-trap-box { background:#fef2f2; border:1.5px solid #fca5a5; border-radius:12px; padding:10px 13px; margin-top:10px; color:#7f1d1d; font-size:.96rem; line-height:1.6; }
     .sn-fb-head { display:flex; justify-content:space-between; align-items:center; margin-bottom:3px; }
     .sn-badge { display:inline-block; padding:2px 8px; border-radius:999px; font-size:.74rem; font-weight:800; }
     .sn-badge-full { background:#16a34a; color:#fff; }
@@ -110,7 +128,7 @@
       .sn-scoreboard { position:static; box-shadow:none; }
     }
   </style>
-  <link rel="stylesheet" href="css/jjj-fx.css?v=2.2" />
+  <link rel="stylesheet" href="css/jjj-fx.css?v=2.4" />
 </head>
 <body>
   <main class="sn-wrap jjj-wide-stage">
@@ -143,7 +161,7 @@
 
   <script src="vendor/katex/katex.min.js"></script>
   <script src="js/config.js"></script>
-  <script src="js/senaryo-engine.js"></script>
-  <script src="js/jjj-fx.js?v=2.2"></script>
+  <script src="js/senaryo-engine.js?v=2.4"></script>
+  <script src="js/jjj-fx.js?v=2.4"></script>
 </body>
 </html>

@@ -146,3 +146,58 @@
   2. `0% MCQ` مطبّق حرفياً في `4B`.
   3. أرقام وسياقات `4B` مستقلة تماماً عن `4A` ومحوّرة بأصالة عن العينة.
   4. صفر اختصارات محظورة + صفر `^` خام خارج KaTeX + جميع رسوم SVG بخلفية فاتحة `<rect ... fill="#ffffff" stroke="#e2e8f0"/>`.
+
+
+---
+## JJJ v2.4 ZORUNLU ŞEMA GÜNCELLEMESİ (4A SLAYT-BAZLI + 4B BİRİM/İŞARET + EDEBİYAT `aiEssay`)
+
+### 1) `senaryo-prep.json` (4A) — Her Slayt = 1 Odaklanmış Alt Sayfa (`slides[]`)
+- `senaryo-prep.json` içinde **mutlaka `slides[]` dizisi** üret (sayısı NotebookLM slayt sayısıyla `1:1` eşleşsin; ör. 12 slayt = 12 nesne).
+- Her slayt nesnesi şu alanları içerir:
+  ```json
+  {
+    "slideNumber": 1,
+    "outcomeCode": "MAT.9.1.3",
+    "title": "Kısa ve net slayt başlığı",
+    "layout": "split",
+    "summaryBullets": [
+      "En fazla 2-3 kısa, ayrı ve kolay okunur özet cümlesi ($KaTeX$ ile)."
+    ],
+    "traps": ["Bu slayta özgü 1 kritik yazılı tuzağı."],
+    "lab": { "title": "PhET / Desmos / GeoGebra (varsa)", "url": "https://..." },
+    "guidedProblem": {
+      "question": "Kısa rehberli örnek",
+      "hints": ["1. ipucu", "2. ipucu"],
+      "solution": "Adım adım kısa çözüm"
+    },
+    "mission": {
+      "question": "Bu slaytın hedefini ölçen tek görev (sayısal veya seçenekli)",
+      "answer": "Doğru yanıt",
+      "hint": "Yanlış yapılırsa verilecek kısa ipucu",
+      "explanation": "1 cümlelik pekiştirme"
+    }
+  }
+  ```
+- Eğer slaytta doğrulanmış ücretsiz harici laboratuvar (PhET / Desmos / GeoGebra / JavaLab) varsa `layout: "studio"` kullan; yoksa `layout: "split"` (veya büyük oyun/etkinlik için `layout: "focus"`).
+
+### 2) `senaryo-exam.json` (4B) — Ölçü Birimi Seçici + Akıllı `±` İşaret + Açık Uçlu `aiEssay`
+- **Ölçü Birimi (`units` + `unitAnswer`)**: Birimi olan tüm sayısal sorularda (`dataPredict`, `tableReverse`, `stepGraph`) birimi soru etiketinde bedava verme; bunun yerine `unitAnswer: "kWh/sa."` ve 4 seçenekli `units: ["kWh/sa.", "kWh", "sa.", "W"]` alanlarını ekle. (Sayı doğru + birim yanlış → `%75` kısmi puan).
+- **Akıllı İşaret (`allowSign`)**: Yalnızca negatif değer alabilecek büyüklüklerde (eğim, sıcaklık, koordinat, öteleme, yer değiştirme, net kuvvet) `"allowSign": true` kullan; zaman, adet, fiyat, hacim, kapasite gibi negatif olamayacak büyüklüklerde `"allowSign": false` kullan.
+- **Okunabilir Soru Kökü (`stem`)**: Uzun blok paragraflar yerine kısa, net, birbirinden ayrılabilir cümleler yaz.
+- **Edebiyat / Sözel Dersler için Yapay Zekâ Destekli Açık Uçlu Bileşen (`component: "aiEssay"`)**:
+  - Türk Dili ve Edebiyatı, Tarih, Felsefe, Din Kültürü ve yoruma dayalı sorularda `"component": "aiEssay"` kullanabilirsin:
+  ```json
+  {
+    "partId": "4a",
+    "label": "a)",
+    "points": 12,
+    "component": "aiEssay",
+    "prompt": "Verilen metindeki ana düşünceyi ve yazarın kullandığı iki düşünceyi geliştirme yolunu metinden örneklerle açıklayınız.",
+    "modelAnswer": "Örnek tam puanlı yanıt...",
+    "rubric": [
+      { "criterion": "Ana düşünceyi doğru belirleme", "maxPoints": 4 },
+      { "criterion": "İki düşünceyi geliştirme yolunu doğru adlandırma", "maxPoints": 4 },
+      { "criterion": "Metinden somut örneklerle gerekçelendirme", "maxPoints": 4 }
+    ]
+  }
+  ```

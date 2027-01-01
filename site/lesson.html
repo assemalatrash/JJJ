@@ -109,7 +109,7 @@
         if (/^(https?:|data:|assets\/|data\/)/i.test(imgPath)) return imgPath;
         return sectionBaseUrl ? (sectionBaseUrl + imgPath) : imgPath;
       }
-      let idx = 0;
+      let idx = Math.max(0, (Number(new URLSearchParams(location.search).get('slide') || '1') - 1) || 0);
       const completed = {};
       const labDoneSlides = new Set();
       const gameDoneSlides = new Set();
@@ -238,7 +238,7 @@
           dotsEl.querySelectorAll("[data-jump]").forEach(db => {
             db.onclick = () => { AssemEngine.tts.stop(); idx = Number(db.dataset.jump); AssemEngine.sfx.flip(); renderSlide(); window.scrollTo(0, 0); };
           });
-          requestAnimationFrame(() => { if (window.JJJFx && JJJFx.avatar) JJJFx.avatar.moveTo(dotsEl, idx); else if (AssemEngine.updateSlideStripAvatar) AssemEngine.updateSlideStripAvatar(dotsEl, idx); });
+          requestAnimationFrame(() => { if (window.JJJFx && JJJFx.avatar) JJJFx.avatar.moveTo(dotsEl, idx); else if (AssemEngine.updateSlideStripAvatar) AssemEngine.updateSlideStripAvatar(dotsEl, idx); try { const _u = new URL(location.href); _u.searchParams.set("slide", String(idx + 1)); history.replaceState(null, "", _u.toString()); } catch (_) {} });
         }
         document.getElementById("slideMeta").innerHTML = `
           <div><span class="tag">${s.badge || "Ders"}</span> <span class="tag purple">${data.meta.grade}. Sınıf • ${data.meta.subject}</span></div>

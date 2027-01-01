@@ -208,66 +208,148 @@
   }
 
   /* ==========================================================================
-     LIVE REACTIVE JUMPING AVATAR ABOVE SLIDE NUMBERS
+     FULL-BODY ARTICULATED SVG AVATAR ABOVE SLIDE NUMBERS (NO TEXT BUBBLE)
      ========================================================================== */
-  function getStudentAvatarEmoji() {
+  function getStudentAvatarId() {
     try {
       if (global.AssemEngine && typeof global.AssemEngine.getProfile === "function") {
         const p = global.AssemEngine.getProfile();
         if (p && p.avatar) {
-          const cfg = global.JJJ_CONFIG || global.ASSEM_CONFIG;
-          if (cfg && Array.isArray(cfg.AVATARS)) {
-            const found = cfg.AVATARS.find(a => a.id === p.avatar || a.emoji === p.avatar);
-            if (found && found.emoji) return found.emoji;
-          }
-          if (p.avatar.length <= 4) return p.avatar;
+          const raw = String(p.avatar).toLowerCase();
+          if (raw.includes("cat") || raw.includes("🐱")) return "cat";
+          if (raw.includes("owl") || raw.includes("🦉")) return "owl";
+          if (raw.includes("robot") || raw.includes("🤖")) return "robot";
+          if (raw.includes("astro") || raw.includes("🚀") || raw.includes("👩")) return "astro";
+          if (raw.includes("panda") || raw.includes("🐼")) return "panda";
+          if (raw.includes("lion") || raw.includes("🦁")) return "lion";
+          if (raw.includes("dino") || raw.includes("🦖")) return "dino";
+          if (raw.includes("bunny") || raw.includes("🐰")) return "bunny";
+          if (raw.includes("fox") || raw.includes("🦊")) return "fox";
         }
       }
     } catch (_) {}
-    return "🦊";
+    return "fox";
+  }
+
+  function buildFullBodyAvatarSVG(kind) {
+    const palettes = {
+      fox:   { body: "#f97316", belly: "#fff7ed", head: "#fb923c", ear: "#ea580c", earIn: "#fed7aa", limb: "#ea580c", foot: "#7c2d12", cheek: "#fda4af", extra: "fox" },
+      cat:   { body: "#f59e0b", belly: "#fef3c7", head: "#fbbf24", ear: "#d97706", earIn: "#fde68a", limb: "#d97706", foot: "#92400e", cheek: "#fda4af", extra: "cat" },
+      owl:   { body: "#7c3aed", belly: "#ede9fe", head: "#8b5cf6", ear: "#6d28d9", earIn: "#ddd6fe", limb: "#6d28d9", foot: "#f59e0b", cheek: "#f9a8d4", extra: "owl" },
+      robot: { body: "#0ea5e9", belly: "#e0f2fe", head: "#38bdf8", ear: "#0284c7", earIn: "#bae6fd", limb: "#0284c7", foot: "#0f172a", cheek: "#67e8f9", extra: "robot" },
+      astro: { body: "#e2e8f0", belly: "#ffffff", head: "#f8fafc", ear: "#2563eb", earIn: "#93c5fd", limb: "#cbd5e1", foot: "#1e40af", cheek: "#fda4af", extra: "astro" },
+      panda: { body: "#f8fafc", belly: "#ffffff", head: "#ffffff", ear: "#0f172a", earIn: "#334155", limb: "#0f172a", foot: "#0f172a", cheek: "#fda4af", extra: "panda" },
+      lion:  { body: "#eab308", belly: "#fef9c3", head: "#facc15", ear: "#b45309", earIn: "#fde047", limb: "#ca8a04", foot: "#854d0e", cheek: "#fda4af", extra: "lion" },
+      dino:  { body: "#10b981", belly: "#d1fae5", head: "#34d399", ear: "#059669", earIn: "#a7f3d0", limb: "#059669", foot: "#065f46", cheek: "#fda4af", extra: "dino" },
+      bunny: { body: "#ec4899", belly: "#fce7f3", head: "#f472b6", ear: "#db2777", earIn: "#fbcfe8", limb: "#db2777", foot: "#9d174d", cheek: "#fda4af", extra: "bunny" }
+    };
+    const c = palettes[kind] || palettes.fox;
+
+    let ears = `<polygon points="18,16 14,3 27,11" fill="${c.ear}"/><polygon points="19,14 17,7 24,12" fill="${c.earIn}"/><polygon points="46,16 50,3 37,11" fill="${c.ear}"/><polygon points="45,14 47,7 40,12" fill="${c.earIn}"/>`;
+    if (c.extra === "panda") {
+      ears = `<circle cx="17" cy="11" r="6" fill="${c.ear}"/><circle cx="47" cy="11" r="6" fill="${c.ear}"/>`;
+    } else if (c.extra === "bunny") {
+      ears = `<ellipse cx="22" cy="8" rx="4.5" ry="9" fill="${c.ear}"/><ellipse cx="22" cy="8" rx="2.2" ry="6" fill="${c.earIn}"/><ellipse cx="42" cy="8" rx="4.5" ry="9" fill="${c.ear}"/><ellipse cx="42" cy="8" rx="2.2" ry="6" fill="${c.earIn}"/>`;
+    } else if (c.extra === "robot") {
+      ears = `<line x1="32" y1="9" x2="32" y2="2" stroke="#0284c7" stroke-width="2.5"/><circle cx="32" cy="2.5" r="2.8" fill="#facc15"/>`;
+    } else if (c.extra === "lion") {
+      ears = `<circle cx="32" cy="22" r="17" fill="#b45309"/><circle cx="18" cy="11" r="4.5" fill="${c.head}"/><circle cx="46" cy="11" r="4.5" fill="${c.head}"/>`;
+    }
+
+    const tail = (c.extra === "fox" || c.extra === "cat" || c.extra === "dino")
+      ? `<g class="av-tail"><path d="M44,50 Q58,46 56,35 Q51,38 44,44 Z" fill="${c.ear}"/><circle cx="55.5" cy="36" r="2.6" fill="${c.belly}"/></g>`
+      : "";
+
+    return `
+      <svg class="av-svg" viewBox="0 0 64 72" width="52" height="58" aria-hidden="true">
+        <ellipse class="av-shadow" cx="32" cy="68" rx="14" ry="3.5" fill="rgba(15,23,42,0.16)"/>
+        <g class="av-rig">
+          ${tail}
+          <g class="av-leg-l">
+            <rect x="21" y="51" width="7.5" height="13" rx="3.8" fill="${c.limb}"/>
+            <ellipse cx="24" cy="64" rx="5.2" ry="3" fill="${c.foot}"/>
+          </g>
+          <g class="av-leg-r">
+            <rect x="35.5" y="51" width="7.5" height="13" rx="3.8" fill="${c.limb}"/>
+            <ellipse cx="40" cy="64" rx="5.2" ry="3" fill="${c.foot}"/>
+          </g>
+          <g class="av-torso">
+            <rect x="19" y="34" width="26" height="21" rx="10" fill="${c.body}"/>
+            <ellipse cx="32" cy="45" rx="8.5" ry="7.5" fill="${c.belly}"/>
+          </g>
+          <g class="av-arm-l">
+            <rect x="11" y="35" width="7.5" height="15" rx="3.8" fill="${c.limb}"/>
+            <circle cx="14.7" cy="49.5" r="3.4" fill="${c.belly}"/>
+          </g>
+          <g class="av-arm-r">
+            <rect x="45.5" y="35" width="7.5" height="15" rx="3.8" fill="${c.limb}"/>
+            <circle cx="49.3" cy="49.5" r="3.4" fill="${c.belly}"/>
+          </g>
+          <g class="av-head">
+            ${ears}
+            <circle cx="32" cy="22" r="14" fill="${c.head}" stroke="rgba(15,23,42,0.08)" stroke-width="1"/>
+            <ellipse cx="32" cy="26.5" rx="8" ry="5.5" fill="${c.belly}"/>
+            <ellipse class="av-blush" cx="22.5" cy="24.5" rx="3" ry="1.8" fill="${c.cheek}" opacity="0.55"/>
+            <ellipse class="av-blush" cx="41.5" cy="24.5" rx="3" ry="1.8" fill="${c.cheek}" opacity="0.55"/>
+            <g class="av-brows">
+              <line class="av-brow-l" x1="22.5" y1="16" x2="28" y2="16" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+              <line class="av-brow-r" x1="36" y1="16" x2="41.5" y2="16" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+            </g>
+            <g class="av-eyes">
+              <circle class="av-eye-l" cx="25.5" cy="20.5" r="2.4" fill="#0f172a"/>
+              <circle cx="26.3" cy="19.7" r="0.8" fill="#ffffff"/>
+              <circle class="av-eye-r" cx="38.5" cy="20.5" r="2.4" fill="#0f172a"/>
+              <circle cx="39.3" cy="19.7" r="0.8" fill="#ffffff"/>
+            </g>
+            <polygon points="30.2,23.5 33.8,23.5 32,25.6" fill="#0f172a"/>
+            <path class="av-mouth-normal" d="M28.5,27.5 Q32,30.5 35.5,27.5" fill="none" stroke="#0f172a" stroke-width="1.9" stroke-linecap="round"/>
+            <path class="av-mouth-happy" d="M27,26.8 Q32,33 37,26.8 Z" fill="#dc2626" stroke="#0f172a" stroke-width="1.4" opacity="0"/>
+            <path class="av-mouth-think" d="M29,28.5 Q32,27 35,28.5" fill="none" stroke="#0f172a" stroke-width="1.9" stroke-linecap="round" opacity="0"/>
+            <path class="av-mouth-angry" d="M28,30 Q32,26.5 36,30" fill="none" stroke="#0f172a" stroke-width="2" stroke-linecap="round" opacity="0"/>
+          </g>
+        </g>
+      </svg>`;
   }
 
   const avatarState = {
     el: null,
-    bubbleEl: null,
     hostEl: null,
     lastIdx: null,
     idleTimer: null,
-    bubbleTimer: null
+    animTimer: null
   };
+
+  const AV_STATES = [
+    "av-idle", "av-idle-wave", "av-idle-bounce", "av-idle-tilt",
+    "av-hop-step", "av-hop-chaos",
+    "av-react-ecstatic", "av-react-happy", "av-react-partial", "av-react-angry"
+  ];
 
   function triggerAnim(el, cls, ms) {
     if (!el || prefersReducedMotion()) return;
-    el.classList.remove("jjj-av-idle-bob", "jjj-av-idle-wiggle", "jjj-av-hop-step", "jjj-av-hop-chaos", "jjj-av-ecstatic", "jjj-av-angry");
+    clearTimeout(avatarState.animTimer);
+    el.classList.remove(...AV_STATES);
     void el.offsetWidth;
     el.classList.add(cls);
-    setTimeout(() => {
+    avatarState.animTimer = setTimeout(() => {
       if (el) {
-        el.classList.remove(cls);
-        el.classList.add("jjj-av-idle-bob");
+        el.classList.remove(...AV_STATES);
+        el.classList.add("av-idle");
       }
-    }, ms || 700);
-  }
-
-  function showBubble(text, ms) {
-    if (!avatarState.bubbleEl) return;
-    avatarState.bubbleEl.textContent = text;
-    avatarState.bubbleEl.classList.add("show");
-    clearTimeout(avatarState.bubbleTimer);
-    avatarState.bubbleTimer = setTimeout(() => {
-      if (avatarState.bubbleEl) avatarState.bubbleEl.classList.remove("show");
-    }, ms || 1900);
+    }, ms || 800);
   }
 
   function startAvatarIdle() {
     clearInterval(avatarState.idleTimer);
     if (prefersReducedMotion()) return;
+    const moves = ["av-idle-wave", "av-idle-bounce", "av-idle-tilt"];
     avatarState.idleTimer = setInterval(() => {
       if (!avatarState.el || !document.body.contains(avatarState.el)) return;
-      if (Math.random() < 0.45) {
-        triggerAnim(avatarState.el, "jjj-av-idle-wiggle", 1150);
+      if (avatarState.el.classList.contains("av-idle") && Math.random() < 0.65) {
+        const pick = moves[Math.floor(Math.random() * moves.length)];
+        triggerAnim(avatarState.el, pick, 1300);
       }
-    }, 3600);
+    }, 2800);
   }
 
   const avatarApi = {
@@ -279,53 +361,47 @@
         let av = dotsHost.querySelector(".jjj-live-avatar");
         if (!av) {
           av = document.createElement("div");
-          av.className = "jjj-live-avatar jjj-av-idle-bob";
-          av.innerHTML = `<span class="jjj-av-face">${getStudentAvatarEmoji()}</span><span class="jjj-live-avatar-bubble"></span>`;
+          av.className = "jjj-live-avatar av-idle";
+          av.innerHTML = buildFullBodyAvatarSVG(getStudentAvatarId());
           dotsHost.appendChild(av);
         }
         avatarState.el = av;
-        avatarState.bubbleEl = av.querySelector(".jjj-live-avatar-bubble");
         startAvatarIdle();
       }
       const btn = dotsHost.querySelector(`[data-jump="${slideIdx}"], [data-prep-jump="${slideIdx}"]`) || dotsHost.querySelectorAll("button")[slideIdx];
       if (!btn) return;
-      const leftPx = btn.offsetLeft + (btn.offsetWidth / 2) - 19;
+      const leftPx = btn.offsetLeft + (btn.offsetWidth / 2) - 26;
       avatarState.el.style.left = `${Math.max(0, leftPx)}px`;
 
       if (avatarState.lastIdx !== null && avatarState.lastIdx !== slideIdx) {
         const delta = Math.abs(slideIdx - avatarState.lastIdx);
         if (delta >= 2) {
-          triggerAnim(avatarState.el, "jjj-av-hop-chaos", 740);
+          triggerAnim(avatarState.el, "av-hop-chaos", 820);
           playHop(true);
-          showBubble("🚀 Süper Zıplama!", 1200);
         } else {
-          triggerAnim(avatarState.el, "jjj-av-hop-step", 460);
+          triggerAnim(avatarState.el, "av-hop-step", 520);
           playHop(false);
         }
       }
       avatarState.lastIdx = slideIdx;
     },
 
-    react(level, customMsg) {
+    react(level) {
       const av = avatarState.el;
       const rect = av ? av.getBoundingClientRect() : { left: window.innerWidth * 0.5, top: 120 };
       if (level === "ecstatic" || level === "win") {
-        triggerAnim(av, "jjj-av-ecstatic", 880);
-        showBubble(customMsg || "🤩 Harikasın! Tam Puan!", 2200);
+        triggerAnim(av, "av-react-ecstatic", 1400);
         playWin();
-        burstSparkles(rect.left + 19, rect.top + 10, 26);
+        burstSparkles(rect.left + 26, rect.top + 16, 26);
       } else if (level === "happy" || level === "correct") {
-        triggerAnim(av, "jjj-av-ecstatic", 760);
-        showBubble(customMsg || "😄 Süper Doğru!", 1800);
+        triggerAnim(av, "av-react-happy", 1100);
         playCorrect();
-        burstSparkles(rect.left + 19, rect.top + 10, 14);
+        burstSparkles(rect.left + 26, rect.top + 16, 14);
       } else if (level === "partial") {
-        triggerAnim(av, "jjj-av-hop-step", 480);
-        showBubble(customMsg || "🙂 Çok Yaklaştın!", 1800);
+        triggerAnim(av, "av-react-partial", 1100);
         playPartial();
       } else if (level === "angry" || level === "wrong") {
-        triggerAnim(av, "jjj-av-angry", 560);
-        showBubble(customMsg || "😤 Tekrar Dene!", 1800);
+        triggerAnim(av, "av-react-angry", 1100);
         playSoftError();
       }
     }

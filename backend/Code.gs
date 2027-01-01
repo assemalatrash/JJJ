@@ -843,6 +843,64 @@ function doPost(e) {
       return jsonOut_({ ok: true, savedAt: now });
     }
 
+    if (action === "gradeEssay") {
+      if (hasLock) { try { lock.releaseLock(); hasLock = false; } catch (_) {} }
+      const apiKey = PropertiesService.getScriptProperties().getProperty("GEMINI_API_KEY");
+      if (!apiKey) {
+        return jsonOut_({ ok: false, error: "API_KEY_MISSING", message: "Yapay zekâ değerlendirme anahtarı (GEMINI_API_KEY) henüz Apps Script ayarlarına eklenmemiş." });
+      }
+      const studentAnswer = String(body.studentAnswer || "").trim().slice(0, 4000);
+      if (!studentAnswer) {
+        return jsonOut_({ ok: true, earned: 0, max: Number(body.maxPoints || 10), tier: "SIFIR PUAN", feedback: "Yanıt boş bırakıldığı için 0 puan verildi.", breakdown: [] });
+      }
+      const maxPoints = Number(body.maxPoints || 10);
+      const question = String(body.question || "").slice(0, 2000);
+      const modelAnswer = String(body.modelAnswer || "").slice(0, 2000);
+      const rubric = Array.isArray(body.rubric) ? body.rubric : [];
+      const rubricText = rubric.length
+        ? rubric.map(function (r, idx) { return (idx + 1) + ") " + String(r.criterion || r.part || "Ölçüt") + " (" + Number(r.maxPoints || r.points || 0) + " puan)"; }).join("\n")
+        : ("Toplam " + maxPoints + " puan üzerinden doğruluk, metne dayalı gerekçelendirme ve anlatım netliği.");
+
+      const promptText = [
+        "Sen deneyimli bir Türk lise/ortaokul öğretmenisin. Öğrencinin açık uçlu yazılı sınav yanıtını SADECE verilen ölçütlere göre adil, yapıcı ve kısmi puanlı değerlendir.",
+        "Soru: " + question,
+        "Örnek Yanıt: " + modelAnswer,
+        "Puanlama Ölçütleri (Toplam " + maxPoints + " puan):\n" + rubricText,
+        "Öğrenci Yanıtı: " + studentAnswer,
+        "SADECE geçerli JSON döndür (Markdown kod bloğu kullanma): {\"earned\": number, \"max\": " + maxPoints + ", \"tier\": \"TAM PUAN\" | \"KISMİ PUAN\" | \"SIFIR PUAN\", \"feedback\": \"kısa ve yapıcı Türkçe özet (en fazla 2 cümle)\", \"breakdown\": [{\"criterion\": \"ölçüt adı\", \"earned\": number, \"max\": number, \"note\": \"kısa gerekçe\"}]}"
+      ].join("\n\n");
+
+      const url = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=" + encodeURIComponent(apiKey);
+      const payload = {
+        contents: [{ parts: [{ text: promptText }] }],
+        generationConfig: { temperature: 0.2, responseMimeType: "application/json" }
+      };
+      const resp = UrlFetchApp.fetch(url, {
+        method: "post",
+        contentType: "application/json",
+        payload: JSON.stringify(payload),
+        muteHttpExceptions: true
+      });
+      const code = resp.getResponseCode();
+      if (code < 200 || code >= 300) {
+        return jsonOut_({ ok: false, error: "GEMINI_HTTP_" + code, message: "Yapay zekâ servisi şu an yanıt veremedi (HTTP " + code + "). Biraz sonra tekrar deneyin." });
+      }
+      const parsed = JSON.parse(resp.getContentText() || "{}");
+      const rawText = (((parsed.candidates || [])[0] || {}).content || {}).parts && parsed.candidates[0].content.parts[0].text || "{}";
+      const cleanJson = String(rawText).replace(/^```json\s*/i, "").replace(/```\s*$/, "").trim();
+      const result = JSON.parse(cleanJson);
+      const earned = Math.max(0, Math.min(maxPoints, Math.round((Number(result.earned || 0)) * 2) / 2));
+      const tier = earned >= maxPoints ? "TAM PUAN" : (earned > 0 ? "KISMİ PUAN" : "SIFIR PUAN");
+      return jsonOut_({
+        ok: true,
+        earned: earned,
+        max: maxPoints,
+        tier: tier,
+        feedback: String(result.feedback || "Değerlendirme tamamlandı."),
+        breakdown: Array.isArray(result.breakdown) ? result.breakdown : []
+      });
+    }
+
     return jsonOut_({ ok: false, error: "Bilinmeyen POST eylemi: " + action });
   } catch (err) {
     return jsonOut_({ ok: false, error: String(err) });
