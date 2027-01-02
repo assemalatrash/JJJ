@@ -1861,7 +1861,22 @@
       <h3>🎉 Senaryo Yazılı Değerlendirmesi Tamamlandı!</h3>
       <p class="sn-big-score">${earned} / ${max} Puan</p>
       <p>Tüm bölümler otomatik değerlendirildi. Her sorunun altında örnek yanıtı ve kısmi puan dağılımını inceleyebilirsin.</p>
+      <div style="margin-top:12px;"><button type="button" id="btnExportExamPng" class="btn btn-sm" style="background:#fde047;color:#0f172a;font-weight:900;border:none;padding:9px 16px;">📸 Sonuç Kartını İndir (PNG)</button></div>
     `;
+    const expBtn = banner.querySelector("#btnExportExamPng");
+    if (expBtn && window.JJJFx && JJJFx.exportResultCard) {
+      expBtn.addEventListener("click", () => {
+        const studentName = (document.getElementById("senaryoStudentName")?.value || "Kâşif Öğrenci").trim();
+        const rows = Object.entries(summary).map(([k, v]) => `Soru ${k}: ${v} Puan`);
+        JJJFx.exportResultCard({
+          title: (state.exam && state.exam.meta && state.exam.meta.title) || "Yazılı Sınav Sonucu",
+          studentName,
+          score: earned,
+          maxScore: max,
+          breakdown: rows
+        });
+      });
+    }
     banner.scrollIntoView({ behavior: "smooth", block: "center" });
 
     const api = (window.PLATFORM_CONFIG || {}).API_URL;
@@ -1994,6 +2009,10 @@
         <span class="tag" style="background:#dbeafe;color:#1d4ed8;font-weight:800;">🎞️ Etkileşimli Hazırlık Slaytları (4A)</span>
         <span id="prepSlideCounter" style="font-weight:800;color:#0f172a;font-size:.95rem;">Slayt 1 / ${totalSlides}</span>
       </div>
+      <div class="jjj-readiness-wrap" id="prepReadinessWrap" style="margin:6px 0 10px;">
+        <div class="jjj-readiness-meta"><span id="prepReadinessLabel">🎯 Sınava Hazırlık: 0 / ${totalSlides} (%0)</span></div>
+        <div class="jjj-readiness-track"><div class="jjj-readiness-fill" id="prepReadinessFill" style="width:0%;"></div></div>
+      </div>
       <div id="prepSlideDots" style="display:flex;gap:7px;flex-wrap:wrap;justify-content:center;"></div>
     `;
     root.appendChild(navCard);
@@ -2028,6 +2047,14 @@
         }
         b.textContent = isDone ? `${bi + 1} ✓` : String(bi + 1);
       });
+      const doneCnt = Object.keys(doneMap).filter((k) => doneMap[k]).length;
+      const pct = totalSlides ? Math.round((doneCnt / totalSlides) * 100) : 0;
+      const rLbl = navCard.querySelector("#prepReadinessLabel");
+      const rFill = navCard.querySelector("#prepReadinessFill");
+      if (rLbl) rLbl.textContent = pct >= 100
+        ? `🏆 Harika! Tüm ${totalSlides} slayt tamamlandı (%100) — Yazılıya (4B) Hazırsın!`
+        : `🎯 Sınava Hazırlık: ${doneCnt} / ${totalSlides} Slayt (%${pct}) — ${totalSlides - doneCnt} slayt kaldı`;
+      if (rFill) rFill.style.width = `${pct}%`;
     };
 
     const buildMissionCard = (slide, slideIdx) => {
@@ -2056,9 +2083,13 @@
           gpBox.appendChild(hintOut);
           gpBox.appendChild(hintBtn);
         }
-        const solText = gp.solution || gp.modelAnswer || gp.answer;
-        if (solText) {
-          gpBox.appendChild(el("details", { className: "sn-rubric", style: "margin-top:8px;" }, `<summary>✅ Adım Adım Çözümü Gör</summary><div class="sn-rubric-body" style="white-space:pre-line;">${esc(solText)}</div>`));
+        const solSteps = gp.steps || gp.solution || gp.modelAnswer || gp.answer;
+        if (solSteps) {
+          if (window.JJJWidgets && JJJWidgets.renderStepSolution) {
+            JJJWidgets.renderStepSolution(gpBox, solSteps);
+          } else {
+            gpBox.appendChild(el("details", { className: "sn-rubric", style: "margin-top:8px;" }, `<summary>✅ Adım Adım Çözümü Gör</summary><div class="sn-rubric-body" style="white-space:pre-line;">${esc(solSteps)}</div>`));
+          }
         }
         wrap.appendChild(gpBox);
       }
@@ -2067,81 +2098,18 @@
         const spBox = el("div", { className: "sn-part", style: "background:#f0fdf4;border-color:#86efac;" });
         spBox.innerHTML = `<h3 style="margin:0 0 8px;font-size:1.03rem;color:#14532d;">🎯 Anlama Görevi (Slayt ${slideIdx + 1})</h3>${formatReadableStem(m.question || m.prompt || "")}`;
 
-        const fb = el("div", { style: "margin-top:8px;font-size:.92rem;" });
-        const markSolved = (msg) => {
+        const markSolved = () => {
           doneMap[slideIdx] = true;
           saveDone();
           renderDots();
-          fb.innerHTML = `<div class="sn-feedback sn-badge-full">🎉 ${esc(msg || "Harika! Bu slaytın hedefini başardın.")}</div>`;
-          renderKatexIn(fb);
-          if (window.JJJFx && JJJFx.avatar) JJJFx.avatar.react("ecstatic");
         };
-
-        if (Array.isArray(m.options) && m.options.length) {
-          const modeRow = el("div", { style: "display:flex;gap:8px;flex-wrap:wrap;margin:8px 0;" });
-          const arcadeHost = el("div", { style: "display:none;margin-top:8px;" });
-          if (window.JJJArcade && window.JJJArcade.mount) {
-            const playBtn = el("button", { type: "button", className: "btn btn-sm btn-primary", style: "background:linear-gradient(135deg,#6366f1,#2563eb);border:none;" }, "🎮 60 FPS Oyun Modunda Çöz");
-            let playing = false;
-            playBtn.addEventListener("click", () => {
-              playing = !playing;
-              arcadeHost.style.display = playing ? "block" : "none";
-              optsBox.style.display = playing ? "none" : "grid";
-              playBtn.textContent = playing ? "📋 Klasik Seçeneklere Dön" : "🎮 60 FPS Oyun Modunda Çöz";
-              if (playing) {
-                const exp = m.answer ?? m.expected ?? m.options[0];
-                const dist = m.options.filter((o) => norm(o) !== norm(exp));
-                window.JJJArcade.mount(arcadeHost, {
-                  mode: m.gameType || "arcade-shooter",
-                  questions: [{ prompt: (m.question || m.prompt || "").replace(/\$/g, ""), answer: exp, distractors: dist }],
-                  onComplete: () => markSolved(m.explanation || "60 FPS oyun görevini başarıyla tamamladın!")
-                });
-              }
-            });
-            modeRow.appendChild(playBtn);
-            spBox.appendChild(modeRow);
-            spBox.appendChild(arcadeHost);
-          }
-          const optsBox = el("div", { style: "display:grid;gap:8px;margin-top:8px;" });
-          shuffleArr(m.options).forEach((optTxt) => {
-            const ob = el("button", { type: "button", className: "sn-tile sn-tile-text", style: "width:100%;padding:10px 12px;" }, esc(optTxt));
-            ob.addEventListener("click", () => {
-              const exp = m.answer ?? m.expected ?? "";
-              if (norm(optTxt) === norm(exp)) {
-                markSolved(m.explanation || "Doğru seçim! Slayt tamamlandı.");
-              } else {
-                fb.innerHTML = `<div class="sn-feedback sn-badge-partial"><div class="sn-hint-box"><strong>💡 İpucu:</strong> ${esc(m.hint || "Slayttaki kuralı tekrar inceleyip dene.")}</div></div>`;
-                renderKatexIn(fb);
-                if (window.JJJFx && JJJFx.avatar) JJJFx.avatar.react("angry");
-              }
-            });
-            optsBox.appendChild(ob);
+        if (window.JJJWidgets && JJJWidgets.renderMission) {
+          JJJWidgets.renderMission(spBox, m, {
+            itemKey: `${examKey}_s${slideIdx + 1}`,
+            contextTitle: `${(examMeta && examMeta.title) || "Hazırlık"} — Slayt ${slideIdx + 1}`,
+            onSolve: markSolved
           });
-          spBox.appendChild(optsBox);
-        } else {
-          const row = el("div", { className: "sn-num-row", style: "margin-top:8px;" });
-          const inp = el("input", { type: "text", className: "sn-input", placeholder: "Yanıtını yaz…", style: "flex:1;min-width:160px;" });
-          const chk = el("button", { type: "button", className: "btn btn-sm btn-success" }, "✅ Kontrol Et");
-          chk.addEventListener("click", () => {
-            const val = normText(inp.value);
-            const expectedRaw = String(m.answer ?? m.expected ?? m.modelAnswer ?? "");
-            const exp = normText(expectedRaw);
-            if (!val) { fb.innerHTML = `<div class="sn-hint-box">Lütfen önce yanıtını yaz.</div>`; return; }
-            const numVal = parseNum(val), numExp = parseNum(expectedRaw);
-            const numMatch = !Number.isNaN(numVal) && !Number.isNaN(numExp) && Math.abs(numVal - numExp) <= 0.1;
-            if (numMatch || (exp && (val === exp || val.includes(exp)))) {
-              markSolved(m.explanation || "Doğru yanıt! Slayt tamamlandı.");
-            } else {
-              fb.innerHTML = `<div class="sn-feedback sn-badge-partial">${m.hint ? `<div class="sn-hint-box"><strong>💡 İpucu:</strong> ${esc(m.hint)}</div>` : ""}${expectedRaw ? `<details class="sn-rubric"><summary>Doğru Yanıtı Gör</summary><div class="sn-rubric-body" style="white-space:pre-line;">${esc(expectedRaw)} ${m.explanation ? "— " + esc(m.explanation) : ""}</div></details>` : ""}</div>`;
-              renderKatexIn(fb);
-              if (window.JJJFx && JJJFx.avatar) JJJFx.avatar.react("angry");
-            }
-          });
-          row.appendChild(inp);
-          row.appendChild(chk);
-          spBox.appendChild(row);
         }
-        spBox.appendChild(fb);
         wrap.appendChild(spBox);
       } else {
         const doneBtn = el("button", { type: "button", className: "btn btn-success btn-sm" }, doneMap[slideIdx] ? "✅ Bu Slayt Tamamlandı" : "✔️ Bu Slaytı Anladım (İşaretle)");
@@ -2248,6 +2216,9 @@
       card.appendChild(footer);
       stageHost.appendChild(card);
 
+      if (slides[curSlide + 1] && slides[curSlide + 1].imgUrl && window.JJJFx && JJJFx.preloadImage) {
+        JJJFx.preloadImage(slides[curSlide + 1].imgUrl);
+      }
       renderKatexIn(stageHost);
       requestAnimationFrame(() => {
         if (window.JJJFx && JJJFx.avatar) JJJFx.avatar.moveTo(dotsHost, curSlide);
@@ -2270,9 +2241,10 @@
     const applyModeUI = () => {
       const isReal = examModeType === "real" && !state.submitted;
       document.querySelectorAll(".sn-part-actions").forEach(el => { el.style.display = isReal ? "none" : "flex"; });
-      document.querySelectorAll(".sn-feedback, .sn-ai-rubric-box").forEach(el => { el.style.display = isReal ? "none" : ""; });
+      document.querySelectorAll(".sn-feedback, .sn-ai-rubric-box, .sn-guided-draw-btn").forEach(el => { el.style.display = isReal ? "none" : ""; });
       const sb = document.getElementById("senaryoScoreboard");
       if (sb) sb.style.display = isReal ? "none" : "";
+      if (window.JJJFx && JJJFx.setExamLocked) JJJFx.setExamLocked(isReal);
     };
     const renderBar = () => {
       bar.innerHTML = `
@@ -2323,7 +2295,10 @@
         const mf = await mfRes.json();
         const ex = (mf.featuredExams || []).find(x => x.examKey === examKey);
         if (!ex) throw new Error("Yazılı sınav paketi bulunamadı: " + examKey);
-        if (window.JJJFx) window.JJJFx.setProfile(ex.fxProfile || (Number(ex.grade) <= 4 ? "kids" : "pro"));
+        if (window.JJJFx) {
+          window.JJJFx.setProfile(ex.fxProfile || (Number(ex.grade) <= 4 ? "kids" : "pro"));
+          if (window.JJJFx.setSubject && ex.subjectId) window.JJJFx.setSubject(ex.subjectId);
+        }
 
         const tabs = document.getElementById("senaryoModeTabs");
         if (tabs && ex.prepFile && ex.examFile) {

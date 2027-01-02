@@ -28,7 +28,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;700;800;900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/theme.css?v=5.4.0" />
-  <link rel="stylesheet" href="css/jjj-fx.css?v=3.1" />
+  <link rel="stylesheet" href="css/jjj-fx.css?v=3.2" />
 </head>
 <body class="arcade-student">
   <header class="topbar">
@@ -45,74 +45,44 @@
   </header>
 
   <main class="container">
-    <!-- Hero Card -->
-    <section class="card card-hero">
-      <div class="hero-flex-row" style="display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;">
-        <div style="max-width:640px;">
-          <span class="tag" style="background:rgba(255,255,255,0.2);color:#fff;">✨ Açık ve Ücretsiz Erişim</span>
-          <h1 style="margin:10px 0 8px;font-size:1.85rem;line-height:1.2;">Oyunla Keşfet, Kendi Hızında Öğren, Şampiyon Ol!</h1>
-          <p style="margin:0 0 16px;">TYMM 2026 kazanımlarına göre hazırlanmış 3 aşamalı etkileşimli macera: <strong>1. Hazırlık ve Ders</strong>, <strong>2. Alıştırmalar ve Etkinlikler</strong> ve <strong>3. Değerlendirme Sınavı</strong>. Avatarını seç, puan ve altın topla, sertifikanı kazan!</p>
-          <div class="hero-actions-grid" style="display:flex;gap:10px;flex-wrap:wrap;">
-            <a class="btn btn-success" href="challenge.html">⚔️ Meydan Okuma Arenası</a>
-            <a class="btn btn-purple" href="honor-board.html">🏆 Onur Panosu</a>
-            <button class="btn btn-accent" id="btnOpenShop">🛍️ Ödül Mağazası</button>
-            <a class="btn btn-outline" href="parent-portal.html" style="background:rgba(255,255,255,0.14);color:#fff;border-color:rgba(255,255,255,0.35);">👨‍👩‍👧 Veli Takip Portalı</a>
-          </div>
+    <!-- Compact Focused Welcome & Quick-Access Header Bar -->
+    <section class="jjj-home-compact-bar">
+      <div class="jjj-home-user-cluster">
+        <div id="heroAvatarPreview" class="hero-avatar-box" style="cursor:pointer;" title="Profil ve Avatarını Düzenle"></div>
+        <div>
+          <div style="font-size:0.78rem;opacity:0.88;font-weight:700;">✨ TYMM 2026 • Kendi Hızında Öğren</div>
+          <h1 id="homeGreetingTitle" style="margin:2px 0 0;font-size:1.28rem;line-height:1.25;">Hoş Geldin, Kâşif!</h1>
         </div>
-        <div id="heroAvatarPreview" class="hero-avatar-box"></div>
+      </div>
+      <div class="jjj-home-quick-pills">
+        <a id="btnQuickResume" class="jjj-home-pill-btn jjj-home-pill-cta" href="#unitsSection">▶️ Derslere Başla</a>
+        <button type="button" class="jjj-home-pill-btn" id="btnOpenProfileModal">✏️ Profil &amp; Avatar</button>
+        <button type="button" class="jjj-home-pill-btn" id="btnOpenQuestsModal">🎯 Görevler</button>
+        <button type="button" class="jjj-home-pill-btn" id="btnOpenMistakesModal">🔁 Hatalarım (<span id="mistakeCountBadge">0</span>)</button>
+        <button type="button" class="jjj-home-pill-btn" id="btnOpenShop">🛍️ Mağaza</button>
+        <a class="jjj-home-pill-btn" href="honor-board.html">🏆 Onur</a>
+        <a class="jjj-home-pill-btn" href="challenge.html">⚔️ Arena</a>
+        <button type="button" class="jjj-home-pill-btn" id="btnOpenLiveModal">📡 Canlı Sınıf</button>
+        <a class="jjj-home-pill-btn" href="parent-portal.html">👨‍👩‍👧 Veli</a>
       </div>
     </section>
 
-
-    <!-- Personal Bento Progress, Daily Goal & Quick Resume Strip -->
-    <div class="dashboard-bento" id="dashboardBentoMount"></div>
-
-    <!-- Step 1: Student Profile & Avatar Selection -->
-    <section class="card">
-      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
-        <h2 style="margin:0;">1. Adım: Kâşif Profilini ve Avatarını Seç</h2>
-        <span class="tag green">Sonuçlar otomatik kaydedilir</span>
+    <!-- Compact Grade & Subject Pill Bar (Immediately Above Units) -->
+    <section class="card jjj-filter-strip">
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+        <span style="font-weight:900;font-size:0.9rem;color:var(--text-muted);white-space:nowrap;">🎓 Sınıf:</span>
+        <div class="jjj-pill-row" id="gradeGrid" style="flex:1;"></div>
       </div>
-      <div style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 10px;align-items:flex-end;">
-        <div class="profile-input-wrap">
-          <label style="display:block;font-weight:700;margin-bottom:4px;">Kahraman Takma Adın (🛡️ KVKK Çocuk Gizliliği):</label>
-          <small style="display:block;color:var(--text-muted);margin-bottom:6px;">Gerçek adını ve soyadını yazma! Hazır bir kahraman adı seç veya eğlenceli bir takma ad yaz.</small>
-          <input type="text" id="inpStudentName" class="text-input" style="width:100%;" placeholder="Örn: Cesur Kartal veya Hızlı Roket" />
-        </div>
-        <button type="button" class="btn btn-outline" id="btnRandomNick">🎲 Rastgele Ad</button>
-        <button class="btn btn-primary" id="btnSaveProfile">💾 Profili Kaydet</button>
-      </div>
-      <div id="presetNickWrap" style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;"></div>
-      <label style="display:inline-flex;align-items:center;gap:8px;font-size:0.88rem;color:var(--text-muted);margin-bottom:14px;cursor:pointer;">
-        <input type="checkbox" id="chkHonorOptIn" checked />
-        <span>🏆 Takma adımı genel <strong>Onur Panosunda</strong> göster (KVKK uyumlu — gerçek ad asla paylaşılmaz)</span>
-      </label>
-      <div class="grid-4" id="avatarGrid"></div>
-    </section>
-
-    <!-- Weekly Quests & Daily Streak -->
-    <section class="card">
-      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
-        <h2 style="margin:0;font-size:1.18rem;">🎯 Haftalık Görevler &amp; 🔥 Günlük Seri</h2>
-        <span class="tag amber" id="streakSummaryTag">🔥 1 Günlük Seri</span>
-      </div>
-      <div class="grid-3" id="questsGrid"></div>
-    </section>
-
-    <!-- Step 2: Grade & Subject Selection -->
-    <section class="card">
-      <h2 style="margin:0 0 12px;">2. Adım: Sınıfını ve Dersini Seç (Kendi Kendine Öğrenme)</h2>
-      <div class="grid-3" id="gradeGrid" style="margin-bottom:16px;"></div>
-      <div id="subjectWrap">
-        <h3 style="margin:12px 0 10px;font-size:1.05rem;color:var(--text-muted);">Dersler:</h3>
-        <div class="grid-4" id="subjectGrid"></div>
+      <div id="subjectWrap" style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding-top:6px;border-top:1px solid var(--border,#e2e8f0);">
+        <span style="font-weight:900;font-size:0.9rem;color:var(--text-muted);white-space:nowrap;">📚 Ders:</span>
+        <div class="jjj-pill-row" id="subjectGrid" style="flex:1;"></div>
       </div>
     </section>
 
-    <!-- Step 3: Unit & 3-Section Adventure Launcher -->
-    <section class="card">
+    <!-- Units & Featured Written Exams (Visible Above the Fold!) -->
+    <section class="card" id="unitsSection">
       <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:12px;">
-        <h2 style="margin:0;">3. Adım: Üniteni Seç ve 3 Aşamalı Maceraya Başla</h2>
+        <h2 style="margin:0;font-size:1.22rem;">🚀 Üniteler ve Yazılı Sınav Senaryoları</h2>
         <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
           <input type="search" id="unitSearchInput" class="unit-search-input" placeholder="🔎 Ünite veya konu ara..." aria-label="Ünite ara" />
           <span class="week-badge" id="schoolWeekTag">📅 Eğitim Haftası</span>
@@ -122,29 +92,84 @@
       <div id="subjectSubmenu" style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px;"></div>
       <div id="unitsContainer"></div>
     </section>
-  
-    <section class="card" id="liveGamificationBar" style="margin:14px 0;background:linear-gradient(135deg,rgba(14,165,233,0.12),rgba(124,58,237,0.1));border:2px solid #38bdf8;">
-      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
-        <div>
-          <span class="tag green">YENİ v6.2 • CANLI SINIF & OYUNLAŞTIRMA</span>
-          <h2 style="margin:6px 0 4px;font-size:1.22rem;">📡 Canlı Sınıf Arenası ve Etkileşimli Oyunlar</h2>
-          <p style="margin:0;color:var(--text-muted);font-size:0.9rem;">Öğretmen akıllı tahta ekranı + öğrenci cihazı düşük internet dostu senkronizasyon ile.</p>
-        </div>
-        <div style="display:flex;gap:8px;flex-wrap:wrap;">
-          <a href="live-classroom.html" class="btn btn-primary btn-sm">📡 Canlı Sınıf (Öğretmen / Öğrenci)</a>
-          <a href="games/team-territory.html?data=../data/games/g10-fiz-u2-territory.json" class="btn btn-outline btn-sm">🗺️ Takım Bölge Kapmaca</a>
-          <a href="games/rapid-sort.html?data=../data/games/g10-fiz-u2-rapidsort.json" class="btn btn-outline btn-sm">⚡ Hızlı Sınıflandırma</a>
-          <a href="games/equation-builder.html?data=../data/games/g10-fiz-u2-eqbuilder.json" class="btn btn-outline btn-sm">🧪 Formül Kapısı</a>
-          <a href="games/redemption-duel.html?data=../data/games/g10-fiz-u2-redemption.json" class="btn btn-outline btn-sm">⚔️ Telafi Düellosu (×2)</a>
-          <a href="games/micro-economy-rescue.html?data=../data/games/g10-fiz-u2-rescue.json" class="btn btn-outline btn-sm">🛡️ Kurtarma Ekonomisi</a>
-          <a href="games/parameter-slider.html?data=../data/games/g10-fiz-u2-whatif.json" class="btn btn-outline btn-sm">🎛️ Ne Olur? (Tahmin)</a>
-          <a href="games/live-poll-cloud.html?data=../data/games/g10-fiz-u2-pollcloud.json" class="btn btn-outline btn-sm">☁️ Oylama & Bulut</a>
-          <a href="games/concept-bingo.html?data=../data/games/g10-fiz-u2-bingo.json" class="btn btn-outline btn-sm">🎯 Kavram Bingosu</a>
-</div>
-      </div>
-    </section>
-
   </main>
+
+  <!-- Profile & Studio Avatars Modal (Auto-opens ONCE for new students, or on Topbar click) -->
+  <div class="modal-backdrop" id="profileModal">
+    <div class="modal-card" style="max-width:780px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;gap:10px;">
+        <h2 style="margin:0;">🧑‍🚀 Kâşif Profilini ve Avatarını Seç</h2>
+        <button type="button" class="btn btn-outline btn-sm" id="btnCloseProfileModal">✕ Kapat</button>
+      </div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin:10px 0;align-items:flex-end;">
+        <div class="profile-input-wrap" style="flex:1;min-width:220px;">
+          <label style="display:block;font-weight:700;margin-bottom:4px;">Kahraman Takma Adın (🛡️ KVKK Çocuk Gizliliği):</label>
+          <small style="display:block;color:var(--text-muted);margin-bottom:6px;">Gerçek adını ve soyadını yazma! Hazır bir kahraman adı seç veya eğlenceli bir takma ad yaz.</small>
+          <input type="text" id="inpStudentName" class="text-input" style="width:100%;" placeholder="Örn: Cesur Kartal veya Hızlı Roket" />
+        </div>
+        <button type="button" class="btn btn-outline" id="btnRandomNick">🎲 Rastgele Ad</button>
+        <button type="button" class="btn btn-primary" id="btnSaveProfile">💾 Kaydet ve Başla</button>
+      </div>
+      <div id="presetNickWrap" style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;"></div>
+      <label style="display:inline-flex;align-items:center;gap:8px;font-size:0.86rem;color:var(--text-muted);margin-bottom:12px;cursor:pointer;">
+        <input type="checkbox" id="chkHonorOptIn" checked />
+        <span>🏆 Takma adımı genel <strong>Onur Panosunda</strong> göster (KVKK uyumlu)</span>
+      </label>
+      <div class="grid-4" id="avatarGrid"></div>
+    </div>
+  </div>
+
+  <!-- Weekly Quests & Progress Modal -->
+  <div class="modal-backdrop" id="questsModal">
+    <div class="modal-card" style="max-width:780px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;gap:8px;">
+        <h2 style="margin:0;">🎯 Haftalık Görevler &amp; 🔥 Günlük Seri</h2>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span class="tag amber" id="streakSummaryTag">🔥 1 Günlük Seri</span>
+          <button type="button" class="btn btn-outline btn-sm" id="btnCloseQuestsModal">✕ Kapat</button>
+        </div>
+      </div>
+      <div class="dashboard-bento" id="dashboardBentoMount" style="margin-bottom:14px;"></div>
+      <div class="grid-3" id="questsGrid"></div>
+    </div>
+  </div>
+
+  <!-- Smart Mistake Bank Modal (🔁 Hata Defterim) -->
+  <div class="modal-backdrop" id="mistakesModal">
+    <div class="modal-card" style="max-width:740px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;gap:8px;">
+        <h2 style="margin:0;">🔁 Hata Defterim (Akıllı Tekrar)</h2>
+        <div style="display:flex;gap:8px;">
+          <button type="button" class="btn btn-outline btn-sm" id="btnClearMistakes">🗑️ Tümünü Temizle</button>
+          <button type="button" class="btn btn-outline btn-sm" id="btnCloseMistakesModal">✕ Kapat</button>
+        </div>
+      </div>
+      <p style="margin:0 0 12px;color:var(--text-muted);font-size:0.9rem;">Yanlış yaptığın görevler otomatik burada toplanır. Sınavdan önce yalnızca zorlandığın soruları gözden geçir!</p>
+      <div id="mistakesListMount" style="display:grid;gap:10px;max-height:58vh;overflow-y:auto;"></div>
+    </div>
+  </div>
+
+  <!-- Live Classroom & Games Modal -->
+  <div class="modal-backdrop" id="liveClassModal">
+    <div class="modal-card" style="max-width:760px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;gap:8px;">
+        <h2 style="margin:0;">📡 Canlı Sınıf Arenası ve Etkileşimli Oyunlar</h2>
+        <button type="button" class="btn btn-outline btn-sm" id="btnCloseLiveModal">✕ Kapat</button>
+      </div>
+      <p style="margin:0 0 12px;color:var(--text-muted);font-size:0.9rem;">Öğretmen akıllı tahta ekranı + öğrenci cihazı düşük internet dostu senkronizasyon ile.</p>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <a href="live-classroom.html" class="btn btn-primary btn-sm">📡 Canlı Sınıf (Öğretmen / Öğrenci)</a>
+        <a href="games/team-territory.html?data=../data/games/g10-fiz-u2-territory.json" class="btn btn-outline btn-sm">🗺️ Takım Bölge Kapmaca</a>
+        <a href="games/rapid-sort.html?data=../data/games/g10-fiz-u2-rapidsort.json" class="btn btn-outline btn-sm">⚡ Hızlı Sınıflandırma</a>
+        <a href="games/equation-builder.html?data=../data/games/g10-fiz-u2-eqbuilder.json" class="btn btn-outline btn-sm">🧪 Formül Kapısı</a>
+        <a href="games/redemption-duel.html?data=../data/games/g10-fiz-u2-redemption.json" class="btn btn-outline btn-sm">⚔️ Telafi Düellosu (×2)</a>
+        <a href="games/micro-economy-rescue.html?data=../data/games/g10-fiz-u2-rescue.json" class="btn btn-outline btn-sm">🛡️ Kurtarma Ekonomisi</a>
+        <a href="games/parameter-slider.html?data=../data/games/g10-fiz-u2-whatif.json" class="btn btn-outline btn-sm">🎛️ Ne Olur? (Tahmin)</a>
+        <a href="games/live-poll-cloud.html?data=../data/games/g10-fiz-u2-pollcloud.json" class="btn btn-outline btn-sm">☁️ Oylama &amp; Bulut</a>
+        <a href="games/concept-bingo.html?data=../data/games/g10-fiz-u2-bingo.json" class="btn btn-outline btn-sm">🎯 Kavram Bingosu</a>
+      </div>
+    </div>
+  </div>
 
   <!-- Virtual Reward Shop Modal -->
   <div class="modal-backdrop" id="shopModal">
@@ -171,8 +196,9 @@
   <script src="js/svg-radicals.js?v=5.4.0"></script>
   <script src="js/jjj-arcade-engine.js?v=3.0"></script>
   <script src="js/jjj-rive-bridge.js?v=3.0"></script>
-  <script src="js/jjj-fx.js?v=3.1"></script>
-  <script src="js/engine-core.js?v=5.4.1"></script>
+  <script src="js/jjj-interactive-widgets.js?v=3.2"></script>
+  <script src="js/jjj-fx.js?v=3.2"></script>
+  <script src="js/engine-core.js?v=3.2"></script>
   <script>
     (async function () {
       const cfg = window.PLATFORM_CONFIG;
@@ -219,6 +245,86 @@
           }
         } catch (err) { console.warn("GitHub otomatik keşif atlandı:", err); }
       }
+
+
+      // v3.2 Compact Homepage Modals, Smart Mistake Bank & One-Time Onboarding
+      const wireModal = (openId, closeId, modalId, onOpen) => {
+        const m = document.getElementById(modalId);
+        if (!m) return;
+        const openBtn = openId ? document.getElementById(openId) : null;
+        const closeBtn = closeId ? document.getElementById(closeId) : null;
+        if (openBtn) openBtn.addEventListener("click", () => { if (onOpen) onOpen(); m.classList.add("open"); });
+        if (closeBtn) closeBtn.addEventListener("click", () => m.classList.remove("open"));
+        m.addEventListener("click", (e) => { if (e.target === m) m.classList.remove("open"); });
+      };
+
+      const renderMistakesModal = () => {
+        const host = document.getElementById("mistakesListMount");
+        const badge = document.getElementById("mistakeCountBadge");
+        const list = (window.JJJFx && JJJFx.mistakes) ? JJJFx.mistakes.list() : [];
+        if (badge) badge.textContent = String(list.length);
+        if (!host) return;
+        if (!list.length) {
+          host.innerHTML = `<div class="card" style="text-align:center;padding:24px;">🎉 Henüz kayıtlı hatan yok! Harika gidiyorsun.</div>`;
+          return;
+        }
+        host.innerHTML = list.map((it) => `
+          <div class="card" style="padding:12px 14px;margin:0;border:1.5px solid #fed7aa;">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px;">
+              <strong style="color:#9a3412;font-size:0.86rem;">📌 ${AssemEngine.escapeHtml(it.title || "Görev")}</strong>
+              <div style="display:flex;gap:6px;">
+                ${it.url ? `<a href="${AssemEngine.escapeHtml(it.url)}" class="btn btn-outline btn-sm">↗️ Slayta Git</a>` : ""}
+                <button type="button" class="btn btn-success btn-sm" data-rm-mistake="${AssemEngine.escapeHtml(it.id)}">✅ Öğrendim</button>
+              </div>
+            </div>
+            <div style="font-weight:700;margin-bottom:6px;">${AssemEngine.escapeHtml(it.question)}</div>
+            ${it.answer ? `<details class="sn-rubric"><summary>Doğru Yanıt &amp; İpucu</summary><div class="sn-rubric-body"><strong>Yanıt:</strong> ${AssemEngine.escapeHtml(it.answer)}${it.hint ? `<br/><strong>İpucu:</strong> ${AssemEngine.escapeHtml(it.hint)}` : ""}</div></details>` : ""}
+          </div>
+        `).join("");
+        host.querySelectorAll("[data-rm-mistake]").forEach((b) => {
+          b.addEventListener("click", () => {
+            if (window.JJJFx && JJJFx.mistakes) JJJFx.mistakes.remove(b.dataset.rmMistake);
+            renderMistakesModal();
+          });
+        });
+      };
+
+      wireModal("btnOpenProfileModal", "btnCloseProfileModal", "profileModal");
+      wireModal("btnOpenQuestsModal", "btnCloseQuestsModal", "questsModal");
+      wireModal("btnOpenMistakesModal", "btnCloseMistakesModal", "mistakesModal", renderMistakesModal);
+      wireModal("btnOpenLiveModal", "btnCloseLiveModal", "liveClassModal");
+
+      const heroAv = document.getElementById("heroAvatarPreview");
+      if (heroAv) heroAv.addEventListener("click", () => document.getElementById("profileModal")?.classList.add("open"));
+
+      const clearMBtn = document.getElementById("btnClearMistakes");
+      if (clearMBtn) clearMBtn.addEventListener("click", () => {
+        if (window.JJJFx && JJJFx.mistakes) JJJFx.mistakes.clear();
+        renderMistakesModal();
+      });
+
+      const greetEl = document.getElementById("homeGreetingTitle");
+      if (greetEl) greetEl.textContent = `Hoş Geldin, ${profile.name || "Kâşif"}!`;
+
+      const saveBtnRef = document.getElementById("btnSaveProfile");
+      if (saveBtnRef) {
+        saveBtnRef.addEventListener("click", () => {
+          try { localStorage.setItem("jjj_onboarded_v1", "1"); } catch (_) {}
+          const g = document.getElementById("homeGreetingTitle");
+          if (g) g.textContent = `Hoş Geldin, ${(document.getElementById("inpStudentName")?.value || "Kâşif").trim()}!`;
+          document.getElementById("profileModal")?.classList.remove("open");
+        });
+      }
+
+      const mBadge = document.getElementById("mistakeCountBadge");
+      if (mBadge && window.JJJFx && JJJFx.mistakes) mBadge.textContent = String(JJJFx.mistakes.count());
+
+      // One-time onboarding modal for brand-new students only
+      try {
+        if (!localStorage.getItem("jjj_onboarded_v1") && !profile.name) {
+          document.getElementById("profileModal")?.classList.add("open");
+        }
+      } catch (_) {}
 
       const nameInp = document.getElementById("inpStudentName");
       nameInp.value = profile.name || "";

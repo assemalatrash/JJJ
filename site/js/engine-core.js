@@ -2991,16 +2991,19 @@ window.AssemEngine = (function () {
       <span class="hud-pill ${(p.streakDays || 1) >= 3 ? "streak-hot" : ""}" title="Günlük Çalışma Serisi" style="border-color:#f97316;color:#ea580c;">🔥 ${p.streakDays || 1}G</span>
       <span class="hud-pill xp" title="Seviye ${lv.level} (${lv.inLevelXp}/${lv.step} XP)">⚡ ${p.xp || 0} XP</span>
       <span class="hud-pill coins" title="Ödül Altını">🪙 ${p.coins || 0}</span>
-      <button class="theme-toggle-btn" id="btnToggleUiStyle" type="button" title="Görünüm Stili: Macera (İlkokul/Ortaokul) veya Akademik Pro (Ortaokul/Lise)">${isPro ? "🎓 Pro" : "🚀 Macera"}</button>
-      <button class="theme-toggle-btn" id="btnToggleTheme" data-jjj-theme-toggle="1" type="button">${getDarkMode() ? "🚀 Arena" : "☀️ Lab"}</button>
+      <button class="theme-toggle-btn" id="btnToggleTheme" data-jjj-theme-toggle="1" type="button" title="Gece / Gündüz Modu">${getDarkMode() ? "☀️ Gündüz" : "🌙 Gece"}</button>
+      <button class="theme-toggle-btn" id="btnFontMinus" type="button" title="Yazıyı Küçült">A-</button>
+      <button class="theme-toggle-btn" id="btnFontPlus" type="button" title="Yazıyı Büyüt">A+</button>
       <button class="btn btn-outline btn-sm" id="btnToggleSfx" title="${escapeHtml(packMeta.title)} — Değiştirmek için tıkla">${packMeta.label}</button>
     `;
     const avBtn = document.getElementById("btnHudAvatar");
     if (avBtn) avBtn.onclick = () => { sfx.click(); openAvatarModal(); };
-    const uBtn = document.getElementById("btnToggleUiStyle");
-    if (uBtn) uBtn.onclick = () => { toggleUiStyle(); sfx.click(); renderTopbarHUD(containerId); };
     const tBtn = document.getElementById("btnToggleTheme");
-    if (tBtn) tBtn.onclick = () => { toggleDarkMode(); sfx.click(); };
+    if (tBtn) tBtn.onclick = () => { toggleDarkMode(); sfx.click(); renderTopbarHUD(containerId); };
+    const fmBtn = document.getElementById("btnFontMinus");
+    if (fmBtn) fmBtn.onclick = () => { if (window.JJJFx && JJJFx.stepFontScale) JJJFx.stepFontScale(-8); sfx.click(); };
+    const fpBtn = document.getElementById("btnFontPlus");
+    if (fpBtn) fpBtn.onclick = () => { if (window.JJJFx && JJJFx.stepFontScale) JJJFx.stepFontScale(8); sfx.click(); };
     const btn = document.getElementById("btnToggleSfx");
     if (btn) btn.onclick = () => { sfx.toggle(); renderTopbarHUD(containerId); };
   }

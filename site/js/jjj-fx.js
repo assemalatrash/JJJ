@@ -1,5 +1,5 @@
 /**
- * JJJ Platform v3.1 (Studio Chibi Avatars + Musical SFX) — Universal Motion, Web Audio SFX, Floating Study Toolkit
+ * JJJ Platform v3.2 (Studio Chibi Avatars + Musical SFX) — Universal Motion, Web Audio SFX, Floating Study Toolkit
  * (Notes + Desmos Scientific/Graphing) & Live Reactive Jumping Avatar
  * - ZERO background music loop
  * - Toolkit (Notes + Desmos) enabled on Lesson, Practice, Quiz & 4A Prep;
@@ -871,17 +871,261 @@
   };
 
   /* ==========================================================================
-     FLOATING STUDY TOOLKIT (NOT DEFTERİ + DESMOS) — HIDDEN ON 4B EXAM
+     FLOATING STUDY TOOLS WIDGET v3.2 (🧰 Araçlar: Not Defteri + ✏️ Çizim + Desmos)
+     - Single unified "🧰 Araçlar" button + sound button
+     - Desmos tabs ONLY in MAT / FIZ / KIM
+     - Hidden on 4B Gerçek Sınav Modu; dynamically unlocked in 4B Rehberli Mod
      ========================================================================== */
+  const DESMOS_SUBJECTS = new Set(["MAT", "FIZ", "KIM"]);
+  const MISTAKE_KEY = "jjj_mistake_bank_v1";
+  const FONT_SCALE_KEY = "jjj_font_scale_v1";
+
+  let _currentSubject = "";
+  let _drawerEl = null;
+  let _btnToolsEl = null;
+  let _activeTab = "notes";
+  let _openTabFn = null;
+
+  function detectSubjectId() {
+    if (_currentSubject) return _currentSubject.toUpperCase();
+    const ds = document.documentElement.dataset.subjectId;
+    if (ds) return String(ds).toUpperCase();
+    const qs = new URLSearchParams(location.search);
+    const candidates = [
+      qs.get("subject"), qs.get("subjectId"), qs.get("exam"), qs.get("unit"), qs.get("id")
+    ].filter(Boolean).join(" ").toUpperCase();
+    const m = candidates.match(/\b(MAT|FIZ|KIM|BIY|TUR|EDE|TAR|COG|FEN|SOS|ING|DIN|FEL)\b/) ||
+              candidates.match(/-(MAT|FIZ|KIM|BIY|TUR|EDE|TAR|COG|FEN|SOS|ING|DIN|FEL)-/);
+    return m ? m[1] : "";
+  }
+
+  function isDesmosAllowed() {
+    return DESMOS_SUBJECTS.has(detectSubjectId());
+  }
+
   function shouldShowStudyToolkit() {
     if (document.documentElement.dataset.examLocked === "1") return false;
     const p = (location.pathname || "").toLowerCase();
-    if (p.endsWith("lesson.html") || p.endsWith("practice.html") || p.endsWith("quiz.html")) return true;
-    if (p.endsWith("senaryo.html")) {
-      const mode = (new URLSearchParams(location.search).get("mode") || "exam").toLowerCase();
-      return mode === "prep";
-    }
+    if (p.endsWith("lesson.html") || p.endsWith("practice.html") || p.endsWith("quiz.html") || p.endsWith("senaryo.html")) return true;
     return false;
+  }
+
+  function getPageStorageSuffix() {
+    const page = location.pathname.split("/").pop() || "page";
+    const qs = new URLSearchParams(location.search);
+    qs.delete("slide"); // Keep notes & drawing shared per lesson/exam
+    return page + "_" + (qs.toString() || "default");
+  }
+
+  function syncToolkitVisibility() {
+    const allowed = shouldShowStudyToolkit();
+    if (_btnToolsEl) _btnToolsEl.style.display = allowed ? "inline-flex" : "none";
+    if (!allowed && _drawerEl) {
+      _drawerEl.classList.remove("open");
+      if (_btnToolsEl) _btnToolsEl.classList.remove("active");
+    }
+    if (_drawerEl) {
+      const showDesmos = isDesmosAllowed();
+      _drawerEl.querySelectorAll('[data-dtab="sci"], [data-dtab="graph"]').forEach((t) => {
+        t.style.display = showDesmos ? "inline-flex" : "none";
+      });
+      if (!showDesmos && (_activeTab === "sci" || _activeTab === "graph") && _openTabFn) {
+        _openTabFn("notes");
+      }
+    }
+  }
+
+  function mountDrawingCanvas(body, drawKey) {
+    body.innerHTML = `
+      <div class="jjj-draw-toolbar" id="jjjDrawToolbar">
+        <div class="jjj-draw-group">
+          <button type="button" class="jjj-dt-btn active" data-tool="pen" title="Kalem">✏️ Kalem</button>
+          <button type="button" class="jjj-dt-btn" data-tool="eraser" title="Silgi">🧽 Silgi</button>
+        </div>
+        <div class="jjj-draw-group jjj-draw-colors">
+          <button type="button" class="jjj-color-dot active" data-color="#0f172a" style="background:#0f172a" aria-label="Siyah"></button>
+          <button type="button" class="jjj-color-dot" data-color="#2563eb" style="background:#2563eb" aria-label="Mavi"></button>
+          <button type="button" class="jjj-color-dot" data-color="#dc2626" style="background:#dc2626" aria-label="Kırmızı"></button>
+          <button type="button" class="jjj-color-dot" data-color="#16a34a" style="background:#16a34a" aria-label="Yeşil"></button>
+          <button type="button" class="jjj-color-dot" data-color="#ea580c" style="background:#ea580c" aria-label="Turuncu"></button>
+        </div>
+        <div class="jjj-draw-group">
+          <button type="button" class="jjj-dt-btn" data-size="2">İnce</button>
+          <button type="button" class="jjj-dt-btn active" data-size="5">Orta</button>
+          <button type="button" class="jjj-dt-btn" data-size="10">Kalın</button>
+        </div>
+        <div class="jjj-draw-group">
+          <button type="button" class="jjj-dt-btn" id="jjjDrawUndo" title="Geri Al">↩️</button>
+          <button type="button" class="jjj-dt-btn" id="jjjDrawGrid" title="Kareli Arka Plan">⊞ Kareli</button>
+          <button type="button" class="jjj-dt-btn" id="jjjDrawClear" title="Temizle">🗑️</button>
+        </div>
+      </div>
+      <div class="jjj-draw-stage" id="jjjDrawStage">
+        <canvas id="jjjDrawCanvas"></canvas>
+      </div>
+      <div class="jjj-notes-bar">
+        <span id="jjjDrawStatus">💾 Çizim otomatik kaydedilir</span>
+      </div>
+    `;
+
+    const stage = body.querySelector("#jjjDrawStage");
+    const canvas = body.querySelector("#jjjDrawCanvas");
+    const statusEl = body.querySelector("#jjjDrawStatus");
+    const ctx = canvas.getContext("2d");
+
+    let tool = "pen";
+    let color = "#0f172a";
+    let size = 5;
+    let drawing = false;
+    let lastPt = null;
+    const history = [];
+
+    const saveSnapshot = () => {
+      try {
+        const url = canvas.toDataURL("image/png");
+        history.push(url);
+        if (history.length > 20) history.shift();
+        localStorage.setItem(drawKey, url);
+        if (statusEl) statusEl.textContent = "✅ Çizim kaydedildi";
+      } catch (_) {}
+    };
+
+    const resizeCanvas = () => {
+      const rect = stage.getBoundingClientRect();
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      const w = Math.max(260, Math.floor(rect.width));
+      const h = Math.max(220, Math.floor(rect.height));
+      const prevData = canvas.width > 0 ? canvas.toDataURL("image/png") : null;
+      canvas.width = w * dpr;
+      canvas.height = h * dpr;
+      canvas.style.width = w + "px";
+      canvas.style.height = h + "px";
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      ctx.lineCap = "round";
+      ctx.lineJoin = "round";
+
+      const src = prevData || (() => { try { return localStorage.getItem(drawKey); } catch (_) { return null; } })();
+      if (src) {
+        const img = new Image();
+        img.onload = () => ctx.drawImage(img, 0, 0, w, h);
+        img.src = src;
+      }
+    };
+
+    requestAnimationFrame(() => {
+      resizeCanvas();
+      try {
+        const saved = localStorage.getItem(drawKey);
+        if (saved) history.push(saved);
+      } catch (_) {}
+    });
+
+    const getPt = (e) => {
+      const r = canvas.getBoundingClientRect();
+      return { x: e.clientX - r.left, y: e.clientY - r.top };
+    };
+
+    canvas.addEventListener("pointerdown", (e) => {
+      e.preventDefault();
+      canvas.setPointerCapture(e.pointerId);
+      drawing = true;
+      lastPt = getPt(e);
+      ctx.save();
+      ctx.globalCompositeOperation = tool === "eraser" ? "destination-out" : "source-over";
+      ctx.fillStyle = color;
+      ctx.beginPath();
+      ctx.arc(lastPt.x, lastPt.y, (tool === "eraser" ? size * 2.4 : size) / 2, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+    });
+
+    canvas.addEventListener("pointermove", (e) => {
+      if (!drawing || !lastPt) return;
+      e.preventDefault();
+      const pt = getPt(e);
+      ctx.save();
+      ctx.globalCompositeOperation = tool === "eraser" ? "destination-out" : "source-over";
+      ctx.strokeStyle = color;
+      ctx.lineWidth = tool === "eraser" ? size * 2.4 : size;
+      ctx.lineCap = "round";
+      ctx.lineJoin = "round";
+      ctx.beginPath();
+      ctx.moveTo(lastPt.x, lastPt.y);
+      ctx.lineTo(pt.x, pt.y);
+      ctx.stroke();
+      ctx.restore();
+      lastPt = pt;
+    });
+
+    const endStroke = () => {
+      if (!drawing) return;
+      drawing = false;
+      lastPt = null;
+      saveSnapshot();
+    };
+    canvas.addEventListener("pointerup", endStroke);
+    canvas.addEventListener("pointercancel", endStroke);
+
+    // Toolbar controls
+    body.querySelectorAll("[data-tool]").forEach((b) => {
+      b.addEventListener("click", () => {
+        tool = b.dataset.tool;
+        body.querySelectorAll("[data-tool]").forEach((x) => x.classList.toggle("active", x === b));
+      });
+    });
+    body.querySelectorAll("[data-color]").forEach((b) => {
+      b.addEventListener("click", () => {
+        color = b.dataset.color;
+        tool = "pen";
+        body.querySelectorAll("[data-tool]").forEach((x) => x.classList.toggle("active", x.dataset.tool === "pen"));
+        body.querySelectorAll("[data-color]").forEach((x) => x.classList.toggle("active", x === b));
+      });
+    });
+    body.querySelectorAll("[data-size]").forEach((b) => {
+      b.addEventListener("click", () => {
+        size = Number(b.dataset.size) || 5;
+        body.querySelectorAll("[data-size]").forEach((x) => x.classList.toggle("active", x === b));
+      });
+    });
+
+    const gridBtn = body.querySelector("#jjjDrawGrid");
+    const gridKey = "jjj_draw_grid_pref";
+    const applyGrid = (on) => {
+      stage.classList.toggle("has-grid", on);
+      gridBtn.classList.toggle("active", on);
+    };
+    try { applyGrid(localStorage.getItem(gridKey) === "1" || isDesmosAllowed()); } catch (_) {}
+    gridBtn.addEventListener("click", () => {
+      const next = !stage.classList.contains("has-grid");
+      applyGrid(next);
+      try { localStorage.setItem(gridKey, next ? "1" : "0"); } catch (_) {}
+    });
+
+    body.querySelector("#jjjDrawUndo").addEventListener("click", () => {
+      const rect = stage.getBoundingClientRect();
+      ctx.clearRect(0, 0, rect.width, rect.height);
+      if (history.length > 1) {
+        history.pop();
+        const prev = history[history.length - 1];
+        const img = new Image();
+        img.onload = () => ctx.drawImage(img, 0, 0, rect.width, rect.height);
+        img.src = prev;
+        try { localStorage.setItem(drawKey, prev); } catch (_) {}
+        if (statusEl) statusEl.textContent = "↩️ Geri alındı";
+      } else {
+        history.length = 0;
+        try { localStorage.removeItem(drawKey); } catch (_) {}
+        if (statusEl) statusEl.textContent = "🗑️ Temizlendi";
+      }
+    });
+
+    body.querySelector("#jjjDrawClear").addEventListener("click", () => {
+      const rect = stage.getBoundingClientRect();
+      ctx.clearRect(0, 0, rect.width, rect.height);
+      history.length = 0;
+      try { localStorage.removeItem(drawKey); } catch (_) {}
+      if (statusEl) statusEl.textContent = "🗑️ Temizlendi";
+    });
   }
 
   function mountDockAndToolkit() {
@@ -889,104 +1133,92 @@
     const dock = document.createElement("div");
     dock.id = "jjjToolkitDock";
 
-    const showTools = shouldShowStudyToolkit();
-    let drawer = null;
-    let activeTool = null;
+    const suffix = getPageStorageSuffix();
+    const notesKey = "jjj_notes_" + suffix;
+    const drawKey = "jjj_draw_" + suffix;
 
-    if (showTools) {
-      const pageKey = "jjj_notes_" + (location.pathname.split("/").pop() || "page") + "_" + (new URLSearchParams(location.search).toString() || "default");
+    const btnTools = document.createElement("button");
+    btnTools.type = "button";
+    btnTools.className = "jjj-dock-btn";
+    btnTools.id = "jjjBtnTools";
+    btnTools.innerHTML = "🧰 <span>Araçlar</span>";
+    _btnToolsEl = btnTools;
 
-      const btnNotes = document.createElement("button");
-      btnNotes.type = "button";
-      btnNotes.className = "jjj-dock-btn";
-      btnNotes.id = "jjjBtnNotes";
-      btnNotes.innerHTML = "📝 <span>Notlar</span>";
-
-      const btnCalc = document.createElement("button");
-      btnCalc.type = "button";
-      btnCalc.className = "jjj-dock-btn";
-      btnCalc.id = "jjjBtnDesmos";
-      btnCalc.innerHTML = "🧮 <span>Desmos</span>";
-
-      drawer = document.createElement("aside");
-      drawer.id = "jjjToolkitDrawer";
-      drawer.innerHTML = `
-        <div class="jjj-drawer-head">
-          <div class="jjj-drawer-tabs">
-            <button type="button" class="jjj-drawer-tab" data-dtab="notes">📝 Not Defteri</button>
-            <button type="button" class="jjj-drawer-tab" data-dtab="sci">🧮 Bilimsel</button>
-            <button type="button" class="jjj-drawer-tab" data-dtab="graph">📈 Grafik</button>
-          </div>
-          <button type="button" id="jjjDrawerClose" style="background:none;border:0;color:#fff;font-size:1.1rem;cursor:pointer;">✕</button>
+    const drawer = document.createElement("aside");
+    drawer.id = "jjjToolkitDrawer";
+    drawer.innerHTML = `
+      <div class="jjj-drawer-head">
+        <div class="jjj-drawer-tabs">
+          <button type="button" class="jjj-drawer-tab" data-dtab="notes">📝 Not Defteri</button>
+          <button type="button" class="jjj-drawer-tab" data-dtab="draw">✏️ Çizim</button>
+          <button type="button" class="jjj-drawer-tab" data-dtab="sci">🧮 Bilimsel</button>
+          <button type="button" class="jjj-drawer-tab" data-dtab="graph">📈 Grafik</button>
         </div>
-        <div class="jjj-drawer-body" id="jjjDrawerBody"></div>
-      `;
-      document.body.appendChild(drawer);
+        <button type="button" id="jjjDrawerClose" aria-label="Kapat" style="background:none;border:0;color:#fff;font-size:1.1rem;cursor:pointer;padding:2px 6px;">✕</button>
+      </div>
+      <div class="jjj-drawer-body" id="jjjDrawerBody"></div>
+    `;
+    document.body.appendChild(drawer);
+    _drawerEl = drawer;
 
-      const body = drawer.querySelector("#jjjDrawerBody");
-      const openTab = (tab) => {
-        activeTool = tab;
-        drawer.classList.add("open");
-        btnNotes.classList.toggle("active", tab === "notes");
-        btnCalc.classList.toggle("active", tab === "sci" || tab === "graph");
-        drawer.querySelectorAll("[data-dtab]").forEach(t => t.classList.toggle("active", t.dataset.dtab === tab));
+    const body = drawer.querySelector("#jjjDrawerBody");
+    const openTab = (tab) => {
+      if (!shouldShowStudyToolkit()) return;
+      const showDesmos = isDesmosAllowed();
+      if (!showDesmos && (tab === "sci" || tab === "graph")) tab = "notes";
+      _activeTab = tab;
+      drawer.classList.add("open");
+      btnTools.classList.add("active");
+      drawer.querySelectorAll("[data-dtab]").forEach((t) => t.classList.toggle("active", t.dataset.dtab === tab));
 
-        if (tab === "notes") {
-          let saved = "";
-          try { saved = localStorage.getItem(pageKey) || ""; } catch (_) {}
-          body.innerHTML = `
-            <textarea id="jjjNotesArea" placeholder="Ders notlarını, formülleri ve kendi ipuçlarını buraya yaz… (Otomatik kaydedilir)"></textarea>
-            <div class="jjj-notes-bar">
-              <span id="jjjNotesStatus">💾 Otomatik kayıt aktif</span>
-              <button type="button" id="jjjNotesClear" class="btn btn-sm btn-outline" style="padding:3px 8px;font-size:.76rem;">Temizle</button>
-            </div>
-          `;
-          const ta = body.querySelector("#jjjNotesArea");
-          const st = body.querySelector("#jjjNotesStatus");
-          ta.value = saved;
-          ta.addEventListener("input", () => {
-            try { localStorage.setItem(pageKey, ta.value); } catch (_) {}
-            st.textContent = "✅ Kaydedildi";
-          });
-          body.querySelector("#jjjNotesClear").addEventListener("click", () => {
-            ta.value = "";
-            try { localStorage.removeItem(pageKey); } catch (_) {}
-            st.textContent = "🗑️ Temizlendi";
-          });
-        } else {
-          const url = tab === "graph"
-            ? "https://www.desmos.com/calculator?embed&lang=tr"
-            : "https://www.desmos.com/scientific?lang=tr";
-          body.innerHTML = `<iframe id="jjjDesmosFrame" src="${url}" title="Desmos Hesap Makinesi" allow="fullscreen"></iframe>`;
-        }
-      };
+      if (tab === "notes") {
+        let saved = "";
+        try { saved = localStorage.getItem(notesKey) || ""; } catch (_) {}
+        body.innerHTML = `
+          <textarea id="jjjNotesArea" placeholder="Ders notlarını, formülleri ve kendi ipuçlarını buraya yaz… (Otomatik kaydedilir)"></textarea>
+          <div class="jjj-notes-bar">
+            <span id="jjjNotesStatus">💾 Otomatik kayıt aktif</span>
+            <button type="button" id="jjjNotesClear" class="btn btn-sm btn-outline" style="padding:3px 8px;font-size:.76rem;">Temizle</button>
+          </div>
+        `;
+        const ta = body.querySelector("#jjjNotesArea");
+        const st = body.querySelector("#jjjNotesStatus");
+        ta.value = saved;
+        ta.addEventListener("input", () => {
+          try { localStorage.setItem(notesKey, ta.value); } catch (_) {}
+          st.textContent = "✅ Kaydedildi";
+        });
+        body.querySelector("#jjjNotesClear").addEventListener("click", () => {
+          ta.value = "";
+          try { localStorage.removeItem(notesKey); } catch (_) {}
+          st.textContent = "🗑️ Temizlendi";
+        });
+      } else if (tab === "draw") {
+        mountDrawingCanvas(body, drawKey);
+      } else {
+        const url = tab === "graph"
+          ? "https://www.desmos.com/calculator?embed&lang=tr"
+          : "https://www.desmos.com/scientific?lang=tr";
+        body.innerHTML = `<iframe id="jjjDesmosFrame" src="${url}" title="Desmos Hesap Makinesi" allow="fullscreen"></iframe>`;
+      }
+    };
+    _openTabFn = openTab;
 
-      btnNotes.addEventListener("click", () => {
-        if (drawer.classList.contains("open") && activeTool === "notes") {
-          drawer.classList.remove("open");
-          btnNotes.classList.remove("active");
-        } else {
-          openTab("notes");
-        }
-      });
-      btnCalc.addEventListener("click", () => {
-        if (drawer.classList.contains("open") && (activeTool === "sci" || activeTool === "graph")) {
-          drawer.classList.remove("open");
-          btnCalc.classList.remove("active");
-        } else {
-          openTab("sci");
-        }
-      });
-      drawer.querySelector("#jjjDrawerClose").addEventListener("click", () => {
+    btnTools.addEventListener("click", () => {
+      if (drawer.classList.contains("open")) {
         drawer.classList.remove("open");
-        btnNotes.classList.remove("active");
-        btnCalc.classList.remove("active");
-      });
-      drawer.querySelectorAll("[data-dtab]").forEach(t => t.addEventListener("click", () => openTab(t.dataset.dtab)));
+        btnTools.classList.remove("active");
+      } else {
+        openTab(_activeTab || "notes");
+      }
+    });
+    drawer.querySelector("#jjjDrawerClose").addEventListener("click", () => {
+      drawer.classList.remove("open");
+      btnTools.classList.remove("active");
+    });
+    drawer.querySelectorAll("[data-dtab]").forEach((t) => t.addEventListener("click", () => openTab(t.dataset.dtab)));
 
-      dock.appendChild(btnNotes);
-      dock.appendChild(btnCalc);
-    }
+    dock.appendChild(btnTools);
 
     const sfxBtn = document.createElement("button");
     sfxBtn.id = "jjjSfxToggle";
@@ -1004,11 +1236,165 @@
     });
     dock.appendChild(sfxBtn);
     document.body.appendChild(dock);
+
+    syncToolkitVisibility();
+  }
+
+  /* ==========================================================================
+     SMART MISTAKE BANK (🔁 Hata Defterim), FONT SCALE, PRELOAD & RESULT CARD PNG
+     ========================================================================== */
+  const mistakesApi = {
+    list() {
+      try { return JSON.parse(localStorage.getItem(MISTAKE_KEY) || "[]") || []; } catch (_) { return []; }
+    },
+    add(entry) {
+      if (!entry || !entry.question) return;
+      const arr = mistakesApi.list();
+      const id = String(entry.id || entry.question.slice(0, 60));
+      const idx = arr.findIndex((x) => x.id === id);
+      const rec = {
+        id,
+        title: entry.title || "Ders",
+        question: entry.question,
+        answer: entry.answer || "",
+        hint: entry.hint || "",
+        url: entry.url || location.href,
+        at: new Date().toISOString()
+      };
+      if (idx >= 0) arr[idx] = rec;
+      else arr.unshift(rec);
+      try { localStorage.setItem(MISTAKE_KEY, JSON.stringify(arr.slice(0, 60))); } catch (_) {}
+    },
+    remove(id) {
+      const arr = mistakesApi.list().filter((x) => x.id !== id);
+      try { localStorage.setItem(MISTAKE_KEY, JSON.stringify(arr)); } catch (_) {}
+    },
+    clear() {
+      try { localStorage.removeItem(MISTAKE_KEY); } catch (_) {}
+    },
+    count() {
+      return mistakesApi.list().length;
+    }
+  };
+
+  function applyFontScale(scale) {
+    const clamped = Math.max(90, Math.min(120, Number(scale) || 100));
+    document.documentElement.style.fontSize = clamped + "%";
+    try { localStorage.setItem(FONT_SCALE_KEY, String(clamped)); } catch (_) {}
+    return clamped;
+  }
+  function getFontScale() {
+    try { return Number(localStorage.getItem(FONT_SCALE_KEY) || "100") || 100; } catch (_) { return 100; }
+  }
+  function stepFontScale(delta) {
+    return applyFontScale(getFontScale() + delta);
+  }
+
+  const _preloaded = new Set();
+  function preloadImage(url) {
+    if (!url || _preloaded.has(url)) return;
+    _preloaded.add(url);
+    const img = new Image();
+    img.decoding = "async";
+    img.src = url;
+  }
+
+  function exportResultCard(opts) {
+    const o = opts || {};
+    const c = document.createElement("canvas");
+    c.width = 960;
+    c.height = 540;
+    const ctx = c.getContext("2d");
+
+    // Gradient background
+    const bg = ctx.createLinearGradient(0, 0, 960, 540);
+    bg.addColorStop(0, "#0f172a");
+    bg.addColorStop(0.55, "#1e3a8a");
+    bg.addColorStop(1, "#0284c7");
+    ctx.fillStyle = bg;
+    ctx.fillRect(0, 0, 960, 540);
+
+    // Decorative circles
+    ctx.fillStyle = "rgba(255,255,255,0.06)";
+    ctx.beginPath(); ctx.arc(860, 90, 140, 0, Math.PI * 2); ctx.fill();
+    ctx.beginPath(); ctx.arc(110, 480, 120, 0, Math.PI * 2); ctx.fill();
+
+    // Inner glass card
+    ctx.fillStyle = "rgba(255,255,255,0.11)";
+    ctx.strokeStyle = "rgba(255,255,255,0.28)";
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    ctx.roundRect(36, 36, 888, 468, 28);
+    ctx.fill();
+    ctx.stroke();
+
+    // Header
+    ctx.fillStyle = "#fde047";
+    ctx.font = "800 22px system-ui, sans-serif";
+    ctx.fillText("🚀 JJJ ETKİLEŞİMLİ ÖĞRENME PLATFORMU • TYMM 2026", 70, 92);
+
+    ctx.fillStyle = "#ffffff";
+    ctx.font = "900 34px system-ui, sans-serif";
+    const title = String(o.title || "Başarı Sonuç Kartı").slice(0, 48);
+    ctx.fillText(title, 70, 144);
+
+    ctx.fillStyle = "#bae6fd";
+    ctx.font = "700 22px system-ui, sans-serif";
+    const student = String(o.studentName || "Kâşif Öğrenci");
+    const dateStr = new Date().toLocaleDateString("tr-TR");
+    ctx.fillText(`👤 ${student}   •   📅 ${dateStr}`, 70, 186);
+
+    // Score circle
+    const score = Number(o.score || 0);
+    const max = Math.max(1, Number(o.maxScore || 100));
+    const pct = Math.round((score / max) * 100);
+    const cx = 775, cy = 285, rad = 102;
+    ctx.lineWidth = 18;
+    ctx.strokeStyle = "rgba(255,255,255,0.18)";
+    ctx.beginPath(); ctx.arc(cx, cy, rad, 0, Math.PI * 2); ctx.stroke();
+
+    ctx.strokeStyle = pct >= 80 ? "#4ade80" : pct >= 55 ? "#fbbf24" : "#f87171";
+    ctx.beginPath();
+    ctx.arc(cx, cy, rad, -Math.PI / 2, -Math.PI / 2 + (Math.PI * 2 * Math.min(1, pct / 100)));
+    ctx.stroke();
+
+    ctx.fillStyle = "#ffffff";
+    ctx.textAlign = "center";
+    ctx.font = "900 44px system-ui, sans-serif";
+    ctx.fillText(`${score}/${max}`, cx, cy + 8);
+    ctx.font = "800 22px system-ui, sans-serif";
+    ctx.fillStyle = "#e0f2fe";
+    ctx.fillText(`%${pct}`, cx, cy + 44);
+    ctx.textAlign = "left";
+
+    // Summary rows (up to 6 items)
+    const rows = Array.isArray(o.breakdown) ? o.breakdown.slice(0, 6) : [];
+    ctx.font = "700 20px system-ui, sans-serif";
+    let ry = 248;
+    rows.forEach((r) => {
+      ctx.fillStyle = "rgba(15,23,42,0.45)";
+      ctx.beginPath(); ctx.roundRect(70, ry - 26, 540, 36, 10); ctx.fill();
+      ctx.fillStyle = "#ffffff";
+      ctx.fillText(String(r).slice(0, 48), 86, ry);
+      ry += 44;
+    });
+
+    // Footer
+    ctx.fillStyle = "rgba(255,255,255,0.75)";
+    ctx.font = "600 16px system-ui, sans-serif";
+    ctx.fillText("🛡️ KVKK Uyumlu Öğrenci Başarı Özeti • © 2026 Assem Alatrassh", 70, 482);
+
+    const a = document.createElement("a");
+    a.download = "jjj-sonuc-karti.png";
+    a.href = c.toDataURL("image/png");
+    a.click();
+    if (playWin) playWin();
   }
 
   const INTERACTIVE_SEL = ".btn, .jjj-fx-btn, .opt-btn, .ch-btn, .tile, .bucket-btn, .bingo-cell, .option-btn, .action-btn, .sn-tile, .sn-slot, .chip, .slide-dot";
 
   document.addEventListener("DOMContentLoaded", () => {
+    applyFontScale(getFontScale());
     mountDockAndToolkit();
 
     document.addEventListener("pointerdown", (e) => {
@@ -1049,6 +1435,24 @@
     setProfile(profile) {
       document.documentElement.dataset.fxProfile = profile === "kids" ? "kids" : "pro";
     },
+    openTool(tab) {
+      if (_openTabFn) _openTabFn(tab || "notes");
+    },
+    setSubject(subj) {
+      _currentSubject = String(subj || "").toUpperCase();
+      document.documentElement.dataset.subjectId = _currentSubject;
+      syncToolkitVisibility();
+    },
+    setExamLocked(locked) {
+      document.documentElement.dataset.examLocked = locked ? "1" : "0";
+      syncToolkitVisibility();
+    },
+    openZoom: openLightbox,
+    mistakes: mistakesApi,
+    preloadImage,
+    exportResultCard,
+    stepFontScale,
+    getFontScale,
     isMuted,
     setMuted
   };
