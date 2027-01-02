@@ -28,7 +28,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;700;800;900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/theme.css?v=5.4.0" />
-  <link rel="stylesheet" href="css/jjj-fx.css?v=3.2" />
+  <link rel="stylesheet" href="css/jjj-fx.css?v=3.2.1" />
 </head>
 <body class="arcade-student">
   <header class="topbar">
@@ -45,37 +45,42 @@
   </header>
 
   <main class="container">
-    <!-- Compact Focused Welcome & Quick-Access Header Bar -->
+    <!-- Ultra-Compact Single-Row Welcome & Quick-Access Bar -->
     <section class="jjj-home-compact-bar">
       <div class="jjj-home-user-cluster">
-        <div id="heroAvatarPreview" class="hero-avatar-box" style="cursor:pointer;" title="Profil ve Avatarını Düzenle"></div>
+        <div id="heroAvatarPreview" class="jjj-hero-av-inline" title="Profil ve Avatarını Düzenle"></div>
         <div>
-          <div style="font-size:0.78rem;opacity:0.88;font-weight:700;">✨ TYMM 2026 • Kendi Hızında Öğren</div>
-          <h1 id="homeGreetingTitle" style="margin:2px 0 0;font-size:1.28rem;line-height:1.25;">Hoş Geldin, Kâşif!</h1>
+          <h1 id="homeGreetingTitle" style="margin:0;font-size:1.12rem;line-height:1.2;">Hoş Geldin, Kâşif!</h1>
+          <div id="homeGreetingSub" style="font-size:0.78rem;opacity:0.88;font-weight:600;margin-top:2px;">TYMM 2026 • Kendi Hızında Öğren</div>
         </div>
       </div>
       <div class="jjj-home-quick-pills">
-        <a id="btnQuickResume" class="jjj-home-pill-btn jjj-home-pill-cta" href="#unitsSection">▶️ Derslere Başla</a>
-        <button type="button" class="jjj-home-pill-btn" id="btnOpenProfileModal">✏️ Profil &amp; Avatar</button>
+        <button type="button" class="jjj-home-pill-btn" id="btnOpenProfileModal">✏️ Profil</button>
         <button type="button" class="jjj-home-pill-btn" id="btnOpenQuestsModal">🎯 Görevler</button>
         <button type="button" class="jjj-home-pill-btn" id="btnOpenMistakesModal">🔁 Hatalarım (<span id="mistakeCountBadge">0</span>)</button>
         <button type="button" class="jjj-home-pill-btn" id="btnOpenShop">🛍️ Mağaza</button>
-        <a class="jjj-home-pill-btn" href="honor-board.html">🏆 Onur</a>
-        <a class="jjj-home-pill-btn" href="challenge.html">⚔️ Arena</a>
-        <button type="button" class="jjj-home-pill-btn" id="btnOpenLiveModal">📡 Canlı Sınıf</button>
-        <a class="jjj-home-pill-btn" href="parent-portal.html">👨‍👩‍👧 Veli</a>
+        <div class="jjj-more-wrap">
+          <button type="button" class="jjj-home-pill-btn" id="btnMoreMenu">⋯ Diğer</button>
+          <div class="jjj-more-menu" id="homeMoreMenu">
+            <a href="honor-board.html">🏆 Onur Panosu</a>
+            <a href="challenge.html">⚔️ Meydan Okuma Arenası</a>
+            <button type="button" id="btnOpenLiveModal">📡 Canlı Sınıf &amp; Oyunlar</button>
+            <a href="parent-portal.html">👨‍👩‍👧 Veli Takip Portalı</a>
+          </div>
+        </div>
       </div>
     </section>
 
-    <!-- Compact Grade & Subject Pill Bar (Immediately Above Units) -->
-    <section class="card jjj-filter-strip">
-      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
-        <span style="font-weight:900;font-size:0.9rem;color:var(--text-muted);white-space:nowrap;">🎓 Sınıf:</span>
-        <div class="jjj-pill-row" id="gradeGrid" style="flex:1;"></div>
+    <!-- Single-Row Compact Grade + Subject Pill Filter Bar -->
+    <section class="card jjj-filter-strip-inline">
+      <div class="jjj-filter-seg">
+        <span class="jjj-filter-lbl">🎓 Sınıf:</span>
+        <div class="jjj-pill-row" id="gradeGrid"></div>
       </div>
-      <div id="subjectWrap" style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding-top:6px;border-top:1px solid var(--border,#e2e8f0);">
-        <span style="font-weight:900;font-size:0.9rem;color:var(--text-muted);white-space:nowrap;">📚 Ders:</span>
-        <div class="jjj-pill-row" id="subjectGrid" style="flex:1;"></div>
+      <div class="jjj-filter-div"></div>
+      <div class="jjj-filter-seg" id="subjectWrap">
+        <span class="jjj-filter-lbl">📚 Ders:</span>
+        <div class="jjj-pill-row" id="subjectGrid"></div>
       </div>
     </section>
 
@@ -294,6 +299,18 @@
       wireModal("btnOpenMistakesModal", "btnCloseMistakesModal", "mistakesModal", renderMistakesModal);
       wireModal("btnOpenLiveModal", "btnCloseLiveModal", "liveClassModal");
 
+      const moreBtn = document.getElementById("btnMoreMenu");
+      const moreMenu = document.getElementById("homeMoreMenu");
+      if (moreBtn && moreMenu) {
+        moreBtn.addEventListener("click", (e) => {
+          e.stopPropagation();
+          moreMenu.classList.toggle("open");
+        });
+        document.addEventListener("click", () => moreMenu.classList.remove("open"));
+        moreMenu.querySelectorAll("button, a").forEach((el) => el.addEventListener("click", () => moreMenu.classList.remove("open")));
+      }
+
+
       const heroAv = document.getElementById("heroAvatarPreview");
       if (heroAv) heroAv.addEventListener("click", () => document.getElementById("profileModal")?.classList.add("open"));
 
@@ -405,17 +422,17 @@
 
       function renderHeroAvatar() {
         const av = AssemEngine.getAvatarObj(profile.avatarId);
-        const frame = AssemEngine.getEquippedFrameStyle(profile);
         const title = AssemEngine.getEquippedTitle(profile);
         const comp = AssemEngine.getEquippedCompanion(profile);
         const svgHtml = (window.JJJFx && JJJFx.avatar && JJJFx.avatar.renderSVG)
-          ? `<div class="jjj-av-card-stage" style="margin:0 auto 6px;${frame ? "padding:6px;border-radius:18px;" + frame : ""}">${JJJFx.avatar.renderSVG(av.id, 78)}</div>`
-          : `<div style="font-size:2.4rem;margin-bottom:6px;">${av.emoji}</div>`;
-        document.getElementById("heroAvatarPreview").innerHTML = `
-          ${svgHtml}
-          <div style="font-weight:800;font-size:1.05rem;">${AssemEngine.escapeHtml(profile.name || av.name)} ${comp}</div>
-          <div style="font-size:0.84rem;opacity:0.9;">${title || av.desc}</div>
-        `;
+          ? `<div class="jjj-av-card-stage" style="margin:0;">${JJJFx.avatar.renderSVG(av.id, 52)}</div>`
+          : `<div style="font-size:2rem;">${av.emoji}</div>`;
+        const box = document.getElementById("heroAvatarPreview");
+        if (box) box.innerHTML = svgHtml;
+        const gEl = document.getElementById("homeGreetingTitle");
+        if (gEl) gEl.textContent = `Hoş Geldin, ${profile.name || av.name}! ${comp || ""}`.trim();
+        const sEl = document.getElementById("homeGreetingSub");
+        if (sEl) sEl.textContent = title || av.desc || "TYMM 2026 • Kendi Hızında Öğren";
       }
 
       function renderAvatars(celebrateId) {
@@ -457,13 +474,8 @@
         grid.innerHTML = cfg.GRADES.map(g => {
           const active = selectedGrade === g.id;
           return `
-            <button class="card" data-g="${g.id}" style="margin:0;padding:16px;text-align:left;cursor:pointer;border:2.5px solid ${active ? "var(--primary)" : "var(--border)"};background:${active ? "rgba(37,99,235,0.08)" : "var(--surface)"};">
-              <div style="display:flex;justify-content:space-between;align-items:center;">
-                <span style="font-size:1.8rem;">${g.icon}</span>
-                <span class="tag ${g.id === "4" ? "green" : "amber"}">${g.badge}</span>
-              </div>
-              <div style="font-weight:900;font-size:1.15rem;margin-top:6px;color:var(--text);">${g.label}</div>
-              <div style="font-size:0.85rem;color:var(--text-muted);">${g.level}</div>
+            <button type="button" class="btn ${active ? "btn-primary" : "btn-outline"}" data-g="${g.id}">
+              <span>${g.icon}</span> <span>${g.label}</span>
             </button>
           `;
         }).join("");
@@ -546,11 +558,11 @@
         }
 
         const featuredHtml = featuredExams.length ? `
-          <div style="margin-bottom:18px;padding:16px;border-radius:18px;border:2px solid #f59e0b;background:linear-gradient(180deg,#fffbeb,#ffffff);">
+          <div style="margin-bottom:14px;padding:12px 14px;border-radius:16px;border:1.5px solid #f59e0b;background:linear-gradient(180deg,#fffbeb,#ffffff);">
             <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:12px;">
               <span class="tag" style="background:#fef3c7;color:#92400e;font-weight:800;">📝 YAZILI SINAV HAZIRLIK &amp; SİMÜLASYON (100 PUAN • %0 MCQ)</span>
             </div>
-            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px;">
+            <div class="jjj-exams-grid">
               ${featuredExams.map(ex => `
                 <div class="jjj-featured-exam-card" style="background:#ffffff;border:1.5px solid #fcd34d;border-radius:14px;padding:14px;display:flex;flex-direction:column;justify-content:space-between;gap:12px;">
                   <div>

@@ -846,3 +846,80 @@ body.theme-dark .jjj-w-spot-line,
 body.theme-dark .jjj-w-chip {
   background: #0f172a !important; border-color: #475569 !important; color: #f8fafc !important;
 }
+
+/* ============================================================================
+   JJJ v3.2.1 — ULTRA-COMPACT ZERO-WHITESPACE HOMEPAGE DENSITY
+   ============================================================================ */
+main.container { padding-bottom: 76px !important; }
+.jjj-home-compact-bar {
+  padding: 10px 16px !important;
+  margin-bottom: 10px !important;
+  border-radius: 16px !important;
+  gap: 10px !important;
+}
+.jjj-hero-av-inline {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 56px; height: 60px; cursor: pointer; background: transparent !important;
+  border: none !important; padding: 0 !important; flex-shrink: 0;
+}
+.jjj-home-pill-btn {
+  padding: 5px 11px !important;
+  min-height: 34px !important;
+  font-size: 0.82rem !important;
+}
+.jjj-more-wrap { position: relative; }
+.jjj-more-menu {
+  display: none; position: absolute; right: 0; top: calc(100% + 6px); z-index: 60;
+  min-width: 210px; background: #ffffff; border: 1.5px solid #cbd5e1;
+  border-radius: 14px; padding: 6px; box-shadow: 0 14px 32px rgba(15,23,42,0.22);
+  flex-direction: column; gap: 3px;
+}
+.jjj-more-menu.open { display: flex; }
+.jjj-more-menu a,
+.jjj-more-menu button {
+  display: flex; align-items: center; gap: 8px; width: 100%; text-align: left;
+  padding: 8px 11px; border-radius: 9px; border: none; background: transparent;
+  color: #0f172a; font-weight: 800; font-size: 0.84rem; text-decoration: none; cursor: pointer;
+}
+.jjj-more-menu a:hover,
+.jjj-more-menu button:hover { background: #eff6ff; color: #1d4ed8; }
+
+/* Single-Row Compact Filter Bar (Grade + Subject inline) */
+.jjj-filter-strip-inline {
+  display: flex; align-items: center; flex-wrap: wrap; gap: 10px 14px;
+  padding: 10px 14px !important; margin-bottom: 12px !important;
+}
+.jjj-filter-seg { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.jjj-filter-lbl { font-weight: 900; font-size: 0.84rem; color: var(--text-muted); white-space: nowrap; }
+.jjj-filter-div { width: 1.5px; height: 26px; background: var(--border, #e2e8f0); }
+.jjj-filter-strip-inline .jjj-pill-row .btn {
+  padding: 5px 12px !important; min-height: 34px !important;
+  font-size: 0.83rem !important; border-radius: 999px !important;
+}
+
+/* Compact 2-3 Column Exam Cards Grid (no giant stretched full-width cards!) */
+.jjj-exams-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(310px, 440px));
+  gap: 12px;
+}
+@media (max-width: 720px) {
+  .jjj-exams-grid { grid-template-columns: 1fr; }
+  .jjj-filter-div { display: none; }
+}
+.jjj-featured-exam-card {
+  padding: 12px 14px !important;
+  gap: 9px !important;
+}
+.jjj-featured-exam-card h3 { font-size: 1.02rem !important; margin: 0 0 4px !important; }
+.jjj-featured-exam-card p { font-size: 0.83rem !important; line-height: 1.45 !important; }
+.jjj-featured-exam-card .btn { padding: 7px 10px !important; font-size: 0.82rem !important; min-height: 36px !important; }
+
+/* Keep floating Geri Bildirim button compact and clear of content */
+#jjjFeedbackFab, .feedback-fab, .jjj-feedback-btn {
+  padding: 6px 12px !important;
+  font-size: 0.78rem !important;
+  bottom: 10px !important;
+  left: 10px !important;
+  opacity: 0.92;
+}
